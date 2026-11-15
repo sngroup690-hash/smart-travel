@@ -1,6 +1,6 @@
 # Rapport d'import Smart TRAVEL
 
-Fait le 2026-11-15 12:06.
+Fait le 2026-11-15 12:20.
 
 ## BE.json
 
@@ -11,9 +11,19 @@ Fait le 2026-11-15 12:06.
 - (info) BE/LANGUE : fonds lus comme 12744 EUR, en tout
 - (info) BE/TOURISME : fonds lus comme 95 EUR, par jour
 
+## CA.json
+
+4 parcours, 30 étapes. Empreinte cd880b45f04bc8e9db9648ab3c23eeb5.
+
+- (info) CA/ETUDES : fonds lus comme 23448 CAD, en tout
+- (info) CA/TRAVAIL : fonds lus comme 15263 CAD, en tout
+- (info) CA/LANGUE : fonds lus comme non exigés
+- (info) CA/TOURISME : fonds lus comme null CAD, en tout
+- CA/TOURISME : preuve de fonds non chiffrée
+
 ## CN.json
 
-4 parcours, 29 étapes. Empreinte 4d862285c84367a0791283f5cf9515b7.
+4 parcours, 29 étapes. Empreinte e25bdd5fd34c961ca7cbd42296685459.
 
 - (info) CN/ETUDES : fonds lus comme 3000000 XAF, en tout
 - (info) CN/TRAVAIL : fonds lus comme non exigés
@@ -31,7 +41,7 @@ Fait le 2026-11-15 12:06.
 
 ## GB.json
 
-4 parcours, 29 étapes. Empreinte f5548647518620376a57d9df59c12fab.
+4 parcours, 29 étapes. Empreinte 3e732bbc1f4ced822f20922d51c6f0cc.
 
 - (info) GB/ETUDES : fonds lus comme 1171 GBP, par mois
 - (info) GB/TRAVAIL : fonds lus comme 1270 GBP, en tout
@@ -40,9 +50,20 @@ Fait le 2026-11-15 12:06.
 - (info) GB/TOURISME : fonds lus comme null GBP, en tout
 - GB/TOURISME : preuve de fonds non chiffrée
 
+## IT.json
+
+4 parcours, 28 étapes. Empreinte 81f1c1908b9bf18cd4b5156a0ed7bba7.
+
+- (info) IT/ETUDES : fonds lus comme 10179.85 EUR, en tout
+- (info) IT/TRAVAIL : fonds lus comme non exigés
+- (info) IT/LANGUE : fonds lus comme null EUR, en tout
+- IT/LANGUE : preuve de fonds non chiffrée
+- (info) IT/TOURISME : fonds lus comme null EUR, en tout
+- IT/TOURISME : preuve de fonds non chiffrée
+
 ## TR.json
 
-4 parcours, 30 étapes. Empreinte 4736d6717e865d7559e1055e2779599e.
+4 parcours, 30 étapes. Empreinte 7cbb5a14957924c789f09a644c76e31c.
 
 - (info) TR/ETUDES : fonds lus comme 3000000 XAF, en tout
 - TR/ETUDES : frais de visa non chiffrés

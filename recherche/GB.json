@@ -534,7 +534,7 @@
     "source": "https://nationalcareers.service.gov.uk/careers-advice/cv-sections"
   },
   "portails_emploi": [
-    { "nom": "Find a job (service public de l'emploi)", "url": "https://findajob.dwp.gov.uk/", "note": "Gratuit et ouvert à tous. Les annonces ne disent pas toujours si l'employeur parraine : croiser avec le registre des employeurs agréés." },
+    { "nom": "Find a job (service public de l'emploi)", "url": "https://www.gov.uk/find-a-job", "note": "Gratuit et ouvert à tous. Les annonces ne disent pas toujours si l'employeur parraine : croiser avec le registre des employeurs agréés." },
     { "nom": "NHS Jobs", "url": "https://www.jobs.nhs.uk/", "note": "Toutes les offres du service de santé public en Angleterre. Candidature directe, seule voie permise depuis le Cameroun (liste rouge)." },
     { "nom": "Registre officiel des employeurs agréés", "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers", "note": "Fichier à télécharger. Ce n'est pas un site d'annonces, mais la liste qui permet de vérifier un employeur avant toute démarche." },
     { "nom": "Liste des métiers admis au Skilled Worker visa", "url": "https://www.gov.uk/government/publications/skilled-worker-visa-eligible-occupations", "note": "Pour vérifier le code du métier avant de postuler." }
@@ -542,7 +542,7 @@
   "installation": [
     { "titre": "Prouver son droit de séjour avec l'eVisa", "texte": "Le titre de séjour est numérique. Depuis son compte UKVI, on crée un code de partage (share code) à donner à l'employeur, au propriétaire ou à la banque.", "source": "https://www.gov.uk/evisa" },
     { "titre": "Demander son numéro de National Insurance", "texte": "Ce numéro sert aux impôts et aux cotisations. La demande se fait en ligne quand on travaille ou cherche du travail. On peut commencer à travailler avant de l'avoir si on prouve son droit de travailler.", "source": "https://www.gov.uk/apply-national-insurance-number" },
-    { "titre": "Se soigner", "texte": "La surtaxe santé payée avec le visa donne accès au service public de santé (NHS) pendant la durée du visa. Les visiteurs de 6 mois ou moins ne la paient pas et doivent prévoir une assurance voyage.", "source": "https://www.gov.uk/healthcare-immigration-application/how-much-pay" },
+    { "titre": "Se soigner", "texte": "La surtaxe santé payée avec le visa donne accès au service public de santé (NHS) pendant la durée du visa. Certains soins restent payants (ordonnances, dentiste, optique). Les visiteurs de 6 mois ou moins ne paient pas la surtaxe et doivent prévoir une assurance voyage.", "source": "https://www.gov.uk/healthcare-immigration-application" },
     { "titre": "Travailler pendant et après les études", "texte": "Un étudiant ne peut pas être indépendant. Ce qu'il a le droit de faire est écrit dans la décision de visa. Après le diplôme, le Graduate visa permet de travailler sans parrainage, puis il faut passer au Skilled Worker visa pour rester.", "source": "https://www.gov.uk/graduate-visa" }
   ],
   "points_incertains": [

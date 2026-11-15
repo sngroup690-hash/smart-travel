@@ -1,0 +1,1015 @@
+{
+  "code": "CA",
+  "nom": "Canada",
+  "verifie_le": "2026-11-15",
+  "devise": "CAD",
+  "parcours": [
+    {
+      "projet": "ETUDES",
+      "nom_visa": "Permis d'études (avec le visa de résident temporaire délivré en même temps). Au Québec : Certificat d'acceptation du Québec (CAQ) pour études, puis permis d'études.",
+      "resume": "Pour les personnes admises dans un établissement d'enseignement désigné (EED) au Canada pour un programme de plus de 6 mois. La logique : obtenir l'admission, puis la lettre d'attestation de la province (LAP/PAL) ou le CAQ au Québec, prouver l'argent, déposer la demande en ligne, donner ses empreintes à Yaoundé. La difficulté est réelle : le Canada plafonne les permis (408 000 en 2026, dont 155 000 nouveaux étudiants) et refuse beaucoup. Le taux de refus des nouvelles demandes était de 59 % en 2025 et de 62 % au 31 janvier 2026. Pour les demandeurs francophones, seulement 27 % des demandes ont été approuvées en 2024. Pour le Cameroun : 34 % d'approbation en 2023 et 23 % de janvier à avril 2025.",
+      "conditions": [
+        "Être admis dans un établissement d'enseignement désigné (EED) et avoir sa lettre d'admission.",
+        "Hors Québec : joindre une lettre d'attestation provinciale ou territoriale (LAP/PAL), sauf exemption. Depuis le 1er janvier 2026, les étudiants en maîtrise ou en doctorat dans un établissement public en sont dispensés. Les élèves du primaire et du secondaire aussi.",
+        "Au Québec : obtenir d'abord le CAQ pour études (demande en ligne sur Arrima). La lettre d'attestation de délivrance du CAQ remplace la LAP.",
+        "Prouver qu'on a l'argent pour la première année : frais de scolarité + frais de subsistance (23 448 $ CA pour une personne hors Québec, 24 617 $ CA au Québec) + transport aller-retour.",
+        "Expliquer comment on paiera les années suivantes si le programme dure plus d'un an.",
+        "Convaincre l'agent qu'on quittera le Canada à la fin du permis (attaches au Cameroun, parcours cohérent).",
+        "Ne pas avoir de casier judiciaire et être en bonne santé (examen médical chez un médecin désigné si demandé).",
+        "Donner ses données biométriques (empreintes et photo) au centre VFS Global de Yaoundé.",
+        "Si le pays applique un contrôle des changes, prouver qu'on pourra sortir l'argent du pays pour payer ses frais."
+      ],
+      "preuve_fonds": {
+        "montant": 23448,
+        "devise": "CAD",
+        "detail": "Frais de subsistance pour un an, pour une personne seule, hors Québec, pour toute demande déposée à partir du 1er septembre 2026 (22 895 $ avant cette date). Les frais de scolarité et le transport s'ajoutent. Avec la famille : 29 192 $ pour 2 personnes, 35 888 $ pour 3, 43 572 $ pour 4, 49 419 $ pour 5, 55 736 $ pour 6, 62 054 $ pour 7, puis 6 318 $ par personne en plus. Les montants sont revus chaque année. Au Québec, le barème est différent (demandes à partir du 1er janvier 2026) : 24 617 $ pour 1 personne, 34 814 $ pour 2, 42 638 $ pour 3, 49 234 $ pour 4, 55 045 $ pour 5, 60 299 $ pour 6, puis 5 254 $ par personne en plus (source : https://www.quebec.ca/education/etudier-quebec/conditions-requises/cout-etudes). Preuves acceptées : relevés bancaires des 6 derniers mois avec l'origine des revenus, certificat de placement garanti (CPG) d'une banque canadienne, preuve de paiement de la première année de scolarité et de logement, prêt étudiant d'une banque, bourse, lettre de la personne qui finance avec ses justificatifs.",
+        "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html"
+      },
+      "frais_visa": {
+        "montant": 150,
+        "devise": "CAD",
+        "detail": "Frais du permis d'études, par personne. La biométrie se paie en plus (85 $ CA). Frais lus sur la liste officielle le 15 novembre 2026.",
+        "source": "https://ircc.canada.ca/english/information/fees/fees.asp"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Biométrie (empreintes et photo), par personne. Maximum 170 $ CA pour une famille de 2 personnes ou plus qui déposent ensemble.",
+          "montant": 85,
+          "devise": "CAD",
+          "source": "https://ircc.canada.ca/english/information/fees/fees.asp"
+        },
+        {
+          "libelle": "CAQ pour études (Québec seulement), tarif à partir du 1er janvier 2026. Payable par carte de crédit dans Arrima. Non remboursable. Ajusté chaque 1er janvier.",
+          "montant": 135,
+          "devise": "CAD",
+          "source": "https://www.quebec.ca/education/etudier-quebec/demande-selection-temporaire"
+        },
+        {
+          "libelle": "Examen médical chez un médecin désigné (Centre de santé de l'OIM à Yaoundé ou à Douala). Tarif non publié en ligne : le demander au centre avant le rendez-vous.",
+          "montant": null,
+          "devise": "XAF",
+          "source": "https://secure.cic.gc.ca/pp-md/pp-list.aspx"
+        },
+        {
+          "libelle": "Services de VFS Global à Yaoundé. La prise de rendez-vous pour la biométrie est gratuite. Une nouvelle grille de frais de service (envoi du passeport, services en option) est en vigueur depuis le 1er novembre 2026 : montants non lisibles en ligne le jour de la vérification.",
+          "montant": null,
+          "devise": "XAF",
+          "source": "https://visa.vfsglobal.com/cmr/fr/can/"
+        },
+        {
+          "libelle": "Frais de scolarité de la première année : très variables selon l'établissement et le programme. Le montant exact figure sur la lettre d'admission.",
+          "montant": null,
+          "devise": "CAD",
+          "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html"
+        }
+      ],
+      "delai_jours": {
+        "officiel": 77,
+        "terrain": null,
+        "detail": "IRCC affichait 11 semaines pour un permis d'études demandé depuis le Cameroun (données publiées le 12 novembre 2026, mises à jour chaque semaine). Au Québec, il faut ajouter le CAQ avant : décision en 25 jours ouvrables pour 80 % des demandes complètes. Le délai ne compte pas le temps pour donner la biométrie ni pour envoyer le passeport. Aucun délai de terrain récent n'a pu être confirmé par des témoignages.",
+        "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html"
+      },
+      "test_langue": "IRCC n'exige pas de test de langue précis pour le permis d'études. C'est l'établissement qui fixe son niveau à l'admission : TCF, TEF ou DELF/DALF pour un programme en français ; IELTS, TOEFL ou équivalent pour un programme en anglais. Un bon résultat joint au dossier rend le projet d'études plus crédible.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Demander ou renouveler le passeport",
+          "description": "Avoir un passeport valide pour toute la durée des études. Le permis d'études ne peut pas dépasser la date de fin du passeport.",
+          "documents": [
+            "Acte de naissance",
+            "Carte nationale d'identité"
+          ],
+          "ou": "Centre de production des passeports, au Cameroun",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": ""
+          }
+        },
+        {
+          "ordre": 2,
+          "titre": "Choisir le programme et obtenir l'admission",
+          "description": "Choisir un établissement d'enseignement désigné (EED) et un programme cohérent avec ses études et son métier. Vérifier avant de s'inscrire si le programme donne droit au permis de travail postdiplôme. Demander l'admission et recevoir la lettre d'admission.",
+          "documents": [
+            "Diplômes et relevés de notes",
+            "Passeport",
+            "Résultat de test de langue si l'établissement le demande"
+          ],
+          "ou": "En ligne, sur le site de l'établissement",
+          "cout": {
+            "montant": null,
+            "devise": "CAD",
+            "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/eligibility.html"
+          }
+        },
+        {
+          "ordre": 3,
+          "titre": "Obtenir la lettre d'attestation provinciale ou le CAQ",
+          "description": "Hors Québec : demander à l'établissement la lettre d'attestation provinciale (LAP/PAL), obligatoire pour la plupart des programmes. Pas besoin en maîtrise ou en doctorat dans un établissement public depuis le 1er janvier 2026. Au Québec : créer un compte Arrima, remplir la demande de sélection temporaire pour études, payer 135 $ dans l'heure qui suit, puis déposer les documents sous 15 jours. Pour un résident du Cameroun, les preuves de capacité financière se présentent ensuite au bureau canadien des visas, avec la demande de permis.",
+          "documents": [
+            "Lettre d'admission",
+            "Passeport",
+            "Preuve de paiement des frais demandés par l'établissement"
+          ],
+          "ou": "Auprès de l'établissement (LAP) ou sur Arrima (CAQ)",
+          "cout": {
+            "montant": 135,
+            "devise": "CAD",
+            "source": "https://www.quebec.ca/education/etudier-quebec/demande-selection-temporaire"
+          }
+        },
+        {
+          "ordre": 4,
+          "titre": "Réunir la preuve de fonds",
+          "description": "Rassembler les preuves pour la première année : frais de scolarité, 23 448 $ de frais de subsistance pour une personne hors Québec (24 617 $ au Québec) et le billet aller-retour. Montrer d'où vient l'argent : salaires, activité des parents, épargne ancienne. Les relevés doivent couvrir les 6 derniers mois. Expliquer aussi comment les années suivantes seront payées.",
+          "documents": [
+            "Relevés bancaires des 6 derniers mois",
+            "Lettre du garant avec sa pièce d'identité, sa profession et ses revenus",
+            "Preuve du lien avec le garant",
+            "Reçu de paiement des frais de scolarité ou attestation de CPG si disponible",
+            "Attestation de bourse ou de prêt bancaire le cas échéant"
+          ],
+          "ou": "Banque au Cameroun, banque canadienne pour le CPG",
+          "cout": {
+            "montant": null,
+            "devise": "CAD",
+            "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html"
+          }
+        },
+        {
+          "ordre": 5,
+          "titre": "Passer l'examen médical",
+          "description": "Pour un séjour de plus de 6 mois, un examen médical est exigé si l'on a vécu dans un pays désigné. IRCC conseille de le passer avant de déposer la demande (examen médical préalable). Seul un médecin désigné peut le faire. Au Cameroun, les médecins désignés listés par IRCC exercent tous dans les Centres de santé de l'OIM : à Yaoundé (carrefour Golf, avenue Rosa Parks, bâtiment rose en face de l'ambassade des États-Unis, tél. +237 697 275 557) et à Douala (Bonapriso, rue Koloko, bâtiment 291, tél. +237 695 459 562). Rendez-vous en ligne sur mymedical.iom.int, par courriel ou par téléphone.",
+          "documents": [
+            "Passeport",
+            "Preuve de paiement",
+            "Lettre d'IRCC demandant l'examen si on l'a déjà reçue",
+            "Lunettes et dossiers médicaux éventuels"
+          ],
+          "ou": "Centre de santé de l'OIM, Yaoundé ou Douala",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://secure.cic.gc.ca/pp-md/pp-list.aspx"
+          }
+        },
+        {
+          "ordre": 6,
+          "titre": "Déposer la demande en ligne",
+          "description": "Créer un compte sur le site d'IRCC, remplir les formulaires, téléverser les documents et une lettre d'explication claire (projet d'études, lien avec le parcours, projet de retour). Payer 150 $ pour le permis et 85 $ pour la biométrie par carte bancaire.",
+          "documents": [
+            "Lettre d'admission",
+            "LAP/PAL ou lettre d'attestation de délivrance du CAQ",
+            "Preuve de fonds",
+            "Passeport",
+            "Photos",
+            "Lettre d'explication",
+            "Diplômes et relevés de notes"
+          ],
+          "ou": "En ligne, compte IRCC",
+          "cout": {
+            "montant": 235,
+            "devise": "CAD",
+            "source": "https://ircc.canada.ca/english/information/fees/fees.asp"
+          }
+        },
+        {
+          "ordre": 7,
+          "titre": "Donner ses empreintes à Yaoundé",
+          "description": "Après le dépôt, IRCC envoie une lettre d'instructions pour la biométrie. Prendre rendez-vous (gratuit) au centre de réception des demandes de visa du Canada géré par VFS Global à Yaoundé, le seul centre du pays, ouvert du lundi au vendredi de 8 h à 17 h. Il n'y a pas de centre à Douala. Y aller avec le passeport et la lettre.",
+          "documents": [
+            "Passeport",
+            "Lettre d'instructions pour la collecte des données biométriques",
+            "Confirmation de rendez-vous"
+          ],
+          "ou": "VFS Global, Yaoundé (tél. +237 242 23 21 87)",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://visa.vfsglobal.com/cmr/fr/can/attend-centre"
+          }
+        },
+        {
+          "ordre": 8,
+          "titre": "Suivre le dossier et remettre le passeport",
+          "description": "Surveiller son compte IRCC et répondre vite à toute demande de document. Si la demande est acceptée, IRCC demande le passeport pour y coller le visa. Depuis le 12 octobre 2026, le dépôt et le retrait du passeport chez VFS se font sur rendez-vous. Le bureau d'immigration du Haut-commissariat à Yaoundé ne reçoit pas le public.",
+          "documents": [
+            "Passeport",
+            "Lettre de demande de passeport d'IRCC"
+          ],
+          "ou": "VFS Global, Yaoundé",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://visa.vfsglobal.com/cmr/fr/can/"
+          }
+        },
+        {
+          "ordre": 9,
+          "titre": "Préparer le départ et l'arrivée",
+          "description": "Garder dans le bagage à main la lettre d'introduction d'IRCC, la lettre d'admission, la preuve de fonds et l'adresse du logement. Le permis d'études est remis par l'agent à l'arrivée au Canada. Vérifier tout de suite les conditions inscrites sur le permis.",
+          "documents": [
+            "Passeport avec le visa",
+            "Lettre d'introduction du point d'entrée",
+            "Lettre d'admission",
+            "Preuve de fonds",
+            "CAQ pour le Québec"
+          ],
+          "ou": "Aéroport d'arrivée au Canada",
+          "cout": {
+            "montant": null,
+            "devise": "CAD",
+            "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/eligibility.html"
+          }
+        },
+        {
+          "ordre": 10,
+          "titre": "S'installer et respecter les conditions du permis",
+          "description": "Demander le numéro d'assurance sociale (NAS), ouvrir un compte bancaire, prendre l'assurance maladie exigée. Un étudiant à temps plein peut travailler hors campus jusqu'à 24 heures par semaine pendant les cours. Il faut rester inscrit, progresser dans son programme et suivre la procédure officielle avant de changer d'établissement.",
+          "documents": [
+            "Permis d'études",
+            "Passeport",
+            "Preuve d'inscription"
+          ],
+          "ou": "Bureau de Service Canada, banque, établissement",
+          "cout": {
+            "montant": null,
+            "devise": "CAD",
+            "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html"
+          }
+        }
+      ],
+      "motifs_refus": [
+        "L'agent n'est pas convaincu que la personne quittera le Canada à la fin des études, à cause de son historique de voyages. C'est le motif le plus cité : 79 % des refus en 2025.",
+        "Doute sur le retour à cause de la situation financière et des biens de la personne. Cité dans au moins la moitié des refus.",
+        "Argent insuffisant, ou origine de l'argent non expliquée : gros dépôt récent, garant sans revenus prouvés.",
+        "Projet d'études peu logique : programme sans lien avec le parcours, retour à un niveau plus bas, établissement choisi sans raison claire.",
+        "Lettre d'attestation provinciale ou CAQ manquant, ou quota de la province déjà atteint.",
+        "Documents faux ou modifiés : refus pour fausse déclaration et interdiction de territoire.",
+        "Dossier incomplet : en moyenne, chaque refus cite environ trois motifs à la fois."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Les chiffres officiels montrent que le Cameroun fait partie des pays où le Canada refuse le plus : 23 % d'approbation seulement de janvier à avril 2025 pour les demandeurs francophones résidant au Cameroun. Il faut monter un dossier complet dès la première fois : un deuxième dossier garde la trace du premier refus.",
+          "source": "https://www.canada.ca/fr/immigration-refugies-citoyennete/organisation/transparence/comites/cimm-21-oct-2025/q-78.html"
+        },
+        {
+          "texte": "Un refus cite en moyenne trois motifs. Répondre à chacun dans la lettre d'explication : voyages passés, attaches au Cameroun, origine de l'argent, logique du programme.",
+          "source": "https://www.applyboard.com/applyinsights-article/canadian-student-visa-refusal-reasons-25-26"
+        },
+        {
+          "texte": "Le centre VFS de Yaoundé est le seul du pays. Un candidat de Douala ou d'une autre ville doit prévoir le déplacement. Le rendez-vous de biométrie est gratuit et obligatoire.",
+          "source": "https://visa.vfsglobal.com/cmr/fr/can/attend-centre"
+        },
+        {
+          "texte": "Le bureau d'immigration ouvert en 2022 au Haut-commissariat du Canada à Yaoundé n'a pas de guichet et ne traite pas les dossiers. Il imprime les visas. Inutile de s'y présenter sans convocation.",
+          "source": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/transparency/committees/ollo-february-6-2023/cameroon-visa-office.html"
+        },
+        {
+          "texte": "Passer l'examen médical avant de déposer la demande évite d'attendre la lettre d'IRCC. Vérifier d'abord avec le centre de l'OIM le tarif et les documents à apporter.",
+          "source": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/demande/medical-police/examens-medicaux/exigences-residents-temporaires.html"
+        },
+        {
+          "texte": "Au Québec, le CAQ ne suffit pas : c'est le bureau fédéral des visas qui juge la capacité financière, avec le barème du Québec. Un CAQ obtenu ne garantit donc pas le permis d'études.",
+          "source": "https://www.quebec.ca/education/etudier-quebec/demande-selection-temporaire"
+        }
+      ],
+      "arnaques": [
+        "Faux agent ou faux consultant qui promet un visa garanti contre de l'argent. Personne ne peut garantir un visa. Un représentant payé doit être inscrit au Collège des consultants en immigration et en citoyenneté (CICC, ancien CRIC) ou être avocat ou notaire au Canada : vérifier son nom dans le registre avant de payer.",
+        "Fausse offre d'emploi au Canada envoyée par WhatsApp, Facebook ou courriel, avec des frais à payer (dossier, EIMT, billet, assurance). Un vrai employeur ne fait pas payer le candidat : les frais d'EIMT (1 000 $ CA par poste) sont à la charge de l'employeur, qui n'a pas le droit de les récupérer sur le travailleur.",
+        "Faux site ou faux compte se faisant passer pour VFS Global ou pour le Haut-commissariat. Le rendez-vous de biométrie est gratuit. VFS demande de ne faire aucun paiement anticipé sur un compte bancaire donné par un tiers.",
+        "Faux relevés bancaires, fausse lettre d'admission ou faux diplômes « arrangés » par un intermédiaire. Une fausse déclaration entraîne le refus et une interdiction de territoire. En 2025, 1,8 % des refus de permis d'études ont été prononcés pour fausse déclaration.",
+        "Prêt d'argent « pour la preuve de fonds » qui repart après le dépôt du dossier. L'agent regarde l'origine de l'argent et l'historique du compte sur plusieurs mois : un gros dépôt récent sans explication est un motif de refus.",
+        "Fausse école ou école non désignée. Vérifier que l'établissement figure sur la liste officielle des établissements d'enseignement désignés avant de payer des frais.",
+        "Vente de « lettre d'attestation provinciale ». La LAP est délivrée par la province par l'intermédiaire de l'établissement, jamais par un agent."
+      ],
+      "sources_officielles": [
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+        "https://ircc.canada.ca/english/information/fees/fees.asp",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2026-provincial-territorial-allocations-under-international-student-cap.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/eligibility.html",
+        "https://www.quebec.ca/education/etudier-quebec/conditions-requises/cout-etudes",
+        "https://www.quebec.ca/education/etudier-quebec/demande-selection-temporaire",
+        "https://www.quebec.ca/education/etudier-quebec/conditions-requises",
+        "https://www.quebec.ca/nouvelles/actualites/details/majoration-droits-exigibles-services-ministere-immigration-francisation-integration-67801",
+        "https://visa.vfsglobal.com/cmr/fr/can/",
+        "https://visa.vfsglobal.com/cmr/fr/can/attend-centre",
+        "https://secure.cic.gc.ca/pp-md/pp-list.aspx",
+        "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/demande/medical-police/examens-medicaux/exigences-residents-temporaires.html",
+        "https://healthcentres.iom.int/cameroon",
+        "https://www.canada.ca/fr/immigration-refugies-citoyennete/organisation/transparence/comites/cimm-23-mars-2026/etudiants-etrangers.html",
+        "https://www.canada.ca/fr/immigration-refugies-citoyennete/organisation/transparence/comites/cimm-21-oct-2025/q-78.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/protect-fraud.html"
+      ]
+    },
+    {
+      "projet": "TRAVAIL",
+      "nom_visa": "Résidence permanente par Entrée express (Programme des travailleurs qualifiés fédéral), tirages réservés aux candidats qui maîtrisent le français",
+      "resume": "Pour un Africain francophone diplômé qui a au moins un an d'expérience qualifiée, la voie la plus réaliste est Entrée express avec les tirages « compétence en français » : pas besoin d'offre d'emploi, et les scores demandés sont bien plus bas que dans les tirages généraux (382 à 435 points en 2026, contre plus de 500 pour les candidats déjà au Canada). Tout se joue sur le test de français (NCLC 7 minimum dans les quatre épreuves), l'évaluation des diplômes et les fonds d'établissement. Les autres voies : le permis de travail Mobilité francophone (offre d'emploi hors Québec, sans EIMT, français oral de niveau NCLC 5), le permis de travail avec EIMT (l'employeur doit prouver qu'il n'a trouvé personne au Canada et payer 1 000 $ par poste), le Programme de sélection des travailleurs qualifiés du Québec (PSTQ, déclaration d'intérêt dans Arrima), les programmes des provinces et le Programme pilote d'immigration dans les communautés francophones. Trouver un employeur depuis le Cameroun reste très difficile : c'est là que se concentrent les arnaques.",
+      "conditions": [
+        "Avoir au moins 1 an d'expérience de travail qualifié, continue et payée (ou 1 560 heures), dans une profession de catégorie FEER 0, 1, 2 ou 3.",
+        "Passer un test de langue approuvé : TEF Canada ou TCF Canada pour le français. Minimum NCLC 7 dans les quatre épreuves pour le programme fédéral et pour la catégorie « compétence en français ».",
+        "Faire évaluer son diplôme étranger par un organisme désigné (évaluation des diplômes d'études, EDE). L'évaluation doit avoir moins de 5 ans.",
+        "Obtenir au moins 67 points sur 100 à la grille du Programme des travailleurs qualifiés fédéral.",
+        "Disposer des fonds d'établissement : 15 263 $ CA pour une personne seule, plus selon la taille de la famille. Pas exigé si l'on a une offre d'emploi valide et le droit de travailler au Canada.",
+        "Avoir l'intention de vivre hors du Québec (le Québec choisit lui-même ses travailleurs qualifiés).",
+        "Recevoir une invitation à présenter une demande lors d'un tirage, puis déposer un dossier complet dans le délai donné.",
+        "Passer l'examen médical, fournir un casier judiciaire et donner sa biométrie."
+      ],
+      "preuve_fonds": {
+        "montant": 15263,
+        "devise": "CAD",
+        "detail": "Fonds d'établissement exigés pour une personne seule. 19 001 $ pour 2 personnes, 23 360 $ pour 3, 28 362 $ pour 4, 32 168 $ pour 5, 36 280 $ pour 6, 40 392 $ pour 7, puis 4 112 $ par personne en plus. On compte le conjoint et les enfants à charge même s'ils ne viennent pas. Barème mis à jour le 7 juillet 2025 et toujours affiché le 15 novembre 2026. IRCC le revoit chaque année : vérifier le montant le jour du dépôt. L'argent doit être disponible, à son nom ou à celui du conjoint, et prouvé par une lettre officielle de la banque. De l'argent emprunté ne compte pas.",
+        "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html"
+      },
+      "frais_visa": {
+        "montant": 1590,
+        "devise": "CAD",
+        "detail": "Demande de résidence permanente, par adulte : 990 $ de frais de traitement + 600 $ de frais de droit de résidence permanente. Conjoint : 1 590 $. Enfant à charge : 270 $ chacun. Créer le profil Entrée express est gratuit. Frais lus sur la liste officielle le 15 novembre 2026.",
+        "source": "https://ircc.canada.ca/english/information/fees/fees.asp"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Biométrie, par personne (170 $ CA maximum pour une famille de 2 personnes ou plus)",
+          "montant": 85,
+          "devise": "CAD",
+          "source": "https://ircc.canada.ca/english/information/fees/fees.asp"
+        },
+        {
+          "libelle": "Évaluation des diplômes d'études (EDE) pour IRCC chez World Education Services (WES), hors frais d'envoi et taxes. D'autres organismes désignés existent (CES de l'Université de Toronto, ICAS, IQAS, ICES) avec leurs propres tarifs.",
+          "montant": 264,
+          "devise": "CAD",
+          "source": "https://www.wes.org/evaluations/"
+        },
+        {
+          "libelle": "Test de français TEF Canada ou TCF Canada, passé au Cameroun dans un centre agréé. Tarif local non confirmé le jour de la vérification.",
+          "montant": null,
+          "devise": "XAF",
+          "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html"
+        },
+        {
+          "libelle": "Examen médical au Centre de santé de l'OIM (Yaoundé ou Douala). Tarif à demander au centre.",
+          "montant": null,
+          "devise": "XAF",
+          "source": "https://secure.cic.gc.ca/pp-md/pp-list.aspx"
+        },
+        {
+          "libelle": "Autre voie, Mobilité francophone : frais du permis de travail payés par le candidat (155 $ CA) ; l'employeur paie de son côté 230 $ CA de frais de conformité.",
+          "montant": 155,
+          "devise": "CAD",
+          "source": "https://ircc.canada.ca/english/information/fees/fees.asp"
+        },
+        {
+          "libelle": "Autre voie, permis de travail avec EIMT : 1 000 $ CA par poste, payés par l'employeur. Il lui est interdit de se faire rembourser par le travailleur.",
+          "montant": 1000,
+          "devise": "CAD",
+          "source": "https://www.canada.ca/en/employment-social-development/services/foreign-workers/median-wage/high/requirements.html"
+        },
+        {
+          "libelle": "Autre voie, Québec (PSTQ) : frais d'examen de la demande de sélection permanente à partir du 1er janvier 2026. Requérant principal 940 $ CA, conjoint 201 $ CA, chaque enfant à charge 201 $ CA.",
+          "montant": 940,
+          "devise": "CAD",
+          "source": "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-selection-travailleurs-qualifies/presenter-demande"
+        }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Le délai officiel de traitement d'une demande de résidence permanente par Entrée express n'a pas pu être relu dans l'outil d'IRCC le jour de la vérification. Il faut ajouter le temps de préparation (test de français, évaluation des diplômes) et l'attente d'une invitation. Pour un permis de travail demandé depuis le Cameroun (Mobilité francophone ou EIMT), IRCC affichait 15 semaines le 12 novembre 2026.",
+        "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html"
+      },
+      "test_langue": "Français : TEF Canada ou TCF Canada, les quatre épreuves (compréhension orale et écrite, expression orale et écrite). Niveau NCLC 7 minimum partout pour entrer dans la catégorie « compétence en français ». Résultats valables 2 ans : ils doivent être encore valides le jour du dépôt de la demande. Anglais (facultatif mais payant en points) : IELTS General Training, CELPIP-General ou PTE Core. Un candidat à NCLC 7 ou plus en français gagne 25 points de plus, ou 50 points s'il a aussi le niveau 5 en anglais dans les quatre épreuves. Pour la Mobilité francophone : français oral (parler et écouter) de niveau NCLC 5. Pour le PSTQ volet 1 au Québec : français oral de niveau 7 et écrit de niveau 5 sur l'Échelle québécoise.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Vérifier son admissibilité",
+          "description": "Trouver le code de sa profession dans la Classification nationale des professions (catégorie FEER 0 à 3), vérifier l'année d'expérience continue et compter ses points sur la grille de 100 (minimum 67). Estimer ensuite son score de classement avec l'outil officiel.",
+          "documents": [
+            "CV détaillé",
+            "Diplômes",
+            "Attestations de travail"
+          ],
+          "ou": "En ligne, site d'IRCC",
+          "cout": {
+            "montant": null,
+            "devise": "CAD",
+            "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+          }
+        },
+        {
+          "ordre": 2,
+          "titre": "Passer le TEF Canada ou le TCF Canada",
+          "description": "S'inscrire dans un centre agréé au Cameroun et viser le niveau NCLC 7 ou plus dans les quatre épreuves : c'est la condition des tirages réservés au français. Plus le niveau est élevé, plus le score monte. Se préparer sérieusement avant de payer.",
+          "documents": [
+            "Passeport ou carte nationale d'identité",
+            "Reçu d'inscription"
+          ],
+          "ou": "Centre d'examen agréé au Cameroun (Yaoundé ou Douala)",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html"
+          }
+        },
+        {
+          "ordre": 3,
+          "titre": "Faire évaluer ses diplômes",
+          "description": "Demander une évaluation des diplômes d'études (EDE) pour l'immigration à un organisme désigné, par exemple WES (264 $ CA). L'université camerounaise doit souvent envoyer elle-même les relevés : commencer tôt. L'évaluation est valable 5 ans. Les médecins et les pharmaciens passent par leur ordre professionnel canadien.",
+          "documents": [
+            "Diplômes",
+            "Relevés de notes",
+            "Traductions si nécessaire"
+          ],
+          "ou": "En ligne, organisme désigné",
+          "cout": {
+            "montant": 264,
+            "devise": "CAD",
+            "source": "https://www.wes.org/evaluations/"
+          }
+        },
+        {
+          "ordre": 4,
+          "titre": "Réunir les fonds d'établissement",
+          "description": "Avoir sur son compte 15 263 $ CA pour une personne seule (19 001 $ pour un couple, 23 360 $ pour 3 personnes) et demander à la banque une lettre officielle : numéros de compte, dates d'ouverture, solde actuel et solde moyen des 6 derniers mois, dettes éventuelles.",
+          "documents": [
+            "Lettre officielle de la banque",
+            "Relevés bancaires"
+          ],
+          "ou": "Banque au Cameroun",
+          "cout": {
+            "montant": null,
+            "devise": "CAD",
+            "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html"
+          }
+        },
+        {
+          "ordre": 5,
+          "titre": "Créer le profil Entrée express",
+          "description": "Créer un compte IRCC et remplir le profil avec les résultats du test, le numéro de l'évaluation des diplômes et l'expérience. C'est gratuit. Le profil reste 12 mois dans le bassin. Le mettre à jour à chaque changement (nouveau test, nouvel emploi).",
+          "documents": [
+            "Passeport",
+            "Résultats du test de langue",
+            "Rapport d'EDE"
+          ],
+          "ou": "En ligne, compte IRCC",
+          "cout": {
+            "montant": 0,
+            "devise": "CAD",
+            "source": "https://www.canada.ca/en/immigration-refugees-citizenship/campaigns/francophone-immigration-outside-quebec/francophone-immigration-express-entry.html"
+          }
+        },
+        {
+          "ordre": 6,
+          "titre": "Attendre une invitation",
+          "description": "IRCC organise des tirages réservés aux candidats francophones. En 2026, il y en a eu 12 entre le 6 février et le 27 octobre, avec 4 000 à 8 500 invitations à chaque fois et un score minimum entre 382 et 435 points. En attendant, améliorer son score : repasser le test, ajouter l'anglais, faire évaluer le diplôme du conjoint.",
+          "documents": [],
+          "ou": "En ligne, compte IRCC",
+          "cout": {
+            "montant": null,
+            "devise": "CAD",
+            "source": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html"
+          }
+        },
+        {
+          "ordre": 7,
+          "titre": "Déposer la demande de résidence permanente",
+          "description": "Après l'invitation, déposer le dossier complet dans le délai indiqué dans la lettre. Chaque emploi déclaré doit être prouvé par une attestation de l'employeur : poste, tâches, dates, heures par semaine, salaire. Payer 1 590 $ par adulte et 85 $ de biométrie.",
+          "documents": [
+            "Passeport",
+            "Attestations de travail détaillées",
+            "Casier judiciaire",
+            "Preuve de fonds",
+            "Actes d'état civil",
+            "Photos",
+            "Résultats de test et rapport d'EDE"
+          ],
+          "ou": "En ligne, compte IRCC",
+          "cout": {
+            "montant": 1675,
+            "devise": "CAD",
+            "source": "https://ircc.canada.ca/english/information/fees/fees.asp"
+          }
+        },
+        {
+          "ordre": 8,
+          "titre": "Passer l'examen médical et donner ses empreintes",
+          "description": "Passer l'examen médical au Centre de santé de l'OIM (Yaoundé ou Douala), seul endroit où exercent les médecins désignés par IRCC au Cameroun. Donner la biométrie au centre VFS Global de Yaoundé après réception de la lettre d'instructions.",
+          "documents": [
+            "Passeport",
+            "Lettre d'instructions d'IRCC",
+            "Preuve de paiement de l'examen"
+          ],
+          "ou": "OIM (Yaoundé ou Douala) et VFS Global (Yaoundé)",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://secure.cic.gc.ca/pp-md/pp-list.aspx"
+          }
+        },
+        {
+          "ordre": 9,
+          "titre": "Recevoir la confirmation et préparer le départ",
+          "description": "Si la demande est acceptée, IRCC délivre la confirmation de résidence permanente et le visa. Il faut entrer au Canada avant la date limite inscrite sur le document, avec la preuve de fonds à jour.",
+          "documents": [
+            "Passeport avec le visa",
+            "Confirmation de résidence permanente",
+            "Preuve de fonds récente"
+          ],
+          "ou": "VFS Global Yaoundé pour le passeport, puis aéroport d'arrivée",
+          "cout": {
+            "montant": null,
+            "devise": "CAD",
+            "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html"
+          }
+        },
+        {
+          "ordre": 10,
+          "titre": "S'installer et chercher un emploi",
+          "description": "À l'arrivée : numéro d'assurance sociale, compte bancaire, carte d'assurance maladie de la province, logement. Refaire son CV au format canadien et utiliser les services gratuits d'aide aux nouveaux arrivants, dont les organismes francophones hors Québec.",
+          "documents": [
+            "Confirmation de résidence permanente",
+            "Passeport"
+          ],
+          "ou": "Service Canada, province d'installation",
+          "cout": {
+            "montant": null,
+            "devise": "CAD",
+            "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/new-immigrants.html"
+          }
+        }
+      ],
+      "motifs_refus": [
+        "Attestations de travail incomplètes : tâches, heures ou salaire absents, ou tâches qui ne correspondent pas à la profession déclarée.",
+        "Fonds d'établissement insuffisants le jour de l'examen, ou lettre de banque sans le solde moyen des 6 derniers mois.",
+        "Points déclarés dans le profil mais non prouvés : diplôme sans évaluation, expérience non continue, test expiré.",
+        "Test de langue de plus de 2 ans ou évaluation des diplômes de plus de 5 ans au moment du dépôt.",
+        "Fausse déclaration ou faux document : refus et interdiction de territoire.",
+        "Pour un permis de travail : offre d'emploi fausse ou non enregistrée par l'employeur, doute sur le retour au pays à la fin du permis.",
+        "Problème de santé ou de casier judiciaire entraînant une interdiction de territoire."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Les tirages réservés au français sont l'avantage principal d'un candidat camerounais francophone : 12 tirages en 2026, scores de 382 à 435, alors que les tirages pour les candidats déjà au Canada (catégorie de l'expérience canadienne) demandaient 518 à 523 points d'août à octobre 2026.",
+          "source": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html"
+        },
+        {
+          "texte": "Un candidat anglophone du Cameroun a intérêt à passer aussi le test de français : NCLC 7 dans les quatre épreuves ouvre la catégorie et donne jusqu'à 50 points de plus.",
+          "source": "https://www.canada.ca/en/immigration-refugees-citizenship/campaigns/francophone-immigration-outside-quebec/francophone-immigration-express-entry.html"
+        },
+        {
+          "texte": "Pour la Mobilité francophone, c'est l'employeur qui fait la première démarche : il dépose l'offre dans le Portail des employeurs avec le code C16, paie 230 $ et donne au candidat un numéro d'offre à 7 chiffres. Sans ce numéro, il n'y a pas d'offre réelle.",
+          "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/special-instructions/francophone-mobility/eligibility.html"
+        },
+        {
+          "texte": "Le Programme pilote d'immigration dans les communautés francophones donne la résidence permanente à des travailleurs recrutés par des employeurs désignés dans 6 communautés hors Québec. L'offre doit venir d'un employeur de la liste officielle.",
+          "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/franco-immigration.html"
+        },
+        {
+          "texte": "Au Québec, le PSTQ fonctionne par invitation après une déclaration d'intérêt dans Arrima. Il faut un français oral de niveau 7 et écrit de niveau 5 pour le volet 1. Recevoir une invitation depuis l'étranger n'est pas garanti.",
+          "source": "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-selection-travailleurs-qualifies/exigences"
+        }
+      ],
+      "arnaques": [
+        "Faux agent ou faux consultant qui promet un visa garanti contre de l'argent. Personne ne peut garantir un visa. Un représentant payé doit être inscrit au Collège des consultants en immigration et en citoyenneté (CICC, ancien CRIC) ou être avocat ou notaire au Canada : vérifier son nom dans le registre avant de payer.",
+        "Fausse offre d'emploi au Canada envoyée par WhatsApp, Facebook ou courriel, avec des frais à payer (dossier, EIMT, billet, assurance). Un vrai employeur ne fait pas payer le candidat : les frais d'EIMT (1 000 $ CA par poste) sont à la charge de l'employeur, qui n'a pas le droit de les récupérer sur le travailleur.",
+        "Faux site ou faux compte se faisant passer pour VFS Global ou pour le Haut-commissariat. Le rendez-vous de biométrie est gratuit. VFS demande de ne faire aucun paiement anticipé sur un compte bancaire donné par un tiers.",
+        "Faux relevés bancaires, fausse lettre d'admission ou faux diplômes « arrangés » par un intermédiaire. Une fausse déclaration entraîne le refus et une interdiction de territoire. En 2025, 1,8 % des refus de permis d'études ont été prononcés pour fausse déclaration.",
+        "Prêt d'argent « pour la preuve de fonds » qui repart après le dépôt du dossier. L'agent regarde l'origine de l'argent et l'historique du compte sur plusieurs mois : un gros dépôt récent sans explication est un motif de refus.",
+        "Vente d'une « EIMT » ou d'un « contrat de travail validé ». Demander le numéro d'offre d'emploi et vérifier que l'entreprise existe vraiment (site, adresse, téléphone fixe au Canada).",
+        "Promesse d'« invitation Entrée express garantie » ou de points achetés. Les invitations dépendent seulement du score dans le bassin.",
+        "Faux résultats de TEF ou de TCF. IRCC vérifie les résultats auprès des organismes de test."
+      ],
+      "sources_officielles": [
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/education-assessed.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/campaigns/francophone-immigration-outside-quebec/francophone-immigration-express-entry.html",
+        "https://ircc.canada.ca/english/information/fees/fees.asp",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/special-instructions/francophone-mobility/eligibility.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/hire-temporary-foreign/french-speaking-bilingual-workers-outside-quebec/hire.html",
+        "https://www.canada.ca/en/employment-social-development/services/foreign-workers/median-wage/high/requirements.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/franco-immigration.html",
+        "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-selection-travailleurs-qualifies",
+        "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-selection-travailleurs-qualifies/exigences",
+        "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-selection-travailleurs-qualifies/presenter-demande",
+        "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-selection-travailleurs-qualifies/invitation",
+        "https://secure.cic.gc.ca/pp-md/pp-list.aspx",
+        "https://visa.vfsglobal.com/cmr/fr/can/",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigration-citizenship-representative/choose/authorized.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/protect-fraud.html"
+      ]
+    },
+    {
+      "projet": "LANGUE",
+      "nom_visa": "Visa de visiteur pour un cours de 6 mois ou moins ; permis d'études pour un cours plus long",
+      "resume": "Pour apprendre l'anglais ou le français dans une école de langue au Canada. Un cours de 6 mois ou moins ne demande pas de permis d'études : un Camerounais a seulement besoin d'un visa de visiteur. Au-delà de 6 mois, il faut un permis d'études, avec toutes ses conditions (établissement désigné, lettre d'attestation provinciale ou CAQ, 23 448 $ de fonds). Le risque de refus est élevé : l'agent doit croire au retour au Cameroun.",
+      "conditions": [
+        "Être inscrit dans une école de langue et avoir payé ou réservé le cours.",
+        "Cours de 6 mois ou moins : obtenir un visa de visiteur. Pas de permis d'études.",
+        "Cours de plus de 6 mois : permis d'études, école figurant sur la liste des établissements désignés, lettre d'attestation provinciale (ou CAQ au Québec).",
+        "Prouver qu'on a l'argent pour le cours, le logement, la vie sur place et le billet de retour.",
+        "Prouver ses attaches au Cameroun : emploi, études en cours, famille, biens.",
+        "Donner sa biométrie à VFS Global à Yaoundé."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "CAD",
+        "detail": "Pour un visa de visiteur, il n'y a pas de montant fixe : la somme dépend de la durée du séjour et du mode d'hébergement. Il faut couvrir le prix du cours, le logement, les dépenses et le billet de retour. Pour un cours de plus de 6 mois avec permis d'études, le barème étudiant s'applique : 23 448 $ CA par an pour une personne hors Québec, en plus des frais de scolarité et du transport.",
+        "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eligibility.html"
+      },
+      "frais_visa": {
+        "montant": 100,
+        "devise": "CAD",
+        "detail": "Visa de visiteur, par personne, pour un cours de 6 mois ou moins. Pour un cours plus long : permis d'études à 150 $ CA. La biométrie (85 $ CA) s'ajoute dans les deux cas.",
+        "source": "https://ircc.canada.ca/english/information/fees/fees.asp"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Biométrie, par personne",
+          "montant": 85,
+          "devise": "CAD",
+          "source": "https://ircc.canada.ca/english/information/fees/fees.asp"
+        },
+        {
+          "libelle": "Prix du cours de langue et du logement : variable selon l'école et la ville",
+          "montant": null,
+          "devise": "CAD",
+          "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/eligibility/study-without-permit.html"
+        }
+      ],
+      "delai_jours": {
+        "officiel": 43,
+        "terrain": null,
+        "detail": "IRCC affichait 43 jours pour un visa de visiteur demandé depuis le Cameroun (données du 12 novembre 2026). Pour un permis d'études : 11 semaines.",
+        "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html"
+      },
+      "test_langue": "Aucun test exigé par IRCC. L'école fait passer un test de niveau à l'inscription.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir l'école et la durée du cours",
+          "description": "Choisir une école reconnue et décider de la durée. Jusqu'à 6 mois, le visa de visiteur suffit. Au-delà, il faut un permis d'études et une école désignée.",
+          "documents": [
+            "Passeport"
+          ],
+          "ou": "En ligne",
+          "cout": {
+            "montant": null,
+            "devise": "CAD",
+            "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/eligibility/study-without-permit.html"
+          }
+        },
+        {
+          "ordre": 2,
+          "titre": "Obtenir la lettre d'inscription",
+          "description": "S'inscrire et demander une lettre de l'école avec les dates, le nombre d'heures par semaine et les frais payés.",
+          "documents": [
+            "Formulaire d'inscription",
+            "Preuve de paiement"
+          ],
+          "ou": "École de langue",
+          "cout": {
+            "montant": null,
+            "devise": "CAD",
+            "source": ""
+          }
+        },
+        {
+          "ordre": 3,
+          "titre": "Préparer les preuves d'argent et d'attaches",
+          "description": "Relevés bancaires, bulletins de salaire, attestation d'emploi avec congé accordé, preuves de famille et de biens au Cameroun. Expliquer dans une lettre pourquoi ce cours est utile pour son travail ou ses études.",
+          "documents": [
+            "Relevés bancaires",
+            "Attestation d'emploi ou certificat de scolarité",
+            "Lettre d'explication"
+          ],
+          "ou": "Cameroun",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eligibility.html"
+          }
+        },
+        {
+          "ordre": 4,
+          "titre": "Déposer la demande en ligne",
+          "description": "Créer un compte IRCC, remplir la demande de visa de visiteur, joindre les documents et payer 100 $ + 85 $ de biométrie.",
+          "documents": [
+            "Passeport",
+            "Lettre d'inscription",
+            "Preuves financières",
+            "Photo"
+          ],
+          "ou": "En ligne, compte IRCC",
+          "cout": {
+            "montant": 185,
+            "devise": "CAD",
+            "source": "https://ircc.canada.ca/english/information/fees/fees.asp"
+          }
+        },
+        {
+          "ordre": 5,
+          "titre": "Donner ses empreintes à Yaoundé",
+          "description": "Prendre rendez-vous (gratuit) chez VFS Global à Yaoundé avec la lettre d'instructions, puis attendre la décision. Si le visa est accordé, déposer le passeport sur rendez-vous.",
+          "documents": [
+            "Passeport",
+            "Lettre d'instructions pour la biométrie"
+          ],
+          "ou": "VFS Global, Yaoundé",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://visa.vfsglobal.com/cmr/fr/can/attend-centre"
+          }
+        }
+      ],
+      "motifs_refus": [
+        "Doute sur le retour au Cameroun après le cours.",
+        "Cours sans lien visible avec le métier ou les études de la personne.",
+        "Argent insuffisant ou origine de l'argent non expliquée.",
+        "Pas d'historique de voyages et peu d'attaches (pas d'emploi stable, pas de famille à charge).",
+        "École non désignée pour un cours de plus de 6 mois."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Un cours court (6 mois ou moins) évite le plafond des permis d'études et la lettre d'attestation provinciale, mais il ne donne pas le droit de travailler.",
+          "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/eligibility/study-without-permit.html"
+        },
+        {
+          "texte": "Le motif de refus le plus fréquent reste le doute sur le départ du Canada à la fin du séjour : montrer un emploi ou des études qui attendent au Cameroun.",
+          "source": "https://www.applyboard.com/applyinsights-article/canadian-student-visa-refusal-reasons-25-26"
+        }
+      ],
+      "arnaques": [
+        "École de langue fictive qui encaisse les frais d'inscription puis disparaît. Vérifier l'adresse, le téléphone et, pour un cours long, la présence sur la liste des établissements désignés.",
+        "Agent qui vend un « séjour linguistique avec droit de travailler ». Un visa de visiteur n'autorise pas le travail.",
+        "Faux agent promettant un visa garanti. Vérifier tout représentant payé dans le registre du CICC."
+      ],
+      "sources_officielles": [
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/eligibility/study-without-permit.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eligibility.html",
+        "https://ircc.canada.ca/english/information/fees/fees.asp",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+        "https://visa.vfsglobal.com/cmr/fr/can/attend-centre"
+      ]
+    },
+    {
+      "projet": "TOURISME",
+      "nom_visa": "Visa de visiteur (visa de résident temporaire), pour le tourisme, la visite familiale ou le voyage d'affaires",
+      "resume": "Pour un séjour court : tourisme, famille, conférence, rendez-vous d'affaires. Un Camerounais a besoin d'un visa de visiteur. La demande se fait en ligne, la biométrie à Yaoundé. Le visa peut être à entrée unique ou à entrées multiples : c'est l'agent qui décide, pour le même prix. Tout repose sur deux preuves : l'argent du séjour et les raisons de rentrer au Cameroun.",
+      "conditions": [
+        "Avoir un passeport valide.",
+        "Être en bonne santé et n'avoir aucune condamnation pénale ou liée à l'immigration.",
+        "Convaincre l'agent qu'on a des attaches qui feront rentrer au pays : emploi, logement, biens, famille.",
+        "Convaincre l'agent qu'on quittera le Canada à la fin du séjour.",
+        "Avoir assez d'argent pour le séjour. Le montant dépend de la durée et de l'hébergement (hôtel ou chez des proches).",
+        "Selon le cas : lettre d'invitation d'une personne ou d'une entreprise au Canada, examen médical."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "CAD",
+        "detail": "Aucun montant fixe n'est publié. IRCC écrit que la somme nécessaire dépend de la durée du séjour et du fait de loger à l'hôtel ou chez des amis ou des parents. Fournir des relevés bancaires récents et des preuves de revenus.",
+        "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eligibility.html"
+      },
+      "frais_visa": {
+        "montant": 100,
+        "devise": "CAD",
+        "detail": "Par personne, entrée unique ou entrées multiples. Maximum 500 $ CA pour une famille de 5 personnes ou plus qui déposent ensemble. La biométrie s'ajoute.",
+        "source": "https://ircc.canada.ca/english/information/fees/fees.asp"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Biométrie, par personne (170 $ CA maximum pour une famille de 2 personnes ou plus)",
+          "montant": 85,
+          "devise": "CAD",
+          "source": "https://ircc.canada.ca/english/information/fees/fees.asp"
+        },
+        {
+          "libelle": "Services de VFS Global (envoi du passeport, options) : grille en vigueur depuis le 1er novembre 2026, montants non lisibles en ligne le jour de la vérification",
+          "montant": null,
+          "devise": "XAF",
+          "source": "https://visa.vfsglobal.com/cmr/fr/can/"
+        }
+      ],
+      "delai_jours": {
+        "officiel": 43,
+        "terrain": null,
+        "detail": "IRCC affichait 43 jours pour un visa de visiteur demandé depuis le Cameroun (données du 12 novembre 2026). Un guide local parle de 4 à 12 semaines selon le type de visa.",
+        "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html"
+      },
+      "test_langue": "Aucun.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Préparer le dossier",
+          "description": "Rassembler les preuves du motif du voyage (réservation, programme, invitation, inscription à une conférence), de l'argent et des attaches au Cameroun.",
+          "documents": [
+            "Passeport",
+            "Relevés bancaires récents",
+            "Attestation d'emploi et de congé ou documents de l'entreprise",
+            "Lettre d'invitation si on est invité",
+            "Preuves de famille et de biens"
+          ],
+          "ou": "Cameroun",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eligibility.html"
+          }
+        },
+        {
+          "ordre": 2,
+          "titre": "Déposer la demande en ligne",
+          "description": "Créer un compte IRCC, répondre au questionnaire, remplir les formulaires, joindre les documents et payer 100 $ + 85 $ de biométrie par carte bancaire.",
+          "documents": [
+            "Formulaires IRCC",
+            "Photo",
+            "Documents du dossier"
+          ],
+          "ou": "En ligne, compte IRCC",
+          "cout": {
+            "montant": 185,
+            "devise": "CAD",
+            "source": "https://ircc.canada.ca/english/information/fees/fees.asp"
+          }
+        },
+        {
+          "ordre": 3,
+          "titre": "Donner ses empreintes à Yaoundé",
+          "description": "Prendre un rendez-vous gratuit chez VFS Global à Yaoundé (lundi au vendredi, 8 h à 17 h) avec la lettre d'instructions. Les empreintes restent valables 10 ans pour les demandes temporaires suivantes.",
+          "documents": [
+            "Passeport",
+            "Lettre d'instructions pour la biométrie"
+          ],
+          "ou": "VFS Global, Yaoundé",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://visa.vfsglobal.com/cmr/fr/can/attend-centre"
+          }
+        },
+        {
+          "ordre": 4,
+          "titre": "Attendre la décision et remettre le passeport",
+          "description": "Suivre le dossier dans le compte IRCC. Si la demande est acceptée, déposer le passeport chez VFS sur rendez-vous pour recevoir le visa.",
+          "documents": [
+            "Passeport",
+            "Lettre de demande de passeport"
+          ],
+          "ou": "VFS Global, Yaoundé",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://visa.vfsglobal.com/cmr/fr/can/"
+          }
+        },
+        {
+          "ordre": 5,
+          "titre": "Voyager",
+          "description": "À l'arrivée, l'agent des services frontaliers décide de la durée du séjour autorisé. Garder avec soi l'invitation, la réservation et la preuve d'argent. Le visa de visiteur n'autorise pas le travail.",
+          "documents": [
+            "Passeport avec le visa",
+            "Billet de retour",
+            "Preuves du séjour"
+          ],
+          "ou": "Aéroport d'arrivée au Canada",
+          "cout": {
+            "montant": null,
+            "devise": "CAD",
+            "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eligibility.html"
+          }
+        }
+      ],
+      "motifs_refus": [
+        "L'agent n'est pas convaincu que la personne quittera le Canada à la fin du séjour.",
+        "Attaches faibles au Cameroun : pas d'emploi stable, pas de famille à charge, pas de biens.",
+        "Argent insuffisant, ou compte alimenté juste avant la demande.",
+        "Motif du voyage flou, invitation sans preuves sur l'hôte.",
+        "Aucun voyage antérieur, ou refus précédents non déclarés."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Un guide camerounais rappelle de joindre des preuves d'attaches concrètes (titre foncier, emploi stable, famille) et annonce 4 à 12 semaines d'attente selon le visa.",
+          "source": "https://infospratiques.cm/visa-canada-cameroun/"
+        },
+        {
+          "texte": "Toujours déclarer les refus de visa passés, y compris pour d'autres pays : une omission est traitée comme une fausse déclaration.",
+          "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/protect-fraud.html"
+        },
+        {
+          "texte": "Le visa pour entrées multiples coûte le même prix que le visa à entrée unique : il n'y a rien à payer en plus à un intermédiaire pour l'obtenir.",
+          "source": "https://ircc.canada.ca/english/information/fees/fees.asp"
+        }
+      ],
+      "arnaques": [
+        "Fausse lettre d'invitation ou fausse conférence vendue par un intermédiaire.",
+        "Faux agent qui promet un visa garanti ou un « rendez-vous rapide » payant chez VFS. Le rendez-vous de biométrie est gratuit.",
+        "Faux relevés bancaires fournis par un agent : refus et interdiction de territoire en cas de découverte."
+      ],
+      "sources_officielles": [
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eligibility.html",
+        "https://ircc.canada.ca/english/information/fees/fees.asp",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html",
+        "https://visa.vfsglobal.com/cmr/fr/can/",
+        "https://visa.vfsglobal.com/cmr/fr/can/attend-centre",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/protect-fraud.html"
+      ]
+    }
+  ],
+  "cv": {
+    "format": "CV canadien (« résumé »), antéchronologique, 2 pages au maximum",
+    "regles": [
+      "Pas de photo : ce n'est pas l'usage au Canada et cela peut réduire les chances.",
+      "Pas d'âge, de date de naissance, de situation de famille, de religion, de taille ni de poids.",
+      "Ne jamais écrire son numéro d'assurance sociale.",
+      "Deux pages au maximum, en insistant sur les expériences les plus récentes. Réduire ou retirer ce qui a plus de 15 ans.",
+      "En haut de la première page : nom, adresse, courriel professionnel et téléphone.",
+      "Adapter le CV à chaque offre et reprendre les mots de l'annonce.",
+      "Décrire des résultats chiffrés avec des verbes d'action, pas seulement des tâches.",
+      "Ne pas lister les références : les donner sur une feuille à part quand l'employeur les demande.",
+      "Le bénévolat utile au poste peut figurer dans l'expérience.",
+      "Zéro faute : faire relire le CV."
+    ],
+    "source": "https://www.jobbank.gc.ca/findajob/resources/write-good-resume"
+  },
+  "portails_emploi": [
+    {
+      "nom": "Guichet-Emplois (Job Bank)",
+      "url": "https://www.guichetemplois.gc.ca/",
+      "note": "Site officiel du gouvernement du Canada. Ouvert à tous. Les candidats d'Entrée express peuvent y créer un compte de chercheur d'emploi. Vérifier dans chaque annonce si l'employeur accepte les candidats de l'étranger."
+    },
+    {
+      "nom": "Québec emploi",
+      "url": "https://www.quebecemploi.gouv.qc.ca/",
+      "note": "Site officiel du gouvernement du Québec. Offres au Québec seulement. Le Québec a ses propres programmes d'immigration (PSTQ, Arrima)."
+    },
+    {
+      "nom": "Mobilité francophone : page pour les employeurs",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/hire-temporary-foreign/french-speaking-bilingual-workers-outside-quebec/hire.html",
+      "note": "À montrer à un employeur hors Québec qui hésite : embauche sans EIMT d'un candidat francophone, code de dispense C16, 230 $ de frais de conformité."
+    },
+    {
+      "nom": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/",
+      "note": "Utile pour contacter directement des recruteurs. Aucun filtre officiel de parrainage de visa : rester prudent face aux offres trop belles."
+    },
+    {
+      "nom": "Indeed Canada",
+      "url": "https://ca.indeed.com/",
+      "note": "Grand volume d'offres. La plupart demandent d'avoir déjà le droit de travailler au Canada."
+    }
+  ],
+  "installation": [
+    {
+      "titre": "Numéro d'assurance sociale (NAS)",
+      "texte": "Obligatoire pour travailler et être payé. Il se demande gratuitement à Service Canada, en ligne ou au bureau, avec le permis d'études, le permis de travail ou la confirmation de résidence permanente. Ne le donner qu'à l'employeur, à la banque et à l'administration.",
+      "source": "https://www.canada.ca/en/employment-social-development/services/sin.html"
+    },
+    {
+      "titre": "Travail pendant les études",
+      "texte": "Un étudiant à temps plein dans un établissement désigné peut travailler hors campus jusqu'à 24 heures par semaine pendant les cours, et à temps plein pendant les congés prévus au calendrier. Il ne faut pas compter sur ce travail pour prouver ses fonds.",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html"
+    },
+    {
+      "titre": "Assurance maladie",
+      "texte": "Chaque province a son régime. Au Québec, l'étudiant étranger doit garder une assurance maladie et hospitalisation pendant tout le séjour. Le régime public du Québec n'est gratuit que pour les ressortissants de pays ayant une entente de sécurité sociale avec le Québec, et un délai de carence de 3 mois s'applique en général aux nouvelles inscriptions. Sinon, il faut une assurance privée, souvent celle de l'établissement.",
+      "source": "https://www.quebec.ca/education/etudier-quebec/conditions-requises"
+    },
+    {
+      "titre": "Compte bancaire",
+      "texte": "Ouvrir un compte dès l'arrivée avec le passeport et le permis. Pour les étudiants, un certificat de placement garanti (CPG) ouvert avant le départ dans une banque canadienne sert aussi de preuve de fonds.",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html"
+    },
+    {
+      "titre": "Logement",
+      "texte": "Réserver un logement temporaire pour les premières semaines, puis chercher sur place. Ne jamais envoyer d'argent pour un logement sans contrat et sans preuve que le propriétaire existe : les fausses annonces visent les nouveaux arrivants.",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/protect-fraud.html"
+    },
+    {
+      "titre": "Services gratuits pour les nouveaux arrivants",
+      "texte": "Le gouvernement finance des organismes d'accueil : aide à la recherche d'emploi, cours de langue, démarches. Les résidents permanents y ont droit gratuitement, y compris dans les communautés francophones hors Québec.",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/new-immigrants.html"
+    }
+  ],
+  "points_incertains": [
+    "Adresse exacte du centre VFS Global du Canada à Yaoundé : la page de détail du centre ne s'affichait pas le 15 novembre 2026. Une annonce de VFS parle d'un déménagement fin février 2026 ; l'ancienne adresse était rue CEPER, immeuble Jimmy (locaux de l'OIM), et un guide local de mai 2026 situe le centre à Bastos. À vérifier sur https://visa.vfsglobal.com/cmr/fr/can/attend-centre avant de se déplacer.",
+    "Tarif de l'examen médical au Centre de santé de l'OIM (Yaoundé, Douala) : aucun tarif publié en ligne. La fiche d'information de l'OIM pour le Canada n'était pas accessible. Valeur mise à null.",
+    "Tarifs du TEF Canada et du TCF Canada au Cameroun, et liste à jour des centres agréés : le site de l'Institut français du Cameroun était en panne (erreur 503) le jour de la vérification. Valeur mise à null.",
+    "Frais de service de VFS Global au Cameroun : une nouvelle grille s'applique depuis le 1er novembre 2026, mais les montants n'étaient pas lisibles en ligne.",
+    "Fonds d'établissement d'Entrée express : la page officielle affiche encore le barème du 7 juillet 2025 (15 263 $ pour une personne). La mise à jour annuelle de 2026 n'y apparaît pas. Revérifier avant tout dépôt.",
+    "Délai officiel de traitement d'une demande de résidence permanente par Entrée express : non relu dans l'outil d'IRCC (valeur null).",
+    "Délais réels vécus par des Camerounais (permis d'études, visa de visiteur) et témoignages YouTube ou Reddit : non collectés. L'outil de recherche était bloqué par une limite de requêtes et le quota de recherche web de la session était épuisé. Les conseils de terrain s'appuient sur les chiffres officiels, une étude d'ApplyBoard (août 2026) et un guide local.",
+    "Montants 2027 : le Québec ajuste ses tarifs et ses barèmes chaque 1er janvier (CAQ à 135 $ et fonds de 24 617 $ en 2026). Les valeurs 2027 n'étaient pas publiées sur les pages lues. Le barème fédéral des étudiants est revu chaque année, le dernier changement datant du 1er septembre 2026.",
+    "Taux de refus propres au Cameroun après avril 2025 : pas de chiffre officiel plus récent trouvé. Le chiffre de 88 % de refus cité par la presse camerounaise date de 2022 et n'est pas repris ici.",
+    "PSTQ (Québec) : le nombre d'invitations envoyées en 2026 à des candidats vivant à l'étranger n'a pas été relevé. Les frais (940 $) et les niveaux de français viennent des pages officielles.",
+    "Portails d'emploi : les adresses de Guichet-Emplois et de Québec emploi sont les adresses officielles connues, mais leurs filtres pour candidats étrangers n'ont pas été testés le jour de la vérification."
+  ]
+}

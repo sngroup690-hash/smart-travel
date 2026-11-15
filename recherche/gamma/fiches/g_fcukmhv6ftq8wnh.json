@@ -1,0 +1,329 @@
+{
+  "id": "g_fcukmhv6ftq8wnh",
+  "titre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+  "url": "https://gamma.app/docs/Etudier-en-Belgique-tgqj7ueo0xwmo6o",
+  "date_du_livre": "2026-09-17",
+  "pays": ["BE"],
+  "projets": ["ETUDES"],
+  "resume": "Guide en 9 modules pour préparer des études en Belgique depuis l'étranger, en Bachelor ou après une licence. Il repose sur 4 piliers : admission, diplôme (équivalence), dossier administratif, visa étudiant de type D. Il explique l'équivalence de diplôme, la recherche de formation, les documents académiques, la certification et la légalisation, le casier judiciaire, la prise en charge par un garant et le dépôt du visa. Il couvre ensuite l'arrivée : inscription à la commune dans les 8 jours ouvrables, carte de séjour (Carte A), compte bancaire, mutuelle, logement (kot), bourses, vie étudiante et questions fréquentes. Il donne peu de montants et renvoie aux ambassades, à l'Office des Étrangers et aux établissements.",
+  "plan": [
+    "Bienvenue dans ce guide",
+    "À lire avant de commencer",
+    "Table des matières",
+    "Pourquoi ce guide va vous faire gagner un temps précieux",
+    "Module 1 : Comprendre les grandes étapes de votre projet d'études en Belgique",
+    "Module 2 : Identifier les démarches selon votre niveau d'études",
+    "Module 3 : L'équivalence de diplôme : comprendre et savoir si vous êtes concerné(e)",
+    "Module 4 : Démarches d'équivalence et documents nécessaires",
+    "Module 5 : Rechercher une formation et obtenir une admission",
+    "Module 6 : Documents académiques à préparer",
+    "Module 7 : Certification, légalisation et documents administratifs",
+    "Module 8 : Prise en charge, justificatifs financiers et demande de visa étudiant",
+    "Module 9 : Préparer votre arrivée en Belgique (les 30 premiers jours)",
+    "Récapitulatif général : votre parcours en 9 modules",
+    "Votre checklist essentielle pour l'arrivée en Belgique",
+    "Vous êtes prêt(e) à franchir le pas",
+    "Besoin d'aide ? Les ressources officielles à connaître",
+    "Financer ses études en Belgique : bourses et aides disponibles",
+    "Le logement étudiant en Belgique : trouver votre kot",
+    "La couverture santé en Belgique pour les étudiants internationaux",
+    "La vie étudiante en Belgique : s'intégrer et s'épanouir",
+    "Questions fréquentes (FAQ) : étudier en Belgique",
+    "Bonne chance dans votre aventure belge"
+  ],
+  "etapes": [
+    {
+      "ordre": 1,
+      "titre": "Faire le bilan de sa situation",
+      "description": "Avant toute démarche, passer 30 minutes à répondre à trois questions : quel est mon niveau d'études actuel, quelle formation je vise, dans quelle ville. Ces réponses décident de tout le reste.",
+      "documents": [],
+      "ou": ""
+    },
+    {
+      "ordre": 2,
+      "titre": "Créer un dossier numérique unique",
+      "description": "Créer sur le téléphone ou l'ordinateur un dossier avec des sous-dossiers bien nommés. Y ranger au fur et à mesure les scans de tous les documents.",
+      "documents": ["Sous-dossiers : Diplômes, Relevés, Identité, Finances, Admission, Visa (puis Équivalence)"],
+      "ou": "Téléphone, ordinateur, service en ligne (Google Drive, Dropbox)"
+    },
+    {
+      "ordre": 3,
+      "titre": "Déterminer son profil : Bachelor ou après une licence",
+      "description": "Dire quel est son dernier diplôme et quel niveau on vise. Pour un Bachelor, la question de l'équivalence se pose en priorité. Après une licence, les démarches dépendent de l'établissement : contacter son service des admissions. Garder une trace écrite de chaque information reçue (date, source, contenu).",
+      "documents": [],
+      "ou": "Service des admissions de chaque établissement visé"
+    },
+    {
+      "ordre": 4,
+      "titre": "Vérifier si l'équivalence de diplôme est nécessaire et trouver le service compétent",
+      "description": "L'équivalence fait reconnaître un diplôme obtenu hors de Belgique. Elle concerne surtout la voie Bachelor. Le service dépend de la communauté où l'on veut étudier : Communauté française (Wallonie-Bruxelles) ou Communauté flamande. Demander la liste des pièces et les délais.",
+      "documents": [],
+      "ou": "Service des équivalences de la communauté concernée (equivalences.cfwb.be pour la Fédération Wallonie-Bruxelles)"
+    },
+    {
+      "ordre": 5,
+      "titre": "Rassembler les documents académiques originaux et les numériser",
+      "description": "Réunir le baccalauréat, la licence, les diplômes intermédiaires et les relevés de notes. Vérifier les signatures, les cachets et les dates. Numériser chaque original en haute qualité et le sauvegarder à deux endroits.",
+      "documents": ["Baccalauréat", "Licence ou bachelor", "Diplômes intermédiaires", "Relevés de notes de chaque diplôme"],
+      "ou": "Établissements d'origine"
+    },
+    {
+      "ordre": 6,
+      "titre": "Faire établir les copies certifiées conformes et les traductions",
+      "description": "Faire faire 3 à 5 copies certifiées de chaque document clé : il en faut pour l'équivalence, pour l'admission et pour le visa. Si un document n'est pas dans une langue acceptée (français ou néerlandais selon la communauté), le faire traduire par un traducteur assermenté et garder l'original avec la traduction.",
+      "documents": ["Copies certifiées conformes", "Traductions assermentées"],
+      "ou": "Autorité locale compétente (mairie, université d'origine, notaire), traducteur agréé ou assermenté"
+    },
+    {
+      "ordre": 7,
+      "titre": "Faire légaliser les documents qui doivent l'être",
+      "description": "Savoir quels documents doivent être légalisés dans son cas, puis suivre la chaîne des autorités de son pays. Les délais peuvent être longs.",
+      "documents": ["Documents académiques et administratifs à légaliser"],
+      "ou": "Institution émettrice, Ministère de l'Éducation, Ministère des Affaires étrangères, parfois ambassade de Belgique"
+    },
+    {
+      "ordre": 8,
+      "titre": "Déposer le dossier d'équivalence complet (voie Bachelor surtout)",
+      "description": "Remplir avec soin le formulaire officiel, vérifier que tout est présent, puis déposer. Un dossier incomplet est retourné et fait perdre du temps. Garder une copie de la demande et de l'accusé de réception : ils sont redemandés pour l'admission et le visa.",
+      "documents": ["Diplômes originaux", "Relevés de notes", "Traductions officielles", "Formulaire de demande d'équivalence", "Accusé de réception à conserver"],
+      "ou": "Service des équivalences de la communauté concernée"
+    },
+    {
+      "ordre": 9,
+      "titre": "Rechercher une formation et cibler 3 à 5 établissements",
+      "description": "Fixer ses critères (domaine, ville, langue, budget, débouchés), puis vérifier pour chaque formation la reconnaissance officielle, les prérequis, les pièces, les dates limites et les frais de dossier.",
+      "documents": [],
+      "ou": "Sites des établissements, ARES (ares-ac.be)"
+    },
+    {
+      "ordre": 10,
+      "titre": "Déposer les candidatures et obtenir l'attestation d'admission",
+      "description": "Envoyer dans les délais un dossier soigné et personnalisé à chaque établissement. Conserver précieusement l'attestation d'admission : elle est indispensable pour le visa.",
+      "documents": ["CV", "Lettre de motivation personnalisée", "Documents académiques certifiés", "Attestation ou lettre d'admission (reçue)"],
+      "ou": "Service des admissions de chaque établissement"
+    },
+    {
+      "ordre": 11,
+      "titre": "Chercher des bourses et des aides",
+      "description": "Postuler tôt à plusieurs sources et ne pas dépendre d'une seule : bourses de la Fédération Wallonie-Bruxelles, des universités, de son propre État, de la Coopération belge (DGD), Erasmus+. Chaque programme a ses dates limites.",
+      "documents": ["Dossier de candidature propre à chaque bourse"],
+      "ou": "Fédération Wallonie-Bruxelles, universités (UCLouvain, ULB, ULiège, KU Leuven), ministère de l'Éducation de son pays, DGD, Erasmus+"
+    },
+    {
+      "ordre": 12,
+      "titre": "Demander l'extrait de casier judiciaire au bon moment",
+      "description": "Ce document a une durée de validité limitée. Le demander 2 à 3 mois avant la date prévue de dépôt du visa, pour qu'il n'expire pas avant.",
+      "documents": ["Extrait de casier judiciaire"],
+      "ou": "Autorité compétente du pays d'origine"
+    },
+    {
+      "ordre": 13,
+      "titre": "Constituer le dossier financier",
+      "description": "Prouver que l'on peut payer ses frais de vie, d'études, de santé et de rapatriement. Deux voies : un garant, avec un engagement de prise en charge légalisé et ses preuves de revenus ; ou ses propres fonds, avec ses relevés bancaires. Une bourse d'un organisme reconnu est aussi une preuve. Demander le seuil financier exigé à l'ambassade.",
+      "documents": ["Engagement de prise en charge (lettre de prise en charge) légalisé et signé par le garant", "Preuves de revenus du garant (fiches de salaire, avis d'imposition, attestations bancaires)", "Relevés bancaires personnels des trois derniers mois", "Attestation officielle de bourse", "Attestation de prêt étudiant ou preuves de revenus personnels (possibles)"],
+      "ou": "Garant, banque, ambassade ou consulat belge du pays"
+    },
+    {
+      "ordre": 14,
+      "titre": "Remplir le formulaire de visa de long séjour (type D)",
+      "description": "Remplir avec la plus grande précision. Toutes les informations doivent correspondre aux autres documents. Vérifier chaque section et signer.",
+      "documents": ["Formulaire de demande de visa de long séjour (type D) rempli et signé"],
+      "ou": "Ambassade ou consulat belge"
+    },
+    {
+      "ordre": 15,
+      "titre": "Prendre rendez-vous à l'ambassade ou au consulat belge",
+      "description": "Le dépôt se fait souvent sur rendez-vous. Prendre un créneau bien à l'avance, surtout en période de forte demande.",
+      "documents": [],
+      "ou": "Ambassade ou consulat belge du pays d'origine"
+    },
+    {
+      "ordre": 16,
+      "titre": "Déposer le dossier de visa complet",
+      "description": "Venir avec tout le dossier et être prêt à répondre à quelques questions lors d'un court entretien. Une assurance voyage internationale est souvent exigée pour le visa : elle couvre la période avant l'inscription à la commune.",
+      "documents": ["Lettre d'admission officielle (programme, dates de début et de fin, admission définitive)", "Diplômes et relevés de notes", "Justificatifs financiers", "Extrait de casier judiciaire", "Formulaire de visa type D signé", "Photos d'identité conformes", "Originaux et copies des documents", "Frais de dossier", "Assurance voyage internationale"],
+      "ou": "Ambassade ou consulat belge du pays d'origine"
+    },
+    {
+      "ordre": 17,
+      "titre": "Chercher un logement étudiant (kot) plusieurs mois avant l'arrivée",
+      "description": "Choisir entre kot individuel, kot en colocation, résidence universitaire ou appartement. Contacter le service logement de l'université. Ne jamais payer sans avoir vu le logement ni signé un bail clair.",
+      "documents": ["Contrat de bail"],
+      "ou": "Kotplaats, Immoweb, Student.be, service logement de l'université, groupes Facebook de kots à louer"
+    },
+    {
+      "ordre": 18,
+      "titre": "S'inscrire à la commune dans les 8 jours ouvrables après l'arrivée",
+      "description": "Démarche obligatoire pour les citoyens non européens. Elle lance l'obtention de la carte de séjour (Carte A), reçue après les vérifications.",
+      "documents": ["Passeport", "Visa", "Preuve d'admission", "Preuve de domicile (idéalement)"],
+      "ou": "Administration communale du lieu de résidence (registre des étrangers)"
+    },
+    {
+      "ordre": 19,
+      "titre": "Finaliser l'inscription définitive à l'université",
+      "description": "L'inscription se termine souvent sur place, juste après l'arrivée.",
+      "documents": ["Visa", "Passeport", "Preuve de résidence temporaire (si disponible)", "Tout document demandé par l'université"],
+      "ou": "Services académiques de l'université"
+    },
+    {
+      "ordre": 20,
+      "titre": "Ouvrir un compte bancaire belge",
+      "description": "Utile pour le loyer, les bourses et les dépenses courantes. La plupart des banques ont des offres pour les étudiants internationaux.",
+      "documents": ["Passeport", "Preuve d'inscription universitaire", "Adresse de résidence en Belgique"],
+      "ou": "Banque belge"
+    },
+    {
+      "ordre": 21,
+      "titre": "S'affilier à une mutuelle dès l'inscription à la commune",
+      "description": "L'affiliation est obligatoire pour un séjour de plus de trois mois. La mutuelle rembourse une partie des soins. Le choix est libre. Garder ses attestations, ordonnances et preuves de paiement.",
+      "documents": [],
+      "ou": "Mutualité Chrétienne (MC), Solidaris, Mutualité Libérale, Mutualité Neutre, Mutualité Libre ; services sociaux de l'université"
+    },
+    {
+      "ordre": 22,
+      "titre": "Passer la visite médicale si elle est exigée",
+      "description": "Selon la nationalité et le type de visa, une visite médicale peut être demandée dans les semaines qui suivent l'arrivée.",
+      "documents": [],
+      "ou": ""
+    },
+    {
+      "ordre": 23,
+      "titre": "S'intégrer à la vie étudiante",
+      "description": "Rejoindre un cercle étudiant ou une association comme ESN, participer aux événements d'accueil, prendre la carte Mobib pour les transports, apprendre quelques mots de néerlandais si l'on étudie en Flandre.",
+      "documents": [],
+      "ou": "Cercles étudiants, ESN, bureau des étudiants internationaux, STIB (Bruxelles), TEC (Wallonie), De Lijn (Flandre)"
+    }
+  ],
+  "montants": [
+    { "quoi": "Temps à passer pour faire le bilan de sa situation avant toute démarche", "montant": 30, "devise": "", "unite": "minutes", "tel_que_ecrit": "Avant de faire quoi que ce soit, passez 30 minutes à cartographier votre situation personnelle.", "a_verifier": true },
+    { "quoi": "Nombre de copies certifiées à prévoir pour chaque document clé", "montant": 3, "montant_max": 5, "devise": "", "unite": "copies", "tel_que_ecrit": "Prévoir 3 à 5 copies certifiées de chaque document clé est une règle de prudence élémentaire.", "a_verifier": true },
+    { "quoi": "Nombre d'établissements à viser", "montant": 3, "montant_max": 5, "devise": "", "unite": "établissements", "tel_que_ecrit": "Visez un minimum de 3 à 5 options pour avoir une marge de manœuvre", "a_verifier": true },
+    { "quoi": "Nombre minimum d'établissements dans la liste de contrôle du module 5", "montant": 3, "devise": "", "unite": "établissements", "tel_que_ecrit": "J'ai identifié plusieurs établissements potentiels (minimum 3)", "a_verifier": true },
+    { "quoi": "Qualité minimum de numérisation des documents", "montant": 300, "devise": "", "unite": "dpi", "tel_que_ecrit": "en haute qualité (300 dpi minimum, format PDF ou JPG haute résolution)", "a_verifier": true },
+    { "quoi": "Nombre d'endroits où sauvegarder les copies numériques", "montant": 2, "devise": "", "unite": "endroits", "tel_que_ecrit": "Stockez ces copies numériques dans au moins deux endroits différents : votre téléphone ET un service cloud (Google Drive, Dropbox...).", "a_verifier": true },
+    { "quoi": "Moment où demander les documents administratifs à validité limitée (casier judiciaire) avant le dépôt du visa", "montant": 2, "montant_max": 3, "devise": "", "unite": "mois", "tel_que_ecrit": "Planifiez la demande de ces documents 2 à 3 mois avant la date prévue de dépôt de votre dossier de visa.", "a_verifier": true },
+    { "quoi": "Période couverte par les relevés bancaires personnels", "montant": 3, "devise": "", "unite": "mois", "tel_que_ecrit": "les relevés bancaires personnels et détaillés des derniers mois (souvent les trois derniers)", "a_verifier": true },
+    { "quoi": "Délai légal pour s'inscrire à la commune après l'arrivée", "montant": 8, "devise": "", "unite": "jours ouvrables", "tel_que_ecrit": "vous disposez d'un délai légal, généralement de 8 jours ouvrables, pour vous inscrire auprès de l'administration communale de votre lieu de résidence", "a_verifier": true },
+    { "quoi": "Période décisive des formalités après l'arrivée", "montant": 30, "devise": "", "unite": "jours", "tel_que_ecrit": "Les 30 premiers jours : une période décisive en Belgique", "a_verifier": true },
+    { "quoi": "Budget mensuel moyen pour un kot (chambre d'étudiant)", "montant": 400, "montant_max": 700, "devise": "EUR", "tel_que_ecrit": "Le budget moyen mensuel pour un kot varie généralement entre 400€ et 700€, en fonction de la ville, du type de logement, de la surface et des services inclus (charges, internet).", "a_verifier": true },
+    { "quoi": "Durée de séjour à partir de laquelle l'affiliation à une mutuelle est obligatoire", "montant": 3, "devise": "", "unite": "mois", "tel_que_ecrit": "Pour tout étudiant international s'installant pour une durée supérieure à trois mois, l'affiliation à une mutuelle", "a_verifier": true },
+    { "quoi": "Cotisation étudiante moyenne à la mutuelle pour l'assurance obligatoire, par trimestre", "montant": 15, "montant_max": 30, "devise": "EUR", "tel_que_ecrit": "La cotisation étudiante moyenne pour l'assurance obligatoire varie généralement entre 15€ et 30€ par trimestre.", "a_verifier": true },
+    { "quoi": "Frais de scolarité par an à l'université pour un étudiant non européen", "montant": 2500, "montant_max": 8000, "devise": "EUR", "tel_que_ecrit": "se situent souvent entre 2 500 € et 8 000 € par an pour les universités", "a_verifier": true },
+    { "quoi": "Heures de travail permises par semaine pendant l'année académique", "montant": 20, "devise": "", "unite": "heures", "tel_que_ecrit": "vous êtes autorisé à travailler un maximum de 20 heures par semaine durant l'année académique et à temps plein pendant les vacances scolaires officielles", "a_verifier": true },
+    { "quoi": "Avance minimum pour commencer les démarches avant la rentrée", "montant": 6, "montant_max": 8, "devise": "", "unite": "mois", "tel_que_ecrit": "Il est fortement conseillé de commencer vos démarches au moins 6 à 8 mois avant la rentrée académique souhaitée, et idéalement un an à l'avance.", "a_verifier": true },
+    { "quoi": "Avance idéale pour commencer les démarches avant la rentrée", "montant": 1, "devise": "", "unite": "ans", "tel_que_ecrit": "et idéalement un an à l'avance", "a_verifier": true }
+  ],
+  "conseils": [
+    "Avant toute démarche, passez 30 minutes à faire le point : niveau d'études actuel, formation visée, ville.",
+    "Suivez l'ordre logique : ne commencez jamais le visa avant d'avoir bien avancé sur l'admission, le diplôme et le dossier administratif.",
+    "Certaines démarches peuvent être menées en parallèle pour gagner du temps, si l'on connaît l'ordre des priorités.",
+    "Créez dès maintenant un dossier numérique avec des sous-dossiers : Diplômes, Relevés, Identité, Finances, Admission, Visa.",
+    "Si vous visez un Bachelor, renseignez-vous tout de suite sur l'équivalence : c'est souvent la démarche la plus longue.",
+    "Après une licence, contactez directement le service des admissions de chaque établissement visé.",
+    "Gardez une trace écrite de chaque information reçue : date, source, contenu.",
+    "Vérifiez toujours l'information auprès de l'établissement ou du service officiel : un seul appel ou courriel officiel peut faire gagner des semaines.",
+    "Adressez-vous au bon service d'équivalence : celui de la Communauté française ou celui de la Communauté flamande, selon le lieu d'études.",
+    "Gardez une copie numérisée de la demande d'équivalence et de l'accusé de réception.",
+    "Faites 3 à 5 copies certifiées de chaque document clé dès le départ.",
+    "Vérifiez que chaque diplôme porte toutes les signatures et tous les cachets officiels ; un document abîmé ou illisible peut être refusé.",
+    "Numérisez chaque original dès que vous l'avez (300 dpi minimum) et gardez les copies à deux endroits : téléphone et service en ligne.",
+    "Gardez l'original et sa traduction assermentée ensemble.",
+    "Choisissez la formation sur des critères solides : reconnaissance officielle, conditions d'admission pour votre profil, cohérence avec votre projet professionnel.",
+    "Postulez dans 3 à 5 établissements, avec une lettre de motivation personnalisée pour chacun.",
+    "Conservez précieusement l'attestation d'admission dès sa réception.",
+    "Demandez le casier judiciaire et les documents à validité limitée 2 à 3 mois avant le dépôt du visa.",
+    "Demandez à l'ambassade ou au consulat belge de votre pays le seuil financier exigé : il est mis à jour régulièrement.",
+    "Prenez le rendez-vous de visa bien à l'avance, surtout en période de forte demande.",
+    "Vérifiez que les informations du formulaire de visa correspondent à tous vos autres documents, et signez-le.",
+    "Postulez tôt aux bourses et ne dépendez pas d'une seule source de financement.",
+    "Commencez à chercher un logement plusieurs mois avant l'arrivée et sollicitez le service logement de l'université.",
+    "Inscrivez-vous à la commune dans les 8 jours ouvrables après l'arrivée.",
+    "Affiliez-vous à une mutuelle dès que vous êtes inscrit à la commune ; le choix de la mutuelle est libre.",
+    "Gardez toutes vos attestations, ordonnances et preuves de paiement pour les remboursements.",
+    "Commencez les démarches au moins 6 à 8 mois avant la rentrée, idéalement un an avant.",
+    "Apprenez quelques bases de français ou de néerlandais selon la région, même si le programme est en anglais.",
+    "Rejoignez un cercle étudiant ou ESN et participez aux événements d'accueil.",
+    "Prenez la carte Mobib et demandez les réductions étudiantes pour les transports.",
+    "En cas de refus de visa, lisez le motif : vous pouvez faire appel auprès du Conseil du Contentieux des Étrangers ou redéposer une demande corrigée, avec l'aide du service international de l'université."
+  ],
+  "erreurs_frequentes": [
+    "Commencer dans le désordre : lancer l'équivalence, la candidature ou le visa sans avoir préparé les bases.",
+    "Découvrir trop tard qu'un document manque (casier judiciaire, légalisations, traductions agréées).",
+    "Confondre équivalence et admission : ce sont deux procédures distinctes, avec leurs délais, leurs pièces et leurs autorités.",
+    "Vouloir sauter des étapes.",
+    "Rassembler des documents sans savoir lesquels sont demandés pour sa situation.",
+    "Se fier à des témoignages des réseaux sociaux ou à une information de seconde main.",
+    "Déposer un dossier d'équivalence incomplet : c'est la première cause de retard, parfois de plusieurs mois.",
+    "Faire une erreur ou un oubli dans le formulaire d'équivalence.",
+    "Ne préparer qu'un seul exemplaire de copie certifiée.",
+    "Postuler dans un seul établissement : un seul refus peut faire perdre toute une année.",
+    "Envoyer une lettre de motivation générique.",
+    "Choisir sa formation sur des critères secondaires : nom entendu, ville jugée attractive, bouche-à-oreille.",
+    "Faire établir un document trop tôt : il expire avant le dépôt du visa.",
+    "Ne pas atteindre le seuil financier exigé : c'est une cause fréquente de refus de visa.",
+    "Laisser une erreur ou une omission dans le formulaire de visa, même minime.",
+    "Confondre l'assurance voyage internationale (avant l'inscription à la commune) et la mutuelle belge (après) : l'une ne remplace pas l'autre.",
+    "Dépendre d'une seule source de financement.",
+    "Laisser passer le délai d'inscription à la commune."
+  ],
+  "arnaques": [
+    "Logement : se méfier des offres trop alléchantes et ne jamais verser de caution avant d'avoir signé un contrat de bail clair et détaillé.",
+    "Ne jamais s'engager financièrement sans avoir vu le logement (en personne ou par une vidéo détaillée) ou sans passer par une source fiable.",
+    "Privilégier toujours les contacts officiels : service logement de l'université, kots agréés, liste de propriétaires fiables."
+  ],
+  "ressources": [
+    { "nom": "Fédération Wallonie-Bruxelles, service des équivalences de diplôme", "url": "https://equivalences.cfwb.be" },
+    { "nom": "ARES, Académie de Recherche et d'Enseignement supérieur (études et inscriptions en Fédération Wallonie-Bruxelles)", "url": "https://www.ares-ac.be" },
+    { "nom": "Office des Étrangers (visa étudiant, titres de séjour, règles d'immigration)", "url": "https://dofi.ibz.be" },
+    { "nom": "Kotplaats (logement étudiant)", "url": "https://www.kotplaats.be" },
+    { "nom": "Immoweb, section « kot » ou « à louer » (logement)", "url": "https://www.immoweb.be" },
+    { "nom": "Student.be (logement étudiant)", "url": "https://www.student.be" },
+    { "nom": "Ambassades et consulats belges du pays d'origine (visa, légalisation, exigences par nationalité)", "url": "" },
+    { "nom": "Services d'accueil des étudiants internationaux et services logement des universités", "url": "" },
+    { "nom": "Universités citées : UCLouvain, ULB, ULiège, KU Leuven, VUB, UGent, UNamur, UMons, UCLouvain Saint-Louis Bruxelles", "url": "" },
+    { "nom": "Bourses de la Fédération Wallonie-Bruxelles", "url": "" },
+    { "nom": "DGD, Direction Générale de la Coopération au Développement (bourses de la Coopération belge)", "url": "" },
+    { "nom": "Erasmus+", "url": "" },
+    { "nom": "Mutualités : Mutualité Chrétienne (MC), Mutualité Socialiste (Solidaris), Mutualité Libérale, Mutualité Neutre, Mutualité Libre", "url": "" },
+    { "nom": "Conseil du Contentieux des Étrangers (recours en cas de refus de visa)", "url": "" },
+    { "nom": "Carte Mobib et réseaux de transport : STIB (Bruxelles), TEC (Wallonie), De Lijn (Flandre)", "url": "" },
+    { "nom": "ESN, Erasmus Student Network", "url": "" },
+    { "nom": "Google Drive, Dropbox (sauvegarde des documents)", "url": "" }
+  ],
+  "langue": {
+    "tests": [
+      "DELF ou DALF (français) : certificats souvent demandés par les institutions francophones, niveau non précisé dans le livre"
+    ],
+    "contenu_utile": "Le livre ne donne ni niveau exigé, ni prix, ni lieu d'examen, ni exercices. Il dit seulement : parler français n'est pas toujours nécessaire, car beaucoup de programmes sont entièrement en anglais, surtout en Master ; les institutions francophones demandent une bonne maîtrise du français, souvent prouvée par le DELF ou le DALF ; il est conseillé d'apprendre quelques bases de français ou de néerlandais selon la région ; quelques mots de néerlandais sont très appréciés en Flandre. Les traductions de documents se font vers le français ou le néerlandais selon la communauté visée."
+  },
+  "modeles": [
+    "Structure du dossier numérique en 6 sous-dossiers et liste de contrôle du module 1 (carte 10)",
+    "Liste de contrôle du module 2, profil et démarches (carte 15)",
+    "Liste de contrôle du module 3, équivalence (carte 20)",
+    "Liste des pièces du dossier d'équivalence (carte 22)",
+    "Liste de contrôle du module 4, dossier d'équivalence (carte 25)",
+    "Grille de critères pour choisir une formation : académiques, pratiques, d'admission, professionnels (carte 27)",
+    "Liste de contrôle du module 5, formation et admission (carte 30)",
+    "Liste de contrôle du module 6, documents académiques (carte 35)",
+    "Liste de contrôle du module 7, certification et légalisation (carte 40)",
+    "Liste de contrôle du module 8, dossier financier et visa (carte 45)",
+    "Liste de contrôle du module 9, arrivée en Belgique (carte 49), reprise en version détaillée (carte 51)",
+    "Récapitulatif du parcours en 9 modules (carte 50)",
+    "Foire aux questions en 6 questions (carte 58)",
+    "Le livre cite le CV et la lettre de motivation mais ne donne aucun modèle de lettre ni de CV"
+  ],
+  "idees_pour_la_plateforme": [
+    "Diagnostic de départ en 3 questions (dernier diplôme, niveau visé, ville) qui classe le candidat en « Bachelor » ou « après une licence » et dit si l'équivalence le concerne.",
+    "Aiguillage vers le bon service d'équivalence selon la communauté (française ou flamande) où se trouve la ville choisie.",
+    "Planificateur des documents à validité limitée : calcule la date où demander le casier judiciaire à partir de la date de dépôt du visa.",
+    "Coffre numérique avec les sous-dossiers du livre et un compteur de copies certifiées par document (objectif 3 à 5).",
+    "Journal des informations reçues : date, source, contenu, pour chaque réponse d'un établissement ou d'un service officiel.",
+    "Comparateur de formations sur les 4 familles de critères du livre, avec suivi des candidatures (3 à 5 établissements).",
+    "Assistant de dossier financier : voie « garant », « fonds propres » ou « bourse », avec la liste des pièces de chaque voie et un rappel de demander le seuil à l'ambassade.",
+    "Compte à rebours « 8 jours ouvrables » dès l'arrivée et plan des 30 premiers jours : commune, Carte A, université, banque, mutuelle, visite médicale.",
+    "Fiche claire « assurance voyage avant la commune, mutuelle après » pour éviter la confusion.",
+    "Annuaire des bourses (Fédération Wallonie-Bruxelles, universités, État d'origine, DGD, Erasmus+) avec dates limites et rappels.",
+    "Alerte anti-arnaque au logement : ne rien payer avant d'avoir vu le logement et signé un bail.",
+    "Parcours « refus de visa » : lire le motif, choisir entre recours et nouvelle demande corrigée."
+  ]
+}

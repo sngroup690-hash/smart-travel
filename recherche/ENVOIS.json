@@ -7,9 +7,14 @@
    "octets": 50686
   },
   {
+   "fichier": "CA.json",
+   "empreinte": "cd880b45f04bc8e9db9648ab3c23eeb5",
+   "octets": 58772
+  },
+  {
    "fichier": "CN.json",
-   "empreinte": "4d862285c84367a0791283f5cf9515b7",
-   "octets": 54794
+   "empreinte": "e25bdd5fd34c961ca7cbd42296685459",
+   "octets": 54998
   },
   {
    "fichier": "FR.json",
@@ -18,13 +23,18 @@
   },
   {
    "fichier": "GB.json",
-   "empreinte": "f5548647518620376a57d9df59c12fab",
-   "octets": 43546
+   "empreinte": "3e732bbc1f4ced822f20922d51c6f0cc",
+   "octets": 43607
+  },
+  {
+   "fichier": "IT.json",
+   "empreinte": "81f1c1908b9bf18cd4b5156a0ed7bba7",
+   "octets": 50117
   },
   {
    "fichier": "TR.json",
-   "empreinte": "4736d6717e865d7559e1055e2779599e",
-   "octets": 51283
+   "empreinte": "7cbb5a14957924c789f09a644c76e31c",
+   "octets": 51442
   },
   {
    "fichier": "LOCAL-CM.json",

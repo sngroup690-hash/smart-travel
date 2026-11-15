@@ -78,7 +78,7 @@
         {
           "ordre": 4,
           "titre": "Faire la préinscription sur Universitaly",
-          "description": "Créer son compte, remplir la demande de préinscription pour une seule université et un seul cours, joindre les documents. L'université examine le dossier puis valide. Sans validation, pas de rendez-vous de visa. À partir de 2026-2027, chaque université ne peut valider qu'un nombre limité de dossiers : le nombre de places pour étrangers plus 20 %.",
+          "description": "Créer son compte, remplir la demande de préinscription pour le cours choisi et joindre les documents. L'université examine le dossier puis valide. Sans validation, pas de rendez-vous de visa. À partir de 2026-2027, chaque université ne peut valider qu'un nombre limité de dossiers : le nombre de places pour étrangers plus 20 %.",
           "documents": ["Passeport", "Diplômes et relevés", "Photo", "Certificat de langue"],
           "ou": "https://www.universitaly.it",
           "cout": { "montant": 0, "devise": "EUR", "source": "https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf" }
@@ -86,7 +86,7 @@
         {
           "ordre": 5,
           "titre": "Faire attester son diplôme",
-          "description": "Demander à l'université ce qu'elle accepte. Soit le CIMEA, en ligne sur la plateforme Diplome (le Cameroun relève du service « comparabilité et vérification »). Soit la déclaration de valeur de l'ambassade : écrire à culturale.yaounde@esteri.it. L'ambassade vérifie d'abord l'authenticité du diplôme, ce qui peut être long.",
+          "description": "Demander à l'université ce qu'elle accepte. Soit le CIMEA, en ligne sur la plateforme Diplome (pour un pays qui n'a pas signé la convention de Lisbonne, comme le Cameroun, le service prévu est « comparabilité et vérification » : le confirmer avec l'outil du site). Soit la déclaration de valeur de l'ambassade : écrire à culturale.yaounde@esteri.it. L'ambassade vérifie d'abord l'authenticité du diplôme, ce qui peut être long.",
           "documents": ["Diplôme et relevés originaux", "Traductions en italien", "Passeport"],
           "ou": "En ligne (CIMEA) ou ambassade d'Italie à Yaoundé",
           "cout": { "montant": 300, "devise": "EUR", "source": "https://cimea-diplome.it/page-services" }
@@ -146,6 +146,7 @@
         { "texte": "Le rendez-vous est toujours gratuit. L'ambassade demande de lui signaler toute personne qui vend un rendez-vous. La demande se dépose seulement en personne : un envoi par courriel ne vaut pas dépôt.", "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/" },
         { "texte": "La bourse régionale se demande après l'admission et ne compte pas dans la preuve de ressources tant qu'elle n'est pas attribuée. Il faut donc avoir la somme complète au moment du visa.", "source": "https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf" },
         { "texte": "La déclaration de valeur est gratuite seulement si le motif d'études est prouvé. La vérification du diplôme par l'ambassade peut prendre longtemps, surtout pour un diplôme universitaire : s'y prendre plusieurs mois avant.", "source": "https://ambyaounde.esteri.it/it/italia-e-camerun/diplomazia-culturale/studiare-in-italia/dichiarazioni-di-valore/" },
+        { "texte": "Le permis de séjour pour études se renouvelle seulement si l'étudiant a réussi au moins un examen la première année, puis au moins deux par an. Pour remplir le dossier de permis, les Patronati et certaines mairies aident gratuitement.", "source": "https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf" },
         { "texte": "Le ministère italien des Affaires étrangères offre des bourses pour le master et le doctorat aux étudiants du Cameroun (moins de 28 ans pour le master, B2 en italien si le cours est en italien). Pour 2026-2027, les candidatures fermaient le 26 mars 2026.", "source": "https://ambyaounde.esteri.it/it/news/dall_ambasciata/2026/03/borse-per-studi-post-universitari-aa-2026-27/" }
       ],
       "arnaques": [
@@ -185,8 +186,8 @@
       "preuve_fonds": {
         "montant": null,
         "devise": "EUR",
-        "detail": "Aucune somme n'est demandée au travailleur. C'est l'employeur qui doit prouver sa solidité (extrait du registre du commerce, bilans, déclarations fiscales). Pour être admis aux quotas, hors aide à domicile, l'employeur doit avoir un revenu ou un chiffre d'affaires d'au moins 30 000 EUR par an.",
-        "source": "https://ambyaounde.esteri.it/wp-content/uploads/2026/08/Visto-per-LAVORO-SUBORDINATO-ita.rev_.pdf"
+        "detail": "Aucune somme n'est demandée au travailleur. C'est l'employeur qui doit prouver sa solidité : l'ambassade demande l'extrait du registre du commerce, les bilans et les déclarations fiscales. Pour être admis aux quotas, hors aide à domicile, l'employeur doit avoir un revenu ou un chiffre d'affaires d'au moins 30 000 EUR par an.",
+        "source": "https://ascom.bo.it/wp-content/uploads/2025/10/CIRCO-120-25_Nuovo-decreto-flussi-ingressi-2026-2028-e-circolare-interministeriale-8047-del-16-ottobre-2025.pdf"
       },
       "frais_visa": {
         "montant": 116,
@@ -517,13 +518,13 @@
     "format": "CV Europass (modèle européen gratuit, en italien ou en anglais)",
     "regles": [
       "Créer le CV en ligne sur le site Europass, puis le télécharger en PDF.",
-      "Deux pages en général, expériences et diplômes du plus récent au plus ancien.",
+      "Rester court (deux pages environ), avec les expériences et les diplômes du plus récent au plus ancien.",
       "Photo : acceptée et fréquente en Italie, mais pas obligatoire.",
       "Indiquer le niveau de langue avec l'échelle européenne (A1 à C2), dont l'italien.",
       "Usage courant en Italie : ajouter en bas une phrase qui autorise le traitement des données personnelles (règlement européen 2016/679).",
       "L'ambassade demande ce CV au dépôt du visa de travail, avec les preuves de formation et les lettres de référence."
     ],
-    "source": "https://europass.europa.eu/fr/create-europass-cv"
+    "source": "https://europass.europa.eu/en/create-europass-cv"
   },
   "portails_emploi": [
     { "nom": "EURES (portail européen de l'emploi)", "url": "https://eures.europa.eu", "note": "Offres dans toute l'Union européenne, dont l'Italie. Ouvert à la consultation depuis l'étranger. Aucun filtre « parrainage de visa » : c'est à l'employeur de demander le nulla osta." },
@@ -550,6 +551,8 @@
     "Délais réels à Yaoundé et à Douala (rendez-vous BLS, réponse de l'ambassade) et motifs de refus les plus fréquents pour les Camerounais : pas de témoignage vérifié. Les recherches sur YouTube, Reddit et les forums n'ont pas pu être faites (outil en limite de débit, quota de recherche web épuisé).",
     "La circulaire du ministère de l'Université a été lue sur la copie publiée par l'université de Ferrare : le site officiel studiare-in-italia.it refusait la connexion.",
     "Inscription des étudiants au service de santé italien : montant annuel non relevé.",
+    "CIMEA : le prix de 300 EUR est celui du service « comparabilité et vérification » prévu pour la plupart des pays hors convention de Lisbonne. Le classement exact d'un diplôme camerounais est à confirmer avec l'outil du site Diplome.",
+    "L'ancien montant de ressources (6 947,33 EUR pour 2025-2026) vient d'un résultat de recherche, pas de la circulaire de l'époque relue.",
     "Le Cameroun peut être ajouté plus tard aux pays du decreto flussi si un accord est signé : rien n'a été trouvé en ce sens au 15 novembre 2026."
   ]
 }

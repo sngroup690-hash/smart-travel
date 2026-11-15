@@ -128,7 +128,7 @@ export function Questionnaire({ modification = false }: { modification?: boolean
         <div className="flex flex-col gap-5">
           {etape === 0 ? (
             <>
-              <h1 className="titre-lueur text-[26px]">Quel est votre projet ?</h1>
+              <h1 className="titre-lueur text-[26px]">Quel est votre projet ?</h1>
               <div className="grid gap-3 sm:grid-cols-2">
                 {PROJETS.map((p) => {
                   const Icone = ICONES[p.code];
@@ -158,7 +158,7 @@ export function Questionnaire({ modification = false }: { modification?: boolean
 
           {etape === 1 ? (
             <>
-              <h1 className="titre-lueur text-[26px]">D&apos;où partez-vous, et vers où ?</h1>
+              <h1 className="titre-lueur text-[26px]">D&apos;où partez-vous, et vers où ?</h1>
               <Question titre="Votre pays actuel">
                 <select
                   className="champ"
@@ -263,7 +263,7 @@ export function Questionnaire({ modification = false }: { modification?: boolean
           {etape === 3 ? (
             <>
               <h1 className="titre-lueur text-[26px]">Votre situation aujourd&apos;hui</h1>
-              <Question titre="Avez-vous un passeport valide ?">
+              <Question titre={"Avez-vous un passeport valide ?"}>
                 <div className="flex gap-2">
                   <Puce active={r.passeport === true} onClick={() => changer({ passeport: true })}>
                     Oui
@@ -329,7 +329,7 @@ export function Questionnaire({ modification = false }: { modification?: boolean
 
           {etape === 4 ? (
             <>
-              <h1 className="titre-lueur text-[26px]">Votre projet est-il faisable ?</h1>
+              <h1 className="titre-lueur text-[26px]">Votre projet est-il faisable ?</h1>
               {chargement === "en-cours" ? <Carte className="h-[180px] animate-pulse" aria-busy /> : null}
               {chargement === "erreur" ? (
                 <Carte>

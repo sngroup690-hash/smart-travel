@@ -69,7 +69,7 @@ export function Billet({ reponses, nomVisa }: { reponses: Reponses; nomVisa?: st
           <svg viewBox="0 0 92 30" className="h-[30px] w-full" aria-hidden>
             <path d="M4 26 Q46 -14 88 26" fill="none" stroke="currentColor" strokeWidth="2.5" className="trajet" />
           </svg>
-          <Plane aria-hidden size={18} className="-mt-[26px] rotate-45" />
+          <Plane aria-hidden size={16} className="-mt-[34px] rotate-45" />
         </div>
         <div className="min-w-0 flex-1 text-right">
           <p className="text-mention uppercase tracking-wider text-ink-muted">Arrivée</p>
@@ -84,11 +84,11 @@ export function Billet({ reponses, nomVisa }: { reponses: Reponses; nomVisa?: st
         </div>
       </div>
       <div className="billet-decoupe flex items-center justify-between gap-3 px-4 py-3">
-        <p className="min-w-0 truncate text-petit text-ink">
+        <p className="shrink-0 text-petit text-ink">
           <span className="text-ink-muted">Projet : </span>
           <span className="font-semibold">{nomProjet(reponses.projet)}</span>
         </p>
-        {nomVisa ? <p className="min-w-0 truncate text-right text-petit text-ink-muted">{nomVisa}</p> : null}
+        {nomVisa ? <p className="min-w-0 flex-1 truncate text-right text-mention text-ink-muted">{nomVisa}</p> : null}
       </div>
     </div>
   );
