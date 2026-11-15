@@ -315,6 +315,11 @@ try {
       await attendre(250);
     }
     noter(false, `attente dépassée : ${quoi}`);
+    // Pour comprendre : ce que la page montrait à ce moment-là, et une capture.
+    console.log(`      page : ${await evaluer("location.pathname")} | ${String(await evaluer("document.body.innerText")).replace(/\s+/g, " ").slice(0, 260)}`);
+    console.log(`      derniers appels : ${appels.slice(-6).join(" ; ")}`);
+    const image = await envoyer("Page.captureScreenshot", { format: "png" });
+    writeFileSync(join(dossier, `attente-depassee-${constats.length}.png`), Buffer.from(image.data, "base64"));
     return false;
   };
   const voir = (morceau, ms) => attendreQue(`document.body.innerText.includes(${JSON.stringify(morceau)})`, `« ${morceau} »`, ms);
