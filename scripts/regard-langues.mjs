@@ -6,11 +6,15 @@
 // Ce que cet essai prouve : les écrans (minuteur, navigation, correction, bilan, estimation).
 // Ce qu'il ne prouve pas : la base elle-même, contrôlée à part en SQL avec un compte simulé puis annulé.
 
-import { spawn } from "node:child_process";
+// Le profil temporaire d'Edge est créé sur le disque dur E: (jamais sur C:, toujours presque plein)
+// et supprimé à la fin, comme dans scripts/regard.mjs : un essai ne laisse rien derrière lui.
+// Les captures aussi vont de préférence sur E: (par exemple E:/travaux-claude/regard-travel/captures-langues/…).
+
+import { spawn, spawnSync } from "node:child_process";
 import { randomUUID } from "node:crypto";
-import { mkdirSync, mkdtempSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { basename, join } from "node:path";
 
 const [site, dossier] = process.argv.slice(2);
 if (!site || !dossier) throw new Error("usage : node scripts/regard-langues.mjs <adresse du site> <dossier des captures>");
@@ -236,12 +240,16 @@ const SESSION = {
 // ---------------------------------------------------------------- Edge sans fenêtre
 const EDGE = ["C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe", "C:/Program Files/Microsoft/Edge/Application/msedge.exe"];
 const port = 9300 + Math.floor(Math.random() * 400);
-const profil = mkdtempSync(join(tmpdir(), "regard-langues-"));
+const dossierProfils = existsSync("E:/") ? "E:/travaux-claude/regard-travel" : join(tmpdir(), "regard-travel");
+mkdirSync(dossierProfils, { recursive: true });
+const profil = mkdtempSync(join(dossierProfils, "profil-langues-"));
 const attendre = (ms) => new Promise((ok) => setTimeout(ok, ms));
+// Sans ces réglages, un profil neuf télécharge en arrière-plan des centaines de Mo de composants inutiles ici.
+const SOBRE = ["--disable-component-update", "--disable-background-networking", "--disable-sync", "--no-default-browser-check", "--disable-features=OptimizationGuideModelDownloading,OptimizationHintsFetching,OptimizationTargetPrediction,msEdgeOnDeviceModel"];
 let edge;
 for (const chemin of EDGE) {
   try {
-    edge = spawn(chemin, ["--headless=new", "--disable-gpu", "--no-first-run", `--remote-debugging-port=${port}`, `--user-data-dir=${profil}`, "--window-size=390,844", "about:blank"], { stdio: "ignore" });
+    edge = spawn(chemin, ["--headless=new", "--disable-gpu", "--no-first-run", ...SOBRE, `--remote-debugging-port=${port}`, `--user-data-dir=${profil}`, "--window-size=390,844", "about:blank"], { stdio: "ignore" });
     break;
   } catch {
     edge = undefined;
@@ -526,9 +534,32 @@ try {
   await capturerEcran("17-onglets-360");
 
   writeFileSync(join(dossier, "appels.txt"), appels.join("\n"));
+  // On demande d'abord à Edge de se fermer lui-même : il arrête ainsi tous ses processus.
+  await Promise.race([envoyer("Browser.close"), attendre(2000)]);
   ws.close();
 } finally {
-  edge.kill();
+  // Edge lance plusieurs processus, et certains survivent à l'arrêt du premier (constaté le 16/11 : le service
+  // de stockage gardait le profil ouvert). On arrête donc aussi tout Edge lancé sur CE profil, reconnu à son nom.
+  const nomProfil = basename(profil);
+  const arreterEdge = () => {
+    if (process.platform !== "win32") return edge.kill();
+    if (edge.pid) spawnSync("taskkill", ["/PID", String(edge.pid), "/T", "/F"], { stdio: "ignore" });
+    if (/^[A-Za-z0-9-]+$/.test(nomProfil)) {
+      spawnSync("powershell", ["-NoProfile", "-NonInteractive", "-Command", `Get-CimInstance Win32_Process | Where-Object { $_.Name -eq 'msedge.exe' -and $_.CommandLine -like '*${nomProfil}*' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }`], { stdio: "ignore" });
+    }
+  };
+  // Le profil est supprimé dès qu'Edge a tout lâché : on insiste une vingtaine de secondes au plus.
+  let raison = "";
+  for (let essai = 0; essai < 10 && existsSync(profil); essai++) {
+    arreterEdge();
+    await attendre(1000);
+    try {
+      rmSync(profil, { recursive: true, force: true, maxRetries: 3, retryDelay: 300 });
+    } catch (e) {
+      raison = e instanceof Error ? e.message : String(e);
+    }
+  }
+  if (existsSync(profil)) console.log(`Profil d'essai non supprimé, à retirer à la main : ${profil} (${raison})`);
 }
 
 if (erreursPage.length) console.log(`Erreurs vues dans la page :\n${[...new Set(erreursPage)].join("\n")}`);
