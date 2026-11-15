@@ -1,8 +1,10 @@
 // Contrôle d'une page dans Edge sans fenêtre : texte affiché + capture d'écran, au format téléphone.
 // (L'aperçu intégré, quand il est masqué, fige l'affichage : cet outil voit la page comme un vrai visiteur.)
 //   node scripts/regard.mjs <adresse> <capture.png> ['<réponses du questionnaire en JSON>']
-import { spawn } from "node:child_process";
-import { mkdtempSync, writeFileSync } from "node:fs";
+// Le profil temporaire d'Edge est créé sur le disque dur E: (jamais sur C:, toujours presque plein)
+// et supprimé à la fin : un contrôle ne laisse rien derrière lui.
+import { spawn, spawnSync } from "node:child_process";
+import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
@@ -10,13 +12,17 @@ const [adresse, capture, reponses] = process.argv.slice(2);
 if (!adresse || !capture) throw new Error("usage : node scripts/regard.mjs <adresse> <capture.png> [réponses]");
 const EDGE = ["C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe", "C:/Program Files/Microsoft/Edge/Application/msedge.exe"];
 const port = 9300 + Math.floor(Math.random() * 400);
-const profil = mkdtempSync(join(tmpdir(), "regard-"));
+const dossierProfils = existsSync("E:/") ? "E:/travaux-claude/regard-travel" : join(tmpdir(), "regard-travel");
+mkdirSync(dossierProfils, { recursive: true });
+const profil = mkdtempSync(join(dossierProfils, "profil-"));
 const attendre = (ms) => new Promise((ok) => setTimeout(ok, ms));
+// Sans ces réglages, un profil neuf télécharge en arrière-plan des centaines de Mo de composants inutiles ici.
+const SOBRE = ["--disable-component-update", "--disable-background-networking", "--disable-sync", "--no-default-browser-check", "--disable-features=OptimizationGuideModelDownloading,OptimizationHintsFetching,OptimizationTargetPrediction,msEdgeOnDeviceModel"];
 
 let edge;
 for (const chemin of EDGE) {
   try {
-    edge = spawn(chemin, ["--headless=new", "--disable-gpu", "--no-first-run", `--remote-debugging-port=${port}`, `--user-data-dir=${profil}`, "--window-size=390,844", "about:blank"], { stdio: "ignore" });
+    edge = spawn(chemin, ["--headless=new", "--disable-gpu", "--no-first-run", ...SOBRE, `--remote-debugging-port=${port}`, `--user-data-dir=${profil}`, "--window-size=390,844", "about:blank"], { stdio: "ignore" });
     break;
   } catch {
     edge = undefined;
@@ -77,5 +83,13 @@ try {
   console.log(String(texte ?? "").replace(/\n+/g, " | "));
   ws.close();
 } finally {
-  edge.kill();
+  // Edge lance plusieurs processus : on les arrête tous, puis on supprime le profil temporaire.
+  if (process.platform === "win32" && edge.pid) spawnSync("taskkill", ["/PID", String(edge.pid), "/T", "/F"], { stdio: "ignore" });
+  else edge.kill();
+  await attendre(800);
+  try {
+    rmSync(profil, { recursive: true, force: true, maxRetries: 6, retryDelay: 500 });
+  } catch {
+    // Un fichier encore tenu par Edge : il sera retiré au prochain contrôle.
+  }
 }
