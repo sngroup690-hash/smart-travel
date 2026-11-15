@@ -5,7 +5,7 @@
 import { AlertTriangle, ExternalLink, Info, Plane } from "lucide-react";
 import { Carte, cx } from "@/components/ui/base";
 import { depuisEuro, ecrire, type Taux } from "@/lib/travel/devises";
-import { DUREE_MAX, type Faisabilite, type Niveau } from "@/lib/travel/faisabilite";
+import type { Faisabilite, Niveau } from "@/lib/travel/faisabilite";
 import { destination as trouverDestination, nomProjet, paysDepart } from "@/lib/travel/pays";
 import { Drapeau } from "./Drapeau";
 import type { Apercu, Reponses } from "@/lib/travel/types";
@@ -184,7 +184,7 @@ export function ResultatFaisabilite({
               <span className="montant min-w-[72px] text-center text-[15px] font-semibold text-ink">
                 {faisabilite.duree.valeur} {faisabilite.duree.unite === "jour" ? (faisabilite.duree.valeur > 1 ? "jours" : "jour") : "mois"}
               </span>
-              <button type="button" aria-label="Séjour plus long" onClick={() => surDuree(Math.min(DUREE_MAX[faisabilite.duree!.unite], faisabilite.duree!.valeur + 1))} className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-white text-[18px] text-ink">
+              <button type="button" aria-label="Séjour plus long" onClick={() => surDuree(Math.min(faisabilite.duree!.max, faisabilite.duree!.valeur + 1))} className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-white text-[18px] text-ink">
                 +
               </button>
             </span>
@@ -195,7 +195,7 @@ export function ResultatFaisabilite({
             <LigneBudget
               key={l.cle}
               libelle={l.libelle}
-              montantOrigine={l.nonExige ? "Non exigée" : ecrire(l.montant, l.devise)}
+              montantOrigine={l.nonExige ? "Non exigée" : l.sansMontantFixe ? "Pas de montant fixe" : ecrire(l.montant, l.devise)}
               montantLocal={l.nonExige || l.euros === null ? null : l.devise === locale ? (l.devise === "EUR" ? null : ecrire(l.euros, "EUR")) : enLocal(l.euros)}
               detail={l.detail}
               source={l.source}
@@ -228,7 +228,9 @@ export function ResultatFaisabilite({
       {faisabilite.incomplet ? (
         <p className="flex items-start gap-2 rounded-champ border border-line p-3 text-petit text-ink-muted">
           <Info aria-hidden size={18} className="mt-0.5 shrink-0" />
-          Un montant reste à confirmer auprès de la source officielle : le total affiché est donc un minimum.
+          {faisabilite.lignes.some((l) => l.sansMontantFixe)
+            ? "Ce pays ne publie pas de montant fixe pour la preuve de fonds : il faut montrer assez d'argent pour le séjour et le retour. Le total affiché est donc un minimum."
+            : "Un montant reste à confirmer auprès de la source officielle : le total affiché est donc un minimum."}
         </p>
       ) : null}
       {faisabilite.avecFamille ? (

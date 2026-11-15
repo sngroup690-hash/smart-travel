@@ -17,6 +17,8 @@ export type Ligne = {
   estimation?: boolean;
   /** Vrai quand la règle officielle ne demande aucune somme. */
   nonExige?: boolean;
+  /** Vrai quand des fonds sont demandés sans chiffre officiel : la ligne ne peut pas être comptée. */
+  sansMontantFixe?: boolean;
 };
 
 export type Niveau = "vert" | "jaune" | "rouge" | "inconnu";
@@ -39,16 +41,17 @@ export type Faisabilite = {
   /** Le budget officiel est calculé pour une personne seule. */
   avecFamille: boolean;
   /** Quand la preuve de fonds dépend de la durée : l'unité et la durée retenue. */
-  duree: { unite: "jour" | "mois"; valeur: number } | null;
+  duree: { unite: "jour" | "mois"; valeur: number; max: number } | null;
 };
 
 /** Durée de séjour retenue quand la personne n'a rien indiqué. */
 export const DUREE_PAR_DEFAUT = { jour: 14, mois: 6 } as const;
 export const DUREE_MAX = { jour: 90, mois: 12 } as const;
 
-export function dureeRetenue(unite: "jour" | "mois", choisie: number | null | undefined): number {
-  const d = typeof choisie === "number" && Number.isFinite(choisie) ? Math.round(choisie) : DUREE_PAR_DEFAUT[unite];
-  return Math.max(1, Math.min(DUREE_MAX[unite], d));
+export function dureeRetenue(unite: "jour" | "mois", choisie: number | null | undefined, defaut?: number, max?: number): number {
+  const plafond = Math.min(DUREE_MAX[unite], max && max > 0 ? max : DUREE_MAX[unite]);
+  const d = typeof choisie === "number" && Number.isFinite(choisie) ? Math.round(choisie) : defaut && defaut > 0 ? defaut : DUREE_PAR_DEFAUT[unite];
+  return Math.max(1, Math.min(plafond, d));
 }
 
 function ligne(cle: string, libelle: string, montant: number | null | undefined, devise: string, taux: Taux, plus: Partial<Ligne> = {}): Ligne {
@@ -65,12 +68,12 @@ export function calculerFaisabilite(apercu: Apercu, reponses: Pick<Reponses, "ca
     if (fonds.nonExige) {
       lignes.push(ligne("fonds", "Preuve de fonds", 0, fonds.devise, taux, { detail: fonds.detail, source: fonds.source, nonExige: true }));
     } else if ((fonds.unite === "jour" || fonds.unite === "mois") && fonds.montant !== null) {
-      const valeur = dureeRetenue(fonds.unite, reponses.duree);
-      duree = { unite: fonds.unite, valeur };
+      const valeur = dureeRetenue(fonds.unite, reponses.duree, fonds.dureeDefaut, fonds.dureeMax);
+      duree = { unite: fonds.unite, valeur, max: Math.min(DUREE_MAX[fonds.unite], fonds.dureeMax && fonds.dureeMax > 0 ? fonds.dureeMax : DUREE_MAX[fonds.unite]) };
       const nom = fonds.unite === "jour" ? (valeur > 1 ? "jours" : "jour") : "mois";
       lignes.push(ligne("fonds", `Preuve de fonds pour ${valeur} ${nom}`, fonds.montant * valeur, fonds.devise, taux, { detail: fonds.detail, source: fonds.source }));
     } else {
-      lignes.push(ligne("fonds", "Preuve de fonds exigée", fonds.montant, fonds.devise, taux, { detail: fonds.detail, source: fonds.source }));
+      lignes.push(ligne("fonds", "Preuve de fonds exigée", fonds.montant, fonds.devise, taux, { detail: fonds.detail, source: fonds.source, sansMontantFixe: fonds.sansMontantFixe && fonds.montant === null ? true : undefined }));
     }
   }
   if (apercu.fraisVisa) {

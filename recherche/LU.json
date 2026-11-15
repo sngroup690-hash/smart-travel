@@ -1,0 +1,565 @@
+{
+  "code": "LU",
+  "nom": "Luxembourg",
+  "verifie_le": "2026-11-15",
+  "devise": "EUR",
+  "parcours": [
+    {
+      "projet": "ETUDES",
+      "nom_visa": "Visa de long séjour (visa D) en vue d'un titre de séjour « étudiant » (remplace l'autorisation de séjour temporaire depuis le 1er octobre 2026)",
+      "resume": "Pour les personnes admises à l'Université du Luxembourg, dans un BTS ou dans un établissement supérieur privé agréé. Depuis le 1er octobre 2026, il n'y a plus d'autorisation de séjour temporaire (AST) à demander d'abord : on dépose directement une demande de visa D. Le Luxembourg n'a pas d'ambassade au Cameroun : le dossier se dépose à Yaoundé ou à Douala chez TLScontact, pour l'ambassade de Belgique, et la décision est prise au Luxembourg. La difficulté réelle : peu de places, un coût de la vie élevé et des ressources à prouver d'environ 1 555 EUR par mois.",
+      "conditions": [
+        "Être admis dans un établissement d'enseignement supérieur au Luxembourg (Université du Luxembourg, BTS, établissement privé agréé) pour des études à plein temps.",
+        "Prouver des ressources mensuelles d'au moins 80 % du revenu d'inclusion sociale (REVIS) pour couvrir le séjour et le retour.",
+        "Preuves acceptées : attestation de bourse ou de prêt étudiant (montant et durée) ; attestation bancaire au nom de l'étudiant ; attestation bancaire des parents prouvant qu'ils peuvent payer au moins 12 mois de séjour, d'études et de santé, plus le retour ; engagement de prise en charge signé par un garant luxembourgeois ou résidant légalement au Luxembourg ; logement gratuit ou contrat de travail de 15 heures par semaine au plus.",
+        "Passeport valable au moins six mois après la fin du séjour prévu et délivré depuis moins de dix ans.",
+        "Extrait de casier judiciaire du pays de résidence datant de moins de trois mois (pour les majeurs).",
+        "Assurance maladie de voyage valable dans tout l'espace Schengen pour toute la durée du visa : soins, hospitalisation, rapatriement, décès.",
+        "Autorisation parentale pour les moins de 18 ans.",
+        "Documents en français, allemand ou anglais ; sinon traduction par un traducteur assermenté.",
+        "La demande doit être faite et accordée avant l'entrée au Luxembourg : une demande déposée sur place est irrecevable."
+      ],
+      "preuve_fonds": {
+        "montant": 1555.52,
+        "devise": "EUR",
+        "detail": "Par mois. La règle officielle est « au moins 80 % du revenu d'inclusion sociale ». Le montant en euros n'est pas écrit sur la page immigration : il est calculé ici à partir du barème officiel du REVIS pour un adulte seul, 1 944,40 EUR par mois depuis le 1er juin 2026 (indice 992,24) ; 80 % = 1 555,52 EUR. Le REVIS suit l'indice des salaires et peut changer en cours d'année. Si les parents paient, leur attestation bancaire doit couvrir au moins 12 mois.",
+        "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/etudiant/etudiant-pays-tiers.html"
+      },
+      "frais_visa": {
+        "montant": null,
+        "devise": "EUR",
+        "detail": "Montant non confirmé pour un visa D luxembourgeois déposé au Cameroun. TLScontact, qui reçoit les dossiers pour l'ambassade de Belgique, affiche 250 EUR (165 000 XAF) pour les visas de long séjour depuis le 1er juillet 2026, sans dire si ce tarif belge s'applique au Luxembourg (TLScontact précise que les boursiers sont dispensés de ces frais). Demander le montant à TLScontact avant de payer.",
+        "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de service TLScontact, obligatoires, payés en ligne à la prise de rendez-vous (28 500 XAF)", "montant": 43.1, "devise": "EUR", "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees" },
+        { "libelle": "Université du Luxembourg : frais d'inscription par semestre", "montant": 400, "devise": "EUR", "source": "https://mengstudien.public.lu/fr/etudier-luxembourg/universite-du-luxembourg.html" },
+        { "libelle": "Université du Luxembourg : frais de dossier", "montant": 100, "devise": "EUR", "source": "https://mengstudien.public.lu/fr/etudier-luxembourg/universite-du-luxembourg.html" },
+        { "libelle": "BTS : frais d'inscription par semestre", "montant": 150, "devise": "EUR", "source": "https://mengstudien.public.lu/fr/etudier-luxembourg.html" },
+        { "libelle": "Taxe de délivrance du titre de séjour au Luxembourg", "montant": 80, "devise": "EUR", "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/autres/premier-titre-sejour.html" },
+        { "libelle": "Inscription d'un diplôme étranger au registre des titres (reconnaissance académique), par diplôme", "montant": 75, "devise": "EUR", "source": "https://guichet.public.lu/fr/citoyens/famille-education/etudes-superieures/reconnaissance-diplomes/inscription-registre-titres.html" }
+      ],
+      "delai_jours": {
+        "officiel": 60,
+        "terrain": null,
+        "detail": "Le délai de réponse est en principe de 60 jours au plus. Il est suspendu quand le ministère demande des pièces. Sans réponse après trois mois, la demande est considérée comme rejetée. Le délai pour obtenir un rendez-vous chez TLScontact s'ajoute. Aucun témoignage daté sur les délais réels depuis la réforme du 1er octobre 2026 n'a été trouvé.",
+        "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/etudiant/etudiant-pays-tiers.html"
+      },
+      "test_langue": "Fixé par chaque programme. L'Université du Luxembourg propose des bachelors bilingues ou trilingues (français, allemand, anglais) et des masters surtout en anglais ; un certificat de langue est demandé à l'admission. Aucun test n'est exigé pour le visa lui-même.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir son programme et vérifier les conditions d'admission",
+          "description": "Choisir jusqu'à trois programmes sur le site de l'Université du Luxembourg et lire pour chacun les critères, les langues d'enseignement et la date limite. Les inscriptions en ligne ouvrent le 1er février ; la date limite change selon le programme. Les places sont limitées.",
+          "documents": ["Baccalauréat ou diplôme universitaire", "Relevés de notes", "Certificat de langue"],
+          "ou": "En ligne : site de l'Université du Luxembourg (uni.lu)",
+          "cout": { "montant": null, "devise": "", "source": "https://mengstudien.public.lu/fr/etudier-luxembourg/universite-du-luxembourg.html" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Déposer la candidature et obtenir l'admission",
+          "description": "Remplir la demande d'admission en ligne, joindre les pièces et payer les frais de dossier. Garder la lettre d'admission : c'est la pièce centrale du visa.",
+          "documents": ["Diplômes et relevés", "Passeport", "Certificat de langue", "CV et lettre de motivation selon le programme"],
+          "ou": "En ligne : uni.lu",
+          "cout": { "montant": 100, "devise": "EUR", "source": "https://mengstudien.public.lu/fr/etudier-luxembourg/universite-du-luxembourg.html" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Réunir les preuves de ressources",
+          "description": "Obtenir l'original de l'attestation bancaire (à son nom ou au nom des parents avec la preuve qu'ils peuvent payer 12 mois et le retour) ou l'attestation de bourse. Si un proche qui vit au Luxembourg se porte garant, il remplit l'engagement de prise en charge, le fait légaliser par sa commune et envoie l'original à la Direction générale de l'immigration.",
+          "documents": ["Attestation bancaire originale", "Attestation de bourse ou de prêt", "Copie de l'engagement de prise en charge"],
+          "ou": "Banque au Cameroun ; commune du garant au Luxembourg",
+          "cout": { "montant": 1555.52, "devise": "EUR", "source": "https://fns.public.lu/fr/revis/montant.html" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Demander le casier judiciaire et l'assurance",
+          "description": "Demander un extrait de casier judiciaire, qui doit avoir moins de trois mois le jour du dépôt. Souscrire une assurance maladie de voyage valable dans tout l'espace Schengen pour toute la durée du visa demandé.",
+          "documents": ["Extrait de casier judiciaire de moins de trois mois", "Attestation d'assurance"],
+          "ou": "Au Cameroun pour le casier judiciaire (voir la fiche des démarches locales) ; assureur",
+          "cout": { "montant": null, "devise": "", "source": "https://mae.gouvernement.lu/dam-assets/services-aux-citoyens/visa-long-sejour/fr/checklist/checklist-visa-d-10-etudiant-fr.pdf" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Remplir le formulaire Visa On Web et prendre rendez-vous",
+          "description": "Choisir la catégorie « étudiant », télécharger la liste de pièces, remplir le formulaire de visa D sur Visa On Web, l'imprimer, le dater et le signer. Puis prendre rendez-vous sur le site de TLScontact et payer les frais de service en ligne.",
+          "documents": ["Formulaire Visa On Web signé", "Liste de pièces de la catégorie étudiant"],
+          "ou": "En ligne : visaonweb.diplomatie.be puis site de TLScontact Cameroun",
+          "cout": { "montant": 43.1, "devise": "EUR", "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Déposer le dossier en personne",
+          "description": "Se présenter au centre TLScontact avec le formulaire, les originaux et des copies lisibles. Le centre vérifie le dossier, puis il est transmis aux autorités luxembourgeoises. La décision est prise par la Direction générale de l'immigration du Luxembourg, qui peut demander d'autres pièces. Seuls les dossiers complets sont transmis.",
+          "documents": ["Formulaire de visa national", "Photo d'identité aux normes OACI de moins de trois mois", "Passeport complet", "Casier judiciaire", "Preuve d'admission", "Preuve de ressources", "Assurance maladie de voyage", "Autorisation parentale si mineur"],
+          "ou": "TLScontact Yaoundé (Platinium Building, 1er étage, face à l'hôtel Le Diplomate, rue de l'école publique de Bastos) ou TLScontact Douala (Douala Grand Mall, rez-de-chaussée)",
+          "cout": { "montant": null, "devise": "", "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmDLA2be/news/2055" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Recevoir le visa D et voyager",
+          "description": "En cas d'accord, le visa D est accordé pour six mois. Le poste indique comment faire apposer le visa dans le passeport. En cas de refus, la décision est motivée et indique les recours.",
+          "documents": ["Passeport"],
+          "ou": "TLScontact ou ambassade de Belgique à Yaoundé",
+          "cout": { "montant": null, "devise": "", "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/etudiant/etudiant-pays-tiers.html" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Faire les démarches d'arrivée et demander le titre de séjour",
+          "description": "Dans les trois jours après l'arrivée, faire la déclaration d'arrivée à la commune. Passer le contrôle médical (examen chez un médecin et dépistage de la tuberculose). Demander le titre de séjour en ligne sur MyGuichet.lu ou par courrier, au plus tard trois mois avant la fin du visa D. Après accord : payer la taxe, donner photo et empreintes sur rendez-vous, puis retirer la carte une semaine plus tard.",
+          "documents": ["Passeport avec visa D", "Déclaration d'arrivée", "Preuve de logement (bail)"],
+          "ou": "Commune de résidence, médecin, puis Direction générale de l'immigration (26, route d'Arlon, Luxembourg)",
+          "cout": { "montant": 80, "devise": "EUR", "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/autres/premier-titre-sejour.html" }
+        }
+      ],
+      "motifs_refus": [
+        "Ressources en dessous de 80 % du revenu d'inclusion sociale ou attestation bancaire non originale.",
+        "Parents garants sans preuve de solvabilité sur 12 mois.",
+        "Dossier incomplet : il n'est pas transmis au Luxembourg.",
+        "Casier judiciaire de plus de trois mois ou passeport qui ne respecte pas les règles de validité.",
+        "Demande déposée après l'entrée au Luxembourg : irrecevable.",
+        "Faux documents."
+      ],
+      "conseils_terrain": [
+        { "texte": "Ne plus suivre les guides qui parlent d'autorisation de séjour temporaire (AST) : depuis le 1er octobre 2026, la demande se fait directement par un visa D sur Visa On Web. Même un site officiel d'information étudiante n'était pas encore à jour en novembre 2026.", "source": "https://mae.gouvernement.lu/fr/services-aux-citoyens/visa-immigration.html" },
+        { "texte": "Un étudiant peut travailler 15 heures par semaine en moyenne, sans limite pendant les vacances scolaires. Ce revenu ne suffit pas à vivre : le logement est cher.", "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/etudiant/etudiant-pays-tiers.html" },
+        { "texte": "Chercher le logement dès l'admission : sans adresse légale, aucun titre de séjour n'est délivré.", "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/autres/premier-titre-sejour.html" }
+      ],
+      "arnaques": [
+        "Agents qui vendent encore une « autorisation de séjour temporaire » pour le Luxembourg : cette procédure n'existe plus pour les nouvelles demandes.",
+        "Faux garants au Luxembourg : l'engagement de prise en charge doit être légalisé par la commune du garant et envoyé par lui à la Direction générale de l'immigration.",
+        "Fausses admissions dans des écoles non agréées : seuls l'Université du Luxembourg, les BTS et les établissements privés agréés donnent droit au titre de séjour étudiant.",
+        "Paiement de frais hors du site de TLScontact ou du guichet du centre."
+      ],
+      "sources_officielles": [
+        "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/etudiant/etudiant-pays-tiers.html",
+        "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/autres/premier-titre-sejour.html",
+        "https://mae.gouvernement.lu/fr/services-aux-citoyens/visa-immigration.html",
+        "https://mae.gouvernement.lu/dam-assets/services-aux-citoyens/visa-long-sejour/fr/checklist/checklist-visa-d-10-etudiant-fr.pdf",
+        "https://mae.gouvernement.lu/en/missions-diplomatiques/missions-diplomatiques-et-consulaires-luxembourgeoises/cameroun.html",
+        "https://cameroon.diplomatie.belgium.be/fr/venir-en-belgique/visa-pour-la-belgique",
+        "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmDLA2be/news/2055",
+        "https://guichet.public.lu/fr/citoyens/outils/parametres-sociaux.html",
+        "https://fns.public.lu/fr/revis/montant.html",
+        "https://mengstudien.public.lu/fr/etudier-luxembourg/universite-du-luxembourg.html"
+      ]
+    },
+    {
+      "projet": "TRAVAIL",
+      "nom_visa": "Visa de long séjour (visa D) en vue d'un titre de séjour « travailleur salarié », ou « carte bleue européenne » pour les emplois hautement qualifiés",
+      "resume": "Voie la plus réaliste : trouver un employeur établi au Luxembourg qui accepte de recruter hors Union européenne. L'employeur déclare d'abord le poste à l'agence pour l'emploi (ADEM) et obtient un certificat qui l'autorise à recruter la personne de son choix ; le candidat demande ensuite son visa D depuis le Cameroun. Autres voies : la carte bleue européenne si le salaire atteint 65 652 EUR par an, le séjour de chercheur, le transfert dans un groupe, le travail saisonnier et le séjour au pair. La difficulté réelle : le marché est petit, très concurrentiel et demande souvent deux ou trois langues ; l'employeur doit montrer qu'aucun candidat inscrit à l'ADEM ne convient, sauf pour les métiers très en pénurie.",
+      "conditions": [
+        "Contrat de travail daté et signé avec un employeur légalement établi au Luxembourg.",
+        "Salaire brut au moins égal au salaire social minimum : 2 771,33 EUR par mois (non qualifié) ou 3 325,59 EUR (qualifié) depuis le 1er juin 2026.",
+        "Certificat de l'ADEM qui autorise l'employeur à recruter la personne de son choix ; s'il fixe des conditions de qualification ou d'expérience, joindre les preuves.",
+        "CV, diplômes ou preuves des qualifications professionnelles.",
+        "Extrait de casier judiciaire de moins de trois mois.",
+        "Passeport valable au moins six mois après la fin du séjour prévu et délivré depuis moins de dix ans.",
+        "Assurance maladie de voyage valable dans tout l'espace Schengen pour toute la durée du visa.",
+        "Carte bleue européenne : contrat d'au moins six mois pour un emploi hautement qualifié, salaire annuel brut d'au moins 65 652 EUR, diplômes ou preuves d'expérience pour le poste.",
+        "La demande doit être faite et accordée avant l'entrée au Luxembourg."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "EUR",
+        "detail": "Pas de somme à bloquer : c'est le contrat de travail qui prouve les moyens. Le salaire doit atteindre le salaire social minimum (2 771,33 EUR par mois depuis le 1er juin 2026, 3 325,59 EUR pour un salarié qualifié) ou, pour la carte bleue, 65 652 EUR par an.",
+        "source": "https://guichet.public.lu/fr/citoyens/outils/parametres-sociaux.html"
+      },
+      "frais_visa": {
+        "montant": null,
+        "devise": "EUR",
+        "detail": "Montant non confirmé pour un visa D luxembourgeois déposé au Cameroun. TLScontact affiche 250 EUR (165 000 XAF) pour les visas de long séjour depuis le 1er juillet 2026 (tarif belge). Demander le montant à TLScontact avant de payer.",
+        "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de service TLScontact, obligatoires (28 500 XAF)", "montant": 43.1, "devise": "EUR", "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees" },
+        { "libelle": "Taxe de délivrance du titre de séjour au Luxembourg", "montant": 80, "devise": "EUR", "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/autres/premier-titre-sejour.html" },
+        { "libelle": "Inscription d'un diplôme étranger au registre des titres, par diplôme (facultatif, utile pour faire valoir son diplôme)", "montant": 75, "devise": "EUR", "source": "https://guichet.public.lu/fr/citoyens/famille-education/etudes-superieures/reconnaissance-diplomes/inscription-registre-titres.html" }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "La page officielle du travailleur salarié ne donne plus de délai de réponse depuis la réforme du 1er octobre 2026. Côté employeur : le certificat de l'ADEM arrive en 5 jours ouvrables pour un métier très en pénurie ; sinon l'ADEM a 7 jours ouvrables pour chercher des candidats, puis délivre le certificat en 5 jours ouvrables si elle n'en trouve pas (la page immigration parle de trois semaines après la déclaration du poste). Aucun témoignage daté sur les délais réels n'a été trouvé.",
+        "source": "https://guichet.public.lu/fr/entreprises/ressources-humaines/recrutement/recherche-candidat/vacance-poste-adem.html"
+      },
+      "test_langue": "Aucun test exigé pour le visa. Sur le marché du travail, il est conseillé de maîtriser au moins deux langues, dont une langue officielle du pays (français, allemand ou luxembourgeois) ; l'anglais est courant dans les grandes entreprises internationales.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Préparer son CV et sa lettre",
+          "description": "Rédiger un CV d'une à deux pages, en général avec une photo professionnelle, et une lettre personnalisée pour chaque poste, dans la langue de l'annonce. Pour une candidature spontanée : en français, ou en anglais pour une grande entreprise internationale. N'indiquer que les niveaux de langue réels : ils sont vérifiés en entretien.",
+          "documents": ["CV", "Lettre de candidature", "Diplômes et certificats de travail"],
+          "ou": "Chez soi",
+          "cout": { "montant": null, "devise": "", "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-luxembourg_en" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Chercher un employeur",
+          "description": "Consulter le portail Work in Luxembourg de l'ADEM, fait pour les talents étrangers dans les métiers très en pénurie, puis le JobBoard de l'ADEM, EURES et les sites privés. Lire la liste officielle des métiers très en pénurie : pour ces métiers, l'employeur obtient son certificat en quelques jours.",
+          "documents": ["Profil en ligne", "CV"],
+          "ou": "En ligne : workinluxembourg.com, adem.public.lu, eures.europa.eu",
+          "cout": { "montant": null, "devise": "", "source": "https://adem.public.lu/fr/mobilite-internationale/wil.html" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Laisser l'employeur déclarer le poste et obtenir le certificat de l'ADEM",
+          "description": "C'est l'employeur qui agit. Il déclare le poste vacant à l'ADEM et demande le certificat pour recruter un ressortissant de pays tiers. Métier très en pénurie : certificat sous 5 jours ouvrables. Autre métier : l'ADEM cherche d'abord des candidats inscrits ; si elle n'en trouve pas, elle délivre le certificat. Aucun certificat n'est délivré pour une offre clôturée.",
+          "documents": ["Déclaration de poste vacant", "Demande de certificat"],
+          "ou": "ADEM, service employeurs (par l'employeur)",
+          "cout": { "montant": null, "devise": "", "source": "https://guichet.public.lu/fr/entreprises/ressources-humaines/recrutement/recherche-candidat/vacance-poste-adem.html" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Signer le contrat de travail",
+          "description": "Le contrat doit indiquer l'identité des parties, la date de début, le lieu de travail, la nature de l'emploi, la durée du travail et la rémunération, au moins égale au salaire social minimum.",
+          "documents": ["Contrat daté et signé par les deux parties"],
+          "ou": "À distance avec l'employeur",
+          "cout": { "montant": null, "devise": "", "source": "https://mae.gouvernement.lu/dam-assets/services-aux-citoyens/visa-long-sejour/fr/checklist/checklist-visa-d-01-travailleur-salarie-fr.pdf" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Réunir les pièces du visa D",
+          "description": "Des copies simples suffisent pour cette catégorie. Faire traduire par un traducteur assermenté tout document qui n'est ni en français, ni en allemand, ni en anglais. Demander le casier judiciaire en dernier : il doit avoir moins de trois mois.",
+          "documents": ["Passeport complet", "Photo d'identité aux normes OACI de moins de trois mois", "Contrat de travail", "Certificat de l'ADEM", "Casier judiciaire de moins de trois mois", "CV", "Diplômes ou preuves de qualification", "Assurance maladie de voyage"],
+          "ou": "Chez soi ; au Cameroun pour le casier judiciaire (voir la fiche des démarches locales)",
+          "cout": { "montant": null, "devise": "", "source": "https://mae.gouvernement.lu/dam-assets/services-aux-citoyens/visa-long-sejour/fr/checklist/checklist-visa-d-01-travailleur-salarie-fr.pdf" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Remplir le formulaire Visa On Web et prendre rendez-vous",
+          "description": "Choisir la catégorie « travailleur salarié » ou « carte bleue européenne », remplir le formulaire de visa D sur Visa On Web, l'imprimer, le dater et le signer, puis prendre rendez-vous chez TLScontact et payer les frais de service.",
+          "documents": ["Formulaire Visa On Web signé"],
+          "ou": "En ligne : visaonweb.diplomatie.be puis site de TLScontact Cameroun",
+          "cout": { "montant": 43.1, "devise": "EUR", "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Déposer le dossier et attendre la décision",
+          "description": "Se présenter en personne au centre TLScontact. Le dossier complet est transmis au Luxembourg ; la Direction générale de l'immigration décide et peut demander d'autres pièces. En cas d'accord, le visa D est accordé pour six mois.",
+          "documents": ["Formulaire", "Toutes les pièces de la liste", "Passeport"],
+          "ou": "TLScontact Yaoundé (Platinium Building, Bastos) ou TLScontact Douala (Douala Grand Mall)",
+          "cout": { "montant": null, "devise": "", "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmDLA2be/news/2055" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Faire les démarches d'arrivée et demander le titre de séjour",
+          "description": "Déclaration d'arrivée à la commune dans les trois jours, contrôle médical, puis demande de titre de séjour sur MyGuichet.lu au plus tard trois mois avant la fin du visa D. Le titre de séjour vaut autorisation de travail.",
+          "documents": ["Passeport avec visa D", "Déclaration d'arrivée", "Preuve de logement"],
+          "ou": "Commune de résidence, médecin, Direction générale de l'immigration",
+          "cout": { "montant": 80, "devise": "EUR", "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/autres/premier-titre-sejour.html" }
+        },
+        {
+          "ordre": 9,
+          "titre": "Respecter les règles du titre de séjour",
+          "description": "Prévenir la Direction générale de l'immigration en cas de chômage et de reprise d'emploi. Avec une carte bleue, un changement d'employeur doit être notifié avant, et le ministre a 30 jours pour s'y opposer. De nouvelles règles sur le changement d'employeur des salariés attendent l'entrée en vigueur du projet de loi n° 8586 sur le permis unique.",
+          "documents": ["Titre de séjour", "Nouveau contrat en cas de changement"],
+          "ou": "Direction générale de l'immigration (immigration.public@mai.etat.lu)",
+          "cout": { "montant": null, "devise": "", "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/salarie/salarie-pays-tiers.html" }
+        }
+      ],
+      "autres_voies": [
+        {
+          "nom": "Carte bleue européenne (salarié hautement qualifié)",
+          "resume": "Pour un emploi hautement qualifié bien payé. La liste de pièces ne demande pas de certificat de l'ADEM.",
+          "conditions": [
+            "Contrat de travail d'au moins six mois pour un emploi hautement qualifié.",
+            "Salaire annuel brut d'au moins 65 652 EUR (salaire annuel brut moyen fixé par règlement, valeur 2026).",
+            "Diplômes et qualifications professionnelles pour le poste, ou preuves d'expérience professionnelle.",
+            "Casier judiciaire de moins de trois mois, passeport, assurance maladie de voyage."
+          ],
+          "delai": "Aucun délai de réponse publié sur la page officielle.",
+          "cout": "Frais de service TLScontact 43,10 EUR ; titre de séjour 80 EUR ; frais de visa D non confirmés.",
+          "sources": ["https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/hautement-qualifie/salarie-hautement-qualifie.html", "https://mae.gouvernement.lu/dam-assets/services-aux-citoyens/visa-long-sejour/fr/checklist/checklist-visa-d-02-carte-bleue-europeenne-fr.pdf"]
+        },
+        {
+          "nom": "Jeune au pair",
+          "resume": "Séjour dans une famille d'accueil agréée, pour les jeunes de 18 à 30 ans.",
+          "conditions": [
+            "Avoir entre 18 et 30 ans.",
+            "Famille d'accueil qui a fait les démarches auprès du Service national de la jeunesse.",
+            "Casier judiciaire de moins de trois mois, passeport, assurance maladie de voyage."
+          ],
+          "delai": "Réponse en principe en 60 jours au plus.",
+          "cout": "Frais de service TLScontact 43,10 EUR ; titre de séjour 80 EUR.",
+          "sources": ["https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/jeune-au-pair/au-pair-tiers.html"]
+        }
+      ],
+      "motifs_refus": [
+        "Pas de certificat de l'ADEM, ou certificat demandé pour une offre déjà clôturée.",
+        "Salaire inférieur au salaire social minimum, ou inférieur à 65 652 EUR par an pour une carte bleue.",
+        "Employeur non établi légalement au Luxembourg.",
+        "Dossier incomplet : il n'est pas transmis au Luxembourg.",
+        "Demande déposée après l'entrée au Luxembourg : irrecevable.",
+        "Faux contrat ou faux diplômes."
+      ],
+      "conseils_terrain": [
+        { "texte": "Viser d'abord les métiers de la liste officielle des métiers très en pénurie : l'employeur reçoit son certificat de l'ADEM en 5 jours ouvrables, sans recherche de candidats locaux.", "source": "https://guichet.public.lu/fr/entreprises/ressources-humaines/recrutement/recherche-candidat/vacance-poste-adem.html" },
+        { "texte": "Créer un profil sur Work in Luxembourg : ce portail de l'ADEM met en relation les employeurs avec des candidats étrangers, mais seulement pour les métiers très en pénurie.", "source": "https://adem.public.lu/fr/mobilite-internationale/wil.html" },
+        { "texte": "Ne pas entrer au Luxembourg avec un visa de court séjour pour y chercher du travail puis demander un titre de séjour : la demande faite sur place est irrecevable.", "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/salarie/salarie-pays-tiers.html" },
+        { "texte": "Le JobBoard de l'ADEM a été remis en ligne dans une nouvelle version le 28 octobre 2026 après un incident de sécurité : vérifier qu'il fonctionne avant de s'y fier.", "source": "https://adem.public.lu/fr.html" }
+      ],
+      "arnaques": [
+        "Fausses offres d'emploi au Luxembourg qui demandent de payer le contrat, le « certificat ADEM » ou le visa : le certificat est demandé par l'employeur, pas acheté par le candidat.",
+        "Agents qui proposent encore de « faire l'AST » : cette procédure a été remplacée par le visa D le 1er octobre 2026.",
+        "Employeurs introuvables au registre de commerce luxembourgeois : vérifier que l'entreprise existe et qu'elle a une autorisation d'établissement.",
+        "Promesse d'un visa de court séjour « à transformer sur place » en titre de travail : c'est impossible."
+      ],
+      "sources_officielles": [
+        "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/salarie/salarie-pays-tiers.html",
+        "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/hautement-qualifie/salarie-hautement-qualifie.html",
+        "https://mae.gouvernement.lu/dam-assets/services-aux-citoyens/visa-long-sejour/fr/checklist/checklist-visa-d-01-travailleur-salarie-fr.pdf",
+        "https://mae.gouvernement.lu/dam-assets/services-aux-citoyens/visa-long-sejour/fr/checklist/checklist-visa-d-02-carte-bleue-europeenne-fr.pdf",
+        "https://guichet.public.lu/fr/entreprises/ressources-humaines/recrutement/recherche-candidat/vacance-poste-adem.html",
+        "https://guichet.public.lu/fr/citoyens/outils/parametres-sociaux.html",
+        "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/autres/premier-titre-sejour.html",
+        "https://mae.gouvernement.lu/fr/services-aux-citoyens/visa-immigration.html",
+        "https://adem.public.lu/fr/mobilite-internationale/wil.html",
+        "https://cameroon.diplomatie.belgium.be/fr/venir-en-belgique/visa-pour-la-belgique"
+      ]
+    },
+    {
+      "projet": "LANGUE",
+      "nom_visa": "Pas de titre de séjour propre aux cours de langue : visa Schengen de court séjour (type C) pour un cours de moins de 90 jours",
+      "resume": "Le Luxembourg n'a pas de catégorie de séjour « cours de langue » : la liste officielle des titres de séjour ne contient que salarié, étudiant du supérieur, chercheur, au pair, stagiaire, élève, volontaire et quelques autres. Pour un cours court, il faut un visa Schengen, demandé chez TLScontact pour l'ambassade de Belgique. Pour rester plus de 90 jours et apprendre les langues du pays, les seules voies sont les études supérieures ou le séjour au pair (18 à 30 ans). C'est une destination peu adaptée à un simple séjour linguistique.",
+      "conditions": [
+        "Séjour de 90 jours au plus sur 180 jours.",
+        "Inscription à un cours et preuve du but du voyage.",
+        "Hébergement, billet aller-retour et moyens d'existence prouvés (relevés bancaires) ou engagement de prise en charge d'un résident du Luxembourg.",
+        "Assurance maladie couvrant la durée du voyage.",
+        "Demande déposée au moins 15 jours et au plus six mois avant le voyage.",
+        "Plus de 90 jours : passer par le visa D « étudiant » ou « jeune au pair »."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "EUR",
+        "detail": "Aucun montant fixe publié. Il faut prouver des moyens d'existence suffisants pour le séjour et le retour (relevés de compte, cartes de crédit) ou présenter un engagement de prise en charge légalisé d'une personne qui réside au Luxembourg.",
+        "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/autres/entree-visa.html"
+      },
+      "frais_visa": {
+        "montant": 90,
+        "devise": "EUR",
+        "detail": "Visa de court séjour : 90 EUR, soit 59 400 XAF chez TLScontact ; 45 EUR (29 700 XAF) de 6 à 12 ans. Payable seulement en XAF, au taux fixé par le consulat. Non remboursé en cas de refus.",
+        "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de service TLScontact, obligatoires (28 500 XAF)", "montant": 43.1, "devise": "EUR", "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees" },
+        { "libelle": "Frais d'inscription aux cours de l'Institut national des langues : indiqués pour chaque cours sur le portail MyINL", "montant": null, "devise": "EUR", "source": "https://www.inll.lu/fr/cours-de-langue/" }
+      ],
+      "delai_jours": {
+        "officiel": 15,
+        "terrain": null,
+        "detail": "Décision en 15 jours calendaires à partir du dépôt ; jusqu'à 45 jours si un examen plus poussé ou des pièces en plus sont nécessaires. Le délai pour obtenir un rendez-vous chez TLScontact s'ajoute.",
+        "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/autres/entree-visa.html"
+      },
+      "test_langue": "Aucun.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir un cours de moins de 90 jours et s'inscrire",
+          "description": "Trouver une école et obtenir une confirmation d'inscription avec les dates. L'Institut national des langues (INL) ouvre le choix des cours en septembre et en février, après un test de niveau et un entretien pour les nouveaux inscrits.",
+          "documents": ["Confirmation d'inscription au cours"],
+          "ou": "En ligne auprès de l'école",
+          "cout": { "montant": null, "devise": "", "source": "https://www.inll.lu/fr/cours-de-langue/" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Réunir les preuves du voyage",
+          "description": "Réservation d'hébergement, billet aller-retour, relevés bancaires et bulletins de salaire des trois derniers mois, assurance maladie de voyage. Si un résident du Luxembourg vous prend en charge, il fait légaliser un engagement de prise en charge et le fait approuver par le bureau des passeports du ministère ; ce document est gratuit et valable six mois.",
+          "documents": ["Passeport", "Inscription au cours", "Hébergement", "Billet aller-retour", "Relevés bancaires", "Assurance"],
+          "ou": "Chez soi",
+          "cout": { "montant": null, "devise": "", "source": "https://mae.gouvernement.lu/fr/services-aux-citoyens/visa-immigration.html" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Remplir Visa On Web et prendre rendez-vous chez TLScontact",
+          "description": "Remplir le formulaire sur Visa On Web, l'imprimer et le signer, puis cliquer sur la prise de rendez-vous pour être renvoyé vers TLScontact. Payer les frais de service en ligne.",
+          "documents": ["Formulaire Visa On Web signé"],
+          "ou": "En ligne",
+          "cout": { "montant": 43.1, "devise": "EUR", "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-process" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Déposer le dossier et payer le visa",
+          "description": "Se présenter en personne au centre TLScontact avec le dossier complet. Au Cameroun, la Belgique représente le Luxembourg : c'est elle qui traite la demande de court séjour.",
+          "documents": ["Formulaire", "Passeport", "Toutes les preuves du voyage"],
+          "ou": "TLScontact Yaoundé (Platinium Building, Bastos) ou Douala (Douala Grand Mall)",
+          "cout": { "montant": 59400, "devise": "XAF", "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees" }
+        }
+      ],
+      "motifs_refus": [
+        "But du séjour peu crédible ou cours trop léger pour justifier le voyage.",
+        "Moyens financiers insuffisants.",
+        "Doute sur le retour au Cameroun.",
+        "Projet réel de s'installer : un visa de court séjour n'est pas accepté si le but est de s'établir."
+      ],
+      "conseils_terrain": [
+        { "texte": "Pour apprendre le français, l'allemand ou l'anglais plus de trois mois, le Luxembourg n'offre pas de visa adapté : regarder plutôt l'Allemagne, la France ou la Belgique, ou passer par des études supérieures au Luxembourg.", "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers.html" }
+      ],
+      "arnaques": [
+        "Agents qui vendent un « visa de cours de langue longue durée » pour le Luxembourg : ce titre n'existe pas.",
+        "Fausses inscriptions à des écoles de langue."
+      ],
+      "sources_officielles": [
+        "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers.html",
+        "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/autres/entree-visa.html",
+        "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees",
+        "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/jeune-au-pair/au-pair-tiers.html",
+        "https://www.inll.lu/fr/cours-de-langue/"
+      ]
+    },
+    {
+      "projet": "TOURISME",
+      "nom_visa": "Visa Schengen de court séjour (type C) pour le Luxembourg, demandé auprès de la Belgique qui représente le Luxembourg au Cameroun",
+      "resume": "Pour un séjour de 90 jours au plus : tourisme, visite familiale ou voyage d'affaires. Le Luxembourg n'a pas d'ambassade au Cameroun ; c'est l'ambassade de Belgique à Yaoundé qui reçoit et traite les demandes, par son prestataire TLScontact à Yaoundé et à Douala. Le Luxembourg doit être la destination principale du voyage. Le dossier doit surtout prouver le but du voyage, les moyens et le retour au Cameroun.",
+      "conditions": [
+        "Passeport valable au moins trois mois après la fin du visa demandé.",
+        "Justificatif du but du voyage : invitation de l'hôte ou programme touristique, lettre d'invitation officielle pour un voyage d'affaires.",
+        "Réservation de logement et billet d'avion aller-retour.",
+        "Moyens d'existence : bulletins de salaire et relevés bancaires des trois derniers mois, ou engagement de prise en charge légalisé d'une personne qui réside au Luxembourg (facultatif mais fortement conseillé).",
+        "Assurance maladie de voyage couvrant toute la durée du séjour (le code des visas Schengen fixe une couverture d'au moins 30 000 EUR).",
+        "Preuve de séjour légal au Cameroun pour les étrangers.",
+        "Demande déposée au moins 15 jours calendaires et au plus six mois avant le voyage."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "EUR",
+        "detail": "Aucun montant par jour n'est publié sur les pages lues. L'ambassade de Belgique demande les bulletins de salaire et les relevés bancaires des trois derniers mois. L'engagement de prise en charge d'un résident du Luxembourg, gratuit et valable six mois après approbation, est reconnu comme preuve de moyens.",
+        "source": "https://cameroon.diplomatie.belgium.be/fr/venir-en-belgique/visa-pour-la-belgique"
+      },
+      "frais_visa": {
+        "montant": 90,
+        "devise": "EUR",
+        "detail": "59 400 XAF chez TLScontact ; 45 EUR (29 700 XAF) pour les enfants de 6 à 12 ans ; gratuit avant 6 ans. Payable seulement en XAF, au taux fixé par le consulat. Non remboursé en cas de refus.",
+        "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de service TLScontact, obligatoires, payés en ligne à la prise de rendez-vous (28 500 XAF)", "montant": 43.1, "devise": "EUR", "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees" },
+        { "libelle": "Engagement de prise en charge par un résident du Luxembourg : gratuit", "montant": 0, "devise": "EUR", "source": "https://mae.gouvernement.lu/fr/services-aux-citoyens/visa-immigration.html" }
+      ],
+      "delai_jours": {
+        "officiel": 15,
+        "terrain": null,
+        "detail": "Décision en 15 jours calendaires à partir du dépôt ; jusqu'à 45 jours si des pièces en plus sont demandées. Le délai pour obtenir un rendez-vous chez TLScontact s'ajoute. La demande déposée auprès de la Belgique est traitée par la Belgique seule : c'est à elle qu'il faut s'adresser pour le suivi.",
+        "source": "https://mae.gouvernement.lu/fr/services-aux-citoyens/visa-immigration.html"
+      },
+      "test_langue": "Aucun.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Demander une invitation ou un engagement de prise en charge",
+          "description": "Si une personne vous reçoit au Luxembourg, elle peut remplir un engagement de prise en charge, faire légaliser sa signature à sa commune et le faire approuver par le bureau des passeports, visas et légalisations (possible en ligne sur MyGuichet.lu). Ce document est gratuit, valable six mois et pour un seul voyage ; il ne garantit pas le visa.",
+          "documents": ["Engagement de prise en charge approuvé", "Lettre d'invitation"],
+          "ou": "Au Luxembourg, par l'hôte",
+          "cout": { "montant": 0, "devise": "EUR", "source": "https://mae.gouvernement.lu/fr/services-aux-citoyens/visa-immigration.html" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Réunir le dossier",
+          "description": "Préparer les preuves du but du voyage, du logement, du billet aller-retour, des moyens et des attaches au Cameroun, plus l'assurance de voyage.",
+          "documents": ["Passeport", "Invitation ou programme touristique", "Réservation de logement", "Billet aller-retour", "Bulletins de salaire et relevés bancaires des trois derniers mois", "Assurance maladie de voyage"],
+          "ou": "Chez soi",
+          "cout": { "montant": null, "devise": "", "source": "https://cameroon.diplomatie.belgium.be/fr/venir-en-belgique/visa-pour-la-belgique" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Remplir le formulaire Visa On Web",
+          "description": "Remplir le formulaire en ligne avant de prendre rendez-vous. Une fois validé, l'imprimer et le signer.",
+          "documents": ["Formulaire Visa On Web signé"],
+          "ou": "En ligne : visaonweb.diplomatie.be",
+          "cout": { "montant": null, "devise": "", "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-process" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Prendre rendez-vous chez TLScontact",
+          "description": "Depuis Visa On Web, cliquer sur la prise de rendez-vous pour arriver sur le site de TLScontact, choisir Yaoundé ou Douala et payer les frais de service en ligne.",
+          "documents": ["Numéro de dossier Visa On Web"],
+          "ou": "En ligne : site de TLScontact Cameroun",
+          "cout": { "montant": 43.1, "devise": "EUR", "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Déposer le dossier et payer le visa",
+          "description": "Se présenter en personne au centre, remettre le dossier, donner ses empreintes et payer les frais de visa en XAF.",
+          "documents": ["Formulaire signé", "Passeport", "Dossier complet"],
+          "ou": "TLScontact Yaoundé (Platinium Building, 1er étage, face à l'hôtel Le Diplomate, Bastos ; du lundi au vendredi de 8 h à 16 h) ou TLScontact Douala (Douala Grand Mall, rez-de-chaussée, près de l'aéroport)",
+          "cout": { "montant": 59400, "devise": "XAF", "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Recevoir la décision, voyager et rentrer à temps",
+          "description": "L'ambassade de Belgique informe elle-même du résultat. En cas de refus, un recours est possible dans les trois mois. Depuis le 10 avril 2026, le système européen EES enregistre chaque entrée et chaque sortie : tout dépassement est visible. Un visa de court séjour ne permet pas de s'installer.",
+          "documents": ["Passeport avec visa", "Assurance", "Preuves d'hébergement et de moyens"],
+          "ou": "TLScontact puis frontière Schengen",
+          "cout": { "montant": null, "devise": "", "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmDLA2be/news" }
+        }
+      ],
+      "motifs_refus": [
+        "But du voyage mal prouvé.",
+        "Moyens d'existence insuffisants.",
+        "Doute sur le retour au Cameroun.",
+        "Le Luxembourg n'est pas la destination principale du voyage.",
+        "Assurance absente ou non conforme.",
+        "Faux documents."
+      ],
+      "conseils_terrain": [
+        { "texte": "Faire remplir un engagement de prise en charge par l'hôte au Luxembourg : il n'est pas obligatoire, mais le site officiel le recommande fortement.", "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/autres/entree-visa.html" },
+        { "texte": "Pour le suivi du dossier, écrire à l'ambassade de Belgique à Yaoundé et non au Luxembourg : la demande de court séjour est traitée par la Belgique seule.", "source": "https://mae.gouvernement.lu/fr/services-aux-citoyens/visa-immigration.html" }
+      ],
+      "arnaques": [
+        "Faux engagements de prise en charge ou fausses invitations vendus par des agents.",
+        "Paiement de rendez-vous hors du site de TLScontact : les frais de service se paient seulement en ligne pendant la prise de rendez-vous.",
+        "Agents qui promettent de déposer le dossier à votre place : la présence en personne est demandée."
+      ],
+      "sources_officielles": [
+        "https://mae.gouvernement.lu/en/missions-diplomatiques/missions-diplomatiques-et-consulaires-luxembourgeoises/cameroun.html",
+        "https://mae.gouvernement.lu/fr/services-aux-citoyens/visa-immigration.html",
+        "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/autres/entree-visa.html",
+        "https://cameroon.diplomatie.belgium.be/fr/venir-en-belgique/visa-pour-la-belgique",
+        "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees",
+        "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/address-opening-hours",
+        "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmDLA2be/address-opening-hours"
+      ]
+    }
+  ],
+  "cv": {
+    "format": "CV d'une à deux pages avec lettre de candidature, dans la langue de l'annonce",
+    "regles": [
+      "Photo : oui en général, une photo professionnelle.",
+      "Longueur : une à deux pages.",
+      "Contenu : formation, expérience professionnelle, compétences, langues, informatique, centres d'intérêt.",
+      "Langue : celle de l'annonce. Candidature spontanée : en français, ou en anglais pour une grande entreprise internationale.",
+      "Niveaux de langue : indiquer les niveaux réels, ils sont vérifiés.",
+      "Lettre de candidature personnalisée pour chaque poste : montrer que l'on a compris le poste et pourquoi on choisit cette entreprise.",
+      "Atout fort : maîtriser au moins deux langues, dont une langue officielle du pays (français, allemand, luxembourgeois)."
+    ],
+    "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-luxembourg_en"
+  },
+  "portails_emploi": [
+    { "nom": "Work in Luxembourg (portail de l'ADEM pour les talents étrangers)", "url": "https://workinluxembourg.com/", "note": "Ouvert aux étrangers. Offres seulement dans les métiers très en pénurie ; les employeurs y cherchent des profils hors Union européenne. Offres : https://jobs.workinluxembourg.com/offers?page=0" },
+    { "nom": "JobBoard de l'ADEM (agence pour le développement de l'emploi)", "url": "https://adem.public.lu/fr/jobboard.html", "note": "Offres déclarées à l'ADEM par les employeurs. Nouvelle version en ligne depuis le 28 octobre 2026. Pas de filtre pour le parrainage de visa." },
+    { "nom": "EURES (portail européen de l'emploi)", "url": "https://eures.europa.eu/index_fr", "note": "Les employeurs luxembourgeois peuvent y diffuser leurs offres via l'ADEM. Pensé d'abord pour les citoyens européens." },
+    { "nom": "jobs.lu", "url": "https://fr.jobs.lu", "note": "Site privé cité par EURES. Offres en français, anglais et allemand. Pas de filtre visa." },
+    { "nom": "Guichet.lu, rubrique immigration", "url": "https://guichet.public.lu/fr/citoyens/immigration.html", "note": "Pas un site d'offres : la référence officielle pour les conditions de séjour et les formulaires." }
+  ],
+  "installation": [
+    { "titre": "Déclaration d'arrivée à la commune", "texte": "Dans les trois jours après l'arrivée, se présenter à la commune de résidence avec le passeport et le visa D, et un justificatif de domicile si l'on en a un. La date de cette déclaration fixe en principe le début du titre de séjour.", "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/autres/premier-titre-sejour.html" },
+    { "titre": "Contrôle médical", "texte": "Le plus tôt possible : examen chez un médecin généraliste établi au Luxembourg et dépistage de la tuberculose (laboratoire avec ordonnance ou Ligue médico-sociale). Le certificat est envoyé directement à la Direction générale de l'immigration.", "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/autres/premier-titre-sejour.html" },
+    { "titre": "Titre de séjour", "texte": "Demande sur MyGuichet.lu ou par courrier, au plus tard trois mois avant la fin du visa D, avec la copie du passeport, la déclaration d'arrivée et la preuve de logement. Après accord : taxe de 80 EUR, rendez-vous pour la photo et les empreintes, puis retrait de la carte une semaine plus tard.", "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/autres/premier-titre-sejour.html" },
+    { "titre": "Logement", "texte": "Le logement est cher et rare. Le propriétaire demande en général une garantie qui ne peut pas dépasser trois mois de loyer. Sans adresse légale, aucun titre de séjour n'est délivré. Les prix par commune sont publiés par l'Observatoire de l'habitat.", "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-luxembourg_en" },
+    { "titre": "Salaire minimum", "texte": "Depuis le 1er juin 2026 : 2 771,33 EUR brut par mois pour un salarié non qualifié de 18 ans et plus, 3 325,59 EUR pour un salarié qualifié. Ces montants suivent l'indice des salaires.", "source": "https://guichet.public.lu/fr/citoyens/outils/parametres-sociaux.html" },
+    { "titre": "Départ ou absence longue", "texte": "Pour quitter le Luxembourg plus de six mois, prévenir la Direction générale de l'immigration par e-mail et faire une déclaration de départ à la commune.", "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/luxembourg/autres/premier-titre-sejour.html" }
+  ],
+  "points_incertains": [
+    "Frais du visa D luxembourgeois déposé au Cameroun : non confirmés. TLScontact affiche 250 EUR (165 000 XAF) pour les visas de long séjour, tarif belge en vigueur depuis le 1er juillet 2026, sans préciser s'il s'applique aux demandes pour le Luxembourg. Les pages luxembourgeoises lues ne donnent que le tarif du visa de court séjour (90 EUR).",
+    "Ressources de l'étudiant : le montant de 1 555,52 EUR par mois est un calcul (80 % de 1 944,40 EUR, REVIS d'un adulte seul au 1er juin 2026). Les pages officielles ne donnent que la règle des 80 % ; le montant suit l'indice et peut changer.",
+    "Seuil de la carte bleue : la page Guichet.lu affiche deux chiffres, 65.562 et 65.652 euros. La liste de pièces du ministère des Affaires étrangères confirme 65 652 EUR, retenu ici. Le seuil 2027 n'est pas encore publié.",
+    "Délai de réponse pour le travailleur salarié et la carte bleue : absent des pages officielles depuis la réforme du 1er octobre 2026 (seul l'étudiant a un délai écrit de 60 jours).",
+    "Délai d'attente pour un rendez-vous chez TLScontact à Yaoundé et à Douala : non trouvé.",
+    "Aucun témoignage de terrain (vidéos, forums) n'a pu être recueilli pour le Luxembourg : la réforme date du 1er octobre 2026 et les outils de recherche étaient limités pendant ce travail. Les conseils viennent donc des pages officielles.",
+    "Le site de l'Université du Luxembourg bloque la lecture automatique : dates limites pour les candidats hors Union européenne, niveaux de langue exigés et frais exacts par programme à vérifier sur uni.lu. Les frais retenus (400 EUR par semestre, 100 EUR de dossier) viennent du portail officiel du ministère de l'Enseignement supérieur, mis à jour le 8 avril 2026.",
+    "Le portail officiel mengstudien.public.lu parlait encore d'autorisation de séjour temporaire en novembre 2026 : cette partie n'est plus à jour.",
+    "Projet de loi n° 8586 sur le permis unique : des règles nouvelles (premier titre de deux ans au plus, changement d'employeur après six mois) sont annoncées mais pas encore en vigueur.",
+    "Montant minimum de l'assurance pour le visa D et montant par jour pour le visa de court séjour : non précisés sur les pages luxembourgeoises et belges lues.",
+    "Lieu exact où demander le casier judiciaire au Cameroun et son coût : non vérifiés ici, à reprendre dans la fiche des démarches locales du Cameroun."
+  ]
+}

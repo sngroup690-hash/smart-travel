@@ -57,6 +57,11 @@ export type Montant = {
   unite?: "total" | "jour" | "mois";
   /** Vrai quand la règle officielle ne demande aucune somme (visa de travail : c'est le contrat qui compte). */
   nonExige?: boolean;
+  /** Vrai quand des fonds sont demandés mais que le pays ne publie aucun chiffre. */
+  sansMontantFixe?: boolean;
+  /** Durée retenue par défaut, et durée maximale comptée par la règle (montants par jour ou par mois). */
+  dureeDefaut?: number;
+  dureeMax?: number;
 };
 
 export type Delai = { officiel: number | null; terrain: number | null; detail?: string; source?: string };

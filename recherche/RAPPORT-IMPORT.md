@@ -1,17 +1,15 @@
 # Rapport d'import Smart TRAVEL
 
-Fait le 2026-11-15 12:25.
+Fait le 2026-11-15 12:37.
 
 ## AU.json
 
-4 parcours, 29 étapes. Empreinte 0480c2cb87e111b22b69888abc074544.
+4 parcours, 29 étapes. Empreinte a16ef3469214eb433c8eb5022624dd9c.
 
 - (info) AU/ETUDES : fonds lus comme 29710 AUD, en tout
 - (info) AU/TRAVAIL : fonds lus comme non exigés
-- (info) AU/LANGUE : fonds lus comme null AUD, en tout
-- AU/LANGUE : preuve de fonds non chiffrée
-- (info) AU/TOURISME : fonds lus comme null AUD, en tout
-- AU/TOURISME : preuve de fonds non chiffrée
+- (info) AU/LANGUE : fonds lus comme sans montant fixe
+- (info) AU/TOURISME : fonds lus comme sans montant fixe
 
 ## BE.json
 
@@ -24,13 +22,12 @@ Fait le 2026-11-15 12:25.
 
 ## CA.json
 
-4 parcours, 30 étapes. Empreinte cd880b45f04bc8e9db9648ab3c23eeb5.
+4 parcours, 30 étapes. Empreinte 3b14ea3a549481c09744e31b02eb49ba.
 
 - (info) CA/ETUDES : fonds lus comme 23448 CAD, en tout
 - (info) CA/TRAVAIL : fonds lus comme 15263 CAD, en tout
-- (info) CA/LANGUE : fonds lus comme non exigés
-- (info) CA/TOURISME : fonds lus comme null CAD, en tout
-- CA/TOURISME : preuve de fonds non chiffrée
+- (info) CA/LANGUE : fonds lus comme sans montant fixe
+- (info) CA/TOURISME : fonds lus comme sans montant fixe
 
 ## CN.json
 
@@ -43,32 +40,30 @@ Fait le 2026-11-15 12:25.
 
 ## DE.json
 
-4 parcours, 29 étapes. Empreinte 72f3cdfbc6f729f82d09c9937aaa11d8.
+4 parcours, 29 étapes. Empreinte 21de11b02ebd6e2e559601e713a209bf.
 
 - (info) DE/ETUDES : fonds lus comme 11904 EUR, en tout
 - (info) DE/TRAVAIL : fonds lus comme non exigés
-- (info) DE/LANGUE : fonds lus comme 1091 EUR, par mois
-- (info) DE/TOURISME : fonds lus comme non exigés
+- (info) DE/LANGUE : fonds lus comme 1091 EUR, par mois (6 par défaut)
+- (info) DE/TOURISME : fonds lus comme sans montant fixe
 
 ## FR.json
 
-4 parcours, 28 étapes. Empreinte e6858c8c8b81040689499d4ae6540b7a.
+4 parcours, 28 étapes. Empreinte 4b3328d8609d10353f784850fb80c727.
 
 - (info) FR/ETUDES : fonds lus comme 10530 EUR, en tout
 - (info) FR/TRAVAIL : fonds lus comme non exigés
-- (info) FR/LANGUE : fonds lus comme 877.5 EUR, par mois
+- (info) FR/LANGUE : fonds lus comme 877.5 EUR, par mois (6 par défaut)
 - (info) FR/TOURISME : fonds lus comme 65 EUR, par jour
 
 ## GB.json
 
-4 parcours, 29 étapes. Empreinte 3e732bbc1f4ced822f20922d51c6f0cc.
+4 parcours, 29 étapes. Empreinte 7f7d2528a52b62765536417fa9c3c9e2.
 
-- (info) GB/ETUDES : fonds lus comme 1171 GBP, par mois
+- (info) GB/ETUDES : fonds lus comme 1171 GBP, par mois (9 par défaut)
 - (info) GB/TRAVAIL : fonds lus comme 1270 GBP, en tout
-- (info) GB/LANGUE : fonds lus comme null GBP, en tout
-- GB/LANGUE : preuve de fonds non chiffrée
-- (info) GB/TOURISME : fonds lus comme null GBP, en tout
-- GB/TOURISME : preuve de fonds non chiffrée
+- (info) GB/LANGUE : fonds lus comme sans montant fixe
+- (info) GB/TOURISME : fonds lus comme sans montant fixe
 
 ## IT.json
 
@@ -80,6 +75,17 @@ Fait le 2026-11-15 12:25.
 - IT/LANGUE : preuve de fonds non chiffrée
 - (info) IT/TOURISME : fonds lus comme null EUR, en tout
 - IT/TOURISME : preuve de fonds non chiffrée
+
+## LU.json
+
+4 parcours, 27 étapes. Empreinte da9f94c198118ed26478314f6cecf422.
+
+- (info) LU/ETUDES : fonds lus comme 1555.52 EUR, par mois (12 par défaut)
+- LU/ETUDES : frais de visa non chiffrés
+- (info) LU/TRAVAIL : fonds lus comme non exigés
+- LU/TRAVAIL : frais de visa non chiffrés
+- (info) LU/LANGUE : fonds lus comme sans montant fixe
+- (info) LU/TOURISME : fonds lus comme sans montant fixe
 
 ## TR.json
 

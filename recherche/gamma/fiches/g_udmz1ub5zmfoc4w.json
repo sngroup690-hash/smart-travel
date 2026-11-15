@@ -1,0 +1,781 @@
+{
+  "id": "g_udmz1ub5zmfoc4w",
+  "titre": "Mise à Jour 2026 - Luxembourg : correctif et complément officiel à ton Guide Luxembourg",
+  "url": "https://gamma.app/docs/Mise-a-Jour-2026-Luxembourg-yuvsg13d29wrylu",
+  "date_du_livre": "Mise à Jour Mai 2026 (écrit dans le livre)",
+  "pays": [
+    "LU"
+  ],
+  "projets": [
+    "TRAVAIL",
+    "ETUDES"
+  ],
+  "resume": "Correctif de 35 cartes (annoncé « 30 pages ») offert aux acheteurs du Guide Luxembourg, signé Frank SIMO, fondateur de NextLevel Studio, et dit « vérifié sur sources officielles » en mai 2026. Il corrige une idée fausse : un Africain qui vit en Afrique ne peut pas s'inscrire à l'ADEM ; tout passe d'abord par un employeur. Il donne la procédure en 9 étapes avec délais et frais (autorisation de séjour 80 €, visa D 50 € à l'ambassade belge, titre biométrique 80 €), le test du marché du travail de 3 semaines et le certificat ADEM. Il liste les secteurs en pénurie, les salaires minimums, le coût de la vie, les sites d'emploi, les cabinets et les grands employeurs. Il ajoute trois autres voies (étudiant, Carte bleue européenne, regroupement familial), un plan en 90 jours et des modèles d'emails et de CV Europass.",
+  "plan": [
+    "Carte 1 : Mise à Jour 2026 - Luxembourg (couverture)",
+    "Carte 2 : Un mot de Frank SIMO (message du fondateur)",
+    "Carte 3 : Plan général - 5 parties, 30 pages",
+    "Partie 1, chapitre 1 (cartes 4 à 7) : La vérité sur l'ADEM en 2026 ; Qui peut s'inscrire à l'ADEM ? ; Les « inscrits volontaires » non-résidents : qui sont-ils ? ; Alors, l'ADEM, ça sert à quoi pour toi ?",
+    "Partie 2, chapitre 2 (cartes 8 à 10) : La VRAIE procédure 2026, vue d'ensemble ; Les 9 étapes officielles vérifiées ; Documents officiels pour l'autorisation de séjour",
+    "Partie 2, chapitre 3 (cartes 11 et 12) : Le rôle EXACT de l'ADEM dans ta procédure ; Le test du marché du travail, mécanisme clé (certificat ADEM, exception Carte bleue européenne)",
+    "Partie 3, chapitre 4 (cartes 13 à 15) : Les secteurs en pénurie au Luxembourg 2026 ; Panorama des métiers en tension ; Salaires et coût de la vie au Luxembourg 2026",
+    "Partie 3, chapitre 5 (cartes 16 à 19) : Les meilleures plateformes pour postuler depuis l'Afrique ; Plateformes prioritaires ; Cabinets de recrutement et employeurs directs ; Template email de candidature spontanée",
+    "Partie 4, chapitre 6 (cartes 20 à 22) : Demande de visa D pas à pas ; Ambassades belges compétentes pour le visa D Luxembourg ; Documents et informations clés pour le visa D",
+    "Partie 4, chapitre 7 (cartes 23 à 25) : Tes 30 premiers jours au Luxembourg ; Le calendrier des formalités à l'arrivée ; S'inscrire à l'ADEM une fois résident",
+    "Partie 5, bonus (cartes 26 à 29) : La voie ÉTUDIANT ; Voie étudiant : avantages, conditions et universités ; La voie CARTE BLEUE EUROPÉENNE ; La voie REGROUPEMENT FAMILIAL",
+    "Carte 30 : Conclusion - L'ADEM n'est pas la porte d'entrée. L'employeur si.",
+    "Carte 31 : Ton plan d'action en 90 jours",
+    "Carte 32 : Annexes bonus - Ressources officielles",
+    "Carte 33 : Annexe 2 - Tableau récapitulatif des coûts officiels 2026",
+    "Carte 34 : Annexe 3 - CV format Luxembourg (Europass)",
+    "Carte 35 : Annexe 4 - Templates emails de candidature (français et anglais)"
+  ],
+  "etapes": [
+    {
+      "ordre": 1,
+      "titre": "Trouver un employeur luxembourgeois depuis l'Afrique",
+      "description": "Étape la plus difficile et la plus décisive (1 à 6 mois). Viser les secteurs en pénurie, postuler sur plusieurs canaux, contacter les cabinets de recrutement et envoyer des candidatures spontanées. Faire reconnaître ses diplômes dans les 30 premiers jours.",
+      "documents": [
+        "CV au format Europass (PDF)",
+        "Lettre de motivation",
+        "Profil LinkedIn complet",
+        "Diplômes et reconnaissance des diplômes (NARIC Europe)"
+      ],
+      "ou": "Moovijob.com, Jobs.lu, Jobfinder.lu, Eures.eu, LinkedIn, Indeed.lu, Stepstone.lu, Cff.lu ; cabinets Adecco, Manpower, Hays, Robert Walters, Michael Page, Greenfield ; pages « Carrières » des grands employeurs"
+    },
+    {
+      "ordre": 2,
+      "titre": "Laisser l'employeur déclarer le poste vacant à l'ADEM",
+      "description": "L'employeur fait la déclaration de poste vacant depuis le Luxembourg (1 jour). Cette étape se fait sans le candidat.",
+      "documents": [],
+      "ou": "ADEM, par l'employeur"
+    },
+    {
+      "ordre": 3,
+      "titre": "Attendre le test du marché du travail européen",
+      "description": "L'ADEM cherche d'abord un candidat parmi les résidents et les frontaliers de l'Union européenne pendant 3 semaines. Dans les secteurs en pénurie, le test aboutit presque toujours au certificat.",
+      "documents": [],
+      "ou": "ADEM"
+    },
+    {
+      "ordre": 4,
+      "titre": "Faire délivrer le certificat ADEM à l'employeur",
+      "description": "Si personne n'est trouvé, l'ADEM remet un certificat à l'employeur, pas au candidat. Il est valable 6 mois. Sans lui, la demande d'autorisation de séjour est refusée d'office.",
+      "documents": [
+        "Original du certificat ADEM délivré à l'employeur"
+      ],
+      "ou": "ADEM"
+    },
+    {
+      "ordre": 5,
+      "titre": "Signer le contrat de travail",
+      "description": "Le candidat et l'employeur signent et datent le contrat (1 jour).",
+      "documents": [
+        "Contrat de travail signé et daté"
+      ],
+      "ou": "Avec l'employeur"
+    },
+    {
+      "ordre": 6,
+      "titre": "Demander l'autorisation de séjour temporaire depuis l'Afrique",
+      "description": "Envoyer le dossier complet par courrier (délai 2 à 3 mois, 80 €). Tout document manquant entraîne un refus automatique, le plus souvent sans pouvoir compléter ensuite.",
+      "documents": [
+        "Passeport en cours de validité (minimum 6 mois de validité restante)",
+        "Photos d'identité format européen",
+        "Acte de naissance avec apostille",
+        "Casier judiciaire (moins de 3 mois)",
+        "Contrat de travail signé et daté",
+        "Original du certificat ADEM délivré à l'employeur",
+        "Diplômes + reconnaissance européenne",
+        "CV format Europass",
+        "Lettre de motivation"
+      ],
+      "ou": "Ministère des Affaires Étrangères et Européennes, Direction Générale de l'Immigration, Département Étrangers, B.P. 752, L-2017 Luxembourg"
+    },
+    {
+      "ordre": 7,
+      "titre": "Demander le visa D à l'ambassade belge",
+      "description": "Il n'y a pas d'ambassade du Luxembourg dans la plupart des pays africains : c'est l'ambassade belge qui délivre le visa D (2 à 4 semaines, 50 €). Au Cameroun : Yaoundé, par VFS Global, rendez-vous en ligne obligatoire. Vérifier l'accréditation pour son pays.",
+      "documents": [
+        "Original de l'autorisation de séjour luxembourgeoise (délivrée par le Ministère)",
+        "Passeport valide (validité de plus de 6 mois après la date d'entrée prévue)",
+        "Photos format Schengen récentes (fond blanc, 35×45 mm)",
+        "Formulaire de demande rempli en ligne et imprimé",
+        "Justificatif de domicile au Luxembourg (contrat de bail ou attestation employeur)",
+        "Assurance santé voyage pour la première période",
+        "Frais de visa : 50 €"
+      ],
+      "ou": "Ambassade belge : Yaoundé (Cameroun, via VFS Global), Abidjan, Dakar, Kinshasa, Ouagadougou, Cotonou, Libreville, Bamako"
+    },
+    {
+      "ordre": 8,
+      "titre": "Entrer au Luxembourg et déclarer son arrivée à la mairie",
+      "description": "Entrer dans les 3 mois de validité du visa D (délai non prolongeable depuis l'étranger). Faire la déclaration d'arrivée à la mairie du lieu de résidence entre le jour 1 et le jour 8. Sans elle, pas de titre de séjour.",
+      "documents": [
+        "Passeport",
+        "Contrat de bail"
+      ],
+      "ou": "Mairie (commune) du lieu de résidence"
+    },
+    {
+      "ordre": 9,
+      "titre": "Faire les formalités de la semaine 2",
+      "description": "Inscription à la sécurité sociale par l'employeur, ouverture d'un compte bancaire, souscription d'une assurance santé complémentaire.",
+      "documents": [],
+      "ou": "CCSS (via l'employeur) ; banques BGL, BIL ou BCEE"
+    },
+    {
+      "ordre": 10,
+      "titre": "Prendre rendez-vous pour le titre de séjour biométrique et passer l'examen médical",
+      "description": "Semaines 3 et 4 : rendez-vous à la Direction Générale de l'Immigration pour le titre de séjour biométrique (80 €). L'examen médical est obligatoire dans les 3 mois.",
+      "documents": [],
+      "ou": "Direction Générale de l'Immigration ; organisme médical agréé au Luxembourg"
+    },
+    {
+      "ordre": 11,
+      "titre": "Recevoir le titre de séjour biométrique",
+      "description": "Entre le mois 1 et le mois 3. La carte est le titre de séjour officiel : elle prouve la résidence légale et ouvre l'accès aux services publics.",
+      "documents": [],
+      "ou": "Direction Générale de l'Immigration"
+    },
+    {
+      "ordre": 12,
+      "titre": "S'inscrire à l'ADEM une fois résident (facultatif)",
+      "description": "Pas obligatoire si on a déjà son emploi. Utile pour une formation gratuite, des cours gratuits de luxembourgeois, de français ou d'allemand, ou pour chercher un autre emploi.",
+      "documents": [],
+      "ou": "MyGuichet.lu (en ligne), Contact Center ADEM par téléphone, ou agence ADEM"
+    },
+    {
+      "ordre": 13,
+      "titre": "Voie Carte bleue européenne : remplacer les étapes 3 et 4",
+      "description": "Pour un diplôme Bac+3 minimum et un salaire d'au moins 58 968 € brut par an. Pas de test du marché du travail : délai total de 2 à 3 mois au lieu de 4 à 6. Le conjoint et les enfants ont tout de suite le droit de résider et de travailler.",
+      "documents": [
+        "Diplôme Bac+3 minimum, en lien avec le poste",
+        "Contrat avec le salaire minimum exigé"
+      ],
+      "ou": "Même circuit que la voie salarié, sans test ADEM"
+    },
+    {
+      "ordre": 14,
+      "titre": "Voie étudiant : entrer par les études puis chercher l'emploi sur place",
+      "description": "Obtenir une admission dans une formation reconnue, prouver environ 880 € de ressources par mois et une couverture santé. Travail autorisé 15 heures par semaine pendant les études, puis titre « recherche d'emploi » d'un an après le diplôme.",
+      "documents": [
+        "Admission dans une formation reconnue au Luxembourg",
+        "Preuve de ressources mensuelles",
+        "Couverture santé"
+      ],
+      "ou": "Université du Luxembourg, LUNEX International University, BBI Luxembourg, Sacred Heart University Luxembourg"
+    },
+    {
+      "ordre": 15,
+      "titre": "Voie regroupement familial : faire déposer la demande par le proche résident",
+      "description": "Le proche déjà installé, qui a un titre de séjour valide depuis 12 mois au moins, dépose la demande depuis le Luxembourg pour son conjoint, ses enfants mineurs ou ses parents (sous conditions). Instruction : 9 mois au plus, souvent 3 à 6 mois. Puis visa D à l'ambassade belge et déclaration à la commune dans les 8 jours.",
+      "documents": [
+        "Titre de séjour du résident valide depuis 12 mois minimum",
+        "Logement adapté à la taille de la famille",
+        "Ressources stables et suffisantes",
+        "Couverture santé pour tous les membres"
+      ],
+      "ou": "Direction de l'Immigration, puis ambassade belge, puis commune"
+    }
+  ],
+  "montants": [
+    {
+      "quoi": "Inscrits volontaires non-résidents à l'ADEM : part des Français (signe % lu dans la version PDF)",
+      "montant": 69.7,
+      "devise": "",
+      "unite": "%",
+      "tel_que_ecrit": "Français · 69.7%",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Inscrits volontaires non-résidents à l'ADEM : part des Belges (signe % lu dans la version PDF)",
+      "montant": 20.5,
+      "devise": "",
+      "unite": "%",
+      "tel_que_ecrit": "Belges · 20.5%",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Inscrits volontaires non-résidents à l'ADEM : part des Allemands (signe % lu dans la version PDF)",
+      "montant": 8.9,
+      "devise": "",
+      "unite": "%",
+      "tel_que_ecrit": "Allemands · 8.9%",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Inscrits volontaires non-résidents à l'ADEM : part des autres citoyens de l'Union européenne (signe % lu dans la version PDF)",
+      "montant": 0.9,
+      "devise": "",
+      "unite": "%",
+      "tel_que_ecrit": "Autres UE · 0.9%",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : durée totale entre le premier contact avec un employeur et la prise de poste. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : « Total realistic duration: 3 to 9 months ». Nouvelle valeur : 6 à 12 mois",
+      "montant": 6,
+      "devise": "",
+      "montant_max": 12,
+      "unite": "mois",
+      "tel_que_ecrit": "il faut généralement entre 6 et 12 mois entre le premier contact avec un employeur et ta prise de poste effective sur place",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : nombre d'étapes de la procédure. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : 5 étapes (contrat, permis temporaire, visa long séjour, voyage, titre de séjour). Nouvelle valeur : 9 étapes",
+      "montant": 9,
+      "devise": "",
+      "unite": "étapes",
+      "tel_que_ecrit": "Les 9 Étapes Officielles Vérifiées",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Nombre d'étapes annoncé dans le plan du correctif (carte 3), différent des 9 étapes du tableau",
+      "montant": 7,
+      "devise": "",
+      "unite": "étapes",
+      "tel_que_ecrit": "Les 7 étapes officielles vérifiées, documents requis, délais et tarifs.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : étape 1, trouver un employeur luxembourgeois. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : « Plusieurs semaines à plusieurs mois ». Nouvelle valeur : 1 à 6 mois",
+      "montant": 1,
+      "devise": "",
+      "montant_max": 6,
+      "unite": "mois",
+      "tel_que_ecrit": "| 1 | Trouver un employeur luxembourgeois | 1–6 mois | Toi (depuis l'Afrique) | Critique |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Étape 2 : l'employeur déclare le poste vacant à l'ADEM (étape absente du guide)",
+      "montant": 1,
+      "devise": "",
+      "unite": "jours",
+      "tel_que_ecrit": "| 2 | Employeur déclare poste vacant à l'ADEM | 1 jour | Employeur | Simple |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : étape 3, test du marché du travail européen par l'ADEM. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : rien, le guide ne parle pas de ce test. Nouvelle valeur : 3 semaines",
+      "montant": 3,
+      "devise": "",
+      "unite": "semaines",
+      "tel_que_ecrit": "| 3 | Test du marché du travail européen | 3 semaines | ADEM | Attente |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Étape 5 : signature du contrat de travail",
+      "montant": 1,
+      "devise": "",
+      "unite": "jours",
+      "tel_que_ecrit": "| 5 | Contrat de travail signé | 1 jour | Toi + Employeur | Critique |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : étape 6, délai de la demande d'autorisation de séjour temporaire. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : « Plusieurs semaines à quelques mois après dépôt du dossier complet ». Nouvelle valeur : 2 à 3 mois",
+      "montant": 2,
+      "devise": "",
+      "montant_max": 3,
+      "unite": "mois",
+      "tel_que_ecrit": "| 6 | Demande autorisation de séjour temporaire | 2–3 mois | Toi (depuis l'Afrique) | Long |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : étape 7, délai du visa D au consulat. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : « Visa obtention if required (2-6 weeks) ». Nouvelle valeur : 2 à 4 semaines",
+      "montant": 2,
+      "devise": "",
+      "montant_max": 4,
+      "unite": "semaines",
+      "tel_que_ecrit": "| 7 | Demande visa D au consulat | 2–4 semaines | Toi | Attente |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : étape 8, délai pour la déclaration d'arrivée à la mairie. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : « dans les jours suivant votre arrivée », sans chiffre. Nouvelle valeur : 8 jours (jours 1 à 8)",
+      "montant": 8,
+      "devise": "",
+      "unite": "jours",
+      "tel_que_ecrit": "| 8 | Arrivée + déclaration commune à la mairie | 8 jours | Toi sur place | Obligatoire |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : étape 9, délai du titre de séjour biométrique. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : aucun délai. Nouvelle valeur : 1 à 3 mois",
+      "montant": 1,
+      "devise": "",
+      "montant_max": 3,
+      "unite": "mois",
+      "tel_que_ecrit": "| 9 | Titre de séjour biométrique | 1–3 mois | Direction Immigration LU | Final |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : validité restante du passeport pour l'autorisation de séjour. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : « une durée de validité suffisante ». Nouvelle valeur : 6 mois minimum",
+      "montant": 6,
+      "devise": "",
+      "unite": "mois",
+      "tel_que_ecrit": "Passeport en cours de validité (minimum 6 mois de validité restante)",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : ancienneté maximale du casier judiciaire. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : « Casier judiciaire traduit et légalisé », sans ancienneté. Nouvelle valeur : moins de 3 mois",
+      "montant": 3,
+      "devise": "",
+      "unite": "mois",
+      "tel_que_ecrit": "Casier judiciaire (moins de 3 mois)",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : frais de l'autorisation de séjour temporaire. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : aucun chiffre (« montants modérés fixés par la réglementation officielle »). Nouvelle valeur : 80 €",
+      "montant": 80,
+      "devise": "EUR",
+      "tel_que_ecrit": "| Autorisation de séjour temporaire | Ministère Affaires Étrangères LU | 80 € | Depuis l'Afrique |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : frais du visa D. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : aucun chiffre (« consultez le site du consulat concerné pour le montant exact »). Nouvelle valeur : 50 €",
+      "montant": 50,
+      "devise": "EUR",
+      "tel_que_ecrit": "| Visa D | Ambassade belge | 50 € | Depuis l'Afrique |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : frais du titre de séjour biométrique. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : aucun chiffre. Nouvelle valeur : 80 €",
+      "montant": 80,
+      "devise": "EUR",
+      "tel_que_ecrit": "| Titre de séjour biométrique | Direction Immigration LU | 80 € | À l'arrivée |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : total des frais officiels minimum (hors traduction, apostille, reconnaissance de diplômes, billets d'avion). Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : aucun chiffre. Nouvelle valeur : 210 €",
+      "montant": 210,
+      "devise": "EUR",
+      "tel_que_ecrit": "| TOTAL FRAIS OFFICIELS MINIMUM | | 210 € | |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Budget supplémentaire pour les frais annexes (traductions assermentées, photos, déplacements consulaires, frais postaux recommandés, imprévus)",
+      "montant": 300,
+      "devise": "EUR",
+      "montant_max": 500,
+      "tel_que_ecrit": "Prévois un budget supplémentaire de 300 à 500 € pour les frais annexes",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : validité du certificat ADEM. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : rien, le guide ne parle pas de ce certificat. Nouvelle valeur : 6 mois",
+      "montant": 6,
+      "devise": "",
+      "unite": "mois",
+      "tel_que_ecrit": "Validité : 6 mois à compter de sa délivrance",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Carte bleue européenne : niveau de diplôme minimum (Bac+3)",
+      "montant": 3,
+      "devise": "",
+      "unite": "années d'études après le bac",
+      "tel_que_ecrit": "Diplôme Bac+3 minimum requis",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Carte bleue européenne : salaire minimum brut par an (le livre écrit 1,5 fois le salaire social minimum qualifié)",
+      "montant": 58968,
+      "devise": "EUR",
+      "tel_que_ecrit": "Salaire minimum 1,5× SSM qualifié (≈ 58 968 €/an brut)",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Carte bleue européenne : salaire minimum brut par mois",
+      "montant": 4914,
+      "devise": "EUR",
+      "tel_que_ecrit": "58 968 €/an brut minimum (1,5× SSM qualifié). Soit environ 4 914 €/mois brut.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Carte bleue européenne : délai total de la procédure",
+      "montant": 2,
+      "devise": "",
+      "montant_max": 3,
+      "unite": "mois",
+      "tel_que_ecrit": "Pas de test du marché du travail. Délai total divisé par deux : 2 à 3 mois au lieu de 4 à 6.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Salarié standard : délai total de la procédure selon le tableau comparatif (le même livre écrit ailleurs 6 à 12 mois)",
+      "montant": 4,
+      "devise": "",
+      "montant_max": 6,
+      "unite": "mois",
+      "tel_que_ecrit": "| Délai total | 4–6 mois | 2–3 mois |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Salarié standard : salaire minimum par mois selon le tableau comparatif",
+      "montant": 2570,
+      "devise": "EUR",
+      "tel_que_ecrit": "| Salaire minimum | 2 570 €/mois | 4 914 €/mois |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Salarié standard : durée avant renouvellement du titre",
+      "montant": 3,
+      "devise": "",
+      "unite": "ans",
+      "tel_que_ecrit": "| Renouvellement | 3 ans | 4 ans |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Carte bleue européenne : durée avant renouvellement du titre",
+      "montant": 4,
+      "devise": "",
+      "unite": "ans",
+      "tel_que_ecrit": "| Renouvellement | 3 ans | 4 ans |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Carte bleue européenne : mobilité dans l'Union européenne possible après",
+      "montant": 18,
+      "devise": "",
+      "unite": "mois",
+      "tel_que_ecrit": "| Mobilité UE | Restreinte | Après 18 mois |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : salaire social minimum non qualifié, brut par mois, 2026. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : « ~2600€ ». Nouvelle valeur : 2 571 €",
+      "montant": 2571,
+      "devise": "EUR",
+      "tel_que_ecrit": "[2 571€] SSM Non qualifié - Salaire Social Minimum brut mensuel 2026",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : salaire social minimum qualifié, brut par mois, 2026. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : « ~2600€ », un seul chiffre. Nouvelle valeur : 3 085 €",
+      "montant": 3085,
+      "devise": "EUR",
+      "tel_que_ecrit": "[3 085€] SSM Qualifié",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Équivalent en FCFA par mois écrit sous le salaire social minimum qualifié",
+      "montant": 1700000,
+      "devise": "XAF",
+      "tel_que_ecrit": "Soit minimum 1 700 000 FCFA/mois garanti",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Coût de la vie par mois à Luxembourg-Ville (loyer + charges courantes)",
+      "montant": 1500,
+      "devise": "EUR",
+      "montant_max": 2200,
+      "tel_que_ecrit": "| Luxembourg-Ville | 1 500 – 2 200 € |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Coût de la vie par mois à Esch, Differdange (loyer + charges courantes)",
+      "montant": 1200,
+      "devise": "EUR",
+      "montant_max": 1800,
+      "tel_que_ecrit": "| Esch, Differdange | 1 200 – 1 800 € |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Coût de la vie par mois à Echternach, Diekirch (loyer + charges courantes)",
+      "montant": 1000,
+      "devise": "EUR",
+      "montant_max": 1500,
+      "tel_que_ecrit": "| Echternach, Diekirch | 1 000 – 1 500 € |",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : délai avant de relancer une candidature. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : « deux à trois semaines ». Nouvelle valeur : 10 jours",
+      "montant": 10,
+      "devise": "",
+      "unite": "jours",
+      "tel_que_ecrit": "Relance poliment après 10 jours sans réponse.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Visa D : validité du passeport après la date d'entrée prévue",
+      "montant": 6,
+      "devise": "",
+      "unite": "mois",
+      "tel_que_ecrit": "Passeport valide (validité > 6 mois après la date d'entrée prévue)",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Visa D : validité maximale à partir de la délivrance (délai pour entrer au Luxembourg, non prolongeable depuis l'étranger)",
+      "montant": 3,
+      "devise": "",
+      "unite": "mois",
+      "tel_que_ecrit": "3 mois maximum à compter de la délivrance. Tu dois entrer au Luxembourg dans ce délai.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "correction : examen médical. Ancienne valeur dans le guide « Travailler au Luxembourg » (fiche g_bduvb37rgojrf1n, version du 31/08/2026) : « Certificat médical si demandé ». Nouvelle valeur : examen médical obligatoire dans les 3 mois après l'arrivée",
+      "montant": 3,
+      "devise": "",
+      "unite": "mois",
+      "tel_que_ecrit": "Examen médical obligatoire dans les 3 mois.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Rendez-vous à la Direction Générale de l'Immigration pour le titre de séjour biométrique : semaines 3 à 4 après l'arrivée",
+      "montant": 3,
+      "devise": "",
+      "montant_max": 4,
+      "unite": "semaines",
+      "tel_que_ecrit": "Semaine 3–4 : RDV Immigration",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Voie étudiant : travail autorisé pendant les études, par semaine",
+      "montant": 15,
+      "devise": "",
+      "unite": "heures",
+      "tel_que_ecrit": "Travail autorisé 15h/semaine",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Voie étudiant : durée du titre « recherche d'emploi » après le diplôme",
+      "montant": 1,
+      "devise": "",
+      "unite": "ans",
+      "tel_que_ecrit": "1 an pour trouver un emploi après ton diplôme.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Voie étudiant : frais de scolarité par semestre à l'Université du Luxembourg",
+      "montant": 200,
+      "devise": "EUR",
+      "montant_max": 400,
+      "tel_que_ecrit": "Frais bas : 200–400 €/semestre",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Voie étudiant : ressources minimum par mois",
+      "montant": 880,
+      "devise": "EUR",
+      "tel_que_ecrit": "Ressources mensuelles minimum : ~880 €/mois",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Regroupement familial : ancienneté minimale du titre de séjour du résident référent",
+      "montant": 12,
+      "devise": "",
+      "unite": "mois",
+      "tel_que_ecrit": "Titre de séjour valide depuis minimum 12 mois",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Regroupement familial : délai légal maximum d'instruction",
+      "montant": 9,
+      "devise": "",
+      "unite": "mois",
+      "tel_que_ecrit": "Délai d'instruction : 9 mois maximum légalement, souvent 3 à 6 mois en pratique.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Regroupement familial : délai d'instruction en pratique",
+      "montant": 3,
+      "devise": "",
+      "montant_max": 6,
+      "unite": "mois",
+      "tel_que_ecrit": "Délai d'instruction : 9 mois maximum légalement, souvent 3 à 6 mois en pratique.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Regroupement familial : délai pour la déclaration à la commune après l'arrivée",
+      "montant": 8,
+      "devise": "",
+      "unite": "jours",
+      "tel_que_ecrit": "Puis déclaration commune dans les 8 jours.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Durée du plan d'action proposé (jours 1 à 30 : préparation et candidatures ; 30 à 60 : entretiens et contrat ; 60 à 90 : démarches officielles)",
+      "montant": 90,
+      "devise": "",
+      "unite": "jours",
+      "tel_que_ecrit": "Ton Plan d'Action en 90 Jours",
+      "a_verifier": true
+    }
+  ],
+  "conseils": [
+    "Trouver un employeur d'abord : tout commence là. L'ADEM n'est qu'un rouage administratif, pas une porte d'entrée.",
+    "Comprendre les deux temps de l'ADEM : avant l'arrivée, elle travaille pour l'employeur ; après l'arrivée, elle travaille pour toi.",
+    "Concentrer son énergie sur les secteurs en pénurie : bâtiment et construction, santé, hôtellerie-restauration, transport et logistique, finance, informatique. Les employeurs y sont plus ouverts au recrutement international et le certificat ADEM s'obtient plus facilement.",
+    "Mener une recherche structurée sur plusieurs canaux : Moovijob en premier, alertes email chaque jour sur Jobs.lu, alertes Indeed.lu et Stepstone.lu sur les secteurs en pénurie.",
+    "LinkedIn est présenté comme indispensable : profil complet en anglais ou en français, contacts avec les recruteurs luxembourgeois, candidatures spontanées par InMail, groupes spécialisés Luxembourg.",
+    "Aller sur les pages « Carrières » des grands employeurs : beaucoup publient des offres qu'on ne trouve pas sur les plateformes.",
+    "Contacter les cabinets de recrutement ; Greenfield Luxembourg est le contact prioritaire pour le bâtiment.",
+    "Ne pas candidater comme pour un emploi local : montrer sa valeur ajoutée internationale, sa connaissance du marché luxembourgeois et sa disponibilité pour un entretien en visioconférence.",
+    "Candidature spontanée : rester court et professionnel, envoyer en PDF, utiliser un email du type prénom.nom@gmail.com, relancer poliment après 10 jours.",
+    "Faire son CV au format Europass, gratuitement sur europass.europa.eu, et nommer le fichier Prénom_NOM_CV.pdf.",
+    "Dans le CV : verbes d'action et résultats chiffrés, niveaux de langue selon la grille CECRL (A1 à C2), permis de conduire avec sa catégorie, mention de la reconnaissance européenne du diplôme si elle est en cours.",
+    "Faire reconnaître ses diplômes (NARIC Europe) dès les 30 premiers jours du plan.",
+    "Rassembler un dossier d'autorisation de séjour complet du premier coup : un document manquant entraîne un refus.",
+    "Vérifier quelle ambassade belge est accréditée pour son pays avant de se déplacer ; à Dakar, prévoir une forte affluence.",
+    "Après l'obtention du visa D, ne pas tarder : il faut entrer au Luxembourg dans les 3 mois.",
+    "S'organiser dès le premier jour sur place avec un planning clair : le calendrier des formalités n'est pas négociable.",
+    "Une fois résident, profiter des services gratuits de l'ADEM : formations certifiantes, cours de luxembourgeois, de français et d'allemand, aide si l'on perd son premier emploi.",
+    "Avec un Bac+3 et un salaire élevé, regarder la Carte bleue européenne : pas de test du marché, délai divisé par deux, famille admise tout de suite.",
+    "Penser à la voie étudiant : pas besoin d'employeur au départ, travail 15 heures par semaine, puis un an pour chercher un emploi après le diplôme.",
+    "Si un proche réside au Luxembourg depuis 12 mois au moins, regarder le regroupement familial.",
+    "Faire un plan financier avant de partir et comparer le coût de la vie par zone : Luxembourg-Ville est la plus chère, Echternach et Diekirch les moins chères.",
+    "Prévoir 300 à 500 € en plus des frais officiels pour les frais annexes.",
+    "Toujours prévoir une marge sur les délais : le calendrier est indicatif et varie selon le pays d'origine, le secteur et les administrations.",
+    "Consulter régulièrement les sources officielles (guichet.public.lu, adem.public.lu, gouvernement.lu, maee.gouvernement.lu) : les procédures peuvent évoluer.",
+    "Commencer aujourd'hui : chaque jour de retard allonge la procédure. « Tu n'as pas besoin que tout soit parfait pour commencer. »"
+  ],
+  "erreurs_frequentes": [
+    "Correction du guide : croire qu'on peut s'inscrire à l'ADEM depuis son pays pour trouver un emploi. C'est faux : il faut déjà résider légalement au Luxembourg. Le guide, lui, dit de consulter l'ADEM en priorité.",
+    "Croire qu'un Africain peut être « inscrit volontaire » non-résident à l'ADEM : cette catégorie est presque réservée aux citoyens de l'Union européenne (Français, Belges, Allemands).",
+    "Correction du guide : ignorer le test du marché du travail (3 semaines) et le certificat ADEM. Sans l'original du certificat, la demande d'autorisation de séjour est refusée d'office. Le guide n'en parle pas.",
+    "Correction du guide : penser que la procédure tient en 5 étapes. Le correctif en compte 9, toutes obligatoires, sans raccourci (sauf la Carte bleue européenne qui évite le test du marché).",
+    "Correction du guide : compter sur un délai court. Le correctif annonce 6 à 12 mois ; le guide donnait 3 à 9 mois.",
+    "Correction du guide : partir sans connaître les frais officiels. Le correctif les chiffre (80 € + 50 € + 80 € = 210 €, plus 300 à 500 € de frais annexes) ; le guide parlait de montants modérés, sans chiffre.",
+    "Correction du guide : chercher une ambassade du Luxembourg dans son pays. Dans la plupart des pays africains il n'y en a pas : le visa D se demande obligatoirement à l'ambassade belge. Le guide disait « consulat luxembourgeois ou belge compétent ».",
+    "Correction du guide : attendre que l'employeur dépose l'autorisation de séjour. Le correctif écrit que c'est le candidat qui fait la demande depuis l'Afrique, par courrier à la Direction Générale de l'Immigration ; le guide disait que l'employeur lance ou co-lance la démarche.",
+    "Correction du guide : envoyer un dossier d'autorisation de séjour avec les seules pièces du guide. Le correctif ajoute l'acte de naissance avec apostille, le casier judiciaire de moins de 3 mois, l'original du certificat ADEM, les diplômes avec reconnaissance européenne, le CV Europass et la lettre de motivation.",
+    "Envoyer un dossier incomplet : tout document manquant entraîne un refus automatique, le plus souvent sans pouvoir compléter ensuite.",
+    "Laisser passer les 3 mois de validité du visa D : ce délai ne se prolonge pas depuis l'étranger.",
+    "Correction du guide : faire la déclaration d'arrivée à la mairie trop tard. Le correctif fixe les jours 1 à 8 ; le guide disait seulement « dans les jours suivant votre arrivée ».",
+    "Oublier le rendez-vous pour le titre de séjour biométrique ou l'examen médical dans les 3 mois : un oubli ou un retard peut rendre le séjour irrégulier, même avec un dossier correct avant le départ.",
+    "Correction du guide : se baser sur un salaire minimum d'environ 2 600 €. Le correctif distingue 2 571 € (non qualifié) et 3 085 € (qualifié).",
+    "Se disperser : le correctif dit de viser les secteurs en pénurie, alors que le guide mettait en avant les métiers sans diplôme (agriculture, jardinage, nettoyage, logistique).",
+    "Candidater comme pour un emploi local.",
+    "Se focaliser seulement sur l'emploi direct et ignorer les autres voies : étudiant, Carte bleue européenne, regroupement familial.",
+    "CV : envoyer un fichier .doc ou .docx au lieu d'un PDF.",
+    "CV : enlever la photo ou la date de naissance. Au Luxembourg, la photo professionnelle récente et la date de naissance sont normales et attendues."
+  ],
+  "arnaques": [],
+  "ressources": [
+    {
+      "nom": "Guichet.lu, portail officiel des démarches administratives (immigration, emploi, formulaires)",
+      "url": "guichet.public.lu"
+    },
+    {
+      "nom": "ADEM, Agence pour le Développement de l'Emploi (offres, statistiques, test du marché)",
+      "url": "adem.public.lu"
+    },
+    {
+      "nom": "Portail du gouvernement du Grand-Duché (visas, immigration)",
+      "url": "gouvernement.lu"
+    },
+    {
+      "nom": "Ministère des Affaires Étrangères et Européennes (informations consulaires, représentations, visas)",
+      "url": "maee.gouvernement.lu"
+    },
+    {
+      "nom": "Direction Générale de l'Immigration, Département Étrangers, B.P. 752, L-2017 Luxembourg (adresse d'envoi de la demande d'autorisation de séjour)",
+      "url": ""
+    },
+    {
+      "nom": "MyGuichet.lu (inscription à l'ADEM en ligne une fois résident)",
+      "url": "MyGuichet.lu"
+    },
+    {
+      "nom": "Moovijob (plateforme d'emploi numéro 1 selon le livre, en français)",
+      "url": "moovijob.com"
+    },
+    {
+      "nom": "Jobs.lu (très utilisé par les PME)",
+      "url": "jobs.lu"
+    },
+    {
+      "nom": "Jobfinder.lu (cabinets de recrutement ; finance, informatique, juridique)",
+      "url": "jobfinder.lu"
+    },
+    {
+      "nom": "EURES, portail européen de l'emploi",
+      "url": "eures.eu"
+    },
+    {
+      "nom": "Indeed Luxembourg",
+      "url": "indeed.lu"
+    },
+    {
+      "nom": "Stepstone Luxembourg",
+      "url": "Stepstone.lu"
+    },
+    {
+      "nom": "Chambre de Commerce (offres du secteur privé), adresse telle qu'écrite dans le livre",
+      "url": "Cff.lu"
+    },
+    {
+      "nom": "LinkedIn",
+      "url": ""
+    },
+    {
+      "nom": "Europass, outil officiel de la Commission européenne pour créer son CV",
+      "url": "europass.europa.eu"
+    },
+    {
+      "nom": "NARIC Europe (reconnaissance des diplômes)",
+      "url": ""
+    },
+    {
+      "nom": "Cabinets de recrutement : Adecco, Manpower Luxembourg, Hays, Robert Walters, Michael Page, Greenfield Luxembourg (bâtiment)",
+      "url": ""
+    },
+    {
+      "nom": "Grands employeurs directs : ArcelorMittal, Cargolux (industrie) ; Cactus (distribution) ; BGL, BIL, BCEE, Big 4 (finance) ; CHL, HRS, ZithaKlinik (santé) ; KPMG, PwC, Deloitte, EY (audit)",
+      "url": ""
+    },
+    {
+      "nom": "Ambassade belge à Yaoundé (visa D Luxembourg), via VFS Global, rendez-vous en ligne obligatoire",
+      "url": ""
+    },
+    {
+      "nom": "Ambassades belges d'Abidjan, Dakar, Kinshasa, Ouagadougou, Cotonou, Libreville, Bamako (visa D Luxembourg)",
+      "url": ""
+    },
+    {
+      "nom": "CCSS (sécurité sociale, inscription par l'employeur)",
+      "url": ""
+    },
+    {
+      "nom": "Banques citées : BGL, BIL, BCEE",
+      "url": ""
+    },
+    {
+      "nom": "Université du Luxembourg (publique, cours en 3 langues)",
+      "url": ""
+    },
+    {
+      "nom": "LUNEX International University (sport, santé, management)",
+      "url": ""
+    },
+    {
+      "nom": "BBI Luxembourg (business, biosciences)",
+      "url": ""
+    },
+    {
+      "nom": "Sacred Heart University Luxembourg (business, MBA)",
+      "url": ""
+    }
+  ],
+  "langue": {
+    "tests": [],
+    "contenu_utile": "Aucun test de langue n'est cité. Dans le CV, indiquer son niveau pour chaque langue avec la grille CECRL (A1 à C2). Le livre dit que le français et l'anglais sont indispensables et que l'allemand ou le luxembourgeois sont un gros plus. Une fois résident, l'ADEM donne des cours gratuits de luxembourgeois, de français et d'allemand. L'Université du Luxembourg enseigne en 3 langues. Le profil LinkedIn se rédige en anglais ou en français."
+  },
+  "modeles": [
+    "Carte 9 : tableau des 9 étapes officielles (action, délai, qui agit).",
+    "Carte 10 : liste des documents pour l'autorisation de séjour et adresse postale d'envoi.",
+    "Carte 19 : modèle d'email de candidature spontanée en français, avec les champs à remplir (métier, pays, années d'expérience, 3 compétences clés, diplôme, coordonnées, profil LinkedIn).",
+    "Carte 22 : liste des documents pour le visa D.",
+    "Carte 24 : calendrier des formalités des 30 premiers jours (jours 1 à 8, semaine 2, semaines 3 et 4, mois 1 à 3).",
+    "Carte 28 : tableau comparatif salarié standard contre Carte bleue européenne.",
+    "Carte 31 : plan d'action en 90 jours, en 3 périodes de 30 jours.",
+    "Carte 33 : tableau récapitulatif des coûts officiels 2026.",
+    "Carte 34 : structure du CV Europass (5 rubriques) et 3 règles propres au Luxembourg (photo, date de naissance, PDF).",
+    "Carte 35 : deux modèles d'email de candidature, un en français et un en anglais, avec 3 compétences et résultats chiffrés."
+  ],
+  "idees_pour_la_plateforme": [
+    "Une feuille de route Luxembourg en 9 étapes avec, pour chacune, le délai, qui agit (toi, l'employeur, l'ADEM, l'immigration) et les pièces, plus une barre de progression.",
+    "Un test « quelle voie pour toi ? » : emploi direct, Carte bleue européenne (Bac+3 et salaire), étudiant, regroupement familial.",
+    "Une question que le conseiller IA pose dès le début : « As-tu déjà un employeur ? » Si non, il explique que l'ADEM ne sert pas avant l'arrivée et envoie vers les sites d'emploi et les secteurs en pénurie.",
+    "Un calculateur de coût officiel : 80 € + 50 € + 80 € + frais annexes de 300 à 500 €, avec conversion en FCFA et mise à jour après vérification des sources.",
+    "Des rappels datés : entrée avant la fin des 3 mois du visa D, déclaration à la mairie entre le jour 1 et le jour 8, examen médical dans les 3 mois.",
+    "Un contrôle « dossier complet » avant l'envoi de la demande d'autorisation de séjour, puisque tout document manquant entraîne un refus.",
+    "Un annuaire par pays d'origine : quelle ambassade délivre le visa D Luxembourg (Yaoundé via VFS Global pour le Cameroun) et comment prendre rendez-vous.",
+    "Un générateur d'email de candidature spontanée en français et en anglais à partir du modèle du livre, avec rappel de relance après 10 jours.",
+    "Un comparateur de coût de la vie par zone du Luxembourg face au salaire minimum.",
+    "Un système de versions pour les fiches pays : chaque correctif date les valeurs changées, pour ne plus laisser deux livres se contredire."
+  ]
+}

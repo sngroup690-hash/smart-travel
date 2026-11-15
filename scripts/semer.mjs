@@ -75,14 +75,27 @@ function parcours(p, code, alertes) {
   // La preuve de fonds dépend parfois de la durée du séjour (« par jour », « par mois »), ou n'est pas exigée du tout.
   if (fonds) {
     const d = (fonds.detail ?? "").toLowerCase();
-    if (fonds.montant === null && /aucune somme|n'est (pas )?(demandée?|exigée?|requise?)|ne fixe pas|pas de (preuve de fonds|solde|montant)|non exigée?/.test(d)) {
+    if (fonds.montant === null && /aucun montant fixe|pas de montant fixe|ne publie pas de montant|aucun montant (par jour )?n'est publié/.test(d)) {
+      // Des fonds sont demandés, mais le pays ne publie aucun chiffre : on le dit tel quel.
+      fonds.sans_montant_fixe = true;
+    } else if (fonds.montant === null && p.projet === "TRAVAIL" && /aucune somme|pas de compte bloqué|pas de somme|aucun solde|ne fixe pas/.test(d)) {
+      // Visa de travail : c'est le contrat qui prouve les moyens.
       fonds.montant = 0;
       fonds.non_exige = true;
     } else if (fonds.montant !== null && fonds.montant < 400 && /par jour\b/.test(d)) fonds.unite = "jour";
-    else if (fonds.montant !== null && fonds.montant < 4000 && /^\s*par mois\b/.test(d)) fonds.unite = "mois";
-    alertes.push(`(info) ${ou} : fonds lus comme ${fonds.non_exige ? "non exigés" : `${fonds.montant} ${fonds.devise}, ${fonds.unite ? `par ${fonds.unite}` : "en tout"}`}`);
+    else if (fonds.montant !== null && fonds.montant < 4000 && /^\s*par mois\b/.test(d)) {
+      fonds.unite = "mois";
+      // Durée retenue par défaut : celle que la règle écrit (« pendant 9 mois au plus »), sinon un an d'études ou six mois de cours.
+      const plafond = d.match(/pendant (\d{1,2}) mois au plus/);
+      if (plafond) {
+        fonds.duree_defaut = Number(plafond[1]);
+        fonds.duree_max = Number(plafond[1]);
+      } else fonds.duree_defaut = p.projet === "ETUDES" ? 12 : 6;
+    }
+    const lu = fonds.non_exige ? "non exigés" : fonds.sans_montant_fixe ? "sans montant fixe" : `${fonds.montant} ${fonds.devise}, ${fonds.unite ? `par ${fonds.unite}${fonds.duree_defaut ? ` (${fonds.duree_defaut} par défaut)` : ""}` : "en tout"}`;
+    alertes.push(`(info) ${ou} : fonds lus comme ${lu}`);
   }
-  if (!fonds || fonds.montant === null) alertes.push(`${ou} : preuve de fonds non chiffrée`);
+  if (!fonds || (fonds.montant === null && !fonds.sans_montant_fixe)) alertes.push(`${ou} : preuve de fonds non chiffrée`);
   if (!visa || visa.montant === null) alertes.push(`${ou} : frais de visa non chiffrés`);
   return {
     depart: "CM",

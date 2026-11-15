@@ -23,6 +23,9 @@ function montant(v: unknown): Montant | null {
     libelle: texte(m.libelle) || undefined,
     unite: m.unite === "jour" || m.unite === "mois" ? m.unite : undefined,
     nonExige: m.non_exige === true ? true : undefined,
+    sansMontantFixe: m.sans_montant_fixe === true ? true : undefined,
+    dureeDefaut: nombre(m.duree_defaut) ?? undefined,
+    dureeMax: nombre(m.duree_max) ?? undefined,
   };
 }
 

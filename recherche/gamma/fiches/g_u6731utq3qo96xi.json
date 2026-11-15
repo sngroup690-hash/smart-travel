@@ -1,0 +1,292 @@
+{
+  "id": "g_u6731utq3qo96xi",
+  "titre": "Étudier en Biélorussie",
+  "url": "https://gamma.app/docs/Etudier-en-Bielorussie-khlwxbsxpgkwy65",
+  "date_du_livre": "2026-09-18",
+  "pays": ["BY"],
+  "projets": ["ETUDES"],
+  "resume": "Guide de méthode en neuf modules pour préparer des études en Biélorussie : définir son projet, comparer les universités, vérifier les conditions d'admission, monter son dossier, candidater, demander le visa étudiant, prévoir budget et logement, s'adapter sur place.\nLe livre donne des listes de contrôle, des tableaux à recopier et l'exemple suivi de David, un bachelier.\nIl ne donne aucun prix ni aucun délai officiel : il renvoie toujours au site de l'université et à la représentation diplomatique de la Biélorussie.\nIl se termine par une offre d'accompagnement personnalisé sur WhatsApp.",
+  "plan": [
+    "Bienvenue dans ce guide pratique",
+    "Avertissement important",
+    "Table des matières",
+    "L'état des lieux : pourquoi tant de projets n'aboutissent jamais",
+    "Module 1 : Comprendre le projet d'études en Biélorussie",
+    "Module 2 : Rechercher une université et choisir sa formation",
+    "Module 3 : Comprendre les conditions d'admission",
+    "Module 4 : Préparer ses documents et constituer son dossier",
+    "Module 5 : Effectuer sa demande d'admission et suivre la procédure",
+    "Module 6 : Comprendre la procédure de visa étudiant",
+    "Module 7 : Budget, logement et installation",
+    "Module 8 : Vie étudiante et adaptation culturelle",
+    "Module 9 : Travail étudiant et organisation du quotidien",
+    "Les 10 Commandements du futur étudiant",
+    "Les erreurs à éviter absolument",
+    "Histoire inspirante : le parcours de David",
+    "Récapitulatif : ce que vous avez appris",
+    "Votre plan d'action immédiat",
+    "Appel à l'action : passez à l'étape suivante",
+    "Accompagnement personnalisé"
+  ],
+  "etapes": [
+    {
+      "ordre": 1,
+      "titre": "Définir son projet et créer sa fiche projet",
+      "description": "Noter son dernier diplôme, son domaine d'études, le niveau recherché, la formation envisagée et son budget approximatif. Répondre aux cinq questions de départ : pourquoi la Biélorussie, quel niveau, quelle formation, quel budget, quelles contraintes. Le livre dit que 20 minutes suffisent.",
+      "documents": ["Fiche projet personnelle"],
+      "ou": "Chez soi, sur un document ou une feuille"
+    },
+    {
+      "ordre": 2,
+      "titre": "Lister ses contraintes et fixer son calendrier",
+      "description": "Noter les obstacles réels : délais, disponibilité des documents, ressources financières, obligations familiales. Noter la période de début d'études souhaitée (dans l'exemple : la rentrée de septembre) pour ne pas manquer une fenêtre de candidature.",
+      "documents": [],
+      "ou": "Chez soi"
+    },
+    {
+      "ordre": 3,
+      "titre": "Rechercher et comparer au moins trois universités",
+      "description": "Remplir une fiche comparative par université : nom et ville, formation, durée, conditions d'admission, documents demandés, frais annoncés, langue d'enseignement, logement, coordonnées officielles. Ne jamais se fier à une seule source ni à une recommandation informelle.",
+      "documents": ["Fiche comparative par université"],
+      "ou": "Site officiel de chaque université (pages étudiants internationaux et admissions), bureau des relations internationales de l'établissement"
+    },
+    {
+      "ordre": 4,
+      "titre": "Choisir sa formation",
+      "description": "Vérifier que la formation correspond au parcours passé, au projet professionnel, à la langue que l'on maîtrise (russe, biélorusse ou anglais) et au budget. Calculer le coût sur toute la durée du programme : scolarité, logement, vie courante.",
+      "documents": [],
+      "ou": "Site officiel de l'université choisie"
+    },
+    {
+      "ordre": 5,
+      "titre": "Vérifier les conditions d'admission et analyser son éligibilité",
+      "description": "Comparer son profil aux exigences dans un tableau à trois colonnes : exigence de l'université, ma situation actuelle, action nécessaire. Repérer tôt les démarches en plus, par exemple une traduction ou une certification du diplôme.",
+      "documents": ["Diplôme de baccalauréat", "Relevés de notes", "Passeport valide", "Traduction des diplômes", "Formulaire de candidature"],
+      "ou": "Directement auprès de l'établissement, par ses canaux officiels"
+    },
+    {
+      "ordre": 6,
+      "titre": "Rassembler et vérifier chaque document",
+      "description": "Vérifier pour chaque pièce : nom, prénom, date de naissance et nationalité identiques au passeport, dates de validité, lisibilité, pages complètes. Commencer dès que le projet devient concret, même avant le choix définitif de l'université.",
+      "documents": ["Passeport ou document d'identité", "Diplôme ou certificat académique", "Relevés de notes", "Formulaire de candidature de l'université", "Traduction du diplôme en russe (exemple de David)", "Photos d'identité au format exigé"],
+      "ou": "Administrations de son pays, université visée"
+    },
+    {
+      "ordre": 7,
+      "titre": "Faire les traductions, certifications et légalisations",
+      "description": "Selon l'université et les autorités consulaires : traduction officielle par un traducteur assermenté ou certifié, légalisation ou apostille, copies certifiées conformes. Pour chaque document, estimer le temps d'obtention et ajouter une marge de deux semaines.",
+      "documents": ["Traductions officielles", "Légalisation ou apostille", "Copies certifiées conformes"],
+      "ou": "Traducteur assermenté ou certifié, autorités compétentes de son pays"
+    },
+    {
+      "ordre": 8,
+      "titre": "Organiser son dossier papier et numérique",
+      "description": "Classer les documents en cinq catégories : identité, études, admission, visa, finances. Créer cinq dossiers numériques numérotés (01 Identité, 02 Diplômes, 03 Relevés de notes, 04 Université, 05 Visa et finances) et les garder en ligne. Garder aussi des copies papier de secours.",
+      "documents": ["Scans haute résolution de toutes les pièces"],
+      "ou": "Téléphone ou ordinateur, stockage en ligne sécurisé (Google Drive, Dropbox ou équivalent)"
+    },
+    {
+      "ordre": 9,
+      "titre": "Déposer sa candidature à l'université",
+      "description": "Relire toutes les informations saisies, vérifier les pièces jointes (lisibles, bon format, bon ordre) et ses coordonnées. Garder une copie complète de la candidature et noter la date exacte d'envoi.",
+      "documents": ["Formulaire de candidature rempli", "Documents demandés par l'université"],
+      "ou": "Selon l'université : portail de candidature en ligne, email ou courrier postal"
+    },
+    {
+      "ordre": 10,
+      "titre": "Suivre sa candidature avec un tableau de bord",
+      "description": "Tenir un tableau : élément, situation actuelle, date, prochaine action. Répondre vite et de façon professionnelle à l'université, relancer si la confirmation de réception n'arrive pas, garder une copie de tous les échanges.",
+      "documents": ["Tableau de suivi de candidature"],
+      "ou": "Échanges par email avec l'université"
+    },
+    {
+      "ordre": 11,
+      "titre": "Vérifier la lettre d'admission et confirmer l'inscription",
+      "description": "Vérifier son nom, le nom de la formation, la durée et le niveau. Signaler tout de suite une erreur à l'établissement. Lire les prochaines démarches demandées : confirmation d'inscription, paiement de frais, documents complémentaires. Garder l'original et une copie numérique.",
+      "documents": ["Lettre d'admission originale"],
+      "ou": "Université"
+    },
+    {
+      "ordre": 12,
+      "titre": "Préparer le dossier de visa étudiant",
+      "description": "Se renseigner sur le visa dès l'admission confirmée, ou même en parallèle de la candidature. Faire une liste de contrôle du visa séparée de celle de l'admission. Ne jamais se fier à une ancienne liste trouvée sur Internet.",
+      "documents": ["Passeport valide avec une durée de validité suffisante", "Lettre d'invitation ou d'admission officielle de l'université", "Formulaire officiel de demande de visa étudiant", "Photos d'identité au format demandé", "Justificatifs financiers récents (demandés à la banque)", "Assurance maladie ou voyage selon les exigences"],
+      "ou": "Représentation diplomatique de la Biélorussie dans son pays de résidence, ou son site officiel"
+    },
+    {
+      "ordre": 13,
+      "titre": "Organiser le rendez-vous consulaire et déposer le dossier",
+      "description": "Vérifier les modalités officielles : rendez-vous en ligne, sur place ou par voie postale. Préparer le dossier complet plusieurs jours avant, vérifier l'adresse et les horaires. Garder la confirmation du rendez-vous et les reçus de dépôt.",
+      "documents": ["Dossier de visa complet", "Confirmation de rendez-vous", "Reçus de dépôt"],
+      "ou": "Représentation diplomatique de la Biélorussie"
+    },
+    {
+      "ordre": 14,
+      "titre": "Établir un budget complet en deux phases",
+      "description": "Séparer les dépenses avant le départ (première tranche de scolarité, frais administratifs et visa, billet d'avion, traductions, fournitures, santé) et après l'arrivée (caution et premiers mois de logement, alimentation, transport local, carte SIM, fournitures, réserve du premier mois). Prévoir toujours une réserve d'urgence.",
+      "documents": ["Budget prévisionnel"],
+      "ou": "Chez soi, avec les prix réels de la ville d'études"
+    },
+    {
+      "ordre": 15,
+      "titre": "Confirmer son logement avant le départ",
+      "description": "Demander d'abord la résidence universitaire (disponibilité, coût mensuel, inscription). Sinon colocation ou logement privé, en vérifiant l'adresse, les conditions et le contrat avant tout paiement. Prévoir un hébergement temporaire pour les premiers jours si besoin.",
+      "documents": ["Documents contractuels du logement"],
+      "ou": "Université (résidence pour étudiants étrangers), puis logement privé dans la ville"
+    },
+    {
+      "ordre": 16,
+      "titre": "Préparer la langue avant de partir",
+      "description": "Apprendre les expressions essentielles en russe, se familiariser avec l'alphabet cyrillique et s'entraîner à comprendre les informations pratiques. Des séances courtes de 10 à 15 minutes par jour donnent une base.",
+      "documents": [],
+      "ou": "Applications (Duolingo, Babbel) et ressources YouTube"
+    },
+    {
+      "ordre": 17,
+      "titre": "Préparer son départ",
+      "description": "Réunir passeport et visa, lettre d'admission originale, copies papier et numériques, contacts de l'université et du logement. Noter l'adresse du logement, l'itinéraire depuis l'aéroport et les numéros utiles, informer ses proches. Préparer vêtements adaptés au froid, médicaments, adaptateurs, un peu d'argent en devise locale et une carte bancaire internationale qui fonctionne.",
+      "documents": ["Passeport et visa en cours de validité", "Lettre d'admission originale", "Copies de tous les documents importants", "Billet d'avion vérifié et confirmé"],
+      "ou": "Pays de départ"
+    },
+    {
+      "ordre": 18,
+      "titre": "S'installer et s'intégrer à l'université",
+      "description": "Jours 1 à 3 : repérer le campus, le secrétariat étudiant et les services d'accueil des étudiants internationaux. Semaine 1 : finir l'inscription administrative, obtenir la carte étudiante, comprendre l'emploi du temps. Semaines 2 et 3 : organiser sa méthode de travail et son réseau. Mois 1 : installer une routine stable.",
+      "documents": ["Carte étudiante"],
+      "ou": "Campus de l'université en Biélorussie"
+    },
+    {
+      "ordre": 19,
+      "titre": "Vérifier les règles avant tout travail étudiant",
+      "description": "Le statut d'étudiant étranger ne donne pas automatiquement le droit de travailler. Vérifier si le visa le permet, les conditions (autorisation préalable, nombre d'heures, type d'employeur, déclarations) et si son emploi du temps le permet. Travailler hors des règles peut avoir des conséquences graves sur le visa.",
+      "documents": [],
+      "ou": "Sources officielles, autorités compétentes ou service des affaires étudiantes de l'université"
+    },
+    {
+      "ordre": 20,
+      "titre": "Organiser ses études et son quotidien",
+      "description": "Bloquer des plages fixes pour l'étude, organiser repas, courses et déplacements, garder du temps de repos. Utiliser un agenda numérique, un espace de stockage en ligne et une application de notes et de listes de contrôle.",
+      "documents": [],
+      "ou": "Sur place"
+    }
+  ],
+  "montants": [
+    { "quoi": "Nombre minimum d'universités à comparer avant de choisir", "montant": 3, "devise": "", "unite": "universités", "tel_que_ecrit": "Remplissez une fiche de ce type pour au moins trois universités différentes avant de prendre votre décision.", "a_verifier": true },
+    { "quoi": "Marge de sécurité à ajouter au délai d'obtention de chaque document", "montant": 2, "devise": "", "unite": "semaines", "tel_que_ecrit": "Ajoutez une marge de sécurité de deux semaines supplémentaires.", "a_verifier": true },
+    { "quoi": "Nombre de postes de dépenses à planifier dans le budget", "montant": 9, "devise": "", "unite": "postes", "tel_que_ecrit": "Catégories de dépenses à planifier : études, admin, visa, transport, logement, alimentation, communication, perso, urgences.", "a_verifier": true },
+    { "quoi": "Nombre de phases du budget (avant le départ, après l'arrivée)", "montant": 2, "devise": "", "unite": "phases", "tel_que_ecrit": "Distinguez clairement les dépenses avant le départ et les dépenses après l'arrivée pour mieux visualiser vos besoins immédiats.", "a_verifier": true },
+    { "quoi": "Part indicative du logement dans le budget mensuel étudiant", "montant": 40, "devise": "", "unite": "%", "tel_que_ecrit": "Budget mensuel étudiant divisé en 7 catégories: Logement (40%)", "a_verifier": true },
+    { "quoi": "Part indicative de l'alimentation dans le budget mensuel étudiant", "montant": 25, "devise": "", "unite": "%", "tel_que_ecrit": "Alimentation (25%)", "a_verifier": true },
+    { "quoi": "Part indicative du transport dans le budget mensuel étudiant", "montant": 10, "devise": "", "unite": "%", "tel_que_ecrit": "Transport (10%)", "a_verifier": true },
+    { "quoi": "Part indicative de la communication dans le budget mensuel étudiant", "montant": 5, "devise": "", "unite": "%", "tel_que_ecrit": "Communication (5%)", "a_verifier": true },
+    { "quoi": "Part indicative des études et fournitures dans le budget mensuel étudiant", "montant": 10, "devise": "", "unite": "%", "tel_que_ecrit": "Études et fournitures (10%)", "a_verifier": true },
+    { "quoi": "Part indicative des dépenses personnelles dans le budget mensuel étudiant", "montant": 5, "devise": "", "unite": "%", "tel_que_ecrit": "Dépenses personnelles (5%)", "a_verifier": true },
+    { "quoi": "Part indicative de la réserve pour urgences dans le budget mensuel étudiant", "montant": 5, "devise": "", "unite": "%", "tel_que_ecrit": "Réserve urgences (5%)", "a_verifier": true },
+    { "quoi": "Durée conseillée d'une séance de russe par jour avant le départ", "montant": 10, "montant_max": 15, "devise": "", "unite": "minutes par jour", "tel_que_ecrit": "Des sessions courtes de 10 à 15 minutes par jour peuvent vous donner une base utile pour les premiers jours sur place.", "a_verifier": true },
+    { "quoi": "Temps nécessaire pour créer sa fiche projet", "montant": 20, "devise": "", "unite": "minutes", "tel_que_ecrit": "Notez votre niveau d'études, votre domaine, la formation souhaitée, votre budget approximatif et la période de départ envisagée. 20 minutes suffisent.", "a_verifier": true },
+    { "quoi": "Temps pour faire les trois premières actions du module 1", "montant": 1, "devise": "", "unite": "heures", "tel_que_ecrit": "Voici trois actions concrètes que vous pouvez réaliser dès aujourd'hui, en moins d'une heure", "a_verifier": true },
+    { "quoi": "Nombre d'universités à mettre en fiche dès la première semaine (plan d'action immédiat)", "montant": 2, "montant_max": 3, "devise": "", "unite": "universités", "tel_que_ecrit": "Recherchez et créez des fiches comparatives pour au moins deux ou trois universités proposant le programme qui vous intéresse.", "a_verifier": true }
+  ],
+  "conseils": [
+    "Commencer par son profil et son objectif, pas par le visa ni par la recherche d'université.",
+    "Écrire sa fiche projet au lieu de tout garder en tête : dernier diplôme, domaine, niveau visé, formation, budget, période de départ.",
+    "Revenir à sa fiche projet régulièrement et la mettre à jour.",
+    "Comparer au moins trois universités sur des critères objectifs avant de choisir.",
+    "Garder les coordonnées officielles du bureau des relations internationales de chaque université.",
+    "Vérifier chaque information importante sur plusieurs sources, en privilégiant les plus récentes et les plus officielles.",
+    "En cas de contradiction, la source officielle (site de l'université, ambassade, consulat) passe avant les témoignages et les forums.",
+    "Un document officiel reçu directement de l'université par email ou par courrier a plus de valeur que tout le reste.",
+    "Vérifier que nom, prénom, date de naissance et nationalité sont écrits exactement comme sur le passeport, sur chaque document.",
+    "Vérifier la date d'expiration du passeport bien à l'avance et le renouveler tout de suite s'il expire bientôt.",
+    "Commencer à rassembler les documents d'identité et de scolarité dès que le projet devient concret, avant même le choix final de l'université.",
+    "Pour chaque document, estimer le temps d'obtention, de traduction et de certification, puis ajouter deux semaines de marge.",
+    "Classer le dossier en cinq catégories : identité, études, admission, visa, finances.",
+    "Garder une copie numérique de tout dans un stockage en ligne accessible de partout, et des copies papier de secours.",
+    "Avant d'envoyer la candidature, faire une copie complète et noter la date exacte de soumission.",
+    "Donner une adresse email et un numéro de téléphone que l'on consulte régulièrement.",
+    "Répondre vite et de façon professionnelle aux demandes de l'université.",
+    "Ne jamais considérer l'admission comme la fin du parcours : elle ouvre le visa, l'inscription, le logement, le voyage et le budget.",
+    "Traiter l'admission et le visa comme deux projets distincts, chacun avec sa liste de contrôle et son calendrier.",
+    "Se renseigner sur le visa dès que l'admission est confirmée, voire en parallèle de la candidature.",
+    "Ne pas construire son projet uniquement autour du coût des études : compter logement, alimentation, transport, communication, santé et imprévus.",
+    "Prévoir toujours une réserve d'urgence.",
+    "Régler la question du logement avant le départ, pas après l'arrivée ; la résidence universitaire est souvent la solution la plus sûre pour les premières semaines.",
+    "Apprendre quelques expressions de russe et l'alphabet cyrillique, même si les cours sont en anglais.",
+    "Préparer des vêtements pour des hivers froids et enneigés.",
+    "S'appuyer sur les associations étudiantes et les autres étudiants internationaux pour se faire un réseau.",
+    "Garder les études comme priorité absolue ; n'envisager un travail qu'après avoir vérifié les règles au moment où l'on veut commencer.",
+    "Avancer étape par étape et commencer par une action simple dès aujourd'hui.",
+    "Partager son tableau de suivi et son agenda avec sa famille ou son accompagnateur."
+  ],
+  "erreurs_frequentes": [
+    "Choisir une université sur une recommandation informelle ou une publicité sur les réseaux sociaux, sans vérifier les informations officielles.",
+    "Baser toute sa recherche sur une seule source : un ami, un groupe de discussion ou une seule page web.",
+    "Envoyer un dossier à une université dont on ne remplit pas les conditions d'admission.",
+    "Envoyer un dossier incomplet ou mal préparé : il sera refusé ou retardé.",
+    "Négliger les délais et remettre à plus tard : un retard peut faire manquer toute une fenêtre d'admission.",
+    "Commencer les démarches de documents à la dernière minute.",
+    "Supposer que ses documents sont conformes sans les vérifier un par un.",
+    "Écrire son nom avec une erreur dans le formulaire de candidature.",
+    "Préparer le visa au dernier moment alors que le traitement peut prendre plusieurs semaines.",
+    "Se fier à une ancienne liste de documents de visa trouvée sur Internet.",
+    "Sous-estimer le budget en ne comptant que les frais de scolarité.",
+    "Arriver sans logement confirmé.",
+    "Accepter un logement sans vérifier l'adresse, les conditions et le contrat.",
+    "Se relâcher après l'admission.",
+    "Accepter un travail sans vérifier si le visa étudiant l'autorise.",
+    "Tout garder dans sa tête au lieu d'écrire son projet, ce qui crée confusion et oublis."
+  ],
+  "arnaques": [
+    "Offres de logement non vérifiables trouvées sur des sites non officiels ou sur les réseaux sociaux : ne verser aucun paiement sans documents contractuels officiels.",
+    "Les arnaques qui visent les étudiants étrangers existent pour le logement : toujours vérifier l'adresse, les conditions et le contrat.",
+    "Universités choisies d'après une publicité sur les réseaux sociaux ou une recommandation non vérifiée : vérifier sur le site officiel de l'établissement avant de s'engager financièrement.",
+    "Ne jamais payer sans preuve officielle (règle des 10 Commandements : adresse vérifiée, documents contractuels obtenus, paiement sécurisé)."
+  ],
+  "ressources": [
+    { "nom": "Site officiel de chaque université (pages étudiants internationaux et admissions)", "url": "" },
+    { "nom": "Ambassade ou consulat de Biélorussie dans son pays de résidence (informations consulaires et visa)", "url": "" },
+    { "nom": "Bureau des relations internationales et service des affaires étudiantes de l'université", "url": "" },
+    { "nom": "Google Drive (sauvegarde des documents)", "url": "" },
+    { "nom": "Dropbox (sauvegarde des documents)", "url": "" },
+    { "nom": "Google Calendar (agenda des démarches et des délais)", "url": "" },
+    { "nom": "Duolingo (apprentissage du russe)", "url": "" },
+    { "nom": "Babbel (apprentissage du russe)", "url": "" },
+    { "nom": "Ressources YouTube pour apprendre le russe", "url": "" },
+    { "nom": "Google Keep, Notion, Apple Notes (notes et listes de contrôle)", "url": "" },
+    { "nom": "Accompagnement personnalisé de l'auteur, sur WhatsApp : +237 694176642", "url": "" }
+  ],
+  "langue": {
+    "tests": [],
+    "contenu_utile": "Le livre ne cite aucun test de langue ni aucun niveau demandé. Langues d'enseignement : russe, biélorusse ou anglais selon l'université et le programme ; à vérifier pour chaque formation. Le russe et le biélorusse sont les langues officielles et s'écrivent en alphabet cyrillique. Méthode proposée avant le départ : apprendre les expressions essentielles (salutations, remerciements, demandes d'aide, directions), se familiariser avec l'alphabet cyrillique pour lire panneaux, menus et indications des transports, utiliser Duolingo, Babbel ou YouTube, faire des séances de 10 à 15 minutes par jour, viser d'abord la compréhension pratique (transports, épiceries, banques, pharmacies). Dans l'exemple, David fait traduire son diplôme en russe. Question à se poser : puis-je suivre des cours dans la langue proposée, et sinon quel est mon plan pour progresser vite avant ou au début des études."
+  },
+  "modeles": [
+    "Fiche projet personnelle (cartes 8 et 9) : dernier diplôme, domaine, niveau visé, formation, budget, période de départ ; exemple rempli de David.",
+    "Fiche comparative par université (carte 13) : tableau de 9 lignes à remplir pour chaque établissement.",
+    "Tableau d'éligibilité à trois colonnes (carte 19) : exigence de l'université, ma situation actuelle, action nécessaire.",
+    "Liste de contrôle des documents de David (carte 21) : passeport, baccalauréat, relevés, formulaire, traduction en russe, photos.",
+    "Plan de classement numérique en cinq dossiers numérotés (carte 25).",
+    "Tableau de bord de suivi de candidature (carte 32) : élément, situation actuelle, date, prochaine action.",
+    "Liste de contrôle après l'admission (carte 34) : 8 actions, de la lecture de la lettre au voyage.",
+    "Tableau de préparation du dossier de visa (carte 37) : document, statut, à traduire, validité, action.",
+    "Budget en deux colonnes, avant le départ et après l'arrivée (carte 40).",
+    "Répartition indicative du budget mensuel en 7 catégories (carte 44).",
+    "Liste de départ en trois blocs : documents, informations pratiques, préparatifs matériels (carte 45).",
+    "Listes de contrôle de fin de module (cartes 10, 16, 22, 28, 41 et 46).",
+    "Calendrier d'intégration : jours 1 à 3, semaine 1, semaines 2 et 3, mois 1 (carte 50).",
+    "Les 10 Commandements du futur étudiant (carte 55) : rappel des règles à afficher.",
+    "Plan d'action immédiat : aujourd'hui, cette semaine, ce mois-ci (carte 59)."
+  ],
+  "idees_pour_la_plateforme": [
+    "Fiche projet à remplir en ligne en 20 minutes (diplôme, domaine, niveau visé, budget, date de départ), qui sert ensuite de base à toute la feuille de route.",
+    "Comparateur d'universités reprenant les 9 lignes de la fiche comparative, avec obligation d'en remplir au moins trois avant de choisir.",
+    "Tableau d'éligibilité automatique : pour chaque exigence de l'université, l'utilisateur indique sa situation et la plateforme propose l'action à faire.",
+    "Coffre de documents classé en cinq dossiers (identité, diplômes, relevés, université, visa et finances) avec rappel des dates d'expiration, surtout du passeport.",
+    "Calculateur de délais : pour chaque document, temps d'obtention + traduction + certification + deux semaines de marge, avec rappels.",
+    "Tableau de bord de candidature partageable avec la famille ou l'accompagnateur.",
+    "Simulateur de budget en deux phases (avant le départ, après l'arrivée) avec la répartition 40/25/10/5/10/5/5 comme point de départ.",
+    "Liste de contrôle de départ à cocher et calendrier d'intégration des 30 premiers jours.",
+    "Mini-parcours de russe : alphabet cyrillique et phrases de survie, 10 à 15 minutes par jour.",
+    "Questions que le conseiller IA devrait poser : pourquoi la Biélorussie, quel niveau, quelle formation, quel budget, quelles contraintes, quelle langue d'enseignement.",
+    "Le livre ne donne aucun chiffre réel (frais de scolarité, frais de visa, preuve de fonds, ambassade compétente) : la plateforme doit les fournir à partir des sources officielles pour compléter cette méthode."
+  ]
+}

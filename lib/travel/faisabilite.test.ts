@@ -87,7 +87,7 @@ describe("calculateur de faisabilité", () => {
   it("multiplie les fonds exigés par jour par la durée du séjour", () => {
     const voyage = { ...APERCU, preuveFonds: { montant: 100, devise: "EUR", unite: "jour" as const }, vol: null };
     const defaut = calculerFaisabilite(voyage, { capital: 700, devise: "EUR", situation: null, enfants: 0, duree: null }, TAUX);
-    expect(defaut.duree).toEqual({ unite: "jour", valeur: 14 });
+    expect(defaut.duree).toEqual({ unite: "jour", valeur: 14, max: 90 });
     expect(defaut.totalEur).toBeCloseTo(14 * 100 + 100, 4);
     expect(defaut.couverture).toBeCloseTo(700 / 1500, 4);
     const court = calculerFaisabilite(voyage, { capital: 700, devise: "EUR", situation: null, enfants: 0, duree: 5 }, TAUX);
@@ -96,6 +96,16 @@ describe("calculateur de faisabilité", () => {
     expect(dureeRetenue("jour", 400)).toBe(90);
     expect(dureeRetenue("mois", 0)).toBe(1);
     expect(dureeRetenue("mois", null)).toBe(6);
+    expect(dureeRetenue("mois", null, 9, 9)).toBe(9);
+    expect(dureeRetenue("mois", 12, 9, 9)).toBe(9);
+  });
+
+  it("dit quand le pays ne publie pas de montant, sans rien inventer", () => {
+    const voyage = { ...APERCU, preuveFonds: { montant: null, devise: "CAD", sansMontantFixe: true }, vol: null };
+    const f = calculerFaisabilite(voyage, { capital: 700, devise: "EUR", situation: null, enfants: 0, duree: null }, TAUX);
+    expect(f.lignes[0].sansMontantFixe).toBe(true);
+    expect(f.incomplet).toBe(true);
+    expect(f.totalEur).toBeCloseTo(100, 4);
   });
 
   it("ne demande rien quand la preuve de fonds n'est pas exigée", () => {
