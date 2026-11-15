@@ -1,0 +1,5626 @@
+{
+ "savoir": [
+  {
+   "type": "conseil",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Demander la reconnaissance ECCTIS de son diplôme avant de postuler : l'attestation renforce le dossier et certains employeurs ne peuvent pas parrainer sans elle.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 1
+  },
+  {
+   "type": "conseil",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Partir de la liste officielle des sponsors sur GOV.UK : télécharger le fichier CSV et filtrer par secteur, ville ou nom d'entreprise.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 2
+  },
+  {
+   "type": "conseil",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Sur LinkedIn et Indeed, chercher avec les mots « visa sponsorship », « skilled worker », « sponsor licence » ; activer les alertes ; mettre « Open to Work » ; écrire aux recruteurs un message court qui dit clairement qu'on est éligible au Skilled Worker Visa.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 3
+  },
+  {
+   "type": "conseil",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "La plupart des parrainages viennent de candidatures spontanées et du réseau, pas seulement des annonces.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 4
+  },
+  {
+   "type": "conseil",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Négociation : chercher d'abord les salaires du marché, laisser l'employeur faire la première offre, négocier aussi les avantages (prise en charge de l'IHS, télétravail, formation) et rappeler poliment le seuil de salaire du visa.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 5
+  },
+  {
+   "type": "conseil",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Certains employeurs paient l'IHS pour les candidats recherchés : le demander, surtout dans un secteur en pénurie.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 6
+  },
+  {
+   "type": "conseil",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Faire traduire tous les documents par un traducteur certifié et prévoir ce délai.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 7
+  },
+  {
+   "type": "conseil",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Chercher un logement aussi par les groupes de la communauté africaine et les associations locales.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 8
+  },
+  {
+   "type": "conseil",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Inscrire les enfants à l'école dès l'arrivée : les places dans les bonnes écoles partent vite.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 9
+  },
+  {
+   "type": "conseil",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Lire son contrat : certaines clauses prévoient un remboursement si l'on quitte l'employeur trop tôt.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 10
+  },
+  {
+   "type": "conseil",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Pour changer d'employeur, ne pas quitter son poste avant que le nouveau visa soit approuvé.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 11
+  },
+  {
+   "type": "conseil",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Pour envoyer de l'argent en Afrique, comparer les taux (comparemoneytransfer.com) et utiliser Wise, Remitly ou WorldRemit.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 12
+  },
+  {
+   "type": "conseil",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Garder des copies numériques de tous ses documents d'immigration et les originaux en lieu sûr.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 13
+  },
+  {
+   "type": "conseil",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Après un refus de visa, il vaut souvent mieux corriger les erreurs et refaire une demande complète que faire un recours ; consulter un conseiller en immigration enregistré.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 14
+  },
+  {
+   "type": "conseil",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Pour toute information sur le visa, ne se fier qu'aux sites officiels, GOV.UK en premier.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 15
+  },
+  {
+   "type": "erreur",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Documents non traduits ou traduits soi-même : seule une traduction certifiée est acceptée.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 16
+  },
+  {
+   "type": "erreur",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Envoyer un CV générique non adapté à l'offre.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 17
+  },
+  {
+   "type": "erreur",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Payer pour obtenir un certificat de parrainage (CoS) ou une offre d'emploi.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 18
+  },
+  {
+   "type": "erreur",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Quitter son emploi avant d'avoir le nouveau visa quand on change d'employeur : travailler sans visa valide expose à l'expulsion.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 19
+  },
+  {
+   "type": "erreur",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Demander la reconnaissance du diplôme trop tard.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 20
+  },
+  {
+   "type": "erreur",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Donner une fourchette de salaire en premier lors de la négociation.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 21
+  },
+  {
+   "type": "erreur",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Répondre « non, j'ai tout compris » quand on demande si l'on a des questions à la fin de l'entretien ; arriver en retard ; se vanter avec des superlatifs.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 22
+  },
+  {
+   "type": "erreur",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Se fier à des sites non officiels pour les informations sur le visa.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 23
+  },
+  {
+   "type": "erreur",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Oublier de demander le NINO : les cotisations ne sont pas enregistrées.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 24
+  },
+  {
+   "type": "arnaque",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Employeur qui demande de payer le certificat de parrainage (CoS) : il est interdit aux employeurs de faire payer ces frais au travailleur. Le signaler aux autorités.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 25
+  },
+  {
+   "type": "arnaque",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Faux agents d'immigration : seuls les conseillers enregistrés (registre OISC, sur GOV.UK) peuvent aider légalement pour le visa. Vérifier le registre avant de payer quiconque.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 26
+  },
+  {
+   "type": "arnaque",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Les raccourcis et les « fixers » : les candidats qui réussissent passent toujours par les sources officielles et vérifiables.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 27
+  },
+  {
+   "type": "arnaque",
+   "destination": "GB",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "En cas d'arnaque, signaler à Action Fraud UK (actionfraud.police.uk) et au Home Office.",
+   "livre": "Travailler en Angleterre - Le Guide Complet 2026",
+   "ordre": 28
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Ne pas attendre le visa pour chercher : le visa est la conséquence d'une stratégie emploi bien construite. Les recruteurs attendent que tu sois actif depuis ton pays.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 29
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Compter seulement les années d'expérience en lien direct avec le poste visé.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 30
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Vérifier si son diplôme est reconnu (ENIC-NARIC, WES, anabin) : un Master non reconnu ne vaut rien sur un marché étranger.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 31
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "S'inscrire sur les portails de tous les cabinets internationaux (Hays, Michael Page, Robert Walters, Adecco, Manpower, Randstad, Robert Half) avec un CV en anglais.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 32
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Participer aux salons virtuels pour rencontrer des recruteurs en visioconférence depuis chez soi.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 33
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Se rapprocher des chambres de commerce bilatérales : elles connaissent les entreprises qui cherchent des talents africains.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 34
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Rejoindre les groupes Facebook de la diaspora : ils partagent des offres non publiées et peuvent te recommander.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 35
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Sur un métier en pénurie : vérifier la liste officielle du pays, faire reconnaître son diplôme, certifier sa langue.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 36
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Repérer les entreprises ouvertes aux étrangers : mentions « International team », « Diversity & Inclusion », « Relocation package », « Work permit sponsorship » dans les offres ; certifications « Top Employer » et « Fair Recruitment ».",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 37
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Vérifier la réputation de l'employeur, ses pratiques de recrutement et les salaires réels sur Glassdoor et Indeed.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 38
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Créer des alertes Google sur « recrutement international + [ton secteur] + [pays] ».",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 39
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Pack candidature complet : CV adapté au pays, lettre personnalisée, profil LinkedIn à jour avec son adresse dans le CV, diplômes et équivalences en scans lisibles.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 40
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Toujours confirmer l'heure de l'entretien en « heure de [ville] ».",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 41
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Répondre avec la méthode STAR (Situation, Tâche, Action, Résultat) et donner des chiffres concrets.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 42
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "« Pourquoi notre pays ? » : montrer sa connaissance du marché local et de l'entreprise, ne pas parler d'argent.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 43
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Prétention salariale : chercher les grilles sur PayScale et Glassdoor et donner une fourchette réaliste du marché local.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 44
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "CV lisible par les ATS : reprendre les mots exacts de l'offre, format simple, police Arial, Calibri ou Times New Roman, fichier nommé « Prenom-Nom-CV-Poste.pdf ».",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 45
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Un bon CV répond à la question : « Quels résultats mesurables as-tu obtenus ? »",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 46
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Lettre de motivation : une page, personnalisée, elle répond à « En quoi ce candidat va-t-il résoudre MON problème ? ».",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 47
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Faire traduire diplômes, relevés de notes, casier judiciaire, acte de naissance et certificats de travail par un traducteur assermenté : c'est la seule traduction acceptée par les consulats.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 48
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Ouvrir un compte bancaire dédié au projet et garder la trace de chaque dépense pour les justificatifs financiers du visa.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 49
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Canada : le CV est anglo-saxon, sans photo, sans date de naissance, sans état civil, sans signature. Le Québec suit le format français.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 50
+  },
+  {
+   "type": "conseil",
+   "destination": "AU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Australie : le CV ne porte ni photo, ni date de naissance, ni état civil, ni signature. La lettre commence par « Dear [Name], » et finit par « Kind regards » ou « Yours sincerely ».",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 51
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Si aucun consulat du pays de destination n'existe dans son pays, passer par le consulat honoraire ou l'ambassade compétente pour sa région, et vérifier sur le site officiel.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 52
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Toujours vérifier les sites officiels pour confirmer les informations les plus récentes.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 53
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Un refus est une donnée, pas un jugement sur ta valeur.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 54
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Pendant l'attente des réponses : améliorer son LinkedIn, préparer ses documents, apprendre la langue du pays, renforcer ses compétences.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 55
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Profils IT, design, rédaction, marketing : les plateformes freelance (Upwork, Fiverr, Malt, Toptal) permettent de travailler à distance pour des clients européens depuis l'Afrique.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 56
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Première action à faire aujourd'hui : ouvrir son LinkedIn, le mettre à jour et envoyer une demande de connexion à un recruteur de son secteur dans son pays cible.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 57
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Penser « je vais d'abord obtenir le visa, et ensuite je chercherai du travail sur place ».",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 58
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Postuler trop tôt avec un dossier incomplet : cela abîme ta réputation auprès des recruteurs, qui peuvent te mettre sur liste noire.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 59
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Avoir un profil LinkedIn incomplet ou mal optimisé : la candidature est ignorée.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 60
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Mettre un selfie, une photo de fête ou une photo floue sur LinkedIn.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 61
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Envoyer une lettre de motivation copiée-collée : elle est détectée et éliminée tout de suite.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 62
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Répondre « pour l'argent » quand on demande pourquoi on veut travailler dans le pays.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 63
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Entretien en visio : utiliser les haut-parleurs au lieu d'un casque, avoir la lumière derrière soi.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 64
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Sous-estimer les délais de reconnaissance du diplôme.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 65
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Remplacer les mots de l'offre par des synonymes dans le CV : les ATS font une correspondance exacte.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 66
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Mettre des tableaux complexes, plusieurs colonnes, des zones de texte ou des graphiques dans le CV : les ATS ne les lisent pas.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 67
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Commencer une cover letter par « I am writing to apply for... » : trop commun.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 68
+  },
+  {
+   "type": "erreur",
+   "destination": "DE",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Mettre de l'humour ou de l'auto-dénigrement dans une lettre allemande ; oublier la signature manuscrite.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 69
+  },
+  {
+   "type": "arnaque",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Canada : se méfier des conseillers non agréés. Seuls les consultants réglementés RCIC sont autorisés à te représenter. Toutes les procédures officielles sont sur ircc.canada.ca.",
+   "livre": "Trouver, Candidater, Réussir Depuis Ton Pays",
+   "ordre": 70
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Toujours vérifier les informations sur les sites officiels : les règles d'admission changent.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 71
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Viser la rentrée d'hiver (Wintersemester, octobre à mars) : la majorité des programmes commencent là. La rentrée d'été (avril à septembre) a moins de programmes mais rattrape un automne manqué.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 72
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Vérifier le statut de son établissement d'origine sur Anabin avant de dépenser pour les démarches suivantes.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 73
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Secteurs les plus porteurs en Master : ingénierie, informatique et cybersécurité, gestion et MBA, santé publique, sciences environnementales, énergies renouvelables, data science et intelligence artificielle.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 74
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Ausbildung : chercher un employeur formateur sur ausbildung.de et make-it-in-germany.com, et candidater directement chez BMW, Mercedes ou Siemens.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 75
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Doctorat : chercher les bourses pour doctorants africains sur daad.de, rubrique Scholarships, en filtrant par pays et niveau d'études.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 76
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Un stage PRAXES ou Erasmus+ est souvent la première étape vers des études longues. Il aide aussi à trouver un directeur de thèse ou un employeur pour l'Ausbildung.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 77
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Les Goethe-Instituts d'Afrique francophone proposent des cours en ligne et en présentiel, et des examens sur place.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 78
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Toujours vérifier le Land de l'université pour éviter les frais du Bade-Wurtemberg.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 79
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Utiliser le format de date allemand JJ.MM.AAAA dans tous les documents.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 80
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Le compte bloqué n'est pas une perte : c'est son propre argent, rendu mois par mois en Allemagne. Tout s'ouvre en ligne depuis l'Afrique.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 81
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Chercher aussi les bourses propres à chaque université (rubrique Stipendien ou Scholarships) et celles des fondations politiques pour les profils engagés.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 82
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Prendre le rendez-vous de visa dès la lettre d'admission ; ne pas planifier le voyage avant la décision.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 83
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "À l'entretien de visa : être clair, confiant et honnête, présenter un projet d'études précis et un plan de financement.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 84
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "En cas de refus de visa : renforcer le dossier (financement, projet d'études, pièces manquantes) et candidater de nouveau ; consulter un avocat en droit d'immigration si nécessaire.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 85
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Garder en cabine, jamais en soute : passeport avec visa, lettre d'admission, preuve du compte bloqué, acte de naissance, carte d'assurance, diplômes originaux, argent.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 86
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "S'inscrire à la Krankenkasse dès l'arrivée : c'est indispensable pour l'inscription définitive à l'université.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 87
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Profiter de la carte étudiante : transport souvent inclus (Semesterticket), cantine (Mensa), bibliothèques, réductions.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 88
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Rejoindre l'association des étudiants africains de son université dès le premier jour : réseau, entraide, offres de jobs.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 89
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Pour un poste de Werkstudent, créer son profil LinkedIn dès l'arrivée et activer « Open to Work ».",
+   "livre": "Étudier en Allemagne",
+   "ordre": 90
+  },
+  {
+   "type": "erreur",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Ignorer la reconnaissance de son diplôme : c'est ce qui fait échouer les meilleures candidatures.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 91
+  },
+  {
+   "type": "erreur",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Envoyer des documents non traduits par un traducteur assermenté.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 92
+  },
+  {
+   "type": "erreur",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Utiliser un mauvais format de date (il faut JJ.MM.AAAA en Allemagne).",
+   "livre": "Étudier en Allemagne",
+   "ordre": 93
+  },
+  {
+   "type": "erreur",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Écrire une lettre de motivation générique ou copiée.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 94
+  },
+  {
+   "type": "erreur",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Candidater après les dates limites.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 95
+  },
+  {
+   "type": "erreur",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Oublier la signature manuscrite et la date sur le Lebenslauf : erreur éliminatoire, fréquente chez les candidats africains.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 96
+  },
+  {
+   "type": "erreur",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Abandonner le projet à cause de la langue allemande.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 97
+  },
+  {
+   "type": "erreur",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Choisir un Studienkolleg privé parce qu'il semble plus facile, sans compter son coût.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 98
+  },
+  {
+   "type": "erreur",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Présenter au visa un financement douteux, un projet d'études peu précis ou un dossier incomplet : ce sont les motifs de refus les plus courants.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 99
+  },
+  {
+   "type": "erreur",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Planifier le voyage avant la décision de visa.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 100
+  },
+  {
+   "type": "erreur",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Mettre ses documents importants en soute.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 101
+  },
+  {
+   "type": "erreur",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Tarder à faire l'Anmeldung ou à prendre rendez-vous pour la carte de séjour.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 102
+  },
+  {
+   "type": "erreur",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Travailler au noir : illégal, risque d'expulsion et de perte du titre de séjour.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 103
+  },
+  {
+   "type": "erreur",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Ne pas déclarer son job à l'université quand c'est demandé.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 104
+  },
+  {
+   "type": "erreur",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Croire que le compte bloqué est de l'argent perdu.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 105
+  },
+  {
+   "type": "arnaque",
+   "destination": "DE",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Pour trouver le vrai site d'une ambassade allemande, chercher « Botschaft Deutschland + [ville] » sur Google.",
+   "livre": "Étudier en Allemagne",
+   "ordre": 106
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "On peut faire soi-même l'essentiel de la démarche depuis chez soi, avec un téléphone ou un ordinateur, sans agence payante.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 107
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "La réussite tient à la méthode, à la préparation et à la persévérance, rarement aux diplômes.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 108
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Chercher d'abord sur les plateformes officielles et reconnues, en tapant leur nom exact dans un moteur de recherche pour tomber sur le site à jour.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 109
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Le contrat de travail est la pièce centrale : sans lui, aucune procédure ne démarre. Trouver l'offre et bien postuler comptent autant que les démarches d'immigration.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 110
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Adapter la langue du CV à la langue de l'offre : français, anglais ou allemand.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 111
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Envoyer le CV en PDF pour garder la mise en page.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 112
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Sans diplôme, mettre en avant les compétences acquises en travaillant, même dans un cadre informel.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 113
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Ne jamais miser sur une seule offre : postuler à plusieurs postes en même temps.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 114
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Garder une preuve de chaque candidature envoyée et relancer poliment.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 115
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Préparer l'entretien vidéo avec autant de sérieux qu'un entretien en face à face.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 116
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Lire chaque clause du contrat avant de signer et poser ses questions à l'employeur : c'est un droit.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 117
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Garder une copie de chaque document transmis et noter la date de dépôt du dossier.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 118
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Faire traduire et légaliser le casier judiciaire tôt : cela prend du temps.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 119
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Prévoir large pour les délais : ne pas fixer une date de départ trop proche.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 120
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Réserver le billet d'avion seulement après la confirmation officielle du visa et de l'autorisation, jamais sur une simple promesse.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 121
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Ne pas arriver sans solution d'hébergement, même temporaire.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 122
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Emporter les originaux et des copies numériques de tous ses documents.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 123
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Se déclarer à la commune dès l'arrivée, puis ouvrir le compte bancaire.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 124
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Vérifier auprès du service RH que l'affiliation à la sécurité sociale est faite.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 125
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Après un refus de candidature, tirer les leçons du retour du recruteur et continuer à postuler.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 126
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Après un refus administratif, demander les motifs par écrit, corriger les erreurs ou pièces manquantes, vérifier si un recours ou une nouvelle demande est possible et consulter les services officiels.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 127
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Rejoindre des groupes de compatriotes déjà installés pour gagner du temps.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 128
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Toujours vérifier les informations à jour sur les sites officiels (ADEM, Direction de l'immigration, Guichet.lu) avant chaque démarche.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 129
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Envoyer un CV dans la mauvaise langue ou non adapté au secteur et au poste.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 130
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Envoyer un CV seul, sans lettre de motivation.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 131
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Laisser des informations contradictoires entre le CV et la lettre (dates, postes, entreprises).",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 132
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Envoyer son dossier puis l'oublier : pas de relance, pas de vérification que l'email est arrivé.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 133
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Postuler à des offres douteuses ou non vérifiées.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 134
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Dans le CV : fautes d'orthographe, informations non vérifiables, format illisible ou trop chargé, photo non professionnelle, trous inexpliqués dans le parcours.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 135
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Copier une lettre de motivation toute faite trouvée en ligne.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 136
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Payer une agence avant d'avoir un contrat de travail signé : c'est la première erreur et la plus coûteuse.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 137
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Faire confiance à des recruteurs non vérifiés : perte de temps, d'argent et parfois de ses documents personnels.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 138
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Attendre d'avoir un contrat pour commencer à rassembler ses documents.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 139
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Sous-estimer les délais et prévoir un départ trop rapide (billets annulés, hébergements perdus).",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 140
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Partir sans réserve d'argent pour les premières semaines.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 141
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Vouloir brûler les étapes de la procédure : chaque étape conditionne la suivante.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 142
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Réserver son billet d'avion sur la base d'une simple promesse.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 143
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Négliger ou retarder la déclaration d'arrivée à la commune.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 144
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Signer un contrat sans l'avoir lu attentivement.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 145
+  },
+  {
+   "type": "arnaque",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Paiement demandé pour « réserver » ou « garantir » un poste ou un visa : c'est toujours une fraude. Aucun recruteur sérieux ne le demande.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 146
+  },
+  {
+   "type": "arnaque",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Promesse d'embauche immédiate, sans échange ni entretien.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 147
+  },
+  {
+   "type": "arnaque",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Recruteur qui pousse à décider et à payer en quelques heures.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 148
+  },
+  {
+   "type": "arnaque",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Contact joignable seulement par messagerie instantanée, qui refuse tout appel téléphonique.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 149
+  },
+  {
+   "type": "arnaque",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Offre trouvée seulement par un contact non vérifiable, sans site d'entreprise.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 150
+  },
+  {
+   "type": "arnaque",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Offre introuvable sur les plateformes officielles.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 151
+  },
+  {
+   "type": "arnaque",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Recruteur qui écrit depuis une messagerie personnelle (Gmail, Yahoo, Hotmail) au lieu d'une adresse d'entreprise.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 152
+  },
+  {
+   "type": "arnaque",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Documents personnels demandés avant toute vérification mutuelle.",
+   "livre": "Travailler au Luxembourg - Le Guide Complet",
+   "ordre": 153
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Postuler seulement sur les sites officiels : portail de l'université, monprojetquebec.gouv.qc.ca pour le CAQ, ircc.gc.ca pour le permis.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 154
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Postuler à toutes les bourses pour lesquelles on est éligible, en même temps que l'admission.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 155
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Utiliser une adresse email professionnelle du type prénom.nom@gmail.com.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 156
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Faire relire sa lettre de motivation par plusieurs personnes.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 157
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Envoyer les emails aux professeurs en semaine, de préférence le mardi ou le mercredi matin. Éviter les vendredis et les vacances universitaires.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 158
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Au Québec, demander le CAQ dès la réception de la lettre d'admission, puis le permis dès la réception du CAQ.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 159
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Ne jamais attendre pour passer à l'étape suivante : dès qu'une étape est validée, lancer la suivante le jour même.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 160
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Garder son Identifiant Unique de Client (IUC) et surveiller souvent le portail IRCC.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 161
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Prendre rendez-vous pour les biométries dès la réception de la lettre d'IRCC.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 162
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Si le diplôme a été obtenu dans un établissement où tout l'enseignement était en français, demander à l'université si elle dispense du test.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 163
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Pour payer depuis l'Afrique : carte internationale, carte prépayée, proche en Europe, ou Flywire si l'université le propose. Comparer les taux avant d'envoyer une grosse somme.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 164
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Chercher le logement depuis l'Afrique et demander la résidence universitaire dès la lettre d'admission.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 165
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Demander une visite vidéo en direct avant de payer un loyer à distance.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 166
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "À l'arrivée : ouvrir un compte bancaire et demander le NAS dès les premiers jours. Garder son NAS confidentiel.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 167
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Informer IRCC de tout changement d'établissement ou de programme.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 168
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "En cas de refus de visa : demander la lettre de refus, corriger les problèmes cités, puis déposer une nouvelle demande.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 169
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Créer un dossier « Canada Études » dans ses favoris avec tous les liens officiels.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 170
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Choisir une filière qui recrute : santé, technologies de l'information, génie civil et construction, enseignement.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 171
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Payer une agence pour « garantir » une bourse.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 172
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Oublier le CAQ avant le permis d'études pour le Québec.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 173
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Soumettre un dossier incomplet ou avec des fautes : document manquant, traduction non assermentée.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 174
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Envoyer la même lettre de motivation à toutes les universités.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 175
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Ne pas vérifier les conditions d'admission : niveau de langue, diplôme requis, délais.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 176
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Négliger la preuve de fonds.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 177
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Faire l'examen médical chez un médecin non désigné par IRCC.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 178
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Ignorer les mises à jour du portail IRCC et ne pas répondre vite aux demandes de documents.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 179
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Abandonner après un premier refus.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 180
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Écrire une lettre de motivation de plus d'une page.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 181
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Parler seulement de soi dans la lettre, sans citer le programme ni l'université.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 182
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Laisser des fautes d'orthographe dans la lettre de motivation.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 183
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Envoyer un message générique en masse aux professeurs.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 184
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Faire l'examen médical trop tôt : il peut expirer avant le permis.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 185
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Faire un gros dépôt ponctuel sur son compte juste avant la demande de visa.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 186
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Sous-estimer le temps nécessaire pour chaque étape.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 187
+  },
+  {
+   "type": "arnaque",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Quelqu'un demande de l'argent pour « placer » le candidat dans une bourse ou une université canadienne : c'est une arnaque.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 188
+  },
+  {
+   "type": "arnaque",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Quelqu'un demande de l'argent pour « traiter ton dossier » ou « sécuriser ta bourse » : aucune bourse officielle ne demande de paiement préalable.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 189
+  },
+  {
+   "type": "arnaque",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Faux traducteurs assermentés qui pratiquent des prix très bas : un document mal traduit ou non assermenté fait rejeter le dossier.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 190
+  },
+  {
+   "type": "arnaque",
+   "destination": "CA",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Arnaques au logement visant les étudiants étrangers : ne jamais payer un loyer à distance sans avoir vérifié que le logement existe.",
+   "livre": "Étudier au Canada avec une Bourse — Le Guide Complet 2026",
+   "ordre": 191
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Travailler d'abord son état d'esprit : un candidat stressé ou hésitant transmet ce doute au recruteur, même sans rien dire de négatif.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 192
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Visualiser l'entretien : fermer les yeux quelques minutes et s'imaginer répondre calmement, la voix assurée.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 193
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Préparer une phrase d'auto-motivation, par exemple : « Je suis préparé, je suis capable, je suis là pour apporter quelque chose. »",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 194
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Dormir suffisamment la veille : la fatigue augmente le stress et rend les réponses moins claires.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 195
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Le pitch est une histoire, pas une liste : d'où tu viens, ce que tu as appris, ce que tu sais faire, pourquoi tu es là pour ce poste précis.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 196
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "S'enregistrer avec son téléphone en se chronométrant et se réécouter : on entend tout de suite les hésitations, les répétitions, les passages trop rapides ou trop longs.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 197
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Un pitch se raconte, il ne se récite pas : l'entraînement à voix haute est non négociable.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 198
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Défaut : choisir un vrai défaut et l'associer tout de suite à une action concrète déjà mise en place pour le corriger.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 199
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Départ de l'ancien poste : rester factuel et tourné vers l'avenir.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 200
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Salaire : préparer une fourchette réaliste fondée sur le marché de son secteur.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 201
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Période difficile à expliquer (trou dans le CV) : reconnaître honnêtement, montrer ce qu'on en a fait, tourner vers l'avenir. Jamais de justification défensive.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 202
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Au lieu de « je ne sais pas » : « Je n'ai pas encore d'expérience directe sur ce point, mais voici comment je l'aborderais. »",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 203
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Mieux vaut être un peu trop habillé que pas assez.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 204
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Un peu de stress est normal et même utile : il montre que le poste t'intéresse. Le but n'est pas de l'éliminer mais de le canaliser.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 205
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Accepter le verre d'eau si on t'en propose : cela crée une petite pause et évite la voix sèche.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 206
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Le silence de réflexion est un signe de sérieux, pas de faiblesse.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 207
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Détendre discrètement ses doigts sous la table avant de répondre à une question difficile.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 208
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Face à une question piège : la reformuler dans sa tête ou à voix haute pour gagner quelques secondes et vérifier qu'on l'a bien comprise.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 209
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Échec : choisir un échec réel mais maîtrisé et insister sur la leçon apprise et sur ce qu'on ferait autrement.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 210
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "« Pourquoi vous et pas un autre ? » : parler seulement de sa propre valeur ajoutée, sans comparer ni dénigrer.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 211
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Question personnelle déplacée (vie privée, situation familiale) : rester poli et revenir calmement à ses compétences pour le poste.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 212
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Compétence non maîtrisée : dire comment on compte l'acquérir et en combien de temps, avec un exemple d'apprentissage passé.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 213
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Toujours poser des questions au recruteur : ne pas en poser peut passer pour un manque d'intérêt ou de préparation.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 214
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Garder les questions sur les congés, le télétravail et le salaire pour les étapes suivantes du recrutement.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 215
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Négociation : connaître les fourchettes du marché (Glassdoor, LinkedIn Salaries, enquêtes de rémunération, réseau), fixer son plancher et son plafond.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 216
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Ne jamais donner son chiffre en premier : laisser le recruteur faire la première offre.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 217
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Élargir la discussion au package global : avantages sociaux, bonus, possibilités de progression.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 218
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Ne pas décider tout de suite quand une offre arrive : demander quelques jours pour l'examiner.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 219
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Relance : respecter le délai annoncé, rester court et poli, éviter tout ton d'urgence ou de frustration.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 220
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Après chaque entretien, noter ce qui a marché et ce qu'il faut améliorer.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 221
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Premier emploi sans expérience : mettre en valeur les stages et projets académiques, les projets personnels, le bénévolat et les qualités humaines (adaptabilité, communication, résolution de problèmes), avec des exemples concrets.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 222
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Reconversion : présenter le changement comme une force, mettre en valeur les compétences transférables, raconter une histoire cohérente (le pourquoi, les formations suivies, la place du poste dans son projet).",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 223
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Méthode STAR : Situation, Tâche, Action, Résultat. Insister sur ce que l'on a fait soi-même, utiliser des verbes d'action, chiffrer les résultats.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 224
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Ne pas réciter ses réponses par cœur : comprendre l'intention de chaque question et s'entraîner à voix haute, seul ou avec un ami.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 225
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Arriver avec son CV et ses diplômes seulement, en espérant que cela suffira.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 226
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Répondre à « Parlez-moi de vous » en récitant son CV dans l'ordre chronologique : le recruteur l'a déjà sous les yeux.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 227
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Préparer son pitch dans sa tête sans jamais le dire à voix haute.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 228
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Parler en mal d'un ancien employeur.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 229
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Demander un salaire trop bas (on se dévalorise) ou trop haut sans justification (on se disqualifie).",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 230
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Chercher à cacher un trou dans son CV ou se justifier de façon défensive.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 231
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Répondre « je ne sais pas » sèchement, ou rester dans un silence gêné.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 232
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Entrer voûté, le regard baissé, murmurer un « bonjour » et s'asseoir sans se présenter clairement.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 233
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Avoir le regard fuyant ou les bras croisés.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 234
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Laisser le stress prendre le dessus : voix qui tremble, blanc total, gestes nerveux.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 235
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Inventer ou improviser une compétence que l'on n'a pas.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 236
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Se comparer aux autres candidats ou les dénigrer ; minimiser ses atouts par modestie mal placée.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 237
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Ne pas avoir de question à poser en fin d'entretien.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 238
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Parler de congés, de télétravail ou de salaire trop tôt dans le processus.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 239
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Donner son chiffre de salaire en premier.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 240
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Accepter ou refuser une offre sur-le-champ.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 241
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Oublier l'email de remerciement.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 242
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Relancer avec un ton d'urgence ou de frustration.",
+   "livre": "Réussir Son Entretien d'Embauche",
+   "ordre": 243
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Suivez l'ordre logique : ne commencez jamais le visa avant d'avoir bien avancé sur l'admission, le diplôme et le dossier administratif.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 244
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Certaines démarches peuvent être menées en parallèle pour gagner du temps, si l'on connaît l'ordre des priorités.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 245
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Créez dès maintenant un dossier numérique avec des sous-dossiers : Diplômes, Relevés, Identité, Finances, Admission, Visa.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 246
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Si vous visez un Bachelor, renseignez-vous tout de suite sur l'équivalence : c'est souvent la démarche la plus longue.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 247
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Après une licence, contactez directement le service des admissions de chaque établissement visé.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 248
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Gardez une trace écrite de chaque information reçue : date, source, contenu.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 249
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Vérifiez toujours l'information auprès de l'établissement ou du service officiel : un seul appel ou courriel officiel peut faire gagner des semaines.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 250
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Adressez-vous au bon service d'équivalence : celui de la Communauté française ou celui de la Communauté flamande, selon le lieu d'études.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 251
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Gardez une copie numérisée de la demande d'équivalence et de l'accusé de réception.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 252
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Vérifiez que chaque diplôme porte toutes les signatures et tous les cachets officiels ; un document abîmé ou illisible peut être refusé.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 253
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Gardez l'original et sa traduction assermentée ensemble.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 254
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Choisissez la formation sur des critères solides : reconnaissance officielle, conditions d'admission pour votre profil, cohérence avec votre projet professionnel.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 255
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Conservez précieusement l'attestation d'admission dès sa réception.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 256
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Demandez à l'ambassade ou au consulat belge de votre pays le seuil financier exigé : il est mis à jour régulièrement.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 257
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Prenez le rendez-vous de visa bien à l'avance, surtout en période de forte demande.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 258
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Vérifiez que les informations du formulaire de visa correspondent à tous vos autres documents, et signez-le.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 259
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Postulez tôt aux bourses et ne dépendez pas d'une seule source de financement.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 260
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Affiliez-vous à une mutuelle dès que vous êtes inscrit à la commune ; le choix de la mutuelle est libre.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 261
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Gardez toutes vos attestations, ordonnances et preuves de paiement pour les remboursements.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 262
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Apprenez quelques bases de français ou de néerlandais selon la région, même si le programme est en anglais.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 263
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Rejoignez un cercle étudiant ou ESN et participez aux événements d'accueil.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 264
+  },
+  {
+   "type": "conseil",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Prenez la carte Mobib et demandez les réductions étudiantes pour les transports.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 265
+  },
+  {
+   "type": "erreur",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Commencer dans le désordre : lancer l'équivalence, la candidature ou le visa sans avoir préparé les bases.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 266
+  },
+  {
+   "type": "erreur",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Découvrir trop tard qu'un document manque (casier judiciaire, légalisations, traductions agréées).",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 267
+  },
+  {
+   "type": "erreur",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Vouloir sauter des étapes.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 268
+  },
+  {
+   "type": "erreur",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Rassembler des documents sans savoir lesquels sont demandés pour sa situation.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 269
+  },
+  {
+   "type": "erreur",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Se fier à des témoignages des réseaux sociaux ou à une information de seconde main.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 270
+  },
+  {
+   "type": "erreur",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Déposer un dossier d'équivalence incomplet : c'est la première cause de retard, parfois de plusieurs mois.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 271
+  },
+  {
+   "type": "erreur",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Faire une erreur ou un oubli dans le formulaire d'équivalence.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 272
+  },
+  {
+   "type": "erreur",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Ne préparer qu'un seul exemplaire de copie certifiée.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 273
+  },
+  {
+   "type": "erreur",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Postuler dans un seul établissement : un seul refus peut faire perdre toute une année.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 274
+  },
+  {
+   "type": "erreur",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Envoyer une lettre de motivation générique.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 275
+  },
+  {
+   "type": "erreur",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Choisir sa formation sur des critères secondaires : nom entendu, ville jugée attractive, bouche-à-oreille.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 276
+  },
+  {
+   "type": "erreur",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Faire établir un document trop tôt : il expire avant le dépôt du visa.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 277
+  },
+  {
+   "type": "erreur",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Ne pas atteindre le seuil financier exigé : c'est une cause fréquente de refus de visa.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 278
+  },
+  {
+   "type": "erreur",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Laisser une erreur ou une omission dans le formulaire de visa, même minime.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 279
+  },
+  {
+   "type": "erreur",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Confondre l'assurance voyage internationale (avant l'inscription à la commune) et la mutuelle belge (après) : l'une ne remplace pas l'autre.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 280
+  },
+  {
+   "type": "erreur",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Dépendre d'une seule source de financement.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 281
+  },
+  {
+   "type": "erreur",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Laisser passer le délai d'inscription à la commune.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 282
+  },
+  {
+   "type": "arnaque",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Logement : se méfier des offres trop alléchantes et ne jamais verser de caution avant d'avoir signé un contrat de bail clair et détaillé.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 283
+  },
+  {
+   "type": "arnaque",
+   "destination": "BE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Privilégier toujours les contacts officiels : service logement de l'université, kots agréés, liste de propriétaires fiables.",
+   "livre": "Étudier en Belgique : le guide pratique complet pour préparer votre projet d'études, étape par étape",
+   "ordre": 284
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Postuler à plusieurs établissements pour augmenter ses chances.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 285
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Ne pas choisir une école seulement pour sa réputation : regarder aussi la vie sur le campus, les services aux étudiants internationaux et les stages.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 286
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Écrire une lettre de motivation différente pour chaque établissement et la faire relire par une personne dont le français est la langue maternelle.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 287
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Choisir des recommandants qui vous connaissent bien.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 288
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Ouvrir vite un compte bancaire français : il sert pour le loyer, l'APL et le salaire.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 289
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Se renseigner sur la Complémentaire Santé Solidaire (CSS) si les revenus sont modestes.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 290
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Garder une copie numérisée du passeport et du visa en ligne ; conserver l'attestation de scolarité, le RIB, l'attestation CAF et le numéro de Sécurité sociale.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 291
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Toujours garder le récépissé de renouvellement en attendant le nouveau titre de séjour.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 292
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Signaler tout changement d'adresse à tous les organismes, et tout changement d'établissement à la préfecture.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 293
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Exiger toujours un contrat de travail écrit et une fiche de paie chaque mois.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 294
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Soigner la candidature de stage autant que la candidature à l'université : beaucoup d'entreprises recrutent leurs anciens stagiaires.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 295
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Créer un profil LinkedIn dès l'arrivée.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 296
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Prévoir une réserve pour l'installation et un fonds d'urgence.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 297
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Ne pas rester seulement entre compatriotes : créer des liens avec des étudiants français.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 298
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Pour progresser en français : podcasts et radio chaque jour (France Inter, France Culture, RFI), séries françaises avec sous-titres en français, un article de presse par jour, tandem linguistique.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 299
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Respecter les codes : dire bonjour en entrant dans un commerce, vouvoyer les adultes inconnus, remercier, arriver à l'heure.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 300
+  },
+  {
+   "type": "erreur",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Envoyer un dossier incomplet ou avec des documents non traduits.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 301
+  },
+  {
+   "type": "erreur",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Utiliser une lettre de motivation générique.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 302
+  },
+  {
+   "type": "erreur",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Fournir des recommandations peu convaincantes ou hors sujet.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 303
+  },
+  {
+   "type": "erreur",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Ne pas respecter les délais de candidature.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 304
+  },
+  {
+   "type": "erreur",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Oublier de vérifier les exigences propres à chaque établissement.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 305
+  },
+  {
+   "type": "erreur",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Ne pas renouveler le titre de séjour à temps : situation irrégulière et risque d'éloignement.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 306
+  },
+  {
+   "type": "erreur",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Changer d'adresse sans le signaler : courriers officiels et convocations de la préfecture perdus.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 307
+  },
+  {
+   "type": "erreur",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Travailler sans contrat légal : risque de non-paiement et problèmes avec la préfecture.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 308
+  },
+  {
+   "type": "erreur",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "S'isoler et rester seulement avec des compatriotes.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 309
+  },
+  {
+   "type": "erreur",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Ne pas demander d'aide par peur ou par honte.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 310
+  },
+  {
+   "type": "erreur",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Ne pas demander l'APL à la CAF.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 311
+  },
+  {
+   "type": "erreur",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Ne pas épargner pour les imprévus.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 312
+  },
+  {
+   "type": "arnaque",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Ne jamais verser d'argent sans avoir signé un contrat et visité le logement.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 313
+  },
+  {
+   "type": "arnaque",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Se méfier des demandes de virement international pour réserver un logement.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 314
+  },
+  {
+   "type": "arnaque",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Travail non déclaré (travail au noir) : illégal, il peut mettre en danger le titre de séjour. Tout employeur doit déclarer le salarié à l'URSSAF.",
+   "livre": "Guide Complet : Étudier en France",
+   "ordre": 315
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Suis les modules dans l'ordre : chaque étape prépare la suivante.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 316
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Note tes dates limites, les noms des organismes et les numéros de référence.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 317
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Vérifie toujours les informations auprès du consulat d'Italie de ton pays et sur Universitaly avant toute démarche : les procédures changent souvent.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 318
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Regarde les universités de taille moyenne, moins demandées que Milan.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 319
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Lis sur le site de chaque université les conditions d'admission propres aux étudiants hors UE (rubrique « international students » ou « studenti stranieri »).",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 320
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Vérifie la langue d'enseignement et le test de langue demandé avant de postuler.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 321
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Renseigne-toi sur les frais avant de postuler : ils sont souvent calculés selon les revenus de la famille (ISEE parificato).",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 322
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Regarde les classements par matière, pas le classement général.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 323
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Croise toujours les avis des forums et des groupes avec les sources officielles.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 324
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Lance la dichiarazione di valore en tout premier : c'est souvent le document le plus long à obtenir.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 325
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Scanne chaque document légalisé en haute résolution et range-le dans un dossier en ligne (Google Drive, Dropbox).",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 326
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Tiens une feuille de suivi des documents (date de demande, état, date limite) et mets-la à jour chaque semaine.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 327
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Demande plusieurs exemplaires originaux de chaque document légalisé.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 328
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Remplis Universitaly avec ton passeport ouvert devant toi : zéro variation, zéro abréviation, zéro traduction de prénom.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 329
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Utilise la version anglaise d'Universitaly si tu n'es pas à l'aise en italien.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 330
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Dépose ton dossier Universitaly bien avant la date limite : la plateforme est lente pendant les pics de connexion.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 331
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Sois parmi les premiers à postuler : certaines universités traitent les dossiers au fil de l'eau.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 332
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Fais une capture d'écran de chaque étape terminée et regarde souvent tes courriels, tes spams et la messagerie de la plateforme.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 333
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Imprime le formulaire de pré-inscription validé en plusieurs exemplaires et garde le PDF.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 334
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Construis ton épargne peu à peu sur plusieurs mois ; chaque mouvement bancaire doit être traçable et justifié.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 335
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Demande le montant exact des ressources exigées au consulat, jamais sur un forum.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 336
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Classe ton dossier de visa dans une pochette avec des intercalaires numérotés, dans l'ordre exact de la liste du consulat.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 337
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Apporte une copie papier et une copie numérique (clé USB ou cloud) de chaque document.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 338
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Prépare des réponses courtes et sincères : pourquoi l'Italie, pourquoi cette université et ce programme, quel projet professionnel après les études.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 339
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Écris à l'organisme régional par courriel avec des questions précises et garde tous les échanges.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 340
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Demande le codice fiscale dès le premier ou le deuxième jour, avant de chercher un logement.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 341
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Postule en résidence universitaire dès que ton admission est confirmée.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 342
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Apprends les bases de l'italien, même si ton programme est en anglais.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 343
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Rejoins une association d'étudiants internationaux (ESN) et va au bureau des étudiants internationaux dès la première semaine.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 344
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Va vers les étudiants plus anciens : ils connaissent les démarches, les quartiers et les bons plans.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 345
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Mange au restaurant universitaire et utilise les cartes de réduction étudiantes (transport, musées, cinémas).",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 346
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Déclare toute activité payée et respecte la limite d'heures de travail.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 347
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Prépare toujours un plan B : deuxième université, deuxième filière, deuxième session.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 348
+  },
+  {
+   "type": "conseil",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Un refus de visa est un retour d'information : analyse-le, corrige le dossier et redépose.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 349
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Sous-estimer le temps de traitement des documents (légalisation, traduction, dichiarazione di valore).",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 350
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Postuler dans une seule université, sans plan B.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 351
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Ignorer les règles propres à chaque région pour les bourses DSU.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 352
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Avoir des informations différentes d'un document à l'autre (prénom, nom, date et lieu de naissance).",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 353
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Saisir sur Universitaly un prénom ou un nom différent du passeport, même d'une seule lettre.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 354
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Se tromper de format pour la date de naissance (jour/mois/année ou mois/jour/année).",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 355
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Téléverser des documents flous, incomplets ou au mauvais format.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 356
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Choisir le mauvais programme ou la mauvaise année académique sur Universitaly.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 357
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Ignorer les messages de l'université qui demande des documents en plus.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 358
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Faire un gros dépôt soudain et inexpliqué juste avant la demande de visa.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 359
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Présenter des prêts entre particuliers non documentés ou des dépôts en espèces sans justification.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 360
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Se fier à un forum pour le montant des ressources exigées.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 361
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Arriver au consulat avec un dossier incomplet ou désorganisé.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 362
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Chercher un logement avant d'avoir le codice fiscale.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 363
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Négliger l'apprentissage de l'italien.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 364
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Rester dans sa bulle de compatriotes.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 365
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Travailler sans le déclarer ou dépasser les heures permises.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 366
+  },
+  {
+   "type": "erreur",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Choisir son université d'après des classements généraux trouvés sur Internet.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 367
+  },
+  {
+   "type": "arnaque",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Annonces de logement frauduleuses : ne jamais transférer de caution sans avoir visité le logement, en personne ou en visio avec le propriétaire.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 368
+  },
+  {
+   "type": "arnaque",
+   "destination": "IT",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Pour une location privée, passer par des agences immobilières reconnues pour éviter les arnaques.",
+   "livre": "Étudier en Italie : le guide complet pour gérer toi-même toute ta procédure d'immigration étudiante",
+   "ordre": 369
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Il n'y a pas de meilleure destination pour tous. Choisir selon son budget, son niveau de langue, son domaine d'études et son projet de vie.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 370
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Agir tôt : les meilleures bourses, universités et logements se prennent tôt. Postuler parmi les premiers, pas juste avant la date limite.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 371
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Toujours vérifier les informations sur les sites officiels des ambassades et des ministères avant de déposer son dossier.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 372
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Faire une liste de contrôle de ses documents et la faire vérifier par une personne de confiance avant le dépôt.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 373
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Le dossier doit raconter une histoire cohérente : d'où tu viens, ce que tu as étudié, ce que tu veux faire dans cette université, ce que tu prévois après.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 374
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "La lettre de motivation doit dire pourquoi ce pays, cette université, ce programme, et le lien avec le projet professionnel en Afrique.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 375
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Montrer ses liens avec son pays d'origine : famille, emploi prévu, projet d'entreprise.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 376
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Un visa refusé n'est pas une fin : lire les motifs, corriger les faiblesses, candidater de nouveau.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 377
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Numériser et sauvegarder tous ses documents (Adobe Scan ou CamScanner, Google Drive).",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 378
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "France : faire la demande de logement CROUS dès l'admission, les places partent très vite dans les grandes villes.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 379
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "France : penser aux bourses régionales (Île-de-France, Bretagne, Occitanie), moins connues mais accessibles, et à l'APL pour baisser le loyer.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 380
+  },
+  {
+   "type": "conseil",
+   "destination": "FR",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "France : la bourse Eiffel est déposée par l'établissement d'accueil ; pour la BGF, se renseigner à l'ambassade de France de son pays.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 381
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Allemagne : vérifier son diplôme sur Anabin avant de postuler.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 382
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Allemagne : si le budget est limité, éviter le Bade-Wurtemberg qui fait payer des frais aux étudiants non-UE.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 383
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Allemagne : les traductions doivent être faites par un traducteur assermenté allemand ; vérifier la liste sur le site de l'ambassade d'Allemagne.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 384
+  },
+  {
+   "type": "conseil",
+   "destination": "DE",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Allemagne : postuler à une résidence universitaire (Wohnheim) dès l'admission ; sinon chercher une colocation (WG).",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 385
+  },
+  {
+   "type": "conseil",
+   "destination": "CN",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Chine : installer WeChat (communication), Alipay (paiements) et DiDi (transport). Un VPN est nécessaire pour accéder à Google et Facebook.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 386
+  },
+  {
+   "type": "conseil",
+   "destination": "CN",
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Chine : communautés africaines très organisées à Guangzhou, Chengdu et Beijing, avec des groupes WeChat par université et par pays.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 387
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Présenter une preuve de fonds insuffisante ou un virement unique de dernière minute.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 388
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Écrire une lettre de motivation peu claire ou incohérente avec le parcours et le projet.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 389
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Ne pas montrer de liens avec son pays d'origine : l'ambassade doit croire que tu as des raisons de rentrer.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 390
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Laisser une incohérence, même petite, entre la lettre de motivation, le projet d'études, le parcours et les preuves financières.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 391
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Postuler juste avant la date limite.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 392
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Se limiter à une seule destination.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 393
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Attendre pour demander un logement (CROUS, Wohnheim) alors que les places partent vite.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 394
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Abandonner après un refus de visa au lieu de corriger le dossier.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 395
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Choisir une destination parce que tout le monde la choisit, et non selon son profil.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 396
+  },
+  {
+   "type": "arnaque",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "« Bourse facile sans condition » : toute vraie bourse demande un dossier académique solide, une lettre de motivation, des recommandations et un projet cohérent.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 397
+  },
+  {
+   "type": "arnaque",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Fausses lettres d'admission ou d'invitation d'universités inventées ou réelles : vérifier sur le site officiel de l'université, auprès du service des admissions.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 398
+  },
+  {
+   "type": "arnaque",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Frais cachés à chaque étape (frais de traitement, de dossier, administratifs) : les vrais frais sont publics sur les sites officiels des ambassades.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 399
+  },
+  {
+   "type": "arnaque",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Faux sites qui copient Campus France, le DAAD ou la CSC pour prendre tes données et ton argent : vérifier l'adresse du site.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 400
+  },
+  {
+   "type": "arnaque",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Bourse contre avance d'argent : aucune bourse légitime ne demande de l'argent avant l'attribution.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 401
+  },
+  {
+   "type": "arnaque",
+   "destination": null,
+   "projets": [
+    "ETUDES"
+   ],
+   "texte": "Se méfier de tout site qui ressemble aux adresses officielles mais avec une adresse légèrement différente.",
+   "livre": "Étudier à l'Étranger 2026-2027",
+   "ordre": 402
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Choisir le modèle de CV selon les attentes du secteur visé, pas selon ses goûts.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 403
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Secteurs créatifs (design, communication, mode, arts, architecture) : un modèle original avec de la couleur peut jouer en votre faveur.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 404
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Secteurs classiques (finance, juridique, administration publique) : modèle sobre, structuré, sans fioritures.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 405
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Postes techniques et IT : section compétences claire et bien visible en haut du CV, avec les technologies et outils maîtrisés.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 406
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Profil junior : mettre en avant la formation, les stages, les projets personnels, les engagements associatifs, les certifications en ligne et le bénévolat.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 407
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Reconversion : courte accroche en haut du CV qui explique le nouveau projet ; mettre en avant les compétences transférables (gestion de projet, relation client, organisation, leadership).",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 408
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Le recruteur doit trouver l'essentiel sans effort : titre du poste, expérience principale, compétences clés.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 409
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Afficher en haut du CV le titre exact du poste visé, aligné sur l'intitulé de l'offre.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 410
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Décrire ses expériences avec des résultats mesurables, pas seulement une liste de tâches.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 411
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Dater ses diplômes et les ranger dans un ordre chronologique clair.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 412
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Indiquer ses langues avec un niveau honnête : exagérer peut se retourner contre vous en entretien.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 413
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Garder une version « CV type » vierge à dupliquer pour chaque candidature ; ne jamais travailler sur sa seule version finale.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 414
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Pour passer les ATS : mots-clés exacts de l'offre, pas de tableaux complexes ni de zones de texte, PDF sauf indication contraire, fichier nommé « CV_Prénom_Nom_Poste.pdf ».",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 415
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "CV en anglais : ne pas traduire mot à mot. En général pas de photo, pas de date de naissance, format orienté réalisations, verbes d'action en début de ligne (« Led », « Developed », « Achieved »). Faire relire par une personne qui maîtrise la langue.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 416
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Si vous postulez dans plusieurs pays, renseignez-vous sur les spécificités locales : le format attendu change selon les pays.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 417
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Faire relire son CV par une autre personne avant l'envoi.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 418
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Si vous mettez une photo : récente, tenue correcte, fond neutre.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 419
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Envoyer les diplômes et certifications seulement s'ils sont demandés dans l'offre.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 420
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Garder CV et profil LinkedIn parfaitement cohérents : dates, intitulés de poste, formations.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 421
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Respecter le canal demandé dans l'offre : si l'entreprise demande de postuler sur son site, ne pas passer par e-mail.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 422
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Le réseau professionnel est souvent le canal le plus efficace : une recommandation interne multiplie les chances d'être reçu.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 423
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Ajouter quelques lignes de présentation dans le corps de l'e-mail, même si le CV et la lettre sont en pièces jointes.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 424
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "« Parlez-moi de vous » : parcours en une phrase, compétences clés liées au poste, pourquoi vous êtes là aujourd'hui. S'entraîner à voix haute pour paraître naturel.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 425
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Entretien physique : arriver en avance, tenue un peu plus formelle que le code du secteur, contact visuel, poignée de main ferme, posture ouverte, écouter complètement avant de répondre, reformuler les questions complexes.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 426
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Entretien à distance : fond neutre, éclairage de face, tenue professionnelle y compris en bas, regarder la caméra et non l'écran, parler un peu plus lentement, couper les notifications, prévenir son entourage.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 427
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Répondre aux questions comportementales avec la méthode STAR : Situation, Tâche, Action, Résultat, avec un résultat chiffré si possible.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 428
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Citer un vrai défaut et montrer ce que l'on fait pour le corriger (formation, méthode de travail, mentor ou retours réguliers).",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 429
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Face à une question qui surprend : respirer, reformuler, structurer. On peut dire : « C'est une bonne question, laissez-moi y réfléchir un instant ».",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 430
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Être honnête sur son préavis et proposer une date de disponibilité réaliste.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 431
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Salaire : donner une fourchette fondée sur les données du marché, avec un minimum non négociable. Laisser si possible le recruteur annoncer en premier.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 432
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Négocier de préférence à la proposition finale, quand l'entreprise a décidé qu'elle vous veut. Si la question arrive tôt, ne pas l'éluder : donner une fourchette large.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 433
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Appuyer sa demande sur des faits (marché, expérience, réalisations), jamais sur ses charges ou ses besoins personnels.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 434
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Rester courtois en cas de désaccord et demander un délai de réflexion.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 435
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Négocier aussi le package : primes et bonus, télétravail et horaires, congés supplémentaires, budget formation, évolution de poste.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 436
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Un poste un peu moins payé mais avec de bonnes perspectives et un bon environnement peut valoir autant qu'un salaire élevé dans un environnement toxique.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 437
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Relancer poliment après chaque candidature ou entretien resté sans réponse.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 438
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Changer la police ou les couleurs du modèle sans cohérence d'ensemble.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 439
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Laisser une faute d'orthographe dans le CV.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 440
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Mettre une photo non professionnelle, par exemple une photo de vacances recadrée.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 441
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Mettre des informations inutiles : situation familiale, religion, opinions politiques.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 442
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Traduire son CV mot à mot en anglais ; confondre « responsible for » et « in charge of ».",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 443
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Écrire une lettre générique avec des formules copiées, du type « Je suis très motivé par votre entreprise et je pense correspondre parfaitement à votre offre... ».",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 444
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Envoyer un e-mail vide avec seulement des pièces jointes, ou un objet vague comme « CV joint » ou « Candidature ».",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 445
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Réciter son CV ligne par ligne quand on demande « Parlez-moi de vous ».",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 446
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Répondre à « Pourquoi ce poste ? » en ne parlant que de ses propres besoins.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 447
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Critiquer un ancien employeur ou un collègue.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 448
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Donner une qualité déguisée en défaut : « Je suis trop perfectionniste », « Je travaille trop ».",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 449
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Rejeter la faute d'un échec sur les circonstances ou sur les autres.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 450
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Dire « Je gère bien le stress » sans exemple ni méthode.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 451
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Donner l'impression que le poste n'est qu'une étape avant de partir ailleurs.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 452
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Arriver sans avoir fait de recherche sur l'entreprise.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 453
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Sur le salaire : annoncer un chiffre unique sans base, répondre « C'est négociable... », donner le premier chiffre qui vient, demander ce que gagnent les collègues.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 454
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Répondre « Non, je crois avoir eu toutes les informations » quand on vous demande si vous avez des questions.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 455
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Dire « oui, immédiatement » alors que l'on a un préavis.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 456
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Répondre dans la précipitation à une question qui surprend.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 457
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "En négociation : parler de ses factures, lancer un chiffre au hasard, poser un ultimatum que l'on n'assume pas, comparer son salaire à celui d'un collègue nommé.",
+   "livre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+   "ordre": 458
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Règle d'or : une agence légitime ne demande rien au candidat. Elle est payée par l'employeur canadien.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 459
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Toujours demander à l'agence : « Est-ce que vous facturez le candidat ? ». La bonne réponse est non, jamais.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 460
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Activer les alertes par métier et par région pour recevoir les nouvelles offres par email.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 461
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Ne jamais mettre sur le CV : photo, âge ou date de naissance, état civil, religion, nationalité.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 462
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Adapter le CV à chaque offre avec les mots-clés de l'annonce, car des systèmes ATS filtrent les CV.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 463
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Créer une adresse email du type prenom.nom@gmail.com avant de postuler.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 464
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Faire relire son CV ou utiliser un correcteur.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 465
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Lettre de motivation canadienne : concise, directe, orientée résultats, une page au plus.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 466
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Mettre en avant ses compétences en français sur son profil.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 467
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Sur LinkedIn : titre en français et en anglais, « Open to Work » avec le Canada comme pays cible, résumé qui commence par une accroche forte.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 468
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Suivre chaque candidature dans un tableau : agence ou employeur, date d'envoi, poste, réponse, relance, statut.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 469
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Répondre aux questions d'entretien avec la méthode STAR : Situation, Tâche, Action, Résultat.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 470
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Chercher un logement avant d'arriver et demander à l'employeur s'il aide au logement.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 471
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Se méfier de tout site qui imite les adresses officielles avec une petite variation.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 472
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Garder son profil Entrée Express à jour : un tirage peut arriver à tout moment.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 473
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Payer une agence non accréditée : on perd son argent et on risque une fraude documentaire qui peut interdire l'entrée au Canada.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 474
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Postuler sans adapter la lettre de motivation.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 475
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Avoir un passeport expiré ou bientôt expiré.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 476
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Laisser des fautes d'orthographe et de grammaire dans le CV.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 477
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Envoyer un CV générique, non adapté au poste.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 478
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Faire l'examen médical trop tôt : il peut expirer avant la demande de permis.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 479
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Faire l'examen médical chez son médecin habituel au lieu d'un médecin désigné par l'IRCC.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 480
+  },
+  {
+   "type": "arnaque",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Frais de dossier : une agence qui demande de l'argent « pour les frais de dossier ». C'est illégal au Canada : fuir sans négocier.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 481
+  },
+  {
+   "type": "arnaque",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Passe-droit au consulat : un agent qui dit « je connais quelqu'un au consulat ». Les visas se demandent en ligne, sans intermédiaire.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 482
+  },
+  {
+   "type": "arnaque",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Faux contrat de travail envoyé par email : vérifier que l'entreprise existe sur le registre canadien ic.gc.ca.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 483
+  },
+  {
+   "type": "arnaque",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Documents avant entretien : un agent qui demande des photos ou des copies du passeport avant tout entretien officiel.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 484
+  },
+  {
+   "type": "arnaque",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Sites qui imitent les adresses officielles avec une variation dans l'adresse.",
+   "livre": "Travailler au Canada — La Voie Gratuite par les Agences Accréditées",
+   "ordre": 485
+  },
+  {
+   "type": "conseil",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Ne pas viser seulement l'université la plus connue : choisir celle qui correspond au profil, à la filière et aux objectifs.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 486
+  },
+  {
+   "type": "conseil",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Dans le Study Plan, citer des chiffres concrets (notes, classements), des professeurs, des laboratoires et des projets de l'université ; dire comment on contribuera au développement de son pays et aux relations sino-africaines.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 487
+  },
+  {
+   "type": "conseil",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Ne pas copier-coller un Study Plan : il est repéré et éliminé. Commencer un brouillon tout de suite et l'améliorer sur plusieurs semaines.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 488
+  },
+  {
+   "type": "conseil",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Pour la lettre de recommandation : écrire soi-même un brouillon et le présenter au professeur pour qu'il le personnalise et le signe.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 489
+  },
+  {
+   "type": "conseil",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Lettre de recommandation sur papier à en-tête, signée et tamponnée en original, en anglais ou en chinois, avec des faits et des chiffres, écrite par quelqu'un qui connaît personnellement le candidat.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 490
+  },
+  {
+   "type": "conseil",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Remplir le formulaire CSC avec minutie : chaque erreur peut éliminer la candidature. Vérifier son courriel régulièrement après l'envoi.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 491
+  },
+  {
+   "type": "conseil",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Installer un VPN avant le départ : une fois en Chine, les sites de téléchargement de VPN sont bloqués.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 492
+  },
+  {
+   "type": "conseil",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "À l'arrivée, lier la carte UnionPay à WeChat Pay et Alipay pour payer partout.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 493
+  },
+  {
+   "type": "conseil",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Vérifier toujours les informations sur les sites officiels avant de postuler : les règles d'admission changent régulièrement.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 494
+  },
+  {
+   "type": "erreur",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Se limiter à une seule voie de candidature.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 495
+  },
+  {
+   "type": "erreur",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Attendre l'ouverture officielle du portail CSC pour commencer à se préparer.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 496
+  },
+  {
+   "type": "erreur",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Envoyer des documents non notarisés.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 497
+  },
+  {
+   "type": "erreur",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Fournir une photo non conforme au format chinois.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 498
+  },
+  {
+   "type": "erreur",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Oublier de signer le formulaire médical.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 499
+  },
+  {
+   "type": "erreur",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Soumettre après la date limite.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 500
+  },
+  {
+   "type": "erreur",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Laisser des documents en français, non traduits en anglais ou en chinois.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 501
+  },
+  {
+   "type": "erreur",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Copier-coller un modèle de Study Plan sans le personnaliser.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 502
+  },
+  {
+   "type": "erreur",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Fournir une lettre de recommandation en français seul, ou pleine de formules générales et vagues.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 503
+  },
+  {
+   "type": "erreur",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Attendre la dernière minute pour le rendez-vous de visa.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 504
+  },
+  {
+   "type": "erreur",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Partir sans avoir installé de VPN.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 505
+  },
+  {
+   "type": "erreur",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Emporter de la nourriture fraîche, des produits carnés ou des livres et médias à contenu politique sensible.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 506
+  },
+  {
+   "type": "arnaque",
+   "destination": "CN",
+   "projets": [
+    "ETUDES",
+    "LANGUE"
+   ],
+   "texte": "Aucun guide ni aucune agence ne peut garantir une bourse : se méfier de toute promesse ferme contre paiement.",
+   "livre": "Étudier en Chine : Le Guide Complet pour les Africains qui Veulent Étudier en Chine avec Bourse Complète",
+   "ordre": 507
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Trouver un employeur d'abord : tout commence là. L'ADEM n'est qu'un rouage administratif, pas une porte d'entrée.",
+   "livre": "Mise à Jour 2026 - Luxembourg : correctif et complément officiel à ton Guide Luxembourg",
+   "ordre": 508
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Mener une recherche structurée sur plusieurs canaux : Moovijob en premier, alertes email chaque jour sur Jobs.lu, alertes Indeed.lu et Stepstone.lu sur les secteurs en pénurie.",
+   "livre": "Mise à Jour 2026 - Luxembourg : correctif et complément officiel à ton Guide Luxembourg",
+   "ordre": 509
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Aller sur les pages « Carrières » des grands employeurs : beaucoup publient des offres qu'on ne trouve pas sur les plateformes.",
+   "livre": "Mise à Jour 2026 - Luxembourg : correctif et complément officiel à ton Guide Luxembourg",
+   "ordre": 510
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Ne pas candidater comme pour un emploi local : montrer sa valeur ajoutée internationale, sa connaissance du marché luxembourgeois et sa disponibilité pour un entretien en visioconférence.",
+   "livre": "Mise à Jour 2026 - Luxembourg : correctif et complément officiel à ton Guide Luxembourg",
+   "ordre": 511
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "S'organiser dès le premier jour sur place avec un planning clair : le calendrier des formalités n'est pas négociable.",
+   "livre": "Mise à Jour 2026 - Luxembourg : correctif et complément officiel à ton Guide Luxembourg",
+   "ordre": 512
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Toujours prévoir une marge sur les délais : le calendrier est indicatif et varie selon le pays d'origine, le secteur et les administrations.",
+   "livre": "Mise à Jour 2026 - Luxembourg : correctif et complément officiel à ton Guide Luxembourg",
+   "ordre": 513
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Consulter régulièrement les sources officielles (guichet.public.lu, adem.public.lu, gouvernement.lu, maee.gouvernement.lu) : les procédures peuvent évoluer.",
+   "livre": "Mise à Jour 2026 - Luxembourg : correctif et complément officiel à ton Guide Luxembourg",
+   "ordre": 514
+  },
+  {
+   "type": "conseil",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Commencer aujourd'hui : chaque jour de retard allonge la procédure. « Tu n'as pas besoin que tout soit parfait pour commencer. »",
+   "livre": "Mise à Jour 2026 - Luxembourg : correctif et complément officiel à ton Guide Luxembourg",
+   "ordre": 515
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Candidater comme pour un emploi local.",
+   "livre": "Mise à Jour 2026 - Luxembourg : correctif et complément officiel à ton Guide Luxembourg",
+   "ordre": 516
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "CV : envoyer un fichier .doc ou .docx au lieu d'un PDF.",
+   "livre": "Mise à Jour 2026 - Luxembourg : correctif et complément officiel à ton Guide Luxembourg",
+   "ordre": 517
+  },
+  {
+   "type": "erreur",
+   "destination": "LU",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "CV : enlever la photo ou la date de naissance. Au Luxembourg, la photo professionnelle récente et la date de naissance sont normales et attendues.",
+   "livre": "Mise à Jour 2026 - Luxembourg : correctif et complément officiel à ton Guide Luxembourg",
+   "ordre": 518
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Vérifier toujours les informations sur les sites officiels des provinces avant de déposer : les frais et les conditions peuvent changer sans préavis.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 519
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Ne pas envoyer ses diplômes soi-même à WES : demander à son université de les envoyer directement avec la référence WES.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 520
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Apprendre en priorité le vocabulaire de son métier.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 521
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Ne pas traduire mot à mot : comprendre le sens global.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 522
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Vérifier que les dates des lettres d'employeur sont exactement celles du profil.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 523
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Attendre d'avoir son ECA et ses résultats de tests avant de remplir le profil Express Entry.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 524
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Surveiller chaque mois les tirages de l'Alberta sur alberta.ca.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 525
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Si l'on veut un professionnel, prendre seulement un consultant réglementé (RCIC), demander son numéro et le vérifier sur college-ic.ca avant de payer.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 526
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "N'utiliser que les liens officiels et se méfier des sites qui imitent les portails du gouvernement.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 527
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Agir tout de suite : trouver son code NOC aujourd'hui, ouvrir son compte WES cette semaine, faire un premier test blanc IELTS ce mois-ci.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 528
+  },
+  {
+   "type": "conseil",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Préparer le dossier avec soin dès la première fois pour éviter les refus et les retards.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 529
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Payer une agence sans comprendre le processus.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 530
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Attendre d'avoir « toutes les conditions » avant de commencer.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 531
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Sous-estimer le délai de l'ECA et la commander trop tard.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 532
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Ignorer les fonds d'établissement jusqu'au dernier moment.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 533
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Envoyer soi-même ses diplômes à WES au lieu de passer par son université.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 534
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Laisser un document non traduit.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 535
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Fournir une lettre d'employeur sans signature.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 536
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Avoir des dates incohérentes entre les lettres d'employeur et le profil Express Entry ou SINP.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 537
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Fournir des photos mal formatées.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 538
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Présenter des fonds non documentés ou un dépôt soudain sans historique.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 539
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Déposer un dossier sans ECA.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 540
+  },
+  {
+   "type": "erreur",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Mettre sur le CV canadien une photo, une date de naissance, la nationalité, la situation familiale, une signature ou le titre « Curriculum Vitae ».",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 541
+  },
+  {
+   "type": "arnaque",
+   "destination": "CA",
+   "projets": [
+    "TRAVAIL"
+   ],
+   "texte": "Tout consultant qui n'a pas de numéro RCIC vérifiable sur college-ic.ca.",
+   "livre": "PNP Canada 2026 — Sans Lettre d'Offre",
+   "ordre": 542
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [],
+   "texte": "Faites vos démarches vous-même sur les sites officiels : l'information y est publique. Vérifiez toujours l'adresse du site avant de saisir quoi que ce soit.",
+   "livre": "Synthèse des guides",
+   "ordre": 543
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [],
+   "texte": "Lancez d'abord les pièces les plus longues à obtenir : passeport, reconnaissance du diplôme, légalisations, traductions, casier judiciaire.",
+   "livre": "Synthèse des guides",
+   "ordre": 544
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [],
+   "texte": "Écrivez votre nom exactement comme sur le passeport, sur toutes les pièces et sur tous les sites.",
+   "livre": "Synthèse des guides",
+   "ordre": 545
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [],
+   "texte": "Preuve de fonds : de l'argent déposé peu à peu, dont on peut suivre l'origine. Un gros dépôt de dernière minute fait douter le consulat.",
+   "livre": "Synthèse des guides",
+   "ordre": 546
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [],
+   "texte": "Demandez le montant exigé au consulat ou sur son site, jamais sur un forum ou dans un groupe.",
+   "livre": "Synthèse des guides",
+   "ordre": 547
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [],
+   "texte": "Scannez tout, gardez des copies sur papier et en ligne, tous les reçus et tous les numéros de dossier, avec une seule adresse e-mail pour tout le projet.",
+   "livre": "Synthèse des guides",
+   "ordre": 548
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [],
+   "texte": "Lettre de motivation ou projet d'études : une histoire cohérente (pourquoi ce pays, pourquoi cette école ou cet emploi, et après), jamais un texte copié.",
+   "livre": "Synthèse des guides",
+   "ordre": 549
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [],
+   "texte": "Préparez l'entretien à voix haute : une courte présentation, des exemples concrets, et des réponses qui disent la même chose que votre dossier.",
+   "livre": "Synthèse des guides",
+   "ordre": 550
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [],
+   "texte": "Un refus n'est pas une fin : lisez le motif écrit, corrigez ce point précis, puis redéposez un dossier plus solide.",
+   "livre": "Synthèse des guides",
+   "ordre": 551
+  },
+  {
+   "type": "conseil",
+   "destination": null,
+   "projets": [],
+   "texte": "Tenez un calendrier de toutes les dates limites, et un tableau de suivi de chaque candidature envoyée.",
+   "livre": "Synthèse des guides",
+   "ordre": 552
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [],
+   "texte": "Acheter le billet d'avion avant d'avoir le visa.",
+   "livre": "Synthèse des guides",
+   "ordre": 553
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [],
+   "texte": "Partir avec un visa de touriste en pensant régulariser sur place : le bon visa s'obtient avant le départ, au consulat.",
+   "livre": "Synthèse des guides",
+   "ordre": 554
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [],
+   "texte": "Faire faire trop tôt les pièces qui ont une durée de validité courte, comme le casier judiciaire ou l'examen médical.",
+   "livre": "Synthèse des guides",
+   "ordre": 555
+  },
+  {
+   "type": "erreur",
+   "destination": null,
+   "projets": [],
+   "texte": "Déposer un dossier où les dates, les noms ou les montants ne sont pas les mêmes d'une pièce à l'autre.",
+   "livre": "Synthèse des guides",
+   "ordre": 556
+  },
+  {
+   "type": "arnaque",
+   "destination": null,
+   "projets": [],
+   "texte": "Quelqu'un qui promet un visa, un emploi ou une bourse contre de l'argent : la décision appartient au consulat, à l'employeur ou à l'école, jamais à un intermédiaire.",
+   "livre": "Synthèse des guides",
+   "ordre": 557
+  },
+  {
+   "type": "arnaque",
+   "destination": null,
+   "projets": [],
+   "texte": "Une offre d'emploi qui demande de payer pour être embauché : c'est l'employeur qui lance et qui paie la procédure de recrutement.",
+   "livre": "Synthèse des guides",
+   "ordre": 558
+  },
+  {
+   "type": "arnaque",
+   "destination": null,
+   "projets": [],
+   "texte": "Un logement à réserver en versant une caution sans visite et sans contrat écrit.",
+   "livre": "Synthèse des guides",
+   "ordre": 559
+  },
+  {
+   "type": "arnaque",
+   "destination": null,
+   "projets": [],
+   "texte": "Un faux site qui imite celui d'une ambassade ou d'un centre de visas : vérifiez l'adresse, et passez par le lien donné par la source officielle.",
+   "livre": "Synthèse des guides",
+   "ordre": 560
+  }
+ ]
+}

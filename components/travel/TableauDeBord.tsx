@@ -123,11 +123,21 @@ export function TableauDeBord() {
         <ArrowRight aria-hidden size={18} className="shrink-0 text-ink-muted" />
       </Link>
 
+      <Link href="/conseiller" className="carte flex items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
+          <Bot aria-hidden size={20} />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-semibold text-ink">Poser une question au conseiller</span>
+          <span className="block text-petit text-ink-muted">Il connaît votre parcours et répond avec les montants vérifiés et leurs sources.</span>
+        </span>
+        <ArrowRight aria-hidden size={18} className="shrink-0 text-ink-muted" />
+      </Link>
+
       <Carte>
         <TitreCarte>Bientôt dans votre espace</TitreCarte>
         <ul className="grid gap-3 sm:grid-cols-3">
           {[
-            { Icone: Bot, nom: "Conseiller IA", detail: "Posez vos questions sur votre dossier." },
             { Icone: Languages, nom: "Académie de langues", detail: "Allemand, TCF, TEF, IELTS : simulations corrigées." },
             { Icone: Briefcase, nom: "Emploi et CV", detail: "CV aux normes du pays et offres qui parrainent." },
           ].map(({ Icone, nom, detail }) => (
