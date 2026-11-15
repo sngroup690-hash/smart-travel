@@ -60,3 +60,8 @@ recherche/gamma/pdf/
 recherche/.dossier-semences
 
 public/semences-*/
+
+# Dépôt temporaire des sujets de langues (contient les bonnes réponses) : jamais dans git.
+public/noprecache/
+recherche/.dossier-semences-langues
+recherche/ENVOIS-LANGUES.json

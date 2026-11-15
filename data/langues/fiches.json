@@ -1,0 +1,384 @@
+{
+  "verifieLe": "2026-11-15",
+  "origine": "Fiches tirées de recherche/LANGUES.json (pages officielles lues le 15/11/2026). Un nouvel examen = une nouvelle fiche ici, pas un nouveau code.",
+  "modules": [
+    { "code": "francais-canada", "nom": "Français pour le Canada", "pays": ["CA"], "examens": ["TCF_CANADA", "TEF_CANADA"] },
+    { "code": "allemand", "nom": "Allemand", "pays": ["DE", "LU"], "examens": ["GOETHE_A1", "GOETHE_A2", "GOETHE_B1", "GOETHE_B2"] },
+    { "code": "francais", "nom": "Français (France, Belgique, Luxembourg)", "pays": ["FR", "BE", "LU"], "examens": ["TCF_TP"] }
+  ],
+  "examens": [
+    {
+      "code": "TCF_CANADA",
+      "nom": "TCF Canada",
+      "nomComplet": "Test de connaissance du français pour le Canada",
+      "organisme": "France Éducation international",
+      "langue": "fr",
+      "pays": ["CA"],
+      "ordre": 1,
+      "niveaux": "Un seul test pour tous les niveaux, de A1 à C2. Il n'y a ni réussite ni échec : c'est le programme d'immigration qui fixe le niveau demandé.",
+      "dureeTotale": "2 heures 47",
+      "notation": "Compréhension orale et écrite : score de 100 à 699. Expression écrite et orale : note sur 20. Pas de note globale. Chaque score est ensuite converti en niveau NCLC, épreuve par épreuve, avec la table du gouvernement canadien (IRCC).",
+      "objectif": { "nclc": 7, "texte": "Entrée express demande par exemple le niveau NCLC 7 dans les 4 épreuves." },
+      "bandes": [
+        { "niveau": "A1", "min": 100, "max": 199 },
+        { "niveau": "A2", "min": 200, "max": 299 },
+        { "niveau": "B1", "min": 300, "max": 399 },
+        { "niveau": "B2", "min": 400, "max": 499 },
+        { "niveau": "C1", "min": 500, "max": 599 },
+        { "niveau": "C2", "min": 600, "max": 699 }
+      ],
+      "nclc": {
+        "source": "Table officielle d'IRCC, lue le 15/11/2026. La ligne NCLC 10 vaut pour « 10 et plus ».",
+        "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/documents/exigences-linguistiques/evaluation-competences-linguistiques.html",
+        "tables": {
+          "CO": [
+            { "min": 331, "max": 368, "nclc": 4 }, { "min": 369, "max": 397, "nclc": 5 }, { "min": 398, "max": 457, "nclc": 6 },
+            { "min": 458, "max": 502, "nclc": 7 }, { "min": 503, "max": 522, "nclc": 8 }, { "min": 523, "max": 548, "nclc": 9 },
+            { "min": 549, "max": 699, "nclc": 10 }
+          ],
+          "CE": [
+            { "min": 342, "max": 374, "nclc": 4 }, { "min": 375, "max": 405, "nclc": 5 }, { "min": 406, "max": 452, "nclc": 6 },
+            { "min": 453, "max": 498, "nclc": 7 }, { "min": 499, "max": 523, "nclc": 8 }, { "min": 524, "max": 548, "nclc": 9 },
+            { "min": 549, "max": 699, "nclc": 10 }
+          ],
+          "EE": [
+            { "min": 4, "max": 5, "nclc": 4 }, { "min": 6, "max": 6, "nclc": 5 }, { "min": 7, "max": 9, "nclc": 6 },
+            { "min": 10, "max": 11, "nclc": 7 }, { "min": 12, "max": 13, "nclc": 8 }, { "min": 14, "max": 15, "nclc": 9 },
+            { "min": 16, "max": 20, "nclc": 10 }
+          ],
+          "EO": [
+            { "min": 4, "max": 5, "nclc": 4 }, { "min": 6, "max": 6, "nclc": 5 }, { "min": 7, "max": 9, "nclc": 6 },
+            { "min": 10, "max": 11, "nclc": 7 }, { "min": 12, "max": 13, "nclc": 8 }, { "min": 14, "max": 15, "nclc": 9 },
+            { "min": 16, "max": 20, "nclc": 10 }
+          ]
+        }
+      },
+      "epreuves": [
+        {
+          "code": "CO", "nom": "Compréhension orale", "competence": "CO", "questions": 39, "duree": 35, "ordre": 1,
+          "format": ["39 questions à 4 choix (A, B, C, D), une seule bonne réponse", "Chaque enregistrement passe une seule fois ; la question est posée après l'écoute", "Du plus facile au plus difficile : dialogues, annonces, messages, émissions, exposés"],
+          "parties": [], "estimation": null
+        },
+        {
+          "code": "CE", "nom": "Compréhension écrite", "competence": "CE", "questions": 39, "duree": 60, "ordre": 2,
+          "format": ["39 questions à 4 choix (A, B, C, D), une seule bonne réponse", "Du plus facile au plus difficile", "Messages, lettres, petites annonces, horaires, textes du quotidien et du travail, articles d'opinion, textes longs et spécialisés"],
+          "partiesMaison": true,
+          "consigne": "Lisez le document, puis choisissez la seule bonne réponse.",
+          "parties": [
+            { "numero": 1, "titre": "Questions 1 à 10", "detail": "Niveaux A1 et A2 : messages, panneaux, petites annonces", "questions": 10 },
+            { "numero": 2, "titre": "Questions 11 à 19", "detail": "Niveau B1 : courriels, avis, articles courts", "questions": 9 },
+            { "numero": 3, "titre": "Questions 20 à 29", "detail": "Niveau B2 : articles, textes d'opinion, textes du travail", "questions": 10 },
+            { "numero": 4, "titre": "Questions 30 à 39", "detail": "Niveaux C1 et C2 : textes longs et spécialisés", "questions": 10 }
+          ],
+          "estimation": { "type": "echelle", "min": 100, "max": 699, "marge": 30, "hasard": 0.25 }
+        },
+        {
+          "code": "EE", "nom": "Expression écrite", "competence": "EE", "questions": 3, "duree": 60, "ordre": 3,
+          "format": ["Tâche 1 : message pour décrire, raconter ou expliquer (60 à 120 mots)", "Tâche 2 : article, courrier ou note avec récit et opinion (120 à 150 mots)", "Tâche 3 : comparer deux points de vue puis donner son avis (120 à 180 mots)"],
+          "parties": [], "estimation": null
+        },
+        {
+          "code": "EO", "nom": "Expression orale", "competence": "EO", "questions": 3, "duree": 12, "ordre": 4,
+          "format": ["Tâche 1 : entretien dirigé, sans préparation (2 minutes)", "Tâche 2 : poser des questions dans une situation de la vie courante (5 minutes 30, dont 2 minutes de préparation)", "Tâche 3 : défendre un point de vue, sans préparation (4 minutes 30)"],
+          "parties": [], "estimation": null
+        }
+      ],
+      "liens": [
+        { "titre": "Exemples officiels d'épreuves du TCF", "url": "https://www.france-education-international.fr/test/exemples-epreuves-tcf" },
+        { "titre": "Page officielle du TCF Canada", "url": "https://www.france-education-international.fr/test/tcf-canada" },
+        { "titre": "Comprendre ses résultats au TCF", "url": "https://www.france-education-international.fr/article/comprendre-mes-resultats-au-tcf" },
+        { "titre": "Table officielle des niveaux NCLC (IRCC)", "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/documents/exigences-linguistiques/evaluation-competences-linguistiques.html" }
+      ]
+    },
+    {
+      "code": "TEF_CANADA",
+      "nom": "TEF Canada",
+      "nomComplet": "Test d'évaluation de français pour le Canada",
+      "organisme": "CCI Paris Île-de-France",
+      "langue": "fr",
+      "pays": ["CA"],
+      "ordre": 2,
+      "niveaux": "Un seul test pour tous les niveaux, jusqu'à C2. Pour l'immigration : 4 épreuves obligatoires, passées le même jour.",
+      "dureeTotale": "2 heures 55",
+      "notation": "Chaque épreuve reçoit un score de 0 à 699 et un niveau NCLC de 1 à 12. L'attestation donne aussi l'« équivalence ancien score » : c'est ce nombre-là qu'il faut saisir dans le profil IRCC.",
+      "objectif": { "nclc": 7, "texte": "Entrée express demande par exemple le niveau NCLC 7 dans les 4 épreuves." },
+      "bandes": [],
+      "nclc": {
+        "source": "Table « Correspondance Score TEF – Niveau NCLC » de la CCI Paris Île-de-France (tests passés à partir du 11 décembre 2023).",
+        "url": "https://www.lefrancaisdesaffaires.fr/wp-content/uploads/2024/10/correspondance-tef-nclc.pdf",
+        "tables": {
+          "CE": [
+            { "min": 306, "max": 351, "nclc": 4 }, { "min": 352, "max": 392, "nclc": 5 }, { "min": 393, "max": 433, "nclc": 6 },
+            { "min": 434, "max": 461, "nclc": 7 }, { "min": 462, "max": 502, "nclc": 8 }, { "min": 503, "max": 545, "nclc": 9 },
+            { "min": 546, "max": 572, "nclc": 10 }, { "min": 573, "max": 614, "nclc": 11 }, { "min": 615, "max": 699, "nclc": 12 }
+          ],
+          "CO": [
+            { "min": 306, "max": 351, "nclc": 4 }, { "min": 352, "max": 392, "nclc": 5 }, { "min": 393, "max": 433, "nclc": 6 },
+            { "min": 434, "max": 461, "nclc": 7 }, { "min": 462, "max": 502, "nclc": 8 }, { "min": 503, "max": 545, "nclc": 9 },
+            { "min": 546, "max": 572, "nclc": 10 }, { "min": 573, "max": 614, "nclc": 11 }, { "min": 615, "max": 699, "nclc": 12 }
+          ],
+          "EE": [
+            { "min": 268, "max": 329, "nclc": 4 }, { "min": 330, "max": 378, "nclc": 5 }, { "min": 379, "max": 427, "nclc": 6 },
+            { "min": 428, "max": 471, "nclc": 7 }, { "min": 472, "max": 511, "nclc": 8 }, { "min": 512, "max": 557, "nclc": 9 },
+            { "min": 558, "max": 576, "nclc": 10 }, { "min": 577, "max": 618, "nclc": 11 }, { "min": 619, "max": 699, "nclc": 12 }
+          ],
+          "EO": [
+            { "min": 328, "max": 386, "nclc": 4 }, { "min": 387, "max": 421, "nclc": 5 }, { "min": 422, "max": 455, "nclc": 6 },
+            { "min": 456, "max": 493, "nclc": 7 }, { "min": 494, "max": 517, "nclc": 8 }, { "min": 518, "max": 555, "nclc": 9 },
+            { "min": 556, "max": 591, "nclc": 10 }, { "min": 592, "max": 641, "nclc": 11 }, { "min": 642, "max": 699, "nclc": 12 }
+          ]
+        }
+      },
+      "epreuves": [
+        {
+          "code": "CE", "nom": "Compréhension écrite", "competence": "CE", "questions": 40, "duree": 60, "ordre": 1,
+          "format": ["Questions 1 à 7 : documents de la vie quotidienne", "Questions 8 à 17 : phrases et textes à trous", "Questions 18 à 22 : lecture rapide de séries de textes et de graphiques", "Questions 23 à 32 : documents administratifs et professionnels", "Questions 33 à 40 : articles de presse"],
+          "parties": [], "estimation": null
+        },
+        {
+          "code": "CO", "nom": "Compréhension orale", "competence": "CO", "questions": 40, "duree": 40, "ordre": 2,
+          "format": ["Questions 1 à 4 : conversations à associer à un dessin", "Questions 5 à 20 : annonces publiques, messages sur répondeur, micros-trottoirs", "Questions 21 à 30 : chroniques radio, interviews, reportages", "Questions 31 à 40 : documents audio de la vie quotidienne"],
+          "parties": [], "estimation": null
+        },
+        {
+          "code": "EE", "nom": "Expression écrite", "competence": "EE", "questions": 2, "duree": 60, "ordre": 3,
+          "format": ["Section A (25 minutes) : écrire la suite d'un article de fait divers, 80 mots minimum", "Section B (35 minutes) : lettre au journal pour donner son point de vue, 200 mots minimum, au moins 3 arguments"],
+          "parties": [], "estimation": null
+        },
+        {
+          "code": "EO", "nom": "Expression orale", "competence": "EO", "questions": 2, "duree": 15, "ordre": 4,
+          "format": ["Section A (5 minutes) : téléphoner pour obtenir des renseignements à partir d'une annonce, registre formel", "Section B (10 minutes) : présenter une annonce à un ami et le convaincre, registre familier"],
+          "parties": [], "estimation": null
+        }
+      ],
+      "liens": [
+        { "titre": "Exemples officiels et tutoriels du TEF Canada", "url": "https://www.lefrancaisdesaffaires.fr/candidat/test-evaluation-francais/tef-canada/preparation/" },
+        { "titre": "Comprendre ses résultats au TEF Canada", "url": "https://www.lefrancaisdesaffaires.fr/candidat/test-evaluation-francais/tef-canada/resultats/" },
+        { "titre": "Table officielle des niveaux NCLC (IRCC)", "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/documents/exigences-linguistiques/evaluation-competences-linguistiques.html" }
+      ]
+    },
+    {
+      "code": "TCF_TP",
+      "nom": "TCF tout public",
+      "nomComplet": "Test de connaissance du français, tout public",
+      "organisme": "France Éducation international",
+      "langue": "fr",
+      "pays": ["FR", "BE", "LU"],
+      "ordre": 3,
+      "niveaux": "Un seul test, de A1 à C2. Il sert surtout aux études en France, au travail et aux raisons personnelles.",
+      "dureeTotale": "1 heure 25 pour les épreuves obligatoires",
+      "notation": "Un score de 100 à 699 par épreuve obligatoire et un score global. Les notes d'expression (sur 20) ne comptent pas dans le score global.",
+      "objectif": null,
+      "bandes": [
+        { "niveau": "A1", "min": 100, "max": 199 },
+        { "niveau": "A2", "min": 200, "max": 299 },
+        { "niveau": "B1", "min": 300, "max": 399 },
+        { "niveau": "B2", "min": 400, "max": 499 },
+        { "niveau": "C1", "min": 500, "max": 599 },
+        { "niveau": "C2", "min": 600, "max": 699 }
+      ],
+      "nclc": null,
+      "epreuves": [
+        {
+          "code": "CO", "nom": "Compréhension orale", "competence": "CO", "questions": 29, "duree": 25, "ordre": 1,
+          "format": ["29 questions à 4 choix, une seule bonne réponse"], "parties": [], "estimation": null
+        },
+        {
+          "code": "MSL", "nom": "Maîtrise des structures de la langue", "competence": "LANGUE", "questions": 18, "duree": 15, "ordre": 2,
+          "format": ["18 questions à 4 choix : choisir le mot ou la forme correcte, repérer l'équivalent d'une expression, choisir la formulation adaptée à la situation"],
+          "parties": [], "estimation": { "type": "echelle", "min": 100, "max": 699, "marge": 30, "hasard": 0.25 }
+        },
+        {
+          "code": "CE", "nom": "Compréhension écrite", "competence": "CE", "questions": 29, "duree": 45, "ordre": 3,
+          "format": ["29 questions à 4 choix, une seule bonne réponse"],
+          "parties": [], "estimation": { "type": "echelle", "min": 100, "max": 699, "marge": 30, "hasard": 0.25 }
+        },
+        {
+          "code": "EE", "nom": "Expression écrite (facultative)", "competence": "EE", "questions": 3, "duree": 60, "ordre": 4,
+          "format": ["Tâche 1 : message, 60 à 120 mots", "Tâche 2 : article, courrier ou note avec récit et opinion, 120 à 150 mots", "Tâche 3 : comparer deux points de vue et donner son avis, 120 à 180 mots"],
+          "parties": [], "estimation": null
+        },
+        {
+          "code": "EO", "nom": "Expression orale (facultative)", "competence": "EO", "questions": 3, "duree": 12, "ordre": 5,
+          "format": ["Tâche 1 : entretien dirigé (2 minutes)", "Tâche 2 : interaction avec 2 minutes de préparation (5 minutes 30 en tout)", "Tâche 3 : point de vue (4 minutes 30)"],
+          "parties": [], "estimation": null
+        }
+      ],
+      "liens": [
+        { "titre": "Exemples officiels d'épreuves du TCF", "url": "https://www.france-education-international.fr/test/exemples-epreuves-tcf" },
+        { "titre": "Page officielle du TCF tout public", "url": "https://www.france-education-international.fr/test/tcf-tout-public" },
+        { "titre": "Comprendre ses résultats au TCF", "url": "https://www.france-education-international.fr/article/comprendre-mes-resultats-au-tcf" }
+      ]
+    },
+    {
+      "code": "GOETHE_A1",
+      "nom": "Goethe-Zertifikat A1",
+      "nomComplet": "Goethe-Zertifikat A1 : Start Deutsch 1",
+      "organisme": "Goethe-Institut",
+      "langue": "de",
+      "pays": ["DE", "AT", "CH"],
+      "ordre": 4,
+      "niveaux": "Niveau A1. Examen d'un seul bloc : l'écrit, puis l'oral en groupe. C'est le certificat demandé le plus souvent pour rejoindre un conjoint en Allemagne.",
+      "dureeTotale": "65 minutes d'écrit, puis environ 15 minutes d'oral",
+      "notation": "Les points de chaque partie sont multipliés par 1,66 puis additionnés (maximum 100). L'examen est réussi à partir de 60 points.",
+      "objectif": null,
+      "bandes": [],
+      "nclc": null,
+      "epreuves": [
+        {
+          "code": "HOEREN", "nom": "Hören (compréhension orale)", "competence": "CO", "questions": 15, "duree": 20, "ordre": 1,
+          "format": ["Teil 1 : 6 questions à 3 choix sur de courts dialogues, 2 écoutes", "Teil 2 : 4 vrai ou faux sur des annonces, 1 seule écoute", "Teil 3 : 5 questions à 3 choix sur des messages, 2 écoutes"],
+          "parties": [], "estimation": null
+        },
+        {
+          "code": "LESEN", "nom": "Lesen (compréhension écrite)", "competence": "CE", "questions": 15, "duree": 25, "ordre": 2,
+          "format": ["Teil 1 : 5 vrai ou faux sur deux courts messages", "Teil 2 : 5 questions à 2 choix (a ou b) : quelle annonce ou quel site répond au besoin", "Teil 3 : 5 vrai ou faux sur des panneaux et des affiches"],
+          "parties": [
+            { "numero": 1, "titre": "Teil 1", "detail": "Deux courts messages : richtig ou falsch", "questions": 5, "consigne": "Lesen Sie den Text und die Aussage. Richtig oder falsch? (Lisez le texte et la phrase : est-elle juste ou fausse ?)" },
+            { "numero": 2, "titre": "Teil 2", "detail": "Quelle annonce répond au besoin : a ou b", "questions": 5, "consigne": "Lesen Sie die Aufgabe und die zwei Anzeigen. Wo finden Sie die Information: a oder b? (Lisez la situation et les deux annonces : laquelle répond au besoin ?)" },
+            { "numero": 3, "titre": "Teil 3", "detail": "Panneaux et affiches : richtig ou falsch", "questions": 5, "consigne": "Lesen Sie das Schild und die Aussage. Richtig oder falsch? (Lisez le panneau et la phrase : est-elle juste ou fausse ?)" }
+          ],
+          "estimation": { "type": "points", "coefficient": 1.66, "seuil": 0.6, "niveau": "A1" }
+        },
+        {
+          "code": "SCHREIBEN", "nom": "Schreiben (expression écrite)", "competence": "EE", "questions": 2, "duree": 20, "ordre": 3,
+          "format": ["Teil 1 : remplir un formulaire (5 informations manquantes)", "Teil 2 : court message personnel d'environ 30 mots sur 3 points imposés"],
+          "parties": [], "estimation": null
+        },
+        {
+          "code": "SPRECHEN", "nom": "Sprechen (expression orale)", "competence": "EO", "questions": 3, "duree": 15, "ordre": 4,
+          "format": ["Teil 1 : se présenter, puis épeler un mot et dire un numéro", "Teil 2 : poser une question et répondre sur 2 thèmes du quotidien", "Teil 3 : formuler une demande et y répondre"],
+          "parties": [], "estimation": null
+        }
+      ],
+      "liens": [
+        { "titre": "Sujet d'exemple officiel A1 (Modellsatz), avec corrigés", "url": "https://www.goethe.de/pro/relaunch/prf/materialien/A1_sd1/sd_1_modellsatz.pdf" },
+        { "titre": "Page officielle : s'entraîner au Goethe-Zertifikat A1", "url": "https://www.goethe.de/de/spr/prf/ueb/pa1.html" },
+        { "titre": "Inscription et dates au Goethe-Institut Kamerun", "url": "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html" }
+      ]
+    },
+    {
+      "code": "GOETHE_A2",
+      "nom": "Goethe-Zertifikat A2",
+      "nomComplet": "Goethe-Zertifikat A2",
+      "organisme": "Goethe-Institut",
+      "langue": "de",
+      "pays": ["DE", "AT", "CH"],
+      "ordre": 5,
+      "niveaux": "Niveau A2. Examen d'un seul bloc : l'écrit, puis l'oral à deux.",
+      "dureeTotale": "90 minutes d'écrit, puis environ 15 minutes d'oral",
+      "notation": "Maximum 100 points, 25 par partie. Réussite avec au moins 60 points, dont au moins 45 sur 75 à l'écrit et au moins 15 sur 25 à l'oral.",
+      "objectif": null,
+      "bandes": [],
+      "nclc": null,
+      "epreuves": [
+        {
+          "code": "LESEN", "nom": "Lesen (compréhension écrite)", "competence": "CE", "questions": 20, "duree": 30, "ordre": 1,
+          "format": ["Teil 1 : 5 questions à 3 choix sur un article de presse", "Teil 2 : 5 questions à 3 choix sur un panneau d'information ou un programme", "Teil 3 : 5 questions à 3 choix sur un courriel", "Teil 4 : 5 associations : quelle annonce convient à quelle personne"],
+          "parties": [], "estimation": { "type": "points", "coefficient": 1.25, "seuil": 0.6, "niveau": "A2" }
+        },
+        {
+          "code": "HOEREN", "nom": "Hören (compréhension orale)", "competence": "CO", "questions": 20, "duree": 30, "ordre": 2,
+          "format": ["Teil 1 : 5 questions à 3 choix sur 5 textes courts, 2 écoutes", "Teil 2 : 5 associations d'une image à ce qui est dit, 1 écoute", "Teil 3 : 5 questions à 3 choix sur 5 courts dialogues, 1 écoute", "Teil 4 : 5 oui ou non sur une interview de radio, 2 écoutes"],
+          "parties": [], "estimation": null
+        },
+        {
+          "code": "SCHREIBEN", "nom": "Schreiben (expression écrite)", "competence": "EE", "questions": 2, "duree": 30, "ordre": 3,
+          "format": ["Teil 1 : SMS à un proche, 20 à 30 mots, 3 points à traiter", "Teil 2 : courriel semi-officiel, 30 à 40 mots, 3 points à traiter"],
+          "parties": [], "estimation": null
+        },
+        {
+          "code": "SPRECHEN", "nom": "Sprechen (expression orale)", "competence": "EO", "questions": 3, "duree": 15, "ordre": 4,
+          "format": ["Teil 1 : se poser des questions à deux à partir de cartes-mots", "Teil 2 : parler de sa vie à partir d'une carte, puis questions de l'examinateur", "Teil 3 : organiser une activité à deux"],
+          "parties": [], "estimation": null
+        }
+      ],
+      "liens": [
+        { "titre": "Sujet d'exemple officiel A2 (Modellsatz)", "url": "https://www.goethe.de/pro/relaunch/prf/materialien/A2/A2_Modellsatz_Erwachsene.pdf" },
+        { "titre": "Tous les entraînements officiels du Goethe-Institut", "url": "https://www.goethe.de/de/spr/prf/ueb.html" }
+      ]
+    },
+    {
+      "code": "GOETHE_B1",
+      "nom": "Goethe-Zertifikat B1",
+      "nomComplet": "Goethe-Zertifikat B1 (identique au ÖSD Zertifikat B1)",
+      "organisme": "Goethe-Institut",
+      "langue": "de",
+      "pays": ["DE", "AT", "CH"],
+      "ordre": 6,
+      "niveaux": "Niveau B1. Examen en 4 modules (Lesen, Hören, Schreiben, Sprechen) qui se passent ensemble ou séparément et se repassent un par un.",
+      "dureeTotale": "165 minutes d'écrit, puis environ 15 minutes d'oral",
+      "notation": "100 points par module. Un module est réussi à partir de 60 points.",
+      "objectif": null,
+      "bandes": [],
+      "nclc": null,
+      "epreuves": [
+        {
+          "code": "LESEN", "nom": "Lesen (compréhension écrite)", "competence": "CE", "questions": 30, "duree": 65, "ordre": 1,
+          "format": ["Teil 1 : 6 vrai ou faux sur un blog ou un courriel", "Teil 2 : 6 questions à 3 choix sur deux articles de presse", "Teil 3 : 7 associations : quelle annonce convient à quelle situation", "Teil 4 : 7 oui ou non : la personne est-elle pour ou contre", "Teil 5 : 4 questions à 3 choix sur un règlement ou un mode d'emploi"],
+          "parties": [], "estimation": null
+        },
+        {
+          "code": "HOEREN", "nom": "Hören (compréhension orale)", "competence": "CO", "questions": 30, "duree": 40, "ordre": 2,
+          "format": ["Teil 1 : 5 textes courts, 2 questions chacun, 2 écoutes", "Teil 2 : 5 questions à 3 choix sur un exposé ou une visite guidée, 1 écoute", "Teil 3 : 7 vrai ou faux sur une conversation, 1 écoute", "Teil 4 : 8 associations « qui dit quoi » dans un débat de radio, 2 écoutes"],
+          "parties": [], "estimation": null
+        },
+        {
+          "code": "SCHREIBEN", "nom": "Schreiben (expression écrite)", "competence": "EE", "questions": 3, "duree": 60, "ordre": 3,
+          "format": ["Aufgabe 1 : courriel personnel, environ 80 mots, 3 points à traiter", "Aufgabe 2 : donner son opinion dans un forum, environ 80 mots", "Aufgabe 3 : courriel formel (s'excuser, demander), environ 40 mots"],
+          "parties": [], "estimation": null
+        },
+        {
+          "code": "SPRECHEN", "nom": "Sprechen (expression orale)", "competence": "EO", "questions": 3, "duree": 15, "ordre": 4,
+          "format": ["Teil 1 : organiser quelque chose à deux à partir de 4 points donnés", "Teil 2 : présenter un thème à l'aide de 5 diapositives imposées", "Teil 3 : réagir à l'exposé de l'autre et poser une question"],
+          "parties": [], "estimation": null
+        }
+      ],
+      "liens": [
+        { "titre": "Sujet d'exemple officiel B1 (Modellsatz)", "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf" },
+        { "titre": "Tous les entraînements officiels du Goethe-Institut", "url": "https://www.goethe.de/de/spr/prf/ueb.html" }
+      ]
+    },
+    {
+      "code": "GOETHE_B2",
+      "nom": "Goethe-Zertifikat B2",
+      "nomComplet": "Goethe-Zertifikat B2",
+      "organisme": "Goethe-Institut",
+      "langue": "de",
+      "pays": ["DE", "AT", "CH"],
+      "ordre": 7,
+      "niveaux": "Niveau B2. Examen en 4 modules, sur papier ou sur ordinateur.",
+      "dureeTotale": "180 minutes d'écrit, puis environ 15 minutes d'oral",
+      "notation": "100 points par module. Un module est réussi à partir de 60 points. Les modules se repassent un par un.",
+      "objectif": null,
+      "bandes": [],
+      "nclc": null,
+      "epreuves": [
+        {
+          "code": "LESEN", "nom": "Lesen (compréhension écrite)", "competence": "CE", "questions": 30, "duree": 65, "ordre": 1,
+          "format": ["Teil 1 : 9 associations : quelle personne dit quoi (4 textes d'avis)", "Teil 2 : 6 phrases à replacer dans un article à trous", "Teil 3 : 6 questions à 3 choix sur un article", "Teil 4 : 6 associations entre des titres et des prises de position", "Teil 5 : 3 associations entre des titres et les paragraphes d'un règlement"],
+          "parties": [], "estimation": null
+        },
+        {
+          "code": "HOEREN", "nom": "Hören (compréhension orale)", "competence": "CO", "questions": 30, "duree": 40, "ordre": 2,
+          "format": ["Teil 1 : 5 textes courts, 2 questions chacun, 1 écoute", "Teil 2 : 6 questions à 3 choix sur une interview de radio, 2 écoutes", "Teil 3 : 6 associations « qui dit quoi » dans une discussion, 1 écoute", "Teil 4 : 8 questions à 3 choix sur un exposé, 2 écoutes"],
+          "parties": [], "estimation": null
+        },
+        {
+          "code": "SCHREIBEN", "nom": "Schreiben (expression écrite)", "competence": "EE", "questions": 2, "duree": 75, "ordre": 3,
+          "format": ["Teil 1 : contribution à un forum, environ 150 mots", "Teil 2 : message à un responsable, environ 100 mots"],
+          "parties": [], "estimation": null
+        },
+        {
+          "code": "SPRECHEN", "nom": "Sprechen (expression orale)", "competence": "EO", "questions": 2, "duree": 15, "ordre": 4,
+          "format": ["Teil 1 : exposé préparé sur un thème choisi parmi 2, puis questions", "Teil 2 : discussion à deux sur une question qui divise"],
+          "parties": [], "estimation": null
+        }
+      ],
+      "liens": [
+        { "titre": "Sujet d'exemple officiel B2 (Modellsatz)", "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf" },
+        { "titre": "Tous les entraînements officiels du Goethe-Institut", "url": "https://www.goethe.de/de/spr/prf/ueb.html" }
+      ]
+    }
+  ]
+}

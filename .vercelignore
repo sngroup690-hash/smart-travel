@@ -6,3 +6,5 @@ recherche
 supabase
 tsconfig.tsbuildinfo
 public/semences-*
+public/noprecache
+data/langues/sujets

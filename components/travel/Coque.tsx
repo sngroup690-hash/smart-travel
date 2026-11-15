@@ -4,7 +4,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { CreditCard, LayoutDashboard, ListChecks, MapPinned, UserRound } from "lucide-react";
+import { CreditCard, Languages, LayoutDashboard, ListChecks, MapPinned, UserRound } from "lucide-react";
 import { cx } from "@/components/ui/base";
 
 export const NOM = "Smart TRAVEL";
@@ -13,6 +13,7 @@ export const ONGLETS = [
   { href: "/accueil", nom: "Accueil", Icone: LayoutDashboard },
   { href: "/parcours", nom: "Parcours", Icone: ListChecks },
   { href: "/demarches", nom: "Démarches", Icone: MapPinned },
+  { href: "/langues", nom: "Langues", Icone: Languages },
   { href: "/abonnement", nom: "Abonnement", Icone: CreditCard },
   { href: "/profil", nom: "Profil", Icone: UserRound },
 ] as const;
@@ -48,9 +49,12 @@ export function EnTete() {
 
 export function BarreOnglets() {
   const chemin = usePathname();
+  // La grille suit le nombre d'onglets. Au-delà de cinq, les noms sont écrits un peu plus petit et ne sont
+  // plus coupés : « Abonnement » tient en entier sur un téléphone de 360 points de large.
+  const serre = ONGLETS.length > 5;
   return (
     <nav aria-label="Onglets" className="fixed inset-x-0 bottom-0 z-30 px-3 pb-[calc(env(safe-area-inset-bottom,0px)+10px)] lg:hidden">
-      <ul className="verre mx-auto grid max-w-[520px] grid-cols-5 rounded-[26px] border border-line shadow-carte">
+      <ul className="verre mx-auto grid max-w-[520px] rounded-[26px] border border-line shadow-carte" style={{ gridTemplateColumns: `repeat(${ONGLETS.length}, minmax(0, 1fr))` }}>
         {ONGLETS.map(({ href, nom, Icone }) => {
           const actif = estActif(chemin, href);
           return (
@@ -58,12 +62,12 @@ export function BarreOnglets() {
               <Link
                 href={href}
                 aria-current={actif ? "page" : undefined}
-                className={cx("flex h-[62px] flex-col items-center justify-center gap-0.5 px-0.5 text-mention font-medium transition-colors", actif ? "text-green-700" : "text-ink-muted")}
+                className={cx("flex h-[62px] flex-col items-center justify-center gap-0.5 px-0.5 font-medium transition-colors", serre ? "text-[10px] leading-4 tracking-tight" : "text-mention", actif ? "text-green-700" : "text-ink-muted")}
               >
-                <span className={cx("flex h-8 w-12 items-center justify-center rounded-full transition-colors", actif && "bg-green-100")}>
+                <span className={cx("flex h-8 items-center justify-center rounded-full transition-colors", serre ? "w-11" : "w-12", actif && "bg-green-100")}>
                   <Icone aria-hidden size={20} strokeWidth={actif ? 2.4 : 2} />
                 </span>
-                <span className="max-w-full truncate">{nom}</span>
+                <span className={serre ? "whitespace-nowrap" : "max-w-full truncate"}>{nom}</span>
               </Link>
             </li>
           );
