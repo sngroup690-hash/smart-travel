@@ -1,0 +1,955 @@
+{
+  "code": "AU",
+  "nom": "Australie",
+  "verifie_le": "2026-11-15",
+  "devise": "AUD",
+  "parcours": [
+    {
+      "projet": "ETUDES",
+      "nom_visa": "Student visa (subclass 500)",
+      "resume": "Pour les personnes inscrites à un cours en Australie avec une confirmation d'inscription (CoE). Tout se fait en ligne dans ImmiAccount : il n'y a pas d'ambassade d'Australie au Cameroun. Il faut prouver son niveau d'anglais, son argent (29 710 AUD de frais de vie pour un an, plus la scolarité et le voyage), avoir une assurance santé étudiante (OSHC) et convaincre que l'on vient vraiment pour étudier (critère Genuine Student). Le visa coûte cher (2 500 AUD, non remboursés en cas de refus) et, pour un Camerounais, la biométrie peut obliger à voyager au Nigeria ou au Ghana. Depuis le 2 octobre 2026, la famille ne peut plus être incluse dans la demande, sauf exceptions (doctorat notamment).",
+      "conditions": [
+        "Être inscrit à un cours enregistré et détenir une confirmation d'inscription (CoE) valide au moment de la décision.",
+        "Faire la demande en ligne, depuis l'étranger.",
+        "Avoir 6 ans ou plus.",
+        "Être un étudiant authentique (Genuine Student) : montrer que les études sont la vraie raison du visa.",
+        "Prouver son niveau d'anglais par un test approuvé passé en centre (pas de test à domicile), sauf exemption.",
+        "Prouver qu'on a assez d'argent : 29 710 AUD de frais de vie pour 12 mois, les frais de scolarité des 12 premiers mois et les frais de voyage. On ne doit pas compter sur le travail en Australie.",
+        "Avoir une assurance santé étudiante (OSHC) payée pour toute la durée prévue du visa et l'indiquer dans le formulaire. Sans OSHC dans le formulaire, la demande est refusée.",
+        "Remplir les conditions de santé et de moralité, et signer la déclaration sur les valeurs australiennes à partir de 18 ans.",
+        "Ne pas inclure de membres de la famille dans la demande, sauf exemption : doctorat (PhD), boursier d'un gouvernement étranger, étudiant parrainé par les Affaires étrangères ou la Défense australiennes, quelques autres cas.",
+        "Pour un mineur de moins de 18 ans : prouver une prise en charge (welfare arrangement)."
+      ],
+      "preuve_fonds": {
+        "montant": 29710,
+        "devise": "AUD",
+        "detail": "Frais de vie exigés pour 12 mois pour l'étudiant (au prorata si le séjour est plus court). Il faut y ajouter les frais de scolarité des 12 premiers mois (moins ce qui est déjà payé) et les frais de voyage. Guide officiel pour le voyage : 3 000 AUD si l'on dépose depuis l'Afrique de l'Ouest, 2 500 AUD depuis l'Afrique de l'Est ou australe, 2 000 AUD depuis ailleurs. Dans les cas où la famille peut être incluse : 10 394 AUD pour le conjoint, 4 449 AUD par enfant, et au moins 13 502 AUD par an de frais d'école par enfant d'âge scolaire. Autre façon de prouver ses moyens : montrer que les parents ou le conjoint ont eu un revenu annuel d'au moins 87 856 AUD dans les 12 mois avant la demande (102 500 AUD si la famille vient). Le ministère précise que le coût réel de la vie peut être bien plus élevé que ce minimum.",
+        "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+      },
+      "frais_visa": {
+        "montant": 2500,
+        "devise": "AUD",
+        "detail": "Frais de demande du Student visa pour le demandeur principal, affichés le 15 novembre 2026. Non remboursables en cas de refus. Un tarif réduit existe seulement pour certains pays du Pacifique et de l'ASEAN, et pour les demandeurs des secteurs ELICOS (cours d'anglais seul) et Non-Award : le Cameroun n'est pas concerné par la réduction liée au passeport. Le calculateur officiel donne le montant exact.",
+        "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Assurance santé étudiante OSHC, obligatoire pour toute la durée du visa. Prix selon l'assureur et la durée : à demander à l'école ou à l'assureur.",
+          "montant": null,
+          "devise": "AUD",
+          "source": "https://www.privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm"
+        },
+        {
+          "libelle": "Frais de service du centre de biométrie VFS Global (Nigeria ou Ghana), plus le voyage et le visa d'entrée éventuel pour s'y rendre. Montant non relevé.",
+          "montant": null,
+          "devise": "AUD",
+          "source": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/biometrics"
+        },
+        {
+          "libelle": "Visite médicale chez un médecin agréé (OIM Yaoundé ou Douala, Daniel Muna Memorial Clinic à Douala). Tarif non publié en ligne.",
+          "montant": null,
+          "devise": "XAF",
+          "source": "https://immi.homeaffairs.gov.au/help-support/contact-us/offices-and-locations/offices-outside-australia"
+        },
+        {
+          "libelle": "Test d'anglais approuvé (IELTS, PTE Academic, TOEFL iBT...). Tarif local non confirmé.",
+          "montant": null,
+          "devise": "XAF",
+          "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+        },
+        {
+          "libelle": "Frais de scolarité des 12 premiers mois : selon l'école et le cours, indiqués sur l'offre d'admission.",
+          "montant": null,
+          "devise": "AUD",
+          "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+        }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Le ministère ne publie pas un délai fixe. Son outil en ligne donne une estimation selon le secteur d'études et la date de dépôt ; la valeur n'a pas pu être relevée le jour de la vérification. Les demandes déposées hors d'Australie depuis le 14 novembre 2025 sont traitées par ordre de priorité selon la directive ministérielle 115. Compter en plus le temps de la biométrie à l'étranger et de la visite médicale.",
+        "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/global-visa-processing-times"
+      },
+      "test_langue": "Test d'anglais approuvé, passé dans un centre (les tests à domicile ne sont pas acceptés), dans les 2 ans avant le dépôt. Scores minimum pour un test passé depuis le 7 août 2025 : IELTS Academic ou General Training 6.0 ; PTE Academic 47 ; TOEFL iBT 67 (choisir « Taking TOEFL for Australia » à l'inscription depuis le 21 janvier 2026) ; C1 Advanced 161 ; CELPIP General 7 ; LANGUAGECERT Academic 61 ; MET 53 ; OET 1210. Si le cours principal est précédé d'au moins 10 semaines d'anglais intensif (ELICOS), le minimum descend à IELTS 5.5 (PTE 39, TOEFL 51) ; avec au moins 20 semaines d'ELICOS, à IELTS 5.0 (PTE 31, TOEFL 37). L'école peut exiger un score plus élevé. L'outil Document Checklist dit si la preuve d'anglais doit être jointe.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Demander ou renouveler le passeport",
+          "description": "Le passeport doit être valide pour déposer la demande. C'est le passeport utilisé dans la demande qu'il faudra présenter à la biométrie.",
+          "documents": [
+            "Acte de naissance",
+            "Carte nationale d'identité"
+          ],
+          "ou": "Centre de production des passeports, au Cameroun",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": ""
+          }
+        },
+        {
+          "ordre": 2,
+          "titre": "Passer un test d'anglais approuvé",
+          "description": "Réserver un test en centre d'examen et viser au moins IELTS 6.0 ou l'équivalent. Le résultat doit avoir moins de 2 ans au dépôt du visa. Vérifier aussi le score demandé par l'école, souvent plus élevé.",
+          "documents": [
+            "Passeport"
+          ],
+          "ou": "Centre de test agréé",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+          }
+        },
+        {
+          "ordre": 3,
+          "titre": "Choisir le cours et obtenir la confirmation d'inscription",
+          "description": "Demander l'admission dans un établissement australien, accepter l'offre et payer l'acompte demandé. L'école émet alors la confirmation d'inscription (CoE), indispensable pour le visa.",
+          "documents": [
+            "Diplômes et relevés de notes",
+            "Résultat du test d'anglais",
+            "Passeport"
+          ],
+          "ou": "En ligne, auprès de l'établissement",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+          }
+        },
+        {
+          "ordre": 4,
+          "titre": "Souscrire l'assurance santé OSHC",
+          "description": "Prendre une assurance Overseas Student Health Cover pour toute la durée prévue du visa, directement ou par l'école. Noter le nom de l'assureur, le numéro et les dates : ils doivent figurer dans le formulaire de visa.",
+          "documents": [
+            "Attestation d'assurance OSHC"
+          ],
+          "ou": "Assureur agréé ou école",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://www.privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm"
+          }
+        },
+        {
+          "ordre": 5,
+          "titre": "Réunir la preuve de fonds",
+          "description": "Calculer la somme à prouver : 29 710 AUD de frais de vie pour 12 mois, la scolarité des 12 premiers mois et le voyage. Rassembler les relevés et les preuves de l'origine de l'argent, ou la preuve du revenu annuel des parents (87 856 AUD minimum).",
+          "documents": [
+            "Relevés bancaires",
+            "Preuves de revenus des parents ou du garant",
+            "Attestation de bourse ou de prêt le cas échéant"
+          ],
+          "ou": "Banque au Cameroun",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+          }
+        },
+        {
+          "ordre": 6,
+          "titre": "Préparer les réponses Genuine Student",
+          "description": "Le formulaire pose des questions sur la situation actuelle, le choix du cours et de l'Australie, et l'intérêt du cours pour l'avenir. Chaque réponse est limitée à 150 mots, en anglais. Joindre des documents qui prouvent ce qui est écrit : le ministère donne plus de poids aux déclarations appuyées par des preuves.",
+          "documents": [
+            "Diplômes",
+            "Attestations d'emploi",
+            "Preuves d'attaches familiales et professionnelles au Cameroun"
+          ],
+          "ou": "À préparer avant le dépôt",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500/genuine-student-requirement"
+          }
+        },
+        {
+          "ordre": 7,
+          "titre": "Déposer la demande dans ImmiAccount",
+          "description": "Créer un compte ImmiAccount, remplir le formulaire du visa 500, joindre les documents et payer 2 500 AUD par carte. Utiliser l'outil Document Checklist pour connaître la liste exacte des pièces selon son pays et son école.",
+          "documents": [
+            "CoE",
+            "Passeport",
+            "Preuve d'OSHC",
+            "Preuve de fonds",
+            "Résultat du test d'anglais",
+            "Réponses et preuves Genuine Student"
+          ],
+          "ou": "En ligne, ImmiAccount",
+          "cout": {
+            "montant": 2500,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+          }
+        },
+        {
+          "ordre": 8,
+          "titre": "Donner sa biométrie si le ministère le demande",
+          "description": "Il n'existe aucun centre de collecte biométrique australien (ABCC) au Cameroun. Les plus proches sont au Nigeria (Lagos et Abuja) et au Ghana (Accra). Il y en a aussi au Kenya (Nairobi), en Éthiopie (Addis-Abeba), en Ouganda (Kampala), en Afrique du Sud, au Zimbabwe, en Égypte et en Algérie (liste officielle à jour d'octobre 2026). Le ministère écrit à chaque demandeur pour dire s'il doit se présenter dans un centre ou s'il peut utiliser l'application Australian Immi App. Les centres sont gérés par VFS Global, sur rendez-vous, et font payer des frais de service. Apporter le passeport lié à la demande.",
+          "documents": [
+            "Passeport",
+            "Lettre de demande de biométrie",
+            "Confirmation de rendez-vous VFS"
+          ],
+          "ou": "Centre VFS Global à Lagos, Abuja ou Accra, ou application Australian Immi App si le ministère l'autorise",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/biometrics"
+          }
+        },
+        {
+          "ordre": 9,
+          "titre": "Passer la visite médicale",
+          "description": "La visite peut se faire avant ou après le dépôt, seulement chez un médecin agréé. Médecins agréés par l'Australie au Cameroun (liste officielle) : Centre de santé de l'OIM à Yaoundé (carrefour Golf, avenue Rosa Parks, bâtiment rose en face de l'ambassade des États-Unis, tél. +237 697 275 557, iommhacyde@iom.int), Centre de santé de l'OIM à Douala (Bonapriso, rue Koloko, bâtiment 291, tél. +237 695 459 562, iommhacdla@iom.int) et Daniel Muna Memorial Clinic à Douala (rue Marie Doula 1er, n° 1031, tél. +237 674 380 349).",
+          "documents": [
+            "Passeport",
+            "Lettre ou identifiant de demande d'examen"
+          ],
+          "ou": "OIM Yaoundé, OIM Douala ou Daniel Muna Memorial Clinic (Douala)",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://immi.homeaffairs.gov.au/help-support/contact-us/offices-and-locations/offices-outside-australia"
+          }
+        },
+        {
+          "ordre": 10,
+          "titre": "Recevoir la décision et partir",
+          "description": "La décision arrive dans ImmiAccount ; il n'y a pas de vignette dans le passeport. Sur place, l'étudiant peut travailler jusqu'à 48 heures par quinzaine pendant les cours. Garder l'OSHC et l'inscription valides : un CoE annulé met le visa en danger.",
+          "documents": [
+            "Lettre d'octroi du visa",
+            "Passeport",
+            "CoE"
+          ],
+          "ou": "ImmiAccount, puis aéroport d'arrivée",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+          }
+        }
+      ],
+      "motifs_refus": [
+        "Critère Genuine Student non rempli : réponses vagues, cours sans lien avec le parcours, aucune preuve jointe.",
+        "Argent insuffisant, ou argent dont l'accès réel n'est pas prouvé.",
+        "Assurance OSHC absente du formulaire : le refus est annoncé d'avance par le ministère.",
+        "Niveau d'anglais sous le minimum, test de plus de 2 ans ou test passé à domicile.",
+        "CoE annulé ou cours terminé avant la décision.",
+        "Visa refusé ou annulé dans le passé : le ministère tient compte de l'historique d'immigration.",
+        "Documents faux ou informations fausses.",
+        "Famille incluse dans la demande sans remplir une exemption : la demande du membre de la famille est jugée invalide."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Répondre aux questions Genuine Student directement dans le formulaire, en 150 mots au plus par réponse, et joindre des preuves. Le ministère préfère cela à une longue lettre séparée.",
+          "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500/genuine-student-requirement"
+        },
+        {
+          "texte": "Prévoir dans le budget un voyage au Nigeria ou au Ghana pour la biométrie : aucun centre au Cameroun. Attendre la lettre du ministère avant de réserver, car l'application Immi App est parfois proposée.",
+          "source": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/biometrics"
+        },
+        {
+          "texte": "La visite médicale se fait au Cameroun : trois centres agréés, deux à Douala et un à Yaoundé. Appeler avant pour le tarif et les documents.",
+          "source": "https://immi.homeaffairs.gov.au/help-support/contact-us/offices-and-locations/offices-outside-australia"
+        },
+        {
+          "texte": "Depuis le 2 octobre 2026, ne pas prévoir de partir en couple ou avec les enfants sur un visa étudiant sans avoir vérifié les exemptions (doctorat, boursier d'État...). Une demande familiale non exemptée est rejetée.",
+          "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-student-visa-application-rules-500-590"
+        },
+        {
+          "texte": "Le montant de 29 710 AUD est un minimum pour le visa. Le ministère lui-même prévient que la vie coûte souvent plus cher et renvoie au calculateur de coût de la vie de Study Australia.",
+          "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+        }
+      ],
+      "arnaques": [
+        "Faux agent qui se présente comme « ambassade d'Australie » ou « bureau des visas australiens » au Cameroun. Il n'y a pas d'ambassade d'Australie au Cameroun : seulement un consulat honoraire, et c'est le Haut-commissariat d'Australie au Nigeria qui couvre le pays. Toutes les demandes se font en ligne dans ImmiAccount.",
+        "Agent non autorisé qui encaisse des honoraires. En Australie, seuls un agent de migration enregistré, un avocat ou une personne dispensée peuvent donner une assistance en immigration contre paiement. Vérifier le numéro de l'agent dans le registre officiel (MARA) avant de payer.",
+        "Faux relevés bancaires ou argent prêté pour quelques jours. Le ministère vérifie que l'argent est réellement accessible. Un document faux entraîne le refus et pèse sur toutes les demandes suivantes.",
+        "Fausse offre d'emploi ou « parrainage 482 » vendu par un intermédiaire. Un vrai employeur parrain dépose lui-même une nomination auprès du ministère et ne vend pas le poste.",
+        "Fausse confirmation d'inscription (CoE) ou école qui n'existe pas. Le CoE est émis par l'école après paiement de l'acompte et se vérifie auprès d'elle.",
+        "Vente d'un « rendez-vous biométrie » au Cameroun : aucun centre australien n'y existe."
+      ],
+      "sources_officielles": [
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500/genuine-student-requirement",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-student-visa-application-rules-500-590",
+        "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/biometrics",
+        "https://immi.homeaffairs.gov.au/help-support/contact-us/offices-and-locations/offices-outside-australia",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/global-visa-processing-times",
+        "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
+        "https://immi.homeaffairs.gov.au/visas/web-evidentiary-tool",
+        "https://www.privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm",
+        "https://www.dfat.gov.au/geo/cameroon",
+        "https://healthcentres.iom.int/cameroon"
+      ]
+    },
+    {
+      "projet": "TRAVAIL",
+      "nom_visa": "Visas qualifiés à points : Skilled Nominated (subclass 190) et Skilled Work Regional (subclass 491) ; variante sans nomination : Skilled Independent (subclass 189)",
+      "resume": "L'Australie choisit ses travailleurs qualifiés par un système de points. La voie qui peut se préparer depuis le Cameroun sans employeur est le visa à points : métier présent sur la liste, évaluation des compétences (skills assessment) par l'organisme australien du métier, test d'anglais, au moins 65 points, moins de 45 ans, puis invitation. Le 190 (permanent) et le 491 (5 ans, en région) demandent en plus la nomination d'un État. Le 189 n'en demande pas mais il est le plus disputé. Autre voie : le visa Skills in Demand (subclass 482), parrainé par un employeur australien, avec un salaire d'au moins 79 423 AUD par an et un an d'expérience. Il faut être honnête : pour un francophone, l'anglais est le premier obstacle, l'évaluation des compétences est payante et prend du temps, et un employeur parraine rarement une personne qu'il ne connaît pas et qui vit à l'étranger. Passer d'abord par des études en Australie est une autre voie possible, plus coûteuse.",
+      "conditions": [
+        "Exercer un métier inscrit sur la liste des métiers qualifiés du visa visé.",
+        "Obtenir une évaluation des compétences positive (skills assessment) auprès de l'organisme désigné pour ce métier.",
+        "Avoir moins de 45 ans au moment de l'invitation.",
+        "Avoir au moins un anglais « competent » au moment de l'invitation, prouvé par un test approuvé.",
+        "Obtenir 65 points ou plus à la grille. Dans les faits, les invitations vont aux scores les plus élevés.",
+        "Déposer une expression d'intérêt (EOI) dans SkillSelect et recevoir une invitation.",
+        "Pour le 190 et le 491 : être nommé par un État ou un territoire australien.",
+        "Remplir les conditions de santé et de moralité (visite médicale, casier judiciaire).",
+        "Pour le 482 (voie employeur) : métier sur la liste Core Skills, employeur parrain agréé, salaire au moins égal au seuil CSIT (79 423 AUD depuis le 1er juillet 2026), 1 an d'expérience, anglais IELTS 5.0 dans chaque épreuve ou équivalent."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "AUD",
+        "detail": "Le ministère ne fixe pas de montant de fonds pour les visas 189, 190 et 491. Certains États demandent de montrer des fonds d'installation pour accorder leur nomination : le montant dépend de l'État et n'a pas été relevé. Pour le 482, c'est le salaire garanti par l'employeur qui compte (au moins 79 423 AUD par an).",
+        "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190"
+      },
+      "frais_visa": {
+        "montant": 6140,
+        "devise": "AUD",
+        "detail": "Frais de demande pour le demandeur principal du visa 190 et du visa 491, affichés le 15 novembre 2026. Visa 189 : 6 135 AUD. Des frais s'ajoutent pour chaque membre de la famille. Un supplément peut être demandé pour un adulte de la famille qui n'a pas un niveau d'anglais suffisant. Visa 482 (voie employeur) : 4 015 AUD pour le demandeur principal et pour chaque personne à charge de 18 ans ou plus, 1 005 AUD par enfant de moins de 18 ans.",
+        "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Visa 189 (sans nomination), demandeur principal",
+          "montant": 6135,
+          "devise": "AUD",
+          "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested"
+        },
+        {
+          "libelle": "Visa 482 Skills in Demand, volet Core Skills, demandeur principal (et chaque personne à charge de 18 ans ou plus)",
+          "montant": 4015,
+          "devise": "AUD",
+          "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream"
+        },
+        {
+          "libelle": "Visa 482, chaque enfant à charge de moins de 18 ans",
+          "montant": 1005,
+          "devise": "AUD",
+          "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream"
+        },
+        {
+          "libelle": "Évaluation des compétences (skills assessment) : tarif fixé par chaque organisme (VETASSESS, Engineers Australia, ACS...). Non relevé.",
+          "montant": null,
+          "devise": "AUD",
+          "source": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skills-assessment"
+        },
+        {
+          "libelle": "Test d'anglais approuvé. Tarif local non confirmé.",
+          "montant": null,
+          "devise": "XAF",
+          "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/sufficient-english"
+        },
+        {
+          "libelle": "Biométrie à l'étranger (frais de service VFS Global et voyage au Nigeria ou au Ghana) et visite médicale au Cameroun. Montants non relevés.",
+          "montant": null,
+          "devise": "AUD",
+          "source": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/biometrics"
+        }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Pas de délai fixe publié : l'outil du ministère donne une estimation par visa et par date de dépôt, non relevée le jour de la vérification. Avant le dépôt, il faut compter l'évaluation des compétences, le test d'anglais et l'attente d'une invitation, qui peut ne jamais venir si le score est trop bas.",
+        "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/global-visa-processing-times"
+      },
+      "test_langue": "Anglais obligatoire, par un test approuvé passé en centre. Visas à points : niveau « competent » au minimum (0 point), soit IELTS 6 dans chacune des 4 épreuves ou CELPIP General 7 partout pour un test passé depuis le 7 août 2025, dans les 3 ans avant la demande. Les niveaux « proficient » (10 points) et « superior » (20 points) demandent des scores plus élevés, détaillés sur le site du ministère. Visa 482 : IELTS 5.0 dans chacune des 4 épreuves ou équivalent (CELPIP General 5 partout), test passé dans les 3 ans avant la demande.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Vérifier son métier et son âge",
+          "description": "Chercher son métier dans les listes de métiers qualifiés et noter l'organisme chargé de l'évaluer. Vérifier que l'on aura moins de 45 ans au moment de l'invitation.",
+          "documents": [
+            "CV détaillé",
+            "Diplômes"
+          ],
+          "ou": "En ligne, site du ministère australien de l'Intérieur",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested"
+          }
+        },
+        {
+          "ordre": 2,
+          "titre": "Passer le test d'anglais",
+          "description": "Passer un test approuvé en centre. Un niveau « proficient » ou « superior » rapporte 10 ou 20 points : c'est souvent ce qui fait la différence.",
+          "documents": [
+            "Passeport"
+          ],
+          "ou": "Centre de test agréé",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table"
+          }
+        },
+        {
+          "ordre": 3,
+          "titre": "Obtenir l'évaluation des compétences",
+          "description": "Envoyer à l'organisme du métier les diplômes, relevés et attestations de travail détaillées. Il vérifie que la formation et l'expérience correspondent au niveau australien. C'est une étape longue : la commencer tôt.",
+          "documents": [
+            "Diplômes et relevés de notes",
+            "Attestations de travail détaillées",
+            "Traductions officielles en anglais",
+            "Passeport"
+          ],
+          "ou": "En ligne, organisme d'évaluation du métier",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skills-assessment"
+          }
+        },
+        {
+          "ordre": 4,
+          "titre": "Compter ses points",
+          "description": "Âge : 25 points de 18 à 24 ans, 30 points de 25 à 32 ans, 25 points de 33 à 39 ans, 15 points de 40 à 44 ans. Expérience qualifiée hors d'Australie : 5 points pour 3 à 4 ans, 10 points pour 5 à 7 ans, 15 points pour 8 ans ou plus. Diplôme : 20 points pour un doctorat, 15 points pour une licence ou plus, 10 points pour un diplôme technique. Anglais : 0, 10 ou 20 points. Nomination d'un État : 5 points de plus pour le visa 190, 15 points pour le visa 491. Minimum : 65 points.",
+          "documents": [],
+          "ou": "Calculateur de points officiel en ligne",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table"
+          }
+        },
+        {
+          "ordre": 5,
+          "titre": "Déposer une expression d'intérêt",
+          "description": "Créer une expression d'intérêt (EOI) dans SkillSelect avec ses points et choisir les visas visés (189, 190, 491). Tout ce qui est déclaré devra être prouvé au moment de la demande.",
+          "documents": [
+            "Résultat du test d'anglais",
+            "Résultat de l'évaluation des compétences"
+          ],
+          "ou": "En ligne, SkillSelect",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table"
+          }
+        },
+        {
+          "ordre": 6,
+          "titre": "Demander la nomination d'un État",
+          "description": "Pour le 190 et le 491, postuler au programme de l'État choisi. Chaque État a sa liste de métiers et ses conditions, à lire sur son site officiel. La nomination ajoute 5 points (190) ou 15 points (491). Le 491 oblige à vivre et travailler en région.",
+          "documents": [
+            "EOI",
+            "CV",
+            "Preuves d'expérience",
+            "Preuve de fonds si l'État en demande"
+          ],
+          "ou": "Site de l'État ou du territoire",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491"
+          }
+        },
+        {
+          "ordre": 7,
+          "titre": "Déposer la demande de visa après l'invitation",
+          "description": "Une fois invité, déposer la demande dans ImmiAccount dans le délai donné, avec toutes les preuves des points déclarés, et payer 6 140 AUD (6 135 AUD pour le 189).",
+          "documents": [
+            "Passeport",
+            "Évaluation des compétences",
+            "Test d'anglais",
+            "Attestations de travail",
+            "Diplômes",
+            "Actes d'état civil",
+            "Casier judiciaire"
+          ],
+          "ou": "En ligne, ImmiAccount",
+          "cout": {
+            "montant": 6140,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190"
+          }
+        },
+        {
+          "ordre": 8,
+          "titre": "Biométrie et visite médicale",
+          "description": "Il n'existe aucun centre de collecte biométrique australien (ABCC) au Cameroun. Les plus proches sont au Nigeria (Lagos et Abuja) et au Ghana (Accra). Il y en a aussi au Kenya (Nairobi), en Éthiopie (Addis-Abeba), en Ouganda (Kampala), en Afrique du Sud, au Zimbabwe, en Égypte et en Algérie (liste officielle à jour d'octobre 2026). Le ministère écrit à chaque demandeur pour dire s'il doit se présenter dans un centre ou s'il peut utiliser l'application Australian Immi App. Les centres sont gérés par VFS Global, sur rendez-vous, et font payer des frais de service. Médecins agréés par l'Australie au Cameroun (liste officielle) : Centre de santé de l'OIM à Yaoundé (carrefour Golf, avenue Rosa Parks, bâtiment rose en face de l'ambassade des États-Unis, tél. +237 697 275 557, iommhacyde@iom.int), Centre de santé de l'OIM à Douala (Bonapriso, rue Koloko, bâtiment 291, tél. +237 695 459 562, iommhacdla@iom.int) et Daniel Muna Memorial Clinic à Douala (rue Marie Doula 1er, n° 1031, tél. +237 674 380 349).",
+          "documents": [
+            "Passeport",
+            "Lettres du ministère"
+          ],
+          "ou": "VFS Global (Lagos, Abuja ou Accra) ; médecins agréés à Yaoundé et à Douala",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/biometrics"
+          }
+        },
+        {
+          "ordre": 9,
+          "titre": "Recevoir le visa et s'installer",
+          "description": "La décision arrive dans ImmiAccount. Le 189 et le 190 sont permanents. Le 491 dure 5 ans et impose de vivre en région. À l'arrivée : numéro fiscal (TFN), compte bancaire, logement, recherche d'emploi.",
+          "documents": [
+            "Lettre d'octroi du visa",
+            "Passeport"
+          ],
+          "ou": "Australie",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491"
+          }
+        }
+      ],
+      "motifs_refus": [
+        "Points déclarés dans l'expression d'intérêt mais non prouvés dans la demande.",
+        "Évaluation des compétences absente, expirée ou faite pour un autre métier.",
+        "Niveau d'anglais insuffisant ou test trop ancien.",
+        "45 ans atteints avant l'invitation : pas d'invitation possible.",
+        "Attestations de travail imprécises ou invérifiables.",
+        "Pour le 482 : salaire sous le seuil, métier hors liste, employeur non agréé ou offre fausse.",
+        "Documents faux ou informations fausses."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "65 points est le minimum légal, pas un score suffisant : le ministère invite d'abord les scores les plus hauts. Chaque point d'anglais et chaque année d'expérience prouvée comptent.",
+          "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested"
+        },
+        {
+          "texte": "Commencer par l'évaluation des compétences et le test d'anglais : sans eux, l'expression d'intérêt ne peut pas être déposée correctement.",
+          "source": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skills-assessment"
+        },
+        {
+          "texte": "Pour la voie employeur (482), vérifier que le salaire proposé atteint au moins 79 423 AUD par an, seuil en vigueur depuis le 1er juillet 2026. En dessous, la nomination ne peut pas être acceptée.",
+          "source": "https://immi.homeaffairs.gov.au/news-media/archive/article?itemId=1416"
+        },
+        {
+          "texte": "Aucune démarche ne se fait dans une ambassade : le Haut-commissariat d'Australie au Nigeria couvre le Cameroun, et les visas se demandent seulement en ligne.",
+          "source": "https://www.dfat.gov.au/geo/cameroon"
+        }
+      ],
+      "arnaques": [
+        "Faux agent qui se présente comme « ambassade d'Australie » ou « bureau des visas australiens » au Cameroun. Il n'y a pas d'ambassade d'Australie au Cameroun : seulement un consulat honoraire, et c'est le Haut-commissariat d'Australie au Nigeria qui couvre le pays. Toutes les demandes se font en ligne dans ImmiAccount.",
+        "Agent non autorisé qui encaisse des honoraires. En Australie, seuls un agent de migration enregistré, un avocat ou une personne dispensée peuvent donner une assistance en immigration contre paiement. Vérifier le numéro de l'agent dans le registre officiel (MARA) avant de payer.",
+        "Faux relevés bancaires ou argent prêté pour quelques jours. Le ministère vérifie que l'argent est réellement accessible. Un document faux entraîne le refus et pèse sur toutes les demandes suivantes.",
+        "Fausse offre d'emploi ou « parrainage 482 » vendu par un intermédiaire. Un vrai employeur parrain dépose lui-même une nomination auprès du ministère et ne vend pas le poste.",
+        "« Skills assessment garantie » ou faux certificat d'évaluation. Seul l'organisme officiel du métier délivre ce document, après examen du dossier.",
+        "Vente de points ou d'une invitation. Les invitations sont envoyées par le ministère selon le score, jamais achetées."
+      ],
+      "sources_officielles": [
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190/points-table",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491/points-table",
+        "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/competent-english",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/sufficient-english",
+        "https://immi.homeaffairs.gov.au/news-media/archive/article?itemId=1416",
+        "https://immi.homeaffairs.gov.au/visas/working-in-australia/skills-assessment",
+        "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/biometrics",
+        "https://immi.homeaffairs.gov.au/help-support/contact-us/offices-and-locations/offices-outside-australia",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/global-visa-processing-times",
+        "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
+        "https://www.dfat.gov.au/geo/cameroon"
+      ]
+    },
+    {
+      "projet": "LANGUE",
+      "nom_visa": "Visitor visa (subclass 600) pour un cours de 3 mois au plus ; Student visa (subclass 500, secteur ELICOS) pour un cours plus long",
+      "resume": "Pour apprendre l'anglais en Australie. Avec un visa de visiteur, on peut étudier ou se former jusqu'à 3 mois, sans travailler. Pour un cours d'anglais intensif plus long (ELICOS), il faut un Student visa, avec la confirmation d'inscription, l'assurance OSHC, la preuve de fonds et le critère Genuine Student. Le ministère précise que si l'étude est la raison principale du voyage, le visa étudiant est plus adapté.",
+      "conditions": [
+        "Cours de 3 mois au plus : visa de visiteur, venir seulement pour visiter ou suivre le cours, avoir assez d'argent, ne pas travailler, être hors d'Australie au dépôt et à la décision.",
+        "Cours plus long : Student visa avec confirmation d'inscription (CoE) d'une école enregistrée, assurance OSHC, fonds et critère Genuine Student.",
+        "Dans les deux cas : demande en ligne dans ImmiAccount, conditions de santé et de moralité, biométrie si le ministère la demande."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "AUD",
+        "detail": "Visa de visiteur : aucun montant fixe, il faut montrer assez d'argent pour le séjour et le retour. Student visa pour un cours ELICOS : 29 710 AUD de frais de vie pour 12 mois, calculés au prorata de la durée du séjour, plus les frais du cours et le voyage.",
+        "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+      },
+      "frais_visa": {
+        "montant": 250,
+        "devise": "AUD",
+        "detail": "Visitor visa (subclass 600), demandé hors d'Australie, pour un cours de 3 mois au plus. Pour un cours plus long avec le Student visa : 2 500 AUD au tarif normal ; un tarif réduit existe pour les demandeurs du secteur ELICOS (cours d'anglais seul), mais son montant n'est pas affiché sur la page et n'a pas pu être confirmé.",
+        "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Student visa au tarif normal (si le tarif réduit ELICOS ne s'applique pas)",
+          "montant": 2500,
+          "devise": "AUD",
+          "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+        },
+        {
+          "libelle": "Assurance OSHC pour un Student visa : prix selon l'assureur et la durée",
+          "montant": null,
+          "devise": "AUD",
+          "source": "https://www.privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm"
+        },
+        {
+          "libelle": "Prix du cours d'anglais et du logement : selon l'école et la ville",
+          "montant": null,
+          "devise": "AUD",
+          "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+        }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Pas de délai fixe publié. L'outil du ministère donne une estimation par visa (il propose une ligne « Independent ELICOS Sector » pour le visa 500). Valeur non relevée le jour de la vérification.",
+        "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/global-visa-processing-times"
+      },
+      "test_langue": "Aucun test pour le visa de visiteur. Pour un Student visa, l'outil Document Checklist indique si une preuve d'anglais est demandée pour un cours ELICOS ; l'école fait passer un test de niveau à l'arrivée.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir l'école et la durée",
+          "description": "Décider de la durée. Jusqu'à 3 mois : visa de visiteur. Au-delà : Student visa et école enregistrée qui délivre une confirmation d'inscription (CoE).",
+          "documents": [
+            "Passeport"
+          ],
+          "ou": "En ligne",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+          }
+        },
+        {
+          "ordre": 2,
+          "titre": "S'inscrire et obtenir les justificatifs",
+          "description": "Payer l'inscription et recevoir la lettre de l'école (cours court) ou le CoE (cours long). Pour un Student visa, souscrire aussi l'assurance OSHC.",
+          "documents": [
+            "Lettre d'inscription ou CoE",
+            "Attestation OSHC pour un Student visa"
+          ],
+          "ou": "École de langue",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+          }
+        },
+        {
+          "ordre": 3,
+          "titre": "Préparer les preuves d'argent et d'attaches",
+          "description": "Relevés bancaires, preuves de revenus, attestation d'emploi avec congé, preuves de famille au Cameroun. Expliquer pourquoi ce cours est utile et pourquoi on rentrera.",
+          "documents": [
+            "Relevés bancaires",
+            "Attestation d'emploi ou de scolarité",
+            "Lettre d'explication en anglais"
+          ],
+          "ou": "Cameroun",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+          }
+        },
+        {
+          "ordre": 4,
+          "titre": "Déposer la demande dans ImmiAccount",
+          "description": "Remplir le formulaire du visa choisi, joindre les documents et payer : 250 AUD pour le visa de visiteur, 2 500 AUD au tarif normal pour le Student visa.",
+          "documents": [
+            "Passeport",
+            "Justificatifs d'inscription",
+            "Preuves financières"
+          ],
+          "ou": "En ligne, ImmiAccount",
+          "cout": {
+            "montant": 250,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+          }
+        },
+        {
+          "ordre": 5,
+          "titre": "Biométrie et visite médicale si demandées",
+          "description": "Il n'existe aucun centre de collecte biométrique australien (ABCC) au Cameroun. Les plus proches sont au Nigeria (Lagos et Abuja) et au Ghana (Accra). Il y en a aussi au Kenya (Nairobi), en Éthiopie (Addis-Abeba), en Ouganda (Kampala), en Afrique du Sud, au Zimbabwe, en Égypte et en Algérie (liste officielle à jour d'octobre 2026). Le ministère écrit à chaque demandeur pour dire s'il doit se présenter dans un centre ou s'il peut utiliser l'application Australian Immi App. Les centres sont gérés par VFS Global, sur rendez-vous, et font payer des frais de service. La visite médicale, si elle est demandée, se fait chez un médecin agréé à Yaoundé ou à Douala.",
+          "documents": [
+            "Passeport",
+            "Lettres du ministère"
+          ],
+          "ou": "VFS Global (Lagos, Abuja ou Accra) ; médecins agréés au Cameroun",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/biometrics"
+          }
+        }
+      ],
+      "motifs_refus": [
+        "Doute sur l'intention de rentrer au Cameroun après le cours.",
+        "Argent insuffisant pour le séjour.",
+        "Cours long demandé avec un visa de visiteur alors qu'il faut un Student visa.",
+        "Pour le Student visa : assurance OSHC absente du formulaire, critère Genuine Student non rempli.",
+        "Refus ou annulation de visa dans le passé."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Avec un visa de visiteur, on peut étudier 3 mois au maximum et on n'a pas le droit de travailler. Ne pas croire un agent qui promet le contraire.",
+          "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+        },
+        {
+          "texte": "Un cours d'anglais d'au moins 10 ou 20 semaines suivi d'un cours principal abaisse le score d'anglais exigé pour le visa étudiant (IELTS 5.5 ou 5.0 au lieu de 6.0).",
+          "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+        }
+      ],
+      "arnaques": [
+        "École de langue fictive ou non enregistrée qui encaisse l'inscription. Vérifier que l'école délivre bien un CoE pour un cours long.",
+        "Agent qui vend un « visa de visiteur avec droit de travailler ». Ce visa interdit le travail.",
+        "Faux agent se présentant comme représentant de l'ambassade d'Australie au Cameroun : il n'y en a pas."
+      ],
+      "sources_officielles": [
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+        "https://www.privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm",
+        "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/biometrics",
+        "https://immi.homeaffairs.gov.au/help-support/contact-us/offices-and-locations/offices-outside-australia",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/global-visa-processing-times",
+        "https://immi.homeaffairs.gov.au/visas/web-evidentiary-tool"
+      ]
+    },
+    {
+      "projet": "TOURISME",
+      "nom_visa": "Visitor visa (subclass 600) : Tourist stream pour le tourisme et la visite familiale, Business Visitor stream pour le voyage d'affaires",
+      "resume": "Pour un séjour de tourisme, une visite à la famille ou un court voyage d'affaires (réunions, négociation de contrats, conférences). La demande se fait entièrement en ligne dans ImmiAccount, depuis l'étranger. Le volet tourisme permet de rester jusqu'à 12 mois, le volet affaires jusqu'à 3 mois. Il est interdit de travailler. Pour un Camerounais, la biométrie éventuelle se fait à l'étranger (Nigeria ou Ghana).",
+      "conditions": [
+        "Venir en Australie seulement pour visiter (ou pour une activité d'affaires courte dans le volet Business Visitor).",
+        "Avoir assez d'argent pour le séjour.",
+        "Ne pas travailler en Australie.",
+        "Être hors d'Australie au moment de la demande et de la décision.",
+        "Remplir les conditions de santé et de moralité.",
+        "Donner sa biométrie si le ministère le demande."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "AUD",
+        "detail": "Aucun montant fixe n'est publié : il faut montrer assez d'argent pour le séjour et le départ (relevés bancaires, bulletins de salaire, preuves de prise en charge par l'hôte).",
+        "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+      },
+      "frais_visa": {
+        "montant": 250,
+        "devise": "AUD",
+        "detail": "Même prix pour le volet tourisme et pour le volet affaires, affiché le 15 novembre 2026. Non remboursable en cas de refus.",
+        "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Biométrie à l'étranger : frais de service VFS Global et voyage au Nigeria ou au Ghana. Montants non relevés.",
+          "montant": null,
+          "devise": "AUD",
+          "source": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/biometrics"
+        },
+        {
+          "libelle": "Visite médicale chez un médecin agréé, si le ministère la demande. Tarif non publié.",
+          "montant": null,
+          "devise": "XAF",
+          "source": "https://immi.homeaffairs.gov.au/help-support/contact-us/offices-and-locations/offices-outside-australia"
+        }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Pas de délai fixe publié. L'outil du ministère donne une estimation selon le visa et la date de dépôt ; valeur non relevée le jour de la vérification.",
+        "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/global-visa-processing-times"
+      },
+      "test_langue": "Aucun.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Préparer le dossier",
+          "description": "Rassembler les preuves du motif (programme, invitation de la famille ou de l'entreprise), de l'argent et des raisons de rentrer au Cameroun. Faire traduire en anglais les documents importants.",
+          "documents": [
+            "Passeport",
+            "Relevés bancaires",
+            "Attestation d'emploi et de congé ou documents de l'entreprise",
+            "Lettre d'invitation",
+            "Preuves d'attaches familiales"
+          ],
+          "ou": "Cameroun",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+          }
+        },
+        {
+          "ordre": 2,
+          "titre": "Déposer la demande dans ImmiAccount",
+          "description": "Créer un compte ImmiAccount, choisir le Visitor visa (subclass 600) et le bon volet, joindre les documents et payer 250 AUD par carte.",
+          "documents": [
+            "Passeport",
+            "Documents du dossier",
+            "Photo"
+          ],
+          "ou": "En ligne, ImmiAccount",
+          "cout": {
+            "montant": 250,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+          }
+        },
+        {
+          "ordre": 3,
+          "titre": "Donner sa biométrie si le ministère le demande",
+          "description": "Il n'existe aucun centre de collecte biométrique australien (ABCC) au Cameroun. Les plus proches sont au Nigeria (Lagos et Abuja) et au Ghana (Accra). Il y en a aussi au Kenya (Nairobi), en Éthiopie (Addis-Abeba), en Ouganda (Kampala), en Afrique du Sud, au Zimbabwe, en Égypte et en Algérie (liste officielle à jour d'octobre 2026). Le ministère écrit à chaque demandeur pour dire s'il doit se présenter dans un centre ou s'il peut utiliser l'application Australian Immi App. Les centres sont gérés par VFS Global, sur rendez-vous, et font payer des frais de service.",
+          "documents": [
+            "Passeport lié à la demande",
+            "Lettre de demande de biométrie"
+          ],
+          "ou": "VFS Global à Lagos, Abuja ou Accra, ou application Australian Immi App",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/biometrics"
+          }
+        },
+        {
+          "ordre": 4,
+          "titre": "Passer la visite médicale si elle est demandée",
+          "description": "Médecins agréés par l'Australie au Cameroun (liste officielle) : Centre de santé de l'OIM à Yaoundé (carrefour Golf, avenue Rosa Parks, bâtiment rose en face de l'ambassade des États-Unis, tél. +237 697 275 557, iommhacyde@iom.int), Centre de santé de l'OIM à Douala (Bonapriso, rue Koloko, bâtiment 291, tél. +237 695 459 562, iommhacdla@iom.int) et Daniel Muna Memorial Clinic à Douala (rue Marie Doula 1er, n° 1031, tél. +237 674 380 349).",
+          "documents": [
+            "Passeport",
+            "Lettre du ministère"
+          ],
+          "ou": "Yaoundé ou Douala",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://immi.homeaffairs.gov.au/help-support/contact-us/offices-and-locations/offices-outside-australia"
+          }
+        },
+        {
+          "ordre": 5,
+          "titre": "Recevoir la décision et voyager",
+          "description": "La décision arrive dans ImmiAccount et par courriel. Le visa est électronique, lié au passeport. Respecter la durée de séjour et les conditions écrites dans la lettre d'octroi.",
+          "documents": [
+            "Lettre d'octroi du visa",
+            "Passeport",
+            "Billet de retour"
+          ],
+          "ou": "ImmiAccount, puis aéroport d'arrivée",
+          "cout": {
+            "montant": null,
+            "devise": "AUD",
+            "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+          }
+        }
+      ],
+      "motifs_refus": [
+        "Le ministère doute que la personne vienne seulement en visite et qu'elle repartira.",
+        "Argent insuffisant pour le séjour.",
+        "Peu d'attaches au Cameroun : pas d'emploi stable, pas de famille à charge.",
+        "Refus ou annulation de visa dans le passé, y compris pour d'autres pays, surtout s'ils sont cachés.",
+        "Documents faux ou informations fausses."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Il n'est pas nécessaire de passer par une ambassade : le ministère indique que les demandes se font en ligne et peuvent être traitées n'importe où dans son réseau.",
+          "source": "https://immi.homeaffairs.gov.au/help-support/contact-us/offices-and-locations/offices-outside-australia"
+        },
+        {
+          "texte": "Avant de payer quelqu'un pour le dossier, lire la page « Who can help with your visa application » : seules certaines personnes ont le droit d'aider contre paiement.",
+          "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+        }
+      ],
+      "arnaques": [
+        "Fausse lettre d'invitation ou faux événement vendu par un intermédiaire.",
+        "Faux agent se présentant comme l'ambassade d'Australie au Cameroun ou comme un centre de visas australien : il n'en existe pas dans le pays.",
+        "Site qui imite ImmiAccount et fait payer plus cher. La seule adresse officielle est celle du ministère australien de l'Intérieur (immi.homeaffairs.gov.au)."
+      ],
+      "sources_officielles": [
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/business-visitor-stream",
+        "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/biometrics",
+        "https://immi.homeaffairs.gov.au/help-support/contact-us/offices-and-locations/offices-outside-australia",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/global-visa-processing-times",
+        "https://www.dfat.gov.au/geo/cameroon"
+      ]
+    }
+  ],
+  "cv": {
+    "format": "Resume australien, en anglais, sans photo, de 2 à 3 pages au plus",
+    "regles": [
+      "Pas de photo ni d'image : les recruteurs ne les aiment pas et les logiciels de tri les lisent mal.",
+      "Pas de date de naissance, de sexe, d'état de santé. L'adresse complète n'est pas obligatoire.",
+      "Longueur : pas de règle fixe. Une ou deux pages avec peu d'expérience, trois pages acceptables avec un long parcours. Ne pas remplir pour faire long.",
+      "Ordre habituel : coordonnées, court texte de présentation, compétences clés, compétences techniques, formation, expérience professionnelle et bénévolat, références (referees).",
+      "Adapter le resume à chaque annonce et placer en premier l'information la plus utile pour le poste.",
+      "Mettre en avant des réalisations et des compétences, pas tout l'historique de carrière.",
+      "Aucune faute : une erreur d'orthographe ou un nom d'entreprise mal écrit fait écarter le dossier.",
+      "Éviter de mettre son nom et ses coordonnées uniquement dans l'en-tête du document : certains logiciels ne le lisent pas."
+    ],
+    "source": "https://www.youthcentral.vic.gov.au/jobs/resumes-and-cover-letters/how-write-resume"
+  },
+  "portails_emploi": [
+    {
+      "nom": "SEEK",
+      "url": "https://www.seek.com.au/",
+      "note": "Le plus grand site d'offres d'Australie. Ouvert à tous, mais la plupart des annonces demandent d'avoir déjà le droit de travailler. Pas de filtre officiel de parrainage : chercher avec les mots « visa sponsorship » ou « 482 »."
+    },
+    {
+      "nom": "Workforce Australia",
+      "url": "https://www.workforceaustralia.gov.au/",
+      "note": "Site officiel d'emploi du gouvernement australien. La recherche d'offres est ouverte à tous ; certains services d'accompagnement demandent d'être inscrit en Australie."
+    },
+    {
+      "nom": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/",
+      "note": "Utile pour contacter les recruteurs et vérifier qu'une entreprise existe vraiment avant de répondre à une offre de parrainage."
+    },
+    {
+      "nom": "Indeed Australie",
+      "url": "https://au.indeed.com/",
+      "note": "Grand volume d'offres. Vérifier dans chaque annonce si l'employeur parraine un visa."
+    }
+  ],
+  "installation": [
+    {
+      "titre": "Travail pendant les études",
+      "texte": "Le Student visa autorise jusqu'à 48 heures de travail par quinzaine pendant les cours. Le ministère rappelle qu'il ne faut pas compter sur ce travail pour financer ses études.",
+      "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    {
+      "titre": "Assurance santé",
+      "texte": "L'étudiant doit garder une assurance OSHC valide pendant tout son visa. Elle se prend avant le départ, directement ou par l'école.",
+      "source": "https://www.privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm"
+    },
+    {
+      "titre": "Numéro fiscal (TFN)",
+      "texte": "Pour travailler légalement et ne pas être imposé au taux maximum, demander un Tax File Number à l'administration fiscale australienne (ATO) après l'arrivée. La demande est gratuite.",
+      "source": "https://www.ato.gov.au/"
+    },
+    {
+      "titre": "Compte bancaire",
+      "texte": "Ouvrir un compte à l'arrivée avec le passeport et la lettre d'octroi du visa. L'employeur verse le salaire sur ce compte et cotise à un fonds de retraite (superannuation) qui peut être récupéré au départ définitif.",
+      "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    {
+      "titre": "Logement et coût de la vie",
+      "texte": "Le coût réel de la vie dépasse souvent le minimum exigé pour le visa. Le site officiel Study Australia propose un calculateur de coût de la vie et des informations sur les types de logement. Réserver un logement temporaire avant d'arriver et ne jamais payer une caution sans contrat.",
+      "source": "https://www.studyaustralia.gov.au/"
+    },
+    {
+      "titre": "Représentation consulaire",
+      "texte": "Le Cameroun dépend du Haut-commissariat d'Australie au Nigeria. Il existe un consulat honoraire au Cameroun, qui ne traite pas les visas.",
+      "source": "https://www.dfat.gov.au/geo/cameroon"
+    }
+  ],
+  "points_incertains": [
+    "Biométrie : le site officiel ne dit pas si tous les demandeurs résidant au Cameroun sont convoqués. Il indique seulement que le ministère écrit au demandeur, qu'il peut falloir voyager dans un autre pays et que l'application Australian Immi App est proposée à certains. Les frais de service de VFS Global n'ont pas été relevés.",
+    "Délais de traitement (visas 500, 600, 189, 190, 491, 482) : l'outil officiel demande une date de dépôt et n'a pas pu être consulté jusqu'au résultat. Toutes les valeurs sont à null.",
+    "Tarif réduit du Student visa pour le secteur ELICOS (cours d'anglais seul) : la page l'annonce sans donner le montant ; le calculateur officiel n'a pas été utilisé. Le tarif normal de 2 500 AUD est confirmé.",
+    "Frais de visa pour les membres de la famille (visas 189, 190, 491) et supplément pour un adulte sans anglais suffisant : annoncés sur les pages officielles, montants non relevés.",
+    "Écart de 5 AUD entre le visa 189 (6 135 AUD) et les visas 190 et 491 (6 140 AUD) : ce sont les montants affichés sur chaque page officielle le 15 novembre 2026. À confirmer avec le calculateur officiel avant de payer.",
+    "Frais de voyage à déclarer dans la preuve de fonds étudiante : le guide officiel cite l'Afrique de l'Ouest (3 000 AUD), l'Afrique de l'Est ou australe (2 500 AUD) et « ailleurs » (2 000 AUD). Le Cameroun, en Afrique centrale, n'est pas nommé : retenir 3 000 AUD par prudence.",
+    "Scores exacts des niveaux d'anglais « proficient » et « superior » pour les visas à points : non relevés. Seul le niveau « competent » (IELTS 6 partout) a été relu.",
+    "Tarifs des évaluations de compétences, de l'assurance OSHC, des tests d'anglais au Cameroun et de la visite médicale : non publiés sur les pages officielles lues. Valeurs à null.",
+    "Exemptions de preuve d'anglais pour le Student visa (par exemple pour un cours ELICOS seul ou selon le pays de scolarité) : la liste détaillée n'a pas été relevée. L'outil Document Checklist du ministère donne la réponse au cas par cas.",
+    "Niveau de preuve (evidence level) appliqué aux dossiers camerounais et taux de refus par pays : non trouvés.",
+    "Témoignages de terrain (YouTube, Reddit, forums de Camerounais en Australie) : non collectés. L'outil de recherche était bloqué par une limite de requêtes et le quota de recherche web de la session était épuisé. Les conseils viennent des textes officiels.",
+    "Règles du CV : elles viennent du guide du gouvernement de l'État de Victoria (Youth Central) et de SEEK, pas d'une page fédérale.",
+    "Éligibilité des Camerounais aux autorisations électroniques simplifiées (eVisitor, ETA) : non vérifiée ; le visa 600 est la voie décrite ici."
+  ]
+}

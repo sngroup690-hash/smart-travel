@@ -2,6 +2,11 @@
  "dossier": "semences-65e658dc2eed159d8f2c7fff34cd1ab2",
  "fichiers": [
   {
+   "fichier": "AU.json",
+   "empreinte": "0480c2cb87e111b22b69888abc074544",
+   "octets": 51751
+  },
+  {
    "fichier": "BE.json",
    "empreinte": "c4ff63523d8a397d7a9121d4f46e0d9f",
    "octets": 50686
@@ -15,6 +20,11 @@
    "fichier": "CN.json",
    "empreinte": "e25bdd5fd34c961ca7cbd42296685459",
    "octets": 54998
+  },
+  {
+   "fichier": "DE.json",
+   "empreinte": "72f3cdfbc6f729f82d09c9937aaa11d8",
+   "octets": 53722
   },
   {
    "fichier": "FR.json",

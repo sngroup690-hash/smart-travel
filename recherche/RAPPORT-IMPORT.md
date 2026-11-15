@@ -1,6 +1,17 @@
 # Rapport d'import Smart TRAVEL
 
-Fait le 2026-11-15 12:20.
+Fait le 2026-11-15 12:25.
+
+## AU.json
+
+4 parcours, 29 étapes. Empreinte 0480c2cb87e111b22b69888abc074544.
+
+- (info) AU/ETUDES : fonds lus comme 29710 AUD, en tout
+- (info) AU/TRAVAIL : fonds lus comme non exigés
+- (info) AU/LANGUE : fonds lus comme null AUD, en tout
+- AU/LANGUE : preuve de fonds non chiffrée
+- (info) AU/TOURISME : fonds lus comme null AUD, en tout
+- AU/TOURISME : preuve de fonds non chiffrée
 
 ## BE.json
 
@@ -29,6 +40,15 @@ Fait le 2026-11-15 12:20.
 - (info) CN/TRAVAIL : fonds lus comme non exigés
 - (info) CN/LANGUE : fonds lus comme 3000000 XAF, en tout
 - (info) CN/TOURISME : fonds lus comme 3000000 XAF, en tout
+
+## DE.json
+
+4 parcours, 29 étapes. Empreinte 72f3cdfbc6f729f82d09c9937aaa11d8.
+
+- (info) DE/ETUDES : fonds lus comme 11904 EUR, en tout
+- (info) DE/TRAVAIL : fonds lus comme non exigés
+- (info) DE/LANGUE : fonds lus comme 1091 EUR, par mois
+- (info) DE/TOURISME : fonds lus comme non exigés
 
 ## FR.json
 

@@ -1,0 +1,645 @@
+{
+  "code": "DE",
+  "nom": "Allemagne",
+  "verifie_le": "2026-11-15",
+  "devise": "EUR",
+  "parcours": [
+    {
+      "projet": "ETUDES",
+      "nom_visa": "Visa national pour études (§ 16b AufenthG), aussi valable pour le Studienkolleg et le cours de langue qui prépare aux études",
+      "resume": "Pour les bacheliers et diplômés camerounais admis dans une université allemande, un Studienkolleg ou un cours de langue préparatoire. Les études publiques sont presque gratuites, mais il faut bloquer 11 904 EUR sur un compte avant le visa. La vraie difficulté au Cameroun est l'attente du rendez-vous : l'ambassade annonce jusqu'à un an, parfois plus, puis environ trois mois de traitement. Depuis le 1er décembre 2025, le dossier se dépose chez VFS Global à Yaoundé après inscription sur le portail consulaire en ligne.",
+      "conditions": [
+        "Avoir une admission : admission définitive à l'université, admission conditionnelle avec cours de langue, admission à un cours de langue préparatoire (DSH, TestDaF), admission en Studienkolleg ou convocation à un examen d'entrée.",
+        "Prouver le financement : au moins 992 EUR par mois (valeur 2026 affichée par l'ambassade à Yaoundé), par compte bloqué ou par déclaration de prise en charge (Verpflichtungserklärung) d'un garant dont les biens sont en Allemagne.",
+        "Université privée : prouver le financement d'au moins la première année, frais de scolarité compris.",
+        "Assurance maladie d'entrée (incoming) d'un assureur allemand, couverture illimitée, valable au moins deux mois ; au moins un an si un cours de langue est suivi avant les études.",
+        "Passeport valable au moins 12 mois avec deux pages vides, carte nationale d'identité, acte de naissance original (avec jugement et certificat de non-appel si l'acte a été établi par jugement).",
+        "Diplômes : probatoire et baccalauréat (ou O-Level et A-Level), relevés et diplômes universitaires.",
+        "CV sur une page et lettre de motivation sur une page, en allemand ou en anglais.",
+        "S'inscrire sur le portail consulaire en ligne (Auslandsportal). Seuls les boursiers et les chercheurs déposent encore directement au consulat.",
+        "Pas de certificat APS pour le Cameroun : l'APS ne concerne que les diplômes obtenus en Chine, en Inde et au Vietnam.",
+        "Entre la fin du cours de langue et le début des études, il ne doit pas y avoir plus de trois mois."
+      ],
+      "preuve_fonds": {
+        "montant": 11904,
+        "devise": "EUR",
+        "detail": "992 EUR par mois (mention « Stand 2026 » sur la page de l'ambassade d'Allemagne à Yaoundé), soit 11 904 EUR pour 12 mois sur un compte bloqué (Sperrkonto). Le prestataire du compte se choisit librement et ses frais s'ajoutent. Montant 2027 : aucun nouveau montant officiel publié au 15/11/2026. L'ambassade précise que les montants sont revus chaque année. Une réforme du BAföG adoptée en conseil des ministres le 12 août 2026 (pas encore votée) prévoit de porter le forfait logement de 380 à 440 EUR au 1er avril 2027, ce qui peut faire monter le montant exigé.",
+        "source": "https://jaunde.diplo.de/cm-de/service/2770266-2770266"
+      },
+      "frais_visa": {
+        "montant": 75,
+        "devise": "EUR",
+        "detail": "Payé en francs CFA : 50 000 XAF à partir de 18 ans, 25 000 XAF avant 18 ans. Gratuit pour les boursiers financés par des fonds publics allemands ou européens. Les frais de service VFS Global s'ajoutent. Non remboursé en cas de refus.",
+        "source": "https://visa.vfsglobal.com/cmr/fr/deu/visa-type"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de service VFS Global Yaoundé (payés en XAF au taux du jour, non remboursables)", "montant": 39.5, "devise": "EUR", "source": "https://visa.vfsglobal.com/cmr/fr/deu/visa-type" },
+        { "libelle": "uni-assist : première filière choisie, par semestre", "montant": 75, "devise": "EUR", "source": "https://www.uni-assist.de/en/how-to-apply/pay-all-fees/handling-fees/" },
+        { "libelle": "uni-assist : chaque filière supplémentaire du même semestre", "montant": 30, "devise": "EUR", "source": "https://www.uni-assist.de/en/how-to-apply/pay-all-fees/handling-fees/" },
+        { "libelle": "Examen Goethe-Zertifikat B1 au Goethe-Institut de Yaoundé (40 000 XAF par module en rattrapage)", "montant": 130000, "devise": "XAF", "source": "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html" },
+        { "libelle": "Examen Goethe-Zertifikat B2 au Goethe-Institut de Yaoundé (45 000 XAF par module)", "montant": 150000, "devise": "XAF", "source": "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html" },
+        { "libelle": "Examen Goethe-Zertifikat C1 complet au Goethe-Institut de Yaoundé (50 000 XAF par module)", "montant": 170000, "devise": "XAF", "source": "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html" },
+        { "libelle": "Examen TestDaF au Goethe-Institut de Yaoundé", "montant": 73000, "devise": "XAF", "source": "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html" },
+        { "libelle": "Ouverture d'un compte bloqué, exemple du prestataire Expatrio (plus 9 EUR par mois) ; les tarifs changent d'un prestataire à l'autre", "montant": 119, "devise": "EUR", "source": "https://www.expatrio.com/blocked-account" },
+        { "libelle": "Contribution semestrielle à l'université : entre 70 et 430 EUR par semestre selon l'établissement", "montant": null, "devise": "EUR", "source": "https://www.daad.de/en/studying-in-germany/living-in-germany/finances/" },
+        { "libelle": "Frais de scolarité pour les non-Européens dans le Land de Bade-Wurtemberg, par semestre (la Bavière laisse chaque université fixer ses frais, parfois plusieurs milliers d'euros)", "montant": 1500, "devise": "EUR", "source": "https://www.daad.de/en/studying-in-germany/living-in-germany/finances/" },
+        { "libelle": "Assurance maladie publique étudiante avant 30 ans : environ 120 à 130 EUR par mois", "montant": null, "devise": "EUR", "source": "https://www.daad.de/en/studying-in-germany/living-in-germany/health-insurance/" },
+        { "libelle": "Titre de séjour délivré en Allemagne par le service des étrangers", "montant": 100, "devise": "EUR", "source": "https://www.gesetze-im-internet.de/aufenthv/__45.html" },
+        { "libelle": "Redevance audiovisuelle, par logement et par mois", "montant": 18.36, "devise": "EUR", "source": "https://www.rundfunkbeitrag.de/buergerinnen_und_buerger/informationen/index_ger.html" }
+      ],
+      "delai_jours": {
+        "officiel": 90,
+        "terrain": 365,
+        "detail": "Officiel : VFS Global indique environ trois mois de traitement pour un dossier complet, sans garantie. Terrain : c'est surtout le rendez-vous qui prend du temps. L'ambassade annonce une attente « jusqu'à un an » pour les études (page allemande) et « plus d'un an » (page anglaise) ; « jusqu'à un mois » pour les boursiers et chercheurs. Le chiffre de 365 jours est donc l'attente indicative du rendez-vous, à ajouter au traitement. Compter un an et demi entre l'inscription et le départ.",
+        "source": "https://jaunde.diplo.de/cm-de/service/00-terminbuchung"
+      },
+      "test_langue": "Le niveau est fixé par l'université ou le Studienkolleg. Pour le visa, un certificat n'est exigé que si la lettre d'admission ne montre pas que la langue a été vérifiée ou qu'un cours préparatoire est prévu. Seuls les certificats ALTE sont acceptés : TestDaF, Goethe-Institut, ÖSD, telc, ECL (ECL : au moins 60 % dans chaque module depuis le 1er août 2026). L'examen le plus ancien doit dater de moins d'un an. Repères de l'ambassade : TestDaF 4×3 = B2, 4×4 = B2/C1, 4×5 = C1/C2. Pour une filière en anglais : IELTS ou TOEFL.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Vérifier si son diplôme ouvre l'université allemande",
+          "description": "Chercher son diplôme et son établissement dans la base anabin et dans l'outil « Check Hochschulzugang » de uni-assist et du DAAD. Le résultat dit si l'accès est direct ou s'il faut passer par un Studienkolleg (année préparatoire qui se termine par un examen). Le centre d'information du DAAD à Yaoundé répond aux questions.",
+          "documents": ["Probatoire et baccalauréat ou GCE O-Level et A-Level", "Relevés de notes et diplômes universitaires"],
+          "ou": "En ligne : anabin.kmk.org et uni-assist.de/tools/check-hochschulzugang",
+          "cout": { "montant": null, "devise": "", "source": "https://www.uni-assist.de/tools/check-hochschulzugang/" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Apprendre la langue et passer un examen reconnu",
+          "description": "Passer un examen ALTE (Goethe-Zertifikat, TestDaF, telc, ÖSD, ECL). À Yaoundé, le Goethe-Institut organise les examens à dates fixes, avec des périodes de réservation. L'inscription se fait uniquement par la boutique en ligne du Goethe-Institut, avec sa propre adresse e-mail. Tarifs 2026 : A1 60 000 XAF, A2 70 000 XAF, B1 130 000 XAF, B2 150 000 XAF, C1 170 000 XAF, TestDaF 73 000 XAF. Le certificat doit avoir moins d'un an le jour du rendez-vous visa.",
+          "documents": ["Passeport ou carte d'identité", "Adresse e-mail personnelle"],
+          "ou": "Goethe-Institut Cameroun, Yaoundé",
+          "cout": { "montant": 150000, "devise": "XAF", "source": "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Candidater dans les universités",
+          "description": "Choisir les filières, puis candidater sur uni-assist ou directement auprès de l'université, selon l'établissement. Chaque université a ses dates limites. Les paiements uni-assist se font seulement dans le portail uni-assist. Le test TestAS (aptitude aux études) est demandé ou conseillé par certaines universités ; ses résultats arrivent trois à quatre semaines après l'examen.",
+          "documents": ["Diplômes et relevés certifiés conformes", "Certificat de langue", "Passeport", "CV et lettre de motivation"],
+          "ou": "En ligne : my.uni-assist.de ou portail de l'université",
+          "cout": { "montant": 75, "devise": "EUR", "source": "https://www.uni-assist.de/en/how-to-apply/pay-all-fees/handling-fees/" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Ouvrir le compte bloqué",
+          "description": "Ouvrir un compte bloqué en ligne chez un prestataire de son choix et y verser 11 904 EUR (992 EUR par mois sur 12 mois), plus les frais du prestataire. Le ministère allemand des Affaires étrangères ne recommande aucun prestataire. S'y prendre tôt : un transfert international depuis le Cameroun prend du temps. Autre solution : une déclaration de prise en charge d'un garant en Allemagne.",
+          "documents": ["Passeport", "Lettre d'admission"],
+          "ou": "En ligne, puis virement depuis sa banque au Cameroun",
+          "cout": { "montant": 11904, "devise": "EUR", "source": "https://jaunde.diplo.de/cm-de/service/2770266-2770266" }
+        },
+        {
+          "ordre": 5,
+          "titre": "S'inscrire sur le portail consulaire et entrer dans la file d'attente",
+          "description": "Créer un compte sur le portail consulaire allemand (Auslandsportal), remplir la demande et téléverser les pièces. L'ambassade fait un premier contrôle en ligne, puis un rendez-vous est attribué. Ne déposer la demande que lorsque le dossier est complet. S'inscrire une seule fois et dans la bonne catégorie : les inscriptions multiples sont supprimées. L'inscription est gratuite. Ne jamais passer par l'adresse e-mail d'un intermédiaire.",
+          "documents": ["Passeport", "Admission", "Preuve de financement", "Diplômes", "CV et lettre de motivation", "Assurance maladie"],
+          "ou": "En ligne : digital.diplo.de",
+          "cout": { "montant": null, "devise": "", "source": "https://www.auswaertiges-amt.de/en/visa-service/consular-services-portal" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Prendre l'assurance maladie d'entrée",
+          "description": "Souscrire une assurance maladie d'entrée (incoming) auprès d'un assureur allemand, sans plafond de couverture, valable au moins deux mois. Elle doit durer au moins un an si un cours de langue et un examen ont lieu avant les études. Le prix dépend de l'assureur.",
+          "documents": ["Passeport", "Dates du séjour"],
+          "ou": "En ligne, chez un assureur allemand",
+          "cout": { "montant": null, "devise": "", "source": "https://jaunde.diplo.de/cm-de/service/2770266-2770266" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Se présenter au rendez-vous chez VFS Global à Yaoundé",
+          "description": "Venir en personne avec les originaux des documents téléversés. VFS Global prend la photo et les empreintes, vérifie que le dossier est complet et encaisse les frais. VFS ne décide pas : la décision est prise par l'ambassade ou par l'office fédéral des affaires étrangères (BfAA). Les boursiers et les chercheurs sont reçus au consulat, avec deux chemises : originaux et copies.",
+          "documents": ["Passeport et copies des anciens visas", "Carte nationale d'identité", "Acte de naissance original", "Photo biométrique 35 x 45 mm", "Admission", "Preuve de financement", "Diplômes originaux", "Certificat de langue si exigé", "CV et lettre de motivation d'une page chacun", "Assurance maladie"],
+          "ou": "VFS Global, immeuble Ekang, 4e étage, face au Palais des sports, Yaoundé",
+          "cout": { "montant": 50000, "devise": "XAF", "source": "https://jaunde.diplo.de/cm-de/service/2770266-2770266" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Attendre la décision et retirer son passeport",
+          "description": "Le traitement d'un dossier complet prend environ trois mois. Ne pas envoyer de documents sans y être invité : ils sont supprimés. La réponse est remise sous enveloppe fermée chez VFS Global. Vérifier tout de suite les informations du visa.",
+          "documents": ["Reçu de dépôt", "Pièce d'identité"],
+          "ou": "VFS Global Yaoundé",
+          "cout": { "montant": null, "devise": "", "source": "https://visa.vfsglobal.com/cmr/fr/deu/visa-type" }
+        },
+        {
+          "ordre": 9,
+          "titre": "S'installer et demander le titre de séjour",
+          "description": "Dans les deux semaines après l'emménagement, déclarer son adresse à la mairie (Anmeldung). S'inscrire à l'université, prendre l'assurance maladie étudiante, ouvrir un compte bancaire pour recevoir les 992 EUR mensuels du compte bloqué, puis demander le titre de séjour au service des étrangers avant la fin du visa. Travail autorisé : 140 jours pleins ou 280 demi-journées par an.",
+          "documents": ["Passeport et visa", "Attestation du logeur (Wohnungsgeberbestätigung)", "Certificat d'inscription", "Assurance maladie", "Preuve de financement"],
+          "ou": "Mairie (Bürgeramt) puis service des étrangers (Ausländerbehörde) de la ville d'études",
+          "cout": { "montant": 100, "devise": "EUR", "source": "https://www.gesetze-im-internet.de/aufenthv/__45.html" }
+        }
+      ],
+      "motifs_refus": [
+        "Dossier incomplet le jour du rendez-vous.",
+        "Document faux ou falsifié, ou fausse déclaration : refus immédiat et inscription possible au fichier d'alerte des visas.",
+        "Financement non prouvé ou douteux (compte bloqué pas encore alimenté, garant sans biens en Allemagne).",
+        "Niveau de langue insuffisant ou certificat non reconnu (hors ALTE) ou trop ancien.",
+        "Projet d'études peu cohérent avec le parcours (filière sans lien, longue interruption non expliquée).",
+        "Inscription dans une mauvaise catégorie de rendez-vous : la demande n'est pas acceptée."
+      ],
+      "conseils_terrain": [
+        { "texte": "S'inscrire dès que le dossier est prêt : en février 2026, des accompagnateurs camerounais décrivaient encore des créneaux saturés et des délais très longs pour les rendez-vous Allemagne.", "source": "https://www.youtube.com/watch?v=wHzulCSKdKM" },
+        { "texte": "Depuis l'ouverture de VFS Global à Yaoundé le 1er décembre 2025, l'ambassade, qui traitait au moins 1 000 demandes par mois, compte en traiter 500 de plus. Le dépôt va plus vite, mais la décision reste à l'ambassade.", "source": "https://newswatchcameroon.com/?p=2916" },
+        { "texte": "Passer l'examen de langue peu de temps avant le rendez-vous : le certificat doit avoir moins de douze mois.", "source": "https://jaunde.diplo.de/cm-de/service/2770266-2770266" },
+        { "texte": "Comparer les prestataires de compte bloqué avant de choisir : le ministère allemand des Affaires étrangères n'en recommande aucun, leurs frais s'ajoutent au montant bloqué et il ne répond pas d'une faillite du prestataire.", "source": "https://www.auswaertiges-amt.de/de/service/visa-und-aufenthalt/nationale-visa/visa-schule-studium-sprachkurs/sperrkonto" },
+        { "texte": "Si le passeport expire pendant l'attente, le renouveler et apporter l'ancien et le nouveau passeport au rendez-vous.", "source": "https://jaunde.diplo.de/cm-de/service/00-terminbuchung" }
+      ],
+      "arnaques": [
+        "Vente de rendez-vous à l'ambassade ou chez VFS : l'inscription est gratuite et aucun paiement ne fait passer devant. Un rendez-vous pris avec l'adresse e-mail d'un intermédiaire peut être perdu.",
+        "Appel téléphonique « de l'ambassade » qui demande un virement : l'ambassade ne demande jamais d'argent par téléphone. Les frais se paient seulement au guichet contre reçu.",
+        "Faux comptes bloqués ou attestations bancaires fabriquées par des agents : le compte doit être ouvert à son propre nom chez un vrai prestataire, et tout faux document entraîne le refus et une inscription au fichier d'alerte des visas.",
+        "Sites ou agents qui font payer un « certificat APS » pour le Cameroun : l'APS n'existe que pour les diplômes de Chine, d'Inde et du Vietnam.",
+        "Fausses inscriptions aux examens de langue ou faux certificats Goethe : l'inscription se fait seulement dans la boutique en ligne du Goethe-Institut.",
+        "Demandes de paiement pour uni-assist hors du portail uni-assist."
+      ],
+      "sources_officielles": [
+        "https://jaunde.diplo.de/cm-de/service/2770266-2770266",
+        "https://jaunde.diplo.de/cm-de/service/00-terminbuchung",
+        "https://jaunde.diplo.de/cm-fr/service/00-prisederdv",
+        "https://visa.vfsglobal.com/cmr/fr/deu/visa-type",
+        "https://digital.diplo.de/",
+        "https://www.auswaertiges-amt.de/de/service/visa-und-aufenthalt/nationale-visa/visa-schule-studium-sprachkurs/sperrkonto",
+        "https://www.uni-assist.de/en/how-to-apply/pay-all-fees/handling-fees/",
+        "https://anabin.kmk.org/",
+        "https://www.tum.de/studium/bewerbung/infoportal-bewerbung/aps",
+        "https://www.testas.de/en/participants/my-testas/testas-dates-and-registration",
+        "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html",
+        "https://www.daad.de/en/studying-in-germany/living-in-germany/finances/"
+      ]
+    },
+    {
+      "projet": "TRAVAIL",
+      "nom_visa": "Visa national pour travailleur qualifié avec diplôme reconnu (§ 18a ou § 18b AufenthG), ou carte bleue européenne (§ 18g) si le salaire atteint le seuil",
+      "resume": "Voie la plus réaliste pour un Camerounais qualifié : faire reconnaître son diplôme, trouver un employeur, signer un contrat, puis demander le visa de travailleur qualifié ; l'attente du rendez-vous est alors d'un mois au plus, contre plus d'un an pour la carte des chances. Autres voies : la formation en alternance (Ausbildung), très demandée mais avec jusqu'à neuf mois d'attente et un niveau B1 d'allemand ; la carte bleue européenne pour les diplômés bien payés ; la carte des chances pour chercher un emploi sur place ; le séjour pour mesure de qualification quand le diplôme n'est reconnu qu'en partie. Le plus dur n'est pas le visa : c'est de trouver un employeur qui recrute depuis le Cameroun, presque toujours avec un bon niveau d'allemand.",
+      "conditions": [
+        "Diplôme universitaire comparable à un diplôme allemand (avis de la ZAB ou extrait anabin pour l'université et pour le diplôme), ou diplôme professionnel reconnu équivalent par l'autorité compétente (Gleichwertigkeitsbescheid).",
+        "Contrat de travail pour un emploi qualifié, signé par le candidat et l'employeur.",
+        "Formulaire « Erklärung zum Beschäftigungsverhältnis » de l'Agence fédérale pour l'emploi, rempli par l'employeur.",
+        "Professions réglementées (santé, enseignement, etc.) : autorisation d'exercer. Titres protégés (ingénieur, architecte) : autorisation de porter le titre.",
+        "À partir de 45 ans, pour un premier titre de séjour : salaire d'au moins 55 770 EUR brut par an en 2026 (4 647,50 EUR par mois) ou preuve d'une retraite suffisante.",
+        "Carte bleue européenne 2026 : salaire d'au moins 50 700 EUR brut par an ; 45 934,20 EUR pour les métiers en pénurie, les diplômés depuis moins de trois ans et les spécialistes en informatique. Contrat d'au moins six mois.",
+        "Spécialistes expérimentés sans diplôme reconnu (§ 19c et § 6 BeschV) : salaire d'au moins 45 630 EUR brut par an en 2026.",
+        "Assurance maladie d'entrée d'un assureur allemand, couverture illimitée, qui commence une semaine avant le début du contrat.",
+        "Dépôt de la demande sur le portail consulaire en ligne (Auslandsportal), sauf en procédure accélérée."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "EUR",
+        "detail": "Pas de compte bloqué pour le visa de travailleur qualifié : c'est le salaire du contrat qui prouve les moyens de vivre. Un compte bloqué n'est demandé que pour les voies sans salaire suffisant : carte des chances et recherche d'emploi 1 091 EUR par mois (13 092 EUR pour un an), mesure de qualification 1 091 EUR par mois, formation en alternance 959 EUR net par mois si la rémunération d'apprenti ne les atteint pas.",
+        "source": "https://welcome.hamburg.de/resource/blob/1149606/36605d119af0b03846ecba44cd5514c6/mindestgehaelter-data.pdf"
+      },
+      "frais_visa": {
+        "montant": 75,
+        "devise": "EUR",
+        "detail": "Payé en francs CFA : 50 000 XAF à partir de 18 ans, 25 000 XAF avant 18 ans. Même tarif pour la carte bleue, la carte des chances et la formation en alternance. Frais de service VFS Global en plus quand le dépôt se fait chez VFS (procédure accélérée, formation en alternance).",
+        "source": "https://jaunde.diplo.de/cm-de/service/2770192-2770192"
+      },
+      "autres_frais": [
+        { "libelle": "Attestation de comparabilité du diplôme universitaire par la ZAB (Zeugnisbewertung)", "montant": 208, "devise": "EUR", "source": "https://zab.kmk.org/en/statement-comparability/fees" },
+        { "libelle": "Procédure accélérée pour travailleurs qualifiés (§ 81a), payée par l'employeur au service des étrangers en Allemagne", "montant": 411, "devise": "EUR", "source": "https://www.gesetze-im-internet.de/aufenthv/__47.html" },
+        { "libelle": "Frais de service VFS Global Yaoundé (procédure accélérée, formation en alternance)", "montant": 39.5, "devise": "EUR", "source": "https://visa.vfsglobal.com/cmr/fr/deu/visa-type" },
+        { "libelle": "Titre de séjour ou carte bleue délivrés en Allemagne", "montant": 100, "devise": "EUR", "source": "https://www.gesetze-im-internet.de/aufenthv/__45.html" },
+        { "libelle": "Carte des chances : fonds à prouver pour un an (1 091 EUR par mois)", "montant": 13092, "devise": "EUR", "source": "https://kairo.diplo.de/resource/blob/2664804/5e952d2720a91e83a475a3e02452f1cf/250122-deu-merkblatt-chancenkarte-data.pdf" },
+        { "libelle": "Formation en alternance : rémunération minimale légale d'apprenti en première année pour un début en 2026, par mois (764 EUR pour un début en 2027)", "montant": 724, "devise": "EUR", "source": "https://www.bibb.de/de/pressemitteilung_229684.php" },
+        { "libelle": "Examen Goethe-Zertifikat B1 au Goethe-Institut de Yaoundé (niveau demandé pour une formation en alternance qualifiée)", "montant": 130000, "devise": "XAF", "source": "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html" }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Pas de délai de traitement publié pour le visa de travailleur qualifié à Yaoundé. Attente du rendez-vous annoncée par l'ambassade : jusqu'à un mois pour un travailleur qualifié inscrit sur le portail consulaire ; jusqu'à quatre semaines avec la procédure accélérée ; jusqu'à neuf mois pour une formation en alternance ; plus d'un an pour la carte des chances. En procédure accélérée, le règlement prévoit un rendez-vous dans les trois semaines et une décision en règle générale dans les trois semaines après le dépôt complet. Pour la formation en alternance, VFS indique environ trois mois de traitement.",
+        "source": "https://jaunde.diplo.de/cm-de/service/00-terminbuchung"
+      },
+      "test_langue": "Travailleur qualifié et carte bleue : aucun niveau fixé dans la liste de l'ambassade, les certificats sont joints s'ils existent ; dans les faits, les employeurs demandent presque toujours l'allemand, et les métiers réglementés l'exigent pour l'autorisation d'exercer. Formation en alternance qualifiée : allemand B1 (certificat ALTE) ; autre formation : A2. Carte des chances : allemand A1 ou anglais B2 au minimum. Seuls les certificats ALTE (Goethe, telc, ÖSD, TestDaF, ECL) sont acceptés, avec un examen de moins d'un an.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Faire vérifier son diplôme",
+          "description": "Diplôme universitaire : chercher l'université et le diplôme dans anabin. S'ils n'y sont pas clairement notés, demander l'attestation de comparabilité à la ZAB, en ligne. Délai habituel de la ZAB : trois mois après réception du dossier complet et du paiement ; deux semaines visées quand l'attestation sert à une carte bleue. Diplôme professionnel (BTS, CAP, diplôme d'infirmier, etc.) : demander la reconnaissance à l'autorité du métier, trouvée sur le portail Anerkennung in Deutschland.",
+          "documents": ["Diplômes et relevés", "Traductions si le document n'est ni en allemand, ni en anglais, ni en français", "Passeport"],
+          "ou": "En ligne : anabin.kmk.org, zab.kmk.org, anerkennung-in-deutschland.de",
+          "cout": { "montant": 208, "devise": "EUR", "source": "https://zab.kmk.org/en/statement-comparability/fees" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Préparer un dossier de candidature à l'allemande",
+          "description": "Rédiger un CV en tableau de deux pages au plus, du plus récent au plus ancien, avec photo, daté et signé, une lettre d'une page et les copies des diplômes et certificats de travail. Tout réunir dans un seul fichier PDF. Passer un examen de langue si le métier le demande.",
+          "documents": ["CV (Lebenslauf)", "Lettre de candidature (Anschreiben)", "Diplômes et certificats de travail", "Certificat de langue"],
+          "ou": "Chez soi",
+          "cout": { "montant": null, "devise": "", "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-germany_en" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Chercher un employeur",
+          "description": "Répondre aux offres sur les portails officiels : bourse d'emploi de l'Agence fédérale pour l'emploi, offres de Make it in Germany, EURES. Viser les métiers en manque de personnel (santé, informatique, ingénierie, métiers techniques, hôtellerie). Un employeur sérieux ne demande jamais d'argent pour un contrat.",
+          "documents": ["Dossier de candidature en PDF"],
+          "ou": "En ligne",
+          "cout": { "montant": null, "devise": "", "source": "https://www.arbeitsagentur.de/jobsuche/" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Signer le contrat et obtenir la déclaration de l'employeur",
+          "description": "Signer le contrat de travail et demander à l'employeur de remplir le formulaire « Erklärung zum Beschäftigungsverhältnis ». Vérifier que le salaire respecte les seuils 2026 si l'on vise la carte bleue (50 700 EUR, ou 45 934,20 EUR dans les cas prévus) ou si l'on a 45 ans ou plus (55 770 EUR). Ces seuils changent chaque 1er janvier.",
+          "documents": ["Contrat de travail signé par les deux parties", "Erklärung zum Beschäftigungsverhältnis"],
+          "ou": "À distance avec l'employeur",
+          "cout": { "montant": null, "devise": "", "source": "https://jaunde.diplo.de/cm-de/service/2770192-2770192" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Demander à l'employeur la procédure accélérée",
+          "description": "Facultatif mais très utile : avec une procuration, l'employeur demande la procédure accélérée au service des étrangers de sa ville. Quand tout est validé, ce service délivre un accord préalable (Vorabzustimmung). Avec cet accord, le rendez-vous se prend directement sur le site de VFS Global depuis le 1er décembre 2025. L'accord de la seule Agence pour l'emploi ne suffit pas.",
+          "documents": ["Procuration signée", "Diplômes et reconnaissance", "Contrat"],
+          "ou": "Service des étrangers (Ausländerbehörde) de la ville de l'employeur",
+          "cout": { "montant": 411, "devise": "EUR", "source": "https://www.gesetze-im-internet.de/aufenthv/__47.html" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Déposer la demande sur le portail consulaire",
+          "description": "Sans procédure accélérée : créer un compte sur le portail consulaire, choisir la catégorie exacte (travailleur qualifié avec diplôme professionnel, avec diplôme universitaire, ou carte bleue) et téléverser les pièces. Le formulaire de visa est créé automatiquement. Le rendez-vous est ensuite attribué, en un mois au plus selon l'ambassade.",
+          "documents": ["Passeport", "Contrat", "Erklärung zum Beschäftigungsverhältnis", "Avis ZAB ou extrait anabin, ou décision d'équivalence", "Diplômes", "CV et lettre de motivation d'une page chacun"],
+          "ou": "En ligne : digital.diplo.de",
+          "cout": { "montant": null, "devise": "", "source": "https://jaunde.diplo.de/cm-de/service/2770192-2770192" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Prendre l'assurance maladie d'entrée",
+          "description": "Souscrire une assurance maladie d'entrée d'un assureur allemand, sans plafond, qui commence une semaine avant le début du contrat. Elle couvre les premiers jours, avant l'affiliation à la caisse d'assurance maladie par l'employeur.",
+          "documents": ["Passeport", "Date de début du contrat"],
+          "ou": "En ligne",
+          "cout": { "montant": null, "devise": "", "source": "https://jaunde.diplo.de/cm-de/service/2770192-2770192" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Passer le rendez-vous et payer les frais",
+          "description": "Se présenter avec tous les originaux, donner ses empreintes et sa photo, payer 50 000 XAF. Le rendez-vous a lieu au consulat, ou chez VFS Global pour la procédure accélérée. Signer aussi les informations sur l'emploi et, à partir de 45 ans, sur la retraite. Pour un départ en famille en même temps, prévenir l'ambassade.",
+          "documents": ["Passeport valable 12 mois", "Carte nationale d'identité", "Acte de naissance original", "Photo biométrique", "Contrat et déclaration de l'employeur", "Reconnaissance du diplôme", "Diplômes originaux", "Assurance maladie"],
+          "ou": "Ambassade d'Allemagne à Yaoundé, ou VFS Global (immeuble Ekang, 4e étage, face au Palais des sports)",
+          "cout": { "montant": 50000, "devise": "XAF", "source": "https://jaunde.diplo.de/cm-de/service/2770192-2770192" }
+        },
+        {
+          "ordre": 9,
+          "titre": "S'installer et demander le titre de séjour",
+          "description": "Déclarer son adresse à la mairie dans les deux semaines, ouvrir un compte bancaire, s'affilier à une caisse d'assurance maladie, puis demander le titre de séjour ou la carte bleue au service des étrangers avant la fin du visa.",
+          "documents": ["Passeport et visa", "Attestation du logeur", "Contrat de travail", "Affiliation à l'assurance maladie"],
+          "ou": "Mairie (Bürgeramt) puis service des étrangers (Ausländerbehörde)",
+          "cout": { "montant": 100, "devise": "EUR", "source": "https://www.gesetze-im-internet.de/aufenthv/__45.html" }
+        }
+      ],
+      "autres_voies": [
+        {
+          "nom": "Formation en alternance (Ausbildung, § 16a AufenthG)",
+          "resume": "Formation de deux à trois ans et demi, payée par l'entreprise. Il faut d'abord trouver soi-même une entreprise qui signe un contrat de formation.",
+          "conditions": [
+            "Contrat de formation signé par le candidat et l'entreprise, avec preuve d'inscription à l'école professionnelle (ou contrat avec l'école pour une formation scolaire).",
+            "Formulaire « Erklärung zum Beschäftigungsverhältnis » rempli par l'entreprise.",
+            "Allemand B1 (certificat ALTE) pour une formation qualifiée, A2 pour une autre formation ; ou attestation de l'entreprise et de l'école que le niveau suffit.",
+            "CV et lettre de motivation en allemand, une page chacun.",
+            "Moyens de vivre : 959 EUR net par mois en 2026 (1 075 EUR brut). Si la rémunération d'apprenti est plus basse, la différence se prouve par un compte bloqué ou des avantages comme un logement fourni.",
+            "Assurance maladie d'entrée qui commence une semaine avant le contrat.",
+            "Inscription sur le portail consulaire ; dépôt chez VFS Global (au consulat pour une formation purement scolaire)."
+          ],
+          "delai": "Attente du rendez-vous : jusqu'à neuf mois selon l'ambassade. Traitement : environ trois mois selon VFS.",
+          "cout": "Visa 50 000 XAF, frais VFS 39,5 EUR. Rémunération minimale légale en première année : 724 EUR par mois pour un début en 2026, 764 EUR pour un début en 2027.",
+          "travail": "Emploi à côté de la formation limité à 20 heures par semaine.",
+          "sources": ["https://jaunde.diplo.de/cm-de/service/2770266-2770266", "https://welcome.hamburg.de/resource/blob/1149606/36605d119af0b03846ecba44cd5514c6/mindestgehaelter-data.pdf", "https://www.bibb.de/de/pressemitteilung_229684.php", "https://www.gesetze-im-internet.de/aufenthg_2004/__16a.html"]
+        },
+        {
+          "nom": "Carte des chances (Chancenkarte, § 20a AufenthG)",
+          "resume": "Titre d'un an au plus pour chercher un emploi en Allemagne, sans contrat au départ.",
+          "conditions": [
+            "Base : diplôme universitaire ou diplôme professionnel d'au moins deux ans, reconnu par l'État où il a été obtenu, et allemand A1 ou anglais B2.",
+            "Soit le diplôme est pleinement reconnu en Allemagne, soit il faut au moins 6 points.",
+            "Points : 4 pour une reconnaissance partielle du diplôme ; 3 pour l'allemand B2 ; 2 pour l'allemand B1 ; 1 pour l'allemand A2 ; 1 pour l'anglais C1 ; 3 pour cinq ans d'expérience dans les sept dernières années ; 2 pour deux ans d'expérience dans les cinq dernières années ; 1 pour un métier en pénurie ; 2 jusqu'à 35 ans ; 1 de 36 à 40 ans ; 1 pour un séjour légal d'au moins six mois en Allemagne dans les cinq dernières années ; 1 si le conjoint demande aussi la carte.",
+            "Fonds : 1 091 EUR par mois, soit 13 092 EUR pour un an, sur compte bloqué ou par prise en charge.",
+            "Assurance maladie d'un assureur allemand pour toute la durée ou au moins un an."
+          ],
+          "delai": "Attente du rendez-vous à Yaoundé : plus d'un an selon l'ambassade.",
+          "cout": "Visa 75 EUR, soit 50 000 XAF.",
+          "travail": "Emploi de 20 heures par semaine en moyenne et essais de deux semaines au plus chez un employeur.",
+          "sources": ["https://www.gesetze-im-internet.de/aufenthg_2004/__20a.html", "https://www.gesetze-im-internet.de/aufenthg_2004/__20b.html", "https://www.gesetze-im-internet.de/aufenthg_2004/anlage.html", "https://kairo.diplo.de/resource/blob/2664804/5e952d2720a91e83a475a3e02452f1cf/250122-deu-merkblatt-chancenkarte-data.pdf", "https://jaunde.diplo.de/cm-de/service/2770192-2770192"]
+        },
+        {
+          "nom": "Carte bleue européenne (§ 18g AufenthG)",
+          "resume": "Pour les diplômés du supérieur avec un contrat d'au moins six mois et un salaire élevé.",
+          "conditions": [
+            "Salaire 2026 : au moins 50 700 EUR brut par an (4 225 EUR par mois), soit 50 % du plafond annuel de cotisation retraite.",
+            "Seuil réduit 2026 : 45 934,20 EUR brut par an (3 827,85 EUR par mois), soit 45,3 % du plafond, pour les métiers en pénurie, les diplômés depuis moins de trois ans et les spécialistes en informatique ; accord de l'Agence pour l'emploi nécessaire.",
+            "Avis ZAB ou extrait anabin pour l'université et le diplôme."
+          ],
+          "delai": "Attente du rendez-vous : jusqu'à un mois selon l'ambassade.",
+          "cout": "Visa 50 000 XAF ; attestation ZAB 208 EUR.",
+          "sources": ["https://welcome.hamburg.de/resource/blob/1149606/36605d119af0b03846ecba44cd5514c6/mindestgehaelter-data.pdf", "https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html", "https://jaunde.diplo.de/cm-de/service/2770192-2770192"]
+        },
+        {
+          "nom": "Séjour pour mesure de qualification (§ 16d AufenthG)",
+          "resume": "Quand l'autorité allemande reconnaît le diplôme seulement en partie et demande une formation ou un stage complémentaire.",
+          "conditions": [
+            "Décision intermédiaire ou de déficit de l'autorité de reconnaissance.",
+            "Preuve de la mesure de qualification.",
+            "En règle générale 1 091 EUR par mois disponibles, par compte bloqué ou prise en charge.",
+            "CV et lettre de motivation en allemand, une page chacun."
+          ],
+          "delai": "Attente du rendez-vous : jusqu'à un mois selon l'ambassade.",
+          "cout": "Visa 50 000 XAF.",
+          "sources": ["https://jaunde.diplo.de/cm-de/service/2770192-2770192"]
+        }
+      ],
+      "motifs_refus": [
+        "Diplôme non reconnu ou reconnaissance absente du dossier.",
+        "Accord préalable de l'Agence pour l'emploi présenté à la place de l'accord du service des étrangers en procédure accélérée : le dossier est renvoyé.",
+        "Salaire inférieur au seuil exigé (carte bleue, candidats de 45 ans et plus).",
+        "Faux contrat de travail ou faux contrat de formation : refus immédiat et inscription au fichier d'alerte des visas.",
+        "Niveau d'allemand insuffisant pour la formation en alternance ou certificat non ALTE.",
+        "Dossier incomplet ou mauvaise catégorie de rendez-vous."
+      ],
+      "conseils_terrain": [
+        { "texte": "Choisir la voie selon l'attente réelle à Yaoundé : un mois au plus avec un contrat de travailleur qualifié, quatre semaines en procédure accélérée, jusqu'à neuf mois pour une formation en alternance, plus d'un an pour la carte des chances.", "source": "https://jaunde.diplo.de/cm-de/service/00-terminbuchung" },
+        { "texte": "Demander à l'employeur de lancer la procédure accélérée : le rendez-vous se prend alors directement chez VFS Global à Yaoundé.", "source": "https://jaunde.diplo.de/cm-de/service/beschleunigstes-fachkraefteverfahren-2446506" },
+        { "texte": "Pour une formation en alternance, l'attente du rendez-vous peut aller jusqu'à neuf mois, puis environ trois mois de traitement : fixer avec l'entreprise une date de début assez éloignée.", "source": "https://jaunde.diplo.de/cm-de/service/00-terminbuchung" },
+        { "texte": "Le CV joint au dossier de visa doit tenir sur une page ; celui envoyé aux employeurs peut faire deux pages.", "source": "https://jaunde.diplo.de/cm-de/service/2770192-2770192" }
+      ],
+      "arnaques": [
+        "Agents qui vendent un contrat de formation ou de travail : un vrai employeur ne fait pas payer le contrat. Un faux contrat entraîne le refus et une inscription au fichier d'alerte des visas.",
+        "Vente de rendez-vous ou promesse de « passer avant » : l'inscription est gratuite et le paiement ne change rien à l'ordre.",
+        "Faux appels de l'ambassade demandant un virement : l'ambassade ne demande jamais d'argent par téléphone.",
+        "Faux comptes bloqués pour la carte des chances.",
+        "Agences qui garantissent le visa : l'ambassade déconseille les agences et intermédiaires, et seule l'ambassade décide."
+      ],
+      "sources_officielles": [
+        "https://jaunde.diplo.de/cm-de/service/2770192-2770192",
+        "https://jaunde.diplo.de/cm-de/service/2770266-2770266",
+        "https://jaunde.diplo.de/cm-de/service/beschleunigstes-fachkraefteverfahren-2446506",
+        "https://jaunde.diplo.de/cm-de/service/00-terminbuchung",
+        "https://welcome.hamburg.de/resource/blob/1149606/36605d119af0b03846ecba44cd5514c6/mindestgehaelter-data.pdf",
+        "https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html",
+        "https://www.gesetze-im-internet.de/aufenthg_2004/__20a.html",
+        "https://www.gesetze-im-internet.de/aufenthg_2004/anlage.html",
+        "https://www.gesetze-im-internet.de/aufenthv/__31a.html",
+        "https://zab.kmk.org/en/statement-comparability/fees",
+        "https://anabin.kmk.org/",
+        "https://www.anerkennung-in-deutschland.de/",
+        "https://www.make-it-in-germany.com/fr/",
+        "https://www.bibb.de/de/pressemitteilung_229684.php"
+      ]
+    },
+    {
+      "projet": "LANGUE",
+      "nom_visa": "Visa national pour cours de langue intensif qui ne prépare pas à des études (§ 16f AufenthG)",
+      "resume": "Pour suivre en Allemagne un cours d'allemand intensif de plus de 90 jours sans projet d'études immédiat. C'est une voie peu pratique depuis le Cameroun : l'ambassade demande de la contacter avant toute démarche et l'attente dépassait un an en 2025. Si le cours prépare à des études, il faut passer par le visa d'études, avec 992 EUR par mois. Pour un cours de moins de 90 jours, le visa Schengen suffit.",
+      "conditions": [
+        "Inscription confirmée par une école de langue en Allemagne, pour un cours intensif.",
+        "Moyens de vivre : 1 091 EUR par mois en 2026, par compte bloqué ou prise en charge.",
+        "Assurance maladie pour toute la durée du séjour.",
+        "Contacter l'ambassade avant de s'inscrire dans la file d'attente : la page de Yaoundé ne donne pas de liste de pièces pour ce visa.",
+        "Le cours qui prépare à des études suit les règles du visa d'études."
+      ],
+      "preuve_fonds": {
+        "montant": 1091,
+        "devise": "EUR",
+        "detail": "Par mois de séjour (valeur 2026 du tableau officiel de Hambourg pour le cours de langue seul, § 16f). Pour un cours de langue qui prépare à des études : 992 EUR par mois.",
+        "source": "https://welcome.hamburg.de/resource/blob/1149606/36605d119af0b03846ecba44cd5514c6/mindestgehaelter-data.pdf"
+      },
+      "frais_visa": {
+        "montant": 75,
+        "devise": "EUR",
+        "detail": "Payé en francs CFA : 50 000 XAF à partir de 18 ans, 25 000 XAF avant 18 ans.",
+        "source": "https://www.gesetze-im-internet.de/aufenthv/__46.html"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de l'école de langue : fixés par chaque école", "montant": null, "devise": "EUR", "source": "https://www.auswaertiges-amt.de/de/service/visa-und-aufenthalt/schulbesuch-studium-sprachkurs-in-deutschland-2230586" },
+        { "libelle": "Titre de séjour délivré en Allemagne", "montant": 100, "devise": "EUR", "source": "https://www.gesetze-im-internet.de/aufenthv/__45.html" }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": 365,
+        "detail": "Pas de délai officiel publié. Dans le tableau de l'ambassade daté du 7 juillet 2025 (page française), les cours de langue étaient dans la liste B avec le bachelor et le Studienkolleg : plus d'un an d'attente pour le rendez-vous. Le tableau allemand plus récent ne cite plus que le cours de langue préparatoire aux études (jusqu'à un an).",
+        "source": "https://jaunde.diplo.de/cm-fr/service/00-prisederdv"
+      },
+      "test_langue": "Aucun niveau minimum : le but du séjour est d'apprendre. Un premier certificat (A1 ou A2 du Goethe-Institut) rend le projet plus crédible.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir une école et s'inscrire à un cours intensif",
+          "description": "Choisir une école de langue reconnue en Allemagne et obtenir une confirmation d'inscription qui indique les dates, le nombre d'heures par semaine et le prix payé.",
+          "documents": ["Passeport", "Confirmation d'inscription de l'école"],
+          "ou": "En ligne auprès de l'école",
+          "cout": { "montant": null, "devise": "", "source": "" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Écrire à l'ambassade pour connaître la marche à suivre",
+          "description": "Pour un cours de langue qui ne prépare pas à des études, l'ambassade de Yaoundé demande de la contacter par son formulaire de contact. Elle indique la catégorie de rendez-vous et les pièces à fournir.",
+          "documents": ["Confirmation d'inscription", "Copie du passeport"],
+          "ou": "Formulaire de contact de l'ambassade d'Allemagne à Yaoundé",
+          "cout": { "montant": null, "devise": "", "source": "https://jaunde.diplo.de/cm-de/service/2770194-2770194" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Prouver ses moyens et prendre l'assurance",
+          "description": "Ouvrir un compte bloqué avec 1 091 EUR par mois de séjour, ou obtenir une déclaration de prise en charge d'un garant en Allemagne. Souscrire une assurance maladie pour toute la durée.",
+          "documents": ["Attestation de compte bloqué ou prise en charge", "Attestation d'assurance"],
+          "ou": "En ligne",
+          "cout": { "montant": 1091, "devise": "EUR", "source": "https://welcome.hamburg.de/resource/blob/1149606/36605d119af0b03846ecba44cd5514c6/mindestgehaelter-data.pdf" }
+        },
+        {
+          "ordre": 4,
+          "titre": "S'inscrire au rendez-vous et déposer la demande",
+          "description": "S'inscrire une seule fois dans la catégorie indiquée par l'ambassade, confirmer le rendez-vous dans les sept jours après l'e-mail, puis se présenter en personne avec les originaux et payer les frais.",
+          "documents": ["Formulaire de visa national (VIDEX)", "Passeport valable 12 mois", "Carte nationale d'identité", "Acte de naissance original", "Photo biométrique", "Inscription au cours", "Preuve de financement", "Assurance", "CV et lettre de motivation"],
+          "ou": "Ambassade d'Allemagne à Yaoundé",
+          "cout": { "montant": 50000, "devise": "XAF", "source": "https://jaunde.diplo.de/cm-de/service/2770194-2770194" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Arriver et déclarer son adresse",
+          "description": "Déclarer son adresse à la mairie dans les deux semaines et demander le titre de séjour avant la fin du visa. Le séjour pour cours de langue permet de travailler 20 heures par semaine au plus.",
+          "documents": ["Passeport et visa", "Attestation du logeur", "Inscription au cours"],
+          "ou": "Mairie puis service des étrangers",
+          "cout": { "montant": 100, "devise": "EUR", "source": "https://www.gesetze-im-internet.de/aufenthv/__45.html" }
+        }
+      ],
+      "motifs_refus": [
+        "Doute sur le but réel du séjour (cours trop court ou trop léger, pas de projet après le cours).",
+        "Financement insuffisant pour toute la durée.",
+        "Inscription dans la catégorie « études » alors que le cours ne prépare pas à des études.",
+        "Faux documents ou fausses déclarations."
+      ],
+      "conseils_terrain": [
+        { "texte": "Si le but final est d'étudier en Allemagne, demander plutôt une admission à un cours de langue préparatoire : il suit la procédure du visa d'études, avec 992 EUR par mois au lieu de 1 091 EUR.", "source": "https://jaunde.diplo.de/cm-de/service/2770266-2770266" },
+        { "texte": "Apprendre l'allemand au Cameroun jusqu'au niveau B1 coûte beaucoup moins cher que de partir pour un cours de langue, et le certificat sert ensuite pour les études ou la formation en alternance.", "source": "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html" }
+      ],
+      "arnaques": [
+        "Fausses écoles de langue ou fausses confirmations d'inscription vendues par des agents.",
+        "Vente de rendez-vous à l'ambassade : l'inscription est gratuite.",
+        "Agents qui inscrivent le client dans une mauvaise catégorie pour aller plus vite : la demande est refusée et l'attente recommence."
+      ],
+      "sources_officielles": [
+        "https://jaunde.diplo.de/cm-de/service/2770194-2770194",
+        "https://www.auswaertiges-amt.de/de/service/visa-und-aufenthalt/schulbesuch-studium-sprachkurs-in-deutschland-2230586",
+        "https://www.gesetze-im-internet.de/aufenthg_2004/__16f.html",
+        "https://welcome.hamburg.de/resource/blob/1149606/36605d119af0b03846ecba44cd5514c6/mindestgehaelter-data.pdf",
+        "https://jaunde.diplo.de/cm-fr/service/00-prisederdv"
+      ]
+    },
+    {
+      "projet": "TOURISME",
+      "nom_visa": "Visa Schengen de court séjour (type C) : tourisme, visite familiale, voyage d'affaires",
+      "resume": "Pour un séjour de 90 jours au plus sur 180 jours. La demande se dépose en personne à l'ambassade d'Allemagne à Yaoundé, pas chez VFS. Le dossier est traité en 14 jours, mais il faut d'abord attendre plus de quatre mois pour obtenir un rendez-vous. L'ambassade regarde surtout les attaches au Cameroun (travail, famille, biens) et les moyens financiers.",
+      "conditions": [
+        "Résider au Cameroun et avoir l'Allemagne comme destination principale (l'ambassade traite aussi l'Estonie et la Hongrie).",
+        "Passeport valable au moins trois mois après la fin du voyage, avec deux pages vides.",
+        "Acte de naissance original (pas de duplicata) et carte nationale d'identité.",
+        "Preuves d'attaches familiales et financières au Cameroun : contrat de travail, bulletins de salaire des trois derniers mois, relevés bancaires des six derniers mois, lettre de congé, titres de propriété, impôts.",
+        "Financement du séjour : avoirs sur compte bancaire (pas d'argent liquide) ou déclaration de prise en charge originale de l'hôte en Allemagne, datée de moins de six mois.",
+        "Hébergement : réservation d'hôtel ou invitation de l'hôte.",
+        "Assurance maladie de voyage valable dans tout l'espace Schengen, couverture d'au moins 30 000 EUR, pour toute la durée du séjour.",
+        "Réservation de vol.",
+        "Voyage d'affaires : attestation de l'employeur, ordre de mission, lettre d'invitation, prise en charge des frais, registre du commerce et relevés de l'entreprise des trois derniers mois."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "EUR",
+        "detail": "L'ambassade de Yaoundé ne publie pas de montant par jour. Elle demande des avoirs bancaires prouvés (relevés des six derniers mois, bulletins de salaire des trois derniers mois) ou une déclaration de prise en charge de l'hôte. Le montant de 45 EUR par jour souvent cité n'a pas pu être confirmé sur une page officielle.",
+        "source": "https://jaunde.diplo.de/cm-fr/service/checklist-schengen/2444264"
+      },
+      "frais_visa": {
+        "montant": 90,
+        "devise": "EUR",
+        "detail": "Payé en espèces et en francs CFA à l'ambassade, montant exact : 60 000 FCFA à partir de 12 ans, 30 000 FCFA de 6 à 11 ans, gratuit avant 6 ans. Non remboursé en cas de refus.",
+        "source": "https://jaunde.diplo.de/cm-fr/service/visa-schengen-1522910"
+      },
+      "autres_frais": [
+        { "libelle": "Assurance maladie de voyage (couverture minimale 30 000 EUR) : prix selon l'assureur et la durée", "montant": null, "devise": "", "source": "https://jaunde.diplo.de/cm-fr/service/visa-schengen-1522910" }
+      ],
+      "delai_jours": {
+        "officiel": 14,
+        "terrain": 120,
+        "detail": "Officiel : 14 jours calendaires de traitement pour un dossier complet ; au moins trois jours ouvrables de plus pour chaque pièce apportée après coup. Terrain : attente du rendez-vous de « plus de quatre mois » (pages allemande et anglaise) ; la page française datée du 7 juillet 2025 indiquait « plus de 6 mois ». Le chiffre de 120 jours est donc un minimum pour le rendez-vous.",
+        "source": "https://jaunde.diplo.de/cm-de/service/00-terminbuchung"
+      },
+      "test_langue": "Aucun.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "S'inscrire sur la liste d'attente des rendez-vous",
+          "description": "S'inscrire en ligne dans la catégorie Visa Schengen, une seule fois et pour chaque voyageur séparément. Le système attribue le prochain rendez-vous libre et envoie un e-mail. Le rendez-vous doit être confirmé dans les sept jours, sinon il est annulé. Un rendez-vous confirmé puis manqué bloque le numéro de passeport.",
+          "documents": ["Numéro de passeport", "Adresse e-mail personnelle"],
+          "ou": "En ligne : système de rendez-vous de l'ambassade (service2.diplo.de, Yaoundé)",
+          "cout": { "montant": null, "devise": "", "source": "https://jaunde.diplo.de/cm-fr/service/00-prisederdv" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Réunir le dossier",
+          "description": "Préparer deux chemises : les originaux et une copie de chaque original (recto et verso). Remplir, imprimer et signer le formulaire VIDEX de court séjour. Les documents en français, anglais ou allemand n'ont pas à être traduits.",
+          "documents": ["Formulaire VIDEX signé", "Photo biométrique 35 x 45 mm", "Passeport et anciens passeports", "Carte nationale d'identité", "Acte de naissance original", "Preuves d'attaches familiales", "Preuves d'attaches financières", "Preuve de financement ou prise en charge", "Hébergement", "Réservation de vol"],
+          "ou": "Chez soi",
+          "cout": { "montant": null, "devise": "", "source": "https://jaunde.diplo.de/cm-fr/service/checklist-schengen/2444264" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Souscrire l'assurance de voyage",
+          "description": "Prendre une assurance maladie de voyage valable dans tous les pays Schengen, pour toute la durée du séjour, avec au moins 30 000 EUR de couverture, rapatriement compris. La prise en charge de l'hôte ne remplace pas l'assurance.",
+          "documents": ["Attestation d'assurance"],
+          "ou": "Assureur au Cameroun ou en ligne",
+          "cout": { "montant": null, "devise": "", "source": "https://jaunde.diplo.de/cm-fr/service/visa-schengen-1522910" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Se présenter à l'ambassade",
+          "description": "Venir en personne, remettre le dossier complet, payer les frais en espèces avec l'appoint, répondre aux questions sur le voyage et donner ses empreintes et sa photo. Sans rendez-vous, l'entrée est refusée.",
+          "documents": ["Les deux chemises du dossier", "Confirmation de rendez-vous"],
+          "ou": "Ambassade d'Allemagne, section consulaire, Yaoundé",
+          "cout": { "montant": 60000, "devise": "XAF", "source": "https://jaunde.diplo.de/cm-fr/service/visa-schengen-1522910" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Attendre la décision et vérifier le visa",
+          "description": "Le traitement prend 14 jours calendaires pour un dossier complet. L'ambassade ne répond pas aux demandes de suivi pendant ce délai. À la remise du passeport, vérifier le nom, le numéro de passeport, les dates et le nombre de jours accordés.",
+          "documents": ["Reçu avec code-barres"],
+          "ou": "Ambassade d'Allemagne à Yaoundé",
+          "cout": { "montant": null, "devise": "", "source": "https://jaunde.diplo.de/cm-fr/service/visa-schengen-1522910" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Voyager et rentrer à temps",
+          "description": "À la frontière, garder avec soi les preuves du voyage : hébergement, moyens financiers, assurance, billet retour. Depuis le 10 avril 2026, le système européen EES enregistre chaque entrée et chaque sortie : un dépassement de séjour est vu tout de suite. Un visa Schengen ne se prolonge pas et ne se transforme pas en titre de séjour.",
+          "documents": ["Passeport avec visa", "Assurance", "Preuves d'hébergement et de moyens", "Billet retour"],
+          "ou": "Aéroport d'entrée dans l'espace Schengen",
+          "cout": { "montant": null, "devise": "", "source": "https://jaunde.diplo.de/cm-fr/service/visa-schengen-1522910" }
+        }
+      ],
+      "motifs_refus": [
+        "Doute sur le retour au Cameroun : attaches professionnelles, familiales ou financières trop faibles.",
+        "Moyens financiers insuffisants ou relevés bancaires peu crédibles (dépôt important juste avant la demande).",
+        "But du voyage mal prouvé (invitation floue, pas de lien clair avec l'hôte).",
+        "Faux documents : refus immédiat et inscription possible au fichier d'alerte des visas.",
+        "Assurance non conforme.",
+        "Dossier incomplet."
+      ],
+      "conseils_terrain": [
+        { "texte": "S'inscrire dès que le projet de voyage est connu : l'attente du rendez-vous dépasse quatre mois.", "source": "https://jaunde.diplo.de/cm-de/service/00-terminbuchung" },
+        { "texte": "Apporter l'acte de naissance original : sans lui, la demande n'est pas traitée.", "source": "https://jaunde.diplo.de/cm-fr/service/checklist-schengen/2444264" },
+        { "texte": "Si le dossier est incomplet le jour du rendez-vous, il est possible de retirer la demande gratuitement, mais il faut se réinscrire et attendre de nouveau.", "source": "https://jaunde.diplo.de/cm-fr/service/00-prisederdv" },
+        { "texte": "Selon un média camerounais, les demandeurs africains ont perdu environ 60 millions d'euros en 2024 en frais de visa Schengen non remboursés après refus : ne déposer qu'un dossier solide.", "source": "https://mimimefoinfos.com/german-visa/amp/" }
+      ],
+      "arnaques": [
+        "Vente de rendez-vous Schengen : l'inscription est gratuite et se fait seulement sur le système de l'ambassade.",
+        "Fausses invitations, fausses réservations ou faux relevés bancaires vendus par des agents : refus et inscription au fichier d'alerte des visas.",
+        "Faux agents qui disent déposer le dossier à votre place : la présence en personne est obligatoire."
+      ],
+      "sources_officielles": [
+        "https://jaunde.diplo.de/cm-fr/service/visa-schengen-1522910",
+        "https://jaunde.diplo.de/cm-fr/service/checklist-schengen/2444264",
+        "https://jaunde.diplo.de/cm-fr/service/00-prisederdv",
+        "https://jaunde.diplo.de/cm-de/service/00-terminbuchung",
+        "https://service2.diplo.de/rktermin/extern/choose_realmList.do?locationCode=jaun&request_locale=fr"
+      ]
+    }
+  ],
+  "cv": {
+    "format": "Lebenslauf en tableau (tabellarischer Lebenslauf), accompagné d'une lettre (Anschreiben) et des copies des diplômes",
+    "regles": [
+      "Photo : oui, c'est encore l'usage. Photo professionnelle sur fond neutre, en haut à droite du CV ou sur la page de garde.",
+      "Longueur : deux pages au plus pour les employeurs. Pour le dossier de visa, l'ambassade de Yaoundé demande un CV d'une page au plus.",
+      "Ordre : du plus récent au plus ancien.",
+      "Rubriques : coordonnées, expérience professionnelle, études et formation, langues avec le niveau, informatique et autres compétences, loisirs et bénévolat.",
+      "Dater et signer le CV.",
+      "Lettre d'une page au plus : pourquoi ce poste, pourquoi cette entreprise, pourquoi l'Allemagne.",
+      "Joindre les copies des diplômes et des certificats de travail, traduits en allemand si l'employeur le demande.",
+      "Envoi par e-mail : un seul fichier PDF avec la lettre, le CV, les diplômes et les certificats.",
+      "Langue : allemand en règle générale ; anglais accepté pour le dossier de visa et dans les entreprises internationales.",
+      "Le modèle Europass est accepté."
+    ],
+    "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-germany_en"
+  },
+  "portails_emploi": [
+    { "nom": "Make it in Germany (portail officiel du gouvernement pour les travailleurs étrangers)", "url": "https://www.make-it-in-germany.com/fr/", "note": "Ouvert aux étrangers, en français. Offres d'emploi tirées de l'Agence fédérale pour l'emploi et guides sur les visas. Pas de filtre « parrainage de visa » : en Allemagne, c'est le candidat qui demande le visa avec son contrat." },
+    { "nom": "Bourse d'emploi de l'Agence fédérale pour l'emploi (Bundesagentur für Arbeit)", "url": "https://www.arbeitsagentur.de/jobsuche/", "note": "Plus grande base d'offres du pays, sans inscription. Surtout en allemand. Pas de filtre visa." },
+    { "nom": "Recherche de places de formation en alternance de l'Agence fédérale pour l'emploi", "url": "https://www.arbeitsagentur.de/ausbildungsplatzsuche/", "note": "Pour trouver une entreprise formatrice (Ausbildung). Candidature directe auprès de l'entreprise, en allemand." },
+    { "nom": "EURES (portail européen de l'emploi)", "url": "https://eures.europa.eu/index_fr", "note": "Offres dans toute l'Europe, conseils par pays. Pensé d'abord pour les citoyens européens ; les offres restent consultables par tous." },
+    { "nom": "Anerkennung in Deutschland (reconnaissance des diplômes professionnels)", "url": "https://www.anerkennung-in-deutschland.de/", "note": "Pas un site d'offres : il indique l'autorité qui reconnaît chaque métier et le coût. À faire avant de postuler." },
+    { "nom": "anabin (base des diplômes étrangers)", "url": "https://anabin.kmk.org/", "note": "Pour vérifier si son université et son diplôme sont déjà évalués. En allemand seulement." }
+  ],
+  "installation": [
+    { "titre": "Déclarer son adresse à la mairie (Anmeldung)", "texte": "Toute personne qui emménage doit déclarer son adresse au bureau des habitants (Bürgeramt) dans les deux semaines. Il faut l'attestation du logeur (Wohnungsgeberbestätigung). Si aucun rendez-vous n'est libre à temps, le fait d'avoir pris rendez-vous suffit. Un retard peut coûter une amende.", "source": "https://handbookgermany.de/fr/registration" },
+    { "titre": "Demander le titre de séjour", "texte": "Le visa d'entrée a une durée limitée. Avant sa fin, demander le titre de séjour au service des étrangers (Ausländerbehörde) de sa ville. Frais : 100 EUR.", "source": "https://www.gesetze-im-internet.de/aufenthv/__45.html" },
+    { "titre": "Assurance maladie", "texte": "L'assurance maladie est obligatoire, aussi en Studienkolleg et en cours préparatoire. Les étudiants de moins de 30 ans paient un tarif étudiant d'environ 120 à 130 EUR par mois dans une caisse publique. Les salariés sont affiliés par leur employeur.", "source": "https://www.daad.de/en/studying-in-germany/living-in-germany/health-insurance/" },
+    { "titre": "Compte bancaire", "texte": "Ouvrir un compte courant dès l'arrivée : il sert à recevoir le salaire ou les versements mensuels du compte bloqué et à payer le loyer. Les banques proposent aussi un compte de base (Basiskonto) pour les personnes qui n'obtiennent pas de compte classique.", "source": "https://handbookgermany.de/fr/bank-account" },
+    { "titre": "Logement et coût de la vie", "texte": "Selon l'enquête sociale étudiante de 2023, un étudiant dépense en moyenne 876 EUR par mois, dont 410 EUR de loyer charges comprises. Les grandes villes sont plus chères. Chercher une chambre en résidence étudiante dès l'admission.", "source": "https://www.daad.de/en/studying-in-germany/living-in-germany/finances/" },
+    { "titre": "Redevance audiovisuelle", "texte": "Chaque logement paie 18,36 EUR par mois, quel que soit le nombre d'habitants. En colocation, une seule personne paie.", "source": "https://www.rundfunkbeitrag.de/buergerinnen_und_buerger/informationen/index_ger.html" },
+    { "titre": "Travailler pendant les études", "texte": "Un étudiant non européen peut travailler 140 jours pleins ou 280 demi-journées par an. Le salaire minimum est de 13,90 EUR brut de l'heure depuis janvier 2026.", "source": "https://www.daad.de/en/studying-in-germany/work-career/side-jobs/" }
+  ],
+  "points_incertains": [
+    "Compte bloqué 2027 : aucun montant officiel publié au 15/11/2026. La réforme du BAföG (forfait logement de 380 à 440 EUR au 1er avril 2027) n'est pas encore votée. Si elle passe, le montant de référence pourrait monter de 60 EUR par mois, mais ni le montant ni la date d'application au visa ne sont annoncés.",
+    "Seuils de salaire 2027 (carte bleue, 45 ans et plus) : non trouvés au 15/11/2026. Ils changent chaque 1er janvier avec le plafond de cotisation retraite.",
+    "Attente du rendez-vous d'études : la page allemande de l'ambassade dit « jusqu'à un an », la page anglaise « plus d'un an », et la page française garde un ancien tableau du 7 juillet 2025 avec des listes A et B. Le tableau allemand n'est pas daté.",
+    "Critères de la catégorie « Études – qualification particulière » (ancienne liste A) : non trouvés sur les pages actuelles. Les critères connus datent d'un e-mail de l'ambassade de 2019.",
+    "Accès direct ou Studienkolleg pour le baccalauréat camerounais et le GCE A-Level : la règle exacte n'a pas pu être lue (outil uni-assist et base du DAAD interactifs). À vérifier au cas par cas dans anabin ou auprès du DAAD à Yaoundé.",
+    "Frais de l'examen TestAS : non trouvés sur le site officiel. Présence d'un centre TestAS au Cameroun non vérifiée.",
+    "Nombre d'heures minimum du cours de langue intensif (souvent cité : 18 heures par semaine) : non confirmé sur une page officielle lue ce jour.",
+    "Montant journalier de moyens pour le visa Schengen (souvent cité : 45 EUR par jour) : absent des pages de l'ambassade de Yaoundé, donc laissé vide.",
+    "Le portail Make it in Germany est protégé par une vérification anti-robot : ses pages n'ont pas pu être lues. Les montants viennent de l'ambassade, de la loi allemande, du tableau officiel de Hambourg (juillet 2026) et de la fiche de l'ambassade du Caire (novembre 2026).",
+    "Délai de traitement réel après dépôt : seul le chiffre de VFS (environ trois mois pour études et formation) est publié. Aucun témoignage daté n'a pu être lu en entier (sous-titres YouTube et recherche Reddit indisponibles pendant la recherche).",
+    "Frais de service VFS : 39,5 EUR fixés en euros, payés en XAF au taux du jour ; un site camerounais parle d'environ 25 000 FCFA.",
+    "Visa pour cours de langue seul depuis Yaoundé : l'ambassade ne publie ni liste de pièces ni catégorie de rendez-vous ; il faut lui écrire. La durée maximale du séjour n'a pas été vérifiée.",
+    "Le site français de l'ambassade à Yaoundé est en construction pour les visas nationaux : les informations à jour sont sur la version allemande."
+  ]
+}
