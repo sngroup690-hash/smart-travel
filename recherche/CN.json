@@ -1,0 +1,369 @@
+{
+  "code": "CN",
+  "nom": "Chine",
+  "verifie_le": "2026-11-15",
+  "devise": "CNY",
+  "parcours": [
+    {
+      "projet": "ETUDES",
+      "nom_visa": "Visa X1 (études de plus de 180 jours) ou visa X2 (études de 180 jours au plus)",
+      "resume": "Pour un étudiant admis dans une université chinoise, avec ou sans bourse. L'université envoie la notification d'admission et le formulaire JW201 (boursiers du gouvernement chinois) ou JW202 (étudiants qui paient eux-mêmes). La demande se remplit en ligne, puis le passeport se dépose au centre de visa chinois de Yaoundé. Points durs pour un Camerounais : le certificat médical doit venir de l'équipe médicale chinoise au Cameroun, et sans bourse il faut montrer plus de 3 millions de F CFA sur le compte. Avec le X1, il faut demander un permis de séjour dans les 30 jours après l'arrivée.",
+      "conditions": [
+        "Notification d'admission d'une école ou d'un organisme compétent en Chine, original et photocopie.",
+        "Avant le dépôt, demander à l'école d'envoyer par courriel les informations du demandeur à l'ambassade de Chine au Cameroun (visa X1).",
+        "Formulaire « Visa Application for Study in China » JW201 ou JW202, original et photocopie (visa X1 seulement).",
+        "Certificat médical de l'examen physique de moins de 6 mois, délivré par l'équipe médicale chinoise au Cameroun, en original.",
+        "Sans bourse : attestation de domiciliation bancaire et relevé des 3 derniers mois avec un solde de plus de 3 millions de F CFA, ou bulletins de paie des 3 derniers mois.",
+        "Si un répondant paie : lettre de prise en charge, preuve du lien de parenté (acte de naissance), patente ou attestation de travail du répondant et ses justificatifs de ressources. Si le répondant vit à l'étranger, son titre de séjour.",
+        "Passeport valable au moins 6 mois avec au moins 2 pages vierges, et photocopie de la page d'identité.",
+        "Formulaire de demande de visa rempli en ligne sur www.visaforchina.cn, avec une photo d'identité récente sur fond blanc (48 mm x 33 mm).",
+        "Dépôt en personne : pour le visa X1, les empreintes des dix doigts sont prises au centre."
+      ],
+      "preuve_fonds": {
+        "montant": 3000000,
+        "devise": "XAF",
+        "detail": "Pour l'étudiant qui paie lui-même : le relevé des 3 derniers mois doit montrer un solde de plus de 3 millions de F CFA (ou fournir les bulletins de paie des 3 derniers mois). Un répondant peut prendre en charge l'étudiant avec une lettre, la preuve du lien de parenté et ses propres justificatifs. Les boursiers présentent le formulaire JW201 qui indique la bourse.",
+        "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm"
+      },
+      "frais_visa": {
+        "montant": 37500,
+        "devise": "XAF",
+        "detail": "Visa à une entrée pour un Camerounais, tarif réduit que l'ambassade applique jusqu'au 31 décembre 2026. Il faut ajouter les frais de service du centre de visa : 72 000 F CFA en délai normal. Total à payer au dépôt : 109 500 F CFA.",
+        "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202602/t20260206_11852762.htm"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de service du centre de visa de Yaoundé, délai normal, TVA de 19,25 % comprise (barème en vigueur depuis le 18 avril 2024)", "montant": 72000, "devise": "XAF", "source": "https://bio.visaforchina.cn/YAO3_FR/upload/20240417/3ea0d668b91a4c74866ed51f5cc635b8.pdf" },
+        { "libelle": "Total visa une entrée en service express (visa 52 500 + service 108 000)", "montant": 160500, "devise": "XAF", "source": "https://bio.visaforchina.cn/YAO3_FR/upload/20240417/3ea0d668b91a4c74866ed51f5cc635b8.pdf" },
+        { "libelle": "Certificat médical auprès de l'équipe médicale chinoise au Cameroun : prix non publié", "montant": null, "devise": "XAF", "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm" },
+        { "libelle": "Permis de séjour en Chine valable moins d'un an (tarif publié par la ville de Pékin)", "montant": 400, "devise": "CNY", "source": "https://english.beijing.gov.cn/mostrequested/residencepermit/chargestandard/202005/t20200521_1904897.html" },
+        { "libelle": "Permis de séjour en Chine valable de 1 à 3 ans (tarif publié par la ville de Pékin)", "montant": 800, "devise": "CNY", "source": "https://english.beijing.gov.cn/mostrequested/residencepermit/chargestandard/" },
+        { "libelle": "Exemple de scolarité annuelle, université du Shandong, licence en chinois, lettres, économie ou gestion (26 000 en anglais ; sciences 21 000 ou 30 000 ; médecine en anglais MBBS 45 000)", "montant": 18000, "devise": "CNY", "source": "https://www.istudy.sdu.edu.cn/English/Fees1.htm" },
+        { "libelle": "Exemple de frais de candidature, université du Shandong (non remboursables)", "montant": 400, "devise": "CNY", "source": "https://www.istudy.sdu.edu.cn/English/Fees1.htm" },
+        { "libelle": "Exemple d'assurance médicale étudiante par an, université du Shandong", "montant": 800, "devise": "CNY", "source": "https://www.istudy.sdu.edu.cn/English/Fees1.htm" },
+        { "libelle": "Bourse du gouvernement chinois, allocation mensuelle versée en master (3 500 CNY en doctorat). La bourse complète couvre aussi la scolarité, le logement sur le campus et l'assurance médicale.", "montant": 3000, "devise": "CNY", "source": "https://enghunan.gov.cn/hneng/Services/Education/GovernmentScholarship/202601/t20260120_33743725.html" }
+      ],
+      "delai_jours": {
+        "officiel": 4,
+        "terrain": null,
+        "detail": "L'ambassade annonce normalement 4 jours ouvrables pour un dossier complet, et peut prolonger sans préavis. Le site du centre de visa donne aussi 5 jours ouvrables sur une page et 7 sur une autre. Le centre recommande de déposer au moins 30 jours avant le départ. Une demande ne peut pas être déposée plus de 90 jours avant le départ.",
+        "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm"
+      },
+      "test_langue": "Aucun test pour le visa. C'est l'université qui fixe le niveau. Pour une filière en chinois, elle demande un certificat HSK (souvent le niveau 4 pour une licence, à vérifier université par université) ou impose une année préparatoire de chinois. Pour une filière en anglais, elle demande une preuve du niveau d'anglais. Au Cameroun, le chinois s'apprend à l'Institut Confucius de l'Université de Yaoundé II.",
+      "etapes": [
+        { "ordre": 1, "titre": "Choisir la filière et le mode de financement", "description": "Trois voies de bourse existent. La bourse du gouvernement chinois offerte au Cameroun passe par le ministère de l'Enseignement supérieur (MINESUP), qui publie un communiqué chaque année : 13 bourses pour 2025/2026 (licence, master, doctorat). On peut aussi candidater directement auprès d'une université chinoise qui propose la bourse du gouvernement, une bourse de province ou sa propre bourse. Sans bourse, prévoir la scolarité, le logement et l'assurance.", "documents": ["Diplômes et relevés de notes", "Passeport"], "ou": "MINESUP à Yaoundé (https://minesup.gov.cm/index.php/category/bourses) et sites des universités", "cout": { "montant": 0, "devise": "XAF", "source": "https://minesup.gov.cm/index.php/category/bourses" } },
+        { "ordre": 2, "titre": "Passer le HSK si la filière est en chinois", "description": "Le HSK est l'examen officiel de chinois. S'inscrire à une session à l'Institut Confucius de l'Université de Yaoundé II. Les dates et les frais 2026-2027 ne sont pas publiés en ligne : les demander à l'Institut.", "documents": ["Pièce d'identité", "Photo"], "ou": "Institut Confucius de l'Université de Yaoundé II", "cout": { "montant": null, "devise": "XAF", "source": "https://cameroon-tribune.cm/article.html/67105/fr.html/details_2" } },
+        { "ordre": 3, "titre": "Déposer sa candidature en ligne", "description": "Pour la bourse du gouvernement chinois, la candidature se fait sur le portail du China Scholarship Council, en plus du dossier remis selon le communiqué du MINESUP. Pour une admission payante, candidater sur le site de l'université et payer ses frais de candidature. Les périodes varient selon l'université, le plus souvent entre décembre et avril pour une rentrée en septembre : lire la date exacte dans chaque appel. La liste de pièces ci-contre est une liste type, à vérifier dans l'appel.", "documents": ["Formulaire en ligne", "Diplômes et relevés traduits", "Plan d'études", "Lettres de recommandation", "Formulaire d'examen physique"], "ou": "En ligne : https://www.campuschina.org et sites des universités", "cout": { "montant": null, "devise": "CNY", "source": "https://www.istudy.sdu.edu.cn/English/Fees1.htm" } },
+        { "ordre": 4, "titre": "Recevoir la notification d'admission et le formulaire JW201 ou JW202", "description": "L'université envoie les originaux par courrier. Demander en même temps à l'université d'envoyer par courriel les informations de l'étudiant à l'ambassade de Chine au Cameroun : l'ambassade le demande avant le dépôt du dossier.", "documents": ["Notification d'admission originale", "Formulaire JW201 ou JW202 original"], "ou": "Par courrier depuis la Chine", "cout": { "montant": null, "devise": "XAF", "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm" } },
+        { "ordre": 5, "titre": "Faire le certificat médical", "description": "Le certificat de l'examen physique doit dater de moins de 6 mois et être délivré par l'équipe médicale chinoise au Cameroun. Un certificat d'un autre médecin n'est pas accepté. Demander au centre de visa ou à l'ambassade l'adresse et les jours de consultation.", "documents": ["Passeport", "Photos", "Formulaire d'examen physique"], "ou": "Équipe médicale chinoise au Cameroun (adresse à confirmer auprès du centre de visa : +237 222 20 33 77)", "cout": { "montant": null, "devise": "XAF", "source": "https://visaforchina.cn/YAO4_FR/qianzhengyewu/jichuzhishi/banliliucheng/551675963633700871.html" } },
+        { "ordre": 6, "titre": "Préparer la preuve de ressources", "description": "Sans bourse : attestation de domiciliation bancaire et relevé des 3 derniers mois avec plus de 3 millions de F CFA, ou bulletins de paie des 3 derniers mois. Avec un répondant : lettre de prise en charge, acte de naissance, patente ou attestation de travail et relevés du répondant.", "documents": ["Attestation de domiciliation bancaire", "Relevé des 3 derniers mois", "Lettre de prise en charge et acte de naissance si répondant"], "ou": "Banque au Cameroun", "cout": { "montant": null, "devise": "XAF", "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm" } },
+        { "ordre": 7, "titre": "Remplir la demande de visa en ligne", "description": "Créer un compte sur www.visaforchina.cn, choisir le centre du Cameroun (Yaoundé), remplir le formulaire et téléverser les documents. Sur la page de confirmation des frais, cliquer une seconde fois sur « Submit », sinon la demande reste bloquée. Attendre le statut « Online review completed » et le courriel de confirmation, puis imprimer le reçu de demande de visa. Le paiement en ligne n'existe pas.", "documents": ["Photo numérique", "Scans des documents"], "ou": "En ligne : https://www.visaforchina.cn", "cout": { "montant": 0, "devise": "XAF", "source": "https://visaforchina.cn/YAO4_FR/tongzhigonggao/551675963621118000.html" } },
+        { "ordre": 8, "titre": "Déposer le passeport au centre de visa de Yaoundé", "description": "Venir en personne, sans rendez-vous indiqué, du lundi au vendredi de 9 h à 15 h, hors jours fériés du Cameroun et de la Chine. Apporter le reçu imprimé, le passeport et les originaux. Les empreintes sont prises pour le visa X1. Les frais de visa et de service se paient au dépôt. Le centre accepte la carte bancaire.", "documents": ["Reçu de demande de visa imprimé", "Passeport original", "1 photo d'identité récente sur fond blanc", "Originaux de tous les documents"], "ou": "Centre de demande de visa pour la Chine, immeuble ICON, bâtiment C, 1er étage, Bastos, Yaoundé", "cout": { "montant": 109500, "devise": "XAF", "source": "https://bio.visaforchina.cn/YAO3_FR/upload/20240417/3ea0d668b91a4c74866ed51f5cc635b8.pdf" } },
+        { "ordre": 9, "titre": "Retirer le visa et voyager", "description": "Retirer le passeport avec la fiche de retrait, de 10 h à 16 h. Il n'y a pas de vol direct entre le Cameroun et la Chine : les voyageurs passent par une escale, par exemple Addis-Abeba avec Ethiopian Airlines.", "documents": ["Fiche de retrait"], "ou": "Centre de visa de Yaoundé, puis aéroport de Douala ou de Yaoundé-Nsimalen", "cout": { "montant": null, "devise": "XAF", "source": "https://www.ethiopianairlines.com/fr-cm/vols-vers-guangzhou" } },
+        { "ordre": 10, "titre": "Demander le permis de séjour dans les 30 jours", "description": "Avec un visa X1, il faut demander un permis de séjour dans les 30 jours après l'arrivée, au bureau de l'entrée et de la sortie de la sécurité publique de la ville d'études. Le bureau des étudiants étrangers de l'université accompagne la démarche. Apporter le JW201 ou JW202 et la notification d'admission. Le permis remplace le visa et permet d'entrer et de sortir de Chine.", "documents": ["Passeport", "Notification d'admission", "JW201 ou JW202", "Certificat médical", "Attestation de logement"], "ou": "Bureau de l'entrée et de la sortie (sécurité publique) de la ville d'études", "cout": { "montant": 400, "devise": "CNY", "source": "https://english.beijing.gov.cn/mostrequested/residencepermit/chargestandard/202005/t20200521_1904897.html" } }
+      ],
+      "motifs_refus": [
+        "L'université n'a pas envoyé les informations de l'étudiant à l'ambassade avant le dépôt.",
+        "Certificat médical de plus de 6 mois ou non délivré par l'équipe médicale chinoise.",
+        "Solde bancaire de 3 millions de F CFA ou moins, sans répondant justifié.",
+        "Photo téléversée qui n'est pas celle du demandeur : le centre refuse le dossier.",
+        "Demande restée au statut « Pending » parce que le second clic sur « Submit » a été oublié.",
+        "Fausse notification d'admission ou faux formulaire JW202 fourni par un agent."
+      ],
+      "conseils_terrain": [
+        { "texte": "Déposer au moins 30 jours avant le départ. Le centre n'accepte pas une demande urgente trop proche de la date du voyage.", "source": "https://visaforchina.cn/YAO4_FR/tongzhigonggao/551675963621117999.html" },
+        { "texte": "Vérifier les jours fériés chinois et camerounais avant de se déplacer : le centre ferme par exemple pour la fête du Printemps et le 1er octobre.", "source": "https://visaforchina.cn/YAO4_FR/tongzhigonggao/551675963621117999.html" },
+        { "texte": "Il est interdit de faire enregistrer ses empreintes par quelqu'un d'autre : l'entrée en Chine sera refusée.", "source": "https://visaforchina.cn/YAO4_FR/tongzhigonggao/551675963621118000.html" },
+        { "texte": "Les frais de service du centre ne sont pas remboursés en cas de refus.", "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm" },
+        { "texte": "Les filières offertes par la bourse du gouvernement chinois au Cameroun pour 2025/2026 : génie minier, aéronautique, robotique, génie électrique, énergies renouvelables, environnement, réseaux et sécurité informatique, médecine, agriculture, pêche, commerce international, sciences de l'éducation, langue et culture chinoises.", "source": "https://minesup.gov.cm/index.php/category/bourses" }
+      ],
+      "arnaques": [
+        "Fausse bourse chinoise avec « frais de dossier » à payer par Mobile Money : les bourses offertes au Cameroun sont annoncées par communiqué du MINESUP, et la candidature à la bourse du gouvernement chinois ne se paie pas à un intermédiaire.",
+        "Faux agents qui vendent une admission ou un formulaire JW202 : l'ambassade vérifie l'admission directement auprès de l'université, par courriel.",
+        "Faux certificat médical : seul celui de l'équipe médicale chinoise au Cameroun est accepté.",
+        "Promesse de travailler en Chine avec un visa d'études (cours d'anglais, usine) : travailler sans autorisation est illégal et mène à l'amende et à l'expulsion.",
+        "Agents qui encaissent la scolarité sur leur propre compte : payer seulement sur le compte officiel de l'université."
+      ],
+      "sources_officielles": [
+        "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm",
+        "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202602/t20260206_11852762.htm",
+        "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260513_11909933.htm",
+        "https://visaforchina.cn/YAO4_FR/",
+        "https://visaforchina.cn/YAO4_FR/qianzhengyewu/jichuzhishi/banliliucheng/551675963633700871.html",
+        "https://visaforchina.cn/YAO4_FR/qianzhengyewu/jichuzhishi/banliliucheng/551675963621117963.html",
+        "https://visaforchina.cn/YAO4_FR/tongzhigonggao/551675963621118000.html",
+        "https://bio.visaforchina.cn/YAO3_FR/upload/20240417/3ea0d668b91a4c74866ed51f5cc635b8.pdf",
+        "https://minesup.gov.cm/index.php/category/bourses",
+        "https://www.campuschina.org"
+      ]
+    },
+    {
+      "projet": "TRAVAIL",
+      "nom_visa": "Visa Z (travail), précédé de l'autorisation de travail pour étranger (catégories A, B ou C) et suivi du permis de séjour pour travail",
+      "resume": "Il faut d'abord un employeur en Chine. C'est lui qui obtient en ligne l'autorisation de travail (lettre de notification). Avec ce document, le salarié demande le visa Z à Yaoundé, puis il convertit son visa en permis de travail et en permis de séjour dans les 30 jours après l'arrivée. Les étrangers sont classés en trois catégories : A (talents de haut niveau, 85 points ou plus), B (profils qualifiés, 60 à 85 points, ou licence et 2 ans d'expérience dans le métier) et C (emplois soumis à quota). La voie réaliste pour un Camerounais qualifié est la catégorie B, avec une entreprise chinoise qui travaille avec l'Afrique ou après des études en Chine. C'est difficile : peu d'employeurs font la démarche, et l'âge limite est de 60 ans en pratique. Autres visas cités par les autorités : R pour les talents de haut niveau, M pour le commerce.",
+      "conditions": [
+        "Avoir une autorisation de travail pour étranger délivrée par l'administration chinoise (ou l'un des documents équivalents listés par l'ambassade).",
+        "Contrat de travail valable établi par l'employeur.",
+        "Registre du commerce de l'employeur chinois.",
+        "Certificat médical de l'examen physique de moins de 6 mois, délivré par l'équipe médicale chinoise au Cameroun.",
+        "Catégorie B par la voie classique : diplôme de licence au moins et 2 ans d'expérience professionnelle dans le domaine du poste.",
+        "Par la voie des points : au moins 60 points pour la catégorie B, au moins 85 pour la catégorie A. Les points comptent le salaire, le diplôme, l'expérience, l'âge et le niveau de chinois.",
+        "Diplôme et casier judiciaire légalisés : le Cameroun n'est pas membre de la convention Apostille, il faut donc l'authentification au MINREX puis la légalisation par l'ambassade de Chine.",
+        "Passeport valable au moins 6 mois avec 2 pages vierges, demande en ligne sur www.visaforchina.cn, empreintes prises au centre."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Aucun solde bancaire n'est demandé pour le visa Z dans la notice de l'ambassade : ce sont l'autorisation de travail et le contrat qui comptent.",
+        "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm"
+      },
+      "frais_visa": {
+        "montant": 37500,
+        "devise": "XAF",
+        "detail": "Visa à une entrée pour un Camerounais, tarif réduit jusqu'au 31 décembre 2026. Ajouter 72 000 F CFA de frais de service du centre en délai normal, soit 109 500 F CFA au total.",
+        "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202602/t20260206_11852762.htm"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de service du centre de visa de Yaoundé, délai normal, TVA comprise", "montant": 72000, "devise": "XAF", "source": "https://bio.visaforchina.cn/YAO3_FR/upload/20240417/3ea0d668b91a4c74866ed51f5cc635b8.pdf" },
+        { "libelle": "Légalisation par l'ambassade de Chine d'un document civil d'un étranger (diplôme, casier judiciaire), par document, service normal", "montant": 15000, "devise": "XAF", "source": "https://visaforchina.cn/YAO3_FR/upload/20240409/7698781c0d3f4e9e8c804978e667410d.pdf" },
+        { "libelle": "Frais de service du centre pour cette légalisation, par document, TVA comprise (tarifs ajustés chaque trimestre selon le taux du dollar)", "montant": 16000, "devise": "XAF", "source": "https://visaforchina.cn/YAO3_FR/upload/20240409/7698781c0d3f4e9e8c804978e667410d.pdf" },
+        { "libelle": "Certificat médical auprès de l'équipe médicale chinoise au Cameroun : prix non publié", "montant": null, "devise": "XAF", "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm" },
+        { "libelle": "Permis de séjour en Chine valable moins d'un an (tarif publié par la ville de Pékin)", "montant": 400, "devise": "CNY", "source": "https://english.beijing.gov.cn/mostrequested/residencepermit/chargestandard/202005/t20200521_1904897.html" },
+        { "libelle": "Permis de séjour en Chine valable de 1 à 3 ans (tarif publié par la ville de Pékin)", "montant": 800, "devise": "CNY", "source": "https://english.beijing.gov.cn/mostrequested/residencepermit/chargestandard/" }
+      ],
+      "delai_jours": {
+        "officiel": 4,
+        "terrain": null,
+        "detail": "4 jours ouvrables pour le visa lui-même selon l'ambassade, dossier complet. Ce délai ne compte pas l'obtention de l'autorisation de travail par l'employeur en Chine, ni les légalisations au Cameroun, qui prennent plusieurs semaines. Aucun délai réel fiable n'a été trouvé pour l'ensemble du parcours.",
+        "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm"
+      },
+      "test_langue": "Aucun test n'est obligatoire pour le visa Z. Le niveau de chinois (HSK) rapporte des points dans le système de classement et il est attendu par la plupart des employeurs chinois. L'anglais suffit surtout dans les entreprises tournées vers l'export.",
+      "etapes": [
+        { "ordre": 1, "titre": "Trouver un employeur autorisé à embaucher des étrangers", "description": "Chercher sur les portails d'emploi chinois et auprès des entreprises chinoises présentes au Cameroun. Demander dès le début si l'entreprise a déjà obtenu des autorisations de travail pour des étrangers et dans quelle catégorie (A, B ou C) elle compte classer le poste.", "documents": ["CV en anglais et si possible en chinois", "Diplômes"], "ou": "En ligne, depuis le Cameroun", "cout": { "montant": 0, "devise": "XAF", "source": "https://fwp.safea.gov.cn/lhgzweb/" } },
+        { "ordre": 2, "titre": "Faire légaliser le diplôme et le casier judiciaire", "description": "L'employeur a besoin du diplôme et d'un casier judiciaire vierge légalisés pour demander l'autorisation de travail. Au Cameroun : authentification au MINREX, puis légalisation par l'ambassade de Chine. Le dépôt se fait au centre de visa de Yaoundé, qui n'accepte que la carte bancaire pour les légalisations. Le coût indiqué est celui de la partie chinoise pour un document, en service normal (15 000 pour l'ambassade et 16 000 pour le centre). Les frais du MINREX et de la traduction en chinois s'ajoutent.", "documents": ["Diplôme original", "Extrait de casier judiciaire récent", "Passeport"], "ou": "MINREX à Yaoundé, puis centre de visa chinois, immeuble ICON, Bastos", "cout": { "montant": 31000, "devise": "XAF", "source": "https://visaforchina.cn/YAO3_FR/upload/20240409/7698781c0d3f4e9e8c804978e667410d.pdf" } },
+        { "ordre": 3, "titre": "Faire le certificat médical", "description": "Examen physique auprès de l'équipe médicale chinoise au Cameroun. Le certificat doit avoir moins de 6 mois au moment du dépôt du visa.", "documents": ["Passeport", "Photos"], "ou": "Équipe médicale chinoise au Cameroun (adresse à confirmer auprès du centre de visa)", "cout": { "montant": null, "devise": "XAF", "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm" } },
+        { "ordre": 4, "titre": "Laisser l'employeur demander l'autorisation de travail", "description": "L'employeur dépose le dossier sur le système chinois de gestion du travail des étrangers. Quand la demande est acceptée, il envoie la lettre de notification de l'autorisation de travail. Sans ce document, le visa Z ne peut pas être demandé.", "documents": ["Diplôme et casier légalisés", "Certificat médical", "Contrat de travail", "Attestations d'expérience des anciens employeurs"], "ou": "En ligne en Chine : https://fwp.safea.gov.cn/lhgzweb/ (fait par l'employeur)", "cout": { "montant": null, "devise": "CNY", "source": "https://english.beijing.gov.cn/12345hotline/faqs/all/202603/t20260324_4564836.html" } },
+        { "ordre": 5, "titre": "Remplir la demande de visa Z en ligne", "description": "Créer un compte sur www.visaforchina.cn, choisir le centre de Yaoundé, remplir le formulaire, téléverser les documents, cliquer deux fois sur « Submit », attendre le statut « Online review completed », imprimer le reçu.", "documents": ["Lettre de notification de l'autorisation de travail", "Contrat de travail", "Registre du commerce de l'employeur", "Certificat médical"], "ou": "En ligne : https://www.visaforchina.cn", "cout": { "montant": 0, "devise": "XAF", "source": "https://visaforchina.cn/YAO4_FR/tongzhigonggao/551675963621118000.html" } },
+        { "ordre": 6, "titre": "Déposer le passeport et donner ses empreintes", "description": "Se présenter au centre de visa du lundi au vendredi, de 9 h à 15 h. Les empreintes sont obligatoires pour le visa Z. Payer le visa et les frais de service.", "documents": ["Reçu imprimé", "Passeport", "Photo", "Originaux"], "ou": "Centre de demande de visa pour la Chine, immeuble ICON, bâtiment C, 1er étage, Bastos, Yaoundé", "cout": { "montant": 109500, "devise": "XAF", "source": "https://bio.visaforchina.cn/YAO3_FR/upload/20240417/3ea0d668b91a4c74866ed51f5cc635b8.pdf" } },
+        { "ordre": 7, "titre": "Entrer en Chine et obtenir le permis de travail", "description": "Le visa Z sert à entrer une fois. Après l'arrivée, l'employeur fait délivrer le permis de travail. Des guides spécialisés indiquent un délai de 15 jours après l'entrée pour cette démarche.", "documents": ["Passeport avec visa Z", "Lettre de notification", "Contrat"], "ou": "Bureau local chargé du travail des étrangers, avec l'employeur", "cout": { "montant": null, "devise": "CNY", "source": "https://www.china-briefing.com/news/foreigners-work-permit-in-china-2026-updates/" } },
+        { "ordre": 8, "titre": "Demander le permis de séjour dans les 30 jours", "description": "Dans les 30 jours après l'arrivée, demander le permis de séjour pour travail au bureau de l'entrée et de la sortie de la sécurité publique du lieu de résidence. Il remplace le visa.", "documents": ["Passeport", "Permis de travail", "Certificat médical", "Attestation de logement"], "ou": "Bureau de l'entrée et de la sortie (sécurité publique) de la ville", "cout": { "montant": 400, "devise": "CNY", "source": "https://english.beijing.gov.cn/mostrequested/residencepermit/chargestandard/202005/t20200521_1904897.html" } }
+      ],
+      "motifs_refus": [
+        "Pas d'autorisation de travail : une simple promesse d'embauche ou une lettre d'invitation ne suffit pas pour le visa Z.",
+        "Diplôme ou casier judiciaire non légalisés.",
+        "Moins de 2 ans d'expérience dans le métier, ou attestations d'anciens employeurs sans cachet ni signature.",
+        "Candidat de 60 ans ou plus en catégorie B ou C.",
+        "Certificat médical non délivré par l'équipe médicale chinoise ou de plus de 6 mois."
+      ],
+      "conseils_terrain": [
+        { "texte": "Les attestations d'expérience doivent venir des anciens employeurs, préciser le poste et les dates, et porter le cachet officiel ou la signature d'un responsable.", "source": "https://english.shanghai.gov.cn/en-Latest-TalentsinShanghai/20260813/52568cc4e18c4c4cb45037ec81dab201.html" },
+        { "texte": "En 2026, Pékin et Shanghai ont relevé les seuils de salaire des catégories A et B, et l'âge limite de 60 ans est appliqué plus strictement.", "source": "https://www.china-briefing.com/news/foreigners-work-permit-in-china-2026-updates/" },
+        { "texte": "Les règles officielles des catégories A et B figurent dans la notice n° 40 de 2017 de l'administration des experts étrangers, consultable dans le système officiel du travail des étrangers.", "source": "https://english.beijing.gov.cn/12345hotline/faqs/all/202603/t20260324_4564836.html" },
+        { "texte": "Les tarifs de légalisation du centre de Yaoundé sont ajustés chaque trimestre selon le taux du dollar : redemander le prix avant de venir.", "source": "https://visaforchina.cn/YAO3_FR/upload/20240409/7698781c0d3f4e9e8c804978e667410d.pdf" }
+      ],
+      "arnaques": [
+        "Offre d'emploi en Chine avec entrée sous visa d'affaires M ou touristique L « en attendant le visa de travail » : travailler ainsi est illégal.",
+        "Agent qui vend une « autorisation de travail » sans employeur réel : seule l'entreprise peut la demander sur le système officiel.",
+        "Postes de professeur d'anglais promis à des Africains francophones par des agences : ces postes sont en pratique réservés aux ressortissants de quelques pays anglophones, et beaucoup d'offres servent à encaisser des frais.",
+        "Faux contrats d'usine avec frais de placement à payer d'avance."
+      ],
+      "sources_officielles": [
+        "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm",
+        "https://visaforchina.cn/YAO4_FR/qianzhengyewu/jichuzhishi/banliliucheng/551675963621117975.html",
+        "https://visaforchina.cn/YAO3_FR/upload/20240409/7698781c0d3f4e9e8c804978e667410d.pdf",
+        "https://fwp.safea.gov.cn/lhgzweb/",
+        "https://english.shanghai.gov.cn/en-Latest-TalentsinShanghai/20260813/52568cc4e18c4c4cb45037ec81dab201.html",
+        "https://english.beijing.gov.cn/12345hotline/faqs/all/202603/t20260324_4564836.html"
+      ]
+    },
+    {
+      "projet": "LANGUE",
+      "nom_visa": "Visa X2 (cours de chinois de 180 jours au plus) ou visa X1 (programme de plus de 180 jours)",
+      "resume": "Pour apprendre le mandarin dans une université chinoise, sur un semestre ou une année. Le dossier ressemble à celui des études : notification d'admission, certificat médical de l'équipe médicale chinoise et preuve de ressources. Au Cameroun, on commence souvent à l'Institut Confucius de l'Université de Yaoundé II, qui prépare au HSK. La bourse des professeurs internationaux de chinois peut financer un séjour de langue.",
+      "conditions": [
+        "Notification d'admission de l'université ou de l'école en Chine, original et photocopie.",
+        "Certificat médical de moins de 6 mois délivré par l'équipe médicale chinoise au Cameroun.",
+        "Preuve de ressources : relevé des 3 derniers mois avec plus de 3 millions de F CFA, ou bulletins de paie, ou répondant justifié.",
+        "Pour plus de 180 jours (visa X1) : formulaire JW201 ou JW202 en plus.",
+        "Demande en ligne sur www.visaforchina.cn puis dépôt au centre de Yaoundé."
+      ],
+      "preuve_fonds": {
+        "montant": 3000000,
+        "devise": "XAF",
+        "detail": "Le relevé bancaire des 3 derniers mois doit montrer un solde de plus de 3 millions de F CFA, sauf bulletins de paie des 3 derniers mois ou prise en charge par un répondant.",
+        "source": "https://visaforchina.cn/YAO4_FR/qianzhengyewu/jichuzhishi/banliliucheng/551675963621117963.html"
+      },
+      "frais_visa": {
+        "montant": 37500,
+        "devise": "XAF",
+        "detail": "Visa à une entrée, tarif réduit jusqu'au 31 décembre 2026. Ajouter 72 000 F CFA de frais de service du centre, soit 109 500 F CFA au total en délai normal.",
+        "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202602/t20260206_11852762.htm"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de service du centre de visa de Yaoundé, délai normal, TVA comprise", "montant": 72000, "devise": "XAF", "source": "https://bio.visaforchina.cn/YAO3_FR/upload/20240417/3ea0d668b91a4c74866ed51f5cc635b8.pdf" },
+        { "libelle": "Inscription à l'examen HSK au Cameroun : tarif non publié en ligne", "montant": null, "devise": "XAF", "source": "https://cameroon-tribune.cm/article.html/67105/fr.html/details_2" },
+        { "libelle": "Scolarité d'un programme de langue chinoise : fixée par chaque université, à lire sur sa page des frais", "montant": null, "devise": "CNY", "source": "https://www.istudy.sdu.edu.cn/English/Fees1.htm" }
+      ],
+      "delai_jours": {
+        "officiel": 4,
+        "terrain": null,
+        "detail": "4 jours ouvrables selon l'ambassade pour un dossier complet. Déposer au moins 30 jours avant le départ.",
+        "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm"
+      },
+      "test_langue": "Aucun niveau exigé pour un cours de débutant. Pour la bourse des professeurs internationaux de chinois, les universités d'accueil demandent un score au HSK et au test oral HSKK : par exemple HSK 3 avec 180 ou 270 points selon le programme, ou HSK 4 avec 210 points dans d'autres universités.",
+      "etapes": [
+        { "ordre": 1, "titre": "Commencer le chinois et passer le HSK au Cameroun", "description": "L'Institut Confucius de l'Université de Yaoundé II enseigne le mandarin. La presse cite trois sites d'enseignement : Yaoundé, Douala et Maroua. Demander sur place le calendrier des examens HSK et les frais.", "documents": ["Pièce d'identité"], "ou": "Institut Confucius de l'Université de Yaoundé II", "cout": { "montant": null, "devise": "XAF", "source": "https://www.camer.be/42331/11:1/societe" } },
+        { "ordre": 2, "titre": "Choisir le programme et demander une bourse", "description": "Candidater à un programme de langue d'une université chinoise. Pour la bourse des professeurs internationaux de chinois, la candidature se fait en ligne sur le portail officiel, en général à partir de mars pour une rentrée en septembre, avec des dates limites propres à chaque université. Âge demandé : de 16 à 35 ans dans la plupart des avis 2026.", "documents": ["Passeport", "Diplôme", "Certificat HSK et HSKK", "Lettre de recommandation"], "ou": "En ligne : https://cis.chinese.cn", "cout": { "montant": 0, "devise": "CNY", "source": "https://eng.hubu.edu.cn/info/1012/2530.htm" } },
+        { "ordre": 3, "titre": "Recevoir l'admission et faire le certificat médical", "description": "Attendre la notification d'admission (et le formulaire JW201 ou JW202 si le séjour dépasse 180 jours). Faire le certificat médical auprès de l'équipe médicale chinoise au Cameroun.", "documents": ["Notification d'admission", "JW201 ou JW202 si plus de 180 jours", "Certificat médical"], "ou": "Courrier de l'université, puis équipe médicale chinoise au Cameroun", "cout": { "montant": null, "devise": "XAF", "source": "https://visaforchina.cn/YAO4_FR/qianzhengyewu/jichuzhishi/banliliucheng/551675963621117963.html" } },
+        { "ordre": 4, "titre": "Faire la demande de visa en ligne et déposer à Yaoundé", "description": "Remplir le formulaire sur www.visaforchina.cn, attendre le statut « Online review completed », imprimer le reçu, puis déposer le passeport au centre de visa. Pour un visa X2 (180 jours au plus), les empreintes ne sont pas prises jusqu'au 31 décembre 2026.", "documents": ["Reçu imprimé", "Passeport", "Photo", "Originaux"], "ou": "Centre de demande de visa pour la Chine, immeuble ICON, bâtiment C, 1er étage, Bastos, Yaoundé", "cout": { "montant": 109500, "devise": "XAF", "source": "https://bio.visaforchina.cn/YAO3_FR/upload/20240417/3ea0d668b91a4c74866ed51f5cc635b8.pdf" } },
+        { "ordre": 5, "titre": "S'installer et régulariser le séjour", "description": "Avec un visa X2, le séjour ne dépasse pas la durée inscrite sur le visa. Avec un visa X1, demander le permis de séjour dans les 30 jours après l'arrivée.", "documents": ["Passeport", "Notification d'admission"], "ou": "Université d'accueil et bureau de l'entrée et de la sortie de la ville", "cout": { "montant": 400, "devise": "CNY", "source": "https://english.beijing.gov.cn/mostrequested/residencepermit/chargestandard/202005/t20200521_1904897.html" } }
+      ],
+      "motifs_refus": [
+        "Certificat médical absent, trop ancien ou non délivré par l'équipe médicale chinoise.",
+        "Solde bancaire insuffisant sans répondant.",
+        "École de langue privée qui n'a pas le droit d'accueillir des étudiants étrangers."
+      ],
+      "conseils_terrain": [
+        { "texte": "Jusqu'au 31 décembre 2026, les demandeurs de visas de court séjour (180 jours ou moins) sont dispensés d'empreintes. Les visas X1 restent soumis aux empreintes.", "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260513_11909933.htm" },
+        { "texte": "La Chine offre aussi des bourses aux apprenants de chinois du Cameroun : se renseigner à l'Institut Confucius.", "source": "https://www.camer.be/amp/75575/11:1/contact.html" }
+      ],
+      "arnaques": [
+        "Écoles de langue qui vendent une admission « pour le visa » sans vrai programme : vérifier que l'établissement délivre bien les formulaires officiels.",
+        "Agents qui promettent un emploi pendant le cours de langue : le visa X2 ne permet pas de travailler."
+      ],
+      "sources_officielles": [
+        "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm",
+        "https://visaforchina.cn/YAO4_FR/qianzhengyewu/jichuzhishi/banliliucheng/551675963621117963.html",
+        "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260513_11909933.htm",
+        "https://cis.chinese.cn"
+      ]
+    },
+    {
+      "projet": "TOURISME",
+      "nom_visa": "Visa L (tourisme) ou visa M (affaires et commerce)",
+      "resume": "Le visa M est celui des commerçants camerounais qui vont acheter à Guangzhou, à Yiwu ou à la foire de Canton. Il repose sur une lettre d'invitation d'un partenaire commercial chinois ou d'une foire. Attention : pour un premier voyage en Chine, l'ambassade exige une lettre d'invitation de type PU ou TE, ou une lettre d'invitation confirmée par les autorités chinoises. Il faut aussi les papiers de son entreprise au Cameroun et plus de 3 millions de F CFA sur le compte. Le visa L demande une réservation de vol et d'hôtel, une invitation d'une agence de tourisme chinoise et une assurance. Tout se dépose au centre de visa de Yaoundé après une demande en ligne.",
+      "conditions": [
+        "Visa M : lettre d'invitation du partenaire commercial en Chine ou lettre d'invitation à une foire, avec l'identité de l'invité, le motif, les dates, les lieux, la relation avec l'invitant, qui paie le voyage, et le nom, l'adresse, le téléphone, le sceau et la signature de l'invitant.",
+        "Visa M, premier voyage en Chine : lettre d'invitation de type PU ou TE, ou lettre d'invitation confirmée.",
+        "Visa M : registre du commerce du partenaire chinois.",
+        "Visa M : réservation de billet aller-retour et réservation d'hôtel ou attestation d'hébergement.",
+        "Visa M : registre du commerce et du crédit mobilier (RCCM), attestation d'immatriculation et attestation de non-redevance du demandeur.",
+        "Visa M et visa L : attestation de domiciliation bancaire et relevé des 3 derniers mois avec un solde de plus de 3 millions de F CFA, ou bulletins de paie des 3 derniers mois.",
+        "Salarié envoyé par son entreprise : attestation de travail et lettre de mission indiquant que l'entreprise paie le voyage.",
+        "Visa L : réservation de billet aller-retour et d'hôtel, lettre d'invitation d'une agence de tourisme en Chine, attestation d'assurance couvrant le séjour.",
+        "Visa L, premier voyage en Chine : attestation de travail, attestation de congé et extrait de casier judiciaire (bulletin n° 3), en originaux.",
+        "Passeport valable au moins 6 mois avec 2 pages vierges (15 mois de validité pour un visa à entrées multiples d'un an)."
+      ],
+      "preuve_fonds": {
+        "montant": 3000000,
+        "devise": "XAF",
+        "detail": "Le relevé bancaire des 3 derniers mois doit montrer un solde de plus de 3 millions de F CFA, avec l'attestation de domiciliation bancaire. À défaut : bulletins de paie des 3 derniers mois. Si l'employeur paie : attestation de travail et lettre de mission.",
+        "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm"
+      },
+      "frais_visa": {
+        "montant": 37500,
+        "devise": "XAF",
+        "detail": "Visa à une entrée valable 3 mois pour un Camerounais. Deux entrées valables 6 mois : 56 250 F CFA. Entrées multiples 6 mois : 75 000 F CFA. Entrées multiples 1 an : 112 500 F CFA. Ces tarifs réduits s'appliquent jusqu'au 31 décembre 2026. Il faut ajouter les frais de service du centre.",
+        "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202602/t20260206_11852762.htm"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de service du centre de visa, délai normal, TVA comprise (total une entrée : 109 500)", "montant": 72000, "devise": "XAF", "source": "https://bio.visaforchina.cn/YAO3_FR/upload/20240417/3ea0d668b91a4c74866ed51f5cc635b8.pdf" },
+        { "libelle": "Frais de service du centre en express (le visa une entrée passe alors à 52 500, total 160 500)", "montant": 108000, "devise": "XAF", "source": "https://bio.visaforchina.cn/YAO3_FR/upload/20240417/3ea0d668b91a4c74866ed51f5cc635b8.pdf" },
+        { "libelle": "Frais de service du centre en urgent (le visa une entrée passe alors à 62 500, total 206 500)", "montant": 144000, "devise": "XAF", "source": "https://bio.visaforchina.cn/YAO3_FR/upload/20240417/3ea0d668b91a4c74866ed51f5cc635b8.pdf" },
+        { "libelle": "Total visa entrées multiples 1 an, délai normal (visa 112 500 + service 72 000)", "montant": 184500, "devise": "XAF", "source": "https://bio.visaforchina.cn/YAO3_FR/upload/20240417/3ea0d668b91a4c74866ed51f5cc635b8.pdf" },
+        { "libelle": "Vol aller-retour Douala - Guangzhou avec escale : prix d'appel affiché par Ethiopian Airlines pour l'été 2026 (903 220 depuis Yaoundé). Il varie selon les dates.", "montant": 883720, "devise": "XAF", "source": "https://www.ethiopianairlines.com/fr-cm/vols-vers-guangzhou" }
+      ],
+      "delai_jours": {
+        "officiel": 4,
+        "terrain": null,
+        "detail": "4 jours ouvrables en délai normal selon l'ambassade, pour un dossier complet. Le centre de visa indique 5 jours ouvrables en normal et 4 en express sur une page, 4 et 3 sur une autre. Le délai peut être prolongé sans préavis. Dépôt possible au plus tôt 90 jours avant le départ, recommandé au moins 30 jours avant.",
+        "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm"
+      },
+      "test_langue": "Aucun.",
+      "etapes": [
+        { "ordre": 1, "titre": "Obtenir la lettre d'invitation", "description": "Commerçant : demander au fournisseur chinois une lettre d'invitation complète avec son sceau, et une copie de son registre du commerce. Pour la foire de Canton, l'acheteur étranger se préinscrit sur le système officiel des acheteurs et peut y demander une lettre d'invitation. Pour un premier voyage en Chine, il faut une invitation de type PU ou TE ou une lettre d'invitation confirmée : seul l'invitant chinois peut la demander aux autorités de sa ville. Touriste : demander l'invitation à une agence de tourisme chinoise.", "documents": ["Lettre d'invitation", "Registre du commerce du partenaire chinois"], "ou": "Auprès du fournisseur chinois, ou sur https://www.cantonfair.org.cn pour la foire de Canton", "cout": { "montant": null, "devise": "CNY", "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm" } },
+        { "ordre": 2, "titre": "Réunir les papiers de son activité et de sa banque", "description": "Commerçant : RCCM, attestation d'immatriculation, attestation de non-redevance, attestation de domiciliation bancaire et relevé des 3 derniers mois avec plus de 3 millions de F CFA. Salarié : attestation de travail et lettre de mission. Touriste en premier voyage : attestation de travail, attestation de congé et casier judiciaire (bulletin n° 3).", "documents": ["RCCM", "Attestation d'immatriculation", "Attestation de non-redevance", "Attestation de domiciliation bancaire", "Relevé des 3 derniers mois"], "ou": "Greffe, impôts et banque au Cameroun", "cout": { "montant": null, "devise": "XAF", "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm" } },
+        { "ordre": 3, "titre": "Réserver le vol et l'hôtel", "description": "Fournir une réservation de billet aller-retour et une réservation d'hôtel ou une attestation d'hébergement. Pour le visa L, ajouter une assurance qui couvre le séjour. Il n'y a pas de vol direct : passer par une escale, par exemple Addis-Abeba.", "documents": ["Réservation de vol aller-retour", "Réservation d'hôtel", "Attestation d'assurance (visa L)"], "ou": "Agence de voyages ou en ligne", "cout": { "montant": null, "devise": "XAF", "source": "https://www.ethiopianairlines.com/fr-cm/vols-vers-guangzhou" } },
+        { "ordre": 4, "titre": "Remplir la demande en ligne", "description": "Créer un compte sur www.visaforchina.cn, choisir le centre du Cameroun (Yaoundé), remplir le formulaire, téléverser les documents et cliquer deux fois sur « Submit ». Suivre le statut : si un document manque, un courriel le demande. Quand le statut passe à « Online review completed », imprimer le reçu de demande de visa.", "documents": ["Photo numérique", "Scans de tous les documents"], "ou": "En ligne : https://www.visaforchina.cn", "cout": { "montant": 0, "devise": "XAF", "source": "https://visaforchina.cn/YAO4_FR/tongzhigonggao/551675963621118000.html" } },
+        { "ordre": 5, "titre": "Déposer le passeport et payer à Yaoundé", "description": "Dépôt en personne du lundi au vendredi de 9 h à 15 h. Jusqu'au 31 décembre 2026, les empreintes ne sont pas prises pour les visas de court séjour. Les frais de visa et de service se paient au dépôt. Choisir le service normal, express ou urgent.", "documents": ["Reçu imprimé", "Passeport original", "1 photo", "Originaux des documents"], "ou": "Centre de demande de visa pour la Chine, immeuble ICON, bâtiment C, 1er étage, Bastos, Yaoundé (+237 222 20 33 77)", "cout": { "montant": 109500, "devise": "XAF", "source": "https://bio.visaforchina.cn/YAO3_FR/upload/20240417/3ea0d668b91a4c74866ed51f5cc635b8.pdf" } },
+        { "ordre": 6, "titre": "Retirer le visa et vérifier ses mentions", "description": "Retirer le passeport avec la fiche de retrait (après 14 h pour les services express et urgent). Vérifier la validité, le nombre d'entrées et la durée de séjour par entrée : c'est l'ambassade qui les fixe et elle peut donner moins que ce qui a été demandé.", "documents": ["Fiche de retrait"], "ou": "Centre de visa de Yaoundé", "cout": { "montant": null, "devise": "XAF", "source": "https://visaforchina.cn/YAO4_FR/guanyuwomen/bangongshijianjidizhi" } }
+      ],
+      "motifs_refus": [
+        "Premier voyage en Chine avec une simple lettre d'invitation au lieu d'une invitation de type PU ou TE ou d'une lettre confirmée.",
+        "Lettre d'invitation incomplète : pas de sceau, pas de signature, pas de dates ou pas de registre du commerce du partenaire.",
+        "Solde bancaire de 3 millions de F CFA ou moins.",
+        "Papiers de l'entreprise camerounaise absents (RCCM, attestation de non-redevance).",
+        "Dépôt trop proche de la date du voyage."
+      ],
+      "conseils_terrain": [
+        { "texte": "L'ambassade peut demander l'original de la lettre d'invitation, même si une copie ou un scan est accepté au dépôt.", "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm" },
+        { "texte": "La foire de Canton d'automne 2026 (140e édition) s'est tenue en trois phases : 15 au 19 octobre, 23 au 27 octobre, 31 octobre au 4 novembre. L'édition de printemps 2027 est attendue du 15 avril au 5 mai, dates à confirmer sur le site officiel. La préinscription des acheteurs étrangers est obligatoire.", "source": "https://sg.trip.com/hot/articles/canton-fair-registration.html" },
+        { "texte": "Un passeport d'au moins 15 mois de validité est exigé pour demander un visa à entrées multiples d'un an, utile aux commerçants qui font plusieurs voyages.", "source": "https://visaforchina.cn/YAO4_FR/qianzhengyewu/jichuzhishi/banliliucheng/551675963633700872.html" },
+        { "texte": "Les demandes de non-Camerounais sont acceptées s'ils sont entrés légalement au Cameroun, avec leur titre de séjour.", "source": "https://visaforchina.cn/YAO4_FR/qianzhengyewu/jichuzhishi/changjianwenti/551675963621117997.html" }
+      ],
+      "arnaques": [
+        "Lettres d'invitation vendues par des intermédiaires sans vrai partenaire chinois : l'ambassade demande le registre du commerce de l'invitant et peut exiger l'original.",
+        "Agences qui promettent un visa en payant un supplément « à l'ambassade » : les seuls frais sont le visa et les frais de service publiés par le centre.",
+        "Faux relevés bancaires : le solde et l'attestation de domiciliation sont vérifiables auprès de la banque.",
+        "Sites qui imitent le portail officiel : la seule adresse pour la demande en ligne est www.visaforchina.cn."
+      ],
+      "sources_officielles": [
+        "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm",
+        "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202602/t20260206_11852762.htm",
+        "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260513_11909933.htm",
+        "https://visaforchina.cn/YAO4_FR/",
+        "https://visaforchina.cn/YAO4_FR/qianzhengyewu/jichuzhishi/banliliucheng/551675963633700872.html",
+        "https://visaforchina.cn/YAO4_FR/qianzhengyewu/jichuzhishi/banliliucheng/551675963633700865.html",
+        "https://bio.visaforchina.cn/YAO3_FR/upload/20240417/3ea0d668b91a4c74866ed51f5cc635b8.pdf",
+        "https://www.cantonfair.org.cn"
+      ]
+    }
+  ],
+  "cv": {
+    "format": "CV chinois (简历, jianli) d'une page, en chinois et en anglais",
+    "regles": [
+      "Une page en général. Deux pages sont acceptées pour un profil très expérimenté.",
+      "Photo d'identité professionnelle : habituelle en Chine.",
+      "Informations personnelles courantes : date de naissance, nationalité, sexe, parfois situation familiale.",
+      "Dates écrites dans l'ordre année, mois, jour.",
+      "Ordre chronologique inversé, avec le niveau de chinois (HSK) et d'anglais.",
+      "Un court paragraphe d'auto-évaluation est habituel en fin de CV.",
+      "Joindre une version en chinois quand l'annonce est en chinois."
+    ],
+    "source": "https://ltl-school.com/cv-in-chinese/"
+  },
+  "portails_emploi": [
+    { "nom": "Système officiel du travail des étrangers en Chine", "url": "https://fwp.safea.gov.cn/lhgzweb/", "note": "Pas un site d'offres : c'est le portail où l'employeur demande l'autorisation de travail. Les règles officielles des catégories A, B et C y sont publiées." },
+    { "nom": "51job", "url": "https://www.51job.com", "note": "Grand portail d'emploi chinois, en chinois. Pas de filtre « parrainage de visa »." },
+    { "nom": "Zhaopin", "url": "https://www.zhaopin.com", "note": "Grand portail d'emploi chinois, en chinois. Pas de filtre pour les étrangers." },
+    { "nom": "BOSS Zhipin", "url": "https://www.zhipin.com", "note": "Application de mise en relation directe avec les recruteurs, en chinois." },
+    { "nom": "eChinacities", "url": "https://www.echinacities.com/jobs", "note": "Offres en anglais destinées aux étrangers. Vérifier que l'employeur fournit bien l'autorisation de travail et le visa Z." }
+  ],
+  "installation": [
+    { "titre": "Permis de séjour dans les 30 jours", "texte": "Les titulaires d'un visa X1 ou Z doivent demander un permis de séjour dans les 30 jours après l'arrivée, au bureau de l'entrée et de la sortie de la sécurité publique de leur lieu de résidence. Tarif publié à Pékin : 400 CNY pour moins d'un an, 800 CNY pour 1 à 3 ans.", "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm" },
+    { "titre": "Carte d'arrivée", "texte": "Le site du centre de visa renvoie vers la carte d'arrivée en ligne de l'administration nationale de l'immigration. Elle peut être remplie en ligne avant le passage de la frontière.", "source": "https://s.nia.gov.cn/ArrivalCardFillingPC/entry-registation-home" },
+    { "titre": "Logement et assurance des étudiants", "texte": "La bourse complète du gouvernement chinois couvre le logement sur le campus et l'assurance médicale. Sans bourse, l'université facture l'assurance : par exemple 800 CNY par an à l'université du Shandong.", "source": "https://www.istudy.sdu.edu.cn/English/Fees1.htm" },
+    { "titre": "Paiements au quotidien", "texte": "En Chine, on paie presque partout avec le téléphone. Le site du centre de visa renvoie vers Alipay, qui accepte les cartes bancaires étrangères.", "source": "https://www.alipayplus.com/pay-in-the-chinese-mainland" },
+    { "titre": "Travail pendant les études", "texte": "Le visa d'études ne donne pas le droit de travailler librement. Toute activité payée sans autorisation est illégale.", "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm" }
+  ],
+  "points_incertains": [
+    "Tarifs de visa après le 31 décembre 2026 : l'ambassade applique un tarif réduit « jusqu'au 31 décembre 2026 » (37 500 F CFA pour une entrée). Aucune annonce de prolongation ni de nouveau tarif pour 2027 n'a été trouvée au 15 novembre 2026.",
+    "Barème des frais de service du centre (72 000, 108 000 et 144 000 F CFA) : le document date du 18 avril 2024, « jusqu'à nouvel ordre ». Il est toujours le seul lié depuis la page des frais du centre en novembre 2026, mais il n'a pas été réédité.",
+    "Délai du visa : 4 jours ouvrables selon la notice de l'ambassade du 8 mai 2026. Le site du centre de visa donne 5 jours (normal) et 4 jours (express) sur une page, 4 et 3 jours sur une autre, et 7 jours dans l'avis d'ouverture de 2024. La notice de l'ambassade ne mentionne plus de service urgent, alors que le barème en prévoit un.",
+    "Certificat médical : l'ambassade exige qu'il soit délivré par « l'équipe médicale chinoise au Cameroun », sans donner d'adresse, de formulaire ni de prix. La presse situe cette équipe à Yaoundé et à Mbalmayo. Lieu exact, horaires et tarif à demander au centre de visa ou à l'ambassade.",
+    "Visa L : la liste de l'ambassade numérote à la fois la réservation de vol et d'hôtel, la lettre d'invitation d'une agence de tourisme chinoise et l'assurance. Il n'est pas précisé si l'invitation est obligatoire pour un touriste qui voyage seul avec ses réservations.",
+    "Lettre d'invitation de type PU ou TE et lettre d'invitation confirmée pour un premier voyage : exigence écrite par l'ambassade, mais la marche à suivre et le délai côté chinois ne sont pas décrits.",
+    "Foire de Canton : les dates de 2026 et de 2027 viennent de sites de voyage, le site officiel n'a pas pu être lu. Les dates de la 141e édition (printemps 2027) restent à confirmer, ainsi que la gratuité du badge d'acheteur.",
+    "Bourses du gouvernement chinois pour 2026/2027 et 2027/2028 au Cameroun : seul le communiqué du MINESUP pour 2025/2026 (13 bourses) a été trouvé. Nombre de bourses, date limite et lieu de dépôt du dossier pour les années suivantes non trouvés.",
+    "Allocation de la bourse du gouvernement chinois en licence : 2 500 CNY par mois selon de nombreux sites, non relue sur une page officielle. Les montants de 3 000 CNY (master) et 3 500 CNY (doctorat) sont confirmés par une page officielle de province.",
+    "Bourse des professeurs internationaux de chinois : conditions (âge, score HSK, dates) différentes selon l'université d'accueil. Elles viennent d'extraits de recherche d'avis d'universités chinoises (Hubei, Changsha, SUFE) : les pages n'ont pas pu être ouvertes directement. Montant de l'allocation non confirmé par une page officielle. Le format du CV chinois vient du guide d'une école de langue, pas d'une source officielle.",
+    "HSK au Cameroun : dates, frais et liste exacte des centres d'examen 2026-2027 non publiés en ligne. La présence de sites à Douala et à Maroua vient d'articles de presse non datés.",
+    "Niveau HSK exigé pour une filière en chinois : fixé par chaque université. Le niveau 4 est le plus souvent cité, sans règle nationale relue.",
+    "Permis de séjour : le tarif de 400 CNY (moins d'un an) a été lu sur le site officiel de Pékin. Celui de 800 CNY (1 à 3 ans) vient du même site, par un extrait de recherche. Le contrôle médical à l'arrivée et son prix varient selon la ville.",
+    "Permis de travail : la règle « licence et 2 ans d'expérience » pour la catégorie B, l'âge limite de 60 ans et le délai de 15 jours après l'entrée viennent de guides spécialisés. Le texte officiel (notice n° 40 de 2017) n'a pas pu être relu directement. Les seuils de points (85 et 60) sont confirmés par le site officiel de Shanghai.",
+    "Postes de professeur de langue : la règle selon laquelle un étranger enseigne en principe sa langue maternelle, et la liste des pays acceptés pour l'anglais, n'ont pas été relues sur un texte officiel. L'avertissement sur les offres de professeur d'anglais repose sur la pratique connue, pas sur une source vérifiée ce jour.",
+    "Convention Apostille : le Cameroun n'apparaît dans aucune annonce d'adhésion jusqu'en 2026, d'où la légalisation consulaire. À revérifier sur le tableau de la Conférence de La Haye (https://www.hcch.net/fr/instruments/conventions/status-table/?cid=41).",
+    "Nouveau visa K pour les jeunes diplômés en sciences et technologies, annoncé par la Chine en 2025 : il ne figure pas dans la liste des visas du centre de Yaoundé ni dans la notice de l'ambassade. Conditions et possibilité de dépôt au Cameroun non confirmées.",
+    "Vols : aucun vol direct Cameroun - Chine n'a été trouvé. Les prix d'Ethiopian Airlines sont des prix d'appel relevés pour l'été 2026.",
+    "Délais réels, motifs de refus fréquents et témoignages de Camerounais : les recherches YouTube et Reddit étaient limitées le jour de la vérification. Les motifs de refus listés viennent des exigences écrites de l'ambassade et du centre."
+  ]
+}

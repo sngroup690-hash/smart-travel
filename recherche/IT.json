@@ -1,0 +1,555 @@
+{
+  "code": "IT",
+  "nom": "Italie",
+  "verifie_le": "2026-11-15",
+  "devise": "EUR",
+  "parcours": [
+    {
+      "projet": "ETUDES",
+      "nom_visa": "Visa national (type D) pour études : inscription universitaire",
+      "resume": "Pour un bachelier ou un diplômé qui veut entrer dans une université italienne. Tout passe par une préinscription gratuite sur le portail Universitaly, validée par l'université, puis par un dépôt en personne au centre BLS de Yaoundé ou de Douala. Deux difficultés réelles : la preuve de ressources est passée à 10 179,85 EUR par an pour 2026-2027 et 2027-2028 (6 947,33 EUR l'année précédente), et les rendez-vous étudiants de BLS sont limités : au 15 novembre 2026, BLS annonce qu'ils sont complets jusqu'à la date limite du 30 novembre 2026.",
+      "conditions": [
+        "Avoir une préinscription sur Universitaly validée par l'université (admission sans réserve).",
+        "Avoir un diplôme de fin d'études secondaires obtenu après au moins 12 ans de scolarité (baccalauréat ou GCE Advanced Level), ou une licence pour entrer en master.",
+        "La série du baccalauréat doit donner accès au même type d'études au Cameroun : un bac A n'est pas accepté pour la médecine ou l'ingénierie.",
+        "Faire attester le diplôme : attestations de comparabilité et de vérification du CIMEA, ou déclaration de valeur de l'ambassade, selon ce que demande l'université.",
+        "Prouver 10 179,85 EUR de ressources par année, d'origine claire et traçable, à son nom ou au nom de la famille (parent jusqu'au 4e degré).",
+        "Ajouter l'argent du retour au pays, ou montrer une réservation de billet retour.",
+        "Avoir un logement en Italie (déclaration de logement et lettre d'engagement). Une simple candidature à une résidence universitaire ne compte pas.",
+        "Avoir une assurance maladie d'au moins 30 000 EUR pour l'hospitalisation d'urgence et le rapatriement.",
+        "Présenter un certificat d'italien de niveau B2, ou d'anglais de niveau B2 si le cours est en anglais.",
+        "Passeport valable au moins 15 mois.",
+        "Déposer la demande de visa au plus tard le 30 novembre 2026 pour l'année 2026-2027, et le 31 octobre 2027 pour l'année 2027-2028. L'université peut fixer une date plus tôt."
+      ],
+      "preuve_fonds": {
+        "montant": 10179.85,
+        "devise": "EUR",
+        "detail": "Par année d'études, pour 2026-2027 et 2027-2028. Argent personnel de préférence, sinon de la famille (parent jusqu'au 4e degré). L'ambassade vérifie d'où vient l'argent, les mouvements du compte et si le montant est cohérent avec les revenus de la famille. Une bourse compte seulement si elle est déjà attribuée par écrit : une simple candidature à la bourse régionale ne compte pas. Il faut ajouter le prix du retour.",
+        "source": "https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf"
+      },
+      "frais_visa": {
+        "montant": 50,
+        "devise": "EUR",
+        "detail": "Visa national pour études, payé 33 000 XAF. S'ajoutent les frais de service obligatoires de BLS : 9 000 XAF. L'ambassade précise qu'il n'existe aucun autre frais obligatoire.",
+        "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de service obligatoires du centre BLS", "montant": 9000, "devise": "XAF", "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/" },
+        { "libelle": "CIMEA : attestations de comparabilité et de vérification du diplôme (60 jours ouvrés)", "montant": 300, "devise": "EUR", "source": "https://cimea-diplome.it/page-services" },
+        { "libelle": "CIMEA : supplément pour la procédure urgente (30 jours ouvrés)", "montant": 100, "devise": "EUR", "source": "https://cimea-diplome.it/page-faq" },
+        { "libelle": "Déclaration de valeur à l'ambassade : gratuite pour des études prouvées. Payante sinon, par déclaration", "montant": 44000, "devise": "XAF", "source": "https://ambyaounde.esteri.it/it/italia-e-camerun/diplomazia-culturale/studiare-in-italia/dichiarazioni-di-valore/" },
+        { "libelle": "Permis de séjour : contribution pour un titre de plus de 3 mois à 1 an", "montant": 40, "devise": "EUR", "source": "https://www.poliziadistato.it/articolo/225" },
+        { "libelle": "Permis de séjour : fabrication de la carte électronique", "montant": 30.46, "devise": "EUR", "source": "https://www.poste.it/guida-rilascio-e-rinnovo-permesso-di-soggiorno" },
+        { "libelle": "Permis de séjour : envoi du dossier au bureau de poste", "montant": 30, "devise": "EUR", "source": "https://www.poste.it/guida-rilascio-e-rinnovo-permesso-di-soggiorno" },
+        { "libelle": "Permis de séjour : timbre fiscal (marca da bollo)", "montant": 16, "devise": "EUR", "source": "https://www.poste.it/guida-rilascio-e-rinnovo-permesso-di-soggiorno" }
+      ],
+      "delai_jours": {
+        "officiel": 90,
+        "terrain": null,
+        "detail": "La loi donne jusqu'à 90 jours à l'ambassade pour un visa national. Le vrai blocage est avant : obtenir un rendez-vous étudiant à BLS. La demande de rendez-vous se fait par courriel et les créneaux sont limités.",
+        "source": "https://www.esteri.it/it/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/termini_rilascio_visti/"
+      },
+      "test_langue": "Certificat d'italien de niveau B2 au moins (CILS, CELI, PLIDA, CERT.IT), ou certificat d'anglais de niveau B2 si le cours est donné en anglais. Des centres privés au Cameroun préparent à ces examens d'italien et les organisent. Selon la filière, un test d'admission s'ajoute : TOLC ou CEnT-S (ingénierie, sciences, économie), IMAT pour la médecine en anglais (session 2026 tenue fin septembre 2026).",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir sa filière et vérifier son diplôme",
+          "description": "Chercher les cours sur Universitaly et sur les sites des universités. Vérifier que la série de son baccalauréat ouvre la même filière au Cameroun. Noter les dates limites propres à chaque université : elles sont souvent en juin ou juillet, bien avant la date limite du visa.",
+          "documents": ["Baccalauréat ou GCE A Level", "Relevés de notes", "Licence pour un master"],
+          "ou": "https://www.universitaly.it",
+          "cout": { "montant": null, "devise": "", "source": "https://www.universitaly.it" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Obtenir le certificat de langue",
+          "description": "Suivre des cours dans un centre qui a une convention avec Pérouse (CELI), Sienne (CILS), la Société Dante Alighieri (PLIDA) ou Rome Trois (CERT.IT), puis passer l'examen de niveau B2. Pour un cours en anglais, obtenir un certificat d'anglais B2.",
+          "documents": ["Pièce d'identité", "Frais d'examen du centre"],
+          "ou": "Centres de langue italienne au Cameroun (liste de l'ambassade)",
+          "cout": { "montant": null, "devise": "", "source": "https://ambyaounde.esteri.it/it/italia-e-camerun/diplomazia-culturale/studiare-in-italia/corsi-di-lingua/" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Passer le test d'admission si la filière en demande un",
+          "description": "Certaines filières exigent un test : TOLC ou CEnT-S (en ligne, en anglais pour le CEnT-S), IMAT pour la médecine en anglais. S'inscrire sur le site de l'organisme et garder l'attestation de résultat.",
+          "documents": ["Passeport", "Compte sur le site du test"],
+          "ou": "En ligne ou dans un centre d'examen",
+          "cout": { "montant": null, "devise": "", "source": "https://www.universitaly.it" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Faire la préinscription sur Universitaly",
+          "description": "Créer son compte, remplir la demande de préinscription pour une seule université et un seul cours, joindre les documents. L'université examine le dossier puis valide. Sans validation, pas de rendez-vous de visa. À partir de 2026-2027, chaque université ne peut valider qu'un nombre limité de dossiers : le nombre de places pour étrangers plus 20 %.",
+          "documents": ["Passeport", "Diplômes et relevés", "Photo", "Certificat de langue"],
+          "ou": "https://www.universitaly.it",
+          "cout": { "montant": 0, "devise": "EUR", "source": "https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Faire attester son diplôme",
+          "description": "Demander à l'université ce qu'elle accepte. Soit le CIMEA, en ligne sur la plateforme Diplome (le Cameroun relève du service « comparabilité et vérification »). Soit la déclaration de valeur de l'ambassade : écrire à culturale.yaounde@esteri.it. L'ambassade vérifie d'abord l'authenticité du diplôme, ce qui peut être long.",
+          "documents": ["Diplôme et relevés originaux", "Traductions en italien", "Passeport"],
+          "ou": "En ligne (CIMEA) ou ambassade d'Italie à Yaoundé",
+          "cout": { "montant": 300, "devise": "EUR", "source": "https://cimea-diplome.it/page-services" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Préparer les ressources, le logement et l'assurance",
+          "description": "Réunir 10 179,85 EUR sur un compte au nom de l'étudiant ou d'un proche parent, avec les justificatifs de revenus de la famille. Obtenir une déclaration de logement en Italie et une assurance d'au moins 30 000 EUR.",
+          "documents": ["Relevés bancaires", "Bulletins de paie ou titres de propriété des parents", "Déclaration de logement et lettre d'engagement", "Attestation d'assurance", "Réservation du billet d'avion"],
+          "ou": "Banque et assureur au Cameroun",
+          "cout": { "montant": null, "devise": "", "source": "https://ambyaounde.esteri.it/wp-content/uploads/2026/08/VISA-ETUDES-INSCRIPTION-UNIVERSITAIRE_FR_EN.pdf" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Demander le rendez-vous étudiant à BLS par courriel",
+          "description": "Écrire à l'adresse étudiante de son centre BLS avec son nom complet, son numéro de passeport, son téléphone et sa catégorie (étudiant normal, master avec lettre de bourse, médecine en anglais). L'envoi du courriel ne vaut pas rendez-vous : attendre la réponse de BLS. Ne pas se présenter au centre sans convocation. Le rendez-vous est gratuit.",
+          "documents": ["Passeport", "Certificat de préinscription Universitaly validée"],
+          "ou": "yaoundestudentsupport@blsinternational.net ou doualastudentsupport@blsinternational.net",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://www.blsitalyvisa.com/cameroon/" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Déposer le dossier en personne",
+          "description": "Apporter deux jeux de documents dans l'ordre de la liste de l'ambassade : les originaux, et les photocopies au format A4. Payer le visa et les frais de service. L'ambassade peut convoquer à un entretien et demander d'autres pièces.",
+          "documents": ["Formulaire de visa D signé", "Photo 3,5 x 4 cm sur fond blanc", "Passeport valable 15 mois au moins et copie", "Copie de la carte d'identité", "Acte de naissance", "Livret de famille ou certificat de vie collective", "Preuve de ressources et justificatifs de la famille", "Logement et lettre d'engagement", "Copie du diplôme", "Certificat de langue B2", "Certificat de préinscription", "Assurance de 30 000 EUR au moins", "Réservation du billet"],
+          "ou": "BLS Yaoundé : rez-de-chaussée, Y-Building, rue 1775, Nouvelle Route Bastos. BLS Douala : centre commercial L'Atrium, immeuble Spar, 1er étage, bureau BT 10-11. Dépôt du lundi au vendredi, de 9 h à 14 h.",
+          "cout": { "montant": 50, "devise": "EUR", "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/" }
+        },
+        {
+          "ordre": 9,
+          "titre": "Demander le permis de séjour à l'arrivée",
+          "description": "Dans les 8 jours ouvrés après l'entrée en Italie, retirer le dossier (kit) dans un bureau de poste qui a un guichet « Sportello Amico », le remplir et l'envoyer. Aller ensuite au rendez-vous de la préfecture de police (Questura) pour les empreintes. Total pour un premier permis d'un an au plus : 116,46 EUR.",
+          "documents": ["Passeport avec le visa", "Copie de l'assurance", "Preuve d'inscription à l'université", "Timbre fiscal de 16 EUR", "Reçu du paiement postal"],
+          "ou": "Bureau de poste puis Questura de la ville d'études",
+          "cout": { "montant": 116.46, "devise": "EUR", "source": "https://www.poliziadistato.it/articolo/225" }
+        },
+        {
+          "ordre": 10,
+          "titre": "Finir l'inscription et demander la bourse régionale",
+          "description": "Terminer l'inscription à l'université avec les originaux. Demander la bourse du droit aux études (DSU) auprès de l'organisme de la région : elle dépend des revenus de la famille. Les dates sont courtes et tombent en été : au Piémont, du 22 juillet au 4 septembre 2026 pour 2026-2027.",
+          "documents": ["Documents sur les revenus et les biens de la famille, traduits", "Permis de séjour ou reçu de la demande", "Contrat de logement"],
+          "ou": "Université et organisme régional (EDISU, DiSCo, ER.GO et autres)",
+          "cout": { "montant": null, "devise": "", "source": "https://www.edisu.piemonte.it/sites/default/files/schede-informative-borse-e-contributi-documenti/bando-20262027/Step_by_step_Primi_anni_2026_27.pdf" }
+        }
+      ],
+      "motifs_refus": [
+        "Dossier incomplet au dépôt : l'ambassade écrit qu'un dossier incomplet peut entraîner le refus.",
+        "Ressources dont l'origine n'est pas claire, ou sans rapport avec les revenus de la famille.",
+        "Document faux ou falsifié.",
+        "Préinscription non validée par l'université, ou admission avec réserve.",
+        "Logement non prouvé.",
+        "Série du baccalauréat qui ne donne pas accès à la filière choisie.",
+        "Doute sur le projet d'études et sur le retour (risque migratoire)."
+      ],
+      "conseils_terrain": [
+        { "texte": "Avis de BLS du 1er septembre 2026 : les demandes de rendez-vous étudiants se font seulement par courriel. Les catégories « infirmier » et « médecine en italien » sont fermées. Un autre avis indique que tous les créneaux étudiants sont complets jusqu'à la dernière date. Pour la rentrée 2027-2028, demander le rendez-vous dès que l'université valide la préinscription.", "source": "https://www.blsitalyvisa.com/cameroon/" },
+        { "texte": "Le rendez-vous est toujours gratuit. L'ambassade demande de lui signaler toute personne qui vend un rendez-vous. La demande se dépose seulement en personne : un envoi par courriel ne vaut pas dépôt.", "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/" },
+        { "texte": "La bourse régionale se demande après l'admission et ne compte pas dans la preuve de ressources tant qu'elle n'est pas attribuée. Il faut donc avoir la somme complète au moment du visa.", "source": "https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf" },
+        { "texte": "La déclaration de valeur est gratuite seulement si le motif d'études est prouvé. La vérification du diplôme par l'ambassade peut prendre longtemps, surtout pour un diplôme universitaire : s'y prendre plusieurs mois avant.", "source": "https://ambyaounde.esteri.it/it/italia-e-camerun/diplomazia-culturale/studiare-in-italia/dichiarazioni-di-valore/" },
+        { "texte": "Le ministère italien des Affaires étrangères offre des bourses pour le master et le doctorat aux étudiants du Cameroun (moins de 28 ans pour le master, B2 en italien si le cours est en italien). Pour 2026-2027, les candidatures fermaient le 26 mars 2026.", "source": "https://ambyaounde.esteri.it/it/news/dall_ambasciata/2026/03/borse-per-studi-post-universitari-aa-2026-27/" }
+      ],
+      "arnaques": [
+        "Vente de rendez-vous BLS par des intermédiaires devant le centre ou sur WhatsApp : le rendez-vous est gratuit et BLS ne demande jamais d'argent liquide pour l'avancer.",
+        "Faux relevés bancaires ou « caution bancaire » louée pour quelques jours : l'ambassade regarde les mouvements du compte et les revenus de la famille.",
+        "Agence qui promet une « admission garantie » ou une bourse garantie contre paiement : la préinscription sur Universitaly est gratuite et se fait soi-même.",
+        "Paiement demandé sur un compte personnel au nom de BLS ou de l'ambassade : signaler à antifraud@blsinternational.net.",
+        "Faux diplômes ou faux certificats de langue : le CIMEA et l'ambassade vérifient l'authenticité auprès de l'établissement."
+      ],
+      "sources_officielles": [
+        "https://www.universitaly.it",
+        "https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf",
+        "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/",
+        "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/",
+        "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/",
+        "https://ambyaounde.esteri.it/wp-content/uploads/2026/08/VISA-ETUDES-INSCRIPTION-UNIVERSITAIRE_FR_EN.pdf",
+        "https://www.blsitalyvisa.com/cameroon/",
+        "https://ambyaounde.esteri.it/it/italia-e-camerun/diplomazia-culturale/studiare-in-italia/dichiarazioni-di-valore/",
+        "https://cimea-diplome.it/page-services",
+        "https://www.poliziadistato.it/articolo/225",
+        "https://www.poste.it/guida-rilascio-e-rinnovo-permesso-di-soggiorno"
+      ]
+    },
+    {
+      "projet": "TRAVAIL",
+      "nom_visa": "Visa national (type D) pour travail salarié, après autorisation (nulla osta) demandée par l'employeur",
+      "resume": "En Italie, c'est l'employeur qui demande l'autorisation de travail (nulla osta) ; le travailleur ne peut rien déposer seul. La grande voie est le decreto flussi : 164 850 entrées en 2026, 165 850 en 2027, 166 850 en 2028. Mais le Cameroun n'est pas dans la liste des pays admis pour le travail salarié ordinaire ni pour le travail saisonnier (agriculture, tourisme). Pour un Camerounais qualifié, la voie réaliste est donc hors quotas : la Carte bleue européenne (diplôme de 3 ans ou 5 ans d'expérience, contrat d'au moins 6 mois, salaire élevé). Autre voie qui marche : venir étudier, puis transformer le permis d'études en permis de travail. La voie « aide à domicile » des quotas reste à confirmer pour les Camerounais.",
+      "conditions": [
+        "Avoir un employeur en Italie prêt à faire la demande de nulla osta au guichet unique de l'immigration (Sportello Unico per l'Immigrazione), par le portail ALI.",
+        "Decreto flussi, travail salarié non saisonnier (76 200 places par an) : 25 000 places réservées aux citoyens de pays qui ont un accord avec l'Italie. La liste comprend la Côte d'Ivoire, le Sénégal, le Mali, le Niger, le Nigeria, le Ghana, la Gambie, l'Éthiopie, et le Kenya à partir de 2027. Le Cameroun n'y est pas.",
+        "Decreto flussi, travail saisonnier (88 000 places en 2026, 89 000 en 2027) : réservé aux mêmes pays. Fermé aux Camerounais.",
+        "Decreto flussi, aide à domicile (13 600 places en 2026, 14 000 en 2027) : des sources spécialisées disent qu'il n'y a pas de condition de nationalité. Non confirmé sur un texte officiel.",
+        "Carte bleue européenne (hors quotas, toute l'année) : diplôme d'au moins 3 ans ou 5 ans d'expérience dans le métier, offre ferme ou contrat d'au moins 6 mois, salaire annuel brut au-dessus du seuil légal et conforme à la convention collective.",
+        "Présenter le nulla osta, le contrat ou la proposition de contrat, un CV et les documents de l'entreprise au dépôt du visa.",
+        "Prouver un logement en Italie s'il n'est pas fourni par l'employeur."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "EUR",
+        "detail": "Aucune somme n'est demandée au travailleur. C'est l'employeur qui doit prouver sa solidité (extrait du registre du commerce, bilans, déclarations fiscales). Pour être admis aux quotas, hors aide à domicile, l'employeur doit avoir un revenu ou un chiffre d'affaires d'au moins 30 000 EUR par an.",
+        "source": "https://ambyaounde.esteri.it/wp-content/uploads/2026/08/Visto-per-LAVORO-SUBORDINATO-ita.rev_.pdf"
+      },
+      "frais_visa": {
+        "montant": 116,
+        "devise": "EUR",
+        "detail": "Visa national de type D, payé 77 000 XAF. S'ajoutent les frais de service de BLS : 9 000 XAF.",
+        "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de service obligatoires du centre BLS", "montant": 9000, "devise": "XAF", "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/" },
+        { "libelle": "Déclaration de valeur du diplôme à l'ambassade, pour un motif de travail (par déclaration, hors copies et traductions)", "montant": 44000, "devise": "XAF", "source": "https://ambyaounde.esteri.it/it/italia-e-camerun/diplomazia-culturale/studiare-in-italia/dichiarazioni-di-valore/" },
+        { "libelle": "Permis de séjour : contribution pour un titre de plus d'1 an à 2 ans (40 EUR pour 1 an au plus)", "montant": 50, "devise": "EUR", "source": "https://www.poliziadistato.it/articolo/225" },
+        { "libelle": "Permis de séjour : carte électronique (30,46 EUR), envoi postal (30 EUR) et timbre fiscal (16 EUR)", "montant": 76.46, "devise": "EUR", "source": "https://www.poste.it/guida-rilascio-e-rinnovo-permesso-di-soggiorno" }
+      ],
+      "delai_jours": {
+        "officiel": 30,
+        "terrain": null,
+        "detail": "30 jours pour le visa de travail salarié dans les quotas, 90 jours pour les autres visas nationaux. Ce délai court après le nulla osta, dont le délai de délivrance n'a pas pu être relevé. Pour les quotas 2027 : préparation des demandes du 23 octobre au 7 décembre 2026, envoi le 12 janvier 2027 (agriculture), le 9 février (tourisme), le 16 février (salarié non saisonnier) et le 18 février (aide à domicile), puis jusqu'au 31 décembre 2027 tant qu'il reste des places.",
+        "source": "https://www.lavoro.gov.it/node/43439"
+      },
+      "test_langue": "Aucun test de langue n'est exigé pour le visa de travail. En pratique, l'italien est demandé par presque tous les employeurs. Les métiers réglementés (santé, enseignement) demandent la reconnaissance du diplôme et la maîtrise de l'italien.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Vérifier quelle voie est ouverte à sa nationalité",
+          "description": "Lire la circulaire annuelle des quotas : le Cameroun n'est pas dans la liste des pays admis au travail salarié ordinaire ni au travail saisonnier. Regarder si son profil permet la Carte bleue européenne (diplôme de 3 ans ou 5 ans d'expérience).",
+          "documents": ["Diplômes", "Attestations de travail"],
+          "ou": "https://www.lavoro.gov.it/node/43439",
+          "cout": { "montant": null, "devise": "", "source": "https://www.lavoro.gov.it/documenti-e-norme/normativa/CC-7185-del-01102026" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Préparer son CV Europass et faire attester son diplôme",
+          "description": "Rédiger le CV au format Europass, en italien ou en anglais. Pour la Carte bleue, demander la déclaration de valeur du diplôme à l'ambassade (culturale.yaounde@esteri.it) : la vérification du diplôme peut être longue.",
+          "documents": ["Diplôme et relevés", "Traductions en italien", "Lettres de référence des anciens employeurs"],
+          "ou": "En ligne et ambassade d'Italie à Yaoundé",
+          "cout": { "montant": 44000, "devise": "XAF", "source": "https://ambyaounde.esteri.it/it/italia-e-camerun/diplomazia-culturale/studiare-in-italia/dichiarazioni-di-valore/" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Trouver un employeur en Italie",
+          "description": "Postuler directement auprès des entreprises et sur les portails d'emploi. Vérifier que l'entreprise existe vraiment : numéro d'immatriculation, site, adresse, personnes joignables. Passer les entretiens en visioconférence.",
+          "documents": ["CV Europass", "Lettre de motivation"],
+          "ou": "EURES et sites d'emploi italiens",
+          "cout": { "montant": null, "devise": "", "source": "https://eures.europa.eu" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Laisser l'employeur demander le nulla osta",
+          "description": "L'employeur dépose la demande au guichet unique de l'immigration, par le portail ALI du ministère de l'Intérieur. Pour la Carte bleue, la demande se fait toute l'année. Pour les quotas, elle se prépare à l'avance puis s'envoie le jour fixé (click day), et les places partent en quelques minutes.",
+          "documents": ["Copie du passeport envoyée à l'employeur", "Diplôme attesté", "Proposition de contrat"],
+          "ou": "https://portaleservizi.dlci.interno.it/",
+          "cout": { "montant": null, "devise": "", "source": "https://www.lavoro.gov.it/node/43439" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Recevoir le nulla osta et prendre rendez-vous",
+          "description": "Quand le nulla osta est délivré, l'employeur en envoie une copie. Prendre soi-même rendez-vous sur le site de BLS pour déposer la demande de visa.",
+          "documents": ["Nulla osta", "Passeport"],
+          "ou": "https://www.blsitalyvisa.com/cameroon/",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Déposer la demande de visa de travail",
+          "description": "Apporter deux jeux de documents (originaux et copies A4) dans l'ordre de la liste de l'ambassade. L'ambassade vérifie que l'entreprise est réelle et que le contrat respecte la convention collective. Elle peut convoquer à un entretien.",
+          "documents": ["Formulaire de visa D signé", "Photo 3,5 x 4 cm", "Passeport avec deux pages vierges", "Acte de naissance, et acte de mariage si marié", "Nulla osta", "CV et preuves de formation", "Extrait du registre du commerce et bilans de l'entreprise", "Contrat ou proposition de contrat avec poste, horaires, lieu et salaire", "Explications sur la situation de famille et de logement au pays", "Preuve de logement en Italie", "Réservation du billet"],
+          "ou": "BLS Yaoundé (Y-Building, rue 1775, Nouvelle Route Bastos) ou BLS Douala (centre commercial L'Atrium, immeuble Spar, 1er étage)",
+          "cout": { "montant": 116, "devise": "EUR", "source": "https://ambyaounde.esteri.it/wp-content/uploads/2026/08/Visto-per-LAVORO-SUBORDINATO-ita.rev_.pdf" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Entrer en Italie et demander le permis de séjour",
+          "description": "Dans les 8 jours après l'entrée, suivre les instructions du guichet unique de l'immigration pour le contrat de séjour, puis envoyer la demande de permis de séjour par la poste et aller au rendez-vous de la Questura.",
+          "documents": ["Passeport avec le visa", "Nulla osta", "Contrat de travail", "Preuve de logement", "Timbre fiscal de 16 EUR"],
+          "ou": "Guichet unique de l'immigration, bureau de poste, Questura",
+          "cout": { "montant": null, "devise": "", "source": "https://www.poste.it/guida-rilascio-e-rinnovo-permesso-di-soggiorno" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Obtenir son numéro fiscal et s'inscrire à la santé",
+          "description": "Demander le numéro fiscal (codice fiscale), nécessaire pour le contrat, la banque et le logement. S'inscrire ensuite au service de santé de sa ville et à la mairie de résidence.",
+          "documents": ["Passeport", "Reçu de la demande de permis de séjour", "Contrat de travail"],
+          "ou": "Agenzia delle Entrate, service de santé local, mairie",
+          "cout": { "montant": null, "devise": "", "source": "https://www.agenziaentrate.gov.it" }
+        }
+      ],
+      "motifs_refus": [
+        "Pas de nulla osta, ou nulla osta annulé après contrôle de l'employeur.",
+        "Entreprise sans activité réelle ou sans moyens de payer le salaire.",
+        "Contrat non conforme à la convention collective (salaire, horaires).",
+        "Nationalité non admise dans le quota demandé.",
+        "Dossier incomplet ou documents d'état civil douteux.",
+        "Doute sur la réalité de l'embauche après l'entretien."
+      ],
+      "conseils_terrain": [
+        { "texte": "La circulaire du 1er octobre 2026 pour les quotas 2027 ajoute le Kenya à la liste des pays. Le Cameroun n'y est toujours pas. Toute offre de « place decreto flussi » en agriculture, hôtellerie ou industrie faite à un Camerounais doit être tenue pour suspecte.", "source": "https://www.lavoro.gov.it/documenti-e-norme/normativa/CC-7185-del-01102026" },
+        { "texte": "Près de Naples, des travailleurs étrangers racontent avoir payé jusqu'à 15 000 EUR à des intermédiaires pour un emploi dans une entreprise qui n'existait pas. Arrivés avec un vrai visa, ils se sont retrouvés sans contrat et sans permis.", "source": "https://www.ilpost.it/2026/01/27/decreto-flussi-truffati-napoli/" },
+        { "texte": "Seuil de salaire de la Carte bleue en Italie : environ 36 300 EUR brut par an d'après un cabinet spécialisé (ancien seuil : environ 35 500 EUR). Contrat ou offre d'au moins 6 mois.", "source": "https://arlettipartners.com/it/carta-blu-ue-aggiornata-la-soglia-retributiva-minima/" },
+        { "texte": "L'ambassade demande au dépôt les bilans et la preuve d'activité réelle de l'entreprise (site, photos des locaux, licences). Demander ces documents à l'employeur dès la promesse d'embauche : un employeur sérieux les fournit sans difficulté.", "source": "https://ambyaounde.esteri.it/wp-content/uploads/2026/08/Visto-per-LAVORO-SUBORDINATO-ita.rev_.pdf" }
+      ],
+      "arnaques": [
+        "Vente de nulla osta ou de « contrat decreto flussi » : la demande est gratuite pour le travailleur et seul un vrai employeur peut la déposer. Les montants demandés par les réseaux vont de quelques milliers d'euros à 15 000 EUR.",
+        "Entreprise fictive : le visa est délivré, mais à l'arrivée l'employeur n'existe pas ou refuse de signer. Le travailleur se retrouve sans papiers. En Campanie, moins de 3 % des personnes entrées par les quotas signaient un contrat, selon la présidente du Conseil italien.",
+        "Offre saisonnière (récolte, hôtel) proposée à un Camerounais : sa nationalité n'est pas admise dans ce quota.",
+        "Intermédiaire qui garde le passeport ou réclame une part du salaire.",
+        "Vente de rendez-vous BLS : le rendez-vous est gratuit."
+      ],
+      "sources_officielles": [
+        "https://www.lavoro.gov.it/node/43439",
+        "https://www.lavoro.gov.it/documenti-e-norme/normativa/CC-7185-del-01102026",
+        "https://www.gazzettaufficiale.it/eli/id/2025/10/15/25A05656/sg",
+        "https://portaleservizi.dlci.interno.it/",
+        "https://ambyaounde.esteri.it/wp-content/uploads/2026/08/Visto-per-LAVORO-SUBORDINATO-ita.rev_.pdf",
+        "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/",
+        "https://www.esteri.it/it/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/termini_rilascio_visti/",
+        "https://www.poliziadistato.it/articolo/225"
+      ]
+    },
+    {
+      "projet": "LANGUE",
+      "nom_visa": "Visa pour études : cours de langue italienne (type D au-delà de 90 jours, type C jusqu'à 90 jours)",
+      "resume": "Ce visa existe en Italie, mais l'ambassade à Yaoundé ne publie aucune liste de pièces pour un cours de langue : il faut lui écrire avant de s'inscrire dans une école. Pour un Camerounais, la voie la plus sûre et la moins chère est d'apprendre l'italien au Cameroun, d'y passer le CILS, le CELI ou le PLIDA, puis de partir avec un visa d'études universitaires.",
+      "conditions": [
+        "Être inscrit à un cours de langue en Italie, avec une attestation qui donne la durée, le programme et le certificat préparé.",
+        "Montrer sa formation déjà acquise au pays.",
+        "Avoir une assurance maladie d'au moins 30 000 EUR.",
+        "Prouver des ressources suffisantes pour le séjour (barème du Tableau A de la directive du 1er mars 2000), par des relevés bancaires et des bulletins de paie.",
+        "Prouver un logement et le billet aller-retour.",
+        "Ces conditions sont celles publiées par l'ambassade d'Italie à Abidjan. L'ambassade à Yaoundé peut en demander d'autres."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "EUR",
+        "detail": "Montant fixé par le Tableau A de la directive du ministère de l'Intérieur du 1er mars 2000, selon la durée du séjour. La page officielle du barème était protégée par un contrôle anti-robot le jour de la recherche : montant non relevé.",
+        "source": "https://ambabidjan.esteri.it/wp-content/uploads/2026/05/Studio-corso-di-lingua.pdf"
+      },
+      "frais_visa": {
+        "montant": 50,
+        "devise": "EUR",
+        "detail": "Visa national pour études (cours de plus de 90 jours), payé 33 000 XAF, plus 9 000 XAF de frais BLS. Pour un cours de 90 jours au plus : visa Schengen à 90 EUR (60 000 XAF) ; les élèves et étudiants en court séjour d'études en sont dispensés selon l'ambassade.",
+        "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de service obligatoires du centre BLS", "montant": 9000, "devise": "XAF", "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/" }
+      ],
+      "delai_jours": {
+        "officiel": 90,
+        "terrain": null,
+        "detail": "Jusqu'à 90 jours pour un visa national. Pour un visa Schengen de court séjour : 15 jours, portés à 45 jours dans certains cas.",
+        "source": "https://www.esteri.it/it/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/termini_rilascio_visti/"
+      },
+      "test_langue": "Aucun test n'est exigé pour s'inscrire à un cours de langue. Les certificats reconnus à viser sont le CILS (Sienne), le CELI (Pérouse), le PLIDA (Dante Alighieri) et le CERT.IT (Rome Trois). Le niveau B2 est celui demandé ensuite pour l'université.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Commencer l'italien au Cameroun",
+          "description": "S'inscrire dans un centre qui a une convention avec l'un des quatre organismes italiens. Les examens officiels se passent sur place, sans visa.",
+          "documents": ["Pièce d'identité"],
+          "ou": "Centres de langue italienne au Cameroun (liens dans la fiche de l'ambassade)",
+          "cout": { "montant": null, "devise": "", "source": "https://ambyaounde.esteri.it/wp-content/uploads/2023/10/info_lingua_2021.pdf" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Écrire à l'ambassade avant de payer une école en Italie",
+          "description": "Demander au bureau des visas la liste des pièces pour un visa d'études « cours de langue » et les conditions sur le cours (durée, nombre d'heures).",
+          "documents": ["Brochure du cours envisagé"],
+          "ou": "yaounde.visti@esteri.it",
+          "cout": { "montant": null, "devise": "", "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/scegli-il-visto-corretto-in-base-alle-tue-esigenze-e-controlla-quali-sono-i-documenti-necessari/" }
+        },
+        {
+          "ordre": 3,
+          "titre": "S'inscrire au cours et réunir le dossier",
+          "description": "Obtenir l'attestation d'inscription, l'assurance, la preuve de logement, la preuve de ressources et la réservation du billet.",
+          "documents": ["Attestation d'inscription au cours", "Diplômes obtenus au pays", "Assurance de 30 000 EUR au moins", "Relevés bancaires et bulletins de paie des 6 derniers mois", "Preuve de logement", "Réservation aller-retour"],
+          "ou": "Cameroun",
+          "cout": { "montant": null, "devise": "", "source": "https://ambabidjan.esteri.it/wp-content/uploads/2026/05/Studio-corso-di-lingua.pdf" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Déposer la demande à BLS",
+          "description": "Prendre rendez-vous sur le site de BLS, déposer en personne deux jeux de documents et payer le visa et les frais de service.",
+          "documents": ["Formulaire de visa signé", "Photo 3,5 x 4 cm", "Passeport", "Dossier complet"],
+          "ou": "BLS Yaoundé ou BLS Douala",
+          "cout": { "montant": 50, "devise": "EUR", "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Demander le permis de séjour si le cours dépasse 90 jours",
+          "description": "Dans les 8 jours ouvrés après l'arrivée, envoyer la demande de permis de séjour par la poste, comme pour un étudiant.",
+          "documents": ["Passeport avec le visa", "Attestation du cours", "Assurance"],
+          "ou": "Bureau de poste puis Questura",
+          "cout": { "montant": 116.46, "devise": "EUR", "source": "https://www.poliziadistato.it/articolo/225" }
+        }
+      ],
+      "motifs_refus": [
+        "Projet jugé peu crédible : cours de langue sans lien avec des études ou un métier.",
+        "Ressources insuffisantes ou non prouvées sur plusieurs mois.",
+        "École ou cours qui ne remplit pas les conditions demandées par l'ambassade.",
+        "Doute sur le retour au pays à la fin du cours."
+      ],
+      "conseils_terrain": [
+        { "texte": "L'ambassade rappelle qu'on peut apprendre l'italien au Cameroun depuis plus de vingt ans, du niveau A1 au niveau C2, et y passer des certificats reconnus en Italie.", "source": "https://ambyaounde.esteri.it/it/italia-e-camerun/diplomazia-culturale/studiare-in-italia/corsi-di-lingua/" },
+        { "texte": "La liste des visas publiée par l'ambassade à Yaoundé contient les études universitaires, le stage et la formation professionnelle, mais pas le cours de langue. Pour les autres cas, elle renvoie au site Il visto per l'Italia et à son adresse de courriel.", "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/scegli-il-visto-corretto-in-base-alle-tue-esigenze-e-controlla-quali-sono-i-documenti-necessari/" }
+      ],
+      "arnaques": [
+        "École de langue en Italie qui encaisse l'inscription et promet que « le visa est automatique » : aucune école ne décide du visa.",
+        "Faux certificats CILS, CELI ou PLIDA vendus sans examen : les universités et l'ambassade vérifient auprès de l'organisme.",
+        "Intermédiaire qui vend un rendez-vous BLS ou un « dossier complet » avec faux relevés."
+      ],
+      "sources_officielles": [
+        "https://ambyaounde.esteri.it/it/italia-e-camerun/diplomazia-culturale/studiare-in-italia/corsi-di-lingua/",
+        "https://ambyaounde.esteri.it/wp-content/uploads/2023/10/info_lingua_2021.pdf",
+        "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/",
+        "https://ambabidjan.esteri.it/wp-content/uploads/2026/05/Studio-corso-di-lingua.pdf",
+        "https://vistoperitalia.esteri.it/home.aspx"
+      ]
+    },
+    {
+      "projet": "TOURISME",
+      "nom_visa": "Visa Schengen de court séjour (type C) : tourisme, visite, affaires",
+      "resume": "Pour un séjour de 90 jours au plus dans l'espace Schengen, quand l'Italie est la destination principale. Le dépôt se fait en personne chez BLS, à Yaoundé ou à Douala. L'ambassade regarde surtout la situation professionnelle au Cameroun, les relevés bancaires et les preuves du voyage. Depuis le 12 octobre 2025, les empreintes et la photo sont aussi enregistrées à la frontière (système EES).",
+      "conditions": [
+        "Passeport valable au moins 3 mois après la fin du visa demandé, avec deux pages vierges.",
+        "Preuve de logement : réservation d'hôtel, contrat de location ou déclaration d'hébergement. Pour une visite à un proche : lettre d'invitation, preuve du lien et copie de sa pièce d'identité ou de son permis de séjour.",
+        "Réservation du billet aller-retour.",
+        "Ressources suffisantes pour la durée du séjour, au moins égales au barème du Tableau A de la directive du 1er mars 2000.",
+        "Salarié : lettre de congé, attestation et contrat de travail, 3 derniers bulletins de paie, 3 derniers relevés bancaires.",
+        "Indépendant : inscription au registre du commerce, attestation de conformité fiscale, 3 derniers relevés bancaires.",
+        "Affaires : invitation personnelle de l'entreprise ou de l'organisateur en Italie, avec le but du voyage, et ordre de mission pour un salarié.",
+        "Assurance maladie valable dans tout l'espace Schengen, d'au moins 30 000 EUR.",
+        "Acte de naissance, et acte de mariage pour les personnes mariées."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "EUR",
+        "detail": "Montant fixé par le Tableau A de la directive du 1er mars 2000, selon le nombre de jours et de voyageurs. La page officielle du barème était protégée par un contrôle anti-robot le jour de la recherche : montant non relevé. À prouver par les 3 derniers relevés bancaires.",
+        "source": "https://ambyaounde.esteri.it/wp-content/uploads/2026/10/Visto-per-TURISMO-ita.rev_.pdf"
+      },
+      "frais_visa": {
+        "montant": 90,
+        "devise": "EUR",
+        "detail": "Adulte : 90 EUR, payés 60 000 XAF. Enfant de 6 à 12 ans : 45 EUR, payés 30 000 XAF. Gratuit avant 6 ans. S'ajoutent 9 000 XAF de frais de service BLS.",
+        "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de service obligatoires du centre BLS", "montant": 9000, "devise": "XAF", "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/" }
+      ],
+      "delai_jours": {
+        "officiel": 15,
+        "terrain": 21,
+        "detail": "Le code des visas prévoit 15 jours, portés à 45 jours dans certains cas. BLS Cameroun annonce un minimum de 3 semaines après la remise du dossier à l'ambassade. La demande peut être déposée au plus tôt 6 mois avant le voyage et, en règle générale, au plus tard 15 jours avant.",
+        "source": "https://www.blsitalyvisa.com/cameroon/"
+      },
+      "test_langue": "Aucun.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Réunir les preuves du voyage et de sa situation au Cameroun",
+          "description": "Préparer les documents dans l'ordre de la liste de l'ambassade, en deux jeux : les originaux, et les photocopies au format A4.",
+          "documents": ["Formulaire de visa signé", "Photo 3,5 x 4 cm sur fond blanc", "Passeport et copie des pages d'identité et des anciens visas Schengen", "Copie de la carte d'identité", "Acte de naissance", "Preuve de logement ou invitation", "Réservation aller-retour", "Preuves de ressources et de situation professionnelle", "Assurance de 30 000 EUR au moins"],
+          "ou": "Cameroun",
+          "cout": { "montant": null, "devise": "", "source": "https://ambyaounde.esteri.it/wp-content/uploads/2026/10/Visto-per-TURISMO-ita.rev_.pdf" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Prendre rendez-vous sur le site de BLS",
+          "description": "Réserver soi-même son rendez-vous. Il est gratuit. Passer par BLS est obligatoire, sauf pour les membres de la famille d'un citoyen de l'Union européenne.",
+          "documents": ["Passeport"],
+          "ou": "https://www.blsitalyvisa.com/cameroon/",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Déposer le dossier en personne et payer",
+          "description": "Se présenter au centre BLS pour le dépôt, la photo et les empreintes. Payer le visa et les frais de service, et demander un reçu pour tout service en plus.",
+          "documents": ["Dossier complet en deux jeux", "Passeport"],
+          "ou": "BLS Yaoundé (Y-Building, rue 1775, Nouvelle Route Bastos) ou BLS Douala (centre commercial L'Atrium, immeuble Spar, 1er étage). Dépôt de 9 h à 14 h, du lundi au vendredi.",
+          "cout": { "montant": 90, "devise": "EUR", "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Retirer le passeport et vérifier le visa",
+          "description": "Retirer le passeport chez BLS entre 15 h et 16 h 30. Vérifier tout de suite le nom, les dates et le nombre d'entrées sur le visa.",
+          "documents": ["Reçu de dépôt", "Pièce d'identité"],
+          "ou": "BLS Yaoundé ou BLS Douala",
+          "cout": { "montant": null, "devise": "", "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Voyager avec les mêmes preuves",
+          "description": "Garder sur soi l'assurance, la réservation de logement, le billet retour et la preuve de ressources : la police aux frontières peut les demander. Respecter la durée du visa et rentrer avant la date de fin.",
+          "documents": ["Passeport avec le visa", "Assurance", "Preuve de logement", "Billet retour"],
+          "ou": "Aéroport d'arrivée dans l'espace Schengen",
+          "cout": { "montant": null, "devise": "", "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/" }
+        }
+      ],
+      "motifs_refus": [
+        "Dossier incomplet au dépôt.",
+        "But ou conditions du séjour non justifiés (logement, invitation, programme).",
+        "Ressources insuffisantes ou relevés bancaires sans rapport avec les revenus.",
+        "Situation professionnelle au Cameroun peu stable : doute sur le retour.",
+        "Fausse réservation, fausse attestation de travail ou faux relevé."
+      ],
+      "conseils_terrain": [
+        { "texte": "BLS Cameroun annonce un délai minimal de 3 semaines pour un visa Schengen. Déposer au moins un mois avant le départ.", "source": "https://www.blsitalyvisa.com/cameroon/" },
+        { "texte": "L'ambassade précise qu'un dossier complet ne garantit pas le visa et qu'elle peut convoquer à un entretien.", "source": "https://ambyaounde.esteri.it/wp-content/uploads/2026/10/Visto-per-TURISMO-ita.rev_.pdf" },
+        { "texte": "Les titulaires d'un passeport diplomatique ou de service camerounais sont dispensés de visa de court séjour.", "source": "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/" }
+      ],
+      "arnaques": [
+        "Vente de rendez-vous BLS : le rendez-vous est gratuit et se prend seulement sur le site.",
+        "« Dossier clé en main » avec fausse réservation d'hôtel, fausse attestation d'emploi ou faux relevés : refus et signalement possible.",
+        "Personne qui se dit agent de BLS ou de l'ambassade et promet d'influencer la décision : BLS n'a aucun rôle dans la décision.",
+        "Paiement demandé sur un compte personnel."
+      ],
+      "sources_officielles": [
+        "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/",
+        "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/",
+        "https://ambyaounde.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/",
+        "https://ambyaounde.esteri.it/wp-content/uploads/2026/10/Visto-per-TURISMO-ita.rev_.pdf",
+        "https://ambyaounde.esteri.it/wp-content/uploads/2026/08/Visto-per-AFFARI-ita.rev_.pdf",
+        "https://ambyaounde.esteri.it/wp-content/uploads/2026/06/Camerun-IT.pdf",
+        "https://www.blsitalyvisa.com/cameroon/",
+        "https://www.esteri.it/it/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/termini_rilascio_visti/"
+      ]
+    }
+  ],
+  "cv": {
+    "format": "CV Europass (modèle européen gratuit, en italien ou en anglais)",
+    "regles": [
+      "Créer le CV en ligne sur le site Europass, puis le télécharger en PDF.",
+      "Deux pages en général, expériences et diplômes du plus récent au plus ancien.",
+      "Photo : acceptée et fréquente en Italie, mais pas obligatoire.",
+      "Indiquer le niveau de langue avec l'échelle européenne (A1 à C2), dont l'italien.",
+      "Usage courant en Italie : ajouter en bas une phrase qui autorise le traitement des données personnelles (règlement européen 2016/679).",
+      "L'ambassade demande ce CV au dépôt du visa de travail, avec les preuves de formation et les lettres de référence."
+    ],
+    "source": "https://europass.europa.eu/fr/create-europass-cv"
+  },
+  "portails_emploi": [
+    { "nom": "EURES (portail européen de l'emploi)", "url": "https://eures.europa.eu", "note": "Offres dans toute l'Union européenne, dont l'Italie. Ouvert à la consultation depuis l'étranger. Aucun filtre « parrainage de visa » : c'est à l'employeur de demander le nulla osta." },
+    { "nom": "Portail ALI du ministère de l'Intérieur", "url": "https://portaleservizi.dlci.interno.it/", "note": "Ce n'est pas un site d'annonces. C'est là que l'employeur dépose la demande de nulla osta (quotas et Carte bleue)." },
+    { "nom": "Ministère du Travail : page sur les quotas d'entrée", "url": "https://www.lavoro.gov.it/node/43439", "note": "Dates, quotas et circulaires officielles du decreto flussi. À lire avant de croire une offre « avec quota »." },
+    { "nom": "Universitaly", "url": "https://www.universitaly.it", "note": "Pour la voie études puis travail : portail officiel et gratuit de préinscription." }
+  ],
+  "installation": [
+    { "titre": "Demander le permis de séjour dans les 8 jours", "texte": "Toute personne venue pour plus de 3 mois doit demander son permis de séjour dans les 8 jours après l'entrée. Le dossier se retire et se dépose dans un bureau de poste « Sportello Amico ». Coût : contribution de 40 EUR (jusqu'à 1 an) ou 50 EUR (1 à 2 ans), plus 30,46 EUR pour la carte, 30 EUR pour l'envoi et 16 EUR de timbre fiscal.", "source": "https://www.poste.it/guida-rilascio-e-rinnovo-permesso-di-soggiorno" },
+    { "titre": "Obtenir le numéro fiscal (codice fiscale)", "texte": "Ce numéro est demandé pour le contrat de logement, la banque, le téléphone et l'inscription à l'université. Il se demande à l'Agenzia delle Entrate.", "source": "https://www.agenziaentrate.gov.it" },
+    { "titre": "Travailler pendant les études", "texte": "Avec un permis de séjour pour études, on peut travailler 20 heures par semaine au plus, dans la limite de 1 040 heures par an.", "source": "https://arlettipartners.com/it/il-visto-per-studenti-italiano/" },
+    { "titre": "Payer moins de frais et obtenir une bourse", "texte": "Les frais d'université et la bourse régionale (DSU) dépendent des revenus de la famille (indicateur ISEE). Pour 2026-2027, le plafond pour la bourse au Piémont est de 26 306,25 EUR d'ISEE ; la bourse d'un étudiant logé hors de sa ville va de 3 800 à 8 096,78 EUR par an selon les revenus. L'étudiant étranger doit fournir des documents sur les revenus de sa famille au pays, traduits et visés.", "source": "https://www.edisu.piemonte.it/sites/default/files/schede-informative-borse-e-contributi-documenti/bando-20262027/Step_by_step_Primi_anni_2026_27.pdf" },
+    { "titre": "Se loger", "texte": "Une preuve de logement est exigée dès le visa. La candidature à une résidence universitaire ne suffit pas : il faut une place attribuée, un contrat de location ou une déclaration d'hébergement.", "source": "https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf" }
+  ],
+  "points_incertains": [
+    "Barème des ressources pour le court séjour et le cours de langue (Tableau A, directive du 1er mars 2000) : la page officielle esteri.it affichait un contrôle anti-robot. Montants mis à null.",
+    "Seuil de salaire exact de la Carte bleue en Italie : « environ 36 300 EUR » vient d'un cabinet d'avocats, pas d'un texte officiel lu directement.",
+    "Quota « aide à domicile » du decreto flussi : l'absence de condition de nationalité vient de sources spécialisées. Le texte du décret au Journal officiel n'a pas pu être lu en entier (page chargée par cadres).",
+    "Dates des click days 2026 (12 janvier, 9, 16 et 18 février 2026) : confirmées en partie par une copie de la circulaire 8047 et par la presse spécialisée. Celles de 2027 viennent du site du ministère du Travail.",
+    "Visa pour cours de langue à Yaoundé : aucune liste de pièces publiée par l'ambassade au Cameroun. Les conditions données sont celles de l'ambassade à Abidjan.",
+    "Centres d'examen CILS, CELI et PLIDA actifs au Cameroun en 2026 : la liste de l'ambassade date de décembre 2021 et renvoie aux sites des organismes. Prix des examens non relevés.",
+    "Tests d'admission : le prix du CEnT-S (55 EUR selon une université) et celui de l'IMAT (130 EUR selon des guides) ne sont pas confirmés sur les sites officiels, qui n'ont pas répondu. Les dates 2027 ne sont pas publiées.",
+    "Frais d'inscription des universités et règles de l'ISEE pour étudiants étrangers : ils changent selon l'université et la région. Seul l'exemple du Piémont a été lu.",
+    "Délais réels à Yaoundé et à Douala (rendez-vous BLS, réponse de l'ambassade) et motifs de refus les plus fréquents pour les Camerounais : pas de témoignage vérifié. Les recherches sur YouTube, Reddit et les forums n'ont pas pu être faites (outil en limite de débit, quota de recherche web épuisé).",
+    "La circulaire du ministère de l'Université a été lue sur la copie publiée par l'université de Ferrare : le site officiel studiare-in-italia.it refusait la connexion.",
+    "Inscription des étudiants au service de santé italien : montant annuel non relevé.",
+    "Le Cameroun peut être ajouté plus tard aux pays du decreto flussi si un accord est signé : rien n'a été trouvé en ce sens au 15 novembre 2026."
+  ]
+}

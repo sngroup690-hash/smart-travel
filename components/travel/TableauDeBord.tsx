@@ -1,0 +1,146 @@
+"use client";
+
+// Tableau de bord : le trajet, le score de préparation, le budget et la prochaine étape.
+
+import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
+import { ArrowRight, Bot, Briefcase, CheckCircle2, CircleDashed, Languages, MapPinned } from "lucide-react";
+import { Carte, Progression, TitreCarte, cx } from "@/components/ui/base";
+import { ecrire } from "@/lib/travel/devises";
+import { avancement, etatsEtapes } from "@/lib/travel/essai";
+import { calculerFaisabilite, scorePreparation } from "@/lib/travel/faisabilite";
+import { destination as trouverDestination } from "@/lib/travel/pays";
+import type { Apercu } from "@/lib/travel/types";
+import { Billet, Jauge } from "./Resultat";
+import { useSession } from "./Session";
+import { useFeuille } from "./useFeuille";
+
+export function TableauDeBord() {
+  const s = useSession();
+  const r = s.reponses;
+  const { feuille, etat } = useFeuille();
+  const [apercu, setApercu] = useState<Apercu | null>(null);
+  const [aujourdhui, setAujourdhui] = useState<Date | null>(null);
+
+  useEffect(() => setAujourdhui(new Date()), []);
+
+  useEffect(() => {
+    if (!r.paysDepart || !r.destination || !r.projet) return;
+    let vivant = true;
+    import("@/lib/travel/base")
+      .then(({ lireApercu }) => lireApercu(r.paysDepart!, r.destination!, r.projet!))
+      .then((a) => vivant && setApercu(a))
+      .catch(() => undefined);
+    return () => {
+      vivant = false;
+    };
+  }, [r.paysDepart, r.destination, r.projet]);
+
+  const faisabilite = useMemo(() => (apercu ? calculerFaisabilite(apercu, r, s.taux) : null), [apercu, r, s.taux]);
+  const etapes = feuille?.etapes ?? [];
+  const fait = avancement(etapes);
+  const langue = trouverDestination(r.destination)?.langue ?? "";
+  const score = useMemo(() => (aujourdhui ? scorePreparation(r, faisabilite?.couverture ?? null, langue, fait, aujourdhui) : null), [r, faisabilite, langue, fait, aujourdhui]);
+  const prochaine = etatsEtapes(etapes).find((e) => e.etat === "en-cours" || e.etat === "reservee");
+  const couleur = !score ? "jaune" : score.score >= 70 ? "vert" : score.score >= 40 ? "jaune" : "rouge";
+
+  return (
+    <div className="flex flex-col gap-4">
+      <div>
+        <p className="text-petit text-ink-muted">Bonjour{s.email ? `, ${s.email.split("@")[0]}` : ""}</p>
+        <h1 className="titre-lueur text-[26px]">Votre projet, où il en est</h1>
+      </div>
+
+      <Billet reponses={r} nomVisa={feuille?.procedure?.nomVisa ?? apercu?.nomVisa} />
+
+      <Carte phare>
+        <TitreCarte droite={<span className="montant font-titre text-[22px] font-bold text-ink">{score ? score.score : "…"}<span className="text-petit font-medium text-ink-muted"> / 100</span></span>}>Score de préparation</TitreCarte>
+        <Progression valeur={(score?.score ?? 0) / 100} couleur={couleur} libelle="Score de préparation" />
+        <ul className="mt-3 flex flex-col gap-2">
+          {(score?.points ?? []).map((p) => (
+            <li key={p.cle} className="flex items-start gap-2 text-petit">
+              {p.obtenu >= p.sur ? <CheckCircle2 aria-hidden size={18} className="mt-0.5 shrink-0 text-green-700" /> : <CircleDashed aria-hidden size={18} className="mt-0.5 shrink-0 text-yellow-500" />}
+              <span className="min-w-0 flex-1 text-ink-muted">
+                <span className="font-semibold text-ink">{p.libelle}</span> : {p.conseil}
+              </span>
+              <span className="montant shrink-0 text-mention text-ink-muted">
+                {p.obtenu}/{p.sur}
+              </span>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-3 text-mention text-ink-muted">Ce score mesure l&apos;avancée de votre dossier, pas vos chances de visa : la décision appartient au consulat.</p>
+      </Carte>
+
+      <div className="grid gap-4 sm:grid-cols-2">
+        <Carte className="flex items-center gap-4">
+          <Jauge couverture={faisabilite?.couverture ?? null} niveau={faisabilite?.niveau ?? "inconnu"} taille={112} />
+          <div className="min-w-0">
+            <h2 className="text-[16px] text-ink">Budget</h2>
+            {faisabilite ? (
+              <>
+                <p className="montant text-petit text-ink-muted">Exigé : {ecrire(faisabilite.totalEur, "EUR")}</p>
+                <p className={cx("montant text-petit font-semibold", faisabilite.ecartEur > 0 ? "text-yellow-500" : "text-green-700")}>{faisabilite.ecartEur > 0 ? `Reste : ${ecrire(faisabilite.ecartEur, "EUR")}` : "Budget couvert"}</p>
+              </>
+            ) : (
+              <p className="text-petit text-ink-muted">Montants en cours de vérification.</p>
+            )}
+            <Link href="/bienvenue?voir=budget" className="mt-1 inline-flex min-h-[44px] items-center gap-1 text-petit font-medium text-green-700 underline">
+              Voir le détail
+            </Link>
+          </div>
+        </Carte>
+
+        <Carte className="flex flex-col gap-2">
+          <h2 className="text-[16px] text-ink">Prochaine étape</h2>
+          {etat === "en-cours" ? <div className="h-12 animate-pulse rounded-champ bg-line" aria-busy /> : null}
+          {etat === "erreur" ? <p className="text-petit text-ink-muted">Pas de connexion pour l&apos;instant.</p> : null}
+          {etat === "" && prochaine ? (
+            <>
+              <p className="text-[15px] font-semibold text-ink">
+                {prochaine.etape.ordre}. {prochaine.etape.titre}
+              </p>
+              <p className="montant text-mention text-ink-muted">
+                {etapes.filter((e) => e.faite).length} étape{etapes.filter((e) => e.faite).length > 1 ? "s" : ""} validée{etapes.filter((e) => e.faite).length > 1 ? "s" : ""} sur {etapes.length}
+              </p>
+            </>
+          ) : null}
+          {etat === "" && !prochaine ? <p className="text-petit text-ink-muted">{etapes.length ? "Toutes les étapes sont validées. Bon voyage." : "Ce parcours est en cours de vérification : il s'ouvrira ici dès que ses montants sont contrôlés."}</p> : null}
+          <Link href="/parcours" className="bouton-vert mt-auto inline-flex min-h-[46px] items-center justify-center gap-2 rounded-champ px-4 text-[15px] font-semibold">
+            Ouvrir ma feuille de route <ArrowRight aria-hidden size={18} />
+          </Link>
+        </Carte>
+      </div>
+
+      <Link href="/demarches" className="carte flex items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
+          <MapPinned aria-hidden size={20} />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-semibold text-ink">Mes démarches à {r.villeDepart || "faire sur place"}</span>
+          <span className="block text-petit text-ink-muted">Passeport, légalisations, ambassades, centres de visas : où aller et combien ça coûte.</span>
+        </span>
+        <ArrowRight aria-hidden size={18} className="shrink-0 text-ink-muted" />
+      </Link>
+
+      <Carte>
+        <TitreCarte>Bientôt dans votre espace</TitreCarte>
+        <ul className="grid gap-3 sm:grid-cols-3">
+          {[
+            { Icone: Bot, nom: "Conseiller IA", detail: "Posez vos questions sur votre dossier." },
+            { Icone: Languages, nom: "Académie de langues", detail: "Allemand, TCF, TEF, IELTS : simulations corrigées." },
+            { Icone: Briefcase, nom: "Emploi et CV", detail: "CV aux normes du pays et offres qui parrainent." },
+          ].map(({ Icone, nom, detail }) => (
+            <li key={nom} className="flex items-start gap-2 rounded-champ border border-line p-3">
+              <Icone aria-hidden size={18} className="mt-0.5 shrink-0 text-green-700" />
+              <span className="min-w-0 text-petit text-ink-muted">
+                <span className="block font-semibold text-ink">{nom}</span>
+                {detail}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </Carte>
+    </div>
+  );
+}

@@ -1,0 +1,19 @@
+import { BarreOnglets, EnTete, MenuOrdinateur } from "@/components/travel/Coque";
+import { BandeauEssai, Garde } from "@/components/travel/Garde";
+
+// L'espace personnel : menu à gauche sur ordinateur, onglets en bas sur téléphone.
+export default function LayoutApp({ children }: { children: React.ReactNode }) {
+  return (
+    <Garde>
+      <div className="flex min-h-dvh">
+        <MenuOrdinateur />
+        <div className="flex min-w-0 flex-1 flex-col">
+          <EnTete />
+          <BandeauEssai />
+          <main className="scene mx-auto w-full max-w-[760px] flex-1 px-4 pb-[calc(env(safe-area-inset-bottom,0px)+104px)] pt-5 lg:pb-12 lg:pt-8">{children}</main>
+        </div>
+        <BarreOnglets />
+      </div>
+    </Garde>
+  );
+}

@@ -1,0 +1,366 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Couleurs de Smart TRAVEL. Charte des Smart : fond NUIT, textes BLANCS, un seul VERT lumineux.
+  Le jaune sert aux alertes : compteur de l'essai, pièces à fournir, abonnement.
+  Elles sont définies ICI et nulle part ailleurs : les composants n'utilisent
+  que ces variables, par les classes Tailwind (voir tailwind.config.ts).
+  La nuit est le thème par défaut ; le thème clair reste au choix dans Profil.
+*/
+:root {
+  --green-700: #3fe08e;
+  --green-600: #2fd17f;
+  --green-100: #12301f;
+  --yellow-500: #ffd43b;
+  --yellow-100: #332b0d;
+  --white: #0f1a14;
+  --bg: #060d09;
+  --ink: #f2f7f4;
+  --ink-muted: #9db0a5;
+  --line: #1e2d25;
+  --danger: #ff7a6e;
+
+  --band: #0b1f15;
+  --on-band: #f2f7f4;
+  --on-band-muted: #a9cdb8;
+  --on-green: #04130b;
+  --on-yellow: #1a1500;
+  --on-danger: #1a0705;
+  --shadow: 0 1px 0 rgb(255 255 255 / 0.03) inset, 0 12px 32px rgb(0 0 0 / 0.35);
+  --overlay: rgb(0 0 0 / 0.66);
+
+  /* Effets « cinéma » : lueur verte, dégradés des cartes et de la page. */
+  --lueur: rgb(47 209 127 / 0.28);
+  --lueur-douce: rgb(47 209 127 / 0.1);
+  --carte-haut: #13221a;
+  --carte-bas: #0c1711;
+  --fond-haut: #0d2218;
+  --verre: rgb(12 22 17 / 0.82);
+
+  color-scheme: dark;
+}
+
+/* Thème clair, au choix dans Profil. */
+:root[data-theme="light"] {
+  --green-700: #0b6b3a;
+  --green-600: #0e8a4a;
+  --green-100: #e3f5ea;
+  --yellow-500: #f5c400;
+  --yellow-100: #fff6cc;
+  --white: #ffffff;
+  --bg: #f4f7f3;
+  --ink: #13201a;
+  --ink-muted: #5e6b63;
+  --line: #dce5df;
+  --danger: #c8372d;
+
+  --band: #0b6b3a;
+  --on-band: #ffffff;
+  --on-band-muted: #cfe9da;
+  --on-green: #ffffff;
+  --on-yellow: #13201a;
+  --on-danger: #ffffff;
+  --shadow: 0 1px 2px rgb(19 32 26 / 0.06), 0 8px 24px rgb(19 32 26 / 0.07);
+  --overlay: rgb(19 32 26 / 0.45);
+
+  --lueur: rgb(14 138 74 / 0.22);
+  --lueur-douce: rgb(14 138 74 / 0.08);
+  --carte-haut: #ffffff;
+  --carte-bas: #fbfdfb;
+  --fond-haut: #e6f4ec;
+  --verre: rgb(255 255 255 / 0.9);
+
+  color-scheme: light;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+    background: var(--bg);
+  }
+
+  body {
+    /* Une lueur verte en haut de page, comme un projecteur. */
+    background:
+      radial-gradient(120% 60% at 50% -10%, var(--fond-haut) 0%, transparent 62%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--ink);
+    font-family: var(--font-inter), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-poppins), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+
+  /* Repère visible pour la navigation au clavier. */
+  :focus-visible {
+    outline: 2px solid var(--green-700);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  input,
+  select,
+  textarea {
+    color-scheme: inherit;
+  }
+
+  ::selection {
+    background: var(--lueur);
+  }
+}
+
+@layer components {
+  /* Carte : surface en léger dégradé, bord fin, ombre profonde. */
+  .carte {
+    background: linear-gradient(180deg, var(--carte-haut), var(--carte-bas));
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+  }
+
+  /* Carte mise en avant : bord vert et lueur. */
+  .carte-phare {
+    background:
+      radial-gradient(90% 70% at 50% 0%, var(--lueur-douce), transparent 70%),
+      linear-gradient(180deg, var(--carte-haut), var(--carte-bas));
+    border: 1px solid color-mix(in srgb, var(--green-600) 38%, var(--line));
+    box-shadow: var(--shadow), 0 0 0 1px rgb(255 255 255 / 0.02) inset;
+  }
+
+  /* Bouton principal : le vert lumineux, avec sa lueur. */
+  .bouton-vert {
+    background: linear-gradient(180deg, var(--green-700), var(--green-600));
+    color: var(--on-green);
+    box-shadow: 0 8px 24px -8px var(--lueur), 0 1px 0 rgb(255 255 255 / 0.25) inset;
+    transition: transform 140ms ease, box-shadow 140ms ease, filter 140ms ease;
+  }
+
+  .bouton-vert:hover:not(:disabled) {
+    filter: brightness(1.06);
+    box-shadow: 0 10px 30px -8px var(--lueur), 0 1px 0 rgb(255 255 255 / 0.25) inset;
+  }
+
+  .bouton-vert:active:not(:disabled) {
+    transform: scale(0.985);
+  }
+
+  .bouton-or {
+    background: linear-gradient(180deg, #ffe066, var(--yellow-500));
+    color: var(--on-yellow);
+    box-shadow: 0 8px 24px -10px rgb(255 212 59 / 0.5), 0 1px 0 rgb(255 255 255 / 0.4) inset;
+  }
+
+  /* Barres du haut et du bas : verre dépoli. */
+  .verre {
+    background: var(--verre);
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+    backdrop-filter: blur(16px) saturate(140%);
+  }
+
+  /* Titre en dégradé blanc → vert. Sans prise en charge du dégradé sur le texte, le titre reste écrit en clair. */
+  .titre-lueur {
+    color: var(--ink);
+  }
+
+  @supports ((-webkit-background-clip: text) or (background-clip: text)) {
+    .titre-lueur {
+      background: linear-gradient(180deg, var(--ink) 30%, color-mix(in srgb, var(--green-700) 70%, var(--ink)));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+  }
+
+  /* Jauge de faisabilité : halo vert derrière le cercle. */
+  .halo {
+    position: relative;
+  }
+
+  .halo::before {
+    content: "";
+    position: absolute;
+    inset: 8%;
+    border-radius: 9999px;
+    background: radial-gradient(closest-side, var(--lueur), transparent 72%);
+    filter: blur(18px);
+    opacity: 0.9;
+    animation: respirer 5s ease-in-out infinite;
+    pointer-events: none;
+  }
+
+  /* Carte d'embarquement : le trajet de la personne, avec la découpe d'un vrai billet. */
+  .billet {
+    position: relative;
+    background:
+      radial-gradient(120% 90% at 100% 0%, var(--lueur-douce), transparent 60%),
+      linear-gradient(180deg, var(--carte-haut), var(--carte-bas));
+    border: 1px solid color-mix(in srgb, var(--green-600) 30%, var(--line));
+    box-shadow: var(--shadow);
+  }
+
+  .billet-decoupe {
+    position: relative;
+    border-top: 2px dashed var(--line);
+  }
+
+  .billet-decoupe::before,
+  .billet-decoupe::after {
+    content: "";
+    position: absolute;
+    top: -11px;
+    width: 20px;
+    height: 20px;
+    border-radius: 9999px;
+    background: var(--bg);
+    border: 1px solid color-mix(in srgb, var(--green-600) 30%, var(--line));
+  }
+
+  .billet-decoupe::before {
+    left: -11px;
+    clip-path: inset(0 0 0 50%);
+  }
+
+  .billet-decoupe::after {
+    right: -11px;
+    clip-path: inset(0 50% 0 0);
+  }
+
+  /* Trajet en pointillés entre la ville de départ et la ville d'arrivée. */
+  .trajet {
+    stroke-dasharray: 2 9;
+    stroke-linecap: round;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .trajet {
+      animation: avancer 2.4s linear infinite;
+    }
+  }
+
+  /* Champ de saisie commun. */
+  .champ {
+    min-height: 48px;
+    width: 100%;
+    border-radius: 14px;
+    border: 1px solid var(--line);
+    background: var(--white);
+    padding: 0 12px;
+    font-size: 16px;
+    color: var(--ink);
+  }
+
+  .champ::placeholder {
+    color: var(--ink-muted);
+  }
+}
+
+@layer utilities {
+  /* Montants : chiffres de même largeur pour rester alignés. */
+  .montant {
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .pt-safe {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+
+  /*
+    Entrée en scène des blocs d'un écran, l'un après l'autre.
+    Seule la position est animée : l'opacité reste à 1 en permanence. Si l'animation ne démarre pas
+    (onglet en arrière-plan, rendu figé), le contenu est donc toujours visible.
+  */
+  @media (prefers-reduced-motion: no-preference) {
+    .scene > * > * {
+      animation: monter 520ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    }
+
+    .scene > * > *:nth-child(2) {
+      animation-delay: 70ms;
+    }
+
+    .scene > * > *:nth-child(3) {
+      animation-delay: 140ms;
+    }
+
+    .scene > * > *:nth-child(4) {
+      animation-delay: 210ms;
+    }
+
+    .scene > * > *:nth-child(n + 5) {
+      animation-delay: 280ms;
+    }
+  }
+}
+
+/* Position seulement, jamais l'opacité : sert aux blocs des écrans et aux feuilles qui montent du bas. */
+@keyframes monter {
+  from {
+    transform: translateY(18px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes apparaitre {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes respirer {
+  0%,
+  100% {
+    transform: scale(0.96);
+    opacity: 0.65;
+  }
+  50% {
+    transform: scale(1.04);
+    opacity: 1;
+  }
+}
+
+@keyframes avancer {
+  to {
+    stroke-dashoffset: -22;
+  }
+}
+
+@keyframes tourner {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

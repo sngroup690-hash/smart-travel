@@ -1,0 +1,104 @@
+"use client";
+
+// Profil : le compte, le projet en cours (modifiable), le thème, la déconnexion.
+
+import { useEffect, useState } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { LogOut, Moon, Pencil, Sun } from "lucide-react";
+import { Bouton, Carte, Puce, TitreCarte } from "@/components/ui/base";
+import { ecrire } from "@/lib/travel/devises";
+import { DIPLOMES, destination as trouverDestination, nomProjet, paysDepart } from "@/lib/travel/pays";
+import { useSession } from "./Session";
+
+function Ligne({ nom, valeur }: { nom: string; valeur: string }) {
+  return (
+    <div className="flex items-baseline justify-between gap-3 border-b border-line py-2 last:border-b-0">
+      <dt className="shrink-0 text-petit text-ink-muted">{nom}</dt>
+      <dd className="min-w-0 truncate text-right text-[15px] text-ink">{valeur || "Non renseigné"}</dd>
+    </div>
+  );
+}
+
+export function Profil() {
+  const s = useSession();
+  const r = s.reponses;
+  const routeur = useRouter();
+  const [theme, setTheme] = useState<"dark" | "light">("dark");
+  const [sortie, setSortie] = useState(false);
+
+  useEffect(() => {
+    setTheme(document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark");
+  }, []);
+
+  function choisirTheme(t: "dark" | "light") {
+    setTheme(t);
+    document.documentElement.setAttribute("data-theme", t);
+    try {
+      localStorage.setItem("tv-theme", t);
+    } catch {
+      // Le choix vaudra pour cette visite.
+    }
+  }
+
+  return (
+    <div className="flex flex-col gap-4">
+      <div>
+        <p className="text-petit text-ink-muted">Profil</p>
+        <h1 className="titre-lueur text-[24px]">Mon compte</h1>
+      </div>
+
+      <Carte>
+        <TitreCarte>Compte SMART</TitreCarte>
+        <p className="truncate text-[15px] font-semibold text-ink">{s.email}</p>
+        <p className="mt-1 text-petit text-ink-muted">Le même compte ouvre Smart Book et les autres Smart.</p>
+      </Carte>
+
+      <Carte>
+        <TitreCarte
+          droite={
+            <Link href="/projet" className="inline-flex min-h-[40px] items-center gap-1 text-petit font-medium text-green-700 underline">
+              <Pencil aria-hidden size={14} /> Modifier
+            </Link>
+          }
+        >
+          Mon projet
+        </TitreCarte>
+        <dl>
+          <Ligne nom="Projet" valeur={nomProjet(r.projet)} />
+          <Ligne nom="Départ" valeur={[r.villeDepart, paysDepart(r.paysDepart)?.nom].filter(Boolean).join(", ")} />
+          <Ligne nom="Destination" valeur={trouverDestination(r.destination)?.nom ?? ""} />
+          <Ligne nom="Diplôme" valeur={DIPLOMES.find((d) => d.code === r.diplome)?.nom ?? ""} />
+          <Ligne nom="Langues" valeur={r.langues.join(", ")} />
+          <Ligne nom="Passeport" valeur={r.passeport ? (r.passeportExpire ? `Valide jusqu'au ${new Date(`${r.passeportExpire}T00:00:00`).toLocaleDateString("fr-FR")}` : "Oui") : "Pas encore"} />
+          <Ligne nom="Capital" valeur={r.capital !== null && r.devise ? ecrire(r.capital, r.devise) : ""} />
+        </dl>
+        <p className="mt-2 text-mention text-ink-muted">Changer de destination ou de projet ouvre une nouvelle feuille de route. L&apos;avancement de l&apos;ancienne est gardé.</p>
+      </Carte>
+
+      <Carte>
+        <TitreCarte>Apparence</TitreCarte>
+        <div className="flex gap-2">
+          <Puce active={theme === "dark"} onClick={() => choisirTheme("dark")}>
+            <Moon aria-hidden size={16} /> Nuit
+          </Puce>
+          <Puce active={theme === "light"} onClick={() => choisirTheme("light")}>
+            <Sun aria-hidden size={16} /> Clair
+          </Puce>
+        </div>
+      </Carte>
+
+      <Bouton
+        variante="secondaire"
+        disabled={sortie}
+        onClick={async () => {
+          setSortie(true);
+          await s.seDeconnecter();
+          routeur.replace("/");
+        }}
+      >
+        <LogOut aria-hidden size={18} /> {sortie ? "Un instant" : "Me déconnecter"}
+      </Bouton>
+    </div>
+  );
+}

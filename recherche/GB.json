@@ -1,0 +1,561 @@
+{
+  "code": "GB",
+  "nom": "Royaume-Uni",
+  "verifie_le": "2026-11-15",
+  "devise": "GBP",
+  "parcours": [
+    {
+      "projet": "ETUDES",
+      "nom_visa": "Student visa (visa étudiant parrainé)",
+      "resume": "ATTENTION : depuis le 26 mars 2026, le Royaume-Uni refuse toute demande de Student visa déposée hors du pays par un Camerounais. Cette mesure s'appelle le « visa brake » (frein aux visas). Elle touche aussi l'Afghanistan, la Birmanie et le Soudan. Un CAS valide ne protège pas : la demande est refusée et les frais sont perdus. La mesure est dite temporaire, sans date de fin. La voie décrite ici reste valable pour les autres nationalités, et pour les Camerounais le jour où le frein sera levé.",
+      "conditions": [
+        "Ne pas être touché par le frein aux visas : au 15 novembre 2026, un Camerounais qui dépose depuis l'étranger est refusé d'office (règle ST 3.3). Seules exceptions : avoir une autre nationalité et déposer avec cet autre passeport, ou être déjà au Royaume-Uni avec un visa valable.",
+        "Avoir 16 ans ou plus et une place dans un établissement agréé (licensed student sponsor).",
+        "Avoir reçu le CAS (Confirmation of Acceptance for Studies), un numéro envoyé par l'établissement. La demande de visa doit être déposée dans les 6 mois après le CAS.",
+        "Prouver les frais de scolarité d'une année (montant écrit sur le CAS) plus l'argent pour vivre : 1 171 GBP par mois hors de Londres ou 1 529 GBP par mois à Londres, pendant 9 mois au plus.",
+        "Cet argent doit rester sur le compte 28 jours de suite. Le dernier jour des 28 jours doit dater de moins de 31 jours avant la demande.",
+        "Compte accepté : le sien, celui d'un parent (avec lettre d'accord et acte de naissance) ou celui du conjoint. Pas de découvert, pas de compte d'un ami ou d'un oncle.",
+        "Prouver son anglais : niveau B2 pour une licence ou plus, B1 en dessous.",
+        "Passer le test de tuberculose dans la clinique agréée (obligatoire pour toute personne qui a vécu au Cameroun 6 mois ou plus et part pour plus de 6 mois).",
+        "Payer la surtaxe santé (Immigration Health Surcharge) pour toute la durée du visa.",
+        "Famille : le conjoint et les enfants ne peuvent venir que si l'étudiant fait un doctorat ou un master de recherche, ou s'il est boursier d'un gouvernement pour un cours de plus de 6 mois."
+      ],
+      "preuve_fonds": {
+        "montant": 1171,
+        "devise": "GBP",
+        "detail": "Par mois, hors de Londres, pendant 9 mois au plus (soit 10 539 GBP pour 9 mois). À Londres : 1 529 GBP par mois (13 761 GBP pour 9 mois). À ajouter aux frais de scolarité de la première année écrits sur le CAS. Argent bloqué 28 jours de suite. Par personne à charge : 680 GBP par mois hors de Londres, 845 GBP à Londres.",
+        "source": "https://www.gov.uk/student-visa/money"
+      },
+      "frais_visa": {
+        "montant": 558,
+        "devise": "GBP",
+        "detail": "Demande déposée hors du Royaume-Uni. Même prix pour chaque personne à charge. Non remboursé en cas de refus, y compris un refus dû au frein aux visas.",
+        "source": "https://www.gov.uk/student-visa"
+      },
+      "autres_frais": [
+        { "libelle": "Surtaxe santé (Immigration Health Surcharge), par année de visa. Une demi-année en plus si le visa dépasse l'année de 6 mois ou moins.", "montant": 776, "devise": "GBP", "source": "https://www.gov.uk/healthcare-immigration-application/how-much-pay" },
+        { "libelle": "Test de tuberculose à l'OIM de Yaoundé, 11 ans et plus (payé en espèces à Ecobank avant le rendez-vous)", "montant": 110, "devise": "USD", "source": "https://www.gov.uk/government/publications/cameroon-tuberculosis-test-clinics-for-a-uk-visa/tuberculosis-testing-in-cameroon" },
+        { "libelle": "Test de tuberculose à l'OIM de Yaoundé, enfant de moins de 11 ans", "montant": 65, "devise": "USD", "source": "https://www.gov.uk/government/publications/cameroon-tuberculosis-test-clinics-for-a-uk-visa/tuberculosis-testing-in-cameroon" },
+        { "libelle": "IELTS for UKVI (Academic ou General Training) au centre British Council ELFA de Yaoundé", "montant": 231500, "devise": "XAF", "source": "https://ielts.org/test-centres/british-council-elfa-cameroon-centre-2" },
+        { "libelle": "Graduate visa après le diplôme (demande faite au Royaume-Uni), hors surtaxe santé de 1 035 GBP par an", "montant": 937, "devise": "GBP", "source": "https://www.gov.uk/graduate-visa" }
+      ],
+      "delai_jours": {
+        "officiel": 21,
+        "terrain": null,
+        "detail": "Décision en 3 semaines en général après le rendez-vous biométrique. La demande peut être déposée au plus tôt 6 mois avant le début du cours. Pour un Camerounais, la question du délai ne se pose pas tant que le frein est en vigueur : la demande est refusée.",
+        "source": "https://www.gov.uk/student-visa"
+      },
+      "test_langue": "Niveau B2 du CECR pour une licence ou plus, B1 en dessous. Tests acceptés hors du Royaume-Uni (SELT) : IELTS for UKVI, LanguageCert SELT, PTE Academic UKVI (Pearson), Skills for English UKVI (PSI). Le test doit dater de moins de 2 ans. Une université peut aussi évaluer elle-même l'anglais pour un cours de niveau licence ou plus. Un diplôme enseigné en anglais hors du Royaume-Uni doit être confirmé par Ecctis. Le Cameroun n'est pas sur la liste des pays dispensés, même pour les anglophones. Au Cameroun : centre British Council ELFA, rue de l'hôtel Paloma, Obobogo, Yaoundé.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Vérifier si le frein aux visas est toujours en vigueur",
+          "description": "Avant de payer quoi que ce soit (dépôt à l'université, test, visa), lire la page officielle du frein aux visas. Tant que le Cameroun y figure, toute demande de Student visa déposée depuis l'étranger est refusée, même avec un CAS. Si le frein est en vigueur, regarder les autres parcours (travail, cours d'anglais de 6 à 11 mois, autre pays).",
+          "documents": ["Passeport (pour savoir avec quelle nationalité on dépose)"],
+          "ou": "https://www.gov.uk/guidance/visa-brake-changes-to-the-uk-visa-system",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/guidance/visa-brake-changes-to-the-uk-visa-system" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Choisir un cours et obtenir une offre d'admission",
+          "description": "Choisir un établissement qui a une licence de parrainage d'étudiants. Envoyer sa candidature (UCAS pour la licence, site de l'université pour le master). Demander par écrit à l'université ce qu'elle fait du dépôt si le visa est refusé.",
+          "documents": ["Diplômes et relevés de notes", "Passeport", "Lettre de motivation", "Lettres de recommandation"],
+          "ou": "En ligne, depuis le Cameroun",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/student-visa/course" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Prouver son niveau d'anglais",
+          "description": "Passer un test agréé (SELT) si l'université le demande. Réserver bien avant : le résultat est valable 2 ans. Vérifier que le test réservé est bien la version « for UKVI ».",
+          "documents": ["Passeport en cours de validité (le même que pour le visa)"],
+          "ou": "British Council ELFA Cameroon Centre, Obobogo, Yaoundé (session UKVI à Douala : non confirmée)",
+          "cout": { "montant": 231500, "devise": "XAF", "source": "https://ielts.org/test-centres/british-council-elfa-cameroon-centre-2" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Obtenir le CAS",
+          "description": "Accepter l'offre, payer le dépôt demandé par l'université, puis recevoir le numéro CAS. Vérifier chaque ligne (nom, cours, frais payés). La demande de visa doit partir dans les 6 mois.",
+          "documents": ["Offre d'admission acceptée", "Preuve du dépôt payé"],
+          "ou": "En ligne, avec l'université",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/student-visa/course" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Réunir les fonds et les garder 28 jours",
+          "description": "Mettre sur un compte bancaire régulé les frais de scolarité restants plus l'argent pour vivre. Ne pas toucher au solde pendant 28 jours de suite. Demander ensuite un relevé daté de moins de 31 jours avant la demande.",
+          "documents": ["Relevé bancaire des 28 jours", "Lettre d'accord du parent et acte de naissance si le compte est celui d'un parent", "Traduction certifiée en anglais de tout document en français"],
+          "ou": "Banque au Cameroun",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Passer le test de tuberculose",
+          "description": "Payer d'abord en espèces à Ecobank, puis se présenter à l'OIM avec le reçu. Le certificat est valable 6 mois à partir de la radio. L'OIM conseille de s'y prendre au moins 10 semaines avant le voyage.",
+          "documents": ["Passeport ou carte d'identité avec photo", "Reçu Ecobank", "Anciens examens des poumons s'il y en a"],
+          "ou": "OIM Cameroun, avenue Rosa Parks, Golfe, Yaoundé. Téléphone et WhatsApp : +237 697 27 55 57",
+          "cout": { "montant": 110, "devise": "USD", "source": "https://www.gov.uk/government/publications/cameroon-tuberculosis-test-clinics-for-a-uk-visa/tuberculosis-testing-in-cameroon" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Remplir la demande en ligne et payer",
+          "description": "Remplir le formulaire sur GOV.UK, payer les frais de visa et la surtaxe santé par carte, puis choisir un rendez-vous au centre de visas.",
+          "documents": ["Passeport", "Numéro CAS", "Preuve de fonds", "Certificat de tuberculose", "Accord écrit des parents pour les 16-17 ans"],
+          "ou": "https://www.gov.uk/student-visa/apply",
+          "cout": { "montant": 558, "devise": "GBP", "source": "https://www.gov.uk/student-visa" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Donner ses empreintes au centre de visas",
+          "description": "Se présenter au centre VFS Global de Yaoundé avec le passeport. Photo et empreintes sont prises sur place. Le rendez-vous de base est compris dans les frais de visa. Les services en plus (salon, SMS, coursier) sont payants et facultatifs.",
+          "documents": ["Passeport", "Confirmation du rendez-vous", "Liste des documents de la demande"],
+          "ou": "Centre VFS Global de Yaoundé (seul centre du Cameroun, adresse à vérifier sur le site de VFS)",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/find-a-visa-application-centre" }
+        },
+        {
+          "ordre": 9,
+          "titre": "Recevoir la décision et activer son eVisa",
+          "description": "La décision arrive par courriel. Le titre de séjour est numérique (eVisa). Créer son compte UKVI, y lier son passeport, puis voyager. On peut entrer jusqu'à 1 mois avant le début d'un cours de plus de 6 mois.",
+          "documents": ["Passeport", "Courriel de décision"],
+          "ou": "https://www.gov.uk/evisa",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/evisa" }
+        },
+        {
+          "ordre": 10,
+          "titre": "Demander le Graduate visa après le diplôme",
+          "description": "Après la réussite du cours, on peut rester travailler sans parrainage : 2 ans si la demande est faite au plus tard le 31 décembre 2026, 18 mois si elle est faite à partir du 1er janvier 2027, 3 ans après un doctorat. La demande se fait depuis le Royaume-Uni.",
+          "documents": ["Passeport", "eVisa étudiant en cours de validité"],
+          "ou": "https://www.gov.uk/graduate-visa",
+          "cout": { "montant": 937, "devise": "GBP", "source": "https://www.gov.uk/graduate-visa" }
+        }
+      ],
+      "motifs_refus": [
+        "Nationalité camerounaise et demande déposée depuis l'étranger après le 26 mars 2026 : refus d'office (frein aux visas).",
+        "Argent resté moins de 28 jours sur le compte, ou relevé trop ancien (plus de 31 jours).",
+        "Compte d'une personne non acceptée (ami, oncle, entreprise) ou banque non régulée.",
+        "Entretien de crédibilité raté : le candidat ne sait pas expliquer son cours, son financement, son projet.",
+        "Document faux ou invérifiable : refus et interdiction de visa pendant 10 ans.",
+        "Certificat de tuberculose absent ou délivré par une clinique non agréée."
+      ],
+      "conseils_terrain": [
+        { "texte": "Les universités britanniques ne peuvent plus délivrer de CAS aux Camerounais qui déposent depuis l'étranger. Elles ne peuvent faire aucune exception. Une étude d'impact du gouvernement parle d'un réexamen attendu au bout de 18 mois, sans date de fin confirmée.", "source": "https://www.internationalstudents.cam.ac.uk/student-visa-entry-clearance/visa-brake" },
+        { "texte": "Les consignes données aux agents en octobre 2026 demandent toujours de refuser ces demandes. Les personnes qui ont deux nationalités et déposent avec l'autre passeport sont traitées normalement.", "source": "https://www.gov.uk/government/publications/student-route-caseworker-guidance/student-and-child-student" },
+        { "texte": "Pour le test de tuberculose, le rendez-vous s'obtient en quelques jours, mais jusqu'à 10 jours entre juillet et octobre. Si la radio n'est pas nette, l'analyse de crachat peut prendre jusqu'à 8 semaines.", "source": "https://www.gov.uk/government/publications/cameroon-tuberculosis-test-clinics-for-a-uk-visa/tuberculosis-testing-in-cameroon" },
+        { "texte": "Depuis le 9 décembre 2024, le centre de visas britannique de Yaoundé est tenu par VFS Global (avant : TLScontact). La presse locale le situe à l'immeuble Ekang, en face du Palais polyvalent des sports.", "source": "https://newswatchcameroon.com/uk-visa-services-in-cameroon-now-accessible-via-vfs-global/" }
+      ],
+      "arnaques": [
+        "Agent qui promet un Student visa à un Camerounais malgré le frein : c'est impossible depuis le 26 mars 2026, l'argent est perdu.",
+        "Faux relevés bancaires ou « prêt de compte » pour les 28 jours : les relevés sont vérifiés, un faux coûte 10 ans d'interdiction.",
+        "Personne qui se dit du Home Office ou du centre de visas et demande de l'argent par téléphone, courriel ou WhatsApp : le Home Office ne demande jamais d'argent de cette façon.",
+        "Vente de rendez-vous « plus rapides » devant le centre de visas : le rendez-vous se prend seulement sur GOV.UK ou sur le site de VFS Global.",
+        "Faux CAS ou fausse lettre d'admission : le CAS est un numéro que l'université envoie elle-même, depuis une adresse officielle."
+      ],
+      "sources_officielles": [
+        "https://www.gov.uk/guidance/visa-brake-changes-to-the-uk-visa-system",
+        "https://www.gov.uk/government/news/visa-brake-imposed-on-4-countries-after-widespread-visa-abuse",
+        "https://www.gov.uk/student-visa",
+        "https://www.gov.uk/student-visa/money",
+        "https://www.gov.uk/student-visa/family-members",
+        "https://www.gov.uk/student-visa/knowledge-of-english",
+        "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants",
+        "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+        "https://www.gov.uk/government/publications/cameroon-tuberculosis-test-clinics-for-a-uk-visa/tuberculosis-testing-in-cameroon",
+        "https://www.gov.uk/find-a-visa-application-centre",
+        "https://www.gov.uk/graduate-visa",
+        "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt"
+      ]
+    },
+    {
+      "projet": "TRAVAIL",
+      "nom_visa": "Skilled Worker visa (et sa version santé : Health and Care Worker visa)",
+      "resume": "Le frein aux visas ne touche pas les Camerounais sur cette voie. Mais elle est devenue étroite : il faut une offre d'un employeur agréé, un métier de niveau licence ou plus, un salaire d'au moins 41 700 GBP par an (ou le salaire de référence du métier s'il est plus haut) et un anglais de niveau B2. Voie la plus réaliste pour un francophone qualifié : les métiers de santé réglementés (infirmier, médecin, sage-femme) avec le Health and Care Worker visa, moins cher et sans surtaxe santé, ou les métiers très qualifiés (informatique, ingénierie, recherche). Le recrutement d'aides à domicile depuis l'étranger est fermé depuis le 22 juillet 2025. Autres voies : Global Talent (talents reconnus), Seasonal Worker (6 mois, agriculture), Graduate visa après des études sur place.",
+      "conditions": [
+        "Avoir une offre d'emploi ferme d'un employeur qui a une licence de parrainage du Home Office.",
+        "Avoir un certificat de parrainage (certificate of sponsorship, CoS) : c'est un numéro électronique, pas un papier. Il doit être utilisé dans les 3 mois.",
+        "Métier classé « Higher Skilled » dans la liste officielle (niveau licence ou plus, depuis la réforme du 22 juillet 2025). Un métier « Medium Skilled » n'est accepté que s'il figure sur l'Immigration Salary List ou sur la Temporary Shortage List.",
+        "Salaire d'au moins 41 700 GBP par an, ou le salaire de référence du métier (going rate) s'il est plus haut.",
+        "Salaire réduit possible, avec au moins 33 400 GBP par an : moins de 26 ans, jeune diplômé, formation professionnelle, doctorat scientifique lié au poste, ou métier de l'Immigration Salary List.",
+        "Santé (Health and Care Worker) : au moins 25 000 GBP par an ou la grille nationale du poste si elle est plus haute. Pour certains codes (cadres de santé, techniciens de laboratoire) : au moins 31 300 GBP.",
+        "Anglais niveau B2 (lire, écrire, parler, comprendre) pour toute première demande depuis le 8 janvier 2026.",
+        "Avoir 1 270 GBP sur son compte pendant 28 jours de suite, sauf si l'employeur écrit sur le CoS qu'il prend en charge le premier mois.",
+        "Test de tuberculose obligatoire pour qui a vécu au Cameroun 6 mois ou plus."
+      ],
+      "preuve_fonds": {
+        "montant": 1270,
+        "devise": "GBP",
+        "detail": "Sur le compte pendant 28 jours de suite, le dernier jour datant de moins de 31 jours avant la demande. Pas nécessaire si l'employeur coche « sponsor certifies maintenance » sur le certificat de parrainage. Le conjoint et les enfants doivent prouver leurs propres fonds.",
+        "source": "https://www.gov.uk/skilled-worker-visa/how-much-it-costs"
+      },
+      "frais_visa": {
+        "montant": 819,
+        "devise": "GBP",
+        "detail": "Skilled Worker, demande hors du Royaume-Uni, contrat de 3 ans au plus. 1 618 GBP au-delà de 3 ans. Métier de l'Immigration Salary List : 628 GBP (3 ans au plus) ou 1 235 GBP. Health and Care Worker : 324 GBP (3 ans au plus) ou 628 GBP, sans surtaxe santé.",
+        "source": "https://www.gov.uk/skilled-worker-visa/how-much-it-costs"
+      },
+      "autres_frais": [
+        { "libelle": "Surtaxe santé (Immigration Health Surcharge), par année de visa. Non due avec le Health and Care Worker visa.", "montant": 1035, "devise": "GBP", "source": "https://www.gov.uk/healthcare-immigration-application/how-much-pay" },
+        { "libelle": "Test de tuberculose à l'OIM de Yaoundé (11 ans et plus)", "montant": 110, "devise": "USD", "source": "https://www.gov.uk/government/publications/cameroon-tuberculosis-test-clinics-for-a-uk-visa/tuberculosis-testing-in-cameroon" },
+        { "libelle": "IELTS for UKVI au centre British Council ELFA de Yaoundé", "montant": 231500, "devise": "XAF", "source": "https://ielts.org/test-centres/british-council-elfa-cameroon-centre-2" },
+        { "libelle": "Certificat de parrainage : payé par l'employeur, jamais par le salarié (interdit de le refacturer depuis le 31 décembre 2024)", "montant": 525, "devise": "GBP", "source": "https://www.gov.uk/uk-visa-sponsorship-employers/certificates-of-sponsorship" }
+      ],
+      "delai_jours": {
+        "officiel": 21,
+        "terrain": null,
+        "detail": "Décision en 3 semaines en général après le rendez-vous biométrique. La demande peut être déposée au plus tôt 3 mois avant la date de début écrite sur le certificat de parrainage. Le plus long est de trouver l'employeur : aucun délai fiable n'a pu être relevé.",
+        "source": "https://www.gov.uk/skilled-worker-visa"
+      },
+      "test_langue": "Niveau B2 du CECR dans les quatre compétences. Tests acceptés hors du Royaume-Uni : IELTS for UKVI, LanguageCert SELT, PTE Academic UKVI, Skills for English UKVI (PSI). Autre preuve possible : diplôme enseigné en anglais, confirmé par Ecctis. Les médecins, dentistes, infirmiers et sages-femmes n'ont pas à refaire la preuve s'ils ont réussi le test d'anglais exigé par leur ordre professionnel. Le Cameroun n'est pas sur la liste des pays dispensés.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Vérifier que son métier ouvre droit au visa",
+          "description": "Chercher le code à 4 chiffres de son métier (outil CASCOT), puis regarder dans la liste officielle s'il est « Higher Skilled ». Noter le salaire de référence du métier. Pour la santé, vérifier que le code est dans la liste du Health and Care Worker visa.",
+          "documents": ["Diplômes", "Description de son poste actuel"],
+          "ou": "https://www.gov.uk/skilled-worker-visa/your-job",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/government/publications/skilled-worker-visa-eligible-occupations" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Faire reconnaître sa profession si elle est réglementée",
+          "description": "Un infirmier, une sage-femme, un médecin ou un pharmacien doit s'inscrire à son ordre britannique (NMC, GMC, GPhC) avant d'être embauché. Cette inscription demande son propre test d'anglais et des examens.",
+          "documents": ["Diplôme et relevés", "Attestation d'inscription à l'ordre au Cameroun", "Passeport"],
+          "ou": "En ligne, depuis le Cameroun",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/government/publications/code-of-practice-for-the-international-recruitment-of-health-and-social-care-personnel/code-of-practice-for-the-international-recruitment-of-health-and-social-care-personnel-in-england" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Préparer un CV britannique et postuler soi-même",
+          "description": "Répondre directement aux annonces des employeurs. Pour la santé, le Cameroun est sur la liste rouge : les hôpitaux et les agences n'ont pas le droit de venir y recruter. Seule la candidature directe à une annonce publiée par l'employeur est permise.",
+          "documents": ["CV au format britannique", "Lettre de motivation en anglais"],
+          "ou": "NHS Jobs, Find a job, sites des employeurs",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/government/publications/code-of-practice-for-the-international-recruitment-of-health-and-social-care-personnel/code-of-practice-for-the-international-recruitment-of-health-and-social-care-personnel-in-england" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Vérifier l'employeur sur le registre officiel",
+          "description": "Télécharger le registre des employeurs agréés (fichier mis à jour presque chaque jour) et y chercher le nom exact de l'entreprise, sa ville et sa catégorie « Skilled Worker ». Un employeur absent du registre ne peut pas parrainer.",
+          "documents": ["Nom exact et adresse de l'employeur"],
+          "ou": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Passer le test d'anglais de niveau B2",
+          "description": "Réserver un test agréé « for UKVI », ou demander à Ecctis de confirmer un diplôme enseigné en anglais.",
+          "documents": ["Passeport"],
+          "ou": "British Council ELFA Cameroon Centre, Obobogo, Yaoundé",
+          "cout": { "montant": 231500, "devise": "XAF", "source": "https://ielts.org/test-centres/british-council-elfa-cameroon-centre-2" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Recevoir l'offre et le certificat de parrainage",
+          "description": "Après l'entretien, l'employeur demande un certificat « defined » au Home Office (accord en un jour ouvré en général) puis envoie le numéro. Vérifier le poste, le code du métier, le salaire et la date de début. Ne rien payer à l'employeur pour ce certificat.",
+          "documents": ["Contrat ou lettre d'offre", "Numéro du certificat de parrainage"],
+          "ou": "Par courriel, avec l'employeur",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/uk-visa-sponsorship-employers/certificates-of-sponsorship" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Passer le test de tuberculose",
+          "description": "Payer à Ecobank puis passer la radio à l'OIM. Certificat valable 6 mois.",
+          "documents": ["Passeport", "Reçu Ecobank"],
+          "ou": "OIM Cameroun, avenue Rosa Parks, Golfe, Yaoundé",
+          "cout": { "montant": 110, "devise": "USD", "source": "https://www.gov.uk/government/publications/cameroon-tuberculosis-test-clinics-for-a-uk-visa/tuberculosis-testing-in-cameroon" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Déposer la demande en ligne et payer",
+          "description": "Remplir la demande sur GOV.UK au plus tôt 3 mois avant la date de début. Payer les frais de visa et, sauf pour le visa santé, la surtaxe santé pour toutes les années du contrat.",
+          "documents": ["Passeport", "Numéro du certificat de parrainage", "Preuve d'anglais", "Relevé bancaire de 28 jours (sauf prise en charge par l'employeur)", "Certificat de tuberculose", "Extrait de casier judiciaire pour les métiers de la santé et de l'enseignement", "Traductions certifiées en anglais"],
+          "ou": "https://www.gov.uk/skilled-worker-visa/apply-from-outside-the-uk",
+          "cout": { "montant": 819, "devise": "GBP", "source": "https://www.gov.uk/skilled-worker-visa/how-much-it-costs" }
+        },
+        {
+          "ordre": 9,
+          "titre": "Donner ses empreintes au centre de visas",
+          "description": "Se rendre au centre VFS Global de Yaoundé pour la photo et les empreintes. Le passeport est rendu le jour même dans la procédure normale.",
+          "documents": ["Passeport", "Confirmation du rendez-vous"],
+          "ou": "Centre VFS Global de Yaoundé",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/find-a-visa-application-centre" }
+        },
+        {
+          "ordre": 10,
+          "titre": "Activer son eVisa et partir",
+          "description": "Créer son compte UKVI, lier son passeport, puis voyager. À l'arrivée, donner à l'employeur un code de partage (share code) qui prouve le droit de travailler. Tout changement d'employeur demande un nouveau certificat et une nouvelle demande.",
+          "documents": ["Passeport", "Courriel de décision"],
+          "ou": "https://www.gov.uk/evisa",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/evisa" }
+        }
+      ],
+      "motifs_refus": [
+        "Employeur sans licence, ou licence retirée entre l'offre et la demande.",
+        "Salaire sous le minimum général ou sous le salaire de référence du métier.",
+        "Métier « Medium Skilled » qui n'est sur aucune des deux listes d'exception.",
+        "Anglais non prouvé au niveau B2, ou test passé dans un centre non agréé.",
+        "Certificat de parrainage faux, déjà utilisé ou expiré (plus de 3 mois).",
+        "Fonds de 1 270 GBP non tenus 28 jours quand l'employeur ne les prend pas en charge."
+      ],
+      "conseils_terrain": [
+        { "texte": "Le certificat de parrainage est un enregistrement électronique, pas un document papier. Un beau « certificat » en PDF avec tampons n'a aucune valeur : seul le numéro compte, et l'employeur doit figurer au registre.", "source": "https://www.gov.uk/uk-visa-sponsorship-employers/certificates-of-sponsorship" },
+        { "texte": "Un employeur qui fait payer au salarié le certificat de parrainage ou les frais de licence perd en général sa licence. Si on vous demande de payer ces frais, c'est soit illégal, soit une arnaque.", "source": "https://www.gov.uk/government/publications/sponsor-a-skilled-worker/workers-and-temporary-workers-sponsor-a-skilled-worker-accessible" },
+        { "texte": "Santé : le Cameroun est en liste rouge. Aucune agence n'a le droit de recruter des soignants au Cameroun pour le Royaume-Uni. La seule porte est la candidature directe à une annonce précise de l'employeur.", "source": "https://www.gov.uk/government/publications/code-of-practice-for-the-international-recruitment-of-health-and-social-care-personnel/code-of-practice-for-the-international-recruitment-of-health-and-social-care-personnel-in-england" },
+        { "texte": "Les codes 6135 (aide à domicile) et 6136 (aide-soignant principal) ne servent plus qu'à prolonger ou changer de visa pour des personnes déjà sur place. Depuis l'étranger, cette porte est fermée.", "source": "https://www.gov.uk/health-care-worker-visa/your-job" }
+      ],
+      "arnaques": [
+        "Vente de certificats de parrainage : des enquêtes de presse britanniques de 2026 parlent de 12 000 à 19 000 GBP payés pour des emplois qui n'existent pas. Un vrai employeur ne vend jamais un certificat.",
+        "Offre d'emploi d'aide à domicile ou de « care assistant » avec visa pour une personne vivant au Cameroun : cette voie est fermée depuis le 22 juillet 2025.",
+        "Agence qui dit recruter des infirmiers au Cameroun pour le NHS : interdit par le code britannique (liste rouge).",
+        "Site ou page Facebook qui propose un emploi puis demande des « frais de visa » à verser sur un compte personnel : les frais se paient seulement sur GOV.UK.",
+        "Fausse lettre d'offre à l'en-tête d'une vraie entreprise : écrire soi-même à l'entreprise par l'adresse de son site officiel et vérifier le registre."
+      ],
+      "sources_officielles": [
+        "https://www.gov.uk/skilled-worker-visa",
+        "https://www.gov.uk/skilled-worker-visa/your-job",
+        "https://www.gov.uk/skilled-worker-visa/when-you-can-be-paid-less",
+        "https://www.gov.uk/skilled-worker-visa/knowledge-of-english",
+        "https://www.gov.uk/skilled-worker-visa/how-much-it-costs",
+        "https://www.gov.uk/health-care-worker-visa",
+        "https://www.gov.uk/health-care-worker-visa/your-job",
+        "https://www.gov.uk/health-care-worker-visa/different-salary-requirements",
+        "https://www.gov.uk/health-care-worker-visa/how-much-it-costs",
+        "https://www.gov.uk/government/publications/skilled-worker-visa-eligible-occupations",
+        "https://www.gov.uk/government/publications/skilled-worker-visa-temporary-shortage-list",
+        "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
+        "https://www.gov.uk/government/publications/frauds-tricks-and-scams/fraud-tricks-and-scams"
+      ]
+    },
+    {
+      "projet": "LANGUE",
+      "nom_visa": "Short-term study visa (cours d'anglais de 6 à 11 mois) ou Standard Visitor (cours de 6 mois au plus)",
+      "resume": "Pour apprendre l'anglais sur place. Cours de 6 mois ou moins : visa Standard Visitor. Cours de plus de 6 mois et de 11 mois au plus : Short-term study visa. Ce visa n'est pas visé par le frein aux visas, mais il ne permet ni de travailler, ni de prolonger, ni de faire venir sa famille. L'agent doit être convaincu que le candidat rentrera : c'est le point difficile pour un jeune sans emploi stable.",
+      "conditions": [
+        "Avoir 16 ans ou plus.",
+        "Être admis à un cours d'anglais seulement (aucune autre matière), de plus de 6 mois et de 11 mois au plus.",
+        "Cours dans un établissement accrédité (licence de parrainage d'étudiants ou accréditation reconnue).",
+        "Avoir de quoi vivre sans travailler, ou être logé et aidé par des proches, et pouvoir payer le billet de retour.",
+        "Avoir payé le cours ou prouver qu'on peut le payer.",
+        "Test de tuberculose obligatoire (séjour de plus de 6 mois).",
+        "Interdit : travailler, faire un stage, prolonger le visa, changer de cours, faire venir sa famille."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "GBP",
+        "detail": "Aucun montant fixe. Il faut montrer par des relevés bancaires ou des bulletins de paie des 6 derniers mois qu'on peut payer le cours, le logement, la vie sur place et le retour.",
+        "source": "https://www.gov.uk/visa-to-study-english/documents-you-must-provide"
+      },
+      "frais_visa": {
+        "montant": 228,
+        "devise": "GBP",
+        "detail": "Short-term study visa (cours de plus de 6 mois à 11 mois). Pour un cours de 6 mois ou moins : visa Standard Visitor à 135 GBP, sans surtaxe santé.",
+        "source": "https://www.gov.uk/visa-to-study-english"
+      },
+      "autres_frais": [
+        { "libelle": "Surtaxe santé pour le Short-term study visa", "montant": 776, "devise": "GBP", "source": "https://www.gov.uk/visa-to-study-english" },
+        { "libelle": "Test de tuberculose à l'OIM de Yaoundé (11 ans et plus)", "montant": 110, "devise": "USD", "source": "https://www.gov.uk/government/publications/cameroon-tuberculosis-test-clinics-for-a-uk-visa/tuberculosis-testing-in-cameroon" }
+      ],
+      "delai_jours": {
+        "officiel": 21,
+        "terrain": null,
+        "detail": "Décision en 3 semaines en général. Demande au plus tôt 3 mois avant le voyage.",
+        "source": "https://www.gov.uk/visa-to-study-english/apply"
+      },
+      "test_langue": "Aucun test exigé pour le visa : on vient justement apprendre l'anglais. L'école peut faire un test de niveau pour placer l'élève.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir une école accréditée et s'inscrire",
+          "description": "Vérifier l'accréditation de l'école, puis demander une lettre d'admission qui indique le nom du cours, sa durée et son prix, logement compris.",
+          "documents": ["Passeport", "Lettre d'admission de l'école"],
+          "ou": "En ligne, depuis le Cameroun",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/visa-to-study-english/your-course" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Réunir les preuves d'argent et d'attaches au pays",
+          "description": "Préparer 6 mois de relevés ou de bulletins de paie, la preuve du paiement du cours et tout ce qui montre le retour prévu (emploi, études en cours, famille). Faire traduire en anglais les documents en français. Ne pas payer le logement ni le billet avant d'avoir le visa.",
+          "documents": ["Relevés bancaires ou bulletins de paie des 6 derniers mois", "Preuve de paiement du cours", "Adresse de séjour prévue", "Traductions certifiées"],
+          "ou": "Cameroun",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/visa-to-study-english/documents-you-must-provide" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Passer le test de tuberculose",
+          "description": "Obligatoire pour un séjour de plus de 6 mois. Paiement à Ecobank puis radio à l'OIM.",
+          "documents": ["Passeport", "Reçu Ecobank"],
+          "ou": "OIM Cameroun, avenue Rosa Parks, Golfe, Yaoundé",
+          "cout": { "montant": 110, "devise": "USD", "source": "https://www.gov.uk/government/publications/cameroon-tuberculosis-test-clinics-for-a-uk-visa/tuberculosis-testing-in-cameroon" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Déposer la demande en ligne et payer",
+          "description": "Remplir le formulaire sur GOV.UK, payer le visa et la surtaxe santé, réserver le rendez-vous.",
+          "documents": ["Passeport", "Lettre de l'école", "Preuves d'argent", "Certificat de tuberculose"],
+          "ou": "https://www.gov.uk/visa-to-study-english/apply",
+          "cout": { "montant": 228, "devise": "GBP", "source": "https://www.gov.uk/visa-to-study-english" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Donner ses empreintes et attendre la décision",
+          "description": "Se présenter au centre VFS Global de Yaoundé avec le passeport. La décision arrive en 3 semaines en général. On peut rester la durée du cours plus 30 jours, sans dépasser 11 mois.",
+          "documents": ["Passeport", "Confirmation du rendez-vous"],
+          "ou": "Centre VFS Global de Yaoundé",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/find-a-visa-application-centre" }
+        }
+      ],
+      "motifs_refus": [
+        "L'agent doute que le candidat rentre au pays à la fin du cours.",
+        "Argent insuffisant ou dont l'origine n'est pas expliquée.",
+        "École non accréditée ou cours qui mélange l'anglais avec d'autres matières.",
+        "Cours trop court ou trop long pour ce visa.",
+        "Documents en français sans traduction certifiée."
+      ],
+      "conseils_terrain": [
+        { "texte": "Le frein aux visas ne vise que le Student visa parrainé : les autres voies restent ouvertes aux Camerounais. Mais ce visa ne mène à aucun autre titre : il faut rentrer à la fin.", "source": "https://www.gov.uk/guidance/visa-brake-changes-to-the-uk-visa-system" },
+        { "texte": "GOV.UK conseille de ne payer ni logement ni billet avant d'avoir le visa.", "source": "https://www.gov.uk/visa-to-study-english/documents-you-must-provide" }
+      ],
+      "arnaques": [
+        "Fausse école de langue qui encaisse l'inscription puis disparaît : vérifier l'accréditation sur la page officielle avant de payer.",
+        "Agent qui présente ce visa comme un moyen de travailler ou de rester : le travail est interdit et le visa ne se prolonge pas.",
+        "Faux relevés bancaires fournis par un intermédiaire : interdiction de visa pendant 10 ans."
+      ],
+      "sources_officielles": [
+        "https://www.gov.uk/visa-to-study-english",
+        "https://www.gov.uk/visa-to-study-english/eligibility",
+        "https://www.gov.uk/visa-to-study-english/your-course",
+        "https://www.gov.uk/visa-to-study-english/documents-you-must-provide",
+        "https://www.gov.uk/standard-visitor/visit-to-study"
+      ]
+    },
+    {
+      "projet": "TOURISME",
+      "nom_visa": "Standard Visitor visa (tourisme, famille, affaires)",
+      "resume": "Un seul visa pour le tourisme, la visite à la famille et les voyages d'affaires, jusqu'à 6 mois. Les Camerounais doivent toujours demander ce visa : l'autorisation électronique ETA ne les concerne pas. Aucun montant fixe n'est exigé, mais l'agent doit être convaincu que le voyageur a de quoi payer son séjour et qu'il rentrera.",
+      "conditions": [
+        "Quitter le Royaume-Uni à la fin de la visite.",
+        "Pouvoir payer son séjour et son retour, ou être pris en charge par une personne qui le prouve.",
+        "Ne pas travailler pour un employeur britannique ni vivre au Royaume-Uni par des visites répétées.",
+        "Affaires : réunions, conférences, négociation et signature de contrats, entretiens sont permis.",
+        "Passeport valable pendant tout le séjour.",
+        "Tout document en français doit être accompagné d'une traduction certifiée en anglais."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "GBP",
+        "detail": "Aucun montant fixe. Le formulaire demande le coût prévu du voyage, le revenu annuel et qui paie. Joindre relevés bancaires et preuves de revenus cohérents avec ce coût.",
+        "source": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa"
+      },
+      "frais_visa": {
+        "montant": 135,
+        "devise": "GBP",
+        "detail": "Visa de 6 mois au plus. Visas longue durée (6 mois par visite) : 506 GBP pour 2 ans, 903 GBP pour 5 ans, 1 128 GBP pour 10 ans. Aucun remboursement en cas de refus ou de visa plus court que demandé.",
+        "source": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa"
+      },
+      "autres_frais": [
+        { "libelle": "Visa de transit seul (Visitor in Transit)", "montant": 74.5, "devise": "GBP", "source": "https://www.gov.uk/standard-visitor" },
+        { "libelle": "Visa de visite pour soins médicaux (jusqu'à 11 mois)", "montant": 234, "devise": "GBP", "source": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa" }
+      ],
+      "delai_jours": {
+        "officiel": 21,
+        "terrain": null,
+        "detail": "Décision en 3 semaines en général après le rendez-vous. Demande au plus tôt 3 mois avant le voyage.",
+        "source": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa"
+      },
+      "test_langue": "Aucun test de langue. Aucun test de tuberculose pour un séjour de 6 mois ou moins.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Préparer les preuves du voyage et des attaches au pays",
+          "description": "Réunir ce qui montre le but du voyage, qui paie et pourquoi on rentre : emploi, entreprise, famille, biens, anciens visas respectés.",
+          "documents": ["Passeport", "Relevés bancaires et preuves de revenus", "Attestation de travail et congé accordé, ou documents de l'entreprise", "Lettre d'invitation et papiers de l'hôte s'il y en a un", "Traductions certifiées en anglais"],
+          "ou": "Cameroun",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Remplir la demande en ligne et payer",
+          "description": "Chaque voyageur remplit sa propre demande sur GOV.UK, y compris les enfants. Indiquer les dates, l'adresse de séjour, le coût prévu, son revenu et ses voyages des 10 dernières années.",
+          "documents": ["Passeport", "Carte bancaire pour payer"],
+          "ou": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+          "cout": { "montant": 135, "devise": "GBP", "source": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Donner ses empreintes au centre de visas",
+          "description": "Se présenter au centre VFS Global de Yaoundé avec le passeport et les documents. Le passeport est rendu le jour même dans la procédure normale.",
+          "documents": ["Passeport", "Confirmation du rendez-vous", "Documents de la demande"],
+          "ou": "Centre VFS Global de Yaoundé",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/find-a-visa-application-centre" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Recevoir la décision et préparer le voyage",
+          "description": "La décision arrive par courriel. Acheter le billet seulement après. Voyager avec le passeport utilisé pour la demande et garder les preuves du séjour (hébergement, retour) pour le contrôle à l'arrivée.",
+          "documents": ["Passeport", "Courriel de décision", "Billet retour"],
+          "ou": "https://www.gov.uk/evisa",
+          "cout": { "montant": null, "devise": "", "source": "https://www.gov.uk/evisa" }
+        }
+      ],
+      "motifs_refus": [
+        "L'agent n'est pas convaincu que le voyageur rentrera (pas d'emploi stable, pas d'attaches).",
+        "Argent sur le compte sans rapport avec les revenus déclarés, ou gros dépôt récent non expliqué.",
+        "But du voyage flou, ou invitation que l'hôte ne peut pas appuyer par des preuves.",
+        "Ancien dépassement de visa ou fausse déclaration.",
+        "Documents faux : interdiction de visa pendant 10 ans."
+      ],
+      "conseils_terrain": [
+        { "texte": "Les frais ne sont pas remboursés en cas de refus. Un visa plus court que celui demandé peut être délivré, sans remboursement de la différence.", "source": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa" },
+        { "texte": "Les visas britanniques sont maintenant numériques (eVisa). Il faut un compte UKVI et y lier le passeport avec lequel on voyage.", "source": "https://www.gov.uk/evisa" }
+      ],
+      "arnaques": [
+        "« Visa garanti » contre paiement : personne ne peut garantir un visa, la décision appartient au seul Home Office.",
+        "Fausse invitation ou fausse réservation vendue par un intermédiaire.",
+        "Rendez-vous VFS « accéléré » vendu devant le centre : le rendez-vous se prend seulement en ligne."
+      ],
+      "sources_officielles": [
+        "https://www.gov.uk/standard-visitor",
+        "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+        "https://www.gov.uk/standard-visitor/visit-on-business",
+        "https://www.gov.uk/find-a-visa-application-centre",
+        "https://www.gov.uk/evisa"
+      ]
+    }
+  ],
+  "cv": {
+    "format": "CV britannique (2 pages A4 au plus, sans photo)",
+    "regles": [
+      "Pas de photo, pas d'âge, pas de date de naissance, pas de situation de famille, pas de nationalité.",
+      "En tête : nom, téléphone, courriel, lien du profil LinkedIn.",
+      "Un court texte de présentation de quelques lignes sous les coordonnées.",
+      "Expériences et diplômes du plus récent au plus ancien, avec des résultats chiffrés.",
+      "Deux pages A4 au plus.",
+      "Références : écrire « references available on request », sans donner les coordonnées d'autres personnes.",
+      "Adapter le CV à chaque annonce en reprenant les mots de la description du poste.",
+      "Rédiger en anglais britannique, dans une police simple (taille 10 à 12)."
+    ],
+    "source": "https://nationalcareers.service.gov.uk/careers-advice/cv-sections"
+  },
+  "portails_emploi": [
+    { "nom": "Find a job (service public de l'emploi)", "url": "https://findajob.dwp.gov.uk/", "note": "Gratuit et ouvert à tous. Les annonces ne disent pas toujours si l'employeur parraine : croiser avec le registre des employeurs agréés." },
+    { "nom": "NHS Jobs", "url": "https://www.jobs.nhs.uk/", "note": "Toutes les offres du service de santé public en Angleterre. Candidature directe, seule voie permise depuis le Cameroun (liste rouge)." },
+    { "nom": "Registre officiel des employeurs agréés", "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers", "note": "Fichier à télécharger. Ce n'est pas un site d'annonces, mais la liste qui permet de vérifier un employeur avant toute démarche." },
+    { "nom": "Liste des métiers admis au Skilled Worker visa", "url": "https://www.gov.uk/government/publications/skilled-worker-visa-eligible-occupations", "note": "Pour vérifier le code du métier avant de postuler." }
+  ],
+  "installation": [
+    { "titre": "Prouver son droit de séjour avec l'eVisa", "texte": "Le titre de séjour est numérique. Depuis son compte UKVI, on crée un code de partage (share code) à donner à l'employeur, au propriétaire ou à la banque.", "source": "https://www.gov.uk/evisa" },
+    { "titre": "Demander son numéro de National Insurance", "texte": "Ce numéro sert aux impôts et aux cotisations. La demande se fait en ligne quand on travaille ou cherche du travail. On peut commencer à travailler avant de l'avoir si on prouve son droit de travailler.", "source": "https://www.gov.uk/apply-national-insurance-number" },
+    { "titre": "Se soigner", "texte": "La surtaxe santé payée avec le visa donne accès au service public de santé (NHS) pendant la durée du visa. Les visiteurs de 6 mois ou moins ne la paient pas et doivent prévoir une assurance voyage.", "source": "https://www.gov.uk/healthcare-immigration-application/how-much-pay" },
+    { "titre": "Travailler pendant et après les études", "texte": "Un étudiant ne peut pas être indépendant. Ce qu'il a le droit de faire est écrit dans la décision de visa. Après le diplôme, le Graduate visa permet de travailler sans parrainage, puis il faut passer au Skilled Worker visa pour rester.", "source": "https://www.gov.uk/graduate-visa" }
+  ],
+  "points_incertains": [
+    "Fin du frein aux visas pour les Camerounais : aucune date officielle. La page GOV.UK dit seulement que la mesure est revue régulièrement. Une université parle d'un réexamen attendu à 18 mois d'après une étude d'impact, non lue directement.",
+    "Adresse exacte du centre VFS Global de Yaoundé : le site de VFS ne s'affiche pas sans navigateur. L'adresse « immeuble Ekang, face au Palais polyvalent des sports » vient d'un article de presse locale, pas du site officiel.",
+    "Session IELTS for UKVI à Douala : non confirmée. Le prix de 231 500 XAF est celui affiché par ielts.org pour le centre de Yaoundé ; la page du British Council Cameroun n'a pas répondu.",
+    "Délais réels constatés au Cameroun (visa, rendez-vous VFS) : null. Les recherches sur YouTube, Reddit et les forums n'ont pas pu être faites (outil en limite de débit, quota de recherche web épuisé).",
+    "Prix des services facultatifs (décision prioritaire, services VFS) à Yaoundé : non relevés.",
+    "Prix d'une attestation Ecctis pour un diplôme enseigné en anglais : non relevé.",
+    "Le niveau « licence ou plus » (RQF 6) pour les métiers « Higher Skilled » vient de la réforme du 22 juillet 2025 ; les pages GOV.UK lues parlent seulement de métiers « Higher Skilled » et « Medium Skilled ».",
+    "Temporary Shortage List : sa date de fin n'a pas été relue. À vérifier avant de s'appuyer sur un métier « Medium Skilled ».",
+    "Les frais de visa britanniques changent souvent au printemps : aucun nouveau tarif 2027 n'était annoncé sur les pages lues le 15 novembre 2026.",
+    "Installation définitive après 5 ans de Skilled Worker : c'est ce qu'indique GOV.UK aujourd'hui, mais une réforme de l'installation est en discussion et peut allonger ce délai.",
+    "Montants des arnaques aux certificats de parrainage (12 000 à 19 000 GBP) : chiffres de presse repris par des sites spécialisés, pas d'une source officielle."
+  ]
+}

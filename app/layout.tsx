@@ -1,0 +1,81 @@
+import type { Metadata, Viewport } from "next";
+import { Inter, Poppins } from "next/font/google";
+import "./globals.css";
+import { FournisseurSession } from "@/components/travel/Session";
+
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+  display: "swap",
+});
+
+const poppins = Poppins({
+  subsets: ["latin"],
+  weight: ["600", "700"],
+  variable: "--font-poppins",
+  display: "swap",
+});
+
+const ADRESSE = "https://travel.smartbookcm.com";
+const TITRE_APERCU = "Smart TRAVEL : votre projet à l'étranger, étape par étape";
+const TEXTE_APERCU = "Études, travail, séjour linguistique ou voyage : les vraies démarches, les vrais montants et où aller dans votre ville. 7 jours gratuits.";
+
+export const metadata: Metadata = {
+  metadataBase: new URL(ADRESSE),
+  openGraph: {
+    type: "website",
+    locale: "fr_FR",
+    url: ADRESSE,
+    siteName: "Smart TRAVEL",
+    title: TITRE_APERCU,
+    description: TEXTE_APERCU,
+    images: [{ url: "/apercu.jpg", width: 1200, height: 630, alt: TITRE_APERCU }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITRE_APERCU,
+    description: TEXTE_APERCU,
+    images: ["/apercu.jpg"],
+  },
+  title: {
+    default: "Smart TRAVEL",
+    template: "%s · Smart TRAVEL",
+  },
+  description: "L'assistant qui accompagne les Africains qui partent étudier, travailler ou voyager à l'étranger : démarches officielles, montants réels, adresses locales.",
+  applicationName: "Smart TRAVEL",
+  appleWebApp: {
+    capable: true,
+    title: "Smart TRAVEL",
+    statusBarStyle: "black-translucent",
+  },
+  icons: {
+    icon: [
+      { url: "/icones/icone.svg", type: "image/svg+xml" },
+      { url: "/icones/icone-192.png", sizes: "192x192", type: "image/png" },
+    ],
+    apple: "/icones/apple-touch-icon.png",
+  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#060d09",
+};
+
+// Applique le thème choisi (clair, sombre) avant le premier affichage, pour éviter un éclair blanc.
+const SCRIPT_THEME = `try{var t=localStorage.getItem("tv-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}`;
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="fr" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: SCRIPT_THEME }} />
+      </head>
+      <body className={`${inter.variable} ${poppins.variable} antialiased`}>
+        <FournisseurSession>{children}</FournisseurSession>
+      </body>
+    </html>
+  );
+}

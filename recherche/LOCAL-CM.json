@@ -1,0 +1,1367 @@
+{
+  "pays": "CM",
+  "nom": "Cameroun",
+  "verifie_le": "2026-11-15",
+  "devise": "XAF",
+  "demarches": [
+    {
+      "code": "PASSEPORT",
+      "titre": "Demander le passeport biométrique",
+      "description": "Le passeport se demande en deux temps. D'abord le pré-enrôlement et le paiement en ligne sur le portail PassCam (géré par AUGENTIC pour la police, DGSN). Ensuite un rendez-vous dans un centre d'enrôlement pour la photo, les empreintes et la signature. Le passeport est remis dans le centre choisi.",
+      "cout": {
+        "montant": 110000,
+        "devise": "XAF",
+        "detail": "Droit de timbre du passeport ordinaire (article 548 du Code général des impôts, inchangé par la loi de finances 2026). Payé en ligne : carte bancaire, MTN Mobile Money, Orange Money, Express Union, Yoomee, Yup. Une rumeur de janvier 2026 parlait de 155 000 FCFA : le ministère des Finances et la DGSN l'ont démentie.",
+        "source": "https://www.digitalbusiness.africa/faux-le-passeport-camerounais-ne-coute-pas-155-000-fcfa-en-2026/"
+      },
+      "delai": "Annoncé : 48 heures (2 jours ouvrables) après l'enrôlement, pour un dossier sans anomalie. Hors de Yaoundé, compter en plus le temps d'acheminement vers le centre choisi. Délai réel non mesuré par une source fiable.",
+      "pieces": [
+        "Fiche de pré-enrôlement imprimée et reçu de paiement",
+        "Carte nationale d'identité en cours de validité (original et copie)",
+        "Acte de naissance (copie certifiée conforme, de préférence récente)",
+        "Justificatif de profession selon le cas (étudiant : certificat de scolarité ou carte d'étudiant de l'année)",
+        "Acte de mariage pour faire figurer le nom d'épouse",
+        "Mineur : acte de naissance, autorisation parentale signée et légalisée, CNI du parent qui signe",
+        "Depuis le 1er janvier 2026 : attestation de conformité fiscale (celle du parent pour un mineur)",
+        "Ancien passeport en cas de renouvellement"
+      ],
+      "ou": "Yaoundé : Centre national de production des passeports (Etoudi). Douala et les 8 autres chefs-lieux de région (Buea, Bafoussam, Bamenda, Ngaoundéré, Maroua, Garoua, Bertoua, Ebolowa) : bureau régional émi-immigration.",
+      "en_ligne": "https://www.passcam.cm",
+      "pieges": [
+        "Le rendez-vous n'est valable que 10 jours après la date choisie et ne se reporte qu'une fois (selon un guide tiers).",
+        "Une demande non payée est supprimée après 30 jours (selon un guide tiers).",
+        "Un passeport non retiré dans les 6 mois est renvoyé à Yaoundé (selon un guide tiers).",
+        "Les frais ne sont ni remboursables ni transférables une fois le service rendu (conditions du portail).",
+        "Sans attestation de conformité fiscale, le dossier peut être bloqué depuis 2026.",
+        "Ne payer que sur le portail officiel : personne n'a à vous vendre un rendez-vous."
+      ],
+      "sources": [
+        "https://www.passcam.cm/",
+        "https://www.passcam.cm/en/local-enrolment-centers",
+        "https://www.digitalbusiness.africa/faux-le-passeport-camerounais-ne-coute-pas-155-000-fcfa-en-2026/",
+        "https://ecomatin.net/passeport-carte-grise-sanctions-comment-le-cameroun-veut-forcer-le-paiement-de-lirpp-en-2026",
+        "https://infospratiques.cm/passeport-camerounais/",
+        "https://www.cameroonembassyusa.org/uploads/consular_pdfs/CameroonianBiometricPassportApplicationProcess.pdf"
+      ]
+    },
+    {
+      "code": "CONFORMITE_FISCALE",
+      "titre": "Obtenir l'attestation de conformité fiscale",
+      "description": "Document des impôts qui prouve que la personne est à jour de ses obligations fiscales. Une circulaire du ministère des Finances du 31 décembre 2025 l'exige depuis le 1er janvier 2026 pour le passeport, la carte grise et les importations des particuliers. Ce n'est pas une taxe en plus du timbre.",
+      "cout": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Aucun prix propre à l'attestation n'est indiqué par les sources lues. Le coût réel dépend des impôts éventuellement dus.",
+        "source": "https://www.digitalbusiness.africa/faux-le-passeport-camerounais-ne-coute-pas-155-000-fcfa-en-2026/"
+      },
+      "delai": "Non précisé par les sources lues.",
+      "pieces": [
+        "Pièces non précisées par les sources lues",
+        "Pour un mineur : attestation du parent"
+      ],
+      "ou": "En ligne, sur le site de la Direction générale des impôts.",
+      "en_ligne": "https://www.impots.cm",
+      "pieges": [
+        "La presse a confondu cette attestation avec une hausse du prix du passeport : le timbre reste à 110 000 FCFA.",
+        "Les règles exactes pour les étudiants et les personnes sans revenu n'ont pas pu être confirmées."
+      ],
+      "sources": [
+        "https://ecomatin.net/passeport-carte-grise-sanctions-comment-le-cameroun-veut-forcer-le-paiement-de-lirpp-en-2026",
+        "https://www.digitalbusiness.africa/faux-le-passeport-camerounais-ne-coute-pas-155-000-fcfa-en-2026/",
+        "https://lefisk.cm/blog/circulaire-application-loi-finances-2026-cameroun-mesures-fiscales"
+      ]
+    },
+    {
+      "code": "CNI",
+      "titre": "Demander la carte nationale d'identité",
+      "description": "La nouvelle carte se demande comme le passeport : pré-enrôlement et paiement en ligne sur le portail IDCam (AUGENTIC pour la DGSN), puis rendez-vous dans un centre pour la photo et les empreintes. La carte est valable 10 ans. Elle est exigée pour le passeport.",
+      "cout": {
+        "montant": 10000,
+        "devise": "XAF",
+        "detail": "Timbre payé en ligne par MTN Mobile Money ou Orange Money au pré-enrôlement. Un guide tiers ajoute environ 5 500 FCFA de pièces (certificat de nationalité, copie certifiée de l'acte de naissance), montant non confirmé.",
+        "source": "https://infospratiques.cm/cni-cameroun/"
+      },
+      "delai": "Annoncé : 48 heures après l'enrôlement. Un SMS prévient quand la carte est prête.",
+      "pieces": [
+        "Reçu de paiement et fiche de pré-enrôlement",
+        "Première demande : certificat de nationalité et copie certifiée de l'acte de naissance",
+        "Renouvellement : ancienne carte et copie de l'acte de naissance",
+        "Perte : attestation de perte (commissariat ou gendarmerie) et copie certifiée de l'acte de naissance",
+        "Acte de mariage pour les femmes mariées",
+        "Justificatif de profession si besoin"
+      ],
+      "ou": "Centres d'enrôlement de la police dans tout le pays (centres de production à Yaoundé, Douala et Garoua). La liste et la carte des centres sont sur le portail.",
+      "en_ligne": "https://www.idcam.cm",
+      "pieges": [
+        "Le rendez-vous n'est valable que 10 jours après la date choisie.",
+        "Le pré-enrôlement expire après un an sans rendez-vous.",
+        "Les frais ne sont pas remboursables.",
+        "Garder le récépissé : il est demandé pour retirer la carte."
+      ],
+      "sources": [
+        "https://www.idcam.cm/",
+        "https://infospratiques.cm/cni-cameroun/"
+      ]
+    },
+    {
+      "code": "ACTE_NAISSANCE",
+      "titre": "Obtenir et faire légaliser l'acte de naissance",
+      "description": "Presque tous les dossiers demandent une copie certifiée conforme de l'acte de naissance. Elle se fait au centre d'état civil (mairie) qui a dressé l'acte, là où la souche est conservée. Pour l'étranger, le document passe ensuite au ministère des Relations extérieures (MINREX), puis, selon le pays, à l'ambassade ou à son prestataire. Si la naissance n'a jamais été déclarée, il faut d'abord un jugement supplétif au tribunal.",
+      "cout": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Les guides se contredisent pour la copie certifiée en mairie (de 200 à 2 000 FCFA selon la commune, timbres en plus). Le timbre fiscal vaut 1 500 FCFA depuis la loi de finances 2023. Au MINREX : 20 000 FCFA par document.",
+        "source": "https://fr.journalducameroun.com/cameroun-le-timbre-fiscal-passe-de-1000-a-1500-fcfa/"
+      },
+      "delai": "Mairie : du jour même à une semaine selon la commune (guides tiers). Jugement supplétif : 1 à 3 mois (guides tiers).",
+      "pieces": [
+        "Original de l'acte de naissance",
+        "Copie de la carte nationale d'identité ou du livret de famille",
+        "Timbres fiscal et communal demandés par la mairie"
+      ],
+      "ou": "Mairie (centre d'état civil) du lieu de naissance, puis MINREX à Yaoundé ou antenne de Douala pour l'usage à l'étranger.",
+      "en_ligne": "",
+      "pieges": [
+        "Certaines ambassades (Suisse, Allemagne) font vérifier l'acte à la mairie d'origine, sur la souche : l'acte doit venir du centre d'état civil qui l'a dressé.",
+        "L'Allemagne ne légalise plus les documents camerounais : son ambassade fait vérifier les actes (procédure payante, avec questionnaire, livrets scolaires, carnet de vaccination).",
+        "Pour la Belgique et le Luxembourg, la légalisation se dépose chez TLScontact.",
+        "Vérifier que les noms et les dates sont identiques sur l'acte, la CNI et le passeport avant de déposer un dossier."
+      ],
+      "sources": [
+        "https://jaunde.diplo.de/cm-en/service/-/2593176",
+        "https://legalization-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be",
+        "https://infospratiques.cm/acte-naissance-cameroun/",
+        "https://fr.journalducameroun.com/cameroun-le-timbre-fiscal-passe-de-1000-a-1500-fcfa/"
+      ]
+    },
+    {
+      "code": "CASIER_JUDICIAIRE",
+      "titre": "Demander le casier judiciaire (bulletin n° 3)",
+      "description": "Le bulletin n° 3 se demande au greffe du tribunal de première instance du lieu de naissance. Selon le site d'immigration du Canada, les personnes nées dans les régions anglophones ou dans les régions du Nord (Adamaoua, Nord, Extrême-Nord) et les étrangers s'adressent au ministère de la Justice à Yaoundé. La démarche ne se fait pas en ligne. Pour le Canada, le bulletin ne suffit pas : il faut ensuite un certificat de police délivré par la Direction de la police judiciaire à Yaoundé (Elig-Essono).",
+      "cout": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Pas de barème officiel trouvé. Les guides citent un ou deux timbres fiscaux (1 500 FCFA pièce depuis 2023 ; les guides écrivent encore 1 000) et de petits frais de greffe.",
+        "source": "https://infospratiques.cm/casier-judiciaire-en-ligne-cameroun/"
+      },
+      "delai": "Guides tiers : 24 à 72 heures à Yaoundé, 48 heures à une semaine à Douala, 1 à 2 semaines ailleurs. Non confirmé officiellement.",
+      "pieces": [
+        "Carte nationale d'identité (original et copie)",
+        "Formulaire de demande retiré au greffe",
+        "Timbre fiscal",
+        "Depuis l'étranger : original de l'acte de naissance et procuration à un proche au Cameroun"
+      ],
+      "ou": "Greffe du tribunal de première instance du lieu de naissance ; ministère de la Justice à Yaoundé pour les cas cités plus haut.",
+      "en_ligne": "",
+      "pieges": [
+        "Valable 3 mois seulement : le demander au dernier moment.",
+        "Pour le Canada, seuls les certificats de la police judiciaire de Yaoundé sont acceptés.",
+        "Des intermédiaires demandent 5 000 à 15 000 FCFA pour faire la démarche : rien ne garantit leur sérieux.",
+        "Pour l'étranger, le bulletin doit souvent être légalisé au MINREX (20 000 FCFA)."
+      ],
+      "sources": [
+        "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/demande/medical-police/certificats-police/comment/cameroun.html",
+        "https://infospratiques.cm/casier-judiciaire-en-ligne-cameroun/"
+      ]
+    },
+    {
+      "code": "CERTIFICAT_NATIONALITE",
+      "titre": "Demander le certificat de nationalité",
+      "description": "Le certificat de nationalité est délivré par le tribunal de première instance. Il est demandé pour une première carte nationale d'identité et par certaines ambassades. Le greffier vérifie le dossier, puis le président du tribunal signe.",
+      "cout": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Pas de barème officiel trouvé. Les guides parlent d'environ 2 000 à 3 500 FCFA de timbres, sans source officielle.",
+        "source": "https://infospratiques.cm/certificat-nationalite-camerounaise/"
+      },
+      "delai": "Une à quatre semaines selon le tribunal (guide tiers).",
+      "pieces": [
+        "Demande adressée au président du tribunal de première instance",
+        "Copie certifiée conforme de l'acte de naissance",
+        "Copie de la carte nationale d'identité si elle existe",
+        "Actes de naissance des parents",
+        "Certificat de résidence",
+        "Photos d'identité",
+        "Timbres fiscaux"
+      ],
+      "ou": "Tribunal de première instance du lieu de naissance ou de résidence.",
+      "en_ligne": "",
+      "pieges": [
+        "La liste des pièces vient d'un guide tiers : la faire confirmer au greffe avant de se déplacer.",
+        "Le délai varie beaucoup d'un tribunal à l'autre : s'y prendre tôt.",
+        "Ce certificat ne remplace pas la carte nationale d'identité."
+      ],
+      "sources": [
+        "https://infospratiques.cm/certificat-nationalite-camerounaise/"
+      ]
+    },
+    {
+      "code": "LEGALISATION_DIPLOMES",
+      "titre": "Faire authentifier les diplômes",
+      "description": "Avant le MINREX, chaque diplôme est authentifié par l'autorité qui l'a délivré. Le ministère de l'Enseignement supérieur (MINESUP) authentifie le BTS, le HND, le HPD, le DSEP, ainsi que le Baccalauréat et le GCE A Level. Les diplômes d'université sont d'abord authentifiés par l'université elle-même. Les organismes étrangers (WES, ICAS, ECE) et les ambassades peuvent aussi écrire directement au MINESUP.",
+      "cout": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Au MINESUP, tout est gratuit en dehors des frais de timbre (timbre fiscal : 1 500 FCFA depuis 2023). Le MINREX facture ensuite 20 000 FCFA par document. L'université de Buea facture sa vérification 5 000 FCFA aux particuliers et 25 000 FCFA aux institutions étrangères (page non datée).",
+        "source": "https://www.minesup.gov.cm/wp-content/uploads/2024/09/Plaquette-SDAA-new_fr.pdf"
+      },
+      "delai": "MINESUP : 1 heure au guichet pour une demande d'authentification ; 48 heures au plus pour une demande venant d'une ambassade ou d'un organisme étranger.",
+      "pieces": [
+        "Formulaire de demande timbré",
+        "Original et photocopie du diplôme, de l'attestation de réussite ou du relevé de notes",
+        "Photocopie de la carte nationale d'identité",
+        "Chemise cartonnée avec l'adresse complète, le téléphone et l'e-mail",
+        "Dossier WES, ICAS ou ECE : formulaire de l'organisme et grande enveloppe à son adresse"
+      ],
+      "ou": "MINESUP à Yaoundé, sous-direction de la diplomation et de l'authentification, 13e étage, portes 1349 et 1350. Diplômes d'université : service de la scolarité de l'université.",
+      "en_ligne": "https://www.minesup.gov.cm",
+      "pieges": [
+        "Un diplôme d'université non authentifié par l'université est refusé au ministère.",
+        "Le service est gratuit hors timbre : toute autre somme demandée au guichet est anormale.",
+        "Certaines ambassades font en plus leur propre vérification : la Suisse annonce 80 000 FCFA par diplôme et environ 6 mois.",
+        "Un faux diplôme est repéré à cette étape : le ministère vérifie chaque document avant de signer."
+      ],
+      "sources": [
+        "https://www.minesup.gov.cm/wp-content/uploads/2024/09/Plaquette-SDAA-new_fr.pdf",
+        "https://www.eda.admin.ch/content/dam/countries/countries-content/cameroon/fr/Documents/legalisation-diplomes_FR.pdf",
+        "https://temovision.com/ub-verification/"
+      ]
+    },
+    {
+      "code": "AUTHENTIFICATION_GCE_OBC",
+      "titre": "Faire authentifier le Baccalauréat ou le GCE",
+      "description": "Le Baccalauréat est délivré par l'Office du Baccalauréat du Cameroun (OBC) et le GCE par le GCE Board à Buea. Pour un dossier à l'étranger, le MINESUP authentifie le Baccalauréat et le GCE A Level (même guichet que les autres diplômes). Le GCE Board a aussi un portail de vérification des résultats. Tant que le diplôme n'est pas imprimé, on présente l'attestation de réussite ou le relevé de notes.",
+      "cout": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Authentification au MINESUP : gratuite hors timbre. Aucun tarif officiel d'authentification n'a été trouvé pour le GCE Board ni pour l'OBC. Un duplicata de certificat GCE perdu coûterait 50 000 FCFA (sources non officielles).",
+        "source": "https://www.minesup.gov.cm/wp-content/uploads/2024/09/Plaquette-SDAA-new_fr.pdf"
+      },
+      "delai": "MINESUP : 1 heure au guichet. GCE Board et OBC : non précisé.",
+      "pieces": [
+        "Original et photocopie du diplôme, de l'attestation de réussite ou du relevé de notes",
+        "Photocopie de la carte nationale d'identité",
+        "Formulaire de demande timbré"
+      ],
+      "ou": "MINESUP à Yaoundé (13e étage, portes 1349 et 1350). Retrait des diplômes : OBC à Yaoundé pour le Baccalauréat, GCE Board à Buea pour le GCE.",
+      "en_ligne": "",
+      "pieges": [
+        "Un diplôme non retiré à l'OBC entraîne des pénalités par année de retard (information ancienne).",
+        "Depuis l'étranger, le retrait se fait par un proche muni d'une procuration et d'une preuve de résidence à l'étranger."
+      ],
+      "sources": [
+        "https://www.minesup.gov.cm/wp-content/uploads/2024/09/Plaquette-SDAA-new_fr.pdf",
+        "https://kamerpower.com/fr/procedure-de-retrait-andd-et-diplomes/",
+        "https://cameroon-tribune.cm/article.html/76345/fr.html/details_2"
+      ]
+    },
+    {
+      "code": "LEGALISATION_MINREX",
+      "titre": "Faire légaliser un document au ministère des Relations extérieures",
+      "description": "Dernière étape camerounaise pour tout document qui part à l'étranger (acte de naissance, casier judiciaire, diplôme, acte de mariage). Depuis le 1er janvier 2023, la demande se remplit en ligne sur la plateforme LEGALIS : identité, liste des documents, choix du jour de dépôt, paiement en ligne. On dépose ensuite le dossier et le reçu au MINREX, qui colle une vignette sécurisée sur chaque document.",
+      "cout": {
+        "montant": 20000,
+        "devise": "XAF",
+        "detail": "Par document, payé en ligne avant le dépôt. Le montant couvre le traitement et la vignette d'authentification. Des reçus de 2024 à 2026 montrent toujours 20 000 FCFA par document.",
+        "source": "https://mimimefoinfos.com/cameroon-govt-digitises-process-of-legalising-documents-sets-new-fee/amp/"
+      },
+      "delai": "Aucun délai officiel publié.",
+      "pieces": [
+        "Formulaire LEGALIS imprimé",
+        "Reçu du paiement en ligne",
+        "Documents originaux déjà authentifiés par l'autorité qui les a délivrés (mairie, tribunal, université, MINESUP)",
+        "Pièce d'identité"
+      ],
+      "ou": "Services centraux du MINREX à Yaoundé, ou antenne protocolaire et consulaire de Douala.",
+      "en_ligne": "https://minrexeservice.com/legalis",
+      "pieges": [
+        "Un document qui n'a pas été authentifié avant par son administration d'origine est refusé.",
+        "Des guides en ligne annoncent encore 3 000 à 5 000 FCFA : c'est faux depuis 2023.",
+        "Après le MINREX, certains pays demandent encore leur propre légalisation (Belgique et Luxembourg chez TLScontact, Italie à l'ambassade)."
+      ],
+      "sources": [
+        "https://mimimefoinfos.com/cameroon-govt-digitises-process-of-legalising-documents-sets-new-fee/amp/",
+        "https://www.cameroon-tribune.cm/article.html/54187/en.html/details_2",
+        "https://minrexeservice.com/legalis",
+        "https://lefisk.cm/blog/recettes-non-fiscales-minrex-cameroun"
+      ]
+    },
+    {
+      "code": "TRADUCTION",
+      "titre": "Faire traduire les documents par un traducteur assermenté",
+      "description": "Les documents qui ne sont pas dans la langue du pays d'accueil sont traduits par un traducteur agréé près les tribunaux camerounais. L'Allemagne accepte sans traduction les documents en français, en anglais ou en allemand. L'ambassade d'Italie publie une liste de traducteurs agréés et accepte aussi d'autres traducteurs, avec des contrôles plus longs.",
+      "cout": {
+        "montant": null,
+        "montant_min": 5000,
+        "montant_max": 30000,
+        "devise": "XAF",
+        "detail": "De 5 000 à 30 000 FCFA par feuille pour un document ordinaire, d'après les traducteurs de la liste de l'ambassade d'Italie (mars 2026). Devis à part pour les contrats, programmes universitaires et jugements. Les frais consulaires de légalisation de la signature du traducteur sont en plus.",
+        "source": "https://ambyaounde.esteri.it/wp-content/uploads/2026/03/Traduttori.pdf"
+      },
+      "delai": "Selon le traducteur et le nombre de pages.",
+      "pieces": [
+        "Originaux ou copies certifiées des documents à traduire",
+        "Orthographe exacte des noms telle qu'elle figure sur le passeport"
+      ],
+      "ou": "Chez un traducteur de la liste de l'ambassade concernée. Italien : aussi au vice-consulat honoraire d'Italie à Douala, au tarif consulaire.",
+      "en_ligne": "",
+      "pieges": [
+        "L'ambassade peut rejeter une traduction qui contient des erreurs ou des oublis.",
+        "Une traduction faite par un traducteur non agréé est vérifiée plus longuement.",
+        "Demander le prix par feuille avant de laisser les documents."
+      ],
+      "sources": [
+        "https://ambyaounde.esteri.it/wp-content/uploads/2026/03/Traduttori.pdf",
+        "https://jaunde.diplo.de/cm-en/service/checklist-schengen/2444258"
+      ]
+    },
+    {
+      "code": "CERTIFICAT_MEDICAL_VACCINS",
+      "titre": "Faire le vaccin contre la fièvre jaune et les examens médicaux",
+      "description": "Le carnet international de vaccination (fièvre jaune) se fait dans un centre de vaccination agréé ; le certificat est valable à vie depuis 2016. Les examens médicaux d'immigration ne se font que chez un médecin désigné par le pays d'accueil : à Yaoundé et à Douala, les centres de santé de l'OIM font ceux du Canada, de l'Australie et de la Nouvelle-Zélande. Le test de tuberculose exigé par le Royaume-Uni pour un séjour de plus de 6 mois se fait uniquement à l'OIM de Yaoundé.",
+      "cout": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Prix du vaccin contre la fièvre jaune : introuvable sur une source fiable. Test de tuberculose pour le Royaume-Uni : 110 USD à partir de 11 ans, 65 USD en dessous, versés sur le compte de l'OIM à Ecobank. Examen médical pour le Canada ou l'Australie : tarif fixé par le centre, non publié.",
+        "source": "https://www.gov.uk/government/publications/cameroon-tuberculosis-test-clinics-for-a-uk-visa/tuberculosis-testing-in-cameroon"
+      },
+      "delai": "Test de tuberculose : rendez-vous en quelques jours, jusqu'à 10 jours de juillet à octobre ; s'y prendre au moins 10 semaines avant le départ. Vaccin fièvre jaune : à faire au moins 10 jours avant le voyage.",
+      "pieces": [
+        "Passeport ou carte nationale d'identité",
+        "Reçu du versement à Ecobank (test de tuberculose)",
+        "Lettre ou formulaire du service d'immigration qui demande l'examen",
+        "Anciens résultats, radios et comptes rendus en cas de maladie pulmonaire passée",
+        "Carnet de vaccination"
+      ],
+      "ou": "Vaccins : Centre Pasteur du Cameroun à Yaoundé, Centre international de vaccination de Douala (Bonanjo). Examens d'immigration : centres de santé de l'OIM à Yaoundé (carrefour Golf) et à Douala (Bonapriso).",
+      "en_ligne": "https://healthcentres.iom.int/cameroon",
+      "pieges": [
+        "Un examen fait chez un médecin non désigné n'est pas accepté.",
+        "Les frais ne sont pas remboursés si le visa est refusé ou si le test est positif.",
+        "Ne pas confondre les empreintes du visa et l'examen médical : ce sont deux rendez-vous.",
+        "Un carnet jaune acheté sans vaccin est un faux document."
+      ],
+      "sources": [
+        "https://www.gov.uk/government/publications/cameroon-tuberculosis-test-clinics-for-a-uk-visa/tuberculosis-testing-in-cameroon",
+        "https://healthcentres.iom.int/cameroon",
+        "https://www.cameroon-tribune.cm/article.html/70531/en.html/details_2",
+        "https://pasteur-network.org/who-we-are/our-network/institute/centre-pasteur-in-cameroon"
+      ]
+    },
+    {
+      "code": "ATTESTATION_BANCAIRE",
+      "titre": "Préparer les relevés et attestations bancaires",
+      "description": "Les ambassades veulent voir de l'argent réel, sur un compte, avec un historique. Pour un visa Schengen, l'Allemagne demande les relevés des comptes courant et d'épargne des 6 derniers mois et les bulletins de salaire ou de pension des 3 derniers mois ; l'argent liquide ne compte pas. Pour les études, chaque pays a sa propre preuve (compte bloqué en Allemagne, attestation de solde, prise en charge) : voir la fiche du pays.",
+      "cout": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Chaque banque fixe le prix de ses attestations et duplicatas de relevés. Aucun tarif fiable relevé.",
+        "source": "https://jaunde.diplo.de/cm-en/service/checklist-schengen/2444258"
+      },
+      "delai": "Quelques jours selon la banque.",
+      "pieces": [
+        "Allemagne, visa Schengen : relevés des comptes courant et d'épargne des 6 derniers mois",
+        "Allemagne, visa Schengen : bulletins de salaire ou de pension des 3 derniers mois",
+        "Ou engagement de prise en charge officiel, signé en Allemagne par la personne qui invite",
+        "Autres pays : suivre la liste de pièces du centre de visas concerné"
+      ],
+      "ou": "Agence bancaire qui tient le compte.",
+      "en_ligne": "",
+      "pieges": [
+        "L'argent liquide n'est pas accepté comme preuve : les fonds doivent être sur un compte ou placés.",
+        "L'ambassade regarde l'historique du compte : éviter un gros dépôt inexpliqué juste avant la demande.",
+        "L'ambassade peut vérifier l'authenticité des documents remis : un faux relevé fait rejeter le dossier.",
+        "Pour un visa d'études en France, Campus France Cameroun a annoncé le 9 juillet 2026 que certains admis dans des écoles privées doivent prouver le paiement intégral des frais de scolarité au dépôt du visa (information de presse).",
+        "Pour l'Allemagne, la preuve de solvabilité ne doit pas dater de plus de six mois."
+      ],
+      "sources": [
+        "https://jaunde.diplo.de/cm-en/service/checklist-schengen/2444258",
+        "https://www.cameroondesks.com/2026/08/visa-etudiant-france-paiement-integral-camerounais-blo.html"
+      ]
+    },
+    {
+      "code": "VIREMENT_INTERNATIONAL",
+      "titre": "Envoyer de l'argent à l'étranger pour un compte bloqué ou des frais de scolarité",
+      "description": "Tout transfert hors de la zone CEMAC passe par une banque et suit la réglementation des changes (règlement n° 02/18/CEMAC/UMAC/CM, en vigueur depuis le 1er mars 2019). La banque contrôle les justificatifs, puis transmet le dossier à la BEAC, qui fournit les devises. Sans justificatif complet, la banque n'a pas le droit d'exécuter le virement.",
+      "cout": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Commission de transfert plafonnée par l'instruction BEAC n° 002/GR/2019 du 10 juin 2019 : 1 % du montant au plus selon la presse spécialisée ; d'autres sources citent 0,5 % pour la BEAC et 0,25 %. S'ajoutent les frais du correspondant étranger et la marge de change. Demander un devis écrit à la banque.",
+        "source": "https://droitmediasfinance.com/index.php/actualites/droit-bancaire/267-transferts-dargent-cemac-la-beac-met-fin-aux-tarifs-excessifs"
+      },
+      "delai": "Aucun délai garanti par les textes. Les retards viennent des dossiers incomplets, des pièces demandées l'une après l'autre et de la disponibilité des devises. Le nouveau système de paiement SYSTAC 2 (août 2026) a aussi perturbé les opérations. Prévoir plusieurs semaines de marge avant le rendez-vous de visa.",
+      "pieces": [
+        "Ordre de virement signé, avec l'adresse e-mail du donneur d'ordre",
+        "Pièce d'identité ou passeport en cours de validité",
+        "Lettre d'admission ou attestation d'inscription",
+        "Selon la banque : facture de l'école, ou confirmation d'ouverture du compte bloqué avec les coordonnées bancaires",
+        "Copie de la carte d'étudiant si elle existe",
+        "Tout document qui justifie la nature et le montant du transfert",
+        "Preuve de l'origine des fonds si la banque la demande"
+      ],
+      "ou": "Agence de sa banque (intermédiaire agréé) ; le dossier est ensuite traité par la BEAC.",
+      "en_ligne": "https://www.beac.int",
+      "pieges": [
+        "Se méfier des agents qui proposent d'ouvrir le compte bloqué ou d'envoyer l'argent à votre place : le compte s'ouvre à son propre nom et le virement part de sa propre banque.",
+        "La BEAC peut demander d'autres justificatifs après le dépôt : garder tous les originaux.",
+        "Vérifier que le nom sur le compte bloqué est écrit comme sur le passeport.",
+        "Demander la référence SWIFT du virement : elle sert à suivre l'envoi et à relancer.",
+        "Le Mobile Money ne permet pas d'envoyer de l'argent hors de la CEMAC (selon la presse spécialisée).",
+        "Au-delà de l'équivalent de 100 millions de FCFA, une déclaration préalable est exigée."
+      ],
+      "sources": [
+        "https://www.beac.int/wp-content/uploads/2020/01/LC-GVR-N025-GR-2019-DOC-A-F-NIR-FCT-NAT-OPERAT.pdf",
+        "https://consultation.avocat.fr/blog/axel-mayombo/article-2983508-transferts-en-devises-depuis-la-zone-cemac-comprendre-les-difficultes-et-mieux-preparer-son-dossier.html",
+        "https://droitmediasfinance.com/index.php/actualites/droit-bancaire/267-transferts-dargent-cemac-la-beac-met-fin-aux-tarifs-excessifs",
+        "https://www.nortonrosefulbright.com/en/knowledge/publications/6627ab6a/briefing-on-the-new-cemac-currency-exchange-regulation",
+        "https://droitmediasfinance.com/index.php/actualites/droit-tech-fintech/42-droit-fintech-mobile-money-les-transferts-dargent-internationaux-sortants-restent-interdits-en-cemac"
+      ]
+    },
+    {
+      "code": "ASSURANCE_VOYAGE",
+      "titre": "Souscrire l'assurance voyage Schengen",
+      "description": "Obligatoire pour tout visa Schengen de court séjour. Elle doit couvrir au moins 30 000 euros de frais médicaux et de rapatriement, tout l'espace Schengen et toute la durée du séjour. Elle s'achète chez un assureur ou dans une banque au Cameroun, ou en ligne.",
+      "cout": {
+        "montant": null,
+        "montant_min": 38000,
+        "montant_max": 52000,
+        "devise": "XAF",
+        "detail": "Fourchettes relevées en août 2026 par un comparatif (les assureurs ne publient pas de grille) : 38 000 à 52 000 FCFA pour 30 jours, 75 000 à 95 000 FCFA pour 90 jours, 155 000 à 200 000 FCFA pour un an à entrées multiples. Le prix change avec l'âge et la durée.",
+        "source": "https://lefisk.cm/blog/assurance-voyage-schengen-cameroun-comparatif-prix-assureurs"
+      },
+      "delai": "Attestation remise le jour même.",
+      "pieces": [
+        "Passeport",
+        "Dates exactes du voyage",
+        "Paiement (espèces, Mobile Money ou carte selon l'assureur)"
+      ],
+      "ou": "Assureurs relevés par le comparatif : Chanas (avec AXA Assistance), Activa, SAAR (avec MAPFRE), AXA Cameroun, NSIA, Zenithe, SanlamAllianz. Banques : BICEC, Société Générale Cameroun.",
+      "en_ligne": "",
+      "pieges": [
+        "L'attestation doit mentionner « Schengen », le montant en euros et les dates exactes du séjour.",
+        "L'assurance d'une carte bancaire seule est souvent refusée.",
+        "Demander si la prime est remboursée en cas de refus de visa.",
+        "Aucune liste officielle d'assureurs acceptés n'a été trouvée : vérifier avec le centre de visas avant de payer."
+      ],
+      "sources": [
+        "https://lefisk.cm/blog/assurance-voyage-schengen-cameroun-comparatif-prix-assureurs",
+        "https://jaunde.diplo.de/cm-en/service/checklist-schengen/2444258"
+      ]
+    }
+  ],
+  "points": [
+    {
+      "categorie": "AMBASSADE",
+      "nom": "Ambassade d'Allemagne (chancellerie)",
+      "pays_concernes": ["DE"],
+      "ville": "Yaoundé",
+      "adresse": "Nouvelle Route Bastos, Bastos-Usine, B.P. 1160",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "+237 2 22 21 00 56 / +237 2 22 21 72 92",
+      "site": "https://jaunde.diplo.de",
+      "horaires": "Lundi au vendredi, 8 h à 12 h",
+      "note": "Chancellerie. Les visas ne se traitent pas ici : VFS Global est le partenaire officiel pour le dépôt, et la section consulaire est avenue Charles de Gaulle. L'ambassade couvre aussi la Centrafrique et la Guinée équatoriale.",
+      "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/deutsche-auslandsvertretungen/kamerun-208878"
+    },
+    {
+      "categorie": "AMBASSADE",
+      "nom": "Ambassade d'Allemagne, section consulaire et des visas",
+      "pays_concernes": ["DE"],
+      "ville": "Yaoundé",
+      "adresse": "N° 22, Rue 1069, avenue Charles de Gaulle, en face de la CNPS, Yaoundé 1er",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "+237 2 22 21 00 56 / +237 2 22 21 72 92",
+      "site": "https://jaunde.diplo.de/cm-fr/service/05-VisaEinreise",
+      "horaires": "Lundi au vendredi, 8 h à 11 h 30, uniquement sur rendez-vous",
+      "note": "Entretiens et dossiers consulaires sur rendez-vous pris en ligne. Vérification des actes d'état civil et des documents scolaires (questionnaire à remplir). Frais indiqués sur la liste de pièces du visa Schengen : 60 000 FCFA à partir de 12 ans, 30 000 FCFA de 6 à 11 ans. Vérifier sur le site quelles demandes passent par VFS Global.",
+      "source": "https://jaunde.diplo.de/cm-en/about-us/1440668-1440668"
+    },
+    {
+      "categorie": "AMBASSADE",
+      "nom": "Consul honoraire d'Allemagne à Douala",
+      "pays_concernes": ["DE"],
+      "ville": "Douala",
+      "adresse": "N° 824, rue Tokoto, Bonapriso",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "+237 692 648 379",
+      "site": "https://jaunde.diplo.de/cm-en/about-us/honorary-consuls",
+      "horaires": "Mardi et mercredi, 9 h à 12 h, sur rendez-vous pris par téléphone",
+      "note": "Assistance consulaire. Les demandes de visa se déposent à Yaoundé.",
+      "source": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/deutsche-auslandsvertretungen/kamerun-208878"
+    },
+    {
+      "categorie": "CENTRE_VISA",
+      "nom": "VFS Global, centre de visas pour l'Allemagne",
+      "pays_concernes": ["DE"],
+      "ville": "Yaoundé",
+      "adresse": "4e étage, immeuble Ekang, en face du Palais polyvalent des sports (Warda), rue 4.076",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://visa.vfsglobal.com/cmr/fr/deu/",
+      "horaires": "Lundi au vendredi, 8 h à 15 h. Retrait des passeports : 12 h à 15 h",
+      "note": "Partenaire officiel de l'ambassade d'Allemagne. Dépôt du dossier et empreintes sur rendez-vous. Frais de service : 39,50 euros, en plus des frais de visa. Le site présente les visas nationaux (études, formation professionnelle). Apporter le passeport, le formulaire, les originaux et les copies.",
+      "source": "https://visa.vfsglobal.com/cmr/fr/deu/attend-centre/yaounde"
+    },
+    {
+      "categorie": "AMBASSADE",
+      "nom": "Ambassade de France, section consulaire",
+      "pays_concernes": ["FR", "GR", "LV", "LT", "MT", "DK", "CZ"],
+      "ville": "Yaoundé",
+      "adresse": "Plateau Atémengué, B.P. 309",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "+237 2 22 22 79 00",
+      "site": "https://cm.ambafrance.org",
+      "horaires": "Service des visas : lundi au vendredi, 8 h à 12 h, sur rendez-vous",
+      "note": "Décide des visas pour les régions Adamaoua, Centre (sauf Nyong-et-Kellé), Est, Extrême-Nord, Nord et Sud (sauf Océan). Depuis le 2 octobre 2023, le dépôt se fait chez TLScontact. Reçoit aussi les visas de court séjour pour la Grèce, la Lettonie, la Lituanie et Malte, et, selon le domicile, pour le Danemark et la République tchèque.",
+      "source": "https://france-visas.gouv.fr/fr/cameroun"
+    },
+    {
+      "categorie": "AMBASSADE",
+      "nom": "Consulat général de France à Douala",
+      "pays_concernes": ["FR", "SI", "DK", "CZ"],
+      "ville": "Douala",
+      "adresse": "Avenue des Cocotiers, Bonanjo, B.P. 869",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://douala.consulfrance.org",
+      "horaires": "Service des visas : jeudi, 8 h à 12 h 30 et 14 h à 16 h, sur rendez-vous",
+      "note": "Décide des visas pour le Littoral, l'Ouest, le Nord-Ouest, le Sud-Ouest et les départements de l'Océan et du Nyong-et-Kellé, même si le passeport a été fait à Yaoundé. Dépôt chez TLScontact Douala. Reçoit aussi les visas de court séjour pour la Slovénie.",
+      "source": "https://france-visas.gouv.fr/fr/cameroun"
+    },
+    {
+      "categorie": "CENTRE_VISA",
+      "nom": "TLScontact France, Yaoundé",
+      "pays_concernes": ["FR"],
+      "ville": "Yaoundé",
+      "adresse": "Immeuble Icon Platinium, 1er étage, face à l'hôtel Le Diplomate, rue de l'École publique de Bastos",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://visas-fr.tlscontact.com/visa/cm",
+      "horaires": "Dépôt sur rendez-vous : lundi au vendredi, 8 h à 16 h. Retrait des passeports sans rendez-vous : 8 h à 15 h",
+      "note": "Dépôt des demandes de visa pour la France et prise des empreintes. Saisir d'abord la demande sur France-Visas. Frais de service : 41 euros par demande, en plus des frais de visa. Le retrait du passeport se fait en personne, avec le reçu.",
+      "source": "https://france-visas.gouv.fr/fr/cameroun"
+    },
+    {
+      "categorie": "CENTRE_VISA",
+      "nom": "TLScontact France, Douala",
+      "pays_concernes": ["FR"],
+      "ville": "Douala",
+      "adresse": "Douala Grand Mall, rez-de-chaussée, Bonadiwoto, près de l'aéroport international",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://visas-fr.tlscontact.com/visa/cm",
+      "horaires": "Dépôt sur rendez-vous : lundi au vendredi, 8 h à 16 h. Retrait des passeports sans rendez-vous : 8 h à 15 h",
+      "note": "Dépôt des demandes de visa pour la France pour les personnes qui dépendent du consulat général de Douala. Frais de service : 41 euros par demande.",
+      "source": "https://france-visas.gouv.fr/fr/cameroun"
+    },
+    {
+      "categorie": "CENTRE_VISA",
+      "nom": "TLScontact France, Garoua (centre temporaire)",
+      "pays_concernes": ["FR"],
+      "ville": "Garoua",
+      "adresse": "Hôtel Le Ribadou (code plus 899F+28)",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://visas-fr.tlscontact.com/visa/cm",
+      "horaires": "8 h 30 à 14 h, les jours d'ouverture annoncés sur le site (environ une fois par mois)",
+      "note": "Centre ouvert depuis le 20 octobre 2023 pour éviter le voyage à Yaoundé. Le dossier est rattaché à l'ambassade de France à Yaoundé. Vérifier les dates d'ouverture avant de réserver.",
+      "source": "https://france-visas.gouv.fr/fr/cameroun"
+    },
+    {
+      "categorie": "CENTRE_VISA",
+      "nom": "Campus France Cameroun, espace de Yaoundé",
+      "pays_concernes": ["FR"],
+      "ville": "Yaoundé",
+      "adresse": "Institut français du Cameroun, 140 avenue du Président Ahmadou Ahidjo",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "697 00 17 17 / 699 09 10 80",
+      "site": "https://www.cameroun.campusfrance.org",
+      "horaires": "",
+      "note": "Étape obligatoire avant le visa d'études pour la France : dossier en ligne « Études en France », paiement des frais de procédure, entretien. E-mail : campusfrance.yde@ifcameroun.com. Montant des frais 2026-2027 non confirmé.",
+      "source": "https://www.cameroun.campusfrance.org/fr/ou-nous-trouver"
+    },
+    {
+      "categorie": "CENTRE_VISA",
+      "nom": "Campus France Cameroun, espace de Douala",
+      "pays_concernes": ["FR"],
+      "ville": "Douala",
+      "adresse": "Institut français du Cameroun, boulevard de la Liberté, Akwa",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "670 16 66 69 / 699 82 40 78",
+      "site": "https://www.cameroun.campusfrance.org",
+      "horaires": "",
+      "note": "Même procédure qu'à Yaoundé. E-mail : campusfrance.dla@ifcameroun.com.",
+      "source": "https://www.cameroun.campusfrance.org/fr/ou-nous-trouver"
+    },
+    {
+      "categorie": "AMBASSADE",
+      "nom": "Ambassade de Belgique",
+      "pays_concernes": ["BE", "LU", "NL", "AT"],
+      "ville": "Yaoundé",
+      "adresse": "Quartier Nouveau Bastos, Rue 1792, B.P. 816",
+      "latitude": 3.8997096,
+      "longitude": 11.512005,
+      "telephone": "+237 222 21 52 91 / +237 222 21 17 68",
+      "site": "https://cameroon.diplomatie.belgium.be",
+      "horaires": "Public : lundi au jeudi 9 h à 13 h, vendredi 8 h à 12 h. Sur rendez-vous uniquement depuis le 1er janvier 2026",
+      "note": "Représente le Luxembourg (courts et longs séjours), les Pays-Bas et l'Autriche (courts séjours seulement). Les demandes de visa se déposent chez TLScontact, pas à l'ambassade. Depuis le 1er octobre 2026, le visa de long séjour pour le Luxembourg se demande par Visa On Web auprès du poste belge.",
+      "source": "https://cameroon.diplomatie.belgium.be/fr/ambassade-et-consulats/ambassade-yaounde/contacter-notre-ambassade-yaounde"
+    },
+    {
+      "categorie": "CENTRE_VISA",
+      "nom": "TLScontact Belgique, Yaoundé",
+      "pays_concernes": ["BE", "LU", "NL", "AT"],
+      "ville": "Yaoundé",
+      "adresse": "Immeuble Icon Platinium, 1er étage, face à l'hôtel Le Diplomate, rue de l'École publique de Bastos",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "+237 659 940 000",
+      "site": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be",
+      "horaires": "Lundi au vendredi, 8 h à 16 h",
+      "note": "Dépôt des visas pour la Belgique et le Luxembourg, et des visas de court séjour pour les Pays-Bas et l'Autriche. Dépôt des légalisations. Frais de dossier à régler en espèces, en FCFA. Avoir son numéro de référence TLScontact ou de passeport pour appeler.",
+      "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/contact"
+    },
+    {
+      "categorie": "CENTRE_VISA",
+      "nom": "TLScontact Belgique, Douala",
+      "pays_concernes": ["BE", "LU"],
+      "ville": "Douala",
+      "adresse": "Douala Grand Mall, rez-de-chaussée, Bonadiwoto, près de l'aéroport international",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "+237 659 940 000",
+      "site": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmDLA2be",
+      "horaires": "Lundi au vendredi, 8 h à 15 h 30. Retour des légalisations jusqu'à 16 h",
+      "note": "Visas et légalisations pour la Belgique et le Luxembourg. Pour les Pays-Bas, le site néerlandais indique le centre de Yaoundé.",
+      "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmDLA2be/contact"
+    },
+    {
+      "categorie": "LEGALISATION",
+      "nom": "TLScontact, légalisation de documents pour la Belgique et le Luxembourg",
+      "pays_concernes": ["BE", "LU"],
+      "ville": "Yaoundé",
+      "adresse": "Africa Business Center, 2e étage, bloc B, rue 5, Mvog Fouda Ada, en face de l'état-major des armées",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://legalization-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be",
+      "horaires": "",
+      "note": "Dépôt des documents camerounais à faire légaliser pour la Belgique et le Luxembourg, après le MINREX. Adresse relevée dans un extrait de recherche du site TLScontact : à confirmer sur le site avant de se déplacer.",
+      "source": "https://legalization-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be"
+    },
+    {
+      "categorie": "AMBASSADE",
+      "nom": "Ambassade d'Italie",
+      "pays_concernes": ["IT"],
+      "ville": "Yaoundé",
+      "adresse": "Quartier Golf, avenue Rosa Parks",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "+237 699 02 49 65 / +237 694 70 61 37",
+      "site": "https://ambyaounde.esteri.it",
+      "horaires": "",
+      "note": "Décide des visas pour l'Italie. Le dépôt passe obligatoirement par BLS International ; la prise de rendez-vous est toujours gratuite. E-mail : ambasciata.yaounde@esteri.it. Publie une liste de traducteurs agréés.",
+      "source": "https://ambyaounde.esteri.it/fr/"
+    },
+    {
+      "categorie": "CENTRE_VISA",
+      "nom": "BLS International, centre de visas pour l'Italie, Yaoundé",
+      "pays_concernes": ["IT"],
+      "ville": "Yaoundé",
+      "adresse": "Rez-de-chaussée, Y-Building, Rue 1775, Nouvelle Route Bastos, B.P. 5241",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://www.blsitalyvisa.com/cameroon/",
+      "horaires": "",
+      "note": "Dépôt en personne après rendez-vous pris sur le site. Selon le site BLS, les passeports se retirent du lundi au vendredi de 15 h à 16 h, sans rendez-vous. Étudiants : rendez-vous par e-mail seulement (yaoundestudentsupport@blsinternational.net), dépôts jusqu'au 30 novembre 2026. Contact général : info.cameroon@blshelpline.com. Ne jamais acheter un rendez-vous à un intermédiaire.",
+      "source": "https://ambyaounde.esteri.it/wp-content/uploads/2026/07/Dove-fare-domanda-di-visto.rev-ITA.pdf"
+    },
+    {
+      "categorie": "CENTRE_VISA",
+      "nom": "BLS International, centre de visas pour l'Italie, Douala",
+      "pays_concernes": ["IT"],
+      "ville": "Douala",
+      "adresse": "L'Atrium Mall, immeuble Spar, 1er étage, derrière le showroom Delsy, bureaux BT 10-11",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://www.blsitalyvisa.com/cameroon/",
+      "horaires": "",
+      "note": "Dépôt en personne après rendez-vous. Étudiants : doualastudentsupport@blsinternational.net. Les frais de service et de visa ne sont pas remboursés en cas de refus.",
+      "source": "https://ambyaounde.esteri.it/wp-content/uploads/2026/07/Dove-fare-domanda-di-visto.rev-ITA.pdf"
+    },
+    {
+      "categorie": "AMBASSADE",
+      "nom": "Haut-commissariat du Royaume-Uni",
+      "pays_concernes": ["GB"],
+      "ville": "Yaoundé",
+      "adresse": "Avenue Winston Churchill, B.P. 547",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://www.gov.uk/world/organisations/british-high-commission-yaounde",
+      "horaires": "Accès du public sur rendez-vous uniquement",
+      "note": "Ne reçoit pas les demandes de visa : tout se fait en ligne puis chez VFS Global. Pas de bureau à Douala mentionné.",
+      "source": "https://www.gov.uk/world/organisations/british-high-commission-yaounde"
+    },
+    {
+      "categorie": "CENTRE_VISA",
+      "nom": "VFS Global, centre de visas du Royaume-Uni (empreintes et dépôt)",
+      "pays_concernes": ["GB"],
+      "ville": "Yaoundé",
+      "adresse": "4e étage, immeuble Ekang, en face du Palais polyvalent des sports (Warda), rue 4.076",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://visa.vfsglobal.com/cmr/en/gbr/attend-centre/yaounde",
+      "horaires": "Lundi au vendredi, 8 h à 17 h",
+      "note": "Seul centre du pays pour le Royaume-Uni depuis le 9 décembre 2024 (VFS Global a remplacé TLScontact). Prise des empreintes et de la photo après la demande en ligne. Frais d'utilisation du centre : 76,50 livres, à payer en ligne après la réservation, en plus des frais de visa.",
+      "source": "https://visa.vfsglobal.com/cmr/en/gbr/attend-centre/yaounde"
+    },
+    {
+      "categorie": "AMBASSADE",
+      "nom": "Haut-commissariat du Canada",
+      "pays_concernes": ["CA"],
+      "ville": "Yaoundé",
+      "adresse": "607, rue 1792, immeuble Les Colonnades, Nouveau Bastos, C.P. 572",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://www.international.gc.ca/country-pays/cameroon-cameroun/yaounde.aspx?lang=fra",
+      "horaires": "Lundi au jeudi 8 h à 12 h 30 et 13 h 30 à 17 h, vendredi 8 h à 13 h 30. Services consulaires sur rendez-vous, 9 h 30 à 11 h 30",
+      "note": "Ne reçoit pas les demandes de visa au guichet : la demande se fait en ligne, les empreintes au centre de visas. E-mail consulaire : yunde-consul@international.gc.ca. Couvre aussi le Tchad, la Centrafrique et le Gabon.",
+      "source": "https://voyage.gc.ca/assistance/ambassades-consulats/cameroun"
+    },
+    {
+      "categorie": "CENTRE_VISA",
+      "nom": "Centre de réception des demandes de visa du Canada (VFS Global avec l'OIM), empreintes",
+      "pays_concernes": ["CA"],
+      "ville": "Yaoundé",
+      "adresse": "Immeuble Jimmy (locaux de l'OIM), rue Ceper, en face de l'hôtel Yaahot",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "+237 242 232 187",
+      "site": "https://visa.vfsglobal.com/cmr/fr/can",
+      "horaires": "Lundi au vendredi, 8 h à 17 h",
+      "note": "Seul centre du Canada listé au Cameroun (pas de centre à Douala sur le site). Prise des empreintes et de la photo sur rendez-vous obligatoire ; la prise de rendez-vous est gratuite. Apporter le passeport et la lettre d'instructions pour la biométrie. Se méfier des fausses offres d'emploi : le site du centre publie une mise en garde.",
+      "source": "https://visa.vfsglobal.com/cmr/en/can/attend-centre/Yaounde"
+    },
+    {
+      "categorie": "AMBASSADE",
+      "nom": "Ambassade de Turquie",
+      "pays_concernes": ["TR"],
+      "ville": "Yaoundé",
+      "adresse": "Boulevard de l'URSS 1782, Bastos, B.P. 35155",
+      "latitude": 3.89167,
+      "longitude": 11.5174,
+      "telephone": "+237 222 20 67 78",
+      "site": "https://yaounde-emb.mfa.gov.tr",
+      "horaires": "Lundi au vendredi, 9 h à 12 h et 13 h à 16 h",
+      "note": "Renseignements et services consulaires. La procédure de visa pour les Camerounais n'a pas été vérifiée ici : voir la fiche Turquie. Centre d'appel consulaire ouvert en permanence : +90 312 292 29 29.",
+      "source": "https://yaounde-emb.mfa.gov.tr/Mission/Contact"
+    },
+    {
+      "categorie": "AMBASSADE",
+      "nom": "Ambassade de Chine, service consulaire",
+      "pays_concernes": ["CN"],
+      "ville": "Yaoundé",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "+237 222 210 083 / +237 687 078 594",
+      "site": "https://cm.china-embassy.gov.cn/fra/",
+      "horaires": "Service consulaire hors visas : mardi et vendredi, 8 h 30 à 11 h 30",
+      "note": "Les visas et les légalisations ne se déposent pas à l'ambassade mais au centre de visas pour la Chine. E-mail : yaounde@csm.mfa.gov.cn. Adresse de l'ambassade non relevée sur une source officielle.",
+      "source": "https://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202602/t20260228_11866000.htm"
+    },
+    {
+      "categorie": "CENTRE_VISA",
+      "nom": "Centre de visas pour la Chine",
+      "pays_concernes": ["CN"],
+      "ville": "Yaoundé",
+      "adresse": "C102, ICON Residences & Offices, Bastos",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "+237 222 203 377 (français) / +237 692 615 881 (chinois)",
+      "site": "https://bio.visaforchina.cn/YAO3_FR/qianzhengyewu",
+      "horaires": "Dépôt : lundi au vendredi, 9 h à 15 h. Retrait : 9 h à 16 h (après 14 h pour les demandes express)",
+      "note": "Demande à remplir d'abord en ligne, puis dépôt du passeport au centre quand le dossier affiche « Passeport à soumettre ». Environ 4 jours ouvrables pour un dossier complet. Paiement complet au dépôt. Fermé les jours fériés du Cameroun et de la Chine. E-mail : yaoundecenter@visaforchina.org.",
+      "source": "https://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202602/t20260228_11866000.htm"
+    },
+    {
+      "categorie": "AMBASSADE",
+      "nom": "Consulat honoraire d'Australie",
+      "pays_concernes": ["AU"],
+      "ville": "Yaoundé",
+      "adresse": "Les Manguiers, BAT Compound, Bastos, B.P. 7063",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "+237 22 217 442",
+      "site": "https://nigeria.embassy.gov.au/aaja/aboutus.html",
+      "horaires": "",
+      "note": "Dépend du haut-commissariat d'Australie à Abuja (Nigeria). Le consul honoraire ne traite pas les visas : la demande se fait en ligne sur ImmiAccount, et les questions de visa sont renvoyées vers le bureau australien d'Afrique du Sud. Numéro publié dans l'ancien format à 8 chiffres.",
+      "source": "https://nigeria.embassy.gov.au/aaja/aboutus.html"
+    },
+    {
+      "categorie": "MEDECIN",
+      "nom": "OIM, centre d'évaluation de santé pour la migration (MHAC) de Yaoundé",
+      "pays_concernes": ["CA", "AU", "NZ", "GB"],
+      "ville": "Yaoundé",
+      "adresse": "Carrefour Golf, avenue Rosa Parks, bâtiment rose en face de l'ambassade des États-Unis, B.P. 13891",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "+237 697 275 557",
+      "site": "https://healthcentres.iom.int/cameroon",
+      "horaires": "Lundi au jeudi 8 h à 17 h 30, vendredi 8 h à 14 h. Fermé les jours fériés",
+      "note": "Examens médicaux d'immigration pour le Canada, l'Australie et la Nouvelle-Zélande. Seule clinique agréée pour le test de tuberculose du Royaume-Uni (110 USD dès 11 ans, 65 USD en dessous, versés à Ecobank). Rendez-vous en ligne, par e-mail (iommhacyde@iom.int) ou par téléphone. Apporter une pièce d'identité, la preuve de paiement et la lettre du service d'immigration.",
+      "source": "https://healthcentres.iom.int/cameroon"
+    },
+    {
+      "categorie": "MEDECIN",
+      "nom": "OIM, centre d'évaluation de santé pour la migration (MHAC) de Douala",
+      "pays_concernes": ["CA", "AU", "NZ"],
+      "ville": "Douala",
+      "adresse": "Bonapriso, rue Koloko, immeuble 291, à gauche de la clinique du Dr Titalom, avant l'entrée du lycée Mongo",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "+237 695 459 562",
+      "site": "https://healthcentres.iom.int/cameroon",
+      "horaires": "Lundi au jeudi 8 h à 17 h 30, vendredi 8 h à 14 h",
+      "note": "Examens médicaux d'immigration pour le Canada, l'Australie et la Nouvelle-Zélande. Pas de test de tuberculose pour le Royaume-Uni ici. Rendez-vous sur le portail MyMedical de l'OIM ou par e-mail (iommhacdla@iom.int).",
+      "source": "https://healthcentres.iom.int/cameroon"
+    },
+    {
+      "categorie": "MEDECIN",
+      "nom": "Centre Pasteur du Cameroun (centre de vaccination internationale)",
+      "pays_concernes": [],
+      "ville": "Yaoundé",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://www.pasteur-yaounde.org",
+      "horaires": "",
+      "note": "Vaccin contre la fièvre jaune et carnet international de vaccination. Antenne à Douala depuis 2004. Adresse, horaires et prix non relevés sur une source officielle.",
+      "source": "https://pasteur-network.org/who-we-are/our-network/institute/centre-pasteur-in-cameroon"
+    },
+    {
+      "categorie": "MEDECIN",
+      "nom": "Centre international de vaccination de Douala (CVID)",
+      "pays_concernes": [],
+      "ville": "Douala",
+      "adresse": "Bonanjo",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "",
+      "horaires": "Lundi au vendredi 7 h 30 à 15 h 30, samedi et jours fériés 8 h à 12 h",
+      "note": "Ouvert en 2025. Fièvre jaune, hépatites A et B, méningite, typhoïde, choléra et autres vaccins du voyageur ; consultation de médecine du voyage. Prix non publiés.",
+      "source": "https://www.cameroon-tribune.cm/article.html/70531/en.html/details_2"
+    },
+    {
+      "categorie": "PASSEPORT",
+      "nom": "Centre national de production des passeports (CNPP)",
+      "pays_concernes": [],
+      "ville": "Yaoundé",
+      "adresse": "Etoudi",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://www.passcam.cm",
+      "horaires": "Voir avec le centre",
+      "note": "Enrôlement (photo, empreintes, signature) sur rendez-vous pris en ligne, puis retrait du passeport. Apporter la fiche de pré-enrôlement, le reçu et les originaux des pièces.",
+      "source": "https://www.passcam.cm/en/local-enrolment-centers"
+    },
+    {
+      "categorie": "PASSEPORT",
+      "nom": "Centre d'enrôlement des passeports de Douala",
+      "pays_concernes": [],
+      "ville": "Douala",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://www.passcam.cm",
+      "horaires": "Voir avec le centre",
+      "note": "Enrôlement et retrait sur rendez-vous. L'adresse n'est pas lisible sur la page officielle des centres.",
+      "source": "https://www.passcam.cm/en/local-enrolment-centers"
+    },
+    {
+      "categorie": "PASSEPORT",
+      "nom": "Bureau régional émi-immigration de Buea",
+      "pays_concernes": [],
+      "ville": "Buea",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://www.passcam.cm",
+      "horaires": "Voir avec le centre",
+      "note": "Centre d'enrôlement des passeports de la région du Sud-Ouest.",
+      "source": "https://www.passcam.cm/en/local-enrolment-centers"
+    },
+    {
+      "categorie": "PASSEPORT",
+      "nom": "Bureau régional émi-immigration de Bafoussam",
+      "pays_concernes": [],
+      "ville": "Bafoussam",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://www.passcam.cm",
+      "horaires": "Voir avec le centre",
+      "note": "Centre d'enrôlement des passeports de la région de l'Ouest.",
+      "source": "https://www.passcam.cm/en/local-enrolment-centers"
+    },
+    {
+      "categorie": "PASSEPORT",
+      "nom": "Bureau régional émi-immigration de Bamenda",
+      "pays_concernes": [],
+      "ville": "Bamenda",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://www.passcam.cm",
+      "horaires": "Voir avec le centre",
+      "note": "Centre d'enrôlement des passeports de la région du Nord-Ouest.",
+      "source": "https://www.passcam.cm/en/local-enrolment-centers"
+    },
+    {
+      "categorie": "PASSEPORT",
+      "nom": "Bureau régional émi-immigration de Ngaoundéré",
+      "pays_concernes": [],
+      "ville": "Ngaoundéré",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://www.passcam.cm",
+      "horaires": "Voir avec le centre",
+      "note": "Centre d'enrôlement des passeports de la région de l'Adamaoua.",
+      "source": "https://www.passcam.cm/en/local-enrolment-centers"
+    },
+    {
+      "categorie": "PASSEPORT",
+      "nom": "Bureau régional émi-immigration de Maroua",
+      "pays_concernes": [],
+      "ville": "Maroua",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://www.passcam.cm",
+      "horaires": "Voir avec le centre",
+      "note": "Centre d'enrôlement des passeports de la région de l'Extrême-Nord.",
+      "source": "https://www.passcam.cm/en/local-enrolment-centers"
+    },
+    {
+      "categorie": "PASSEPORT",
+      "nom": "Bureau régional émi-immigration de Garoua",
+      "pays_concernes": [],
+      "ville": "Garoua",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://www.passcam.cm",
+      "horaires": "Voir avec le centre",
+      "note": "Centre d'enrôlement des passeports de la région du Nord.",
+      "source": "https://www.passcam.cm/en/local-enrolment-centers"
+    },
+    {
+      "categorie": "PASSEPORT",
+      "nom": "Bureau régional émi-immigration de Bertoua",
+      "pays_concernes": [],
+      "ville": "Bertoua",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://www.passcam.cm",
+      "horaires": "Voir avec le centre",
+      "note": "Centre d'enrôlement des passeports de la région de l'Est.",
+      "source": "https://www.passcam.cm/en/local-enrolment-centers"
+    },
+    {
+      "categorie": "PASSEPORT",
+      "nom": "Bureau régional émi-immigration d'Ebolowa",
+      "pays_concernes": [],
+      "ville": "Ebolowa",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://www.passcam.cm",
+      "horaires": "Voir avec le centre",
+      "note": "Centre d'enrôlement des passeports de la région du Sud.",
+      "source": "https://www.passcam.cm/en/local-enrolment-centers"
+    },
+    {
+      "categorie": "LEGALISATION",
+      "nom": "Ministère des Relations extérieures (MINREX), services centraux",
+      "pays_concernes": [],
+      "ville": "Yaoundé",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://minrexeservice.com/legalis",
+      "horaires": "Dépôt le jour choisi dans le formulaire en ligne",
+      "note": "Légalisation de tout document destiné à l'étranger : 20 000 FCFA par document, payés en ligne. Apporter le formulaire LEGALIS, le reçu et les originaux déjà authentifiés. Adresse non relevée sur une source officielle.",
+      "source": "https://mimimefoinfos.com/cameroon-govt-digitises-process-of-legalising-documents-sets-new-fee/amp/"
+    },
+    {
+      "categorie": "LEGALISATION",
+      "nom": "MINREX, antenne protocolaire et consulaire de Douala",
+      "pays_concernes": [],
+      "ville": "Douala",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://minrexeservice.com/legalis",
+      "horaires": "Dépôt le jour choisi dans le formulaire en ligne",
+      "note": "Même service qu'à Yaoundé, pour éviter le déplacement. 20 000 FCFA par document. Adresse non relevée sur une source officielle.",
+      "source": "https://mimimefoinfos.com/cameroon-govt-digitises-process-of-legalising-documents-sets-new-fee/amp/"
+    },
+    {
+      "categorie": "LEGALISATION",
+      "nom": "MINESUP, sous-direction de la diplomation et de l'authentification",
+      "pays_concernes": [],
+      "ville": "Yaoundé",
+      "adresse": "Ministère de l'Enseignement supérieur, 13e étage, portes 1349 et 1350",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://www.minesup.gov.cm",
+      "horaires": "Jours ouvrables",
+      "note": "Authentification du BTS, HND, HPD, DSEP, du Baccalauréat et du GCE A Level. Gratuit hors timbre, traité en 1 heure. Apporter l'original, une photocopie, la copie de la CNI, le formulaire timbré et une chemise cartonnée.",
+      "source": "https://www.minesup.gov.cm/wp-content/uploads/2024/09/Plaquette-SDAA-new_fr.pdf"
+    },
+    {
+      "categorie": "LEGALISATION",
+      "nom": "Direction de la police judiciaire (certificat de police pour le Canada)",
+      "pays_concernes": ["CA"],
+      "ville": "Yaoundé",
+      "adresse": "Elig-Essono",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "",
+      "horaires": "",
+      "note": "Délivre le certificat de police exigé par le Canada, sur présentation du bulletin n° 3 du casier judiciaire. Seuls ses certificats sont acceptés par l'immigration canadienne.",
+      "source": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/demande/medical-police/certificats-police/comment/cameroun.html"
+    },
+    {
+      "categorie": "TEST_LANGUE",
+      "nom": "Goethe-Institut Kamerun",
+      "pays_concernes": ["DE"],
+      "ville": "Yaoundé",
+      "adresse": "Bastos, rue Joseph Mballa Eloumden, B.P. 1067",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://www.goethe.de/ins/cm/fr/",
+      "horaires": "",
+      "note": "Cours et examens d'allemand (certificats numériques depuis le 1er mars 2025). Tarifs de la brochure 2026, candidats internes puis externes : A2 55 000 et 70 000 FCFA, B1 90 000 et 130 000 FCFA, B2 110 000 et 150 000 FCFA. Les examens se passent à Yaoundé. Contact examens : sprache-yaounde@goethe.de.",
+      "source": "https://www.goethe.de/resources/files/pdf359/brochure_cours_et_examens_fr-1.pdf"
+    },
+    {
+      "categorie": "TEST_LANGUE",
+      "nom": "British Council, IELTS (centre de Yaoundé)",
+      "pays_concernes": ["GB", "CA", "AU"],
+      "ville": "Yaoundé",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://takeielts.britishcouncil.org/en-cm/book-ielts-test/test-dates-fees-locations",
+      "horaires": "",
+      "note": "IELTS sur ordinateur à Yaoundé, Douala et Bamenda. Tarifs : IELTS Academic ou General Training 217 000 FCFA ; IELTS for UKVI Academic 231 500 FCFA. Inscription et choix de la date sur le portail du British Council. Adresse de la salle donnée à l'inscription.",
+      "source": "https://takeielts.britishcouncil.org/en-cm/book-ielts-test/test-dates-fees-locations"
+    },
+    {
+      "categorie": "TEST_LANGUE",
+      "nom": "British Council, IELTS (centre de Douala)",
+      "pays_concernes": ["GB", "CA", "AU"],
+      "ville": "Douala",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "https://takeielts.britishcouncil.org/en-cm/book-ielts-test/test-dates-fees-locations",
+      "horaires": "",
+      "note": "Mêmes tarifs qu'à Yaoundé : 217 000 FCFA (Academic ou General Training), 231 500 FCFA (UKVI Academic). Adresse de la salle donnée à l'inscription.",
+      "source": "https://takeielts.britishcouncil.org/en-cm/book-ielts-test/test-dates-fees-locations"
+    },
+    {
+      "categorie": "TEST_LANGUE",
+      "nom": "Institut français du Cameroun, Yaoundé (TCF, TEF)",
+      "pays_concernes": ["FR", "CA"],
+      "ville": "Yaoundé",
+      "adresse": "140 avenue du Président Ahmadou Ahidjo",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "222 22 09 44",
+      "site": "https://www.ifcameroun.com",
+      "horaires": "",
+      "note": "Centre d'examen des tests de français (TCF, dont TCF Canada) et siège de Campus France. Tarifs 2026 non publiés : un guide de fin 2024 parle de 120 000 à 150 000 FCFA pour le TCF Canada, sans confirmation.",
+      "source": "https://www.campusfrance.org/en/node/2069"
+    },
+    {
+      "categorie": "TEST_LANGUE",
+      "nom": "Institut français du Cameroun, Douala (TCF, TEF)",
+      "pays_concernes": ["FR", "CA"],
+      "ville": "Douala",
+      "adresse": "Boulevard de la Liberté, Akwa",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "233 42 69 96",
+      "site": "https://www.ifcameroun.com",
+      "horaires": "",
+      "note": "Centre d'examen des tests de français et espace Campus France de Douala. Tarifs et dates à demander sur place.",
+      "source": "https://www.francealumni.fr/docs/2020113151_brochure-la-france-au-cameroun-v2.pdf"
+    },
+    {
+      "categorie": "TEST_LANGUE",
+      "nom": "Institut Confucius (Université de Yaoundé II)",
+      "pays_concernes": ["CN"],
+      "ville": "Yaoundé",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "",
+      "site": "",
+      "horaires": "",
+      "note": "Cours de chinois et examen HSK. Trois sites au Cameroun : Yaoundé, Douala et Maroua. Installé d'abord sur le campus de l'IRIC. Adresse, dates et prix du HSK non confirmés.",
+      "source": "https://www.camer.be/42331/11:1/societe"
+    },
+    {
+      "categorie": "TRADUCTEUR",
+      "nom": "DONGHOU Louis Bosco (italien, liste de l'ambassade d'Italie)",
+      "pays_concernes": ["IT"],
+      "ville": "Yaoundé",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "698 60 48 92 / 678 10 27 42",
+      "site": "",
+      "horaires": "",
+      "note": "Traducteur agréé près les institutions judiciaires camerounaises, cité par l'ambassade d'Italie (liste de mars 2026). Compter 5 000 à 30 000 FCFA par feuille pour un document ordinaire.",
+      "source": "https://ambyaounde.esteri.it/wp-content/uploads/2026/03/Traduttori.pdf"
+    },
+    {
+      "categorie": "TRADUCTEUR",
+      "nom": "GATTOBIGIO Giada (italien, liste de l'ambassade d'Italie)",
+      "pays_concernes": ["IT"],
+      "ville": "Yaoundé",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "677 01 71 62 / 699 61 70 46",
+      "site": "",
+      "horaires": "",
+      "note": "Traductrice agréée citée par l'ambassade d'Italie (liste de mars 2026).",
+      "source": "https://ambyaounde.esteri.it/wp-content/uploads/2026/03/Traduttori.pdf"
+    },
+    {
+      "categorie": "TRADUCTEUR",
+      "nom": "KOUAM NGOCKA Valérie Joelle (italien, liste de l'ambassade d'Italie)",
+      "pays_concernes": ["IT"],
+      "ville": "Yaoundé",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "699 67 47 59 / 676 93 55 18",
+      "site": "",
+      "horaires": "",
+      "note": "Traductrice agréée citée par l'ambassade d'Italie (liste de mars 2026). Reçoit aussi à Douala : 673 68 75 87 / 691 83 46 64.",
+      "source": "https://ambyaounde.esteri.it/wp-content/uploads/2026/03/Traduttori.pdf"
+    },
+    {
+      "categorie": "TRADUCTEUR",
+      "nom": "KUITCHE TALE Gilles (italien, liste de l'ambassade d'Italie)",
+      "pays_concernes": ["IT"],
+      "ville": "Yaoundé",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "698 04 10 31 / 682 94 84 68",
+      "site": "",
+      "horaires": "",
+      "note": "Traducteur agréé cité par l'ambassade d'Italie (liste de mars 2026). Reçoit aussi à Douala : 655 68 85 92 / 682 67 88 72.",
+      "source": "https://ambyaounde.esteri.it/wp-content/uploads/2026/03/Traduttori.pdf"
+    },
+    {
+      "categorie": "TRADUCTEUR",
+      "nom": "MAZOUA MEGNI TCHIO Vicky (italien, liste de l'ambassade d'Italie)",
+      "pays_concernes": ["IT"],
+      "ville": "Douala",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "695 99 00 49 / 653 86 80 40",
+      "site": "",
+      "horaires": "",
+      "note": "Traductrice agréée citée par l'ambassade d'Italie (liste de mars 2026). Travaille à Douala et à Yaoundé.",
+      "source": "https://ambyaounde.esteri.it/wp-content/uploads/2026/03/Traduttori.pdf"
+    },
+    {
+      "categorie": "TRADUCTEUR",
+      "nom": "VECCHIONE Marisa (liste de l'ambassade d'Italie, français seulement)",
+      "pays_concernes": ["IT"],
+      "ville": "Douala",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "telephone": "699 733 809",
+      "site": "",
+      "horaires": "",
+      "note": "Citée par l'ambassade d'Italie (liste de mars 2026), pour le français uniquement.",
+      "source": "https://ambyaounde.esteri.it/wp-content/uploads/2026/03/Traduttori.pdf"
+    }
+  ],
+  "vols": [
+    {
+      "destination": "FR",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 416,
+      "prix_aller_simple_max": null,
+      "devise": "EUR",
+      "compagnies": ["Air France", "Brussels Airlines", "Royal Air Maroc", "Turkish Airlines"],
+      "source": "https://www.momondo.fr/vols/douala/aeroport-de-paris-charles-de-gaulle-cdg",
+      "note": "Estimation. Douala vers Paris-Charles-de-Gaulle : prix d'appel « dès 416 euros » affiché par le comparateur le 15 novembre 2026 (431 euros vers Orly), dates de vol non précisées. Les billets avec escale (Bruxelles, Casablanca, Istanbul) sont souvent moins chers que le vol direct."
+    },
+    {
+      "destination": "BE",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 412,
+      "prix_aller_simple_max": 422,
+      "devise": "EUR",
+      "compagnies": ["Brussels Airlines"],
+      "source": "https://www.skyscanner.ie/routes/dla/bru/douala-to-brussels-international.html",
+      "note": "Estimation. Douala vers Bruxelles : prix les plus bas d'un aller simple relevés par le comparateur sur deux pages (412 et 422 euros), novembre 2026. Les titres des pages affichent 591 à 593 euros."
+    },
+    {
+      "destination": "LU",
+      "depuis": "Douala",
+      "prix_aller_simple_min": null,
+      "prix_aller_simple_max": null,
+      "devise": "EUR",
+      "compagnies": [],
+      "source": "",
+      "note": "Aucun prix trouvé pour Douala vers Luxembourg. À chercher avec une escale ; voir aussi les prix vers Bruxelles et Paris, les deux grandes villes desservies les plus proches."
+    },
+    {
+      "destination": "DE",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 499,
+      "prix_aller_simple_max": null,
+      "devise": "EUR",
+      "compagnies": [],
+      "source": "https://www.en.kayak.de/flight-routes/Douala-DLA/Frankfurt-am-Main-FRA",
+      "note": "Estimation. Douala vers Francfort : aller simple le moins cher trouvé par un utilisateur du comparateur dans les 72 dernières heures (novembre 2026). Pas de vol direct, au moins une escale. Autres relevés : dès 445 dollars (Expedia), dès 400 livres (Kiwi). Vers Berlin : dès 628 dollars (Trip.com)."
+    },
+    {
+      "destination": "IT",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 569,
+      "prix_aller_simple_max": 582.62,
+      "devise": "EUR",
+      "compagnies": ["EgyptAir", "Ethiopian Airlines", "Royal Air Maroc"],
+      "source": "https://www.skyscanner.ie/routes/dla/rome/douala-to-rome.html",
+      "note": "Estimation. Douala vers Rome : deux relevés du prix le plus bas (569 euros pour le 26 décembre 2026 sur Skyscanner ; 582,62 euros avec EgyptAir sur Obilet en avril 2026). Expedia affiche dès 424 dollars. Vers Milan : 671,85 euros (Obilet, juillet 2026). Pas de vol direct."
+    },
+    {
+      "destination": "GB",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 279,
+      "prix_aller_simple_max": 368,
+      "devise": "GBP",
+      "compagnies": ["Royal Air Maroc", "Brussels Airlines", "Turkish Airlines", "Kenya Airways"],
+      "source": "https://www.cheapflights.co.uk/flights/Heathrow/Douala",
+      "note": "Estimation. Douala vers Londres : de 279 livres (Royal Air Maroc, Cheapflights) à 368 livres (Kenya Airways avec 2 escales, Kayak), relevés de novembre 2026. Entre les deux : 303 livres (Momondo), 310 livres (Brussels Airlines), 349 livres (Turkish Airlines). Pas de vol direct."
+    },
+    {
+      "destination": "CA",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 666,
+      "prix_aller_simple_max": 1038,
+      "devise": "EUR",
+      "compagnies": ["Air Transat", "Turkish Airlines", "Royal Air Maroc"],
+      "source": "https://www.skyscanner.ie/routes/dla/yyz/douala-to-toronto-pearson-international.html",
+      "note": "Estimation. Douala vers Toronto : aller simple le plus bas à 666 euros (Skyscanner). Douala vers Montréal : la page du même comparateur affiche 1 038 euros en titre, sans préciser le type de billet ; Kiwi affiche dès 637 livres. Pas de vol direct : escale à Istanbul, Paris ou Casablanca."
+    },
+    {
+      "destination": "AU",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 1467,
+      "prix_aller_simple_max": 2227,
+      "devise": "EUR",
+      "compagnies": ["Turkish Airlines", "Ethiopian Airlines"],
+      "source": "https://www.skyscanner.ie/routes/dla/syd/douala-to-sydney.html",
+      "note": "Estimation fragile. Titres des pages du comparateur : 1 467 euros vers Sydney, 2 227 euros vers Melbourne (une escale ou plus), sans préciser toujours aller simple. Expedia affiche 873 dollars vers Sydney mais se contredit sur la même page."
+    },
+    {
+      "destination": "TR",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 436,
+      "prix_aller_simple_max": 720,
+      "devise": "EUR",
+      "compagnies": ["Turkish Airlines", "Ethiopian Airlines", "EgyptAir"],
+      "source": "https://www.skyscanner.ie/routes/dla/ista/douala-to-istanbul.html",
+      "note": "Estimation. Douala vers Istanbul : aller simple dès 436 euros ; les titres des pages vont de 562 à 720 euros selon l'aéroport. Farecompare donne une moyenne de 690 dollars. Turkish Airlines relie Douala à Istanbul en vol direct."
+    },
+    {
+      "destination": "CN",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 585,
+      "prix_aller_simple_max": 1643,
+      "devise": "USD",
+      "compagnies": ["EgyptAir", "Ethiopian Airlines", "Qatar Airways"],
+      "source": "https://expedia.com/lp/flights/dla/can/douala-to-guangzhou",
+      "note": "Estimation fragile. Douala vers Guangzhou : dès 585 dollars l'aller simple sur Expedia (recherches des 7 derniers jours), mais dès 1 643 dollars sur Jetcost. Aucun prix fiable trouvé vers Pékin. Pas de vol direct."
+    }
+  ],
+  "points_incertains": [
+    "Outil de recherche : le moteur d'Agent Reach était en limite de requêtes pendant toute la mission. Les pages ont été lues avec WebSearch, WebFetch et un lecteur de pages. Aucune vidéo YouTube ni fil Reddit n'a pu être consulté : les délais réels et les témoignages de terrain manquent presque partout.",
+    "Passeport : les sites officiels passcam.cm et dgsn.cm refusent la lecture automatique. La liste des pièces vient d'un guide tiers et d'une notice de l'ambassade du Cameroun à Washington ; elle est à comparer avec la liste affichée sur le portail. L'adresse du centre d'enrôlement de Douala n'est pas lisible sur la page officielle (elle affiche « 123 »). Les adresses des bureaux régionaux émi-immigration ne sont pas publiées.",
+    "Attestation de conformité fiscale : exigée pour le passeport depuis le 1er janvier 2026 selon la presse économique et un démenti officiel du prix. La procédure exacte, le coût et le cas des étudiants et des personnes sans revenu n'ont pas été confirmés sur le site des impôts.",
+    "Carte nationale d'identité : 10 000 FCFA et 48 heures viennent d'un guide tiers ; le portail idcam.cm refuse la lecture automatique. Le total de 15 500 FCFA cité par ce guide n'est pas expliqué.",
+    "Casier judiciaire et certificat de nationalité : aucun barème officiel trouvé. Les guides parlent de timbres à 1 000 FCFA alors que le timbre fiscal est passé à 1 500 FCFA en 2023 ; les montants ont donc été laissés vides. La règle « nés en zone anglophone ou dans le Nord : ministère de la Justice à Yaoundé » vient du site d'immigration du Canada et n'a pas été recoupée par une source camerounaise.",
+    "Acte de naissance : prix de la copie certifiée en mairie contradictoire (200 à 500 FCFA selon un guide, 1 500 à 2 000 FCFA selon un autre). Laissé vide.",
+    "MINREX : 20 000 FCFA par document est bien étayé (communiqué de fin 2022 repris par la presse, reçus de 2024 à 2026), mais la plateforme minrexeservice.com refuse la lecture automatique et aucun délai officiel n'est publié. Les adresses du MINREX à Yaoundé et de l'antenne de Douala n'ont pas été relevées.",
+    "MINESEC : aucune source lue ne décrit sa procédure ni ses tarifs pour les diplômes du secondaire (BEPC, Probatoire, CAP). L'ambassade de Suisse cite seulement le MINESEC, le MINEDUB et l'OBC parmi les autorités qui authentifient avant le MINREX.",
+    "GCE Board et OBC : aucun tarif officiel d'authentification trouvé. Seule certitude : le MINESUP authentifie le Baccalauréat et le GCE A Level, gratuitement hors timbre (brochure de 2024).",
+    "Vérification des documents par l'ambassade d'Allemagne : la page officielle dit qu'elle peut être payante, sans montant ni délai. Aucune liste de traducteurs de l'ambassade d'Allemagne n'a été trouvée ; seule l'ambassade d'Italie en publie une.",
+    "Allemagne, lieu de dépôt : VFS Global se présente comme partenaire officiel de l'ambassade à Yaoundé et affiche les visas nationaux (études, formation professionnelle) ; la presse d'août 2025 parle aussi des visas Schengen. La liste de pièces Schengen de l'ambassade (avril 2025) renvoie encore à son propre système de rendez-vous. La répartition exacte entre VFS Global et la section consulaire est à confirmer. Pas de centre VFS à Douala pour l'Allemagne.",
+    "APS Allemagne : aucune source ne mentionne un bureau APS (Akademische Prüfstelle) au Cameroun. Il n'a donc pas été mis sur la carte. À confirmer sur la page du visa d'études de l'ambassade, qui n'a pas pu être lue.",
+    "Fièvre jaune : aucun prix trouvé pour le vaccin, ni au Centre Pasteur ni au centre de vaccination de Douala. Adresses du Centre Pasteur et du centre international de vaccination de Yaoundé non relevées.",
+    "Médecins désignés : la liste officielle du Canada est un formulaire en ligne qui n'a pas pu être consulté, et le site australien de l'immigration refuse la lecture. Les deux centres de l'OIM sont confirmés par le site de l'OIM ; il peut exister d'autres médecins désignés. Les tarifs des examens ne sont pas publiés.",
+    "Australie : aucun centre de biométrie australien n'a été trouvé au Cameroun. La presse cite des centres au Nigeria (Lagos, Abuja), au Ghana (Accra) et au Kenya (Nairobi). Impossible de confirmer où un résident du Cameroun doit donner ses empreintes, ni si l'application mobile australienne est ouverte au Cameroun.",
+    "Canada : l'adresse du centre de visas (immeuble Jimmy, rue Ceper) vient d'un extrait de la page VFS Global, qui n'a pas pu être relue en entier ; un guide tiers le place à Bastos. À vérifier sur le site avant de se déplacer. Le téléphone du haut-commissariat n'a pas été relevé.",
+    "France : les adresses des centres TLScontact France viennent d'extraits de recherche et sont identiques à celles confirmées sur le site TLScontact Belgique (même immeuble). Le site TLScontact France refuse la lecture automatique. Le montant des frais Campus France 2026-2027 est contradictoire (40 000, 50 000 ou 75 000 FCFA selon les sources) : laissé vide.",
+    "Italie : le site VFS Global affiche encore une ancienne page « Italie » pour le Cameroun (frais de service 14 450 FCFA). L'ambassade d'Italie indique en juillet 2026 que le prestataire obligatoire est BLS International. Les frais de service BLS sont contradictoires (13 euros ou 14 450 FCFA).",
+    "Chine : le ministère chinois des Affaires étrangères indiquait en juillet 2024 que le consulat général de Douala était fermé temporairement ; il n'a pas été mis sur la carte. Les frais de visa en FCFA ne figurent pas dans la notice lue. L'adresse de l'ambassade n'a pas été relevée.",
+    "Institut Confucius : adresse exacte, dates et prix du HSK non confirmés.",
+    "TOEFL et TEF : aucune liste officielle de centres ni tarif fiable. Un agrégateur cite l'American Language Center et le British Teaching Centre à Yaoundé et un prix de 285 dollars pour le TOEFL, non vérifié. Tarifs TCF et TEF de l'Institut français non publiés.",
+    "Virement international : la liste des pièces vient d'une lettre circulaire de la BEAC de 2019 dont le texte numérisé est en partie illisible ; la rubrique lue (aide familiale à un étudiant) demande la carte d'étudiant, l'attestation d'inscription et tout justificatif du montant. Le taux de commission est contradictoire selon les sources (1 %, 0,5 % ou 0,25 %). Le seuil de 1 million de FCFA par mois sans justificatif concerne les paiements par carte à l'étranger et n'a pas pu être confirmé pour les virements. Aucun délai réel fiable.",
+    "Banques : aucune information vérifiée sur les banques les plus rapides pour un virement vers un compte bloqué ; la catégorie BANQUE de la carte est vide.",
+    "Assurance voyage : aucune liste officielle d'assureurs acceptés par les ambassades ou les centres de visas. Les prix viennent d'un seul comparatif (août 2026).",
+    "Vols : tous les prix sont des relevés de comparateurs en euros, livres ou dollars, sans date de vol précise ; certains titres de page ne disent pas s'il s'agit d'un aller simple. Aucun prix depuis Yaoundé. Rien pour le Luxembourg ni pour Pékin."
+  ]
+}

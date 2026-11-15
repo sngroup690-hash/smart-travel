@@ -1,0 +1,102 @@
+"use client";
+
+// La « coque » de l'application : en-tête, barre d'onglets du téléphone, menu de l'ordinateur.
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { CreditCard, LayoutDashboard, ListChecks, MapPinned, UserRound } from "lucide-react";
+import { cx } from "@/components/ui/base";
+
+export const NOM = "Smart TRAVEL";
+
+export const ONGLETS = [
+  { href: "/accueil", nom: "Accueil", Icone: LayoutDashboard },
+  { href: "/parcours", nom: "Parcours", Icone: ListChecks },
+  { href: "/demarches", nom: "Démarches", Icone: MapPinned },
+  { href: "/abonnement", nom: "Abonnement", Icone: CreditCard },
+  { href: "/profil", nom: "Profil", Icone: UserRound },
+] as const;
+
+/** Le logo : une trajectoire qui part d'un point jaune et monte vers la destination. */
+export function Logo({ taille = 36 }: { taille?: number }) {
+  return (
+    <svg width={taille} height={taille} viewBox="0 0 64 64" role="img" aria-label={NOM}>
+      <rect x="2" y="2" width="60" height="60" rx="16" fill="var(--green-600)" />
+      <path d="M14 46C22 24 38 16 50 17" fill="none" stroke="var(--on-green)" strokeOpacity="0.5" strokeWidth="3.5" strokeLinecap="round" strokeDasharray="1 7" />
+      <circle cx="14" cy="46" r="5" fill="var(--yellow-500)" />
+      <path d="M52 12 34 22l8 3 2 9z" fill="var(--on-green)" />
+    </svg>
+  );
+}
+
+function estActif(chemin: string, href: string): boolean {
+  return chemin === href || chemin.startsWith(`${href}/`);
+}
+
+export function EnTete() {
+  return (
+    <header className="verre sticky top-0 z-30 border-b border-line pt-safe lg:hidden">
+      <div className="mx-auto flex h-14 max-w-[640px] items-center gap-2 px-4">
+        <Link href="/accueil" className="flex min-h-[44px] min-w-0 items-center gap-2">
+          <Logo taille={32} />
+          <span className="truncate font-titre text-[16px] font-semibold text-ink">{NOM}</span>
+        </Link>
+      </div>
+    </header>
+  );
+}
+
+export function BarreOnglets() {
+  const chemin = usePathname();
+  return (
+    <nav aria-label="Onglets" className="fixed inset-x-0 bottom-0 z-30 px-3 pb-[calc(env(safe-area-inset-bottom,0px)+10px)] lg:hidden">
+      <ul className="verre mx-auto grid max-w-[520px] grid-cols-5 rounded-[26px] border border-line shadow-carte">
+        {ONGLETS.map(({ href, nom, Icone }) => {
+          const actif = estActif(chemin, href);
+          return (
+            <li key={href} className="min-w-0">
+              <Link
+                href={href}
+                aria-current={actif ? "page" : undefined}
+                className={cx("flex h-[62px] flex-col items-center justify-center gap-0.5 px-0.5 text-mention font-medium transition-colors", actif ? "text-green-700" : "text-ink-muted")}
+              >
+                <span className={cx("flex h-8 w-12 items-center justify-center rounded-full transition-colors", actif && "bg-green-100")}>
+                  <Icone aria-hidden size={20} strokeWidth={actif ? 2.4 : 2} />
+                </span>
+                <span className="max-w-full truncate">{nom}</span>
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
+  );
+}
+
+export function MenuOrdinateur() {
+  const chemin = usePathname();
+  return (
+    <aside className="sticky top-0 hidden h-dvh w-[248px] shrink-0 flex-col gap-1 border-r border-line px-4 py-6 lg:flex">
+      <Link href="/accueil" className="mb-6 flex items-center gap-3 px-2">
+        <Logo taille={40} />
+        <span className="font-titre text-[18px] font-semibold text-ink">{NOM}</span>
+      </Link>
+      <nav aria-label="Menu" className="flex flex-col gap-1">
+        {ONGLETS.map(({ href, nom, Icone }) => {
+          const actif = estActif(chemin, href);
+          return (
+            <Link
+              key={href}
+              href={href}
+              aria-current={actif ? "page" : undefined}
+              className={cx("flex min-h-[46px] items-center gap-3 rounded-champ px-3 text-[15px] font-medium transition-colors", actif ? "bg-green-100 text-ink" : "text-ink-muted hover:bg-white hover:text-ink")}
+            >
+              <Icone aria-hidden size={20} className={actif ? "text-green-700" : undefined} />
+              {nom}
+            </Link>
+          );
+        })}
+      </nav>
+    </aside>
+  );
+}

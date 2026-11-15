@@ -1,0 +1,482 @@
+{
+  "code": "FR",
+  "nom": "France",
+  "verifie_le": "2026-11-15",
+  "devise": "EUR",
+  "parcours": [
+    {
+      "projet": "ETUDES",
+      "nom_visa": "Visa de long séjour valant titre de séjour (VLS-TS) mention « étudiant »",
+      "resume": "Pour toute personne résidant au Cameroun qui veut étudier plus de 3 mois en France. Le passage par Campus France Cameroun (procédure Études en France) est obligatoire avant le visa : dossier en ligne, paiement de 101 000 FCFA, entretien pédagogique, réponses des établissements, puis un seul rendez-vous de visa chez TLScontact. La difficulté a augmenté en 2026 : les ressources exigées sont passées de 615 à 877,50 euros par mois le 1er août 2026, plus de 6 000 dossiers ont été déposés au Cameroun en 2025 et les consulats disent constater beaucoup de faux documents.",
+      "conditions": [
+        "Avoir un seul compte sur la plateforme Études en France et y déposer ses candidatures (au moins 2 formations connectées avant de demander le paiement).",
+        "Respecter le calendrier de la campagne 2027-2028 : dossier soumis avant le 15 décembre 2026 pour une première année de licence ou une école d'architecture (DAP), avant le 1er février 2027 pour les autres niveaux (HDAP).",
+        "Payer les frais de procédure chez TLScontact avec les originaux des diplômes, puis passer l'entretien pédagogique avec un conseiller Campus France (entre le 12 octobre 2026 et le 1er mars 2027).",
+        "Être accepté par un établissement et confirmer son choix définitif avant le 31 mai 2027.",
+        "Justifier de ressources d'au moins 877,50 euros par mois (47 % du SMIC brut, décret du 22 juin 2026, demandes déposées depuis le 1er août 2026) : bourse, compte bancaire français, virement permanent et irrévocable ou compte bloqué, ou prise en charge par un répondant aux revenus suffisants et réguliers.",
+        "Justifier d'un hébergement : réservation d'hôtel, bail, attestation de l'hébergeant, ou lettre expliquant comment l'étudiant compte se loger.",
+        "Passeport de moins de 10 ans, avec 2 pages vierges, valable 3 mois après la fin du visa ; assurance voyage ; réservation de billet d'avion.",
+        "Admission obtenue hors plateforme (Parcoursup pour BTS, classes préparatoires et DCG, CampusArt, doctorat, école privée) : procédure « pré-consulaire » Campus France obligatoire, avec les mêmes frais et un entretien."
+      ],
+      "preuve_fonds": {
+        "montant": 10530,
+        "devise": "EUR",
+        "detail": "12 x 877,50 euros par mois pour une année, pour toute demande déposée depuis le 1er août 2026 (615 euros par mois auparavant). La liste de Campus France Cameroun de septembre 2026 écrit « 877 euros » par mois. Le montant suit le SMIC et sera revu chaque année.",
+        "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231"
+      },
+      "frais_visa": {
+        "montant": 50,
+        "devise": "EUR",
+        "detail": "Tarif réduit du visa de long séjour pour les étudiants passés par Campus France (procédure Études en France) ; 99 euros au tarif normal du long séjour. Payé en francs CFA chez TLScontact, non remboursé en cas de refus.",
+        "source": "https://france-visas.gouv.fr/fr/web/france-visas/etudiant"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de procédure Campus France Cameroun (non remboursables)", "montant": 85000, "devise": "XAF", "source": "https://www.cameroun.campusfrance.org/fr/vous-souhaitez-etudier-en-france-la-procedure-en-7-etapes" },
+        { "libelle": "Frais de prestation TLScontact pour le paiement Campus France (total à payer : 101 000 FCFA)", "montant": 16000, "devise": "XAF", "source": "https://www.cameroun.campusfrance.org/fr/comment-obtenir-une-autorisation-de-paiement-des-frais-de-procedure-0" },
+        { "libelle": "Test TCF DAP, obligatoire après des études secondaires en anglais pour une candidature en 1re année d'université", "montant": 71000, "devise": "XAF", "source": "https://www.cameroun.campusfrance.org/fr/vous-souhaitez-etudier-en-france-la-procedure-en-7-etapes" },
+        { "libelle": "Frais de service TLScontact pour le dépôt du visa (38 euros sur la page en français de France-Visas, 41 euros sur la page en anglais : à vérifier à la prise de rendez-vous)", "montant": null, "devise": "EUR", "source": "https://france-visas.gouv.fr/fr/cameroun" },
+        { "libelle": "Taxe de validation du VLS-TS étudiant, payée en ligne à l'arrivée (tarif réduit depuis le 1er mai 2026 ; 50 euros auparavant)", "montant": 100, "devise": "EUR", "source": "https://www.service-public.gouv.fr/particuliers/actualites/A18881" },
+        { "libelle": "Droits d'inscription 2026-2027 en licence pour un étudiant hors Union européenne (université publique)", "montant": 2902, "devise": "EUR", "source": "https://www.campusfrance.org/fr/cout-etudes-superieures-france-frais-inscription" },
+        { "libelle": "Droits d'inscription 2026-2027 en master pour un étudiant hors Union européenne (université publique)", "montant": 3950, "devise": "EUR", "source": "https://www.campusfrance.org/fr/cout-etudes-superieures-france-frais-inscription" },
+        { "libelle": "Droits d'inscription 2026-2027 en doctorat (pas de droits différenciés)", "montant": 398, "devise": "EUR", "source": "https://www.campusfrance.org/fr/cout-etudes-superieures-france-frais-inscription" },
+        { "libelle": "Contribution de vie étudiante et de campus (CVEC) 2026-2027, à payer avant l'inscription", "montant": 105, "devise": "EUR", "source": "https://www.etudiant.gouv.fr/fr/cvec-une-demarche-de-rentree-incontournable-955" }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Aucun délai officiel de décision n'est publié pour le visa étudiant. Campus France traite le dossier en 15 jours ouvrables au maximum après l'entretien (procédure pré-consulaire) et conseille de demander le visa au plus tard deux mois avant le départ. Des usagers signalent en 2026 des retards importants à Yaoundé et environ un mois à Douala (témoignages non vérifiés sur Services Publics +).",
+        "source": "https://www.cameroun.campusfrance.org/fr/la-procedure-pre-consulaire-et-le-choix-definitif"
+      },
+      "test_langue": "TCF DAP (sans expression orale) obligatoire si les études secondaires ont été faites en anglais et que la candidature vise une 1re année d'université : 71 000 FCFA, inscription sur ifc-polelangue.tlscontact.com. Pour les autres niveaux, chaque établissement fixe son niveau de français (DELF, DALF, TCF ou TEF passés à l'Institut français du Cameroun).",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "S'informer et choisir ses formations",
+          "description": "Dès le 1er septembre, vérifier que la formation est reconnue et qu'elle suit logiquement son parcours. Le Centre d'information et d'orientation de Campus France reçoit sur rendez-vous le lundi et le mercredi à l'Institut français de Yaoundé et de Douala, et en ligne pour les autres villes.",
+          "documents": ["Relevés de notes", "Diplômes"],
+          "ou": "Institut français du Cameroun (Yaoundé, Douala) et cameroun.campusfrance.org",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://www.cameroun.campusfrance.org/fr/vous-souhaitez-etudier-en-france-la-procedure-en-7-etapes" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Créer son dossier Études en France",
+          "description": "À partir du 1er octobre 2026, créer un seul compte, remplir « Mon espace étudiant » et « Mon dossier de candidature » et choisir ses formations. Avoir deux comptes est interdit.",
+          "documents": ["Pièce d'identité", "Diplômes et relevés scannés", "CV", "Lettres de motivation"],
+          "ou": "https://etudesenfrance.diplomatie.gouv.fr",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://www.cameroun.campusfrance.org/fr/calendriers-de-la-campagne-de-candidature-2027-2028" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Demander l'autorisation de paiement",
+          "description": "Remplir une seule fois le formulaire en ligne avec son numéro de dossier (il commence par CM). Campus France vérifie le dossier, puis envoie l'autorisation de paiement par courriel avec le lien de rendez-vous TLScontact.",
+          "documents": ["Numéro de dossier Études en France"],
+          "ou": "Formulaire en ligne de Campus France Cameroun",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://www.cameroun.campusfrance.org/fr/comment-obtenir-une-autorisation-de-paiement-des-frais-de-procedure-0" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Payer les frais de procédure chez TLScontact",
+          "description": "Se présenter au rendez-vous avec l'autorisation de paiement imprimée (pas sur téléphone) et les originaux de tous les documents. Paiement possible entre le 5 octobre 2026 et le 16 février 2027. TLScontact garde les originaux et les transmet à Campus France ; ils sont rendus après l'entretien.",
+          "documents": ["Autorisation de paiement imprimée", "Originaux des diplômes et relevés", "Copie couleur de chaque pièce à garder pour soi"],
+          "ou": "Centre TLScontact (Yaoundé ou Douala)",
+          "cout": { "montant": 101000, "devise": "XAF", "source": "https://www.cameroun.campusfrance.org/fr/comment-obtenir-une-autorisation-de-paiement-des-frais-de-procedure-0" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Corriger et soumettre son dossier",
+          "description": "Campus France envoie les corrections par la messagerie du compte. Soumettre le dossier avant le 15 décembre 2026 (DAP) ou avant le 1er février 2027 (HDAP). Un dossier soumis après la date limite n'est pas examiné.",
+          "documents": ["Dossier électronique complet"],
+          "ou": "Plateforme Études en France",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://www.cameroun.campusfrance.org/fr/calendriers-de-la-campagne-de-candidature-2027-2028" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Passer l'entretien pédagogique",
+          "description": "Sur convocation, échanger avec un conseiller Campus France sur son parcours, ses motivations, son projet d'études et son projet professionnel. Le conseiller regarde le niveau atteint, la qualité du cursus, la maîtrise du français, les études possibles au Cameroun et la cohérence d'ensemble.",
+          "documents": ["Convocation imprimée", "Pièce d'identité"],
+          "ou": "Antenne Campus France (Institut français, Yaoundé ou Douala)",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://www.cameroun.campusfrance.org/fr/l-entretien-campus-france" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Recevoir les réponses et confirmer son choix",
+          "description": "Les établissements répondent jusqu'au 30 avril 2027. Confirmer un seul choix définitif avant le 31 mai 2027 (il ne peut plus être modifié), puis télécharger l'attestation d'acceptation.",
+          "documents": ["Attestation d'acceptation"],
+          "ou": "Plateforme Études en France",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://www.cameroun.campusfrance.org/fr/calendriers-de-la-campagne-de-candidature-2027-2028" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Réunir les preuves de ressources et de logement",
+          "description": "Préparer la preuve de 877,50 euros par mois (attestation de virement irrévocable, compte bloqué, bourse ou répondant avec sa pièce d'identité et ses revenus), le justificatif d'hébergement, l'assurance et la réservation de billet.",
+          "documents": ["Attestation de ressources", "Justificatif d'hébergement", "Assurance voyage", "Réservation de billet d'avion", "Dernier diplôme obtenu"],
+          "ou": "Banque, répondant, résidence ou hébergeant en France",
+          "cout": { "montant": 10530, "devise": "EUR", "source": "https://www.cameroun.campusfrance.org/system/files/medias/documents/2026-09/Liste_documents_visa%20VF.pdf" }
+        },
+        {
+          "ordre": 9,
+          "titre": "Déposer la demande de visa",
+          "description": "Remplir le formulaire sur France-Visas, puis déposer le dossier chez TLScontact le jour de la convocation reçue par courriel. Un seul rendez-vous est accordé : une absence ou un dossier incomplet met fin à la procédure. La décision appartient au consulat seul.",
+          "documents": ["Formulaire France-Visas daté et signé", "Récépissé France-Visas", "Photo d'identité", "Passeport", "Attestation de pré-inscription Études en France", "Pièces de l'étape 8"],
+          "ou": "TLScontact Yaoundé, Douala ou Garoua, selon la région de résidence",
+          "cout": { "montant": 50, "devise": "EUR", "source": "https://www.cameroun.campusfrance.org/fr/demander-son-visa" }
+        },
+        {
+          "ordre": 10,
+          "titre": "Valider son visa et s'installer en France",
+          "description": "Dans les 3 mois après l'arrivée, valider le VLS-TS en ligne et payer la taxe. Payer la CVEC, finaliser l'inscription, s'inscrire gratuitement à l'assurance maladie des étudiants étrangers et ouvrir un compte bancaire.",
+          "documents": ["Visa et date d'entrée en France", "Adresse en France", "Carte bancaire ou timbre électronique"],
+          "ou": "https://administration-etrangers-en-france.interieur.gouv.fr",
+          "cout": { "montant": 100, "devise": "EUR", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231" }
+        }
+      ],
+      "motifs_refus": [
+        "Projet d'études jugé peu sérieux ou sans lien avec le parcours : le consulat parle de « détournement de l'objet du visa ».",
+        "Ressources insuffisantes, mal justifiées ou appuyées sur des documents douteux.",
+        "Faux documents : fausses attestations, faux relevés de notes, fausses identités (fraudes citées par l'Institut français du Cameroun en juillet 2026).",
+        "Dossier incomplet le jour de l'unique rendez-vous.",
+        "Hébergement non justifié.",
+        "Âge ou reprise d'études mal expliqués, changement de filière sans raison claire.",
+        "Doute sur le retour au Cameroun à la fin des études."
+      ],
+      "conseils_terrain": [
+        { "texte": "Commencer dès l'ouverture, le 1er octobre : la date d'entretien dépend de la vitesse à laquelle le dossier est complété, et seules 3 vérifications sont prévues.", "source": "https://www.cameroun.campusfrance.org/fr/la-procedure-pre-consulaire-et-le-choix-definitif" },
+        { "texte": "Campus France conseille et instruit le dossier, mais n'a aucun pouvoir sur le visa : réussir l'entretien ou bloquer son argent ne garantit rien.", "source": "https://fr.journalducameroun.com/campus-france-justifie-le-durcissement-des-conditions-financieres-pour-les-etudiants-camerounais/" },
+        { "texte": "La règle de juillet 2026 qui exigeait le paiement de toute la scolarité pour les écoles privées a été retirée par un communiqué de l'ambassade du 3 septembre 2026 : personne ne peut l'exiger.", "source": "https://ecomatin.net/visas-etudiants-la-france-annule-ses-nouvelles-exigences-financieres-au-cameroun" },
+        { "texte": "Pour le logement, la liste officielle accepte une simple lettre expliquant comment l'étudiant compte se loger : inutile d'acheter une attestation d'hébergement.", "source": "https://www.cameroun.campusfrance.org/system/files/medias/documents/2026-09/Liste_documents_visa%20VF.pdf" },
+        { "texte": "Construire un fil clair entre ses études passées, la formation choisie et le métier visé, et le redire de la même façon dans la lettre de motivation et à l'entretien.", "source": "https://www.studely.com/en/post/refus-de-visa-etudiant-france-les-6-erreurs-les-plus-frequentes" },
+        { "texte": "En cas de refus, les frais Campus France et les frais de visa ne sont pas remboursés ; la contestation se fait comme indiqué sur la notification de refus.", "source": "https://www.cameroun.campusfrance.org/fr/l-entretien-campus-france" },
+        { "texte": "Garder le reçu de paiement jusqu'à la demande de visa et une copie couleur de chaque pièce : TLScontact conserve les originaux jusqu'à l'entretien.", "source": "https://www.cameroun.campusfrance.org/fr/vous-souhaitez-etudier-en-france-la-procedure-en-7-etapes" },
+        { "texte": "Selon les créateurs YouTube qui préparent les candidats, l'entretien se réussit en connaissant par cœur quatre choses : son parcours, son projet d'études, son projet professionnel et ses motivations.", "source": "https://www.youtube.com/watch?v=kVJbFhYt2BA" },
+        { "texte": "Le refus de visa arrive sur un formulaire à motifs types (7 motifs en Afrique selon un créateur spécialisé, vidéo de 2021) : un motif vague peut cacher un avis défavorable donné après l'entretien Campus France.", "source": "https://www.youtube.com/watch?v=k_QxQPfFRm8" },
+        { "texte": "Le 16 juillet 2026, l'ambassade de France a expliqué en conférence de presse que le contrôle renforcé venait d'une forte hausse des fraudes dans les dossiers camerounais pour des écoles privées : ces dossiers sont regardés de plus près.", "source": "https://www.youtube.com/watch?v=_Or2HZjORs4" }
+      ],
+      "arnaques": [
+        "Faux agents de Campus France ou de l'ambassade qui promettent une admission, un rendez-vous ou un visa contre de l'argent : Campus France rappelle de n'utiliser que ses canaux officiels et France-Visas.",
+        "Escrocs qui se font passer pour des agents de l'ambassade et réclament de l'argent, par exemple pour un faux « certificat médical » : aucune pièce n'est demandée en dehors des guichets officiels.",
+        "Fausses attestations d'hébergement vendues en ligne : elles sont détectées et font refuser le visa, alors qu'une lettre explicative suffit.",
+        "Faux relevés bancaires et fausses attestations de virement irrévocable : le ministère français parle d'une fraude généralisée sur la preuve de solvabilité au Cameroun.",
+        "Faux relevés de notes et faux diplômes : les originaux sont vérifiés par Campus France.",
+        "Écoles privées peu sérieuses qui vendent une « admission pour visa » : faire vérifier la reconnaissance de la formation au Centre d'information et d'orientation avant de payer.",
+        "Vente de rendez-vous de visa : le rendez-vous étudiant est attribué automatiquement après l'acceptation."
+      ],
+      "sources_officielles": [
+        "https://www.cameroun.campusfrance.org/fr/vous-souhaitez-etudier-en-france-la-procedure-en-7-etapes",
+        "https://www.cameroun.campusfrance.org/fr/calendriers-de-la-campagne-de-candidature-2027-2028",
+        "https://www.cameroun.campusfrance.org/fr/la-procedure-pre-consulaire-et-le-choix-definitif",
+        "https://www.cameroun.campusfrance.org/system/files/medias/documents/2026-09/Liste_documents_visa%20VF.pdf",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231",
+        "https://www.service-public.gouv.fr/particuliers/actualites/A18881",
+        "https://www.campusfrance.org/fr/cout-etudes-superieures-france-frais-inscription",
+        "https://france-visas.gouv.fr/fr/cameroun",
+        "https://etudesenfrance.diplomatie.gouv.fr/"
+      ]
+    },
+    {
+      "projet": "TRAVAIL",
+      "nom_visa": "VLS-TS « salarié » avec autorisation de travail (ou visa « talent »)",
+      "resume": "La voie la plus réaliste pour un Camerounais qualifié qui vit au Cameroun est le contrat avec un employeur français qui obtient une autorisation de travail en ligne, de préférence dans un métier en tension (liste par région, arrêté du 21 mai 2025), puis le visa « salarié ». Autres voies : « talent - carte bleue européenne » (59 373 euros brut par an), « talent - profession médicale et de la pharmacie » (41 386,48 euros, pour les praticiens autorisés), chercheur avec convention d'accueil, ou études en France puis changement de statut. Attention : la carte « talent - salarié qualifié » (39 582 euros) exige un master obtenu en France. Trouver un employeur prêt à faire la démarche reste le vrai obstacle.",
+      "conditions": [
+        "Avoir un contrat ou une promesse d'embauche d'un employeur établi en France.",
+        "L'employeur demande l'autorisation de travail en ligne avant l'entrée en France. Il doit d'abord publier l'offre 3 semaines auprès du service public de l'emploi, sauf si le métier figure sur la liste des métiers en tension de la région.",
+        "Salaire au moins égal au SMIC (1 867,02 euros brut par mois en 2026) ou au minimum de la convention collective.",
+        "Profession réglementée (santé, droit, etc.) : remplir aussi les conditions d'exercice en France.",
+        "Carte bleue européenne : diplôme d'au moins 3 ans d'études supérieures ou 5 ans d'expérience professionnelle comparable, contrat d'au moins 6 mois, salaire d'au moins 59 373 euros brut par an. Pas d'autorisation de travail à demander.",
+        "Talent - profession médicale et de la pharmacie : avoir une décision d'affectation, une attestation d'exercice temporaire ou une autorisation d'exercer, et un salaire d'au moins 41 386,48 euros brut par an. L'employeur n'a pas d'autorisation de travail à demander.",
+        "Médecins, pharmaciens, dentistes et sages-femmes diplômés hors Union européenne : réussir les épreuves de vérification des connaissances (EVC) organisées par le Centre national de gestion. Les inscriptions 2026 ont eu lieu du 17 juin au 21 juillet 2026 ; les épreuves vont du 10 novembre 2026 au 15 janvier 2027."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "EUR",
+        "detail": "Aucune somme personnelle n'est exigée pour le visa salarié : ce sont le contrat et le salaire qui sont contrôlés.",
+        "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15898"
+      },
+      "frais_visa": {
+        "montant": 99,
+        "devise": "EUR",
+        "detail": "Tarif normal du visa de long séjour, payé en francs CFA chez TLScontact. Montant lu dans le barème France-Visas par extraits de recherche (page bloquée à la lecture automatique).",
+        "source": "https://france-visas.gouv.fr/visa-de-long-sejour"
+      },
+      "autres_frais": [
+        { "libelle": "Taxe de validation du VLS-TS salarié, payée en ligne dans les 3 mois après l'arrivée (300 euros depuis le 1er mai 2026)", "montant": 300, "devise": "EUR", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15898" },
+        { "libelle": "Carte de séjour « talent » ou « salarié », première délivrance (taxe de 300 euros + droit de timbre de 50 euros)", "montant": 350, "devise": "EUR", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922" },
+        { "libelle": "Frais de service TLScontact pour le dépôt du visa (38 ou 41 euros selon la version de la page France-Visas)", "montant": null, "devise": "EUR", "source": "https://france-visas.gouv.fr/fr/cameroun" },
+        { "libelle": "Taxe due par l'employeur (jamais par le salarié) : 74 à 300 euros pour un contrat de 3 à 12 mois, selon le salaire", "montant": null, "devise": "EUR", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2728" }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Pour l'autorisation de travail, une absence de réponse de la préfecture pendant 2 mois vaut refus. Aucun délai officiel n'est publié pour le visa lui-même. Des usagers signalent en 2026 des refus répétés de visa salarié à Douala et des retards très longs pour un visa talent à Yaoundé (témoignages sur Services Publics +, non vérifiés).",
+        "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2728"
+      },
+      "test_langue": "Aucun test de langue n'est demandé pour le visa salarié ou talent. L'employeur attend un français professionnel ; pour les métiers de santé, la maîtrise du français fait partie de la procédure d'autorisation d'exercice.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Vérifier son métier et sa voie",
+          "description": "Regarder si son métier figure sur la liste des métiers en tension de la région visée et si son profil ouvre une carte « talent ». Pour un métier réglementé, lire d'abord les conditions d'exercice en France.",
+          "documents": ["Diplômes", "Attestations de travail"],
+          "ou": "Au Cameroun, en ligne",
+          "cout": { "montant": null, "devise": "EUR", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2728" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Préparer un CV français et chercher un employeur",
+          "description": "CV d'une page (deux si l'on a plus de dix ans d'expérience), expériences de la plus récente à la plus ancienne, résultats chiffrés. Postuler sur France Travail, l'Apec pour les cadres, EURES et directement auprès des entreprises, en annonçant le besoin d'une autorisation de travail.",
+          "documents": ["CV", "Lettre de motivation"],
+          "ou": "En ligne",
+          "cout": { "montant": null, "devise": "EUR", "source": "https://www.francetravail.fr/candidat/vos-recherches/preparer-votre-candidature/cv-lettre-de-motivation-e-mail/cv-sur-2-pages--une-bonne-idee.html" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Signer le contrat ou la promesse d'embauche",
+          "description": "Vérifier le salaire : au moins le SMIC ou le minimum de la convention collective pour un visa salarié, 59 373 euros brut par an pour la carte bleue européenne.",
+          "documents": ["Contrat de travail ou promesse d'embauche signée"],
+          "ou": "À distance, avec l'employeur",
+          "cout": { "montant": null, "devise": "EUR", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Laisser l'employeur demander l'autorisation de travail",
+          "description": "L'employeur publie l'offre pendant 3 semaines (sauf métier en tension), puis dépose la demande en ligne. En cas d'accord, il reçoit l'autorisation et la transmet au salarié. Cette étape n'existe pas pour les cartes « talent ».",
+          "documents": ["Copie du passeport", "Diplômes", "CV", "Contrat"],
+          "ou": "Service en ligne du ministère de l'Intérieur (côté employeur)",
+          "cout": { "montant": null, "devise": "EUR", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2728" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Remplir France-Visas et prendre rendez-vous",
+          "description": "Créer son compte sur France-Visas, remplir le formulaire de visa de long séjour, imprimer le récépissé, puis prendre rendez-vous sur le site de TLScontact pour le centre de sa région.",
+          "documents": ["Formulaire France-Visas", "Récépissé", "Autorisation de travail ou contrat « talent »"],
+          "ou": "https://france-visas.gouv.fr puis TLScontact",
+          "cout": { "montant": null, "devise": "EUR", "source": "https://france-visas.gouv.fr/fr/cameroun" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Déposer le dossier chez TLScontact",
+          "description": "Déposer les originaux et les copies, donner ses empreintes, payer le droit de visa et les frais de service. La décision est prise par la section consulaire de Yaoundé ou le consulat général de Douala.",
+          "documents": ["Passeport", "Photo", "Autorisation de travail", "Contrat", "Diplômes", "Assurance"],
+          "ou": "TLScontact Yaoundé, Douala ou Garoua",
+          "cout": { "montant": 99, "devise": "EUR", "source": "https://france-visas.gouv.fr/visa-de-long-sejour" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Valider le visa à l'arrivée",
+          "description": "Dans les 3 mois après l'arrivée, valider le VLS-TS en ligne et payer la taxe. Avec un visa « talent » de 3 mois (séjour d'un an ou plus), demander la carte de séjour en ligne dans les 2 mois.",
+          "documents": ["Visa", "Adresse en France", "Moyen de paiement"],
+          "ou": "https://administration-etrangers-en-france.interieur.gouv.fr",
+          "cout": { "montant": 300, "devise": "EUR", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15898" }
+        },
+        {
+          "ordre": 8,
+          "titre": "S'installer et préparer le renouvellement",
+          "description": "Demander son numéro de sécurité sociale avec l'employeur, ouvrir un compte bancaire, trouver un logement. Déposer la demande de carte de séjour au plus tard 2 mois avant la fin du VLS-TS.",
+          "documents": ["Contrat de travail", "Bulletins de paie", "Justificatif de domicile"],
+          "ou": "Préfecture du domicile (démarche en ligne)",
+          "cout": { "montant": 350, "devise": "EUR", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15898" }
+        }
+      ],
+      "motifs_refus": [
+        "Autorisation de travail refusée : offre non publiée 3 semaines, métier hors liste des métiers en tension avec des candidats disponibles, salaire sous le minimum.",
+        "Employeur qui n'est pas à jour de ses cotisations sociales, ou recrutement jugé disproportionné par rapport à son activité.",
+        "Diplôme ou expérience sans rapport avec le poste.",
+        "Profession réglementée sans autorisation d'exercice.",
+        "Faux contrat ou fausse promesse d'embauche : la fraude est punie d'un an de prison et de 3 000 euros d'amende.",
+        "Doute du consulat sur la réalité de l'emploi."
+      ],
+      "conseils_terrain": [
+        { "texte": "Viser un métier en tension dans la région de l'employeur : il est dispensé de publier l'offre pendant 3 semaines, ce qui raccourcit la démarche.", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2728" },
+        { "texte": "Ne pas compter sur la carte « talent - salarié qualifié » depuis le Cameroun : elle est réservée aux diplômés d'un master obtenu en France. Depuis l'étranger, la voie « talent » est la carte bleue européenne, avec 59 373 euros brut par an.", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922" },
+        { "texte": "Étudier d'abord en France reste la voie la plus sûre : après un master, un salaire de 2 800,53 euros brut par mois dispense l'employeur de publier l'offre.", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2728" },
+        { "texte": "Médecins : les EVC n'ont lieu qu'une fois par an, avec des inscriptions en juin et juillet ; en 2026, seules treize spécialités étaient ouvertes par la voie externe.", "source": "https://lexpress-education.com/articles/evc-padhue/" },
+        { "texte": "La taxe liée à l'embauche d'un étranger est payée par l'employeur : un employeur qui la fait payer au salarié est en faute.", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2728" }
+      ],
+      "arnaques": [
+        "Fausses offres d'emploi en France qui demandent de payer « l'autorisation de travail », « le contrat » ou « le visa » : l'autorisation est demandée gratuitement en ligne par l'employeur.",
+        "Faux contrats de travail vendus par des intermédiaires : le consulat vérifie l'employeur et l'autorisation de travail.",
+        "Faux recruteurs qui utilisent le nom d'une vraie entreprise : vérifier l'adresse de courriel et l'existence de l'offre sur le site de l'entreprise ou sur France Travail.",
+        "Promesse de « régularisation facile » après une entrée avec un visa de tourisme : un droit de visa de régularisation s'ajoute alors au prix du titre de séjour, et rien n'est garanti."
+      ],
+      "sources_officielles": [
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F15898",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F2728",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922",
+        "https://www.service-public.gouv.fr/particuliers/actualites/A18881",
+        "https://www.immigration.interieur.gouv.fr/limmigration-en-france/sejour-des-etrangers/liste-des-metiers-en-tension-pour-travailleurs-etrangers",
+        "https://france-visas.gouv.fr/fr/cameroun",
+        "https://www.cng.sante.fr/"
+      ]
+    },
+    {
+      "projet": "LANGUE",
+      "nom_visa": "Visa de long séjour « étudiant » pour des cours de français de plus de 3 mois ; visa de court séjour en dessous de 3 mois",
+      "resume": "Une formation de plus de 3 mois demande un visa de long séjour, une formation plus courte un visa de court séjour Schengen. Pour un long séjour, la procédure pré-consulaire de Campus France Cameroun est obligatoire, avec les mêmes frais et le même entretien que pour les études. Ce parcours concerne surtout les anglophones qui préparent des études en France : pour un Camerounais francophone, venir apprendre le français n'est pas crédible aux yeux du consulat.",
+      "conditions": [
+        "Inscription dans un centre de langue pour une formation à temps plein, avec dates et nombre d'heures.",
+        "Plus de 3 mois : procédure pré-consulaire Campus France (dossier Études en France, paiement, entretien), puis visa de long séjour.",
+        "Ressources d'au moins 877,50 euros par mois de séjour.",
+        "Justificatif d'hébergement, assurance, passeport valable.",
+        "Moins de 3 mois : conditions du visa de court séjour (ressources par jour, assurance de 30 000 euros, garanties de retour)."
+      ],
+      "preuve_fonds": {
+        "montant": 877.5,
+        "devise": "EUR",
+        "detail": "Par mois de séjour, pour un visa de long séjour étudiant demandé depuis le 1er août 2026. Pour un cours de moins de 3 mois : 65 euros par jour avec une réservation d'hôtel, 120 euros sans réservation, 32,50 euros avec une attestation d'accueil.",
+        "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231"
+      },
+      "frais_visa": {
+        "montant": 50,
+        "devise": "EUR",
+        "detail": "Long séjour étudiant après passage par Campus France : 50 euros (99 euros au tarif normal). Court séjour : 90 euros.",
+        "source": "https://france-visas.gouv.fr/fr/web/france-visas/etudiant"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de procédure Campus France et prestation TLScontact (85 000 + 16 000 FCFA), pour un séjour de plus de 3 mois", "montant": 101000, "devise": "XAF", "source": "https://www.cameroun.campusfrance.org/fr/la-procedure-pre-consulaire-et-le-choix-definitif" },
+        { "libelle": "Taxe de validation du VLS-TS étudiant à l'arrivée", "montant": 100, "devise": "EUR", "source": "https://www.service-public.gouv.fr/particuliers/actualites/A18881" },
+        { "libelle": "Frais de service TLScontact pour le dépôt du visa (38 ou 41 euros selon la version de la page France-Visas)", "montant": null, "devise": "EUR", "source": "https://france-visas.gouv.fr/fr/cameroun" }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Pas de délai officiel publié pour le long séjour. Campus France traite le dossier pré-consulaire en 15 jours ouvrables au maximum après l'entretien. Court séjour : 15 jours, jusqu'à 45 jours.",
+        "source": "https://www.cameroun.campusfrance.org/fr/la-procedure-pre-consulaire-et-le-choix-definitif"
+      },
+      "test_langue": "Aucun test n'est exigé pour s'inscrire à un cours de français. Le centre fait passer un test de niveau. Le TCF, le TEF, le DELF et le DALF peuvent être passés à l'Institut français du Cameroun.",
+      "etapes": [
+        { "ordre": 1, "titre": "Choisir un centre de langue sérieux", "description": "Choisir un centre universitaire ou un centre reconnu, avec un programme à temps plein en présentiel, et demander une attestation d'inscription précise.", "documents": ["Attestation d'inscription", "Programme et volume horaire"], "ou": "En ligne, auprès du centre", "cout": { "montant": null, "devise": "EUR", "source": "https://www.cameroun.campusfrance.org/fr/apprendre-le-francais" } },
+        { "ordre": 2, "titre": "Ouvrir un dossier pré-consulaire Campus France", "description": "Créer le dossier sur Études en France, remplir « Mon dossier préconsulaire » et demander à l'établissement d'envoyer l'attestation d'inscription à Campus France (Yaoundé ou Douala).", "documents": ["Attestation d'inscription", "Diplômes", "Pièce d'identité"], "ou": "https://etudesenfrance.diplomatie.gouv.fr", "cout": { "montant": null, "devise": "XAF", "source": "https://www.cameroun.campusfrance.org/fr/la-procedure-pre-consulaire-et-le-choix-definitif" } },
+        { "ordre": 3, "titre": "Payer les frais et passer l'entretien", "description": "Demander l'autorisation de paiement, payer chez TLScontact dans les 72 heures avec les originaux, puis passer l'entretien sur convocation.", "documents": ["Autorisation de paiement imprimée", "Originaux"], "ou": "TLScontact, puis antenne Campus France", "cout": { "montant": 101000, "devise": "XAF", "source": "https://www.cameroun.campusfrance.org/fr/la-procedure-pre-consulaire-et-le-choix-definitif" } },
+        { "ordre": 4, "titre": "Déposer la demande de visa", "description": "Remplir France-Visas, puis déposer le dossier chez TLScontact le jour du rendez-vous unique, avec les preuves de ressources et d'hébergement.", "documents": ["Formulaire et récépissé France-Visas", "Passeport", "Preuve de ressources", "Justificatif d'hébergement", "Assurance"], "ou": "TLScontact Yaoundé, Douala ou Garoua", "cout": { "montant": 50, "devise": "EUR", "source": "https://www.cameroun.campusfrance.org/fr/demander-son-visa" } },
+        { "ordre": 5, "titre": "Valider son visa à l'arrivée", "description": "Si le visa est un VLS-TS, le valider en ligne dans les 3 mois. Un visa de long séjour temporaire (VLS-T) ne se valide pas et ne se prolonge pas : vérifier la mention écrite sur le visa.", "documents": ["Visa", "Adresse en France"], "ou": "https://administration-etrangers-en-france.interieur.gouv.fr", "cout": { "montant": 100, "devise": "EUR", "source": "https://www.campusfrance.org/fr/visa-long-sejour-etudiant" } }
+      ],
+      "motifs_refus": [
+        "Candidat francophone qui demande un visa pour apprendre le français.",
+        "Projet de langue sans suite d'études ou de carrière expliquée.",
+        "Cours à faible volume horaire, à distance ou du soir.",
+        "Ressources ou hébergement mal justifiés."
+      ],
+      "conseils_terrain": [
+        { "texte": "Lier le cours de langue à une admission ou à un projet d'études précis en France : un séjour de langue isolé convainc rarement.", "source": "https://www.cameroun.campusfrance.org/fr/l-entretien-campus-france" },
+        { "texte": "Les droits d'un VLS-T sont différents de ceux d'un VLS-TS : bien vérifier le type de visa délivré avant de partir.", "source": "https://www.campusfrance.org/fr/visa-long-sejour-etudiant" }
+      ],
+      "arnaques": [
+        "Faux centres de langue qui vendent une attestation d'inscription « pour le visa ».",
+        "Intermédiaires qui promettent d'éviter Campus France : la procédure est obligatoire pour tout visa de long séjour pour études demandé depuis le Cameroun."
+      ],
+      "sources_officielles": [
+        "https://www.cameroun.campusfrance.org/fr/la-procedure-pre-consulaire-et-le-choix-definitif",
+        "https://france-visas.gouv.fr/fr/web/france-visas/etudiant",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231"
+      ]
+    },
+    {
+      "projet": "TOURISME",
+      "nom_visa": "Visa de court séjour Schengen (type C), tourisme, visite familiale ou affaires",
+      "resume": "Pour un séjour de 90 jours au maximum sur 180 jours. La demande se fait en deux temps : formulaire en ligne sur France-Visas, puis dépôt du dossier et des empreintes chez TLScontact à Yaoundé, Douala ou Garoua selon sa région. La décision appartient au consulat. Les refus tiennent surtout au doute sur le retour au Cameroun et à des ressources mal prouvées.",
+      "conditions": [
+        "Passeport de moins de 10 ans, avec 2 pages vierges, valable au moins 3 mois après la date de sortie de l'espace Schengen.",
+        "Assurance couvrant les frais médicaux et d'hospitalisation à hauteur de 30 000 euros au minimum.",
+        "Justificatif d'hébergement : réservation d'hôtel, ou attestation d'accueil validée par la mairie de la personne qui héberge en France.",
+        "Ressources : 65 euros par jour avec une réservation d'hôtel, 120 euros par jour sans réservation, 32,50 euros par jour avec une attestation d'accueil.",
+        "Preuves de la situation au Cameroun : emploi, activité, famille, biens.",
+        "Voyage d'affaires : invitation de l'entreprise française et preuve de l'activité professionnelle."
+      ],
+      "preuve_fonds": {
+        "montant": 65,
+        "devise": "EUR",
+        "detail": "Par jour avec une réservation d'hôtel ; 120 euros par jour sans réservation d'hôtel ; 32,50 euros par jour avec une attestation d'accueil (fiche vérifiée le 12 octobre 2025).",
+        "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1765"
+      },
+      "frais_visa": {
+        "montant": 90,
+        "devise": "EUR",
+        "detail": "Tarif européen du visa de court séjour pour un adulte, payé en francs CFA chez TLScontact. 45 euros pour les enfants de 6 à 12 ans.",
+        "source": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy/applying-schengen-visa_en"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de service TLScontact (38 euros sur la page en français de France-Visas, 41 euros sur la page en anglais)", "montant": null, "devise": "EUR", "source": "https://france-visas.gouv.fr/fr/cameroun" },
+        { "libelle": "Attestation d'accueil, timbre fiscal payé par la personne qui héberge en France", "montant": 30, "devise": "EUR", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2191" }
+      ],
+      "delai_jours": {
+        "officiel": 15,
+        "terrain": null,
+        "detail": "15 jours en temps normal, jusqu'à 45 jours si le dossier demande un examen approfondi. Déposer au plus tôt 6 mois et au plus tard 15 jours avant le départ. Obtenir un rendez-vous peut prendre plusieurs semaines.",
+        "source": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy/applying-schengen-visa_en"
+      },
+      "test_langue": "Aucun.",
+      "etapes": [
+        { "ordre": 1, "titre": "Réunir les preuves du voyage", "description": "Réserver l'hôtel ou demander à l'hôte en France de faire valider une attestation d'accueil à sa mairie (il doit prouver son logement et ses revenus). Prendre une assurance voyage et une réservation de billet.", "documents": ["Réservation d'hôtel ou attestation d'accueil originale", "Assurance voyage", "Réservation de billet aller-retour"], "ou": "Au Cameroun ; mairie de l'hôte en France", "cout": { "montant": 30, "devise": "EUR", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2191" } },
+        { "ordre": 2, "titre": "Prouver ses ressources et ses attaches", "description": "Préparer les relevés bancaires, les bulletins de salaire ou les documents de son activité, et tout ce qui montre le retour au Cameroun (attestation d'emploi et de congé, registre de commerce, famille à charge, biens).", "documents": ["Relevés bancaires", "Bulletins de salaire ou documents de l'entreprise", "Attestation d'emploi"], "ou": "Banque, employeur", "cout": { "montant": null, "devise": "XAF", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16146" } },
+        { "ordre": 3, "titre": "Remplir le formulaire France-Visas", "description": "Créer un compte, remplir le formulaire en ligne (il n'existe plus sur papier), imprimer le formulaire et le récépissé. La liste exacte des pièces est donnée à la fin du formulaire.", "documents": ["Formulaire daté et signé", "Récépissé France-Visas"], "ou": "https://france-visas.gouv.fr", "cout": { "montant": null, "devise": "EUR", "source": "https://france-visas.gouv.fr/fr/cameroun" } },
+        { "ordre": 4, "titre": "Prendre rendez-vous et déposer chez TLScontact", "description": "Prendre rendez-vous sur le site de TLScontact pour le centre de sa région, déposer le dossier, donner ses dix empreintes et sa photo, payer le droit de visa et les frais de service. Garder tous les reçus.", "documents": ["Passeport", "Photo", "Dossier complet"], "ou": "TLScontact Yaoundé, Douala ou Garoua", "cout": { "montant": 90, "devise": "EUR", "source": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy/applying-schengen-visa_en" } },
+        { "ordre": 5, "titre": "Retirer son passeport et voyager", "description": "Suivre la demande en ligne, puis retirer le passeport au centre ou par courrier express (option payante). À l'arrivée, garder sur soi les justificatifs d'hébergement, de ressources et d'assurance : la police aux frontières peut les demander. Le système européen d'entrée et de sortie enregistre les empreintes depuis avril 2026.", "documents": ["Reçus TLScontact", "Justificatifs du séjour"], "ou": "TLScontact, puis aéroport", "cout": { "montant": null, "devise": "XAF", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1765" } }
+      ],
+      "motifs_refus": [
+        "Doute sur le retour au Cameroun : pas d'emploi stable, pas d'attaches prouvées.",
+        "Ressources insuffisantes ou relevés bancaires peu crédibles.",
+        "Justificatifs du séjour incomplets ou peu fiables (hébergement, assurance).",
+        "Mauvaise catégorie de visa choisie pour le motif réel du voyage.",
+        "Faux documents ou fausse réservation."
+      ],
+      "conseils_terrain": [
+        { "texte": "Le centre de dépôt dépend de la région de résidence : Yaoundé pour le Centre, le Sud, l'Est et le grand Nord ; Douala pour le Littoral, l'Ouest, le Nord-Ouest, le Sud-Ouest, l'Océan et le Nyong-et-Kellé ; Garoua lors de permanences.", "source": "https://lesafriques.com/2026/09/visa-france-cameroun-demarches-delais-couts-2026/" },
+        { "texte": "Si le voyage passe par plusieurs pays Schengen, la demande se fait auprès du pays du séjour principal, pas du pays le plus « facile ».", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16146" },
+        { "texte": "L'attestation d'accueil divise par deux la somme à prouver (32,50 euros par jour), mais c'est l'hôte qui doit la demander en mairie et payer le timbre de 30 euros.", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2191" }
+      ],
+      "arnaques": [
+        "Escrocs qui se font passer pour des agents de l'ambassade de France et réclament de l'argent, par exemple pour un faux certificat médical.",
+        "Intermédiaires qui vendent des rendez-vous ou un visa « garanti » : la saisie sur France-Visas est gratuite et personne ne peut garantir une décision du consulat.",
+        "Fausses attestations d'accueil : la vraie est signée par la mairie française et l'original est envoyé par l'hôte.",
+        "Faux relevés bancaires et fausses réservations vendus en « dossier complet »."
+      ],
+      "sources_officielles": [
+        "https://france-visas.gouv.fr/fr/cameroun",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F16146",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F1765",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F2191",
+        "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy/applying-schengen-visa_en"
+      ]
+    }
+  ],
+  "cv": {
+    "format": "CV français classique, en français, sur une page (deux pages seulement après une dizaine d'années d'expérience)",
+    "regles": [
+      "Longueur : une page pour un jeune diplômé ou un profil peu expérimenté ; recto verso possible après une dizaine d'années d'expérience, avec l'essentiel en page 1.",
+      "Photo : non obligatoire ; si elle est mise, une photo sobre et professionnelle.",
+      "Expériences de la plus récente à la plus ancienne, avec les dates, le poste, l'entreprise, puis les missions décrites par des verbes d'action et des chiffres.",
+      "Utiliser les intitulés actuels des métiers et des diplômes : ils servent de mots-clés aux logiciels de tri des candidatures.",
+      "Rubrique compétences : langues avec un niveau justifié par un certificat si possible, logiciels maîtrisés.",
+      "Pour une longue carrière, se concentrer sur les dix dernières années.",
+      "Joindre une lettre de motivation courte et adaptée à chaque offre."
+    ],
+    "source": "https://www.francetravail.fr/candidat/vos-recherches/preparer-votre-candidature/cv-lettre-de-motivation-e-mail/cv-sur-2-pages--une-bonne-idee.html"
+  },
+  "portails_emploi": [
+    { "nom": "France Travail", "url": "https://www.francetravail.fr/accueil/", "note": "Service public de l'emploi. Offres consultables depuis l'étranger. Pas de filtre « parrainage de visa » : demander à l'employeur s'il accepte de déposer une autorisation de travail." },
+    { "nom": "Apec", "url": "https://www.apec.fr/", "note": "Offres pour les cadres et les jeunes diplômés de niveau bac + 3 et plus. Pas de filtre visa." },
+    { "nom": "EURES", "url": "https://eures.europa.eu/index_fr", "note": "Portail européen de l'emploi, pensé pour les citoyens européens : les offres sont visibles, mais un non-Européen a toujours besoin d'une autorisation de travail ou d'une carte « talent »." },
+    { "nom": "Welcome to France", "url": "https://www.welcometofrance.com/", "note": "Site officiel d'information pour les talents étrangers (visas, cartes « talent », installation). Ce n'est pas un site d'offres." }
+  ],
+  "installation": [
+    { "titre": "Validation du visa", "texte": "Valider le VLS-TS en ligne dans les 3 mois après l'arrivée et payer la taxe (100 euros pour un étudiant, 300 euros pour un salarié). Sans validation, il faut redemander un visa pour revenir en France après un voyage.", "source": "https://www.campusfrance.org/fr/visa-long-sejour-etudiant" },
+    { "titre": "Inscription et CVEC", "texte": "Payer la CVEC (105 euros en 2026-2027), puis se présenter au service des relations internationales et au service des inscriptions de l'établissement pour payer les droits et obtenir la carte d'étudiant.", "source": "https://www.etudiant.gouv.fr/fr/cvec-une-demarche-de-rentree-incontournable-955" },
+    { "titre": "Assurance maladie", "texte": "L'inscription à la sécurité sociale est gratuite pour les étudiants étrangers. Elle se fait en ligne sur etudiant-etranger.ameli.fr, juste après l'inscription dans l'établissement.", "source": "https://www.cameroun.campusfrance.org/fr/les-demarches-et-formalites-a-l-arrivee" },
+    { "titre": "Logement", "texte": "Le VLS-TS étudiant donne droit à VISALE, la caution locative gratuite pour les étudiants. Chercher tôt une résidence universitaire ou privée, et garder une preuve de logement pour le visa.", "source": "https://www.cameroun.campusfrance.org/fr/visale-la-caution-locative-gratuite-pour-les-etudiants" },
+    { "titre": "Argent des premiers jours", "texte": "Vérifier que sa carte bancaire permet de retirer de l'argent en France, sinon prévoir des espèces. Ouvrir ensuite un compte bancaire en France.", "source": "https://www.cameroun.campusfrance.org/fr/les-demarches-et-formalites-a-l-arrivee" },
+    { "titre": "Travail pendant les études", "texte": "Le VLS-TS étudiant permet de travailler 964 heures par an, soit environ 20 heures par semaine, pour compléter ses ressources.", "source": "https://www.campusfrance.org/fr/visa-long-sejour-etudiant" },
+    { "titre": "Renouvellement", "texte": "Demander la carte de séjour au plus tard 2 mois avant la fin du visa. Un dépôt hors délai coûte un droit de régularisation en plus.", "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231" }
+  ],
+  "points_incertains": [
+    "Frais de service TLScontact pour les visas France au Cameroun : la page France-Visas du Cameroun indique 38 euros en français (environ 24 930 FCFA selon un guide de 2026) et 41 euros en anglais. Les sites France-Visas et TLScontact France bloquent la lecture automatique : montant laissé vide, à lire à la prise de rendez-vous.",
+    "Droit de visa de long séjour (99 euros, 50 euros pour les étudiants passés par Campus France) et droit de court séjour (90 euros) : lus par extraits de recherche du barème France-Visas et sur le site de la Commission européenne, pas directement sur la page France-Visas (bloquée).",
+    "Ressources étudiantes : le seuil de 877,50 euros par mois s'applique aux demandes déposées depuis le 1er août 2026 (décret n° 2026-526 du 22 juin 2026). Il sera revu par arrêté, sans doute au 1er janvier avec le SMIC : montant 2027 non encore connu.",
+    "Droits d'inscription différenciés : le décret n° 2026-385 du 19 mai 2026 a réduit les exonérations que les universités peuvent accorder aux étudiants étrangers. Savoir si une université exonère encore un nouvel étudiant camerounais doit être vérifié établissement par établissement.",
+    "Répartition des centres TLScontact par région et permanences de Garoua : reprises d'un article de septembre 2026, la page officielle n'ayant pas pu être lue.",
+    "Ressources par jour pour le court séjour (120, 65 et 32,50 euros) : fiche Service-Public vérifiée le 12 octobre 2025 ; pas de mise à jour 2026 trouvée.",
+    "Cours de langue : les exigences souvent citées (20 heures de cours par semaine, centre labellisé) viennent de guides privés et ne figurent sur aucune page officielle lue. Le tarif de visa de 50 euros pour un séjour de langue passé par Campus France est déduit de la règle générale.",
+    "Infirmiers et autres professions paramédicales à diplôme camerounais : aucune source officielle lue sur la reconnaissance du diplôme en France ; ne rien promettre sur cette voie.",
+    "Métiers en tension : la liste nationale reste celle de l'arrêté du 21 mai 2025 (par région) ; la page du ministère de l'Intérieur bloque la lecture automatique et aucun métier n'a pu être recopié.",
+    "CV : la règle sur la photo n'a pas été trouvée sur une page de France Travail ; elle reflète l'usage courant.",
+    "Délais réels de visa à Yaoundé et à Douala et retours d'expérience : Agent Reach (YouTube, Reddit, lecture de pages) a été bloqué par une limite de requêtes pendant presque toute la session. Seules les descriptions de quelques vidéos YouTube ont pu être lues, pas leurs sous-titres ; les témoignages de Services Publics + viennent d'extraits non ouverts en entier. À compléter lors d'un prochain passage."
+  ]
+}
