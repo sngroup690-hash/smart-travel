@@ -5,10 +5,10 @@
 // Ce qui reste, ce sont des gestes et des mises en garde. Les chiffres, eux, viennent de la base (tv_procedures…).
 //
 //   node scripts/savoir.mjs            → écrit recherche/SAVOIR.json (à relire) et recherche/SAVOIR-RELECTURE.txt
-//   node scripts/savoir.mjs --semence  → écrit en plus public/semences-<nom secret>/SAVOIR.json et son empreinte
-//                                        dans recherche/ENVOI-SAVOIR.json (import côté base par tv_importer)
+//   node scripts/savoir.mjs --semence  → écrit en plus public/depot-savoir-<nom secret>/SAVOIR.json et son empreinte
+//                                        dans recherche/ENVOI-SAVOIR.json (import côté base par tv_savoir_importer)
 
-import { createHash } from "node:crypto";
+import { createHash, randomBytes } from "node:crypto";
 import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 
 const RACINE = new URL("../", import.meta.url);
@@ -131,14 +131,16 @@ for (const e of ecartes) raisons[e.raison] = (raisons[e.raison] ?? 0) + 1;
 console.log(`${gardes.length} phrases gardées, ${ecartes.length} écartées`, JSON.stringify(raisons));
 console.log(JSON.stringify(compte));
 
+// Le fichier à verser est posé seul dans un dossier public au nom impossible à deviner (un nom neuf à chaque fois), le temps
+// d'une mise en ligne : la base vient le lire elle-même (tv_savoir_importer), puis le dossier est supprimé et le site remis
+// en ligne. Rien à changer dans .vercelignore, et les autres fichiers d'import (public/semences-…) restent hors ligne.
 if (process.argv.includes("--semence")) {
-  const alea = (await readFile(new URL("recherche/.dossier-semences", RACINE), "utf8")).trim();
-  if (!/^[0-9a-f]{32}$/.test(alea)) throw new Error("nom de dossier de semences invalide");
-  const dossier = new URL(`public/semences-${alea}/`, RACINE);
+  const alea = randomBytes(16).toString("hex");
+  const dossier = new URL(`public/depot-savoir-${alea}/`, RACINE);
   await mkdir(dossier, { recursive: true });
   const json = JSON.stringify({ savoir: gardes.map(({ type, destination, projets, texte, livre, ordre }) => ({ type, destination, projets, texte, livre, ordre })) });
   const empreinte = createHash("md5").update(json, "utf8").digest("hex");
   await writeFile(new URL("SAVOIR.json", dossier), json);
-  await writeFile(new URL("recherche/ENVOI-SAVOIR.json", RACINE), JSON.stringify({ dossier: `semences-${alea}`, fichier: "SAVOIR.json", empreinte, octets: Buffer.byteLength(json, "utf8"), phrases: gardes.length }, null, 1));
-  console.log(`semence écrite : ${Math.round(json.length / 1024)} Ko, empreinte ${empreinte}`);
+  await writeFile(new URL("recherche/ENVOI-SAVOIR.json", RACINE), JSON.stringify({ dossier: `depot-savoir-${alea}`, fichier: "SAVOIR.json", empreinte, octets: Buffer.byteLength(json, "utf8"), phrases: gardes.length }, null, 1));
+  console.log(`fichier à verser écrit : public/depot-savoir-…/SAVOIR.json, ${Math.round(json.length / 1024)} Ko, empreinte ${empreinte}`);
 }
