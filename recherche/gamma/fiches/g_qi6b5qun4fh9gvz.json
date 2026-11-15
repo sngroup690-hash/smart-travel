@@ -1,0 +1,498 @@
+{
+  "id": "g_qi6b5qun4fh9gvz",
+  "titre": "70 MODÈLES DE CV + LE GUIDE COMPLET",
+  "url": "https://gamma.app/docs/70-MODELES-DE-CV-LE-GUIDE-COMPLET-zsqeq983kafsco3",
+  "date_du_livre": "2026-10-09 (date de mise à jour ; aucune édition n'est écrite dans le livre)",
+  "pays": [],
+  "projets": [
+    "TRAVAIL"
+  ],
+  "resume": "Guide de recherche d'emploi qui accompagne 70 modèles de CV à personnaliser. Le texte du livre ne contient ni les modèles ni un lien pour les ouvrir. Il explique comment choisir un modèle selon son secteur, quoi remplacer, comment passer les logiciels de tri (ATS), écrire la lettre, envoyer le dossier, réussir l'entretien (15 questions, méthode STAR), se renseigner sur l'entreprise et négocier son salaire. Aucun pays précis n'est traité : le livre dit seulement que le CV en anglais suit d'autres codes. Il finit par un plan d'action, une checklist et 10 commandements.",
+  "plan": [
+    "Couverture, sommaire et raison d'être du guide (cartes 1 à 3)",
+    "Partie 1 : Vos 70 modèles de CV : la première impression en 7 secondes, un modèle adapté à chaque secteur, peu d'expérience ou reconversion, ce qu'il faut remplacer, checklist de contenu, ce qui dessert la candidature, logiciels de tri (ATS), CV en anglais (cartes 4 à 11)",
+    "Partie 2 : Constituer son dossier : canaux d'envoi, lettre en trois paragraphes, piège du générique, dossier complet, profil LinkedIn, envoi par e-mail, les 5 erreurs les plus courantes (cartes 12 à 18)",
+    "Partie 3 : Réussir son entretien : « Parlez-moi de vous », entretien physique, entretien à distance, questions Q1 à Q15, garder son calme, questions à poser, suivi après l'entretien (cartes 19 à 39)",
+    "Partie 4 : Se préparer en amont : recherche sur l'entreprise, sources d'information, méthode STAR, boîte à outils des 4 exemples, évaluer si le poste convient (cartes 40 à 44)",
+    "Partie 5 : Négocier son salaire : chiffres clés, se renseigner, le bon moment, techniques, package complet, formules prêtes à l'emploi, erreurs, quand l'entreprise ne peut pas suivre (cartes 45 à 52)",
+    "Bonus : plan d'action en 6 étapes, checklist de bout en bout, tableau récapitulatif, les 5 erreurs majeures, les 4 messages essentiels, les 10 commandements du candidat sérieux, conclusion et premières actions (cartes 53 à 60)"
+  ],
+  "etapes": [
+    {
+      "ordre": 1,
+      "titre": "Choisir 2 à 3 modèles de CV adaptés à son secteur et à son profil",
+      "description": "Le bon modèle correspond aux attentes du secteur visé, pas à ses goûts : original et coloré pour les métiers créatifs, sobre pour la finance, le droit et l'administration, compétences bien visibles en haut pour les postes techniques, simple et concret pour les métiers manuels. Garder une version vierge en réserve.",
+      "documents": [
+        "Modèle de CV (parmi les 70 modèles annoncés par le guide)"
+      ],
+      "ou": "Les modèles ne sont pas dans le texte du livre et aucun lien n'y figure."
+    },
+    {
+      "ordre": 2,
+      "titre": "Personnaliser le CV pour l'offre visée",
+      "description": "Remplacer son identité (nom, prénom, ville, téléphone, adresse e-mail professionnelle), le titre exact du poste, son parcours et les mots-clés de l'offre. Vérifier la checklist de contenu : titre clair, 3 à 5 compétences en haut de page, résultats mesurables, diplômes datés, langues avec un niveau réaliste.",
+      "documents": [
+        "CV personnalisé"
+      ],
+      "ou": ""
+    },
+    {
+      "ordre": 3,
+      "titre": "Rendre le CV lisible par les logiciels de tri et l'enregistrer",
+      "description": "Reprendre les mots exacts de l'offre, éviter les tableaux complexes et les zones de texte, enregistrer en PDF sauf indication contraire, nommer le fichier « CV_Prénom_Nom_Poste.pdf ». Si l'offre est en anglais, adapter le CV aux codes anglophones au lieu de le traduire mot à mot.",
+      "documents": [
+        "CV au format PDF"
+      ],
+      "ou": ""
+    },
+    {
+      "ordre": 4,
+      "titre": "Rédiger une lettre de motivation ciblée en trois paragraphes",
+      "description": "Paragraphe 1 : qui vous êtes et le poste visé. Paragraphe 2 : pourquoi ce poste et cette entreprise, avec un élément précis. Paragraphe 3 : ce que vous apportez, avec un exemple chiffré. Conclusion : politesse et disponibilité pour un entretien.",
+      "documents": [
+        "Lettre de motivation"
+      ],
+      "ou": ""
+    },
+    {
+      "ordre": 5,
+      "titre": "Mettre son profil LinkedIn en accord avec le CV",
+      "description": "Même titre que le CV, mêmes dates, photo professionnelle. Beaucoup de recruteurs regardent le profil dans les minutes qui suivent la réception du CV.",
+      "documents": [],
+      "ou": "LinkedIn"
+    },
+    {
+      "ordre": 6,
+      "titre": "Réunir le dossier complet",
+      "description": "Selon l'offre : CV personnalisé, lettre de motivation, portfolio pour les métiers créatifs, diplômes et certifications seulement s'ils sont demandés, références professionnelles si elles sont demandées.",
+      "documents": [
+        "CV personnalisé",
+        "Lettre de motivation",
+        "Portfolio ou book",
+        "Diplômes et certifications",
+        "Références professionnelles"
+      ],
+      "ou": ""
+    },
+    {
+      "ordre": 7,
+      "titre": "Envoyer la candidature par le bon canal",
+      "description": "Respecter le canal demandé dans l'offre et la date limite. Par e-mail : objet « Candidature — [Intitulé du poste] — [Votre Prénom NOM] » et quelques lignes de présentation dans le corps du message.",
+      "documents": [
+        "Fichiers bien nommés, au bon format"
+      ],
+      "ou": "Site carrière officiel de l'entreprise (voie prioritaire), plateformes d'emploi, candidature spontanée au bon responsable, réseau professionnel"
+    },
+    {
+      "ordre": 8,
+      "titre": "Rechercher l'entreprise avant l'entretien",
+      "description": "Lire le site officiel (accueil, « À propos », valeurs, actualités, offres), les réseaux sociaux, les avis d'employés, le profil LinkedIn de la personne qui recevra. Compléter avec le rapport annuel et les articles de presse des 6 derniers mois.",
+      "documents": [],
+      "ou": "Site officiel et site carrière de l'entreprise, LinkedIn, Instagram, Facebook, recherche Google, plateformes d'avis d'employés"
+    },
+    {
+      "ordre": 9,
+      "titre": "Préparer sa présentation, ses 4 exemples STAR et ses questions",
+      "description": "Préparer une réponse de 60 à 90 secondes à « Parlez-moi de vous » (parcours, compétences, motivation) et s'entraîner à voix haute. Préparer 4 exemples selon la méthode STAR : un succès, un échec géré, un conflit résolu, un travail d'équipe. Préparer 2 à 3 questions à poser en fin d'entretien.",
+      "documents": [],
+      "ou": ""
+    },
+    {
+      "ordre": 10,
+      "titre": "Fixer sa fourchette salariale avant l'entretien",
+      "description": "Chercher les salaires pratiqués pour ce poste, ce secteur et cette région, tenir compte de son expérience et de la taille de l'entreprise, puis définir un minimum non négociable et un objectif idéal.",
+      "documents": [],
+      "ou": ""
+    },
+    {
+      "ordre": 11,
+      "titre": "Passer l'entretien, sur place ou à distance",
+      "description": "Sur place : arriver 10 à 15 minutes en avance, tenue un peu plus formelle que le code du secteur, contact visuel, écoute active. À distance : tester connexion, caméra et micro au moins 30 minutes avant, fond neutre, éclairage de face, regarder la caméra, parler un peu plus lentement, notes hors champ.",
+      "documents": [
+        "CV",
+        "Notes",
+        "Exemples STAR"
+      ],
+      "ou": ""
+    },
+    {
+      "ordre": 12,
+      "titre": "Envoyer un message de remerciement puis relancer",
+      "description": "Message court (5 à 8 lignes) dans les 24 heures : remercier, rappeler sa motivation, dire son intérêt pour la suite. Sans nouvelles après le délai annoncé, attendre 5 à 7 jours ouvrés puis relancer poliment.",
+      "documents": [],
+      "ou": ""
+    },
+    {
+      "ordre": 13,
+      "titre": "Négocier l'offre et décider",
+      "description": "Négocier de préférence à la proposition finale, quand l'entreprise a décidé qu'elle vous veut. S'appuyer sur des faits, rester courtois, élargir au package (primes, télétravail, congés, formation), demander 24 à 48 heures de réflexion. Si le salaire est bloqué : demander une réévaluation après 3 ou 6 mois.",
+      "documents": [],
+      "ou": ""
+    }
+  ],
+  "montants": [
+    {
+      "quoi": "Nombre de modèles de CV annoncés par le guide",
+      "montant": 70,
+      "devise": "",
+      "unite": "modèles",
+      "tel_que_ecrit": "Vous avez entre les mains 70 modèles de CV professionnels, prêts à être personnalisés.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Temps moyen passé par un recruteur sur un CV au premier tri",
+      "montant": 6,
+      "montant_max": 7,
+      "devise": "",
+      "unite": "secondes",
+      "tel_que_ecrit": "Un recruteur passe en moyenne 6 à 7 secondes sur un CV lors du premier tri.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Nombre de compétences à placer en haut du CV",
+      "montant": 3,
+      "montant_max": 5,
+      "devise": "",
+      "unite": "compétences",
+      "tel_que_ecrit": "Vos 3 à 5 compétences les plus pertinentes pour le poste, visibles dès le premier regard.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Longueur du CV à ne pas dépasser pour un profil junior",
+      "montant": 2,
+      "devise": "",
+      "unite": "pages",
+      "tel_que_ecrit": "Plus de 2 pages pour un profil junior est une erreur fréquente.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Durée de la réponse à « Parlez-moi de vous »",
+      "montant": 60,
+      "montant_max": 90,
+      "devise": "",
+      "unite": "secondes",
+      "tel_que_ecrit": "Préparez une réponse de 60 à 90 secondes structurée en trois temps",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Avance à prendre pour arriver à un entretien physique",
+      "montant": 10,
+      "montant_max": 15,
+      "devise": "",
+      "unite": "minutes",
+      "tel_que_ecrit": "Arrivez 10 à 15 minutes en avance.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Entretien à distance : délai minimum pour tester connexion, caméra et micro avant l'entretien",
+      "montant": 30,
+      "devise": "",
+      "unite": "minutes",
+      "tel_que_ecrit": "Testez votre connexion internet, votre caméra et votre micro au moins 30 minutes avant",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Nombre de compétences clés à citer dans « Parlez-moi de vous »",
+      "montant": 2,
+      "montant_max": 3,
+      "devise": "",
+      "unite": "compétences",
+      "tel_que_ecrit": "Vos 2-3 compétences clés directement liées au poste",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Nombre de qualités à citer quand on demande ses principales qualités",
+      "montant": 2,
+      "montant_max": 3,
+      "devise": "",
+      "unite": "qualités",
+      "tel_que_ecrit": "Choisissez 2 à 3 qualités pertinentes",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Nombre de points à donner à « Pourquoi vous et pas un autre ? »",
+      "montant": 2,
+      "montant_max": 3,
+      "devise": "",
+      "unite": "points",
+      "tel_que_ecrit": "résumer en 2 à 3 points précis ce qui vous distingue des autres candidats",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Nombre de questions à préparer pour la fin de l'entretien",
+      "montant": 2,
+      "montant_max": 3,
+      "devise": "",
+      "unite": "questions",
+      "tel_que_ecrit": "Préparez toujours 2 à 3 questions à l'avance",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Silence à s'accorder avant de répondre à une question déstabilisante",
+      "montant": 2,
+      "montant_max": 3,
+      "devise": "",
+      "unite": "secondes",
+      "tel_que_ecrit": "Prenez 2 à 3 secondes de silence — cela paraît long à vous, mais pas au recruteur",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Délai pour envoyer le message de remerciement après l'entretien",
+      "montant": 24,
+      "devise": "",
+      "unite": "heures",
+      "tel_que_ecrit": "Envoyez un court message dans les 24h suivant l'entretien.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Longueur maximale du message de remerciement",
+      "montant": 5,
+      "montant_max": 8,
+      "devise": "",
+      "unite": "lignes",
+      "tel_que_ecrit": "Soyez concis — 5 à 8 lignes maximum.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Attente avant de relancer, après le délai annoncé par le recruteur",
+      "montant": 5,
+      "montant_max": 7,
+      "devise": "",
+      "unite": "jours ouvrés",
+      "tel_que_ecrit": "Attendez 5 à 7 jours ouvrés avant de relancer",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Période à couvrir dans la recherche d'articles de presse sur l'entreprise",
+      "montant": 6,
+      "devise": "",
+      "unite": "mois",
+      "tel_que_ecrit": "Une recherche Google sur le nom de l'entreprise, filtrée sur les 6 derniers mois",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Nombre d'exemples STAR à préparer avant l'entretien",
+      "montant": 4,
+      "devise": "",
+      "unite": "exemples",
+      "tel_que_ecrit": "Avec 4 exemples bien structurés selon la méthode STAR, vous pouvez répondre à la grande majorité des questions comportementales",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Part des candidats qui négocient toujours leur salaire lors d'une offre",
+      "montant": 37,
+      "devise": "",
+      "unite": "%",
+      "tel_que_ecrit": "Seulement 37% des candidats négocient systématiquement leur salaire lors d'une offre.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Négociation salariale : chiffre « 85% de succès partiel » affiché par le livre",
+      "montant": 85,
+      "devise": "",
+      "unite": "%",
+      "tel_que_ecrit": "[85%] De succès partiel — La majorité des candidats qui négocient obtiennent au moins une amélioration partielle de leur offre initiale.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Écart possible entre l'offre initiale et la proposition finale négociée",
+      "montant": 10,
+      "montant_max": 20,
+      "devise": "",
+      "unite": "%",
+      "tel_que_ecrit": "Un écart de 10 à 20% est souvent possible entre l'offre initiale et la proposition finale négociée.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Délai de réflexion à demander avant de répondre à une offre",
+      "montant": 24,
+      "montant_max": 48,
+      "devise": "",
+      "unite": "heures",
+      "tel_que_ecrit": "Demander 24 à 48h pour réfléchir est parfaitement professionnel",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Part des primes et bonus dans la rémunération totale",
+      "montant": 10,
+      "montant_max": 30,
+      "devise": "",
+      "unite": "%",
+      "tel_que_ecrit": "ces éléments peuvent représenter 10 à 30% de votre rémunération totale",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Délai après lequel demander une réévaluation du salaire si l'entreprise ne peut pas suivre",
+      "montant": 3,
+      "montant_max": 6,
+      "devise": "",
+      "unite": "mois",
+      "tel_que_ecrit": "Proposez une réévaluation salariale après 3 ou 6 mois d'essai, avec des critères de performance clairs",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Nombre de modèles de CV à sélectionner pour son secteur et son profil",
+      "montant": 2,
+      "montant_max": 3,
+      "devise": "",
+      "unite": "modèles",
+      "tel_que_ecrit": "Sélectionnez 2 à 3 modèles adaptés à votre secteur et à votre profil (voir carte 5).",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Délai pour choisir et personnaliser son modèle de CV après la lecture du guide",
+      "montant": 24,
+      "devise": "",
+      "unite": "heures",
+      "tel_que_ecrit": "Dans les 24h — Choisissez votre modèle de CV et personnalisez-le pour votre prochain poste cible.",
+      "a_verifier": true
+    },
+    {
+      "quoi": "Délai pour préparer à voix haute sa présentation et ses 4 exemples STAR après la lecture du guide",
+      "montant": 48,
+      "devise": "",
+      "unite": "heures",
+      "tel_que_ecrit": "Dans les 48h — Préparez votre présentation « Parlez-moi de vous » et vos 4 exemples STAR à voix haute.",
+      "a_verifier": true
+    }
+  ],
+  "conseils": [
+    "Choisir le modèle de CV selon les attentes du secteur visé, pas selon ses goûts.",
+    "Secteurs créatifs (design, communication, mode, arts, architecture) : un modèle original avec de la couleur peut jouer en votre faveur.",
+    "Secteurs classiques (finance, juridique, administration publique) : modèle sobre, structuré, sans fioritures.",
+    "Postes techniques et IT : section compétences claire et bien visible en haut du CV, avec les technologies et outils maîtrisés.",
+    "Métiers manuels et de terrain (BTP, logistique, maintenance) : modèle simple qui met en avant l'expérience concrète, les certifications et les compétences pratiques.",
+    "Profil junior : mettre en avant la formation, les stages, les projets personnels, les engagements associatifs, les certifications en ligne et le bénévolat.",
+    "Reconversion : courte accroche en haut du CV qui explique le nouveau projet ; mettre en avant les compétences transférables (gestion de projet, relation client, organisation, leadership).",
+    "Le recruteur doit trouver l'essentiel sans effort : titre du poste, expérience principale, compétences clés.",
+    "Utiliser une adresse e-mail professionnelle, pas une adresse fantaisiste du type « dragueur2004@ ».",
+    "Afficher en haut du CV le titre exact du poste visé, aligné sur l'intitulé de l'offre.",
+    "Décrire ses expériences avec des résultats mesurables, pas seulement une liste de tâches.",
+    "Dater ses diplômes et les ranger dans un ordre chronologique clair.",
+    "Indiquer ses langues avec un niveau honnête : exagérer peut se retourner contre vous en entretien.",
+    "Garder une version « CV type » vierge à dupliquer pour chaque candidature ; ne jamais travailler sur sa seule version finale.",
+    "Pour passer les ATS : mots-clés exacts de l'offre, pas de tableaux complexes ni de zones de texte, PDF sauf indication contraire, fichier nommé « CV_Prénom_Nom_Poste.pdf ».",
+    "CV en anglais : ne pas traduire mot à mot. En général pas de photo, pas de date de naissance, format orienté réalisations, verbes d'action en début de ligne (« Led », « Developed », « Achieved »). Faire relire par une personne qui maîtrise la langue.",
+    "Si vous postulez dans plusieurs pays, renseignez-vous sur les spécificités locales : le format attendu change selon les pays.",
+    "Faire relire son CV par une autre personne avant l'envoi.",
+    "Si vous mettez une photo : récente, tenue correcte, fond neutre.",
+    "Lettre de motivation : précise, personnalisée, en trois paragraphes, avec un élément unique lié à l'entreprise (projet récent, défi du poste, valeur, actualité).",
+    "Envoyer les diplômes et certifications seulement s'ils sont demandés dans l'offre.",
+    "Garder CV et profil LinkedIn parfaitement cohérents : dates, intitulés de poste, formations.",
+    "Respecter le canal demandé dans l'offre : si l'entreprise demande de postuler sur son site, ne pas passer par e-mail.",
+    "Le réseau professionnel est souvent le canal le plus efficace : une recommandation interne multiplie les chances d'être reçu.",
+    "Ajouter quelques lignes de présentation dans le corps de l'e-mail, même si le CV et la lettre sont en pièces jointes.",
+    "« Parlez-moi de vous » : parcours en une phrase, compétences clés liées au poste, pourquoi vous êtes là aujourd'hui. S'entraîner à voix haute pour paraître naturel.",
+    "Entretien physique : arriver en avance, tenue un peu plus formelle que le code du secteur, contact visuel, poignée de main ferme, posture ouverte, écouter complètement avant de répondre, reformuler les questions complexes.",
+    "Entretien à distance : fond neutre, éclairage de face, tenue professionnelle y compris en bas, regarder la caméra et non l'écran, parler un peu plus lentement, couper les notifications, prévenir son entourage.",
+    "Répondre aux questions comportementales avec la méthode STAR : Situation, Tâche, Action, Résultat, avec un résultat chiffré si possible.",
+    "Citer un vrai défaut et montrer ce que l'on fait pour le corriger (formation, méthode de travail, mentor ou retours réguliers).",
+    "Face à une question qui surprend : respirer, reformuler, structurer. On peut dire : « C'est une bonne question, laissez-moi y réfléchir un instant ».",
+    "Être honnête sur son préavis et proposer une date de disponibilité réaliste.",
+    "Toujours poser 2 à 3 questions en fin d'entretien.",
+    "Préparer 4 exemples à l'avance : un succès, un échec géré, un conflit résolu, un travail d'équipe. La qualité compte plus que la quantité.",
+    "Un entretien est un échange à double sens : évaluer aussi si le poste vous convient (pourquoi le poste est ouvert, structure de l'équipe, outils, style de management).",
+    "Salaire : donner une fourchette fondée sur les données du marché, avec un minimum non négociable. Laisser si possible le recruteur annoncer en premier.",
+    "Négocier de préférence à la proposition finale, quand l'entreprise a décidé qu'elle vous veut. Si la question arrive tôt, ne pas l'éluder : donner une fourchette large.",
+    "Appuyer sa demande sur des faits (marché, expérience, réalisations), jamais sur ses charges ou ses besoins personnels.",
+    "Rester courtois en cas de désaccord et demander un délai de réflexion.",
+    "Négocier aussi le package : primes et bonus, télétravail et horaires, congés supplémentaires, budget formation, évolution de poste.",
+    "Un poste un peu moins payé mais avec de bonnes perspectives et un bon environnement peut valoir autant qu'un salaire élevé dans un environnement toxique.",
+    "Relancer poliment après chaque candidature ou entretien resté sans réponse.",
+    "Les 4 messages essentiels : un CV personnalisé vaut mieux qu'un CV générique envoyé en masse ; la préparation fait la différence ; la recherche sur l'entreprise change la qualité des réponses ; la négociation se prépare."
+  ],
+  "erreurs_frequentes": [
+    "Changer la police ou les couleurs du modèle sans cohérence d'ensemble.",
+    "CV trop long : plus de 2 pages pour un profil junior.",
+    "Laisser une faute d'orthographe dans le CV.",
+    "Mettre une photo non professionnelle, par exemple une photo de vacances recadrée.",
+    "Mettre des informations inutiles : situation familiale, religion, opinions politiques.",
+    "Traduire son CV mot à mot en anglais ; confondre « responsible for » et « in charge of ».",
+    "Écrire une lettre générique avec des formules copiées, du type « Je suis très motivé par votre entreprise et je pense correspondre parfaitement à votre offre... ».",
+    "Les 5 erreurs les plus courantes du dossier : lettre absente alors qu'elle était demandée ; dossier générique ; format incorrect (fichiers mal nommés, mauvais format, qualité insuffisante) ; candidature hors délai ; aucune relance.",
+    "Envoyer un e-mail vide avec seulement des pièces jointes, ou un objet vague comme « CV joint » ou « Candidature ».",
+    "Réciter son CV ligne par ligne quand on demande « Parlez-moi de vous ».",
+    "Répondre à « Pourquoi ce poste ? » en ne parlant que de ses propres besoins.",
+    "Critiquer un ancien employeur ou un collègue.",
+    "Lister trois adjectifs (« rigoureux, organisé et motivé ») sans exemple.",
+    "Donner une qualité déguisée en défaut : « Je suis trop perfectionniste », « Je travaille trop ».",
+    "Rejeter la faute d'un échec sur les circonstances ou sur les autres.",
+    "Dire « Je gère bien le stress » sans exemple ni méthode.",
+    "Donner l'impression que le poste n'est qu'une étape avant de partir ailleurs.",
+    "Arriver sans avoir fait de recherche sur l'entreprise.",
+    "Sur le salaire : annoncer un chiffre unique sans base, répondre « C'est négociable... », donner le premier chiffre qui vient, demander ce que gagnent les collègues.",
+    "Répondre « Non, je crois avoir eu toutes les informations » quand on vous demande si vous avez des questions.",
+    "Dire « oui, immédiatement » alors que l'on a un préavis.",
+    "Répondre dans la précipitation à une question qui surprend.",
+    "En négociation : parler de ses factures, lancer un chiffre au hasard, poser un ultimatum que l'on n'assume pas, comparer son salaire à celui d'un collègue nommé.",
+    "Les 5 erreurs qui font échouer la majorité des candidatures : CV générique envoyé à toutes les offres ; aucune préparation à l'entretien ; aucune recherche sur l'entreprise ; négociation salariale improvisée ; aucun suivi après la candidature ou l'entretien."
+  ],
+  "arnaques": [],
+  "ressources": [
+    {
+      "nom": "Les 70 modèles de CV : aucun lien ni fichier dans le texte du livre (le livre ne dit pas où les ouvrir)",
+      "url": ""
+    },
+    {
+      "nom": "Contact WhatsApp écrit à la fin du livre : +237 690 11 87 54 (« Une question ? »)",
+      "url": ""
+    },
+    {
+      "nom": "Smart Life (mention de fin : « Propulsé par Smart Life — Tous droits réservés »)",
+      "url": ""
+    },
+    {
+      "nom": "LinkedIn (profil du candidat, page de l'entreprise, profil des interlocuteurs)",
+      "url": ""
+    },
+    {
+      "nom": "Sources citées sans nom de site : site carrière et rapport annuel de l'entreprise, recherche Google sur les 6 derniers mois, plateformes d'avis d'employés, pages Instagram et Facebook de l'entreprise",
+      "url": ""
+    }
+  ],
+  "langue": {
+    "tests": [],
+    "contenu_utile": "Le livre ne parle d'aucun test de langue. Il dit seulement d'indiquer ses langues avec un niveau réaliste (carte 8) et donne les codes du CV en anglais (carte 11) : pas de photo, pas de date de naissance, verbes d'action comme « Led », « Developed », « Achieved », relecture par une personne qui maîtrise la langue."
+  },
+  "modeles": [
+    "Constat sur les 70 modèles de CV : le texte du livre ne contient aucun CV rédigé, aucune image de modèle décrite, aucun lien vers un fichier à modifier. Les modèles sont seulement annoncés (« 70 CV modifiables », carte 1) et supposés déjà entre les mains du lecteur (carte 3). Les familles ci-dessous sont les familles de choix que le livre décrit, pas des modèles numérotés.",
+    "Carte 5, famille « secteurs créatifs » (design, communication, mode, arts, architecture) : mise en page originale avec de la couleur. Niveau non précisé.",
+    "Carte 5, famille « secteurs classiques » (finance, juridique, administration publique) : mise en page sobre, structurée, sans fioritures.",
+    "Carte 5, famille « postes techniques / IT » (développement, ingénierie, data) : section compétences claire et bien visible en haut du CV.",
+    "Carte 5, famille « métiers manuels / terrain » (BTP, logistique, maintenance) : modèle simple, expérience concrète, certifications, compétences pratiques.",
+    "Carte 6, famille « profils juniors » : modèle qui met en avant la formation, les stages, les projets personnels et les compétences transférables.",
+    "Carte 6, famille « profils en reconversion » : modèle avec une courte accroche en haut du CV qui explique le nouveau projet.",
+    "Carte 11, CV anglophone : pas de photo, pas de date de naissance, format orienté réalisations avec verbes d'action. Le livre ne dit pas si des modèles en anglais font partie des 70.",
+    "Carte 7 : liste de ce qu'il faut remplacer dans un modèle (identité, poste recherché, parcours, mots-clés du poste).",
+    "Carte 8 : checklist de contenu du CV (titre clair, compétences en haut de page, résultats concrets, diplômes datés, langues avec niveau réaliste).",
+    "Carte 10 : règle de nom de fichier « CV_Prénom_Nom_Poste.pdf ».",
+    "Carte 13 : structure de la lettre de motivation en trois paragraphes plus la conclusion. Pas de lettre complète rédigée.",
+    "Carte 17 : objet d'e-mail de candidature : « Candidature — [Intitulé du poste] — [Votre Prénom NOM] ».",
+    "Carte 19 : structure de la présentation « Parlez-moi de vous » en trois temps (parcours, compétences, motivation).",
+    "Cartes 22 à 36 : 15 questions d'entretien avec ce que cherche le recruteur, la réponse à éviter et la bonne approche. Q1 Parlez-moi de vous ; Q2 Pourquoi ce poste ? ; Q3 Pourquoi quitter votre emploi ? ; Q4 Vos principales qualités ? ; Q5 Votre principal défaut ? ; Q6 Parlez-moi d'un échec ; Q7 Une situation difficile gérée (méthode STAR) ; Q8 Comment gérez-vous le stress ? ; Q9 Où vous voyez-vous dans 5 ans ? ; Q10 Pourquoi vous et pas un autre ? ; Q11 Que savez-vous de notre entreprise ? ; Q12 Vos prétentions salariales ? ; Q13 Avez-vous des questions ? ; Q14 Comment travaillez-vous en équipe ? ; Q15 Êtes-vous disponible rapidement ?",
+    "Carte 24, phrases modèles pour expliquer un départ : « Je cherche à relever de nouveaux défis dans un environnement qui me permettra de développer mes compétences en [domaine]. » et « Mon projet professionnel m'amène à me spécialiser davantage dans [domaine], et ce poste correspond exactement à cette orientation. »",
+    "Carte 36, phrase modèle sur la disponibilité : « Je suis disponible à partir du [date] ».",
+    "Carte 37, phrase pour gagner du temps : « C'est une bonne question, laissez-moi y réfléchir un instant ».",
+    "Cartes 34 et 38, questions à poser au recruteur : « À quoi ressemblent les 90 premiers jours dans ce poste ? » ; « Comment mesurez-vous la réussite dans ce rôle après 6 mois ? » ; « Quels sont les principaux défis de l'équipe en ce moment ? » ; « Quelle est la prochaine étape du processus de recrutement ? »",
+    "Carte 44, questions pour évaluer le poste : « Pourquoi ce poste est-il ouvert aujourd'hui ? » ; « Comment est structurée l'équipe que je rejoindrais ? » ; « Quels outils utilise l'équipe au quotidien ? » ; « Quel est le style de management de mon futur responsable ? »",
+    "Carte 39 : contenu du message de remerciement (remercier, rappeler sa motivation, dire son intérêt pour la suite, 5 à 8 lignes). Pas de message rédigé.",
+    "Cartes 28 et 42 : méthode STAR (Situation, Tâche, Action, Résultat). Carte 43 : les 4 exemples à préparer.",
+    "Carte 47, phrase pour donner une fourchette tôt : « Sur la base de mon expérience et des données du marché, j'envisage une fourchette entre [X] et [Y], en fonction des responsabilités exactes du poste. »",
+    "Carte 50, formules de négociation : « Sur la base de mon expérience et des données du marché, j'envisageais plutôt une fourchette entre [X] et [Y]. » ; « Avant de confirmer, pourrions-nous revoir ensemble la proposition salariale ? » ; « Au-delà du salaire fixe, est-il possible d'échanger sur [télétravail / formation / primes] ? » ; « Puis-je avoir jusqu'au [date] pour vous donner ma réponse définitive ? »",
+    "Carte 53 : plan d'action en 6 étapes. Carte 54 : checklist de bout en bout (dossier de candidature, préparation de l'entretien). Carte 55 : tableau récapitulatif étape, objectif, cartes clés.",
+    "Carte 58 : les 10 commandements du candidat sérieux (modèle adapté, candidature personnalisée, lettre reliée au poste, présentation à voix haute, exemples STAR, recherche sur l'entreprise, questions stratégiques, fourchette définie, courtoisie, relance polie)."
+  ],
+  "idees_pour_la_plateforme": [
+    "Créateur de CV qui propose le bon modèle selon le secteur (créatif, classique, technique, manuel) et le profil (junior, reconversion), puis demande seulement les champs à remplacer : identité, poste visé, parcours, mots-clés.",
+    "Ajouter ce qui manque à ce livre : des modèles de CV par pays de destination (Canada, Allemagne, France, Royaume-Uni, Australie), puisque le livre dit lui-même que le format change selon les pays.",
+    "Vérificateur de CV avant envoi : titre aligné sur l'offre, 3 à 5 compétences en haut, résultats chiffrés, diplômes datés, niveau de langue réaliste, longueur, orthographe, PDF, nom du fichier.",
+    "Comparaison des mots-clés de l'offre avec ceux du CV pour passer les ATS.",
+    "Générateur de lettre en trois paragraphes qui demande un élément précis sur l'entreprise avant d'écrire.",
+    "Générateur d'e-mail de candidature avec l'objet type et deux phrases de présentation.",
+    "Entraînement à l'entretien avec le conseiller IA : les 15 questions du livre, minuteur de 60 à 90 secondes pour la présentation, retour sur la structure STAR.",
+    "Carnet des 4 exemples STAR à remplir une fois et à réutiliser pour chaque entretien.",
+    "Fiche « recherche sur l'entreprise » à compléter avant chaque entretien : activité, actualité récente, valeurs, interlocuteur, 2 à 3 questions à poser.",
+    "Préparation à la négociation : fourchette avec minimum non négociable et objectif idéal, formules prêtes à dire, rappel de demander 24 à 48 heures de réflexion.",
+    "Suivi des candidatures avec rappels : remerciement sous 24 heures, relance après 5 à 7 jours ouvrés."
+  ]
+}

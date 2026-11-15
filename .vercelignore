@@ -5,3 +5,4 @@ node_modules
 recherche
 supabase
 tsconfig.tsbuildinfo
+public/semences-*
