@@ -1,0 +1,2746 @@
+{
+  "verifie_le": "2026-11-15",
+  "methode": "Pages officielles lues le 15/11/2026 : France Éducation international, CCI Paris Île-de-France, IRCC (canada.ca), Goethe-Institut (site, sujets modèles et règlements au 1er septembre 2025, Goethe-Institut Kamerun), IELTS, British Council Cameroun, telc, ÖSD, TestDaF, Alliance française de Garoua, Service-Public. Aucun moteur de recherche n'a pu être utilisé après les premières minutes (budget de recherche de la session épuisé) : voir points_incertains.",
+  "examens": [
+    {
+      "code": "TCF_CANADA",
+      "nom": "TCF Canada (Test de connaissance du français pour le Canada)",
+      "organisme": "France Éducation international (FEI), opérateur du ministère français de l'Éducation nationale",
+      "pour_quels_pays": [
+        "CA"
+      ],
+      "niveaux": "Un seul test pour tous les niveaux, de A1 à C2. Il n'y a ni réussite ni échec : c'est le programme d'immigration qui fixe le niveau demandé (par exemple NCLC 7 dans les 4 épreuves pour Entrée express).",
+      "epreuves": [
+        {
+          "code": "CO",
+          "nom": "Compréhension orale",
+          "questions": 39,
+          "duree_minutes": 35,
+          "types_de_questions": [
+            "QCM à 4 choix (A, B, C, D), une seule bonne réponse"
+          ],
+          "deroule": "Épreuve collective. Chaque enregistrement passe une seule fois. La question est posée après l'écoute. Les questions vont du plus facile au plus difficile. Supports : dialogues, annonces, messages, émissions de radio ou de télévision, exposés, discours à débit normal.",
+          "bareme": "Score de 100 à 699. Seules les bonnes réponses comptent (mauvaise réponse ou pas de réponse = 0). Le score tient compte de la difficulté de chaque question : ce n'est pas un simple total de bonnes réponses, et FEI ne communique pas le nombre de bonnes réponses."
+        },
+        {
+          "code": "CE",
+          "nom": "Compréhension écrite",
+          "questions": 39,
+          "duree_minutes": 60,
+          "types_de_questions": [
+            "QCM à 4 choix (A, B, C, D), une seule bonne réponse"
+          ],
+          "deroule": "Épreuve collective. Difficulté progressive. Supports : messages, lettres, petites annonces, prospectus, menus, horaires, textes de la vie quotidienne ou du travail, articles d'opinion, textes longs et complexes, articles spécialisés.",
+          "bareme": "Score de 100 à 699, calculé comme pour la compréhension orale."
+        },
+        {
+          "code": "EE",
+          "nom": "Expression écrite",
+          "questions": 3,
+          "duree_minutes": 60,
+          "types_de_questions": [
+            "Tâche 1 : message pour décrire, raconter ou expliquer, adressé à un ou plusieurs destinataires dont le statut est précisé (60 mots minimum, 120 mots maximum)",
+            "Tâche 2 : article, courrier ou note pour plusieurs destinataires : compte rendu d'expérience ou récit, avec commentaires, opinions ou arguments selon un objectif (120 mots minimum, 150 mots maximum)",
+            "Tâche 3 : texte qui compare deux points de vue sur un fait de société, donnés dans deux documents, puis donne son propre avis (120 mots minimum, 180 mots maximum)"
+          ],
+          "deroule": "Épreuve collective, sur papier ou sur ordinateur. Les 3 tâches se font dans l'ordre. Un mot = tout ensemble de signes placé entre deux espaces (« c'est-à-dire » = 1 mot ; « un bon sujet » = 3 mots). La copie peut être notée « A1 non atteint » si le nombre de mots n'est pas respecté dans chaque tâche, si le texte est hors sujet, si une tâche manque ou si l'écriture est illisible.",
+          "bareme": "Note sur 20 et niveau de « A1 non atteint » à C2. Deux correcteurs notent chacun les 3 tâches sans se consulter ; une règle de calcul sur les 6 niveaux donne la note finale ; troisième correction si l'écart est important. Critères : linguistique (étendue du vocabulaire, grammaire, orthographe, construction des phrases), pragmatique (cohérence, enchaînement, développement des idées), sociolinguistique (texte adapté à la situation et au destinataire)."
+        },
+        {
+          "code": "EO",
+          "nom": "Expression orale",
+          "questions": 3,
+          "duree_minutes": 12,
+          "types_de_questions": [
+            "Tâche 1 : entretien dirigé, sans préparation (2 minutes) : parler de soi avec l'examinateur",
+            "Tâche 2 : exercice en interaction avec préparation (5 minutes 30, dont 2 minutes de préparation) : poser des questions pour obtenir des informations dans une situation de la vie courante ; les rôles sont donnés dans la consigne",
+            "Tâche 3 : expression d'un point de vue, sans préparation (4 minutes 30) : parler de façon continue et convaincante sur une question choisie par l'examinateur"
+          ],
+          "deroule": "Épreuve individuelle, en face à face avec un examinateur. L'entretien est enregistré. Durée totale : 12 minutes, dont 2 minutes de préparation.",
+          "bareme": "Note sur 20 et niveau de « A1 non atteint » à C2. Première note par l'examinateur le jour même, seconde note par un correcteur de FEI à partir de l'enregistrement, sans se consulter. Critères : linguistique (vocabulaire, grammaire, aisance, prononciation), pragmatique (interaction, structure du discours, cohérence), sociolinguistique (adaptation à la situation)."
+        }
+      ],
+      "duree_totale": "2 heures 47",
+      "notation": "CO et CE : score de 100 à 699 (A1 : 100-199 ; A2 : 200-299 ; B1 : 300-399 ; B2 : 400-499 ; C1 : 500-599 ; C2 : 600-699). EE et EO : note sur 20 (A1 : 1 ; A2 : 2 à 5 ; B1 : 6 à 9 ; B2 : 10 à 13 ; C1 : 14 à 17 ; C2 : 18 à 20). Pas de note globale. Chaque score est ensuite converti en NCLC par épreuve avec la table d'IRCC.",
+      "correspondances": [
+        {
+          "epreuve": "CO",
+          "score_min": 331,
+          "score_max": 368,
+          "cecrl": "B1",
+          "nclc": 4
+        },
+        {
+          "epreuve": "CO",
+          "score_min": 369,
+          "score_max": 397,
+          "cecrl": "B1",
+          "nclc": 5
+        },
+        {
+          "epreuve": "CO",
+          "score_min": 398,
+          "score_max": 457,
+          "cecrl": "B1-B2",
+          "nclc": 6
+        },
+        {
+          "epreuve": "CO",
+          "score_min": 458,
+          "score_max": 502,
+          "cecrl": "B2-C1",
+          "nclc": 7
+        },
+        {
+          "epreuve": "CO",
+          "score_min": 503,
+          "score_max": 522,
+          "cecrl": "C1",
+          "nclc": 8
+        },
+        {
+          "epreuve": "CO",
+          "score_min": 523,
+          "score_max": 548,
+          "cecrl": "C1",
+          "nclc": 9
+        },
+        {
+          "epreuve": "CO",
+          "score_min": 549,
+          "score_max": 699,
+          "cecrl": "C1-C2",
+          "nclc": 10
+        },
+        {
+          "epreuve": "CE",
+          "score_min": 342,
+          "score_max": 374,
+          "cecrl": "B1",
+          "nclc": 4
+        },
+        {
+          "epreuve": "CE",
+          "score_min": 375,
+          "score_max": 405,
+          "cecrl": "B1-B2",
+          "nclc": 5
+        },
+        {
+          "epreuve": "CE",
+          "score_min": 406,
+          "score_max": 452,
+          "cecrl": "B2",
+          "nclc": 6
+        },
+        {
+          "epreuve": "CE",
+          "score_min": 453,
+          "score_max": 498,
+          "cecrl": "B2",
+          "nclc": 7
+        },
+        {
+          "epreuve": "CE",
+          "score_min": 499,
+          "score_max": 523,
+          "cecrl": "B2-C1",
+          "nclc": 8
+        },
+        {
+          "epreuve": "CE",
+          "score_min": 524,
+          "score_max": 548,
+          "cecrl": "C1",
+          "nclc": 9
+        },
+        {
+          "epreuve": "CE",
+          "score_min": 549,
+          "score_max": 699,
+          "cecrl": "C1-C2",
+          "nclc": 10
+        },
+        {
+          "epreuve": "EE",
+          "score_min": 4,
+          "score_max": 5,
+          "cecrl": "A2",
+          "nclc": 4
+        },
+        {
+          "epreuve": "EE",
+          "score_min": 6,
+          "score_max": 6,
+          "cecrl": "B1",
+          "nclc": 5
+        },
+        {
+          "epreuve": "EE",
+          "score_min": 7,
+          "score_max": 9,
+          "cecrl": "B1",
+          "nclc": 6
+        },
+        {
+          "epreuve": "EE",
+          "score_min": 10,
+          "score_max": 11,
+          "cecrl": "B2",
+          "nclc": 7
+        },
+        {
+          "epreuve": "EE",
+          "score_min": 12,
+          "score_max": 13,
+          "cecrl": "B2",
+          "nclc": 8
+        },
+        {
+          "epreuve": "EE",
+          "score_min": 14,
+          "score_max": 15,
+          "cecrl": "C1",
+          "nclc": 9
+        },
+        {
+          "epreuve": "EE",
+          "score_min": 16,
+          "score_max": 20,
+          "cecrl": "C1-C2",
+          "nclc": 10
+        },
+        {
+          "epreuve": "EO",
+          "score_min": 4,
+          "score_max": 5,
+          "cecrl": "A2",
+          "nclc": 4
+        },
+        {
+          "epreuve": "EO",
+          "score_min": 6,
+          "score_max": 6,
+          "cecrl": "B1",
+          "nclc": 5
+        },
+        {
+          "epreuve": "EO",
+          "score_min": 7,
+          "score_max": 9,
+          "cecrl": "B1",
+          "nclc": 6
+        },
+        {
+          "epreuve": "EO",
+          "score_min": 10,
+          "score_max": 11,
+          "cecrl": "B2",
+          "nclc": 7
+        },
+        {
+          "epreuve": "EO",
+          "score_min": 12,
+          "score_max": 13,
+          "cecrl": "B2",
+          "nclc": 8
+        },
+        {
+          "epreuve": "EO",
+          "score_min": 14,
+          "score_max": 15,
+          "cecrl": "C1",
+          "nclc": 9
+        },
+        {
+          "epreuve": "EO",
+          "score_min": 16,
+          "score_max": 20,
+          "cecrl": "C1-C2",
+          "nclc": 10
+        }
+      ],
+      "note_correspondances": "Table officielle d'IRCC (page « Entrée express : résultats des tests linguistiques », lue le 15/11/2026). La ligne NCLC 10 vaut pour « 10 et plus ». En dessous du minimum de la ligne NCLC 4, le niveau est inférieur à NCLC 4.",
+      "validite": "2 ans à partir de la date de délivrance des résultats (date écrite sur l'attestation). IRCC exige des résultats de moins de 2 ans au dépôt du profil et de la demande.",
+      "delai_entre_deux_passations": "20 jours (page FEI lue le 15/11/2026). L'Alliance française de Garoua écrit encore « moins de 30 jours » : garder 30 jours de marge.",
+      "resultats": "Disponibles dans l'espace TCF-Candidat sous 15 jours ouvrés après réception du matériel de session par FEI. Les demandes de recorrection de l'écrit et de l'oral sont suspendues pour les sessions à partir du 1er septembre 2026 ; reprise prévue à l'automne 2027.",
+      "prix_cameroun": {
+        "montant": 210000,
+        "devise": "XAF",
+        "source": "https://alliancefrancaisegaroua.org/tcf-canada/",
+        "detail": "Prix affiché par l'Alliance française de Garoua (centres de Garoua, Maroua et Ngaoundéré), lu le 15/11/2026. Le prix de l'Institut français du Cameroun (Yaoundé et Douala) n'a pas pu être lu : son site www.ifcameroun.com était en panne (erreur 503) ce jour-là. Chaque centre fixe son tarif."
+      },
+      "centres_cameroun": [
+        "Institut français du Cameroun, Yaoundé : 127 avenue du Président Ahmadou Ahidjo, tél. 237-690-261-970",
+        "Institut français du Cameroun, Douala : 61 bis boulevard de la Liberté, Akwa, tél. 237-655-667-299",
+        "Alliance française de Garoua : rue Mgr Yves Plumey, info.examens@afgaroua.net (5 sessions de TCF par mois annoncées ; inscriptions ouvertes un mois avant, lien publié sur sa page Facebook ; « toutes nos sessions sont actuellement complètes » le 15/11/2026)",
+        "Alliance française de Maroua (gérée depuis Garoua)",
+        "Alliance française de Ngaoundéré : quartier Baladji 2",
+        "Alliance française de Bamenda : Veterinary Junction, tél. 237-689-843-307",
+        "Université de Buéa, département de français : tél. 237-693670811"
+      ],
+      "inscription_terrain": [
+        "L'inscription se fait par le candidat lui-même, en ligne. Les centres rejettent les pré-inscriptions faites par une agence ou par une autre personne.",
+        "Ne payer qu'après le courriel du centre qui invite à régler. Le reçu doit être au nom du candidat.",
+        "Ne jamais envoyer d'argent par Orange Money ou MTN à quelqu'un qui écrit sur WhatsApp au nom du centre : l'Alliance française de Garoua signale cette arnaque.",
+        "La convocation arrive par courriel environ une semaine avant. Sans convocation, on ne compose pas.",
+        "Prévoir la journée entière sur place (de 7 h à 20 h, parfois 21 h, selon l'Alliance française de Garoua).",
+        "Pas de remboursement ni de report en cas d'absence, sauf urgence prouvée."
+      ],
+      "grilles_officielles": [
+        {
+          "titre": "Critères d'évaluation de l'expression écrite et orale (page TCF Canada, rubrique « Qu'évaluent les différentes épreuves ? »)",
+          "url": "https://www.france-education-international.fr/test/tcf-canada"
+        },
+        {
+          "titre": "Manuel du candidat TCF (correction, double évaluation, grille de niveaux)",
+          "url": "https://www.france-education-international.fr/document/manuelcandidattoutes20dc3a9clinaisonsi"
+        },
+        {
+          "titre": "Comprendre mes résultats au TCF",
+          "url": "https://www.france-education-international.fr/article/comprendre-mes-resultats-au-tcf"
+        },
+        {
+          "titre": "Table IRCC des NCLC par test (TCF Canada, TEF Canada, IELTS, CELPIP, PTE Core)",
+          "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/documents/exigences-linguistiques/evaluation-competences-linguistiques.html"
+        }
+      ],
+      "sources": [
+        "https://www.france-education-international.fr/test/tcf-canada",
+        "https://www.france-education-international.fr/document/presentationtcfcanada",
+        "https://www.france-education-international.fr/test/exemples-epreuves-tcf",
+        "https://www.france-education-international.fr/document/tcf-tp-qc-ca-exemple-epreuve-ee",
+        "https://www.france-education-international.fr/centres-d-examen/liste?pays=124&type-centre=tcf",
+        "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/documents/exigences-linguistiques/evaluation-competences-linguistiques.html",
+        "https://alliancefrancaisegaroua.org/tcf-canada/",
+        "https://www.unicaen.fr/wp-content/uploads/2023/02/Manuel_du_candidat_TCF-1.pdf"
+      ]
+    },
+    {
+      "code": "TEF_CANADA",
+      "nom": "TEF Canada (Test d'évaluation de français)",
+      "organisme": "CCI Paris Île-de-France (Le français des affaires)",
+      "pour_quels_pays": [
+        "CA"
+      ],
+      "niveaux": "Un seul test pour tous les niveaux (du niveau inférieur à A1 jusqu'à C2). Immigration : 4 épreuves obligatoires, passées le même jour. Citoyenneté : compréhension orale et expression orale seulement.",
+      "epreuves": [
+        {
+          "code": "CE",
+          "nom": "Compréhension écrite",
+          "questions": 40,
+          "duree_minutes": 60,
+          "types_de_questions": [
+            "Questions 1 à 7 : documents de la vie quotidienne (QCM)",
+            "Questions 8 à 17 : phrases et textes à trous (choisir le mot ou la phrase qui manque)",
+            "Questions 18 à 22 : lecture rapide de séries de textes et de graphiques (trouver le document qui correspond)",
+            "Questions 23 à 32 : documents administratifs et professionnels (QCM)",
+            "Questions 33 à 40 : articles de presse (QCM)"
+          ],
+          "deroule": "Une seule réponse possible par question. L'exemple officiel prévient que ses questions ne reflètent pas la difficulté réelle du test.",
+          "bareme": "Bonne réponse = 1 point ; pas de réponse ou mauvaise réponse = 0 point. Le total est converti en score calibré de 0 à 699 qui tient compte de la difficulté des questions."
+        },
+        {
+          "code": "CO",
+          "nom": "Compréhension orale",
+          "questions": 40,
+          "duree_minutes": 40,
+          "types_de_questions": [
+            "Questions 1 à 4 : conversations à associer à un dessin (4 dessins)",
+            "Questions 5 à 20 : annonces publiques, messages sur répondeur, micros-trottoirs (messages courts)",
+            "Questions 21 à 30 : chroniques radio, interviews, reportages",
+            "Questions 31 à 40 : documents audio divers de la vie quotidienne"
+          ],
+          "deroule": "La bande-son se lance toute seule. Chaque document passe une seule fois. Quelques secondes pour lire avant et répondre après (5 secondes avant et 10 secondes après dans l'exemple officiel des questions 1 à 4).",
+          "bareme": "Bonne réponse = 1 point ; sinon 0. Score calibré de 0 à 699."
+        },
+        {
+          "code": "EE",
+          "nom": "Expression écrite",
+          "questions": 2,
+          "duree_minutes": 60,
+          "types_de_questions": [
+            "Section A (25 minutes) : écrire la suite d'un article de presse (fait divers), 80 mots minimum, en plusieurs paragraphes",
+            "Section B (35 minutes) : lettre au journal pour donner son point de vue sur une affirmation lue dans la presse, 200 mots minimum, au moins 3 arguments"
+          ],
+          "deroule": "Durée limitée par section. Pas de maximum de mots annoncé.",
+          "bareme": "Deux correcteurs indépendants, grille standardisée, niveau global sur l'échelle du CECRL puis score calibré de 0 à 699. Critères publiés : qualité et efficacité des textes (respect de la situation, organisation, clarté de l'information ou de l'argumentation, capacité à développer, nuancer et préciser) ; richesse et maîtrise de la langue (lexique, syntaxe, temps et modes, orthographe)."
+        },
+        {
+          "code": "EO",
+          "nom": "Expression orale",
+          "questions": 2,
+          "duree_minutes": 15,
+          "types_de_questions": [
+            "Section A (5 minutes) : à partir d'une annonce (emploi, service, loisir, logement), téléphoner pour obtenir des renseignements : poser une dizaine de questions, registre formel",
+            "Section B (10 minutes) : présenter une annonce à un ami et le convaincre d'y participer, registre familier ; l'examinateur joue le rôle de l'ami et réagit"
+          ],
+          "deroule": "Deux jeux de rôles en face à face avec un examinateur, enregistrés. Pas de temps de préparation annoncé dans le document officiel.",
+          "bareme": "Au moins deux évaluateurs (l'animateur le jour même, puis un second sur l'enregistrement). Critères publiés : qualité et efficacité du discours (s'informer, faire préciser, présenter, développer, tenir une conversation formelle puis informelle, réactions adaptées et naturelles) ; richesse et maîtrise de la langue (lexique, syntaxe, prononciation)."
+        }
+      ],
+      "duree_totale": "2 heures 55 pour les 4 épreuves",
+      "notation": "Chaque épreuve reçoit un score de 0 à 699, un niveau du CECRL (de A1 à C2, ou inférieur à A1) et un niveau NCLC de 1 à 12. L'attestation donne aussi l'« équivalence ancien score » : c'est ce nombre-là qu'il faut saisir dans le profil IRCC (oral et écrit sur 450, compréhension orale sur 360, compréhension écrite sur 300). Aucune nouvelle correction n'est possible ; recours pour problème technique sous 30 jours.",
+      "correspondances": [
+        {
+          "epreuve": "CE et CO (score sur 699)",
+          "score_min": 306,
+          "score_max": 351,
+          "cecrl": null,
+          "nclc": 4
+        },
+        {
+          "epreuve": "CE et CO (score sur 699)",
+          "score_min": 352,
+          "score_max": 392,
+          "cecrl": null,
+          "nclc": 5
+        },
+        {
+          "epreuve": "CE et CO (score sur 699)",
+          "score_min": 393,
+          "score_max": 433,
+          "cecrl": null,
+          "nclc": 6
+        },
+        {
+          "epreuve": "CE et CO (score sur 699)",
+          "score_min": 434,
+          "score_max": 461,
+          "cecrl": null,
+          "nclc": 7
+        },
+        {
+          "epreuve": "CE et CO (score sur 699)",
+          "score_min": 462,
+          "score_max": 502,
+          "cecrl": null,
+          "nclc": 8
+        },
+        {
+          "epreuve": "CE et CO (score sur 699)",
+          "score_min": 503,
+          "score_max": 545,
+          "cecrl": null,
+          "nclc": 9
+        },
+        {
+          "epreuve": "CE et CO (score sur 699)",
+          "score_min": 546,
+          "score_max": 572,
+          "cecrl": null,
+          "nclc": 10
+        },
+        {
+          "epreuve": "CE et CO (score sur 699)",
+          "score_min": 573,
+          "score_max": 614,
+          "cecrl": null,
+          "nclc": 11
+        },
+        {
+          "epreuve": "CE et CO (score sur 699)",
+          "score_min": 615,
+          "score_max": 699,
+          "cecrl": null,
+          "nclc": 12
+        },
+        {
+          "epreuve": "EE (score sur 699)",
+          "score_min": 268,
+          "score_max": 329,
+          "cecrl": null,
+          "nclc": 4
+        },
+        {
+          "epreuve": "EE (score sur 699)",
+          "score_min": 330,
+          "score_max": 378,
+          "cecrl": null,
+          "nclc": 5
+        },
+        {
+          "epreuve": "EE (score sur 699)",
+          "score_min": 379,
+          "score_max": 427,
+          "cecrl": null,
+          "nclc": 6
+        },
+        {
+          "epreuve": "EE (score sur 699)",
+          "score_min": 428,
+          "score_max": 471,
+          "cecrl": null,
+          "nclc": 7
+        },
+        {
+          "epreuve": "EE (score sur 699)",
+          "score_min": 472,
+          "score_max": 511,
+          "cecrl": null,
+          "nclc": 8
+        },
+        {
+          "epreuve": "EE (score sur 699)",
+          "score_min": 512,
+          "score_max": 557,
+          "cecrl": null,
+          "nclc": 9
+        },
+        {
+          "epreuve": "EE (score sur 699)",
+          "score_min": 558,
+          "score_max": 576,
+          "cecrl": null,
+          "nclc": 10
+        },
+        {
+          "epreuve": "EE (score sur 699)",
+          "score_min": 577,
+          "score_max": 618,
+          "cecrl": null,
+          "nclc": 11
+        },
+        {
+          "epreuve": "EE (score sur 699)",
+          "score_min": 619,
+          "score_max": 699,
+          "cecrl": null,
+          "nclc": 12
+        },
+        {
+          "epreuve": "EO (score sur 699)",
+          "score_min": 328,
+          "score_max": 386,
+          "cecrl": null,
+          "nclc": 4
+        },
+        {
+          "epreuve": "EO (score sur 699)",
+          "score_min": 387,
+          "score_max": 421,
+          "cecrl": null,
+          "nclc": 5
+        },
+        {
+          "epreuve": "EO (score sur 699)",
+          "score_min": 422,
+          "score_max": 455,
+          "cecrl": null,
+          "nclc": 6
+        },
+        {
+          "epreuve": "EO (score sur 699)",
+          "score_min": 456,
+          "score_max": 493,
+          "cecrl": null,
+          "nclc": 7
+        },
+        {
+          "epreuve": "EO (score sur 699)",
+          "score_min": 494,
+          "score_max": 517,
+          "cecrl": null,
+          "nclc": 8
+        },
+        {
+          "epreuve": "EO (score sur 699)",
+          "score_min": 518,
+          "score_max": 555,
+          "cecrl": null,
+          "nclc": 9
+        },
+        {
+          "epreuve": "EO (score sur 699)",
+          "score_min": 556,
+          "score_max": 591,
+          "cecrl": null,
+          "nclc": 10
+        },
+        {
+          "epreuve": "EO (score sur 699)",
+          "score_min": 592,
+          "score_max": 641,
+          "cecrl": null,
+          "nclc": 11
+        },
+        {
+          "epreuve": "EO (score sur 699)",
+          "score_min": 642,
+          "score_max": 699,
+          "cecrl": null,
+          "nclc": 12
+        }
+      ],
+      "equivalence_ancien_score_ircc": [
+        {
+          "nclc": 4,
+          "EO": "181-225",
+          "CO": "145-180",
+          "CE": "121-150",
+          "EE": "181-225"
+        },
+        {
+          "nclc": 5,
+          "EO": "226-270",
+          "CO": "181-216",
+          "CE": "151-180",
+          "EE": "226-270"
+        },
+        {
+          "nclc": 6,
+          "EO": "271-309",
+          "CO": "217-248",
+          "CE": "181-206",
+          "EE": "271-309"
+        },
+        {
+          "nclc": 7,
+          "EO": "310-348",
+          "CO": "249-279",
+          "CE": "207-232",
+          "EE": "310-348"
+        },
+        {
+          "nclc": 8,
+          "EO": "349-370",
+          "CO": "280-297",
+          "CE": "233-247",
+          "EE": "349-370"
+        },
+        {
+          "nclc": 9,
+          "EO": "371-392",
+          "CO": "298-315",
+          "CE": "248-262",
+          "EE": "371-392"
+        },
+        {
+          "nclc": 10,
+          "EO": "393-450",
+          "CO": "316-360",
+          "CE": "263-300",
+          "EE": "393-450"
+        }
+      ],
+      "note_correspondances": "Scores sur 699 : table « Correspondance Score TEF – Niveau NCLC » de la CCI Paris Île-de-France (tests passés à partir du 11 décembre 2023). Ancien score : table d'IRCC, lue le 15/11/2026 ; IRCC écrit que seuls les nombres de la colonne « Équivalence ancien score » doivent être saisis.",
+      "validite": "2 ans pour l'immigration au Canada (IRCC : résultats de moins de 2 ans au dépôt).",
+      "prix_cameroun": {
+        "montant": null,
+        "devise": "XAF",
+        "source": "https://francais.cci-paris-idf.fr/candidat",
+        "detail": "La carte officielle n'affiche ni prix ni dates (« contacter le centre pour connaître les prochaines dates »). Le site de l'Institut français du Cameroun était en panne le 15/11/2026."
+      },
+      "centres_cameroun": [
+        "Institut français du Cameroun, Douala : 61 bis boulevard de la Liberté (carte officielle CCI)",
+        "Institut français du Cameroun, Yaoundé : 140 avenue du Président Ahmadou Ahidjo (adresse de la carte officielle CCI)",
+        "Alliance française de Garoua et annexe de Ngaoundéré : TEF annoncé « 1 session tous les 3 mois »"
+      ],
+      "grilles_officielles": [
+        {
+          "titre": "Exemples de sujets et critères d'évaluation de l'expression écrite",
+          "url": "https://www.lefrancaisdesaffaires.fr/wp-content/uploads/2024/10/tef-exemples-epreuve-ee.pdf"
+        },
+        {
+          "titre": "Exemples de sujets et critères d'évaluation de l'expression orale",
+          "url": "https://www.lefrancaisdesaffaires.fr/wp-content/uploads/2024/10/tef-exemples-epreuve-eo.pdf"
+        },
+        {
+          "titre": "Correspondance Score TEF – Niveau NCLC",
+          "url": "https://www.lefrancaisdesaffaires.fr/wp-content/uploads/2024/10/correspondance-tef-nclc.pdf"
+        },
+        {
+          "titre": "Grille d'interprétation des niveaux CECR – TEF (ce qu'on sait faire à chaque niveau, par compétence)",
+          "url": "https://www.lefrancaisdesaffaires.fr/wp-content/uploads/2024/10/grille-interpretation-des-niveaux-tef-cecr.pdf"
+        },
+        {
+          "titre": "Comprendre ses résultats TEF Canada",
+          "url": "https://www.lefrancaisdesaffaires.fr/candidat/test-evaluation-francais/tef-canada/resultats/"
+        }
+      ],
+      "sources": [
+        "https://www.lefrancaisdesaffaires.fr/tests-diplomes/test-evaluation-francais-tef/tef-canada/",
+        "https://www.lefrancaisdesaffaires.fr/candidat/test-evaluation-francais/tef-canada/preparation/",
+        "https://www.lefrancaisdesaffaires.fr/wp-content/uploads/2024/10/tef-exemples-epreuves-ce.pdf",
+        "https://www.lefrancaisdesaffaires.fr/wp-content/uploads/2024/10/tef-exemples-epreuves-co.pdf",
+        "https://francais.cci-paris-idf.fr/candidat",
+        "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/documents/exigences-linguistiques/evaluation-competences-linguistiques.html"
+      ]
+    },
+    {
+      "code": "TCF_TP",
+      "nom": "TCF tout public (TCF TP)",
+      "organisme": "France Éducation international (FEI)",
+      "pour_quels_pays": [
+        "FR"
+      ],
+      "niveaux": "Un seul test, de A1 à C2. Sert surtout aux études en France (demande d'admission préalable : épreuve d'expression écrite obligatoire), au travail et aux raisons personnelles.",
+      "epreuves": [
+        {
+          "code": "CO",
+          "nom": "Compréhension orale (obligatoire)",
+          "questions": 29,
+          "duree_minutes": 25,
+          "types_de_questions": [
+            "QCM à 4 choix, une seule bonne réponse"
+          ],
+          "deroule": "Une seule écoute, difficulté progressive. Sur ordinateur, 5 questions de plus qui ne comptent pas dans le score.",
+          "bareme": "Score de 100 à 699."
+        },
+        {
+          "code": "MSL",
+          "nom": "Maîtrise des structures de la langue (obligatoire)",
+          "questions": 18,
+          "duree_minutes": 15,
+          "types_de_questions": [
+            "QCM à 4 choix : choisir le mot ou la forme correcte, repérer l'équivalent d'une expression, choisir la formulation adaptée à la situation"
+          ],
+          "deroule": "Grammaire et vocabulaire, du plus simple au plus complexe. Sur ordinateur, 5 questions de plus non notées.",
+          "bareme": "Score de 100 à 699."
+        },
+        {
+          "code": "CE",
+          "nom": "Compréhension écrite (obligatoire)",
+          "questions": 29,
+          "duree_minutes": 45,
+          "types_de_questions": [
+            "QCM à 4 choix, une seule bonne réponse"
+          ],
+          "deroule": "Difficulté progressive. Sur ordinateur, 5 questions de plus non notées.",
+          "bareme": "Score de 100 à 699."
+        },
+        {
+          "code": "EE",
+          "nom": "Expression écrite (facultative)",
+          "questions": 3,
+          "duree_minutes": 60,
+          "types_de_questions": [
+            "Tâche 1 : message, 60 à 120 mots",
+            "Tâche 2 : article, courrier ou note avec récit et opinion, 120 à 150 mots",
+            "Tâche 3 : comparer deux points de vue et donner son avis, 120 à 180 mots"
+          ],
+          "deroule": "Mêmes tâches que le TCF Canada.",
+          "bareme": "Note sur 20, double correction."
+        },
+        {
+          "code": "EO",
+          "nom": "Expression orale (facultative)",
+          "questions": 3,
+          "duree_minutes": 12,
+          "types_de_questions": [
+            "Tâche 1 : entretien dirigé (2 minutes)",
+            "Tâche 2 : interaction avec 2 minutes de préparation (5 minutes 30 en tout)",
+            "Tâche 3 : point de vue (4 minutes 30)"
+          ],
+          "deroule": "Face à face avec un examinateur, enregistré. Mêmes tâches que le TCF Canada.",
+          "bareme": "Note sur 20, double évaluation."
+        }
+      ],
+      "duree_totale": "1 heure 25 pour les 3 épreuves obligatoires (76 questions sur papier, 91 sur ordinateur dont 15 non notées)",
+      "notation": "Un score de 100 à 699 par épreuve obligatoire et un score global (calcul qui tient compte de la difficulté, pas une moyenne). Les notes d'expression (sur 20) ne comptent pas dans le score global. Niveaux : A1 100-199 ; A2 200-299 ; B1 300-399 ; B2 400-499 ; C1 500-599 ; C2 600-699.",
+      "correspondances": [
+        {
+          "epreuve": "QCM",
+          "score_min": 100,
+          "score_max": 199,
+          "cecrl": "A1",
+          "nclc": null
+        },
+        {
+          "epreuve": "QCM",
+          "score_min": 200,
+          "score_max": 299,
+          "cecrl": "A2",
+          "nclc": null
+        },
+        {
+          "epreuve": "QCM",
+          "score_min": 300,
+          "score_max": 399,
+          "cecrl": "B1",
+          "nclc": null
+        },
+        {
+          "epreuve": "QCM",
+          "score_min": 400,
+          "score_max": 499,
+          "cecrl": "B2",
+          "nclc": null
+        },
+        {
+          "epreuve": "QCM",
+          "score_min": 500,
+          "score_max": 599,
+          "cecrl": "C1",
+          "nclc": null
+        },
+        {
+          "epreuve": "QCM",
+          "score_min": 600,
+          "score_max": 699,
+          "cecrl": "C2",
+          "nclc": null
+        },
+        {
+          "epreuve": "EE et EO",
+          "score_min": 1,
+          "score_max": 1,
+          "cecrl": "A1",
+          "nclc": null
+        },
+        {
+          "epreuve": "EE et EO",
+          "score_min": 2,
+          "score_max": 5,
+          "cecrl": "A2",
+          "nclc": null
+        },
+        {
+          "epreuve": "EE et EO",
+          "score_min": 6,
+          "score_max": 9,
+          "cecrl": "B1",
+          "nclc": null
+        },
+        {
+          "epreuve": "EE et EO",
+          "score_min": 10,
+          "score_max": 13,
+          "cecrl": "B2",
+          "nclc": null
+        },
+        {
+          "epreuve": "EE et EO",
+          "score_min": 14,
+          "score_max": 17,
+          "cecrl": "C1",
+          "nclc": null
+        },
+        {
+          "epreuve": "EE et EO",
+          "score_min": 18,
+          "score_max": 20,
+          "cecrl": "C2",
+          "nclc": null
+        }
+      ],
+      "validite": "2 ans",
+      "delai_entre_deux_passations": "20 jours",
+      "prix_cameroun": {
+        "montant": null,
+        "devise": "XAF",
+        "source": "",
+        "detail": "Non lu : le site de l'Institut français du Cameroun était en panne le 15/11/2026."
+      },
+      "centres_cameroun": [
+        "Mêmes centres agréés que le TCF Canada (liste FEI) : Instituts français de Yaoundé et de Douala, Alliances françaises de Garoua, Maroua, Ngaoundéré et Bamenda, Université de Buéa"
+      ],
+      "grilles_officielles": [
+        {
+          "titre": "Page TCF tout public (épreuves et critères)",
+          "url": "https://www.france-education-international.fr/test/tcf-tout-public"
+        },
+        {
+          "titre": "Manuel du candidat TCF",
+          "url": "https://www.france-education-international.fr/document/manuelcandidattoutes20dc3a9clinaisonsi"
+        }
+      ],
+      "sources": [
+        "https://www.france-education-international.fr/test/tcf-tout-public",
+        "https://www.unicaen.fr/wp-content/uploads/2023/02/Manuel_du_candidat_TCF-1.pdf"
+      ]
+    },
+    {
+      "code": "GOETHE_A1",
+      "nom": "Goethe-Zertifikat A1 : Start Deutsch 1",
+      "organisme": "Goethe-Institut (examen mis au point avec telc gGmbH)",
+      "pour_quels_pays": [
+        "DE",
+        "AT",
+        "CH"
+      ],
+      "niveaux": "A1. Examen d'un seul bloc (écrit puis oral en groupe). C'est le certificat demandé le plus souvent pour le regroupement familial avec un conjoint en Allemagne.",
+      "epreuves": [
+        {
+          "code": "HOEREN",
+          "nom": "Hören (compréhension orale)",
+          "questions": 15,
+          "duree_minutes": 20,
+          "types_de_questions": [
+            "Teil 1 : 6 QCM à 3 choix (a, b, c) sur de courts dialogues, 2 écoutes",
+            "Teil 2 : 4 vrai ou faux sur des annonces, 1 seule écoute",
+            "Teil 3 : 5 QCM à 3 choix sur des messages (répondeur, annonces), 2 écoutes"
+          ],
+          "deroule": "Environ 20 minutes. On lit la question avant d'écouter. Environ 5 minutes sont prévues dans le temps de l'épreuve pour reporter les réponses.",
+          "bareme": "1 point par bonne réponse, total multiplié par 1,66."
+        },
+        {
+          "code": "LESEN",
+          "nom": "Lesen (compréhension écrite)",
+          "questions": 15,
+          "duree_minutes": 25,
+          "types_de_questions": [
+            "Teil 1 : 5 vrai ou faux sur deux courts messages",
+            "Teil 2 : 5 questions à 2 choix (a ou b) : quelle annonce ou quel site répond au besoin",
+            "Teil 3 : 5 vrai ou faux sur des panneaux et affiches"
+          ],
+          "deroule": "Lesen et Schreiben se suivent sans pause.",
+          "bareme": "1 point par bonne réponse, total multiplié par 1,66."
+        },
+        {
+          "code": "SCHREIBEN",
+          "nom": "Schreiben (expression écrite)",
+          "questions": 2,
+          "duree_minutes": 20,
+          "types_de_questions": [
+            "Teil 1 : remplir un formulaire (5 informations manquantes)",
+            "Teil 2 : court message personnel (environ 30 mots) sur 3 points imposés"
+          ],
+          "deroule": "Écrit total (Hören + Lesen + Schreiben) : 65 minutes.",
+          "bareme": "Teil 1 : 1 point par information. Teil 2 : 10 points : pour chacun des 3 points imposés, 3 points (traité et compréhensible), 1,5 (traité en partie) ou 0 ; plus 1 point pour la forme du message (formule d'appel, de fin), 0,5 si elle manque en partie, 0 sinon. Total multiplié par 1,66."
+        },
+        {
+          "code": "SPRECHEN",
+          "nom": "Sprechen (expression orale)",
+          "questions": 3,
+          "duree_minutes": 15,
+          "types_de_questions": [
+            "Teil 1 : se présenter (nom, âge, pays, ville, langues, métier, loisirs) puis épeler un mot et dire un numéro",
+            "Teil 2 : poser une question et répondre sur 2 thèmes du quotidien, à partir de cartes-mots",
+            "Teil 3 : formuler une demande et y répondre, à partir de cartes-images"
+          ],
+          "deroule": "Examen en groupe de 4 candidats au plus, avec 2 examinateurs. Environ 15 minutes. Pas de temps de préparation.",
+          "bareme": "Pour chaque tâche : tous les points (réussie et compréhensible), la moitié (réussie en partie) ou 0. Total multiplié par 1,66."
+        }
+      ],
+      "duree_totale": "65 minutes d'écrit, puis environ 15 minutes d'oral",
+      "notation": "Les points de chaque partie sont multipliés par 1,66 puis additionnés (maximum 100). Réussite à partir de 60 points. Mentions : 90-100 sehr gut, 80-89 gut, 70-79 befriedigend, 60-69 ausreichend, 0-59 échec.",
+      "correspondances": [
+        {
+          "epreuve": "Total",
+          "score_min": 60,
+          "score_max": 100,
+          "cecrl": "A1",
+          "nclc": null
+        },
+        {
+          "epreuve": "Total",
+          "score_min": 0,
+          "score_max": 59,
+          "cecrl": "A1 non atteint",
+          "nclc": null
+        }
+      ],
+      "validite": "Le certificat ne porte pas de date de fin. C'est l'organisme qui le demande (ambassade, université, employeur) qui décide de l'ancienneté acceptée.",
+      "prix_cameroun": {
+        "montant": 60000,
+        "devise": "XAF",
+        "source": "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html",
+        "detail": "Calendrier juillet-novembre 2026 du Goethe-Institut Kamerun."
+      },
+      "centres_cameroun": [
+        "Goethe-Institut Kamerun, Yaoundé (sprache-yaounde@goethe.de, tél. +237 655 498 869 ou 651 302 950)"
+      ],
+      "inscription_terrain": [
+        "Réservation dans la boutique en ligne du Goethe-Institut, pendant une fenêtre de 2 jours environ 6 semaines avant l'examen (exemple : réservation les 12 et 13 septembre 2026 pour l'examen du 16 novembre 2026).",
+        "Payer seulement après le courriel de sprache-yaounde@goethe.de qui autorise le paiement, sur le compte du Goethe-Institut.",
+        "Le Goethe-Institut ne travaille avec aucun intermédiaire. Tout message d'une adresse privée ou de WhatsApp est à ignorer.",
+        "Créer son compte sur meingoethe.de avant l'examen : les résultats et le certificat numérique s'y trouvent."
+      ],
+      "grilles_officielles": [
+        {
+          "titre": "Modellsatz A1 avec corrigés et barèmes de l'écrit et de l'oral",
+          "url": "https://www.goethe.de/pro/relaunch/prf/materialien/A1_sd1/sd_1_modellsatz.pdf"
+        },
+        {
+          "titre": "Durchführungsbestimmungen Start Deutsch 1 (règlement, calcul des points, état au 1er septembre 2025)",
+          "url": "https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_A1_Start_Deutsch_1.pdf"
+        }
+      ],
+      "sources": [
+        "https://www.goethe.de/de/spr/prf/ueb/pa1.html",
+        "https://www.goethe.de/pro/relaunch/prf/materialien/A1_sd1/sd_1_modellsatz.pdf",
+        "https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_A1_Start_Deutsch_1.pdf",
+        "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html"
+      ]
+    },
+    {
+      "code": "GOETHE_A2",
+      "nom": "Goethe-Zertifikat A2",
+      "organisme": "Goethe-Institut",
+      "pour_quels_pays": [
+        "DE",
+        "AT",
+        "CH"
+      ],
+      "niveaux": "A2. Examen d'un seul bloc (écrit puis oral à deux).",
+      "epreuves": [
+        {
+          "code": "LESEN",
+          "nom": "Lesen",
+          "questions": 20,
+          "duree_minutes": 30,
+          "types_de_questions": [
+            "Teil 1 : 5 QCM à 3 choix sur un article de presse",
+            "Teil 2 : 5 QCM à 3 choix sur un panneau d'information ou un programme",
+            "Teil 3 : 5 QCM à 3 choix sur un courriel",
+            "Teil 4 : 5 associations : quelle annonce (a à f) convient à quelle personne"
+          ],
+          "deroule": "4 parties.",
+          "bareme": "20 points multipliés par 1,25 = 25 points."
+        },
+        {
+          "code": "HOEREN",
+          "nom": "Hören",
+          "questions": 20,
+          "duree_minutes": 30,
+          "types_de_questions": [
+            "Teil 1 : 5 QCM à 3 choix sur 5 textes courts (radio, répondeur, annonces), 2 écoutes",
+            "Teil 2 : 5 associations d'une image (a à i) à ce qui est dit dans une conversation, 1 écoute",
+            "Teil 3 : 5 QCM à 3 choix (images ou textes) sur 5 courts dialogues, 1 écoute",
+            "Teil 4 : 5 oui ou non sur une interview de radio, 2 écoutes"
+          ],
+          "deroule": "4 parties.",
+          "bareme": "20 points multipliés par 1,25 = 25 points."
+        },
+        {
+          "code": "SCHREIBEN",
+          "nom": "Schreiben",
+          "questions": 2,
+          "duree_minutes": 30,
+          "types_de_questions": [
+            "Teil 1 : SMS à un proche, 20 à 30 mots, 3 points à traiter",
+            "Teil 2 : courriel semi-officiel, 30 à 40 mots, 3 points à traiter"
+          ],
+          "deroule": "2 textes.",
+          "bareme": "Pour chaque texte, deux critères notés A, B, C, D ou E (5 ; 3,5 ; 2 ; 0,5 ; 0 point) : la tâche (les 3 fonctions demandées sont-elles traitées, ton adapté au destinataire) et la langue (vocabulaire, structures, liens ; les fautes gênent-elles la compréhension). Moins de la moitié des mots demandés ou hors sujet = 0 pour le texte. 20 points multipliés par 1,25 = 25."
+        },
+        {
+          "code": "SPRECHEN",
+          "nom": "Sprechen",
+          "questions": 3,
+          "duree_minutes": 15,
+          "types_de_questions": [
+            "Teil 1 : se poser des questions à deux à partir de cartes-mots",
+            "Teil 2 : parler de sa vie à partir d'une carte (monologue), puis questions de l'examinateur",
+            "Teil 3 : organiser une activité à deux (trouver un moment commun à partir de deux agendas)"
+          ],
+          "deroule": "Examen à deux candidats, environ 15 minutes pour les deux, 2 examinateurs.",
+          "bareme": "25 points."
+        }
+      ],
+      "duree_totale": "90 minutes d'écrit, puis environ 15 minutes d'oral à deux",
+      "notation": "Maximum 100 points, 25 par partie. Réussite avec au moins 60 points, dont au moins 45 sur 75 à l'écrit (Lesen, Hören, Schreiben) et au moins 15 sur 25 à l'oral. Sinon tout l'examen est à repasser. Mentions : 90-100 sehr gut, 80-89 gut, 70-79 befriedigend, 60-69 ausreichend.",
+      "correspondances": [
+        {
+          "epreuve": "Total",
+          "score_min": 60,
+          "score_max": 100,
+          "cecrl": "A2",
+          "nclc": null
+        }
+      ],
+      "validite": "Pas de date de fin sur le certificat. L'organisme qui le demande fixe l'ancienneté acceptée.",
+      "prix_cameroun": {
+        "montant": 70000,
+        "devise": "XAF",
+        "source": "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html",
+        "detail": "Dates vues : 10 août 2026 et 12 octobre 2026 (réservation les 20-21 juin et 8-9 août 2026)."
+      },
+      "centres_cameroun": [
+        "Goethe-Institut Kamerun, Yaoundé"
+      ],
+      "grilles_officielles": [
+        {
+          "titre": "Modellsatz A2 avec vue d'ensemble, corrigés et « Bewertungskriterien Schreiben »",
+          "url": "https://www.goethe.de/pro/relaunch/prf/materialien/A2/A2_Modellsatz_Erwachsene.pdf"
+        },
+        {
+          "titre": "Durchführungsbestimmungen A2 (état au 1er septembre 2025)",
+          "url": "https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_A2.pdf"
+        }
+      ],
+      "sources": [
+        "https://www.goethe.de/de/spr/prf/ueb/pa2.html",
+        "https://www.goethe.de/pro/relaunch/prf/materialien/A2/A2_Modellsatz_Erwachsene.pdf",
+        "https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_A2.pdf",
+        "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html"
+      ]
+    },
+    {
+      "code": "GOETHE_B1",
+      "nom": "Goethe-Zertifikat B1 (identique au ÖSD Zertifikat B1)",
+      "organisme": "Goethe-Institut, ÖSD et Université de Fribourg (Suisse)",
+      "pour_quels_pays": [
+        "DE",
+        "AT",
+        "CH"
+      ],
+      "niveaux": "B1. Examen modulaire : les 4 modules (Lesen, Hören, Schreiben, Sprechen) se passent ensemble ou séparément et se repassent un par un.",
+      "epreuves": [
+        {
+          "code": "LESEN",
+          "nom": "Module Lesen",
+          "questions": 30,
+          "duree_minutes": 65,
+          "types_de_questions": [
+            "Teil 1 : 6 vrai ou faux sur un blog ou un courriel (10 minutes conseillées)",
+            "Teil 2 : 6 QCM à 3 choix sur deux articles de presse (20 minutes)",
+            "Teil 3 : 7 associations : quelle annonce convient à quelle situation (10 minutes)",
+            "Teil 4 : 7 oui ou non : la personne est-elle pour ou contre (avis de lecteurs) (15 minutes)",
+            "Teil 5 : 4 QCM à 3 choix sur un règlement ou un mode d'emploi (10 minutes)"
+          ],
+          "deroule": "5 parties.",
+          "bareme": "Module sur 100 points ; réussi à 60."
+        },
+        {
+          "code": "HOEREN",
+          "nom": "Module Hören",
+          "questions": 30,
+          "duree_minutes": 40,
+          "types_de_questions": [
+            "Teil 1 : 5 textes courts, 2 questions chacun (1 vrai ou faux + 1 QCM à 3 choix), 2 écoutes",
+            "Teil 2 : 5 QCM à 3 choix sur un exposé ou une visite guidée, 1 écoute",
+            "Teil 3 : 7 vrai ou faux sur une conversation, 1 écoute",
+            "Teil 4 : 8 associations « qui dit quoi » dans un débat de radio, 2 écoutes"
+          ],
+          "deroule": "4 parties.",
+          "bareme": "Module sur 100 points ; réussi à 60."
+        },
+        {
+          "code": "SCHREIBEN",
+          "nom": "Module Schreiben",
+          "questions": 3,
+          "duree_minutes": 60,
+          "types_de_questions": [
+            "Aufgabe 1 : courriel personnel, environ 80 mots, 3 points à traiter (20 minutes)",
+            "Aufgabe 2 : donner son opinion dans un forum, environ 80 mots (25 minutes)",
+            "Aufgabe 3 : courriel formel (s'excuser, demander), environ 40 mots (15 minutes)"
+          ],
+          "deroule": "3 textes.",
+          "bareme": "Chaque texte est noté de A à E sur 4 critères : Erfüllung (contenu, longueur, fonctions demandées, type de texte, ton adapté), Kohärenz (construction du texte, liens entre les phrases), Wortschatz (étendue et maîtrise), Strukturen (étendue et maîtrise : morphologie, syntaxe, orthographe). Si « Erfüllung » vaut E (moins de la moitié des mots demandés ou hors sujet), le texte vaut 0. Module sur 100 points ; réussi à 60."
+        },
+        {
+          "code": "SPRECHEN",
+          "nom": "Module Sprechen",
+          "questions": 3,
+          "duree_minutes": 15,
+          "types_de_questions": [
+            "Teil 1 : organiser quelque chose à deux à partir de 4 points donnés (environ 3 minutes)",
+            "Teil 2 : présenter un thème à l'aide de 5 diapositives imposées (environ 3 minutes chacun)",
+            "Teil 3 : réagir à l'exposé de l'autre et poser une question (environ 2 minutes)"
+          ],
+          "deroule": "Examen à deux candidats, 15 minutes pour les deux, après 15 minutes de préparation. 2 examinateurs.",
+          "bareme": "Critères : Erfüllung (fonctions, contenu, longueur), Interaktion (lancer, entretenir, finir l'échange), Kohärenz, Wortschatz, Strukturen, Aussprache (prononciation). Module sur 100 points ; réussi à 60."
+        }
+      ],
+      "duree_totale": "165 minutes d'écrit (65 + 40 + 60), puis 15 minutes d'oral à deux avec 15 minutes de préparation",
+      "notation": "100 points par module. Un module est réussi à partir de 60 points (60 %). Les modules peuvent être repassés autant de fois que le centre le permet. Mentions : 90-100 sehr gut, 80-89 gut, 70-79 befriedigend, 60-69 ausreichend.",
+      "correspondances": [
+        {
+          "epreuve": "Chaque module",
+          "score_min": 60,
+          "score_max": 100,
+          "cecrl": "B1",
+          "nclc": null
+        }
+      ],
+      "validite": "Pas de date de fin sur le certificat. L'organisme qui le demande fixe l'ancienneté acceptée.",
+      "prix_cameroun": {
+        "montant": 130000,
+        "devise": "XAF",
+        "source": "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html",
+        "detail": "Examen complet (4 modules) : 130 000 XAF. Module seul : 40 000 XAF."
+      },
+      "centres_cameroun": [
+        "Goethe-Institut Kamerun, Yaoundé"
+      ],
+      "grilles_officielles": [
+        {
+          "titre": "Modellsatz B1 avec vue d'ensemble, corrigés, « Bewertungskriterien Schreiben » et « Bewertungskriterien Sprechen »",
+          "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf"
+        },
+        {
+          "titre": "Durchführungsbestimmungen B1 (état au 1er septembre 2025)",
+          "url": "https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B1.pdf"
+        }
+      ],
+      "sources": [
+        "https://www.goethe.de/de/spr/prf/ueb/pb1.html",
+        "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf",
+        "https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B1.pdf",
+        "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html",
+        "https://osd.at/portfolio-item/osd-zertifikat-b1-zb1/"
+      ]
+    },
+    {
+      "code": "GOETHE_B2",
+      "nom": "Goethe-Zertifikat B2",
+      "organisme": "Goethe-Institut",
+      "pour_quels_pays": [
+        "DE",
+        "AT",
+        "CH"
+      ],
+      "niveaux": "B2. Examen modulaire (4 modules), sur papier ou numérique.",
+      "epreuves": [
+        {
+          "code": "LESEN",
+          "nom": "Module Lesen",
+          "questions": 30,
+          "duree_minutes": 65,
+          "types_de_questions": [
+            "Teil 1 : 9 associations : quelle personne (4 textes d'avis) dit quoi (18 minutes conseillées)",
+            "Teil 2 : 6 phrases à replacer dans un article à trous (12 minutes)",
+            "Teil 3 : 6 QCM à 3 choix sur un article (12 minutes)",
+            "Teil 4 : 6 associations entre des titres et des prises de position (12 minutes)",
+            "Teil 5 : 3 associations entre des titres et les paragraphes d'un règlement (6 minutes)"
+          ],
+          "deroule": "5 parties.",
+          "bareme": "Module sur 100 points ; réussi à 60."
+        },
+        {
+          "code": "HOEREN",
+          "nom": "Module Hören",
+          "questions": 30,
+          "duree_minutes": 40,
+          "types_de_questions": [
+            "Teil 1 : 5 textes courts, 2 questions chacun (1 vrai ou faux + 1 QCM à 3 choix), 1 écoute",
+            "Teil 2 : 6 QCM à 3 choix sur une interview de radio, 2 écoutes",
+            "Teil 3 : 6 associations « qui dit quoi » dans une discussion, 1 écoute",
+            "Teil 4 : 8 QCM à 3 choix sur un exposé, 2 écoutes"
+          ],
+          "deroule": "4 parties, environ 40 minutes, dont 5 minutes à la fin pour reporter les réponses.",
+          "bareme": "Module sur 100 points ; réussi à 60."
+        },
+        {
+          "code": "SCHREIBEN",
+          "nom": "Module Schreiben",
+          "questions": 2,
+          "duree_minutes": 75,
+          "types_de_questions": [
+            "Teil 1 : contribution à un forum : donner son avis, le justifier, proposer, peser le pour et le contre, environ 150 mots (50 minutes)",
+            "Teil 2 : message à un responsable (expliquer, décrire, proposer, demander poliment), environ 100 mots (25 minutes)"
+          ],
+          "deroule": "2 textes.",
+          "bareme": "Grille « Bewertungskriterien Schreiben » du Modellsatz (tâche, cohérence, vocabulaire, structures). Module sur 100 points ; réussi à 60."
+        },
+        {
+          "code": "SPRECHEN",
+          "nom": "Module Sprechen",
+          "questions": 2,
+          "duree_minutes": 15,
+          "types_de_questions": [
+            "Teil 1 : exposé préparé sur un thème choisi parmi 2 (environ 4 minutes par candidat), puis questions",
+            "Teil 2 : discussion à deux sur une question qui divise, chacun défend une position (environ 5 minutes)"
+          ],
+          "deroule": "Examen à deux candidats, environ 15 minutes, après 15 minutes de préparation.",
+          "bareme": "Grille « Bewertungskriterien Sprechen » du Modellsatz. Module sur 100 points ; réussi à 60."
+        }
+      ],
+      "duree_totale": "180 minutes d'écrit (65 + 40 + 75), puis environ 15 minutes d'oral à deux avec 15 minutes de préparation",
+      "notation": "100 points par module ; réussite d'un module à 60 points (60 %). Modules repassables un par un.",
+      "correspondances": [
+        {
+          "epreuve": "Chaque module",
+          "score_min": 60,
+          "score_max": 100,
+          "cecrl": "B2",
+          "nclc": null
+        }
+      ],
+      "validite": "Pas de date de fin sur le certificat. L'organisme qui le demande fixe l'ancienneté acceptée.",
+      "prix_cameroun": {
+        "montant": 150000,
+        "devise": "XAF",
+        "source": "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html",
+        "detail": "Examen complet : 150 000 XAF. Module seul : 45 000 XAF. Pour mémoire : C1 170 000 XAF (module 50 000), C2 190 000 XAF (module 55 000)."
+      },
+      "centres_cameroun": [
+        "Goethe-Institut Kamerun, Yaoundé"
+      ],
+      "grilles_officielles": [
+        {
+          "titre": "Modellsatz B2 avec vue d'ensemble, corrigés et grilles de l'écrit et de l'oral",
+          "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf"
+        },
+        {
+          "titre": "Durchführungsbestimmungen B2 (état au 1er septembre 2025)",
+          "url": "https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B2.pdf"
+        }
+      ],
+      "sources": [
+        "https://www.goethe.de/de/spr/prf/ueb/pb2.html",
+        "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf",
+        "https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B2.pdf",
+        "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html"
+      ]
+    },
+    {
+      "code": "IELTS_GENERAL",
+      "nom": "IELTS General Training",
+      "organisme": "IELTS (British Council, IDP, Cambridge University Press & Assessment)",
+      "pour_quels_pays": [
+        "CA",
+        "GB",
+        "AU",
+        "NZ",
+        "IE"
+      ],
+      "niveaux": "Un seul test, noté par bandes de 0 à 9. C'est la version demandée pour l'immigration (Entrée express au Canada : General Training seulement).",
+      "epreuves": [
+        {
+          "code": "LISTENING",
+          "nom": "Listening (compréhension orale)",
+          "questions": 40,
+          "duree_minutes": 30,
+          "types_de_questions": [
+            "QCM",
+            "Associations (matching)",
+            "Légender un plan, une carte ou un schéma",
+            "Compléter un formulaire, des notes, un tableau ou un schéma d'étapes",
+            "Compléter des phrases",
+            "Réponses courtes"
+          ],
+          "deroule": "4 parties de 10 questions. Parties 1 et 2 : vie courante (dialogue, puis une seule personne). Parties 3 et 4 : études et formation (discussion, puis exposé). Une seule écoute. Respecter le nombre de mots demandé (« NO MORE THAN TWO WORDS AND/OR A NUMBER »).",
+          "bareme": "1 point par bonne réponse, converti en bande de 0 à 9 par demi-points."
+        },
+        {
+          "code": "READING",
+          "nom": "Reading (compréhension écrite)",
+          "questions": 40,
+          "duree_minutes": 60,
+          "types_de_questions": [
+            "QCM",
+            "Vrai / Faux / Non donné",
+            "Associer une information à un paragraphe",
+            "Associer un titre à un paragraphe",
+            "Associer des caractéristiques",
+            "Compléter un résumé, des notes, un tableau ou un schéma",
+            "Légender un schéma",
+            "Réponses courtes"
+          ],
+          "deroule": "3 sections, 2 150 à 2 375 mots en tout : textes de la vie courante, du travail, puis un texte long d'intérêt général. Pas de temps en plus pour reporter les réponses.",
+          "bareme": "1 point par bonne réponse, converti en bande de 1 à 9."
+        },
+        {
+          "code": "WRITING",
+          "nom": "Writing (expression écrite)",
+          "questions": 2,
+          "duree_minutes": 60,
+          "types_de_questions": [
+            "Task 1 : lettre (personnelle, semi-formelle ou formelle) sur une situation donnée, 3 points à traiter, 150 mots minimum, environ 20 minutes",
+            "Task 2 : essai sur un point de vue, un argument ou un problème, 250 mots minimum, environ 40 minutes"
+          ],
+          "deroule": "Texte rédigé en entier (pas de notes ni de listes à puces). Hors sujet et texte recopié sont pénalisés.",
+          "bareme": "4 critères : Task achievement (Task 1) ou Task response (Task 2), Coherence and cohesion, Lexical resource, Grammatical range and accuracy. La Task 2 compte deux fois plus que la Task 1."
+        },
+        {
+          "code": "SPEAKING",
+          "nom": "Speaking (expression orale)",
+          "questions": 3,
+          "duree_minutes": 14,
+          "types_de_questions": [
+            "Part 1 : présentation et questions sur des sujets familiers (4 à 5 minutes)",
+            "Part 2 : parler seul 2 minutes à partir d'une carte, après 1 minute de préparation avec papier et crayon (3 à 4 minutes en tout)",
+            "Part 3 : discussion plus générale et abstraite sur le thème de la Part 2 (4 à 5 minutes)"
+          ],
+          "deroule": "Entretien de 11 à 14 minutes en face à face avec un examinateur, enregistré. Au Cameroun, le British Council annonce que l'oral peut avoir lieu un autre jour, dans les 7 jours avant ou après l'écrit ; la date est confirmée par courriel 48 heures avant.",
+          "bareme": "4 critères : Fluency and coherence, Lexical resource, Grammatical range and accuracy, Pronunciation."
+        }
+      ],
+      "duree_totale": "Environ 2 heures 45",
+      "notation": "Une bande de 0 à 9 par épreuve (demi-points possibles). La bande globale est la moyenne des 4, arrondie au demi-point le plus proche (une moyenne en ,25 monte au demi-point ; en ,75 monte au point entier). Depuis mi-2026, dans certains pays, l'écrit de l'IELTS sur ordinateur peut être rédigé à la main (« Writing on Paper ») : mêmes tâches, même durée, même notation.",
+      "correspondances": [
+        {
+          "epreuve": "Speaking",
+          "score_min": 4,
+          "score_max": 4.5,
+          "cecrl": null,
+          "nclc": 4
+        },
+        {
+          "epreuve": "Speaking",
+          "score_min": 5,
+          "score_max": 5,
+          "cecrl": null,
+          "nclc": 5
+        },
+        {
+          "epreuve": "Speaking",
+          "score_min": 5.5,
+          "score_max": 5.5,
+          "cecrl": null,
+          "nclc": 6
+        },
+        {
+          "epreuve": "Speaking",
+          "score_min": 6,
+          "score_max": 6,
+          "cecrl": null,
+          "nclc": 7
+        },
+        {
+          "epreuve": "Speaking",
+          "score_min": 6.5,
+          "score_max": 6.5,
+          "cecrl": null,
+          "nclc": 8
+        },
+        {
+          "epreuve": "Speaking",
+          "score_min": 7,
+          "score_max": 7,
+          "cecrl": null,
+          "nclc": 9
+        },
+        {
+          "epreuve": "Speaking",
+          "score_min": 7.5,
+          "score_max": 9,
+          "cecrl": null,
+          "nclc": 10
+        },
+        {
+          "epreuve": "Listening",
+          "score_min": 4.5,
+          "score_max": 4.5,
+          "cecrl": null,
+          "nclc": 4
+        },
+        {
+          "epreuve": "Listening",
+          "score_min": 5,
+          "score_max": 5,
+          "cecrl": null,
+          "nclc": 5
+        },
+        {
+          "epreuve": "Listening",
+          "score_min": 5.5,
+          "score_max": 5.5,
+          "cecrl": null,
+          "nclc": 6
+        },
+        {
+          "epreuve": "Listening",
+          "score_min": 6,
+          "score_max": 7,
+          "cecrl": null,
+          "nclc": 7
+        },
+        {
+          "epreuve": "Listening",
+          "score_min": 7.5,
+          "score_max": 7.5,
+          "cecrl": null,
+          "nclc": 8
+        },
+        {
+          "epreuve": "Listening",
+          "score_min": 8,
+          "score_max": 8,
+          "cecrl": null,
+          "nclc": 9
+        },
+        {
+          "epreuve": "Listening",
+          "score_min": 8.5,
+          "score_max": 9,
+          "cecrl": null,
+          "nclc": 10
+        },
+        {
+          "epreuve": "Reading",
+          "score_min": 3.5,
+          "score_max": 3.5,
+          "cecrl": null,
+          "nclc": 4
+        },
+        {
+          "epreuve": "Reading",
+          "score_min": 4,
+          "score_max": 4.5,
+          "cecrl": null,
+          "nclc": 5
+        },
+        {
+          "epreuve": "Reading",
+          "score_min": 5,
+          "score_max": 5.5,
+          "cecrl": null,
+          "nclc": 6
+        },
+        {
+          "epreuve": "Reading",
+          "score_min": 6,
+          "score_max": 6,
+          "cecrl": null,
+          "nclc": 7
+        },
+        {
+          "epreuve": "Reading",
+          "score_min": 6.5,
+          "score_max": 6.5,
+          "cecrl": null,
+          "nclc": 8
+        },
+        {
+          "epreuve": "Reading",
+          "score_min": 7,
+          "score_max": 7.5,
+          "cecrl": null,
+          "nclc": 9
+        },
+        {
+          "epreuve": "Reading",
+          "score_min": 8,
+          "score_max": 9,
+          "cecrl": null,
+          "nclc": 10
+        },
+        {
+          "epreuve": "Writing",
+          "score_min": 4,
+          "score_max": 4.5,
+          "cecrl": null,
+          "nclc": 4
+        },
+        {
+          "epreuve": "Writing",
+          "score_min": 5,
+          "score_max": 5,
+          "cecrl": null,
+          "nclc": 5
+        },
+        {
+          "epreuve": "Writing",
+          "score_min": 5.5,
+          "score_max": 5.5,
+          "cecrl": null,
+          "nclc": 6
+        },
+        {
+          "epreuve": "Writing",
+          "score_min": 6,
+          "score_max": 6,
+          "cecrl": null,
+          "nclc": 7
+        },
+        {
+          "epreuve": "Writing",
+          "score_min": 6.5,
+          "score_max": 6.5,
+          "cecrl": null,
+          "nclc": 8
+        },
+        {
+          "epreuve": "Writing",
+          "score_min": 7,
+          "score_max": 7,
+          "cecrl": null,
+          "nclc": 9
+        },
+        {
+          "epreuve": "Writing",
+          "score_min": 7.5,
+          "score_max": 9,
+          "cecrl": null,
+          "nclc": 10
+        }
+      ],
+      "note_correspondances": "La colonne « nclc » porte ici le niveau CLB (Canadian Language Benchmark, l'équivalent anglais des NCLC). La table d'IRCC donne un seuil par niveau : CLB 4 = oral 4,0, écoute 4,5, lecture 3,5, écrit 4,0 ; CLB 5 = 5,0 / 5,0 / 4,0 / 5,0 ; CLB 6 = 5,5 / 5,5 / 5,0 / 5,5 ; CLB 7 = 6,0 partout ; CLB 8 = 6,5 / 7,5 / 6,5 / 6,5 ; CLB 9 = 7,0 / 8,0 / 7,0 / 7,0 ; CLB 10 et plus = 7,5 / 8,5 / 8,0 / 7,5. Les plages ci-dessus vont du seuil d'un niveau jusqu'au demi-point juste sous le seuil du niveau suivant. IRCC n'accepte pas le « One Skill Retake » pour Entrée express.",
+      "validite": "2 ans (IRCC exige des résultats de moins de 2 ans).",
+      "prix_cameroun": {
+        "montant": 217000,
+        "devise": "XAF",
+        "source": "https://ieltsregistration.britishcouncil.org/?country=CM",
+        "detail": "« Price from 217,000 XAF » affiché le 15/11/2026 pour l'IELTS General Training sur ordinateur à Bamenda (session du 18 novembre 2026). Prix de Yaoundé et de Douala à relire sur la page de réservation avant affichage."
+      },
+      "centres_cameroun": [
+        "British Council Cameroun : IELTS sur ordinateur à Yaoundé, Douala et Bamenda",
+        "Bamenda : Make it for Africa (MIFA), Old Treasury Street, Commercial Avenue",
+        "Yaoundé (tests UKVI) : ELFA Cameroon Centre, Hotel Paloma Street, Obobogo"
+      ],
+      "grilles_officielles": [
+        {
+          "titre": "IELTS Writing band descriptors (grille publique, bandes 0 à 9)",
+          "url": "https://ielts.org/cdn/Guides/ielts-writing-band-descriptors.pdf"
+        },
+        {
+          "titre": "IELTS Writing key assessment criteria",
+          "url": "https://ielts.org/cdn/Guides/ielts-writing-key-assessment-criteria.pdf"
+        },
+        {
+          "titre": "IELTS Speaking band descriptors",
+          "url": "https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf"
+        },
+        {
+          "titre": "IELTS Speaking key assessment criteria",
+          "url": "https://ielts.org/cdn/ielts-guides/ielts-speaking-key-assessment-criteria.pdf"
+        },
+        {
+          "titre": "IELTS scoring in detail (calcul de la bande globale)",
+          "url": "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail"
+        }
+      ],
+      "sources": [
+        "https://ielts.org/take-a-test/test-types/ielts-general-training-test",
+        "https://ielts.org/take-a-test/test-types/ielts-general-training-test/ielts-general-training-format-listening",
+        "https://ielts.org/take-a-test/test-types/ielts-general-training-test/ielts-general-training-format-reading",
+        "https://ielts.org/take-a-test/test-types/ielts-general-training-test/ielts-general-training-format-writing",
+        "https://ielts.org/take-a-test/test-types/ielts-general-training-test/ielts-general-training-format-speaking",
+        "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail",
+        "https://www.britishcouncil.cm/exam/ielts/blog/dates-fees-locations",
+        "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/documents/exigences-linguistiques/evaluation-competences-linguistiques.html"
+      ]
+    },
+    {
+      "code": "IELTS_ACADEMIC",
+      "nom": "IELTS Academic",
+      "organisme": "IELTS (British Council, IDP, Cambridge University Press & Assessment)",
+      "pour_quels_pays": [
+        "GB",
+        "CA",
+        "AU",
+        "US",
+        "IE",
+        "DE"
+      ],
+      "niveaux": "Un seul test, bandes de 0 à 9. Version demandée pour les études supérieures et certains ordres professionnels.",
+      "epreuves": [
+        {
+          "code": "LISTENING",
+          "nom": "Listening",
+          "questions": 40,
+          "duree_minutes": 30,
+          "types_de_questions": [
+            "Mêmes types que l'IELTS General Training"
+          ],
+          "deroule": "Épreuve identique à celle du General Training : 4 parties de 10 questions, une seule écoute.",
+          "bareme": "1 point par bonne réponse, converti en bande."
+        },
+        {
+          "code": "READING",
+          "nom": "Reading",
+          "questions": 40,
+          "duree_minutes": 60,
+          "types_de_questions": [
+            "QCM",
+            "Vrai / Faux / Non donné",
+            "Oui / Non / Non donné (avis de l'auteur)",
+            "Associer une information à un paragraphe",
+            "Associer un titre à un paragraphe",
+            "Associer des caractéristiques",
+            "Associer des fins de phrases",
+            "Compléter des phrases",
+            "Compléter un résumé, des notes, un tableau ou un schéma",
+            "Légender un schéma",
+            "Réponses courtes"
+          ],
+          "deroule": "3 textes longs, 2 150 à 2 750 mots en tout, tirés de livres, revues et journaux.",
+          "bareme": "1 point par bonne réponse, converti en bande de 1 à 9 (la conversion n'est pas la même que pour le General Training)."
+        },
+        {
+          "code": "WRITING",
+          "nom": "Writing",
+          "questions": 2,
+          "duree_minutes": 60,
+          "types_de_questions": [
+            "Task 1 : décrire avec ses mots une information visuelle (graphique, tableau, diagramme ou schéma), 150 mots minimum, environ 20 minutes",
+            "Task 2 : essai sur un point de vue, un argument ou un problème, 250 mots minimum, environ 40 minutes"
+          ],
+          "deroule": "Style formel.",
+          "bareme": "Mêmes 4 critères ; la Task 2 compte deux fois plus que la Task 1."
+        },
+        {
+          "code": "SPEAKING",
+          "nom": "Speaking",
+          "questions": 3,
+          "duree_minutes": 14,
+          "types_de_questions": [
+            "Mêmes 3 parties que l'IELTS General Training"
+          ],
+          "deroule": "Épreuve identique à celle du General Training : 11 à 14 minutes.",
+          "bareme": "Mêmes 4 critères."
+        }
+      ],
+      "duree_totale": "Environ 2 heures 45",
+      "notation": "Même calcul que le General Training. L'université fixe la bande demandée.",
+      "correspondances": [],
+      "validite": "2 ans dans la pratique des universités et des services d'immigration.",
+      "prix_cameroun": {
+        "montant": null,
+        "devise": "XAF",
+        "source": "https://ieltsregistration.britishcouncil.org/?country=CM",
+        "detail": "Prix de l'IELTS Academic standard non lu le 15/11/2026 (seul le General Training à Bamenda a été vu : à partir de 217 000 XAF)."
+      },
+      "centres_cameroun": [
+        "British Council Cameroun : Yaoundé, Douala et Bamenda"
+      ],
+      "grilles_officielles": [
+        {
+          "titre": "IELTS Writing band descriptors",
+          "url": "https://ielts.org/cdn/Guides/ielts-writing-band-descriptors.pdf"
+        },
+        {
+          "titre": "IELTS Speaking band descriptors",
+          "url": "https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf"
+        }
+      ],
+      "sources": [
+        "https://ielts.org/take-a-test/test-types/ielts-academic-test",
+        "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading",
+        "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing"
+      ]
+    },
+    {
+      "code": "IELTS_UKVI",
+      "nom": "IELTS for UKVI (Academic, General Training) et IELTS Life Skills A1, A2, B1",
+      "organisme": "IELTS, test d'anglais sécurisé (SELT) reconnu par le ministère britannique de l'Intérieur",
+      "pour_quels_pays": [
+        "GB"
+      ],
+      "niveaux": "IELTS for UKVI : même contenu, même format et même notation que l'IELTS Academic ou General Training, mais passé dans un centre agréé pour les visas britanniques. Life Skills : test d'écoute et d'oral seulement, niveau A1, A2 ou B1, résultat « Pass » ou « Fail ».",
+      "epreuves": [
+        {
+          "code": "UKVI",
+          "nom": "IELTS for UKVI (4 épreuves)",
+          "questions": 80,
+          "duree_minutes": 165,
+          "types_de_questions": [
+            "Listening 40 questions (30 minutes)",
+            "Reading 40 questions (60 minutes)",
+            "Writing 2 tâches (60 minutes)",
+            "Speaking 3 parties (11 à 14 minutes)"
+          ],
+          "deroule": "L'option « Writing on Paper » n'existe pas pour le test UKVI.",
+          "bareme": "Bandes de 0 à 9."
+        },
+        {
+          "code": "LIFE_SKILLS",
+          "nom": "IELTS Life Skills (écoute et oral)",
+          "questions": null,
+          "duree_minutes": null,
+          "types_de_questions": [
+            "Entretien d'écoute et d'expression orale en face à face"
+          ],
+          "deroule": "Durée exacte non relue le 15/11/2026.",
+          "bareme": "Réussite ou échec, pas de bande."
+        }
+      ],
+      "notation": "Le niveau demandé dépend du visa. À choisir d'après la fiche du visa, pas d'après le test.",
+      "correspondances": [],
+      "validite": "2 ans",
+      "prix_cameroun": {
+        "montant": 231500,
+        "devise": "XAF",
+        "source": "https://ieltsregistration.britishcouncil.org/?country=CM",
+        "detail": "IELTS for UKVI General Training sur ordinateur à Yaoundé, session du 17 novembre 2026 : 231 500 XAF. IELTS Life Skills A1 à Yaoundé, session du 19 novembre 2026 : 143 000 XAF. Prix lus le 15/11/2026."
+      },
+      "centres_cameroun": [
+        "Yaoundé : ELFA Cameroon Centre, Hotel Paloma Street, Obobogo (près de la voie ferrée)"
+      ],
+      "grilles_officielles": [
+        {
+          "titre": "IELTS tests for UK Visas and Immigration",
+          "url": "https://ielts.org/take-a-test/test-types/ielts-tests-for-uk-visas-and-immigration"
+        }
+      ],
+      "sources": [
+        "https://ielts.org/take-a-test/test-types/ielts-tests-for-uk-visas-and-immigration",
+        "https://www.britishcouncil.cm/exam/ielts/blog/uk-visas-immigration",
+        "https://ielts.org/organisations/ielts-for-organisations/test-types/ways-to-take-ielts/updates-to-ielts-writing-test-delivery-mode"
+      ]
+    },
+    {
+      "code": "TCF_QUEBEC",
+      "nom": "TCF Québec",
+      "organisme": "France Éducation international (FEI)",
+      "pour_quels_pays": [
+        "CA-QC"
+      ],
+      "niveaux": "De A1 à C2. Quatre épreuves au choix : le candidat passe 1, 2, 3 ou 4 épreuves selon ce que demande le ministère québécois de l'immigration (MIFI).",
+      "epreuves": [
+        {
+          "code": "CO",
+          "nom": "Compréhension orale",
+          "questions": 39,
+          "duree_minutes": 35,
+          "types_de_questions": [
+            "QCM à 4 choix, une seule bonne réponse"
+          ],
+          "deroule": "Comme le TCF Canada.",
+          "bareme": "Score de 100 à 699."
+        },
+        {
+          "code": "CE",
+          "nom": "Compréhension écrite",
+          "questions": 39,
+          "duree_minutes": 60,
+          "types_de_questions": [
+            "QCM à 4 choix, une seule bonne réponse"
+          ],
+          "deroule": "Comme le TCF Canada.",
+          "bareme": "Score de 100 à 699."
+        },
+        {
+          "code": "EE",
+          "nom": "Expression écrite",
+          "questions": 3,
+          "duree_minutes": 60,
+          "types_de_questions": [
+            "3 tâches : 60 à 120 mots, 120 à 150 mots, 120 à 180 mots"
+          ],
+          "deroule": "Comme le TCF Canada.",
+          "bareme": "Note sur 20."
+        },
+        {
+          "code": "EO",
+          "nom": "Expression orale",
+          "questions": 3,
+          "duree_minutes": 12,
+          "types_de_questions": [
+            "3 tâches : entretien dirigé, interaction avec 2 minutes de préparation, point de vue"
+          ],
+          "deroule": "Comme le TCF Canada.",
+          "bareme": "Note sur 20."
+        }
+      ],
+      "duree_totale": "De 12 minutes à 2 heures 47 selon les épreuves choisies",
+      "notation": "Même échelle que le TCF Canada. Les points d'immigration sont fixés par le Québec, pas par FEI.",
+      "correspondances": [],
+      "validite": "2 ans",
+      "delai_entre_deux_passations": "20 jours entre deux passations d'une même épreuve",
+      "prix_cameroun": {
+        "montant": null,
+        "devise": "XAF",
+        "source": "",
+        "detail": "Non lu le 15/11/2026."
+      },
+      "centres_cameroun": [
+        "Mêmes centres agréés TCF que ci-dessus"
+      ],
+      "grilles_officielles": [
+        {
+          "titre": "Page TCF Québec",
+          "url": "https://www.france-education-international.fr/test/tcf-quebec"
+        }
+      ],
+      "sources": [
+        "https://www.france-education-international.fr/test/tcf-quebec"
+      ]
+    },
+    {
+      "code": "TCF_IRN",
+      "nom": "TCF Intégration, Résidence et Nationalité (TCF IRN)",
+      "organisme": "France Éducation international (FEI)",
+      "pour_quels_pays": [
+        "FR"
+      ],
+      "niveaux": "De A1 à B2. A2 pour la carte de séjour pluriannuelle, B1 pour la carte de résident, B2 pour la naturalisation française (oral et écrit).",
+      "epreuves": [
+        {
+          "code": "CO",
+          "nom": "Compréhension orale",
+          "questions": 25,
+          "duree_minutes": 20,
+          "types_de_questions": [
+            "QCM à 4 choix, une seule bonne réponse"
+          ],
+          "deroule": "Épreuve collective, une seule écoute.",
+          "bareme": "Score traduit en niveau, de « A1 non atteint » à B2."
+        },
+        {
+          "code": "CE",
+          "nom": "Compréhension écrite",
+          "questions": 25,
+          "duree_minutes": 35,
+          "types_de_questions": [
+            "QCM à 4 choix, une seule bonne réponse"
+          ],
+          "deroule": "Épreuve collective.",
+          "bareme": "Score traduit en niveau, de « A1 non atteint » à B2."
+        },
+        {
+          "code": "EE",
+          "nom": "Expression écrite",
+          "questions": 3,
+          "duree_minutes": 30,
+          "types_de_questions": [
+            "Tâche 1 : décrire une personne, un lieu ou un objet dans un message court (30 à 60 mots)",
+            "Tâche 2 : raconter des activités quotidiennes ou une expérience (40 à 90 mots)",
+            "Tâche 3 : donner son opinion sur un lieu, un objet ou une personne (40 à 90 mots)"
+          ],
+          "deroule": "Épreuve collective.",
+          "bareme": "Note sur 20."
+        },
+        {
+          "code": "EO",
+          "nom": "Expression orale",
+          "questions": 3,
+          "duree_minutes": 10,
+          "types_de_questions": [
+            "Tâche 1 : entretien dirigé sans préparation (3 minutes)",
+            "Tâche 2 : interaction sans préparation (3 minutes 30)",
+            "Tâche 3 : point de vue sans préparation (3 minutes 30)"
+          ],
+          "deroule": "Face à face avec un examinateur, sans temps de préparation.",
+          "bareme": "Note sur 20."
+        }
+      ],
+      "duree_totale": "1 heure 35",
+      "notation": "L'attestation donne un niveau par épreuve et un tableau qui dit si les niveaux A1, A2, B1 et B2 sont atteints. Ce format (25 questions, jusqu'à B2) remplace l'ancien format du manuel de 2022 (20 questions, jusqu'à B1).",
+      "correspondances": [],
+      "validite": "2 ans",
+      "delai_entre_deux_passations": "20 jours",
+      "prix_cameroun": {
+        "montant": null,
+        "devise": "XAF",
+        "source": "",
+        "detail": "Non lu le 15/11/2026."
+      },
+      "centres_cameroun": [
+        "Mêmes centres agréés TCF que ci-dessus"
+      ],
+      "grilles_officielles": [
+        {
+          "titre": "Page TCF IRN",
+          "url": "https://www.france-education-international.fr/test/tcf-irn"
+        },
+        {
+          "titre": "Niveau de français exigé pour la naturalisation (Service-Public, vérifié le 1er janvier 2026)",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11926"
+        }
+      ],
+      "sources": [
+        "https://www.france-education-international.fr/test/tcf-irn",
+        "https://www.france-education-international.fr/article/comprendre-mes-resultats-au-tcf",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F11926"
+      ]
+    },
+    {
+      "code": "TELC_DEUTSCH",
+      "nom": "telc Deutsch (Start Deutsch 1 / telc Deutsch A1, Zertifikat Deutsch / telc Deutsch B1)",
+      "organisme": "telc gGmbH",
+      "pour_quels_pays": [
+        "DE",
+        "AT",
+        "CH"
+      ],
+      "niveaux": "A1 à C2 selon l'examen. Fiche courte : à compléter avant d'ouvrir des simulations telc.",
+      "epreuves": [
+        {
+          "code": "A1",
+          "nom": "Start Deutsch 1 / telc Deutsch A1",
+          "questions": null,
+          "duree_minutes": 80,
+          "types_de_questions": [
+            "Hören : 3 parties, environ 20 minutes",
+            "Lesen et Schreiben : 3 et 2 parties, 45 minutes",
+            "Sprechen : 3 parties, environ 15 minutes, en groupe (en général 4 candidats), sans préparation"
+          ],
+          "deroule": "Même examen que le Goethe-Zertifikat A1 (mis au point ensemble).",
+          "bareme": "Non relu le 15/11/2026."
+        },
+        {
+          "code": "B1",
+          "nom": "Zertifikat Deutsch / telc Deutsch B1",
+          "questions": null,
+          "duree_minutes": 165,
+          "types_de_questions": [
+            "Lesen (3 parties) et Sprachbausteine (2 parties de grammaire et vocabulaire à trous) : 90 minutes sans pause",
+            "Hören : 3 parties, environ 30 minutes",
+            "Schreiben : 1 texte, 30 minutes",
+            "Sprechen : 3 parties, environ 15 minutes, en général à deux, avec 20 minutes de préparation"
+          ],
+          "deroule": "Existe en version numérique, hybride et papier. Attention : format différent du Goethe-Zertifikat B1 (une partie « Sprachbausteine », un seul texte à écrire).",
+          "bareme": "Non relu le 15/11/2026 (le détail est dans l'Übungstest gratuit)."
+        }
+      ],
+      "notation": "Détail des points non relu le 15/11/2026.",
+      "correspondances": [],
+      "validite": "Non relu.",
+      "prix_cameroun": {
+        "montant": null,
+        "devise": "XAF",
+        "source": "",
+        "detail": "Aucun centre telc repéré au Cameroun pendant cette recherche."
+      },
+      "centres_cameroun": [],
+      "grilles_officielles": [
+        {
+          "titre": "Übungstest 1 Zertifikat Deutsch / telc Deutsch B1 (test complet, corrigés, critères de notation), téléchargement gratuit",
+          "url": "https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/"
+        }
+      ],
+      "sources": [
+        "https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/",
+        "https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/",
+        "https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/start-deutsch-1-/-telc-deutsch-a1/"
+      ]
+    },
+    {
+      "code": "OSD",
+      "nom": "ÖSD Zertifikat A1, A2, B1, B2 (Österreichisches Sprachdiplom Deutsch)",
+      "organisme": "ÖSD (Autriche)",
+      "pour_quels_pays": [
+        "AT",
+        "DE",
+        "CH"
+      ],
+      "niveaux": "A1 à C2. Fiche courte.",
+      "epreuves": [
+        {
+          "code": "ZA1",
+          "nom": "ÖSD Zertifikat A1",
+          "questions": null,
+          "duree_minutes": 65,
+          "types_de_questions": [
+            "Lesen : 25 minutes",
+            "Hören : environ 10 minutes",
+            "Schreiben : 20 minutes",
+            "Oral : environ 10 minutes"
+          ],
+          "deroule": "2 modules (écrit, oral) qui peuvent se passer séparément.",
+          "bareme": "Non relu."
+        },
+        {
+          "code": "ZB1",
+          "nom": "ÖSD Zertifikat B1",
+          "questions": 60,
+          "duree_minutes": 180,
+          "types_de_questions": [
+            "Lesen : 65 minutes",
+            "Hören : environ 40 minutes",
+            "Schreiben : 60 minutes",
+            "Sprechen : environ 15 minutes"
+          ],
+          "deroule": "4 modules indépendants. C'est le même examen que le Goethe-Zertifikat B1 (voir cette fiche pour le détail des 30 questions de Lesen et des 30 questions de Hören).",
+          "bareme": "Comme le Goethe-Zertifikat B1."
+        },
+        {
+          "code": "ZB2",
+          "nom": "ÖSD Zertifikat B2",
+          "questions": null,
+          "duree_minutes": null,
+          "types_de_questions": [
+            "Lesen : 90 minutes",
+            "Hören : environ 30 minutes",
+            "Schreiben : 90 minutes",
+            "Oral : 15 à 20 minutes seul, ou 20 à 25 minutes à deux"
+          ],
+          "deroule": "2 modules (écrit, oral). Format différent du Goethe-Zertifikat B2.",
+          "bareme": "Non relu."
+        }
+      ],
+      "notation": "Non relu en détail.",
+      "correspondances": [],
+      "validite": "Non relu.",
+      "prix_cameroun": {
+        "montant": null,
+        "devise": "XAF",
+        "source": "",
+        "detail": "Aucun centre ÖSD repéré au Cameroun pendant cette recherche."
+      },
+      "centres_cameroun": [],
+      "grilles_officielles": [
+        {
+          "titre": "Modellsätze ÖSD gratuits (exemple : ZB1, module Lesen)",
+          "url": "https://osd.at/wp-content/uploads/2026/09/ZB1-Modellsatz-Homepage-LV.pdf"
+        }
+      ],
+      "sources": [
+        "https://osd.at/portfolio-item/osd-zertifikat-a1-za1/",
+        "https://osd.at/portfolio-item/osd-zertifikat-b1-zb1/",
+        "https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/"
+      ]
+    },
+    {
+      "code": "TESTDAF",
+      "nom": "TestDaF (Test Deutsch als Fremdsprache), version numérique",
+      "organisme": "g.a.s.t. / TestDaF-Institut",
+      "pour_quels_pays": [
+        "DE"
+      ],
+      "niveaux": "B2 à C1, pour l'entrée à l'université allemande.",
+      "epreuves": [
+        {
+          "code": "LESEN",
+          "nom": "Lesen",
+          "questions": 7,
+          "duree_minutes": 55,
+          "types_de_questions": [
+            "7 types de tâches"
+          ],
+          "deroule": "Sur ordinateur en centre. Le nombre de tâches et la durée peuvent varier un peu : des tâches à l'essai, non notées, sont ajoutées.",
+          "bareme": "Non relu."
+        },
+        {
+          "code": "HOEREN",
+          "nom": "Hören",
+          "questions": 7,
+          "duree_minutes": 40,
+          "types_de_questions": [
+            "7 types de tâches"
+          ],
+          "deroule": "",
+          "bareme": "Non relu."
+        },
+        {
+          "code": "SCHREIBEN",
+          "nom": "Schreiben",
+          "questions": 2,
+          "duree_minutes": 60,
+          "types_de_questions": [
+            "2 tâches"
+          ],
+          "deroule": "",
+          "bareme": "Non relu."
+        },
+        {
+          "code": "SPRECHEN",
+          "nom": "Sprechen",
+          "questions": 7,
+          "duree_minutes": 35,
+          "types_de_questions": [
+            "7 tâches, réponses enregistrées"
+          ],
+          "deroule": "",
+          "bareme": "Non relu."
+        }
+      ],
+      "notation": "Niveaux TestDaF (TDN) : détail non relu le 15/11/2026.",
+      "correspondances": [],
+      "validite": "Non relu.",
+      "prix_cameroun": {
+        "montant": 73000,
+        "devise": "XAF",
+        "source": "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html",
+        "detail": "« Frais d'examen TestDaF : 73.000 FCFA ». Session du 15 octobre 2026 au Goethe-Institut de Yaoundé ; inscription et paiement directement sur www.testdaf.de (inscriptions du 5 janvier au 11 septembre 2026)."
+      },
+      "centres_cameroun": [
+        "Goethe-Institut Kamerun, Yaoundé"
+      ],
+      "grilles_officielles": [
+        {
+          "titre": "Aufbau des digitalen TestDaF",
+          "url": "https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/aufbau-des-digitalen-testdaf/"
+        }
+      ],
+      "sources": [
+        "https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/aufbau-des-digitalen-testdaf/",
+        "https://www.goethe.de/ins/cm/fr/spr/prf/anm.html"
+      ]
+    },
+    {
+      "code": "HSK",
+      "nom": "HSK (Hanyu Shuiping Kaoshi, test de chinois)",
+      "organisme": "Chinese Testing International (CTI)",
+      "pour_quels_pays": [
+        "CN"
+      ],
+      "niveaux": "Le site officiel met en avant « HSK 3.0 » (nouveau programme d'examen, description des compétences, essai en ligne) et publie les calendriers 2026 et 2027. Le format exact à retenir (ancien HSK à 6 niveaux ou HSK 3.0) n'a pas été confirmé pendant cette recherche.",
+      "epreuves": [],
+      "notation": "Non confirmé le 15/11/2026.",
+      "correspondances": [],
+      "validite": "Non relu.",
+      "prix_cameroun": {
+        "montant": null,
+        "devise": "XAF",
+        "source": "",
+        "detail": "Centre et prix au Cameroun non vérifiés."
+      },
+      "centres_cameroun": [],
+      "grilles_officielles": [
+        {
+          "titre": "Programme d'examen HSK 3.0 (en chinois)",
+          "url": "https://hsk.cn-bj.ufileos.com/3.0/%E6%96%B0%E7%89%88HSK%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B21219.pdf"
+        },
+        {
+          "titre": "Description des compétences HSK 3.0",
+          "url": "https://hsk.cn-bj.ufileos.com/3.0/HSK3.0%E8%80%83%E8%AF%95%E8%83%BD%E5%8A%9B%E6%8F%8F%E8%BF%B0.pdf"
+        }
+      ],
+      "sources": [
+        "https://www.chinesetest.cn/"
+      ]
+    },
+    {
+      "code": "CILS_CELI",
+      "nom": "CILS (Sienne) et CELI (Pérouse), certificats d'italien",
+      "organisme": "Università per Stranieri di Siena (Centro CILS) ; Università per Stranieri di Perugia (CVCL)",
+      "pour_quels_pays": [
+        "IT"
+      ],
+      "niveaux": "A1 à C2. Formats non relus pendant cette recherche.",
+      "epreuves": [],
+      "notation": "Non relu.",
+      "correspondances": [],
+      "validite": "Non relu.",
+      "prix_cameroun": {
+        "montant": null,
+        "devise": "XAF",
+        "source": "",
+        "detail": "Centre et prix au Cameroun non vérifiés."
+      },
+      "centres_cameroun": [],
+      "grilles_officielles": [],
+      "sources": [
+        "https://cils.unistrasi.it/",
+        "https://cvcl.unistrapg.it/"
+      ]
+    },
+    {
+      "code": "TOMER",
+      "nom": "TÖMER (certificat de turc de l'Université d'Ankara)",
+      "organisme": "Ankara Üniversitesi TÖMER",
+      "pour_quels_pays": [
+        "TR"
+      ],
+      "niveaux": "Format non relu pendant cette recherche.",
+      "epreuves": [],
+      "notation": "Non relu.",
+      "correspondances": [],
+      "validite": "Non relu.",
+      "prix_cameroun": {
+        "montant": null,
+        "devise": "XAF",
+        "source": "",
+        "detail": "Centre et prix au Cameroun non vérifiés."
+      },
+      "centres_cameroun": [],
+      "grilles_officielles": [],
+      "sources": [
+        "https://tomer.ankara.edu.tr/"
+      ]
+    }
+  ],
+  "ressources": [
+    {
+      "nom": "France Éducation international : exemples d'épreuves du TCF",
+      "url": "https://www.france-education-international.fr/test/exemples-epreuves-tcf",
+      "contenu": "14 exemples de questions (compréhension orale, structures de la langue, compréhension écrite) avec corrigés dans le manuel, et 4 PDF : exemple d'expression écrite et d'expression orale pour le TCF TP / Canada / Québec (/document/tcf-tp-qc-ca-exemple-epreuve-ee et -eo) et pour le TCF IRN (/document/tcf-exemple-epreuve-ee et -eo).",
+      "licence": "Droit d'auteur. Mentions légales de FEI : seuls les documents officiels (déclarations, communiqués, circulaires, textes réglementaires) sont librement réutilisables avec la mention « ©france-education-international.fr » ; « tous les autres contenus présents sur le site sont couverts par le droit d'auteur. Toute reprise est dès lors conditionnée à l'accord de l'auteur ». Le sujet d'exemple porte la mention « Interdiction formelle de photocopier ou de conserver ce document ». Les liens sont autorisés, avec mention de la source, sans iframe.",
+      "ce_qu_on_peut_faire": "lien seulement"
+    },
+    {
+      "nom": "France Éducation international : manuel du candidat TCF et fiches de présentation",
+      "url": "https://www.france-education-international.fr/document/manuelcandidattoutes20dc3a9clinaisonsi",
+      "contenu": "Format de chaque TCF, tâches, critères d'évaluation, grille des niveaux, règles de correction, droits et devoirs du candidat. Fiche du TCF Canada : /document/presentationtcfcanada.",
+      "licence": "Droit d'auteur de FEI. Les faits (nombre de questions, durées, barèmes) ne sont pas protégés : on les redit avec nos mots et on cite la source.",
+      "ce_qu_on_peut_faire": "lien seulement"
+    },
+    {
+      "nom": "TV5MONDE : simulateur TCF",
+      "url": "https://apprendre.tv5monde.com/fr/tcf",
+      "contenu": "Simulateur gratuit de 600 questions, en séries d'entraînement (compréhension orale, structures de la langue, compréhension écrite) et mode « tester en condition réelle ». C'est le QCM du TCF tout public. Pas d'expression écrite ni orale, pas de conversion en NCLC.",
+      "licence": "Conditions générales de TV5MONDE : toute reproduction, adaptation ou transfert vers un autre site est interdit sans autorisation écrite ; l'usage commercial et l'usage par un système d'intelligence artificielle (entraînement ou génération) sont interdits sans autorisation écrite (https://www.tv5monde.com/la-chaine/conditions-generales-d-utilisation).",
+      "ce_qu_on_peut_faire": "lien seulement"
+    },
+    {
+      "nom": "RFI Français facile (ancien RFI Savoirs)",
+      "url": "https://francaisfacile.rfi.fr/fr/",
+      "contenu": "Journal en français facile, exercices d'écoute, entraînement à la compréhension orale du TCF (cité par le manuel du candidat). L'adresse exacte de la rubrique TCF reste à relever.",
+      "licence": "Conditions de France Médias Monde : toute reproduction, représentation, adaptation, traduction ou transfert vers un autre site est interdit (https://www.francemm.com/fr/legal-notice).",
+      "ce_qu_on_peut_faire": "lien seulement"
+    },
+    {
+      "nom": "CCI Paris Île-de-France : exemples d'épreuves et tutoriels du TEF",
+      "url": "https://www.lefrancaisdesaffaires.fr/candidat/test-evaluation-francais/tef-canada/preparation/",
+      "contenu": "4 livrets PDF d'exemples (compréhension écrite, compréhension orale avec bande-son, expression écrite, expression orale) avec la structure de chaque épreuve et les critères d'évaluation ; 4 tutoriels interactifs (/documents/Tutoriel_TEF_CE/story.html, Tutoriel-TEF-CO, Tutoriel_TEF_EE, Tutoriel_TEF_EO) ; ateliers de préparation ; plateforme payante PrepMyTEF.",
+      "licence": "Mentions légales : « tous les droits de reproduction sont réservés, y compris pour les documents téléchargeables » ; « la reproduction de tout ou partie de ce site sur un support électronique quel qu'il soit est formellement interdite sauf autorisation expresse du directeur de la publication ».",
+      "ce_qu_on_peut_faire": "lien seulement"
+    },
+    {
+      "nom": "Goethe-Institut : Prüfungstrainings (Modellsätze et Übungssätze A1, A2, B1, B2)",
+      "url": "https://www.goethe.de/de/spr/prf/ueb.html",
+      "contenu": "Par niveau (pa1.html, pa2.html, pb1.html, pb2.html) : sujets complets en PDF avec audio, corrigés, transcriptions et grilles de notation ; entraînement en ligne qui dit si la réponse est juste (https://bfu.goethe.de/a1_sd1/ , https://bfu.goethe.de/a2_mod_2MX5/ , https://bfu.goethe.de/b1_mod/index.php , https://bfu.goethe.de/b2_mod_2MX6/index.php). A1 : 3 sujets ; A2 : 2 ; B1 : 2 ; B2 : 1.",
+      "licence": "© Goethe-Institut (B1 : © Goethe-Institut, ÖSD et Université de Fribourg). Règlement des examens, article 23 : le matériel d'examen est protégé ; reproduction, diffusion et mise à disposition du public interdites.",
+      "ce_qu_on_peut_faire": "lien seulement"
+    },
+    {
+      "nom": "Goethe-Institut : Wortlisten A1, A2, B1 (listes officielles de vocabulaire)",
+      "url": "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_B1_Wortliste.pdf",
+      "contenu": "Thèmes, groupes de mots et liste alphabétique avec phrases d'exemple. A1 : https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf ; A2 : https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_A2_Wortliste.pdf.",
+      "licence": "© 2016 Goethe-Institut (B1 : Goethe-Institut et ÖSD). « Das Werk und seine Teile sind urheberrechtlich geschützt. Jede Verwertung in anderen als den gesetzlich zugelassenen Fällen bedarf deshalb der vorherigen schriftlichen Einwilligung » : toute exploitation demande un accord écrit ; ni l'œuvre ni ses parties ne peuvent être enregistrées ni mises en réseau sans cet accord.",
+      "ce_qu_on_peut_faire": "lien seulement"
+    },
+    {
+      "nom": "Deutsche Welle : Deutsch lernen (Nicos Weg, test de niveau, podcasts)",
+      "url": "https://learngerman.dw.com/de/deutsch-lernen/s-9095",
+      "contenu": "Cours gratuits d'allemand en vidéo de A1 à B1 et plus, test de placement, actualités didactisées, fiches pour les enseignants.",
+      "licence": "« © 2026 Deutsche Welle ». Aucune licence ouverte ni page de conditions de réutilisation n'est affichée sur le site (seulement un Impressum). Contenus gratuits à consulter, pas à recopier.",
+      "ce_qu_on_peut_faire": "lien seulement"
+    },
+    {
+      "nom": "telc : Übungstests gratuits",
+      "url": "https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/",
+      "contenu": "Test complet avec audio, corrigés et critères de notation, à télécharger gratuitement pour chaque examen.",
+      "licence": "Droit d'auteur de telc gGmbH (conditions exactes non relues).",
+      "ce_qu_on_peut_faire": "lien seulement"
+    },
+    {
+      "nom": "ÖSD : Modellsätze gratuits",
+      "url": "https://osd.at/portfolio-item/osd-zertifikat-b1-zb1/",
+      "contenu": "Sujet modèle par module, fichiers audio, version en ligne pour s'exercer.",
+      "licence": "Droit d'auteur de l'ÖSD (conditions exactes non relues).",
+      "ce_qu_on_peut_faire": "lien seulement"
+    },
+    {
+      "nom": "IELTS : exemples de questions et grilles publiques",
+      "url": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions",
+      "contenu": "Exemples de questions par épreuve ; grilles publiques de l'écrit et de l'oral (band descriptors) ; table indicative du nombre de bonnes réponses par bande.",
+      "licence": "Droit d'auteur des partenaires IELTS (conditions exactes non relues). Les noms des critères et les seuils sont des faits que l'on peut citer avec la source.",
+      "ce_qu_on_peut_faire": "lien seulement"
+    },
+    {
+      "nom": "British Council : IELTS Ready",
+      "url": "https://takeielts.britishcouncil.org/take-ielts/prepare/ielts-ready",
+      "contenu": "Matériel de préparation et tests d'entraînement offerts avec l'inscription au British Council (annoncé sur la page du British Council Cameroun).",
+      "licence": "Droit d'auteur du British Council.",
+      "ce_qu_on_peut_faire": "lien seulement"
+    },
+    {
+      "nom": "IRCC : tables des scores par niveau NCLC / CLB",
+      "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/documents/exigences-linguistiques/evaluation-competences-linguistiques.html",
+      "contenu": "Tables officielles TCF Canada, TEF Canada, IELTS, CELPIP et PTE Core pour chaque programme d'Entrée express.",
+      "licence": "Avis du gouvernement du Canada : reproduction non commerciale permise sans frais ni permission, en citant le titre, l'auteur et l'adresse d'origine ; reproduction à des fins de diffusion commerciale interdite sans permission écrite (https://www.canada.ca/fr/transparence/avis.html).",
+      "ce_qu_on_peut_faire": "reprise permise avec mention"
+    },
+    {
+      "nom": "Centre des niveaux de compétence linguistique canadiens (CNCLC)",
+      "url": "https://www.language.ca/ressourcesexpertise/niveaux-de-competence-linguistique-canadiens/",
+      "contenu": "Référentiel des NCLC (ce qu'une personne sait faire à chaque niveau de 1 à 12, par compétence).",
+      "licence": "Conditions non relues.",
+      "ce_qu_on_peut_faire": "lien seulement"
+    }
+  ],
+  "droits": {
+    "resume": "Il n'existe pas d'« anciennes épreuves » libres du TCF, du TEF, du Goethe-Zertifikat ni de l'IELTS. Les organismes ne publient pas leurs sujets passés : les livrets sont repris au candidat et protégés, et les sujets d'exemple qu'ils offrent restent sous droit d'auteur. Ce qui circule sous le nom d'« anciens sujets » vient soit d'une fuite, soit de la mémoire de candidats : le recopier est illégal et, pour le candidat, réciter un texte appris est traité comme une fraude (plagiat). En revanche, le format d'un examen (nombre de questions, types de tâches, durées, barèmes, critères) est un ensemble de faits que chacun peut décrire. La voie sûre, et la meilleure pour l'élève, est donc d'écrire nos propres sujets au format exact de chaque examen, de fabriquer nos propres audios, et de renvoyer par un lien vers les exemples officiels.",
+    "interdit": [
+      "Recopier, traduire ou adapter de près un sujet réel ou un sujet d'exemple officiel (TCF, TEF, Goethe, telc, ÖSD, IELTS), y compris ses textes, ses images et ses consignes mot pour mot.",
+      "Reprendre les enregistrements audio officiels ou leur transcription.",
+      "Copier mot pour mot les « sujets d'actualité » que des candidats rapportent de mémoire sur des sites ou des groupes : ce sont des reproductions de sujets protégés.",
+      "Recopier en bloc les Wortlisten du Goethe-Institut, avec leurs phrases d'exemple, ou les mettre à télécharger.",
+      "Reprendre les contenus de TV5MONDE, de RFI ou de Deutsche Welle (textes, audios, vidéos, exercices), ou les faire traiter par une IA pour en tirer des exercices : TV5MONDE l'interdit en toutes lettres.",
+      "Afficher les sites officiels dans un cadre (iframe) : FEI l'interdit.",
+      "Laisser croire que l'application est officielle ou partenaire : TCF est une marque déposée de FEI ; TEF, Goethe-Zertifikat, telc, ÖSD et IELTS sont les marques de leurs organismes.",
+      "Promettre un score ou un niveau NCLC : seul l'organisme le délivre."
+    ],
+    "permis": [
+      "Décrire le format exact de chaque examen avec nos mots et citer la source officielle.",
+      "Écrire nos propres textes, questions, consignes et sujets dans le même format et le même esprit (mêmes types de documents, mêmes longueurs, même progression de difficulté).",
+      "Fabriquer nos propres audios avec une synthèse vocale dont la licence permet l'usage commercial, ou avec des voix enregistrées par nous.",
+      "Reprendre les chiffres des barèmes et des tables de correspondance (ce sont des faits) en nommant la source et la date de lecture.",
+      "Dire les critères d'évaluation publics avec nos mots pour construire nos grilles de correction.",
+      "Mettre un lien vers les exemples officiels, les Modellsätze, les tutoriels et les simulateurs gratuits (TV5MONDE, Goethe, CCI Paris), en nommant la source.",
+      "Utiliser des données sous licence libre en respectant leurs conditions : Tatoeba (CC BY 2.0 FR : citer l'auteur de la phrase), Wiktionnaire et Lexique (CC BY-SA 4.0 : citer et partager nos listes dérivées sous la même licence), Common Voice (CC0).",
+      "Écrire dans l'application « préparation indépendante, non affiliée à France Éducation international, à la CCI Paris Île-de-France, au Goethe-Institut ni à IELTS »."
+    ]
+  },
+  "concurrents": [
+    {
+      "nom": "Formation TCF Canada",
+      "url": "https://www.formation-tcfcanada.com/tarification",
+      "prix": "Bronze 14,99 USD pour 5 jours ; Silver 29,99 USD pour 1 mois ; Gold 49,99 USD pour 2 mois ; recharge de 15 essais du simulateur oral 15 USD ; 2 examens blancs oraux en visio avec un examinateur habilité 20 USD ; formation en groupe 149,99 USD (15 jours) ou 199,99 USD (1 mois). Prix lus le 15/11/2026.",
+      "points_forts": [
+        "44 tests de compréhension écrite et 43 tests de compréhension orale en conditions d'examen",
+        "Sujets d'expression écrite et orale du mois avec corrections (« sujets récents novembre 2026 »)",
+        "Simulateur d'expression écrite corrigé par IA, sans limite",
+        "Simulateur d'expression orale interactif par IA sur les 3 tâches",
+        "Examen blanc sans limite avec attestation de niveau",
+        "Examens blancs oraux avec un vrai examinateur"
+      ],
+      "manques": [
+        "Prix en dollars, paiement par carte : pas de Mobile Money",
+        "Accès très court pour le petit prix (5 jours)",
+        "Essais du simulateur oral comptés (3, 8 ou 15 selon le pack)",
+        "Mise sur les « sujets récents » d'examen : zone grise pour les droits et tentation du par cœur",
+        "Un seul examen (TCF Canada / Québec) : pas d'allemand, pas d'IELTS, pas de TEF"
+      ]
+    },
+    {
+      "nom": "Réussir TCF Canada",
+      "url": "https://reussir-tcfcanada.com/",
+      "prix": "Formations en visio : 99,99 USD (15 jours, 5 séances), 129,99 USD (30 jours, 8 séances), 149,99 USD (Premium, 30 jours). « Packs Nabil » en autonomie : prix non relevés. Lu le 15/11/2026.",
+      "points_forts": [
+        "Sujets récents d'expression écrite et orale mis à jour",
+        "Cours en direct sur Zoom ou Google Meet avec des formateurs",
+        "Examens blancs minutés et corrections vidéo",
+        "Contact par WhatsApp"
+      ],
+      "manques": [
+        "Prix en dollars",
+        "Formation centrée sur l'écrit et l'oral avancés (C1/C2), peu adaptée aux débutants",
+        "Offre lue : surtout des cours en visio à horaires fixes",
+        "Un seul examen"
+      ]
+    },
+    {
+      "nom": "PrepMyFuture (dont PrepMyTEF, partenaire officiel de la CCI Paris Île-de-France)",
+      "url": "https://www.prepmyfuture.com/products/tcf-canada",
+      "prix": "Préparation au TCF Canada : 69 EUR ; PrepMyTEF : 99 EUR ; IELTS General Training : 89 EUR ; accès 12 mois. Lu le 15/11/2026.",
+      "points_forts": [
+        "30 fiches de cours et plus de 200 exercices pour le TCF Canada",
+        "1 examen blanc officiel et 1 mini-test",
+        "Parcours qui s'adapte au niveau",
+        "Garantie de remboursement sous 7 jours",
+        "Préparation TEF reconnue par l'organisme du test"
+      ],
+      "manques": [
+        "Prix en euros, paiement par carte",
+        "Un seul examen blanc",
+        "Correction de l'écrit et de l'oral : non précisée sur la page lue",
+        "Rien de propre au candidat africain (centres, inscriptions, arnaques)"
+      ]
+    },
+    {
+      "nom": "TV5MONDE : simulateur TCF",
+      "url": "https://apprendre.tv5monde.com/fr/tcf",
+      "prix": "Gratuit",
+      "points_forts": [
+        "600 questions au format du TCF ; outil conseillé par le manuel du candidat de FEI",
+        "Séries d'entraînement et mode en conditions réelles",
+        "Sur téléphone, tablette et ordinateur"
+      ],
+      "manques": [
+        "QCM du TCF tout public seulement : pas le format 39 + 39 du TCF Canada",
+        "Pas d'expression écrite ni orale",
+        "Pas de score NCLC ni de plan de travail"
+      ]
+    },
+    {
+      "nom": "Outils gratuits officiels du TEF (tutoriels, exemples d'épreuves)",
+      "url": "https://www.lefrancaisdesaffaires.fr/candidat/test-evaluation-francais/tef-canada/preparation/",
+      "prix": "Gratuit",
+      "points_forts": [
+        "Vrai format, vraies consignes",
+        "Critères d'évaluation expliqués"
+      ],
+      "manques": [
+        "Seulement quelques questions : pas un test complet (« ceci n'est pas un test complet »)",
+        "Aucune correction de l'écrit ni de l'oral"
+      ]
+    },
+    {
+      "nom": "Goethe-Institut : Prüfungstraining en ligne",
+      "url": "https://www.goethe.de/de/spr/prf/ueb.html",
+      "prix": "Gratuit",
+      "points_forts": [
+        "Sujets au format exact, audio officiel",
+        "La version en ligne dit si la réponse est juste"
+      ],
+      "manques": [
+        "1 à 3 sujets par niveau seulement",
+        "Aucune explication des erreurs",
+        "Écrit et oral non corrigés",
+        "Tout est en allemand : rien en français pour le débutant"
+      ]
+    },
+    {
+      "nom": "Deutsche Welle (Nicos Weg) et vhs-Lernportal",
+      "url": "https://learngerman.dw.com/de/nicos-weg/c-36519687",
+      "prix": "Gratuit",
+      "points_forts": [
+        "Cours complets et progressifs en vidéo",
+        "Test de niveau"
+      ],
+      "manques": [
+        "Ce sont des cours, pas des simulations d'examen",
+        "Pas de notation selon la grille Goethe",
+        "vhs-Lernportal (https://www.vhs-lernportal.de) non relu le 15/11/2026"
+      ]
+    },
+    {
+      "nom": "IELTS Ready (British Council)",
+      "url": "https://takeielts.britishcouncil.org/take-ielts/prepare/ielts-ready",
+      "prix": "Offert avec l'inscription à l'IELTS au British Council (contenu exact non relu)",
+      "points_forts": [
+        "Matériel officiel",
+        "Tests d'entraînement"
+      ],
+      "manques": [
+        "Réservé à ceux qui ont déjà payé le test (à partir de 217 000 XAF)",
+        "Tout en anglais"
+      ]
+    }
+  ],
+  "correction_automatique": {
+    "comprehension": "Chaque question que nous écrivons est rangée avec : sa bonne réponse, une explication courte de la bonne réponse, une phrase par mauvais choix qui dit pourquoi il est faux, la compétence visée (idée générale, détail, intention, implicite, vocabulaire, grammaire), son niveau (A1 à C2) et, pour l'oral, la transcription de l'audio montrée seulement après la réponse. Respecter les règles de l'examen dans l'interface : une seule écoute et question après l'écoute pour le TCF ; une seule écoute pour le TEF ; nombre d'écoutes de chaque partie pour le Goethe (une ou deux selon la partie) ; minuteur par épreuve. Score : les organismes ne publient pas leur calcul. TCF et TEF pondèrent selon la difficulté des questions et ne donnent pas le nombre de bonnes réponses : l'application doit donc afficher une « estimation » sous forme de fourchette (par exemple « entre NCLC 6 et NCLC 7 »), jamais un score officiel. Méthode honnête : ordonner nos 39 ou 40 questions du plus facile au plus difficile avec un niveau par question, puis situer le candidat au dernier niveau où il réussit environ 6 questions sur 10. Goethe : le calcul est public (A1 : points multipliés par 1,66 ; A2 : 20 points multipliés par 1,25 par partie ; B1 et B2 : module sur 100, réussite à 60). IELTS : la table indicative officielle donne Listening 16 bonnes réponses sur 40 = bande 5, 23 = bande 6, 30 = bande 7, 35 = bande 8 ; Academic Reading 15 = bande 5, 23 = 6, 30 = 7, 35 = 8 ; General Training Reading 15 = bande 4, 23 = 5, 30 = 6 (le reste est sur la page « IELTS scoring in detail ») ; ces seuils varient un peu d'un sujet à l'autre.",
+    "ecrit": "Étape 1, contrôles automatiques avant toute note : compter les mots comme l'examen (TCF : un mot = tout ensemble de signes entre deux espaces) ; vérifier le minimum et le maximum de chaque tâche (TCF : hors limites = risque de « A1 non atteint » ; Goethe A2 et B1 : moins de la moitié des mots demandés = 0 pour la tâche ; IELTS : 150 et 250 mots minimum ; TEF : 80 et 200 mots minimum) ; vérifier que toutes les tâches sont faites et que le texte répond au sujet. Étape 2, relevé objectif des fautes avec LanguageTool (orthographe, accords, conjugaison) pour donner des preuves à l'IA. Étape 3, notation par l'IA avec la grille de l'examen, deux fois de façon indépendante (comme la double correction réelle), puis moyenne ; si les deux notes s'écartent de plus d'un niveau, troisième passage. Grilles à donner à l'IA : TCF = 3 familles de critères (linguistique : étendue du vocabulaire, grammaire, orthographe, construction des phrases ; pragmatique : cohérence, enchaînement, développement des idées ; sociolinguistique : texte adapté à la situation et au destinataire), un niveau par tâche puis une note sur 20 (A2 : 2 à 5 ; B1 : 6 à 9 ; B2 : 10 à 13 ; C1 : 14 à 17 ; C2 : 18 à 20) et la conversion NCLC d'IRCC. TEF = qualité et efficacité du texte (respect de la situation, organisation, clarté, capacité à développer et nuancer) et richesse et maîtrise de la langue (lexique, syntaxe, temps et modes, orthographe), niveau global CECRL. Goethe A1 = 3 points de contenu notés 3 / 1,5 / 0 et 1 point de forme. Goethe A2 = tâche et langue, chacune notée A, B, C, D, E (5 ; 3,5 ; 2 ; 0,5 ; 0). Goethe B1 et B2 = Erfüllung, Kohärenz, Wortschatz, Strukturen, notés de A à E. IELTS = 4 critères notés de 0 à 9 (Task achievement ou Task response, Coherence and cohesion, Lexical resource, Grammatical range and accuracy), la tâche 2 compte double ; les descripteurs publics servent de référence. Étape 4, retour à l'élève : le niveau estimé par critère avec une phrase de son texte comme preuve, ses 5 fautes les plus coûteuses avec la correction et la règle, ce qui manque pour le niveau au-dessus, puis une version améliorée de son propre texte. Garde-fous d'honnêteté : toujours écrire « estimation » ; ne jamais arrondir vers le haut ; caler l'IA avec des copies témoins écrites par nous pour chaque niveau ; faire relire un échantillon par un professeur de FLE ou d'allemand avant l'ouverture.",
+    "oral": "Enregistrement dans le navigateur avec l'API MediaRecorder (micro demandé au moment de la tâche ; prévoir le format audio/webm sur Android et Chrome, audio/mp4 sur iPhone). Envoi du fichier au serveur, transcription par Whisper (API Groq whisper-large-v3 gratuite avec limites, déjà utilisée dans Smart Voice, ou faster-whisper sur le VPS), avec l'horodatage des mots. Mesures objectives tirées de l'audio : durée de parole par rapport à la durée de la tâche, débit en mots par minute, nombre et longueur des silences, répétitions et mots d'hésitation. Notation par l'IA sur la transcription avec la grille de l'examen : TCF (linguistique, pragmatique, sociolinguistique ; un niveau par tâche puis note sur 20 et NCLC), TEF (qualité et efficacité du discours ; lexique, syntaxe, prononciation), Goethe B1 (Erfüllung, Interaktion, Kohärenz, Wortschatz, Strukturen, Aussprache), IELTS (Fluency and coherence, Lexical resource, Grammatical range and accuracy, Pronunciation). Limite à dire à l'élève : la transcription corrige d'elle-même une partie des fautes de prononciation, donc la note de prononciation est approximative ; pour l'affiner, comparer la transcription avec une lecture à voix haute d'un texte connu, ou utiliser un service d'évaluation de la prononciation (offre gratuite d'Azure Speech à vérifier). Tâches en interaction (TCF tâches 1 et 2, TEF sections A et B, Goethe à deux, IELTS parties 1 et 3) : l'IA joue l'examinateur à voix haute avec le moteur Smart Voice (réplique par synthèse vocale, écoute de la réponse, relance), avec les durées exactes de l'examen (TCF : 2 minutes, puis 2 minutes de préparation et 3 minutes 30 d'échange, puis 4 minutes 30 ; TEF : 5 minutes puis 10 minutes ; IELTS : 4 à 5 minutes, 1 minute de préparation et 2 minutes de parole, 4 à 5 minutes). Garder l'enregistrement pour que l'élève se réécoute.",
+    "outils_gratuits": [
+      {
+        "nom": "API MediaRecorder (navigateur)",
+        "url": "https://developer.mozilla.org/fr/docs/Web/API/MediaRecorder",
+        "usage": "Enregistrer la voix de l'élève dans le navigateur, sans rien installer."
+      },
+      {
+        "nom": "Whisper (OpenAI, licence MIT) et faster-whisper",
+        "url": "https://github.com/openai/whisper",
+        "usage": "Transcrire l'oral en français, allemand et anglais avec l'horodatage des mots ; faster-whisper tourne sur le VPS (https://github.com/SYSTRAN/faster-whisper)."
+      },
+      {
+        "nom": "Groq, transcription Whisper",
+        "url": "https://console.groq.com/docs/speech-to-text",
+        "usage": "Transcription rapide avec une offre gratuite limitée ; clé déjà en place côté Smart Voice. Les limites exactes du jour sont à relire."
+      },
+      {
+        "nom": "LanguageTool (LGPL 2.1)",
+        "url": "https://github.com/languagetool-org/languagetool",
+        "usage": "Relever les fautes d'orthographe et de grammaire en français, allemand et anglais ; à installer sur le VPS pour ne pas dépendre des limites de l'API publique."
+      },
+      {
+        "nom": "Kokoro-82M (Apache 2.0)",
+        "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+        "usage": "Synthèse vocale libre, usage commercial permis : voix en français, anglais américain et britannique, italien, chinois. Pas de voix allemande."
+      },
+      {
+        "nom": "Piper",
+        "url": "https://github.com/OHF-Voice/piper1-gpl",
+        "usage": "Synthèse vocale légère sur processeur, avec des voix allemandes ; le projet est passé sous licence GPL et chaque voix a sa propre licence : vérifier la voix choisie avant un usage commercial."
+      },
+      {
+        "nom": "Moteur Smart Voice (Chatterbox, Kokoro, Piper, Azure, Gemini TTS)",
+        "url": "https://voice.smartbookcm.com",
+        "usage": "Fabriquer une fois pour toutes les audios de compréhension orale (dialogues à deux voix, annonces, interviews) et les garder en fichiers ; faire parler l'examinateur IA."
+      },
+      {
+        "nom": "Reconnaissance vocale du navigateur (Web Speech API)",
+        "url": "https://developer.mozilla.org/fr/docs/Web/API/Web_Speech_API",
+        "usage": "Secours gratuit sur Chrome et Edge seulement ; ne marche pas partout et envoie l'audio au fournisseur du navigateur."
+      }
+    ]
+  },
+  "construction_du_module": [
+    "Monter un moteur d'examen unique piloté par des fiches de format (ce fichier) : épreuves, parties, nombre de questions, type de question, durée, nombre d'écoutes, limites de mots, barème. Un nouvel examen = une nouvelle fiche, pas un nouveau code.",
+    "Écrire une banque de sujets 100 % originaux par examen, au format exact : pour le TCF Canada, des séries de 39 questions de compréhension orale et 39 de compréhension écrite à difficulté progressive, des jeux de 3 tâches d'écrit et de 3 tâches d'oral ; pour le TEF Canada, 40 + 40 questions selon les 5 et 4 blocs officiels, sections A et B ; pour le Goethe, des sujets A1, A2, B1, B2 partie par partie.",
+    "Faire écrire les sujets par l'IA avec un cahier des charges strict (niveau, type de document, longueur, pièges), puis les faire relire par un humain qualifié avant mise en ligne ; noter chaque question avec son niveau et son explication.",
+    "Ancrer les sujets dans la vie des candidats (Douala, Yaoundé, Abidjan, Dakar, Montréal, Berlin) sans changer le format : mêmes types de documents que l'examen.",
+    "Fabriquer les audios avec le moteur Smart Voice, à débit et accents variés (français de France, du Canada, d'Afrique pour s'entraîner ; allemand standard), et les garder en fichiers légers pour les connexions lentes.",
+    "Proposer trois modes : entraînement par partie avec correction immédiate, examen blanc complet minuté sans aide, révision des erreurs (reposer les questions ratées quelques jours plus tard).",
+    "Toujours afficher le résultat comme une estimation, avec la table officielle à côté (NCLC d'IRCC, seuils Goethe, bandes IELTS) et l'objectif du projet de la personne (par exemple NCLC 7 pour Entrée express).",
+    "Relier le module au reste de Smart TRAVEL : centres d'examen du pays, prix, délais d'inscription, alertes arnaques (faux agents d'inscription), durée de validité du résultat par rapport à la date du dépôt de dossier.",
+    "Prix en FCFA et paiement Mobile Money, accès long : c'est le manque le plus net des concurrents lus."
+  ],
+  "donnees_ouvertes": [
+    {
+      "nom": "Tatoeba (phrases et traductions)",
+      "url": "https://tatoeba.org/fr/downloads",
+      "licence": "CC BY 2.0 FR ; une partie des phrases en CC0 1.0 ; pour les audios, la licence est choisie par chaque contributeur et indiquée sur sa page",
+      "usage": "Phrases d'exemple français, allemand, anglais avec traduction pour des exercices à trous, de traduction et de vocabulaire. Citer l'auteur de chaque phrase reprise. Ne pas reprendre les audios sans regarder leur licence."
+    },
+    {
+      "nom": "Wiktionnaire et Wiktionary (extraits lisibles par machine sur Kaikki)",
+      "url": "https://kaikki.org/dictionary/",
+      "licence": "CC BY-SA 4.0 (contenus Wikimedia)",
+      "usage": "Définitions, genre et pluriel des noms allemands, conjugaisons, prononciation. Citer la source ; les listes que nous en tirons doivent rester sous la même licence."
+    },
+    {
+      "nom": "Lexique (fréquences des mots français)",
+      "url": "http://www.lexique.org/",
+      "licence": "CC BY-SA 4.0",
+      "usage": "Classer nos mots et nos textes par difficulté pour viser un niveau (A1 à C2)."
+    },
+    {
+      "nom": "Common Voice (Mozilla)",
+      "url": "https://commonvoice.mozilla.org/fr/datasets",
+      "licence": "CC0 (à relire sur la page de chaque jeu de données)",
+      "usage": "Vraies voix aux accents variés pour tester la transcription et pour quelques exercices d'écoute."
+    },
+    {
+      "nom": "Listes de vocabulaire officielles du Goethe-Institut (A1, A2, B1)",
+      "url": "https://www.goethe.de/de/spr/prf/ueb/pb1.html",
+      "licence": "Protégées (© 2016 Goethe-Institut ; accord écrit exigé pour toute exploitation)",
+      "usage": "Référence pour vérifier que nos sujets restent dans le vocabulaire du niveau. Ne pas les recopier : bâtir nos listes à partir du Wiktionnaire et de fréquences libres, puis comparer."
+    },
+    {
+      "nom": "Cadre européen commun de référence pour les langues, volume complémentaire (Conseil de l'Europe)",
+      "url": "https://www.coe.int/fr/web/common-european-framework-reference-languages",
+      "licence": "© Conseil de l'Europe (conditions de reprise non relues)",
+      "usage": "Descripteurs de niveau pour écrire nos grilles avec nos mots."
+    },
+    {
+      "nom": "Niveaux de compétence linguistique canadiens (CNCLC)",
+      "url": "https://www.language.ca/ressourcesexpertise/niveaux-de-competence-linguistique-canadiens/",
+      "licence": "Conditions non relues",
+      "usage": "Ce qu'on sait faire à chaque NCLC, pour expliquer le résultat estimé."
+    },
+    {
+      "nom": "Tables IRCC des scores par NCLC / CLB",
+      "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/documents/exigences-linguistiques/evaluation-competences-linguistiques.html",
+      "licence": "Reproduction non commerciale libre avec mention de la source ; diffusion commerciale d'une reproduction : permission écrite. Les seuils chiffrés sont des faits.",
+      "usage": "Convertir un score estimé en NCLC ; mettre le lien et la date de lecture."
+    },
+    {
+      "nom": "Référentiels de niveaux pour le français (« Niveau A1, A2, B1, B2 pour le français », éditions Didier) et « Inventaire linguistique des contenus clés des niveaux du CECRL » (Eaquals)",
+      "url": "https://www.eaquals.org/",
+      "licence": "Ouvrages protégés (adresse exacte de l'inventaire non relue)",
+      "usage": "À consulter pour savoir quelle grammaire et quels actes de parole attendre à chaque niveau ; ne pas recopier."
+    }
+  ],
+  "familles_de_sujets": [
+    {
+      "examen": "TCF_CANADA",
+      "epreuve": "EE",
+      "tache": "Tâche 1 (message de 60 à 120 mots)",
+      "familles": [
+        "Décrire un objet, un lieu ou un logement et raconter ce qui s'est passé (exemple officiel : fiche de bagage perdu à l'aéroport)",
+        "Inviter des amis, des voisins ou des collègues à un événement et donner les détails pratiques",
+        "Demander ou proposer de l'aide (déménagement, garde d'enfants, covoiturage)",
+        "Donner des nouvelles et raconter ses premiers jours dans une nouvelle ville ou un nouveau travail",
+        "Recommander un lieu, un restaurant, une activité, un film",
+        "Répondre à une annonce (logement, vente, cours, bénévolat) et demander des précisions",
+        "Remercier, s'excuser, annuler ou reporter un rendez-vous en expliquant pourquoi"
+      ]
+    },
+    {
+      "examen": "TCF_CANADA",
+      "epreuve": "EE",
+      "tache": "Tâche 2 (article, courrier ou note de 120 à 150 mots : récit et opinion)",
+      "familles": [
+        "Répondre au courriel d'un ami en racontant une expérience et en donnant son avis (forme de l'exemple officiel)",
+        "Article de blog ou de journal d'association : un voyage, une fête, un événement culturel ou sportif vécu",
+        "Témoignage sur une expérience de travail, de stage, de bénévolat ou d'études",
+        "Récit d'une installation dans un nouveau pays ou une nouvelle ville, avec conseils",
+        "Lettre de réclamation ou de mécontentement après un achat ou un service raté",
+        "Compte rendu d'une réunion, d'une sortie ou d'un projet pour des collègues ou des voisins",
+        "Récit d'un apprentissage (langue, sport, métier) et ce qu'on en retient"
+      ]
+    },
+    {
+      "examen": "TCF_CANADA",
+      "epreuve": "EE",
+      "tache": "Tâche 3 (120 à 180 mots : présenter deux opinions en 40 à 60 mots, puis donner sa position en 80 à 120 mots)",
+      "familles": [
+        "Santé et modes de vie (exemple officiel : deux opinions lues sur un site de santé)",
+        "Écrans, téléphone, réseaux sociaux, jeux vidéo chez les jeunes",
+        "Travail : télétravail, horaires, semaine courte, reconversion",
+        "École et éducation : devoirs, notes, uniforme, école à la maison, études longues ou métier",
+        "Environnement et consommation : voiture en ville, transports, plastique, achats d'occasion, tourisme",
+        "Technologie : intelligence artificielle, achats en ligne, robots, vie privée",
+        "Vie en société : ville ou campagne, colocation, animaux, bénévolat, place des personnes âgées",
+        "Culture et loisirs : lecture ou écrans, télévision, musées gratuits, sport de haut niveau"
+      ]
+    },
+    {
+      "examen": "TCF_CANADA",
+      "epreuve": "EO",
+      "tache": "Tâche 1 (entretien dirigé, 2 minutes)",
+      "familles": [
+        "Se présenter : identité, famille, logement, ville",
+        "Études, métier, journée type",
+        "Loisirs, goûts, sorties",
+        "Projets : pourquoi le Canada, quel métier, quelle ville"
+      ]
+    },
+    {
+      "examen": "TCF_CANADA",
+      "epreuve": "EO",
+      "tache": "Tâche 2 (interaction : poser des questions, 2 minutes de préparation puis 3 minutes 30)",
+      "familles": [
+        "Se renseigner pour un logement (location, colocation, quartier)",
+        "Se renseigner pour un service : salle de sport, cours de langue, garderie, club, banque, forfait de téléphone",
+        "Préparer un voyage ou une sortie avec une agence, un office de tourisme, un ami qui connaît la ville",
+        "Questions à un nouveau collègue, à un voisin, à un organisateur d'événement",
+        "Se renseigner sur un emploi, un stage ou du bénévolat",
+        "Acheter ou louer quelque chose : voiture, vélo, matériel"
+      ]
+    },
+    {
+      "examen": "TCF_CANADA",
+      "epreuve": "EO",
+      "tache": "Tâche 3 (point de vue, 4 minutes 30 sans préparation)",
+      "familles": [
+        "Questions « êtes-vous d'accord avec… » ou « selon vous… » sur un fait de société",
+        "Mêmes grands thèmes que la tâche 3 de l'écrit : travail, éducation, technologie, environnement, santé, argent, médias, vie en ville",
+        "Comparaison entre son pays et un autre (habitudes, école, famille, travail)",
+        "Avantages et inconvénients d'un choix de vie : partir à l'étranger, travailler à son compte, vivre seul"
+      ]
+    },
+    {
+      "examen": "TEF_CANADA",
+      "epreuve": "EE",
+      "tache": "Section A (suite d'un article de fait divers, 80 mots minimum, 25 minutes)",
+      "familles": [
+        "Fait divers insolite : animal échappé, découverte surprenante, objet trouvé (exemples officiels : un lion sorti de sa cage, une découverte en creusant son jardin)",
+        "Exploit ou événement hors du commun (exemple officiel : mariages au sommet d'un volcan)",
+        "Petite délinquance qui tourne bien ou mal (exemple officiel : une dame âgée face à des voleurs de voiture)",
+        "Incident du quotidien : panne, erreur, quiproquo, sauvetage",
+        "Bonne nouvelle : gain, retrouvailles, geste généreux"
+      ]
+    },
+    {
+      "examen": "TEF_CANADA",
+      "epreuve": "EE",
+      "tache": "Section B (lettre au journal sur une affirmation, 200 mots minimum, 3 arguments, 35 minutes)",
+      "familles": [
+        "Médias et publicité (exemple officiel : supprimer la publicité à la télévision)",
+        "Culture et gratuité (exemple officiel : accès gratuit au cinéma, au théâtre, aux expositions)",
+        "Enfants, écrans et réseaux sociaux (exemple officiel : les réseaux sociaux, un danger pour les enfants)",
+        "Voyages et tourisme (exemple officiel : voyages organisés et découverte réelle d'un pays)",
+        "Travail et argent, école et diplômes, ville et transports, environnement, santé et alimentation, technologie"
+      ]
+    },
+    {
+      "examen": "TEF_CANADA",
+      "epreuve": "EO",
+      "tache": "Section A (obtenir des renseignements au téléphone à partir d'une annonce, 5 minutes, une dizaine de questions)",
+      "familles": [
+        "Offre d'emploi ou de petit travail (exemple officiel : s'occuper d'une dame âgée à domicile)",
+        "Logement : location, colocation, échange d'appartement",
+        "Cours et stages : langue, musique, sport, cuisine, conduite",
+        "Loisirs et sorties : club, excursion, spectacle, salle de sport",
+        "Services : garde d'enfants, déménagement, réparation, vente d'un objet d'occasion"
+      ]
+    },
+    {
+      "examen": "TEF_CANADA",
+      "epreuve": "EO",
+      "tache": "Section B (présenter une annonce à un ami et le convaincre, 10 minutes)",
+      "familles": [
+        "Convaincre de s'inscrire à une activité : sport, bénévolat, cours, club",
+        "Convaincre de partir : voyage, week-end, séjour linguistique",
+        "Convaincre d'acheter ou d'essayer un produit ou un service (abonnement, application, formation)",
+        "Convaincre de participer à un événement : festival, collecte, concours",
+        "Convaincre de changer une habitude : transport, alimentation, écrans"
+      ]
+    },
+    {
+      "examen": "GOETHE_B1",
+      "epreuve": "SCHREIBEN",
+      "tache": "3 textes (courriel personnel, avis de forum, courriel formel)",
+      "familles": [
+        "Raconter une fête, un voyage, un déménagement à un ami et proposer de se voir",
+        "Donner son avis dans un forum sur un sujet de société simple (télévision, achats en ligne, sport, téléphone)",
+        "S'excuser ou demander quelque chose à un professeur, un chef, un propriétaire"
+      ]
+    },
+    {
+      "examen": "IELTS_GENERAL",
+      "epreuve": "WRITING",
+      "tache": "Task 1 (lettre) et Task 2 (essai)",
+      "familles": [
+        "Lettres : demande d'information, réclamation, excuse, remerciement, invitation, candidature, lettre à un propriétaire ou à un voisin",
+        "Essais : pour ou contre, avantages et inconvénients, causes et solutions d'un problème, discussion de deux points de vue"
+      ]
+    }
+  ],
+  "points_incertains": [
+    "Budget de recherche : l'outil de recherche web de la session a été bloqué après 6 requêtes (limite commune de 200 recherches atteinte). Tout ce qui suit a donc été lu directement sur les sites officiels, sans passer par un moteur de recherche. Conséquence : les avis de candidats africains sur YouTube, Reddit et les forums n'ont pas été collectés ; la partie « concurrents » repose sur la lecture de leurs sites le 15/11/2026.",
+    "Prix du TCF Canada, du TCF tout public et du TEF Canada à l'Institut français du Cameroun (Yaoundé et Douala) : non lus. Le site www.ifcameroun.com répondait « 503 » le 15/11/2026 et sa plateforme d'inscription est derrière un contrôle anti-robot. Seul prix officiel lu : 210 000 FCFA pour le TCF Canada à l'Alliance française de Garoua. À relever par téléphone ou sur place avant affichage.",
+    "TEF Canada au Cameroun : la carte officielle de la CCI donne les Instituts français de Douala et de Yaoundé sans prix ni dates. L'adresse de Yaoundé diffère entre la CCI (140 avenue du Président Ahmadou Ahidjo) et FEI (127 avenue du Président Ahmadou Ahidjo).",
+    "Délai entre deux passations du TCF : 20 jours sur le site de FEI, mais l'Alliance française de Garoua rejette les réinscriptions à « moins de 30 jours ». Garder 30 jours dans les conseils.",
+    "TEF : la correspondance entre le score sur 699 et les niveaux du CECRL n'est pas dans les documents lus (cecrl laissé à null). Le temps de préparation à l'oral du TEF n'est pas indiqué dans l'exemple officiel.",
+    "TCF IRN : format lu sur le site de FEI (25 + 25 questions, 1 h 35, jusqu'à B2). L'échelle de score chiffrée du nouveau format n'a pas été relevée.",
+    "IELTS : prix standard lu seulement pour Bamenda (« à partir de 217 000 XAF », General Training). Le prix à Douala et Yaoundé, celui de l'IELTS Academic et la disponibilité de l'option « Writing on Paper » au Cameroun restent à relire. La correspondance IELTS et CECRL n'a pas été relue (cecrl laissé à null). La durée des tests Life Skills n'a pas été relue.",
+    "Goethe : le certificat n'a pas de date de fin, mais l'ancienneté acceptée par l'ambassade d'Allemagne à Yaoundé pour chaque visa est à lire dans la fiche Allemagne. Le calendrier lu couvre juillet à novembre 2026 : celui de 2027 et d'éventuels nouveaux prix au 1er janvier 2027 ne sont pas publiés.",
+    "Goethe B1 et B2 : la table exacte qui ramène les 30 questions de Lesen et de Hören sur 100 points, et le poids de chaque critère de l'écrit et de l'oral, sont dans le règlement et le Modellsatz ; ils n'ont pas été recopiés ici.",
+    "telc, ÖSD, TestDaF : durées lues sur les sites officiels ; barèmes et validité non relus. Aucun centre telc ou ÖSD repéré au Cameroun.",
+    "HSK : le site officiel affiche « HSK 3.0 » (programme, description des compétences, essai). La date de bascule et le format à simuler n'ont pas été confirmés. CILS, CELI et TÖMER : seuls les sites officiels ont été repérés, rien n'a été relu.",
+    "Deutsche Welle : aucune page de licence trouvée ; classé « lien seulement » par prudence. telc, ÖSD, IELTS, Conseil de l'Europe, CNCLC, Common Voice : conditions de réutilisation non relues en détail.",
+    "Familles de sujets : elles viennent des définitions officielles des tâches, des exemples officiels et de la connaissance générale de ces épreuves. Leur fréquence réelle aux sessions récentes n'a pas été mesurée (pas de collecte sur les sites de « sujets récents » ni sur YouTube).",
+    "Offres gratuites des outils (Groq, Azure, Gemini) : les limites changent souvent, à relire le jour de l'intégration."
+  ]
+}
