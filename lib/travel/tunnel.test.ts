@@ -35,3 +35,13 @@ describe("tunnel d'entrée (16/11/2026)", () => {
     expect(cleAnnonce("abc")).toBe("tv-annonce-essai:abc");
   });
 });
+
+describe("départ adapté au pays du visiteur", () => {
+  it("lit le témoin posé par l'intermédiaire de requêtes", async () => {
+    const { departDuVisiteur } = await import("./tunnel");
+    expect(departDuVisiteur("a=1; tv_pays_visiteur=CI; b=2")?.escale).toEqual({ ville: "Abidjan", pays: "Côte d'Ivoire" });
+    expect(departDuVisiteur("tv_pays_visiteur=bj")?.escale.ville).toBe("Cotonou");
+    expect(departDuVisiteur("tv_pays_visiteur=FR")).toBeNull();
+    expect(departDuVisiteur("")).toBeNull();
+  });
+});

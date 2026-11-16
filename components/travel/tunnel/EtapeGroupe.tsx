@@ -20,13 +20,13 @@ export function EtapeGroupe() {
 
   useEffect(() => {
     let vivant = true;
-    void lireGroupeTunnel().then((l) => {
+    void lireGroupeTunnel(s.reponses.destination).then((l) => {
       if (vivant) setLien(l);
     });
     return () => {
       vivant = false;
     };
-  }, []);
+  }, [s.reponses.destination]);
 
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-[480px] flex-col justify-center gap-5 px-4 py-10">

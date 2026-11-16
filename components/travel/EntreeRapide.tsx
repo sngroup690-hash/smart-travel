@@ -159,6 +159,7 @@ export function EntreeRapide({
         </label>
         <input
           id={`${id}-nom`}
+          data-entree-nom
           autoComplete="name"
           autoCapitalize="words"
           enterKeyHint="next"

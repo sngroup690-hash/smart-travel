@@ -2,15 +2,19 @@
 // de Smart TRAVEL ; le lien posé dans le groupe (/cadeau) ouvre l'accès gratuit de la période (7 jours).
 // Le lien du groupe se règle dans Admin → Réglages (« groupe_tunnel ») ; vide = l'accès démarre tout seul.
 
+import { paysDepart } from "./pays";
 import { supabase } from "../supabase";
 
 const LIEN_GROUPE = /^https:\/\/(chat\.whatsapp\.com|wa\.me|whatsapp\.com)\/\S+$/;
 
-/** Le lien d'invitation du groupe WhatsApp du tunnel, ou null s'il n'est pas réglé (ou illisible). */
-export async function lireGroupeTunnel(): Promise<string | null> {
+/**
+ * Le lien d'invitation du groupe WhatsApp du tunnel : celui du pays choisi (Canada, Luxembourg…) s'il est réglé,
+ * sinon le groupe général ; null si rien n'est réglé (ou si le lien est illisible).
+ */
+export async function lireGroupeTunnel(pays?: string | null): Promise<string | null> {
   try {
     const base = await supabase();
-    const { data, error } = await base.rpc("tv_groupe_tunnel");
+    const { data, error } = await base.rpc("tv_groupe_tunnel", { p_pays: pays && /^[A-Za-z]{2}$/.test(pays) ? pays.toUpperCase() : null });
     if (error) return null;
     const lien = typeof data === "string" ? data.trim() : "";
     return LIEN_GROUPE.test(lien) ? lien : null;
@@ -50,4 +54,17 @@ export function joursAvant(fin: string | null, maintenant: number = Date.now()):
   const t = Date.parse(fin);
   if (!Number.isFinite(t) || t <= maintenant) return 0;
   return Math.max(1, Math.ceil((t - maintenant) / 86_400_000));
+}
+
+export type Escale = { ville: string; pays: string };
+
+/**
+ * Le pays du visiteur, lu dans le témoin « tv_pays_visiteur » posé par middleware.ts (pays de la connexion donné
+ * par l'hébergeur), s'il fait partie des pays de départ connus : « Abidjan, Côte d'Ivoire », « Cotonou, Bénin »…
+ */
+export function departDuVisiteur(temoins: string): { code: string; escale: Escale } | null {
+  const code = /(?:^|;\s*)tv_pays_visiteur=([A-Za-z]{2})/.exec(temoins)?.[1]?.toUpperCase();
+  const p = code ? paysDepart(code) : undefined;
+  if (!p) return null;
+  return { code: p.code, escale: { ville: p.villes[0] ?? p.nom, pays: p.nom } };
 }

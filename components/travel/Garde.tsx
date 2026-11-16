@@ -28,13 +28,13 @@ export function BandeauEssai() {
   useEffect(() => {
     if (!s.userId || acces?.acces !== "EXPIRE") return;
     let vivant = true;
-    void Promise.all([lireGroupeTunnel(), cadeauDejaOuvert(s.userId)]).then(([lien, ouvert]) => {
+    void Promise.all([lireGroupeTunnel(s.reponses.destination), cadeauDejaOuvert(s.userId)]).then(([lien, ouvert]) => {
       if (vivant) setGroupeEnAttente(Boolean(lien) && !ouvert);
     });
     return () => {
       vivant = false;
     };
-  }, [s.userId, acces?.acces]);
+  }, [s.userId, acces?.acces, s.reponses.destination]);
 
   if (!acces || acces.acces === "ACTIF") return null;
   if (acces.acces === "ESSAI") {

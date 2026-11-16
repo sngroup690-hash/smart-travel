@@ -1,13 +1,19 @@
 import type { Metadata } from "next";
-import { PageInscription } from "@/components/travel/tunnel/PageInscription";
+import { TunnelTravel } from "@/components/travel/tunnel/TunnelTravel";
+import { lireDestinationsPubliques } from "@/lib/travel/vitrine";
 
-// Tunnel d'entrée (demande de Frank, 16/11/2026), façon atelier Smart Gain : le formulaire dès le premier écran,
-// nom + e-mail, et la personne est dans la plateforme. Rien ici ne parle d'essai ni de gratuité.
+// Tunnel d'entrée (demande de Frank, 16/11/2026), là où arrivent les publicités : le formulaire dès le premier
+// écran, nom + e-mail, et la personne est dans la plateforme. Rien ici ne parle d'essai ni de gratuité.
+// Une page par pays : /inscription/ca, /inscription/lu, /inscription/au…
+// Refaite au plus toutes les dix minutes (compteurs d'offres) : aucune lecture de la base à chaque visite.
+export const revalidate = 600;
+
 export const metadata: Metadata = {
-  title: "Accéder à Smart TRAVEL",
-  description: "Études, travail, séjour linguistique ou voyage : votre feuille de route, les vrais montants et les adresses de votre ville.",
+  title: "Partir à l'étranger avec un vrai plan",
+  description: "Études, travail, langues ou voyage : ce qui est possible pour vous, les vrais montants en FCFA et chaque démarche dans l'ordre. Sans agent, sans intermédiaire.",
 };
 
-export default function Inscription() {
-  return <PageInscription />;
+export default async function Inscription() {
+  const destinations = await lireDestinationsPubliques().catch(() => []);
+  return <TunnelTravel destinations={destinations} />;
 }

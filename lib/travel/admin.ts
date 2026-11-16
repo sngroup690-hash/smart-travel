@@ -169,7 +169,7 @@ export function destinationDansPhrase(code: string | null | undefined): string {
 
 const TITRES_REGLAGES: Record<string, string> = {
   jours_essai: "Durée de l'essai gratuit (jours)",
-  groupe_tunnel: "Tunnel : lien du groupe WhatsApp rejoint juste après l'inscription (vide = l'essai démarre tout seul)",
+  groupe_tunnel: "Groupe WhatsApp général du tunnel (page /inscription ; tant qu'aucun lien n'est réglé, l'essai démarre tout seul)",
   etapes_gratuites: "Étapes ouvertes après l'essai",
   conseiller_jour: "Conseiller : questions par jour (essai ou abonné)",
   conseiller_jour_expire: "Conseiller : questions par jour (essai terminé)",
@@ -190,13 +190,17 @@ export function lisible(cle: string): string {
 }
 
 export function titreReglage(cle: string): string {
+  // Tunnel (16/11/2026) : un groupe WhatsApp par pays, rejoint juste après l'inscription depuis la page de ce pays.
+  const pays = /^groupe_tunnel_([a-z]{2})$/.exec(cle)?.[1];
+  if (pays) return `Groupe WhatsApp du tunnel : ${nomDestination(pays.toUpperCase())} (page /inscription/${pays})`;
   return TITRES_REGLAGES[cle] ?? lisible(cle);
 }
 
-export const GROUPES_REGLAGES = ["Essai et feuille de route", "Conseiller IA", "Emploi", "Langues", "Messages de relance WhatsApp", "Autres réglages"] as const;
+export const GROUPES_REGLAGES = ["Groupes WhatsApp du tunnel", "Essai et feuille de route", "Conseiller IA", "Emploi", "Langues", "Messages de relance WhatsApp", "Autres réglages"] as const;
 
 export function groupeReglage(cle: string): (typeof GROUPES_REGLAGES)[number] {
-  if (cle === "jours_essai" || cle === "etapes_gratuites" || cle === "groupe_tunnel") return "Essai et feuille de route";
+  if (cle === "groupe_tunnel" || cle.startsWith("groupe_tunnel_")) return "Groupes WhatsApp du tunnel";
+  if (cle === "jours_essai" || cle === "etapes_gratuites") return "Essai et feuille de route";
   if (cle.startsWith("conseiller_")) return "Conseiller IA";
   if (cle.startsWith("emploi_")) return "Emploi";
   if (cle.startsWith("langues_")) return "Langues";
