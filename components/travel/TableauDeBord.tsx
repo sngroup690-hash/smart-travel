@@ -134,23 +134,27 @@ export function TableauDeBord() {
         <ArrowRight aria-hidden size={18} className="shrink-0 text-ink-muted" />
       </Link>
 
-      <Carte>
-        <TitreCarte>Bientôt dans votre espace</TitreCarte>
-        <ul className="grid gap-3 sm:grid-cols-3">
-          {[
-            { Icone: Languages, nom: "Académie de langues", detail: "Allemand, TCF, TEF, IELTS : simulations corrigées." },
-            { Icone: Briefcase, nom: "Emploi et CV", detail: "CV aux normes du pays et offres qui parrainent." },
-          ].map(({ Icone, nom, detail }) => (
-            <li key={nom} className="flex items-start gap-2 rounded-champ border border-line p-3">
-              <Icone aria-hidden size={18} className="mt-0.5 shrink-0 text-green-700" />
-              <span className="min-w-0 text-petit text-ink-muted">
-                <span className="block font-semibold text-ink">{nom}</span>
-                {detail}
-              </span>
-            </li>
-          ))}
-        </ul>
-      </Carte>
+      <Link href="/emploi" className="carte flex items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
+          <Briefcase aria-hidden size={20} />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-semibold text-ink">Emploi et CV</span>
+          <span className="block text-petit text-ink-muted">Des offres cherchées pour vous chaque jour, le suivi de vos candidatures, et votre CV à la forme du pays.</span>
+        </span>
+        <ArrowRight aria-hidden size={18} className="shrink-0 text-ink-muted" />
+      </Link>
+
+      <Link href="/langues" className="carte flex items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
+          <Languages aria-hidden size={20} />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-semibold text-ink">Académie de langues</span>
+          <span className="block text-petit text-ink-muted">Préparez votre test de langue avec des simulations corrigées.</span>
+        </span>
+        <ArrowRight aria-hidden size={18} className="shrink-0 text-ink-muted" />
+      </Link>
     </div>
   );
 }

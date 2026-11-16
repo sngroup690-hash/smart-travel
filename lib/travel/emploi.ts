@@ -1,0 +1,373 @@
+// Espace emploi, côté navigateur : les offres pour moi, mes candidatures, mon CV, les notifications.
+// Les offres sont collectées par le relais auprès de sources publiques : chacune garde le lien vers l'annonce d'origine.
+// La base décide de ce qui est visible (fonction tv_offres_pour_moi) ; le relais traduit le métier et aide à écrire le CV.
+
+import { supabase } from "../supabase";
+import { nettoyerCv, type Cv } from "./cv";
+
+export type Genre = "emploi" | "formation";
+
+export type Offre = {
+  id: string;
+  genre: Genre;
+  titre: string;
+  employeur: string;
+  lieu: string;
+  resume: string;
+  url: string;
+  /** Langue de l'annonce : fr, en, de, it… */
+  langue: string;
+  /** Vrai quand la source dit que l'employeur recrute aussi à l'étranger. */
+  visa: boolean;
+  source: string;
+  publieeLe: string | null;
+  nouvelle: boolean;
+  gardee: boolean;
+  /** Identifiant de ma candidature à cette offre, si j'en ai noté une. */
+  candidature: string | null;
+};
+
+export type MesOffres = {
+  profil: boolean;
+  /** Vrai avec la formule Complet ou pendant l'essai : toutes les offres sont visibles. */
+  complet: boolean;
+  destination: string;
+  domaine: string;
+  metier: string;
+  sansDiplome: boolean;
+  motsCles: string[];
+  alertes: boolean;
+  parEmail: boolean;
+  /** Nombre d'offres qui correspondent, même quand seules quelques-unes sont montrées. */
+  total: number;
+  offres: Offre[];
+};
+
+/** D'où vient chaque offre : le nom affiché sous l'annonce. */
+export const SOURCES: Record<string, string> = {
+  arbeitsagentur: "Agence fédérale pour l'emploi (Allemagne)",
+  arbeitnow: "Arbeitnow (offres avec parrainage de visa)",
+  eures: "EURES, portail européen de l'emploi",
+  "workforce-australia": "Workforce Australia (gouvernement australien)",
+  "guichet-emplois": "Guichet-Emplois (gouvernement du Canada)",
+};
+
+/** Pays pour lesquels une source d'offres publique est branchée. Ailleurs, on renvoie vers les portails officiels. */
+export const PAYS_AVEC_OFFRES = ["DE", "LU", "FR", "BE", "IT", "AU", "CA"];
+/** Pays où des formations en alternance payées sont proposées (source : agence allemande). */
+export const PAYS_AVEC_FORMATIONS = ["DE"];
+
+export const LANGUES_ANNONCE: Record<string, string> = { fr: "en français", en: "en anglais", de: "en allemand", it: "en italien", nl: "en néerlandais", lb: "en luxembourgeois" };
+
+export type Statut = "a_envoyer" | "envoyee" | "relancee" | "entretien" | "refusee" | "acceptee";
+export const STATUTS: { code: Statut; nom: string }[] = [
+  { code: "a_envoyer", nom: "À envoyer" },
+  { code: "envoyee", nom: "Envoyée" },
+  { code: "relancee", nom: "Relancée" },
+  { code: "entretien", nom: "Entretien" },
+  { code: "acceptee", nom: "Acceptée" },
+  { code: "refusee", nom: "Refusée" },
+];
+export const nomStatut = (s: Statut): string => STATUTS.find((x) => x.code === s)?.nom ?? s;
+
+export type Candidature = {
+  id: string;
+  offreId: string | null;
+  titre: string;
+  employeur: string;
+  lieu: string;
+  url: string;
+  statut: Statut;
+  /** AAAA-MM-JJ */
+  envoyeeLe: string | null;
+  relanceLe: string | null;
+  note: string;
+  majLe: string;
+};
+
+type Ligne = Record<string, unknown>;
+const texte = (v: unknown): string => (typeof v === "string" ? v : "");
+const liste = (v: unknown): unknown[] => (Array.isArray(v) ? v : []);
+
+function offre(v: unknown): Offre | null {
+  const o = (v ?? {}) as Ligne;
+  const url = texte(o.url);
+  if (!texte(o.id) || !texte(o.titre) || !/^https:\/\//.test(url)) return null;
+  return {
+    id: texte(o.id),
+    genre: o.genre === "formation" ? "formation" : "emploi",
+    titre: texte(o.titre),
+    employeur: texte(o.employeur),
+    lieu: texte(o.lieu),
+    resume: texte(o.resume),
+    url,
+    langue: texte(o.langue),
+    visa: o.visa === true,
+    source: texte(o.source),
+    publieeLe: texte(o.publieeLe) || null,
+    nouvelle: o.nouvelle === true,
+    gardee: o.gardee === true,
+    candidature: texte(o.candidature) || null,
+  };
+}
+
+export async function lireOffres(genre: Genre = "emploi"): Promise<MesOffres> {
+  const base = await supabase();
+  const { data, error } = await base.rpc("tv_offres_pour_moi", { p_limite: 40, p_genre: genre });
+  if (error) throw error;
+  const d = (data ?? {}) as Ligne;
+  return {
+    profil: d.profil === true,
+    complet: d.complet === true,
+    destination: texte(d.destination),
+    domaine: texte(d.domaine),
+    metier: texte(d.metier),
+    sansDiplome: d.sansDiplome === true,
+    motsCles: liste(d.motsCles).map(texte).filter(Boolean),
+    alertes: d.alertes !== false,
+    parEmail: d.parEmail === true,
+    total: typeof d.total === "number" ? d.total : 0,
+    offres: liste(d.offres).map(offre).filter((o): o is Offre => o !== null),
+  };
+}
+
+/** Garder une offre, l'écarter, ou la remettre dans la liste (etat null). */
+export async function marquerOffre(offreId: string, etat: "gardee" | "ecartee" | null): Promise<void> {
+  const base = await supabase();
+  const { error } = etat
+    ? await base.from("tv_offres_suivi").upsert({ offre_id: offreId, etat, maj_le: new Date().toISOString() }, { onConflict: "user_id,offre_id" })
+    : await base.from("tv_offres_suivi").delete().eq("offre_id", offreId);
+  if (error) throw error;
+}
+
+/** Portails d'emploi officiels du pays visé (déjà vérifiés dans la base), pour les pays sans source branchée. */
+export async function lirePortails(destination: string): Promise<{ nom: string; url: string; note: string }[]> {
+  const base = await supabase();
+  const { data, error } = await base.from("tv_destinations").select("portails").eq("code", destination).maybeSingle();
+  if (error) throw error;
+  return liste((data as Ligne | null)?.portails)
+    .map((p) => ({ nom: texte((p as Ligne).nom), url: texte((p as Ligne).url), note: texte((p as Ligne).note) }))
+    .filter((p) => p.nom && /^https?:\/\//.test(p.url));
+}
+
+/** Règles de CV du pays visé (vérifiées, avec leur source). */
+export async function lireReglesCv(destination: string): Promise<{ format: string; regles: string[]; source: string } | null> {
+  const base = await supabase();
+  const { data, error } = await base.from("tv_destinations").select("cv").eq("code", destination).maybeSingle();
+  if (error) throw error;
+  const cv = ((data as Ligne | null)?.cv ?? null) as Ligne | null;
+  if (!cv) return null;
+  return { format: texte(cv.format), regles: liste(cv.regles).map(texte).filter(Boolean), source: /^https?:\/\//.test(texte(cv.source)) ? texte(cv.source) : "" };
+}
+
+// ---------------------------------------------------------------- Candidatures
+function candidature(v: unknown): Candidature {
+  const c = (v ?? {}) as Ligne;
+  return {
+    id: texte(c.id),
+    offreId: texte(c.offre_id) || null,
+    titre: texte(c.titre),
+    employeur: texte(c.employeur),
+    lieu: texte(c.lieu),
+    url: texte(c.url),
+    statut: (STATUTS.some((s) => s.code === c.statut) ? c.statut : "a_envoyer") as Statut,
+    envoyeeLe: texte(c.envoyee_le) || null,
+    relanceLe: texte(c.relance_le) || null,
+    note: texte(c.note),
+    majLe: texte(c.maj_le),
+  };
+}
+
+const COLONNES = "id, offre_id, titre, employeur, lieu, url, statut, envoyee_le, relance_le, note, maj_le";
+
+export async function lireCandidatures(): Promise<Candidature[]> {
+  const base = await supabase();
+  const { data, error } = await base.from("tv_candidatures").select(COLONNES).order("maj_le", { ascending: false }).limit(300);
+  if (error) throw error;
+  return liste(data).map(candidature);
+}
+
+export async function creerCandidature(c: { offreId?: string | null; titre: string; employeur?: string; lieu?: string; url?: string; statut: Statut; envoyeeLe?: string | null }): Promise<Candidature> {
+  const base = await supabase();
+  const { data, error } = await base
+    .from("tv_candidatures")
+    .insert({ offre_id: c.offreId ?? null, titre: c.titre.trim().slice(0, 200), employeur: (c.employeur ?? "").trim().slice(0, 160), lieu: (c.lieu ?? "").trim().slice(0, 160), url: (c.url ?? "").trim().slice(0, 600), statut: c.statut, envoyee_le: c.envoyeeLe ?? null })
+    .select(COLONNES)
+    .single();
+  if (error) throw error;
+  return candidature(data);
+}
+
+export async function modifierCandidature(id: string, morceau: Partial<Pick<Candidature, "statut" | "envoyeeLe" | "relanceLe" | "note">>): Promise<Candidature> {
+  const base = await supabase();
+  const ligne: Ligne = {};
+  if (morceau.statut) ligne.statut = morceau.statut;
+  if ("envoyeeLe" in morceau) ligne.envoyee_le = morceau.envoyeeLe || null;
+  if ("relanceLe" in morceau) ligne.relance_le = morceau.relanceLe || null;
+  if (typeof morceau.note === "string") ligne.note = morceau.note.slice(0, 1500);
+  const { data, error } = await base.from("tv_candidatures").update(ligne).eq("id", id).select(COLONNES).single();
+  if (error) throw error;
+  return candidature(data);
+}
+
+export async function supprimerCandidature(id: string): Promise<void> {
+  const base = await supabase();
+  const { error } = await base.from("tv_candidatures").delete().eq("id", id);
+  if (error) throw error;
+}
+
+/** Nombre de jours entiers entre une date AAAA-MM-JJ et aujourd'hui. */
+export function joursDepuis(date: string | null, aujourdhui: Date): number | null {
+  if (!date || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return null;
+  const d = new Date(`${date}T00:00:00`);
+  const a = new Date(aujourdhui.getFullYear(), aujourdhui.getMonth(), aujourdhui.getDate());
+  return Math.round((a.getTime() - d.getTime()) / 86_400_000);
+}
+
+/** Ce qu'il faut faire maintenant pour cette candidature, ou rien. Une relance se fait après dix jours sans réponse, une seule fois. */
+export function prochainGeste(c: Pick<Candidature, "statut" | "envoyeeLe" | "relanceLe">, aujourdhui: Date): string {
+  if (c.statut === "a_envoyer") return "À envoyer : adaptez votre CV à l'annonce, puis notez la date d'envoi.";
+  if (c.statut === "envoyee") {
+    const jours = joursDepuis(c.envoyeeLe, aujourdhui);
+    if (jours !== null && jours >= 10) return `Sans réponse depuis ${jours} jours : envoyez une relance courte et polie.`;
+    return "";
+  }
+  if (c.statut === "relancee") {
+    const jours = joursDepuis(c.relanceLe, aujourdhui);
+    if (jours !== null && jours >= 14) return "Toujours sans réponse après la relance : passez à d'autres offres, sans insister.";
+    return "";
+  }
+  if (c.statut === "entretien") return "Entretien : préparez-le à voix haute, avec des exemples concrets.";
+  return "";
+}
+
+export const aujourdhuiIso = (d: Date): string => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+
+// ---------------------------------------------------------------- CV
+export async function lireCv(): Promise<Cv | null> {
+  const base = await supabase();
+  const { data, error } = await base.from("tv_cv").select("donnees").maybeSingle();
+  if (error) throw error;
+  return data ? nettoyerCv((data as Ligne).donnees) : null;
+}
+
+export async function enregistrerCv(userId: string, cv: Cv): Promise<void> {
+  const base = await supabase();
+  const { error } = await base.from("tv_cv").upsert({ user_id: userId, donnees: nettoyerCv(cv) }, { onConflict: "user_id" });
+  if (error) throw error;
+}
+
+// ---------------------------------------------------------------- Relais (métier, aide au CV)
+async function jeton(): Promise<string> {
+  const base = await supabase();
+  const { data } = await base.auth.getSession();
+  const j = data.session?.access_token;
+  if (!j) throw new Error("Votre connexion a expiré. Reconnectez-vous dans Profil.");
+  return j;
+}
+
+export type ReponseRelais = Record<string, unknown> & { erreur?: string };
+
+async function demander(action: "metier" | "cv" | "essai", corps: Ligne): Promise<{ statut: number; rep: ReponseRelais }> {
+  const r = await fetch(`/api/emploi/${action}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...corps, jeton: await jeton() }) });
+  const rep = ((await r.json().catch(() => null)) ?? {}) as ReponseRelais;
+  return { statut: r.status, rep };
+}
+
+/** Enregistre ce que la personne cherche. Le relais traduit le métier en mots de recherche et lance une première collecte. */
+export async function reglerRecherche(choix: { metier: string } | { sansDiplome: true }): Promise<{ motsCles: string[]; trouvees: number; source: boolean }> {
+  const { statut, rep } = await demander("metier", choix);
+  if (statut !== 200) throw new Error(rep.erreur || "La recherche n'a pas pu être enregistrée. Réessayez.");
+  return { motsCles: liste(rep.motsCles).map(texte), trouvees: typeof rep.trouvees === "number" ? rep.trouvees : 0, source: rep.source === true };
+}
+
+export type AideCv = { texte?: string; taches?: string[]; inchange?: boolean; message?: string; abonnement?: boolean };
+
+/** L'IA réécrit une présentation ou une liste de tâches, sans rien ajouter. */
+export async function ameliorer(genre: "resume" | "taches", source: string, poste: string, langue: string): Promise<AideCv> {
+  const { statut, rep } = await demander("cv", { action: "ameliorer", genre, texte: source, poste, langue });
+  if (statut !== 200) {
+    const e = new Error(rep.erreur || "L'aide n'a pas pu répondre. Réessayez.") as Error & { abonnement?: boolean };
+    e.abonnement = rep.abonnement === false;
+    throw e;
+  }
+  return { texte: texte(rep.texte) || undefined, taches: liste(rep.taches).map(texte).filter(Boolean), inchange: rep.inchange === true, message: texte(rep.message) || undefined };
+}
+
+/** Traduit une liste de textes du CV (même nombre de textes en retour). */
+export async function traduire(textes: string[], langue: string): Promise<string[]> {
+  const { statut, rep } = await demander("cv", { action: "traduire", textes, langue });
+  const traduits = liste(rep.textes).map(texte);
+  if (statut !== 200 || traduits.length !== textes.length) throw new Error(rep.erreur || "La traduction n'a pas abouti. Réessayez dans une minute.");
+  return traduits;
+}
+
+// ---------------------------------------------------------------- Alertes et notifications du téléphone
+/** Règle les alertes. La ligne est créée par le relais au premier métier ; avant cela, on la crée ici. */
+export async function reglerAlertes(userId: string, alertes: boolean, parEmail: boolean): Promise<void> {
+  const base = await supabase();
+  const { data, error } = await base.from("tv_emploi").update({ alertes, par_email: parEmail }).eq("user_id", userId).select("user_id");
+  if (error) throw error;
+  if (!data?.length) {
+    const creation = await base.from("tv_emploi").insert({ user_id: userId, alertes, par_email: parEmail });
+    if (creation.error) throw creation.error;
+  }
+}
+
+export type EtatNotifications = "indisponible" | "a-installer" | "refusees" | "inactives" | "actives";
+
+/** « a-installer » : sur iPhone, les notifications ne marchent que si l'application est ajoutée à l'écran d'accueil. */
+export async function etatNotifications(): Promise<EtatNotifications> {
+  if (typeof window === "undefined" || !("serviceWorker" in navigator)) return "indisponible";
+  if (!("PushManager" in window) || !("Notification" in window)) {
+    const iphone = /iphone|ipad|ipod/i.test(navigator.userAgent);
+    return iphone ? "a-installer" : "indisponible";
+  }
+  if (Notification.permission === "denied") return "refusees";
+  const enregistrement = await navigator.serviceWorker.getRegistration();
+  const abonnement = await enregistrement?.pushManager.getSubscription();
+  return abonnement && Notification.permission === "granted" ? "actives" : "inactives";
+}
+
+/** Clé publique au format du navigateur. */
+export function cleEnOctets(cle: string) {
+  const b64 = cle.replace(/-/g, "+").replace(/_/g, "/").padEnd(Math.ceil(cle.length / 4) * 4, "=");
+  const brut = atob(b64);
+  const octets = new Uint8Array(new ArrayBuffer(brut.length));
+  for (let i = 0; i < brut.length; i++) octets[i] = brut.charCodeAt(i);
+  return octets;
+}
+
+/** À appeler sur un appui de bouton (les navigateurs le demandent). Rend le nouvel état. */
+export async function activerNotifications(): Promise<EtatNotifications> {
+  const etat = await etatNotifications();
+  if (etat === "indisponible" || etat === "a-installer" || etat === "refusees") return etat;
+  const permission = await Notification.requestPermission();
+  if (permission !== "granted") return permission === "denied" ? "refusees" : "inactives";
+  const enregistrement = await navigator.serviceWorker.ready;
+  const r = await fetch("/api/emploi/cle", { cache: "no-store" });
+  const cle = texte(((await r.json().catch(() => null)) as Ligne | null)?.cle);
+  if (!cle) throw new Error("Les notifications ne sont pas disponibles pour l'instant. Réessayez plus tard.");
+  const abonnement = (await enregistrement.pushManager.getSubscription()) ?? (await enregistrement.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: cleEnOctets(cle) }));
+  const json = abonnement.toJSON();
+  const base = await supabase();
+  const { error } = await base.rpc("tv_push_abonner", { p_endpoint: abonnement.endpoint, p_p256dh: json.keys?.p256dh ?? "", p_auth: json.keys?.auth ?? "" });
+  if (error) throw error;
+  return "actives";
+}
+
+export async function couperNotifications(): Promise<void> {
+  const enregistrement = await navigator.serviceWorker.getRegistration();
+  const abonnement = await enregistrement?.pushManager.getSubscription();
+  if (!abonnement) return;
+  const base = await supabase();
+  await base.rpc("tv_push_desabonner", { p_endpoint: abonnement.endpoint });
+  await abonnement.unsubscribe();
+}
+
+/** Envoie une notification d'essai à ce compte. Rend le nombre d'appareils qui l'ont reçue. */
+export async function essayerNotification(): Promise<number> {
+  const { statut, rep } = await demander("essai", {});
+  if (statut !== 200) throw new Error(rep.erreur || "L'essai n'a pas pu partir.");
+  return typeof rep.recues === "number" ? rep.recues : 0;
+}

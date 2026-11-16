@@ -4,7 +4,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { CreditCard, Languages, LayoutDashboard, ListChecks, MapPinned, UserRound } from "lucide-react";
+import { Briefcase, CreditCard, Languages, LayoutDashboard, ListChecks, MapPinned, UserRound } from "lucide-react";
 import { cx } from "@/components/ui/base";
 
 export const NOM = "Smart TRAVEL";
@@ -14,9 +14,14 @@ export const ONGLETS = [
   { href: "/parcours", nom: "Parcours", Icone: ListChecks },
   { href: "/demarches", nom: "Démarches", Icone: MapPinned },
   { href: "/langues", nom: "Langues", Icone: Languages },
+  { href: "/emploi", nom: "Emploi", Icone: Briefcase },
   { href: "/abonnement", nom: "Abonnement", Icone: CreditCard },
   { href: "/profil", nom: "Profil", Icone: UserRound },
 ] as const;
+
+// Sur téléphone, six onglets au plus tiennent sur 360 points : « Abonnement » laisse sa place à « Emploi ».
+// Il reste dans le menu de l'ordinateur, dans le bandeau de l'essai et dans les boutons « Voir les formules ».
+const ONGLETS_TELEPHONE = ONGLETS.filter((o) => o.href !== "/abonnement");
 
 /** Le logo : une trajectoire qui part d'un point jaune et monte vers la destination. */
 export function Logo({ taille = 36 }: { taille?: number }) {
@@ -51,11 +56,11 @@ export function BarreOnglets() {
   const chemin = usePathname();
   // La grille suit le nombre d'onglets. Au-delà de cinq, les noms sont écrits un peu plus petit et ne sont
   // plus coupés : « Abonnement » tient en entier sur un téléphone de 360 points de large.
-  const serre = ONGLETS.length > 5;
+  const serre = ONGLETS_TELEPHONE.length > 5;
   return (
     <nav aria-label="Onglets" className="fixed inset-x-0 bottom-0 z-30 px-3 pb-[calc(env(safe-area-inset-bottom,0px)+10px)] lg:hidden">
-      <ul className="verre mx-auto grid max-w-[520px] rounded-[26px] border border-line shadow-carte" style={{ gridTemplateColumns: `repeat(${ONGLETS.length}, minmax(0, 1fr))` }}>
-        {ONGLETS.map(({ href, nom, Icone }) => {
+      <ul className="verre mx-auto grid max-w-[520px] rounded-[26px] border border-line shadow-carte" style={{ gridTemplateColumns: `repeat(${ONGLETS_TELEPHONE.length}, minmax(0, 1fr))` }}>
+        {ONGLETS_TELEPHONE.map(({ href, nom, Icone }) => {
           const actif = estActif(chemin, href);
           return (
             <li key={href} className="min-w-0">
