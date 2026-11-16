@@ -1,6 +1,8 @@
 // Fabrique l'image d'aperçu des liens partagés (WhatsApp, Facebook, SMS) : public/apercu.jpg, 1200 × 630.
 //   node scripts/apercu.mjs
 // Charte des Smart : fond nuit, texte blanc, un seul vert lumineux, le jaune pour le point de départ.
+// Ancienne image, gardée pour les liens déjà partagés : les pages utilisent public/apercu-inscription.jpg
+// (Frank à l'image, scripts/apercu-inscription.mjs). Jamais « 7 jours gratuits » avant l'entrée (règle de Frank).
 
 import { statSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -56,7 +58,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
     <text x="556" y="44" font-family="${POLICE}" font-size="17" fill="#9db0a5" letter-spacing="2">ARRIVÉE</text>
     <text x="556" y="80" font-family="${POLICE}" font-size="31" font-weight="700" fill="#f2f7f4">Montréal</text>
     <rect x="764" y="24" width="256" height="56" rx="16" fill="url(#bouton)"/>
-    <text x="892" y="61" text-anchor="middle" font-family="${POLICE}" font-size="24" font-weight="700" fill="#04130b">7 jours gratuits</text>
+    <text x="892" y="61" text-anchor="middle" font-family="${POLICE}" font-size="24" font-weight="700" fill="#04130b">Inscription gratuite</text>
   </g>
 </svg>`;
 

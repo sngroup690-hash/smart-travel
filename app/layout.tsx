@@ -30,13 +30,13 @@ export const metadata: Metadata = {
     siteName: "Smart TRAVEL",
     title: TITRE_APERCU,
     description: TEXTE_APERCU,
-    images: [{ url: "/apercu.jpg", width: 1200, height: 630, alt: TITRE_APERCU }],
+    images: [{ url: "/apercu-inscription.jpg", width: 1200, height: 630, alt: TITRE_APERCU }],
   },
   twitter: {
     card: "summary_large_image",
     title: TITRE_APERCU,
     description: TEXTE_APERCU,
-    images: ["/apercu.jpg"],
+    images: ["/apercu-inscription.jpg"],
   },
   title: {
     default: "Smart TRAVEL",

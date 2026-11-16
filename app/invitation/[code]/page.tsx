@@ -10,8 +10,8 @@ const TEXTE = "Un proche vous invite à préparer votre départ à l'étranger :
 export const metadata: Metadata = {
   title: TITRE,
   description: TEXTE,
-  openGraph: { title: TITRE, description: TEXTE, images: [{ url: "/apercu.jpg", width: 1200, height: 630, alt: TITRE }] },
-  twitter: { card: "summary_large_image", title: TITRE, description: TEXTE, images: ["/apercu.jpg"] },
+  openGraph: { title: TITRE, description: TEXTE, images: [{ url: "/apercu-inscription.jpg", width: 1200, height: 630, alt: TITRE }] },
+  twitter: { card: "summary_large_image", title: TITRE, description: TEXTE, images: ["/apercu-inscription.jpg"] },
 };
 
 export default function PageInvitation({ params }: Params) {

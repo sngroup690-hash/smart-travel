@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { TunnelTravel } from "@/components/travel/tunnel/TunnelTravel";
 import { DESTINATIONS } from "@/lib/travel/pays";
 import { lireDestinationPublique, lireDestinationsPubliques, lireOffresALaUne, versLePays, type OffreUne } from "@/lib/travel/vitrine";
+import { apercuPartage } from "@/lib/travel/apercu";
 
 // Page de pub d'un pays (/inscription/ca, /inscription/lu, /inscription/au…) : même tunnel, titre et photo du pays,
 // et après l'inscription le groupe WhatsApp de ce pays (réglage « groupe_tunnel_ca »…, sinon le groupe général).
@@ -23,9 +24,11 @@ export function generateMetadata({ params }: Params): Metadata {
   const d = destination(params.pays);
   if (!d) return {};
   const ou = versLePays(d.code, d.nom);
+  const texte = `Études, travail ou langues ${ou} : ce qui est possible pour vous, les vrais montants en FCFA et chaque démarche dans l'ordre. Sans agent, sans intermédiaire.`;
   return {
     title: `Partir ${ou} avec un vrai plan`,
-    description: `Études, travail ou langues ${ou} : ce qui est possible pour vous, les vrais montants en FCFA et chaque démarche dans l'ordre. Sans agent, sans intermédiaire.`,
+    description: texte,
+    ...apercuPartage({ titre: `Partir étudier ou travailler ${ou}`, texte, adresse: `/inscription/${d.code.toLowerCase()}` }),
   };
 }
 
