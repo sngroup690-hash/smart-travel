@@ -112,6 +112,10 @@ describe("situation de la personne", () => {
     const p = phraseSituation(versAbonnement({ acces: "ACTIF", niveau: 1, expire_le: "2026-12-16T10:00:00Z" }), FORMULES, maintenant);
     expect(p).toEqual({ ton: "actif", texte: "Formule Essentiel active jusqu'au 16 décembre 2026." });
   });
+  it("Essentiel payé pendant l'essai : l'essai garde tout ouvert jusqu'à sa fin", () => {
+    const p = phraseSituation(versAbonnement({ acces: "ACTIF", complet: true, niveau: 1, essai_fin: "2026-11-19T10:00:00Z", expire_le: "2026-12-19T10:00:00Z" }), FORMULES, maintenant);
+    expect(p.texte).toBe("Formule Essentiel active jusqu'au 19 décembre 2026. D'ici le 19 novembre 2026, votre essai garde tout ouvert.");
+  });
   it("passage à Complet : Complet d'abord, puis les jours Essentiel déjà payés", () => {
     const p = phraseSituation(versAbonnement({ acces: "ACTIF", complet: true, niveau: 2, expire_le: "2027-01-05T10:00:00Z", complet_le: "2026-12-16T10:00:00Z" }), FORMULES, maintenant);
     expect(p.texte).toBe("Formule Complet active jusqu'au 16 décembre 2026. Ensuite, la formule Essentiel continue jusqu'au 5 janvier 2027.");

@@ -11,6 +11,7 @@ import { Carte } from "@/components/ui/base";
 import { etatAcces } from "@/lib/travel/essai";
 import { reponsesCompletes } from "@/lib/travel/faisabilite";
 import { Logo, NOM } from "./Coque";
+import { FenetreContact } from "./FicheContact";
 import { FormulaireConnexion } from "./FormulaireConnexion";
 import { useSession } from "./Session";
 
@@ -90,6 +91,9 @@ export function Garde({ children }: { children: React.ReactNode }) {
       </main>
     );
   }
+
+  // Compte sans nom ou sans numéro WhatsApp : on les demande avant d'ouvrir l'espace personnel.
+  if (s.contactManquant) return <FenetreContact />;
 
   return <>{children}</>;
 }

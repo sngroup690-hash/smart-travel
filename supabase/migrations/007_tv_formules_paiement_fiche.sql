@@ -40,6 +40,7 @@ alter table public.tv_paiements add column if not exists niveau smallint not nul
 --   * Essentiel : la fin de l'accès recule de 30 jours ;
 --   * Complet   : la fin de l'accès recule de 30 jours ET la formule Complet court 30 jours de plus, tout de suite.
 -- Passer d'Essentiel à Complet : Complet commence aussitôt, les jours Essentiel déjà payés reprennent après.
+-- Payer pendant l'essai : les jours payés commencent à la fin de l'essai (l'essai, qui ouvre déjà tout, n'est pas perdu).
 create or replace function public.tv_activer_paiement(p_paiement uuid, p_transaction text default null)
 returns jsonb
 language plpgsql
@@ -49,6 +50,7 @@ as $$
 declare
   p public.tv_paiements;
   a public.tv_abonnements;
+  debut timestamptz;
 begin
   update public.tv_paiements
      set statut = 'reussi', transaction_id = coalesce(p_transaction, transaction_id), maj_le = now()
@@ -57,12 +59,14 @@ begin
   if not found then
     return jsonb_build_object('deja', true);
   end if;
+  -- Point de départ des jours payés : maintenant, ou la fin de l'essai s'il court encore.
+  select greatest(now(), coalesce((select pr.essai_fin from public.tv_profils pr where pr.user_id = p.utilisateur_id), now())) into debut;
   insert into public.tv_abonnements as x (user_id, expire_le, complet_le, formule_code, maj_le)
-  values (p.utilisateur_id, now() + make_interval(days => p.jours),
-          case when p.niveau >= 2 then now() + make_interval(days => p.jours) end, p.formule_code, now())
+  values (p.utilisateur_id, debut + make_interval(days => p.jours),
+          case when p.niveau >= 2 then debut + make_interval(days => p.jours) end, p.formule_code, now())
   on conflict (user_id) do update
-     set expire_le = greatest(x.expire_le, now()) + make_interval(days => p.jours),
-         complet_le = case when p.niveau >= 2 then greatest(coalesce(x.complet_le, now()), now()) + make_interval(days => p.jours)
+     set expire_le = greatest(x.expire_le, debut) + make_interval(days => p.jours),
+         complet_le = case when p.niveau >= 2 then greatest(coalesce(x.complet_le, debut), debut) + make_interval(days => p.jours)
                            else x.complet_le end,
          formule_code = excluded.formule_code,
          maj_le = now()
@@ -208,7 +212,7 @@ begin
     when 'CG' then 'Congo' when 'TD' then 'Tchad' when 'NE' then 'Niger' when 'CF' then 'Centrafrique' else pr.pays_depart end;
   depart := concat_ws(', ', nullif(pr.ville_depart, ''), depart);
   select coalesce((select d.nom from public.tv_destinations d where d.code = pr.destination), pr.destination) into arrivee;
-  resume := format('Smart TRAVEL : %s, de %s vers %s', projet, depart, arrivee);
+  resume := format('Smart TRAVEL : %s, %s → %s', projet, depart, arrivee);
   fiche := format('Fiche Smart TRAVEL. Projet : %s. Départ : %s. Destination : %s. Diplôme : %s%s. Langues : %s. Passeport : %s. WhatsApp : %s.',
     projet, depart, arrivee,
     case pr.diplome when 'AUCUN' then 'aucun' when 'BEPC' then 'BEPC' when 'BAC' then 'baccalauréat' when 'CERTIFICAT_PRO' then 'certificat professionnel'

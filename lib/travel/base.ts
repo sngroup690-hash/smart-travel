@@ -162,10 +162,14 @@ export async function lireProfil(userId: string): Promise<ProfilEnLigne | null> 
   };
 }
 
-/** Crée le profil (l'essai de 7 jours démarre à ce moment) ou le met à jour. */
-export async function enregistrerProfil(userId: string, r: Reponses, capitalEur: number | null, existe: boolean): Promise<void> {
+/**
+ * Crée le profil (l'essai de 7 jours démarre à ce moment) ou le met à jour.
+ * À la création, la base exige le nom et le numéro WhatsApp au format international (`contact`).
+ */
+export async function enregistrerProfil(userId: string, r: Reponses, capitalEur: number | null, existe: boolean, contact?: { nom: string; telephone: string }): Promise<void> {
   const base = await supabase();
   const ligne = {
+    ...(contact ? { nom: contact.nom.slice(0, 80), telephone: contact.telephone } : {}),
     projet: r.projet,
     pays_depart: r.paysDepart,
     ville_depart: (r.villeDepart ?? "").slice(0, 60),
@@ -184,6 +188,13 @@ export async function enregistrerProfil(userId: string, r: Reponses, capitalEur:
     capital_eur: capitalEur === null ? null : Math.round(capitalEur * 100) / 100,
   };
   const { error } = existe ? await base.from("tv_profils").update(ligne).eq("user_id", userId) : await base.from("tv_profils").insert({ user_id: userId, ...ligne });
+  if (error) throw error;
+}
+
+/** Garde le nom et le numéro WhatsApp d'un profil qui existe déjà. La base refuse un numéro sans indicatif. */
+export async function enregistrerContact(userId: string, nom: string, telephone: string): Promise<void> {
+  const base = await supabase();
+  const { error } = await base.from("tv_profils").update({ nom: nom.slice(0, 80), telephone }).eq("user_id", userId);
   if (error) throw error;
 }
 
@@ -226,19 +237,4 @@ export async function lireDemarches(pays: string): Promise<Demarche[]> {
   }));
 }
 
-export type Formule = { code: string; nom: string; prixEur: number; jours: number; description: string };
-
-export async function lireFormules(): Promise<Formule[]> {
-  const base = await supabase();
-  const { data, error } = await base.from("tv_formules").select("code, nom, prix_eur, jours, description").eq("actif", true).order("ordre");
-  if (error) throw error;
-  return ((data ?? []) as Ligne[]).map((d) => ({ code: texte(d.code), nom: texte(d.nom), prixEur: nombre(d.prix_eur) ?? 0, jours: nombre(d.jours) ?? 0, description: texte(d.description) }));
-}
-
-/** Date de fin de l'abonnement en cours, ou null. */
-export async function lireAbonnement(userId: string): Promise<string | null> {
-  const base = await supabase();
-  const { data, error } = await base.from("tv_abonnements").select("expire_le").eq("user_id", userId).maybeSingle();
-  if (error) throw error;
-  return data ? texte((data as Ligne).expire_le) || null : null;
-}
+// Les formules (Essentiel, Complet) et la situation de la personne se lisent dans lib/travel/paiement-base.ts.

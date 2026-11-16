@@ -283,12 +283,16 @@ export function paiementEnAttente(brut: string | null | undefined, maintenant: n
 export function phraseSituation(a: MonAbonnement | null, formules: Formule[], maintenant: Date): { ton: "actif" | "essai" | "termine"; texte: string } {
   const le = (iso: string | null) => (iso ? new Date(iso).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }) : "");
   const nom = (niveau: 1 | 2) => formules.find((f) => f.niveau === niveau)?.nom ?? (niveau === 2 ? "Complet" : "Essentiel");
+  const reste = a?.essaiFin ? new Date(a.essaiFin).getTime() - maintenant.getTime() : 0;
   if (a && a.niveau === 2 && a.completLe) {
     const suite = a.expireLe && new Date(a.expireLe).getTime() - new Date(a.completLe).getTime() > 12 * 3_600_000 ? ` Ensuite, la formule ${nom(1)} continue jusqu'au ${le(a.expireLe)}.` : "";
     return { ton: "actif", texte: `Formule ${nom(2)} active jusqu'au ${le(a.completLe)}.${suite}` };
   }
-  if (a && a.niveau === 1 && a.expireLe) return { ton: "actif", texte: `Formule ${nom(1)} active jusqu'au ${le(a.expireLe)}.` };
-  const reste = a?.essaiFin ? new Date(a.essaiFin).getTime() - maintenant.getTime() : 0;
+  if (a && a.niveau === 1 && a.expireLe) {
+    // Payée pendant l'essai : l'essai garde tout ouvert jusqu'à sa fin, la formule prend le relais ensuite.
+    const essai = reste > 0 ? ` D'ici le ${le(a.essaiFin)}, votre essai garde tout ouvert.` : "";
+    return { ton: "actif", texte: `Formule ${nom(1)} active jusqu'au ${le(a.expireLe)}.${essai}` };
+  }
   if (reste > 0) {
     const jours = Math.ceil(reste / 86_400_000);
     return { ton: "essai", texte: `Essai gratuit : ${jours} ${jours > 1 ? "jours restants" : "jour restant"}. Tout est ouvert jusque-là, comme dans la formule ${nom(2)}.` };

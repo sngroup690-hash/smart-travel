@@ -2,10 +2,14 @@
 
 // Connexion et création de compte par e-mail + mot de passe .
 // Les comptes sont les mêmes que ceux de Smart Book : un seul compte pour tous les Smart.
+// À la création, le nom et le numéro WhatsApp sont demandés (fiche de contact) et rangés dans le compte.
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Check, Eye, EyeOff } from "lucide-react";
 import { Bouton, cx } from "@/components/ui/base";
+import { indicatifDe } from "@/lib/travel/contact";
+import { ChampsContact, lireSaisie, saisieDepuis, type SaisieContact } from "./FicheContact";
+import { useSession } from "./Session";
 
 // La liaison avec la base est chargée après le premier affichage :
 // l'écran de connexion apparaît plus vite sur un petit téléphone.
@@ -26,6 +30,14 @@ export function FormulaireConnexion({ surConnecte }: { surConnecte: () => void }
   const [enCours, setEnCours] = useState(false);
   const [erreur, setErreur] = useState("");
   const [info, setInfo] = useState("");
+  const paysDepart = useSession().reponses.paysDepart;
+  const [contact, setContact] = useState<SaisieContact>(() => saisieDepuis("", "", paysDepart));
+  const paysChoisi = useRef(false);
+
+  // Le pays du numéro suit le pays de départ du questionnaire, tant que la personne n'a pas choisi elle-même.
+  useEffect(() => {
+    if (!paysChoisi.current) setContact((c) => ({ ...c, pays: indicatifDe(paysDepart).code }));
+  }, [paysDepart]);
 
   const assezLong = motDePasse.length >= 8;
 
@@ -33,6 +45,8 @@ export function FormulaireConnexion({ surConnecte }: { surConnecte: () => void }
     evenement.preventDefault();
     setErreur("");
     setInfo("");
+    const fiche = mode === "creation" ? lireSaisie(contact) : null;
+    if (fiche && fiche.erreur !== null) return setErreur(fiche.erreur);
     const adresse = email.trim().toLowerCase();
     if (!EMAIL.test(adresse)) return setErreur("Saisissez une adresse e-mail valide.");
     if (mode === "creation" && !assezLong) return setErreur("Choisissez un mot de passe d'au moins 8 caractères.");
@@ -50,7 +64,13 @@ export function FormulaireConnexion({ surConnecte }: { surConnecte: () => void }
         if (error) throw error;
         surConnecte();
       } else {
-        const { data, error } = await base.auth.signUp({ email: adresse, password: motDePasse });
+        // Le nom et le numéro vont dans le compte : le profil est créé avec eux dès la première connexion.
+        // « source » dit au Smart CRM que la personne vient de Smart TRAVEL.
+        const { data, error } = await base.auth.signUp({
+          email: adresse,
+          password: motDePasse,
+          options: { data: { nom: fiche?.nom ?? "", telephone: fiche?.telephone ?? "", source: "smarttravel" } },
+        });
         if (error) throw error;
         if (data.session) surConnecte();
         else if (data.user && data.user.identities && data.user.identities.length === 0) {
@@ -94,6 +114,17 @@ export function FormulaireConnexion({ surConnecte }: { surConnecte: () => void }
           </button>
         ))}
       </div>
+
+      {mode === "creation" ? (
+        <ChampsContact
+          valeur={contact}
+          surChangement={(v) => {
+            if (v.pays !== contact.pays) paysChoisi.current = true;
+            setContact(v);
+          }}
+          prefixe="co"
+        />
+      ) : null}
 
       <div>
         <label htmlFor="co-email" className="mb-1 block text-petit font-medium text-ink">

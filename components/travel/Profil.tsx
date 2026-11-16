@@ -7,8 +7,12 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { LogOut, Moon, Pencil, Sun } from "lucide-react";
 import { Bouton, Carte, Puce, TitreCarte } from "@/components/ui/base";
+import { Feuille } from "@/components/ui/Feuille";
+import { numeroLisible } from "@/lib/travel/contact";
 import { ecrire } from "@/lib/travel/devises";
+import { phraseSituation } from "@/lib/travel/paiement";
 import { DIPLOMES, destination as trouverDestination, nomProjet, paysDepart } from "@/lib/travel/pays";
+import { FormulaireContact } from "./FicheContact";
 import { useSession } from "./Session";
 
 function Ligne({ nom, valeur }: { nom: string; valeur: string }) {
@@ -26,6 +30,13 @@ export function Profil() {
   const routeur = useRouter();
   const [theme, setTheme] = useState<"dark" | "light">("dark");
   const [sortie, setSortie] = useState(false);
+  const [coordonnees, setCoordonnees] = useState(false);
+  const [situation, setSituation] = useState("");
+
+  // La phrase dépend de la date du jour : elle est écrite après l'affichage, dans le navigateur.
+  useEffect(() => {
+    setSituation(phraseSituation(s.abonnement ?? { acces: "EXPIRE", complet: false, niveau: 0, essaiFin: s.essaiFin, expireLe: null, completLe: null }, [], new Date()).texte);
+  }, [s.abonnement, s.essaiFin]);
 
   useEffect(() => {
     setTheme(document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark");
@@ -52,6 +63,34 @@ export function Profil() {
         <TitreCarte>Compte SMART</TitreCarte>
         <p className="truncate text-[15px] font-semibold text-ink">{s.email}</p>
         <p className="mt-1 text-petit text-ink-muted">Le même compte ouvre Smart Book et les autres Smart.</p>
+      </Carte>
+
+      <Carte>
+        <TitreCarte
+          droite={
+            <button type="button" onClick={() => setCoordonnees(true)} className="inline-flex min-h-[40px] items-center gap-1 text-petit font-medium text-green-700 underline">
+              <Pencil aria-hidden size={14} /> Modifier
+            </button>
+          }
+        >
+          Mes coordonnées
+        </TitreCarte>
+        <dl>
+          <Ligne nom="Nom" valeur={s.nom} />
+          <Ligne nom="WhatsApp" valeur={numeroLisible(s.telephone)} />
+        </dl>
+        <p className="mt-2 text-mention text-ink-muted">Notre équipe utilise ce numéro pour vous accompagner. Il n&apos;est ni vendu ni publié.</p>
+      </Carte>
+      <Feuille ouverte={coordonnees} surFermeture={() => setCoordonnees(false)} titre="Mes coordonnées" description="Votre nom et votre numéro WhatsApp, avec l'indicatif du pays.">
+        <FormulaireContact titreBouton="Enregistrer" surFini={() => setCoordonnees(false)} />
+      </Feuille>
+
+      <Carte>
+        <TitreCarte>Mon abonnement</TitreCarte>
+        {situation ? <p className="text-[15px] text-ink">{situation}</p> : null}
+        <Link href="/abonnement" className="bouton-or mt-3 inline-flex min-h-[46px] w-full items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
+          Voir les formules
+        </Link>
       </Carte>
 
       <Carte>

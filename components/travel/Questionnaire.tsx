@@ -388,7 +388,7 @@ export function Questionnaire({ modification = false }: { modification?: boolean
       </div>
       {etape === 4 && !s.userId ? <p className="mt-2 text-center text-mention text-ink-muted">Sans carte bancaire. Votre compte sert aussi sur Smart Book.</p> : null}
 
-      <Feuille ouverte={connexion} surFermeture={() => setConnexion(false)} titre="Mon compte SMART" description="Un seul compte pour tous les Smart. Vos réponses ne sont visibles que par vous.">
+      <Feuille ouverte={connexion} surFermeture={() => setConnexion(false)} titre="Mon compte SMART" description="Un seul compte pour tous les Smart. Vos réponses servent à préparer votre plan ; notre équipe peut vous écrire sur WhatsApp pour vous accompagner.">
         <FormulaireConnexion
           surConnecte={() => {
             setConnexion(false);
