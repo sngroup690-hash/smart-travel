@@ -1,0 +1,101 @@
+{
+  "code": "TR",
+  "nom": "Turquie",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Istanbul",
+  "accroche": "Un pays entre l'Europe et l'Asie dont l'État offre chaque année des bourses d'études complètes aux étudiants étrangers.",
+  "atouts": [
+    {
+      "titre": "Une bourse d'État qui couvre tout",
+      "texte": "La bourse Türkiye Bursları paie les frais de scolarité, le logement, l'assurance maladie, un billet d'avion, une année de cours de turc et une allocation mensuelle.",
+      "source": "https://www.turkiyeburslari.gov.tr/whyturkiyescholarships"
+    },
+    {
+      "titre": "Une année pour apprendre le turc",
+      "texte": "Les boursiers suivent d'abord un an de cours de turc gratuit avant leurs études. Les autres peuvent apprendre le turc dans un centre TÖMER d'université.",
+      "source": "https://www.turkiyeburslari.gov.tr/whyturkiyescholarships"
+    },
+    {
+      "titre": "Un logement pour les boursiers",
+      "texte": "En licence, les boursiers sont logés en cité universitaire pendant toutes leurs études. En master et en doctorat, la cité est garantie la première année, puis une aide au loyer est versée.",
+      "source": "https://www.turkiyeburslari.gov.tr/whyturkiyescholarships"
+    },
+    {
+      "titre": "Un avantage pour les anciens étudiants",
+      "texte": "Un étranger qui a vécu légalement au moins un an en Turquie au cours des trois dernières années, par exemple pour ses études, peut être dispensé de certaines conditions imposées à l'employeur pour son permis de travail.",
+      "source": "https://www.csgb.gov.tr/uigm/calisma-izni/calisma-izni-degerlendirme-kriterleri/"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "bourse",
+      "titre": "Bourse Türkiye Bursları",
+      "texte": "Pour les bacheliers et diplômés qui veulent faire une licence, un master ou un doctorat en Turquie. La candidature en ligne est gratuite et ouvre chaque année en début d'année. Tout est pris en charge, avec une allocation versée chaque mois.",
+      "chiffre": { "valeur": 6500, "devise": "TRY", "unite": "mois", "libelle": "Allocation mensuelle en licence (9 500 TRY en master, 13 000 TRY en doctorat)" },
+      "source": "https://www.turkiyeburslari.gov.tr/whyturkiyescholarships"
+    },
+    {
+      "type": "etudes",
+      "titre": "Admission payante dans une université",
+      "texte": "Pour un bachelier ou un diplômé admis dans une université publique ou privée turque, avec son inscription payée. Le visa étudiant se dépose en personne à Yaoundé, au centre Voya Visa, puis on demande le permis de séjour étudiant sur place.",
+      "chiffre": { "valeur": 3000000, "devise": "XAF", "unite": "total", "libelle": "Solde minimum demandé sur un compte ouvert depuis au moins 6 mois" },
+      "source": "https://voyavisa.com/cameroon-french/"
+    },
+    {
+      "type": "travail",
+      "titre": "Permis de travail avec un employeur turc",
+      "texte": "Le salarié dépose d'abord sa demande de visa de travail à Yaoundé ; l'employeur fait ensuite la demande de permis en ligne auprès du ministère du Travail. Le salaire ne peut pas être inférieur au salaire minimum.",
+      "chiffre": { "valeur": 33030, "devise": "TRY", "unite": "mois", "libelle": "Salaire minimum brut mensuel en 2026 (28 075,50 TRY net)" },
+      "source": "https://www.csgb.gov.tr/poco-pages/asgari-ucret/"
+    },
+    {
+      "type": "apres_etudes",
+      "titre": "Travailler après ses études en Turquie",
+      "texte": "Un ancien étudiant qui a vécu légalement au moins un an en Turquie au cours des trois dernières années peut être dispensé de la règle des cinq salariés turcs par étranger et du critère financier imposés à l'employeur. Les étudiants de master et de doctorat peuvent aussi obtenir un permis de travail pendant leurs études.",
+      "chiffre": null,
+      "source": "https://www.csgb.gov.tr/uigm/calisma-izni/calisma-izni-degerlendirme-kriterleri/"
+    },
+    {
+      "type": "langue",
+      "titre": "Cours de turc dans un centre TÖMER",
+      "texte": "Pour apprendre le turc dans un centre d'université ou une école autorisée par le ministère de l'Éducation. Le dossier de visa est celui des étudiants ; sur place, le permis de séjour pour cours de turc ne peut être accordé que deux fois.",
+      "chiffre": null,
+      "source": "https://www.goc.gov.tr/ikamet-izni-cesitleri"
+    }
+  ],
+  "metiers_recherches": [],
+  "bourses": [
+    {
+      "nom": "Türkiye Bursları (bourses du gouvernement turc)",
+      "organisme": "Présidence des Turcs de l'étranger et des communautés apparentées (YTB), gouvernement turc",
+      "niveaux": ["licence", "master", "doctorat"],
+      "couvre": "Frais de scolarité, logement en cité universitaire, assurance maladie, un billet d'avion (une seule fois), un an de cours de turc et une allocation mensuelle (6 500 TRY en licence, 9 500 TRY en master, 13 000 TRY en doctorat).",
+      "periode": "Candidature en ligne du 10 janvier au 20 février (calendrier publié sur le site officiel).",
+      "url": "https://www.turkiyeburslari.gov.tr/calendar"
+    }
+  ],
+  "prudence": [
+    "Pas d'e-Visa pour un passeport camerounais ordinaire : il faut un visa collé dans le passeport, déposé en personne à Yaoundé.",
+    "Le centre de visa demande 3 millions de F CFA sur un compte bancaire ouvert depuis au moins 6 mois, avec les relevés des 6 derniers mois, pour les études comme pour le tourisme.",
+    "Des agents vendent des inscriptions en université privée à partir de 1 500 USD par an en promettant surtout un titre de séjour. Vérifier que le diplôme sera reconnu avant de payer.",
+    "Le permis de séjour étudiant ne donne pas le droit de travailler : il faut un permis de travail demandé par l'employeur, et en licence seulement après la première année.",
+    "Pour embaucher un étranger, l'employeur doit en principe employer cinq Turcs pour chaque étranger et avoir un capital suffisant : peu d'entreprises le font. Un intermédiaire qui promet un permis sans employeur ment.",
+    "Les montants en livres turques (salaire minimum, frais de séjour) changent chaque 1er janvier."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Karak%C3%B6y_Mars_2013_01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Karak%C3%B6y_Mars_2013_01.jpg",
+      "auteur": "Arild Vågen",
+      "licence": "CC BY-SA 3.0",
+      "description": "Istanbul, un ferry au quai de Karaköy"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Cappadocia_Aerial_View_Landscape.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cappadocia_Aerial_View_Landscape.jpg",
+      "auteur": "Benh LIEU SONG (Flickr)",
+      "licence": "CC BY-SA 4.0",
+      "description": "La Cappadoce vue du ciel, près de Göreme"
+    }
+  ]
+}

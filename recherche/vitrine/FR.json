@@ -1,0 +1,109 @@
+{
+  "code": "FR",
+  "nom": "France",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Paris",
+  "accroche": "Étudier en français dans un pays aux universités réputées, avec un vrai chemin vers l'emploi après le master.",
+  "atouts": [
+    {
+      "titre": "Tout se passe en français",
+      "texte": "La procédure Études en France de Campus France Cameroun guide le candidat de l'inscription en ligne jusqu'au rendez-vous de visa, avec un entretien pédagogique sur place.",
+      "source": "https://www.cameroun.campusfrance.org/fr/vous-souhaitez-etudier-en-france-la-procedure-en-7-etapes"
+    },
+    {
+      "titre": "Travailler pendant les études",
+      "texte": "Le visa long séjour étudiant permet de travailler 964 heures par an, soit environ 20 heures par semaine.",
+      "source": "https://www.campusfrance.org/fr/visa-long-sejour-etudiant"
+    },
+    {
+      "titre": "Une caution de logement gratuite",
+      "texte": "Le titulaire d'un visa étudiant a droit à VISALE, une caution locative gratuite qui rassure le propriétaire.",
+      "source": "https://www.cameroun.campusfrance.org/fr/visale-la-caution-locative-gratuite-pour-les-etudiants"
+    },
+    {
+      "titre": "Un an pour chercher un emploi",
+      "texte": "Après un master obtenu en France, la carte « recherche d'emploi ou création d'entreprise » permet de rester un an pour trouver un travail ou créer une entreprise liée aux études.",
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "etudes",
+      "titre": "Études en France (Campus France)",
+      "texte": "Pour tout bachelier ou diplômé résidant au Cameroun qui veut étudier plus de 3 mois en France. Le dossier se fait en ligne à partir du 1er octobre, puis viennent l'entretien et un seul rendez-vous de visa chez TLScontact. Il faut prouver ses ressources pour toute l'année.",
+      "chiffre": { "valeur": 877.50, "devise": "EUR", "unite": "mois", "libelle": "Ressources à prouver par mois (demandes depuis le 1er août 2026)" },
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231"
+    },
+    {
+      "type": "apres_etudes",
+      "titre": "Carte recherche d'emploi ou création d'entreprise",
+      "texte": "Pour un étudiant qui a obtenu en France un master ou un diplôme équivalent. Il peut rester un an pour chercher un emploi lié à ses études ou créer son entreprise. La carte n'est pas renouvelable : avant la fin, il faut passer à une carte de salarié ou d'entrepreneur.",
+      "chiffre": { "valeur": 12, "devise": null, "unite": "mois_duree", "libelle": "Durée de la carte recherche d'emploi" },
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319"
+    },
+    {
+      "type": "travail",
+      "titre": "Contrat dans un métier en tension",
+      "texte": "Un employeur français peut recruter un travailleur hors Union européenne dans un métier de la liste régionale des métiers en tension sans publier l'offre au préalable. Il demande l'autorisation de travail en ligne, puis le salarié demande son visa. Le salaire ne peut pas être inférieur au SMIC.",
+      "chiffre": { "valeur": 1867.02, "devise": "EUR", "unite": "mois", "libelle": "SMIC mensuel brut (35 heures par semaine)" },
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300"
+    },
+    {
+      "type": "travail",
+      "titre": "Passeport talent : carte bleue européenne",
+      "texte": "Pour un diplômé de l'enseignement supérieur recruté depuis l'étranger sur un poste très qualifié et bien payé. C'est la voie « talent » accessible depuis le Cameroun ; la carte « talent - salarié qualifié » demande un master obtenu en France.",
+      "chiffre": { "valeur": 59373, "devise": "EUR", "unite": "an", "libelle": "Salaire brut annuel minimum de la carte bleue européenne" },
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922"
+    },
+    {
+      "type": "bourse",
+      "titre": "Bourses d'excellence Eiffel",
+      "texte": "Programme du ministère de l'Europe et des Affaires étrangères pour les meilleurs étudiants étrangers en master (29 ans au plus) et en doctorat (35 ans au plus). C'est l'établissement français qui dépose la candidature.",
+      "chiffre": null,
+      "source": "https://www.campusfrance.org/fr/eiffel"
+    }
+  ],
+  "metiers_recherches": [
+    { "nom": "Aide-soignant", "source": "https://www.info.gouv.fr/actualite/travailleurs-etrangers-la-liste-des-metiers-en-tension-actualisee" },
+    { "nom": "Infirmier", "source": "https://www.info.gouv.fr/actualite/travailleurs-etrangers-la-liste-des-metiers-en-tension-actualisee" },
+    { "nom": "Aide à domicile", "source": "https://www.info.gouv.fr/actualite/travailleurs-etrangers-la-liste-des-metiers-en-tension-actualisee" },
+    { "nom": "Soudeur", "source": "https://www.info.gouv.fr/actualite/travailleurs-etrangers-la-liste-des-metiers-en-tension-actualisee" },
+    { "nom": "Maçon", "source": "https://www.info.gouv.fr/actualite/travailleurs-etrangers-la-liste-des-metiers-en-tension-actualisee" },
+    { "nom": "Cuisinier", "source": "https://www.info.gouv.fr/actualite/travailleurs-etrangers-la-liste-des-metiers-en-tension-actualisee" },
+    { "nom": "Boucher", "source": "https://www.info.gouv.fr/actualite/travailleurs-etrangers-la-liste-des-metiers-en-tension-actualisee" },
+    { "nom": "Agent d'entretien de locaux", "source": "https://www.info.gouv.fr/actualite/travailleurs-etrangers-la-liste-des-metiers-en-tension-actualisee" }
+  ],
+  "bourses": [
+    {
+      "nom": "Programme de bourses d'excellence Eiffel",
+      "organisme": "Ministère de l'Europe et des Affaires étrangères, géré par Campus France",
+      "niveaux": ["master", "doctorat"],
+      "couvre": "Une bourse du gouvernement français pour suivre un master ou un doctorat diplômant dans un établissement français.",
+      "periode": "Appel 2027 ouvert le 2 octobre 2026 ; les établissements déposent les dossiers avant le 6 janvier 2027. L'étudiant doit d'abord contacter l'établissement pour connaître sa propre date limite.",
+      "url": "https://www.campusfrance.org/fr/eiffel"
+    }
+  ],
+  "prudence": [
+    "Depuis le 1er août 2026, il faut prouver 877,50 EUR par mois de ressources (615 EUR auparavant) : environ 10 530 EUR pour une année.",
+    "L'ambassade de France a renforcé les contrôles en 2026 après une forte hausse des faux documents, surtout pour les écoles privées. Un seul faux document fait tomber tout le dossier.",
+    "En cas de refus, les frais Campus France et les frais de visa ne sont pas remboursés.",
+    "La liste des métiers en tension change d'une région à l'autre : un métier retenu dans une région peut ne pas l'être dans une autre. Vérifier la région de l'employeur.",
+    "La carte « talent - salarié qualifié » est réservée aux personnes qui ont un master obtenu en France ; ne pas croire un intermédiaire qui la promet depuis le Cameroun."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Champ_de_Mars_from_the_Eiffel_Tower_-_July_2006_edit.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Champ_de_Mars_from_the_Eiffel_Tower_-_July_2006_edit.jpg",
+      "auteur": "Diliff, edited by Fir0002",
+      "licence": "CC BY 2.5",
+      "description": "Paris, le Champ-de-Mars vu depuis la tour Eiffel, avec les Invalides et la tour Montparnasse"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/3/38/Universite_Paris_I_Pantheon-Sorbonne.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Universite_Paris_I_Pantheon-Sorbonne.jpg",
+      "auteur": "Marie-Lan Nguyen",
+      "licence": "Public domain",
+      "description": "Paris, place du Panthéon, bâtiment des universités Panthéon-Sorbonne et Panthéon-Assas"
+    }
+  ]
+}

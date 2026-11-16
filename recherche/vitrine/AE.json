@@ -1,0 +1,144 @@
+{
+  "code": "AE",
+  "nom": "Émirats arabes unis",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Dubaï",
+  "accroche": "Un carrefour mondial où l'employeur paie le visa et où les diplômés peuvent venir chercher un emploi.",
+  "atouts": [
+    {
+      "titre": "Un visa pour chercher un emploi",
+      "texte": "Les diplômés qualifiés peuvent obtenir un visa de visite de 60, 90 ou 120 jours pour chercher un emploi sur place, sans parrain.",
+      "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Visit-visa/jobseeker-visit-visa"
+    },
+    {
+      "titre": "Recrutement sans frais pour le salarié",
+      "texte": "La loi interdit de faire payer les frais de recrutement au travailleur : le voyage et la résidence sont à la charge de l'employeur, et le passeport reste au salarié.",
+      "source": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-rights"
+    },
+    {
+      "titre": "Des démarches de travail rapides",
+      "texte": "Le guichet unique « Work Bundle » regroupe permis de travail, résidence, visite médicale et empreintes : le gouvernement annonce 5 jours ouvrables au lieu de 30.",
+      "source": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits"
+    },
+    {
+      "titre": "Six mois après le diplôme",
+      "texte": "Un étudiant étranger peut rester 180 jours aux Émirats après la fin de ses études.",
+      "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64"
+    },
+    {
+      "titre": "Des bourses de recherche généreuses",
+      "texte": "Khalifa University, à Abou Dabi, propose aux doctorants étrangers des bourses avec frais de scolarité payés et allocation mensuelle.",
+      "source": "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "travail",
+      "titre": "Visa de recherche d'emploi",
+      "texte": "Pour les titulaires d'une licence classés dans les niveaux professionnels 1 à 3 du ministère des Ressources humaines, ou diplômés depuis moins de 2 ans d'une des 500 meilleures universités du monde. Un seul voyage, sans parrain, avec une garantie remboursable de 1 000 AED.",
+      "chiffre": { "valeur": 120, "devise": null, "unite": "jour", "libelle": "Jours au plus pour chercher un emploi (60, 90 ou 120 au choix)" },
+      "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Visit-visa/jobseeker-visit-visa"
+    },
+    {
+      "type": "travail",
+      "titre": "Visa de travail standard",
+      "texte": "Pour un salarié recruté par une entreprise des Émirats. L'employeur demande le permis de travail et la résidence et en paie les frais.",
+      "chiffre": { "valeur": 2, "devise": null, "unite": "annees", "libelle": "Durée du visa de travail, renouvelable" },
+      "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/residence-visa-for-working-in-the-uae"
+    },
+    {
+      "type": "bourse",
+      "titre": "Doctorat financé à Khalifa University",
+      "texte": "Pour les doctorants étrangers à plein temps, classés selon leur dossier. Les meilleurs niveaux couvrent les frais de scolarité, le billet d'avion, l'assurance et les frais de visa, avec un engagement de travailler ensuite pour l'université ou une entité désignée.",
+      "chiffre": { "valeur": 20000, "devise": "AED", "unite": "mois", "libelle": "Allocation mensuelle de base des doctorants boursiers (page de 2023)" },
+      "source": "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students"
+    },
+    {
+      "type": "bourse",
+      "titre": "Licence en intelligence artificielle à MBZUAI",
+      "texte": "Université d'Abou Dabi ouverte à toutes les nationalités. Pour la rentrée d'automne 2027, les frais de scolarité et le « cost of attendance » (frais liés aux études, selon l'université) sont entièrement couverts par la bourse.",
+      "chiffre": { "valeur": 45000, "devise": "USD", "unite": "an", "libelle": "Frais de scolarité annuels couverts par la bourse" },
+      "source": "https://mbzuai.ac.ae/admissions/"
+    },
+    {
+      "type": "bourse",
+      "titre": "Bourse de doctorat de l'Université des Émirats",
+      "texte": "Ouverte à toutes les nationalités, pour une moyenne de master d'au moins 3,5 sur 4 et un sujet dans un secteur prioritaire (énergie, santé, eau, espace…). Frais de scolarité payés et allocation mensuelle pendant 4 ans.",
+      "chiffre": null,
+      "source": "https://www.uaeu.ac.ae/en/cgs/phd_scholarship_all.shtml"
+    },
+    {
+      "type": "apres_etudes",
+      "titre": "Rester après le diplôme",
+      "texte": "La résidence d'étudiant suit la durée du programme, puis l'ancien étudiant peut rester sur place pour chercher un emploi.",
+      "chiffre": { "valeur": 180, "devise": null, "unite": "jour", "libelle": "Jours de séjour autorisés après la fin des études" },
+      "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64"
+    },
+    {
+      "type": "voyage",
+      "titre": "Visa de tourisme de 5 ans",
+      "texte": "Entrées multiples, 90 jours par visite, sans parrain, pour toutes les nationalités, avec une assurance de 180 jours et un billet de retour.",
+      "chiffre": { "valeur": 4000, "devise": "USD", "unite": "total", "libelle": "Solde bancaire exigé pendant les 6 derniers mois" },
+      "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/tourist-visa"
+    }
+  ],
+  "metiers_recherches": [],
+  "bourses": [
+    {
+      "nom": "Graduate Scholarship for International Students",
+      "organisme": "Khalifa University of Science and Technology (Abou Dabi)",
+      "niveaux": ["master", "doctorat"],
+      "couvre": "Selon le niveau attribué : frais de scolarité (en totalité, 75 % ou 50 %), allocation mensuelle pour les doctorants, livres, logement universitaire pour certains, assurance maladie, billets d'avion, frais de visa.",
+      "periode": "Étudiée avec la candidature d'admission, sans dossier séparé ; dates fixées par l'université.",
+      "url": "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students"
+    },
+    {
+      "nom": "PhD Scholarship (All Nationalities)",
+      "organisme": "United Arab Emirates University",
+      "niveaux": ["doctorat"],
+      "couvre": "Frais de scolarité, allocation mensuelle, assurance maladie si besoin, pendant 4 ans.",
+      "periode": "Même date limite que la candidature au doctorat.",
+      "url": "https://www.uaeu.ac.ae/en/cgs/phd_scholarship_all.shtml"
+    },
+    {
+      "nom": "Bourse de licence MBZUAI",
+      "organisme": "Mohamed bin Zayed University of Artificial Intelligence",
+      "niveaux": ["licence"],
+      "couvre": "Frais de scolarité et « cost of attendance » entièrement couverts pour la rentrée d'automne 2027 ; certaines bourses ajoutent une allocation pour la vie courante.",
+      "periode": "Rentrée à la mi-août 2027 ; examen de sélection puis candidature en ligne.",
+      "url": "https://mbzuai.ac.ae/admissions/"
+    }
+  ],
+  "prudence": [
+    "Depuis septembre 2025, des médias annoncent une suspension des nouveaux visas de visite et de travail pour les Camerounais. Le consulat du Cameroun à Dubaï a démenti et aucun texte officiel n'a été publié : se faire confirmer par écrit que le visa peut être obtenu avant de payer quoi que ce soit.",
+    "Les Émirats n'ont pas d'ambassade au Cameroun : l'ambassadeur réside à Abuja. De toute façon, les ambassades ne délivrent pas de visa de tourisme : tous les visas sont demandés par un parrain aux Émirats.",
+    "Un recruteur qui fait payer le visa, le billet ou des frais de placement enfreint la loi. La confiscation du passeport est interdite.",
+    "Méfiance face aux offres de « femme de ménage », « aide à domicile » ou « agent de sécurité » publiées sur les réseaux sociaux : le ministère demande de passer uniquement par les bureaux de recrutement agréés.",
+    "Aucun salaire minimum général n'est publié pour les étrangers : le salaire est celui de l'offre signée, à garder précieusement.",
+    "Chaque jour de séjour au-delà du visa coûte 50 AED d'amende.",
+    "Sans bourse, les études coûtent très cher (exemple : 45 000 dollars par an de frais de scolarité en licence à MBZUAI)."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Dubai_Skyline_mit_Burj_Khalifa_%2818241030269%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(18241030269).jpg",
+      "auteur": "Tim Reckmann from Hamm, Deutschland",
+      "licence": "CC BY 2.0",
+      "description": "Dubaï, les tours du centre-ville et la Burj Khalifa"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sheikh_Zayed_Grand_Mosque_%40_Abu_Dhabi_%2815856602738%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_Grand_Mosque_@_Abu_Dhabi_(15856602738).jpg",
+      "auteur": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "description": "Abou Dabi, la grande mosquée Cheikh Zayed"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/9/91/Abu_Dhabi_Corniche_skyline.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Corniche_skyline.jpg",
+      "auteur": "AdnanDekedek",
+      "licence": "CC BY-SA 4.0",
+      "description": "Abou Dabi, les tours vues depuis la Corniche"
+    }
+  ]
+}

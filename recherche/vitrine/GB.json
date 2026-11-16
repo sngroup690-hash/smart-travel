@@ -1,0 +1,109 @@
+{
+  "code": "GB",
+  "nom": "Royaume-Uni",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Londres",
+  "accroche": "Un grand marché de l'emploi en anglais, avec des portes ouvertes aux soignants et aux profils très qualifiés.",
+  "atouts": [
+    {
+      "titre": "Un visa dédié aux soignants",
+      "texte": "Le Health and Care Worker visa permet aux médecins, infirmiers et autres professionnels de santé qualifiés de travailler pour le NHS, ses fournisseurs ou le secteur social pour adultes. Il est moins cher que le visa de travail général et dispense de la surtaxe santé.",
+      "source": "https://www.gov.uk/health-care-worker-visa"
+    },
+    {
+      "titre": "Une porte pour les talents",
+      "texte": "Le Global Talent visa s'adresse aux leaders ou futurs leaders de la recherche, des arts et de la culture, et du numérique. Il se demande avec une recommandation d'un organisme agréé ou un prix reconnu, sans offre d'emploi.",
+      "source": "https://www.gov.uk/global-talent"
+    },
+    {
+      "titre": "Un salaire minimum élevé",
+      "texte": "Depuis avril 2026, le salaire minimum national est de 12,71 GBP de l'heure à partir de 21 ans. Il passera à 13,21 GBP en avril 2027.",
+      "source": "https://www.gov.uk/national-minimum-wage-rates"
+    },
+    {
+      "titre": "Visiter jusqu'à six mois",
+      "texte": "Le Standard Visitor visa couvre le tourisme, la famille, les affaires et les cours de 6 mois au plus, pour un séjour de 6 mois au plus.",
+      "source": "https://www.gov.uk/standard-visitor"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "travail",
+      "titre": "Health and Care Worker visa",
+      "texte": "Pour un médecin, un infirmier, une sage-femme ou un autre professionnel de santé qualifié qui a une offre d'un employeur agréé du secteur. Depuis le Cameroun, seule la candidature directe à une annonce précise est possible : aucune agence n'a le droit de recruter des soignants au Cameroun.",
+      "chiffre": null,
+      "source": "https://www.gov.uk/health-care-worker-visa"
+    },
+    {
+      "type": "travail",
+      "titre": "Skilled Worker visa",
+      "texte": "Pour un métier de niveau licence ou plus, avec une offre d'un employeur agréé et un anglais de niveau B2. Le salaire doit atteindre le seuil général ou le salaire de référence du métier s'il est plus haut. Ce visa n'est pas touché par le frein aux visas pour les Camerounais.",
+      "chiffre": { "valeur": 41700, "devise": "GBP", "unite": "an", "libelle": "Salaire annuel minimum habituel du Skilled Worker visa" },
+      "source": "https://www.gov.uk/skilled-worker-visa/your-job"
+    },
+    {
+      "type": "travail",
+      "titre": "Salaire minimum national",
+      "texte": "Tout salarié de 21 ans et plus doit être payé au moins ce taux horaire depuis avril 2026. Le taux annoncé pour avril 2027 est de 13,21 GBP.",
+      "chiffre": { "valeur": 12.71, "devise": "GBP", "unite": "heure", "libelle": "Salaire minimum (National Living Wage, 21 ans et plus)" },
+      "source": "https://www.gov.uk/national-minimum-wage-rates"
+    },
+    {
+      "type": "travail",
+      "titre": "Global Talent visa",
+      "texte": "Pour un chercheur, un artiste ou un spécialiste du numérique reconnu ou prometteur. Pas besoin d'employeur : il faut d'abord obtenir une recommandation (endorsement), sauf si l'on a gagné un prix figurant sur la liste officielle.",
+      "chiffre": { "valeur": 766, "devise": "GBP", "unite": "total", "libelle": "Coût de la demande (recommandation et visa)" },
+      "source": "https://www.gov.uk/global-talent"
+    },
+    {
+      "type": "langue",
+      "titre": "Visa court pour apprendre l'anglais",
+      "texte": "Pour suivre un cours d'anglais de plus de 6 mois et de 11 mois au plus (Short-term study visa). Ce visa n'est pas touché par le frein aux visas, mais il ne permet ni de travailler, ni de prolonger, ni de venir en famille.",
+      "chiffre": { "valeur": 11, "devise": null, "unite": "mois_duree", "libelle": "Durée maximale du cours d'anglais" },
+      "source": "https://www.gov.uk/visa-to-study-english"
+    },
+    {
+      "type": "voyage",
+      "titre": "Standard Visitor visa",
+      "texte": "Pour le tourisme, la visite à la famille et les voyages d'affaires. Les Camerounais doivent demander ce visa avant le départ ; l'autorisation électronique ETA ne les concerne pas.",
+      "chiffre": { "valeur": 135, "devise": "GBP", "unite": "total", "libelle": "Prix du visa pour un séjour de 6 mois au plus" },
+      "source": "https://www.gov.uk/standard-visitor"
+    }
+  ],
+  "metiers_recherches": [
+    { "nom": "Technicien de laboratoire", "source": "https://www.gov.uk/government/publications/skilled-worker-visa-temporary-shortage-list/skilled-worker-visa-temporary-shortage-list" },
+    { "nom": "Technicien en électricité et électronique", "source": "https://www.gov.uk/government/publications/skilled-worker-visa-temporary-shortage-list/skilled-worker-visa-temporary-shortage-list" },
+    { "nom": "Technicien en ingénierie", "source": "https://www.gov.uk/government/publications/skilled-worker-visa-temporary-shortage-list/skilled-worker-visa-temporary-shortage-list" },
+    { "nom": "Technicien d'exploitation informatique", "source": "https://www.gov.uk/government/publications/skilled-worker-visa-temporary-shortage-list/skilled-worker-visa-temporary-shortage-list" },
+    { "nom": "Analyste de données", "source": "https://www.gov.uk/government/publications/skilled-worker-visa-temporary-shortage-list/skilled-worker-visa-temporary-shortage-list" },
+    { "nom": "Soudeur", "source": "https://www.gov.uk/government/publications/skilled-worker-visa-temporary-shortage-list/skilled-worker-visa-temporary-shortage-list" },
+    { "nom": "Électricien", "source": "https://www.gov.uk/government/publications/skilled-worker-visa-temporary-shortage-list/skilled-worker-visa-temporary-shortage-list" },
+    { "nom": "Plombier et chauffagiste", "source": "https://www.gov.uk/government/publications/skilled-worker-visa-temporary-shortage-list/skilled-worker-visa-temporary-shortage-list" },
+    { "nom": "Mécanicien automobile", "source": "https://www.gov.uk/government/publications/skilled-worker-visa-temporary-shortage-list/skilled-worker-visa-temporary-shortage-list" },
+    { "nom": "Installateur en climatisation et froid", "source": "https://www.gov.uk/government/publications/skilled-worker-visa-temporary-shortage-list/skilled-worker-visa-temporary-shortage-list" }
+  ],
+  "bourses": [],
+  "prudence": [
+    "Porte fermée : depuis le 26 mars 2026, le Royaume-Uni refuse toute demande de Student visa déposée hors du pays par un ressortissant camerounais (« visa brake »), même avec un CAS valide. Les frais sont perdus. La mesure est revue régulièrement, sans date de fin annoncée.",
+    "À cause de ce frein, les études au Royaume-Uni, les bourses d'études (Chevening, Commonwealth) et le Graduate visa qui suit les études ne sont pas accessibles aux Camerounais pour le moment.",
+    "Le recrutement d'aides à domicile et d'aides-soignants depuis l'étranger est fermé depuis le 22 juillet 2025 : ces métiers ne servent plus qu'aux personnes déjà au Royaume-Uni.",
+    "Le Cameroun est sur la liste rouge du recrutement en santé : aucune agence n'a le droit d'y recruter des soignants. Un « certificat de parrainage » vendu contre de l'argent est une arnaque ; l'employeur n'a pas le droit de faire payer ces frais.",
+    "La liste des métiers en pénurie (Temporary Shortage List) est temporaire et concerne des emplois de niveau intermédiaire avec des salaires minimums propres à chaque métier : la vérifier avant toute démarche."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/4/44/Tower_Bridge_London_Feb_2006.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_London_Feb_2006.jpg",
+      "auteur": "Diliff",
+      "licence": "CC BY-SA 3.0",
+      "description": "Londres, le Tower Bridge sur la Tamise"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Radcliffe_Camera,_Oxford_-_Oct_2006.jpg",
+      "auteur": "Diliff",
+      "licence": "CC BY 2.5",
+      "description": "Oxford, la Radcliffe Camera vue depuis la tour de l'église St Mary"
+    }
+  ]
+}

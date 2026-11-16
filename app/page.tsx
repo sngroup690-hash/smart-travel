@@ -1,10 +1,17 @@
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, Briefcase, Camera, GraduationCap, Languages, ListChecks, MapPinned, ShieldAlert, Wallet } from "lucide-react";
-import { Logo, NOM } from "@/components/travel/Coque";
+import { NOM } from "@/components/travel/Coque";
 import { Drapeau } from "@/components/travel/Drapeau";
+import { Compteur, Reveler } from "@/components/travel/vitrine/Animations";
+import { EnTetePublic } from "@/components/travel/vitrine/Coque";
+import { CartePays, TitreAnime } from "@/components/travel/vitrine/Elements";
+import css from "@/components/travel/vitrine/animations.module.css";
 import { DESTINATIONS } from "@/lib/travel/pays";
+import { lireDestinationsPubliques, totaux } from "@/lib/travel/vitrine";
 
-// Page d'accueil publique : ce que fait Smart TRAVEL, puis le questionnaire.
+// Page d'accueil publique : ce que fait Smart TRAVEL, les destinations et leurs offres d'emploi en direct, puis le questionnaire.
+// Refaite au plus toutes les dix minutes (compteurs d'offres).
+export const revalidate = 600;
 
 const PROJETS = [
   { Icone: GraduationCap, nom: "Étudier", detail: "Admission, preuve de fonds, visa étudiant, bourses." },
@@ -29,29 +36,27 @@ const ETAPES = [
 const QUESTIONS = [
   { q: "Smart TRAVEL garantit-il le visa ?", r: "Non, et personne ne le peut. La décision appartient au consulat. Smart TRAVEL vous donne les règles officielles, les montants exacts et l'ordre des démarches, pour déposer un dossier complet et éviter les erreurs qui coûtent un refus." },
   { q: "D'où viennent les montants affichés ?", r: "Des portails officiels d'immigration, des ambassades et des centres de visas. Chaque montant porte le lien de sa source et sa date de vérification. Quand un chiffre n'est pas confirmé, nous l'écrivons au lieu de l'inventer." },
-  { q: "Combien ça coûte ?", r: "Les 7 premiers jours sont gratuits, sans carte bancaire. Ensuite, votre score et les deux premières étapes restent gratuits ; l'abonnement ouvre tout le reste et se paie par Mobile Money ou par carte." },
+  { q: "Combien ça coûte ?", r: "Les 7 premiers jours sont gratuits, sans carte bancaire. Ensuite, votre score et les premières étapes restent gratuits. La formule Essentiel (1 000 FCFA par mois) ouvre tout votre dossier de départ et le conseiller ; la formule Complet (1 500 FCFA par mois) ajoute l'emploi, le CV, les langues et le guide de chaque destination. Paiement par Mobile Money." },
   { q: "Êtes-vous une agence de voyage ou un agent d'immigration ?", r: "Non. Smart TRAVEL est un assistant d'information et d'organisation. Vous faites vos démarches vous-même, directement auprès des services officiels, sans intermédiaire à payer." },
 ];
 
-export default function PageAccueil() {
+export default async function PageAccueil() {
+  const destinations = await lireDestinationsPubliques();
+  const t = totaux(destinations);
+  // La bande défile sans fin : la liste est écrite deux fois (la seconde est cachée aux lecteurs d'écran).
+  const bande = destinations.length ? destinations : [];
   return (
     <div className="mx-auto w-full max-w-[1080px] px-4 pb-16">
-      <header className="flex items-center justify-between gap-3 py-4 pt-safe">
-        <span className="flex items-center gap-2">
-          <Logo taille={36} />
-          <span className="font-titre text-[17px] font-semibold text-ink">{NOM}</span>
-        </span>
-        <Link href="/accueil" className="inline-flex min-h-[44px] items-center rounded-champ border border-line px-4 text-petit font-semibold text-ink hover:border-green-600">
-          Mon espace
-        </Link>
-      </header>
+      <div className="-mx-4">
+        <EnTetePublic />
+      </div>
 
       <section className="grid items-center gap-8 py-8 lg:grid-cols-[1.1fr_0.9fr] lg:py-16">
         <div className="flex flex-col gap-5">
           <p className="inline-flex w-fit items-center gap-2 rounded-full border border-line px-3 py-1 text-mention text-ink-muted">
             <BadgeCheck aria-hidden size={14} className="text-green-700" /> Montants officiels, vérifiés et datés
           </p>
-          <h1 className="titre-lueur text-[34px] leading-[1.08] lg:text-[52px]">Votre projet à l&apos;étranger, étape par étape.</h1>
+          <TitreAnime texte="Votre projet à l'étranger, étape par étape." className="font-titre text-[34px] font-bold leading-[1.08] text-ink lg:text-[52px]" />
           <p className="max-w-[52ch] text-[17px] leading-relaxed text-ink-muted">
             Études, travail, séjour linguistique ou voyage : {NOM} vous dit ce qu&apos;il faut réunir, combien cela coûte vraiment et où aller dans votre ville. Sans intermédiaire.
           </p>
@@ -61,6 +66,15 @@ export default function PageAccueil() {
             </Link>
             <span className="text-petit text-ink-muted">7 jours gratuits, sans carte bancaire.</span>
           </div>
+          {t.offres > 0 ? (
+            <Link href="/destinations" className="inline-flex w-fit flex-wrap items-center gap-2 rounded-full border border-line px-4 py-2 text-petit text-ink-muted hover:border-green-600">
+              <span className={`inline-block h-2 w-2 rounded-full bg-green-600 ${css.direct}`} aria-hidden />
+              <span className="font-titre text-[16px] font-bold text-ink">
+                <Compteur valeur={t.offres} />
+              </span>
+              offres d&apos;emploi réelles en ce moment, dans {t.pays} pays
+            </Link>
+          ) : null}
         </div>
 
         <div className="billet overflow-hidden rounded-carte" aria-hidden>
@@ -99,7 +113,7 @@ export default function PageAccueil() {
         </div>
       </section>
 
-      <section aria-labelledby="titre-projets" className="py-8">
+      <Reveler comme="section" aria-labelledby="titre-projets" className="py-8">
         <h2 id="titre-projets" className="mb-4 text-[22px] text-ink">
           Quel que soit votre projet
         </h2>
@@ -114,23 +128,45 @@ export default function PageAccueil() {
             </li>
           ))}
         </ul>
-      </section>
+      </Reveler>
 
       <section aria-labelledby="titre-destinations" className="py-8">
-        <h2 id="titre-destinations" className="mb-4 text-[22px] text-ink">
-          Les destinations ouvertes
-        </h2>
-        <ul className="flex flex-wrap gap-2">
-          {DESTINATIONS.map((d) => (
-            <li key={d.code} className="carte inline-flex min-h-[44px] items-center gap-2 rounded-full px-4 text-petit font-medium text-ink">
-              <Drapeau code={d.code} /> {d.nom}
-            </li>
-          ))}
-        </ul>
+        <Reveler className="mb-4 flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <h2 id="titre-destinations" className="text-[22px] text-ink">
+              {t.pays || DESTINATIONS.length} destinations, des opportunités réelles
+            </h2>
+            <p className="mt-1 text-petit text-ink-muted">Bourses officielles, métiers qui recrutent, offres d&apos;emploi en direct : touchez un pays pour tout voir.</p>
+          </div>
+          <Link href="/destinations" className="inline-flex min-h-[44px] items-center gap-1 text-petit font-semibold text-green-700 underline">
+            Toutes les destinations <ArrowRight aria-hidden size={15} />
+          </Link>
+        </Reveler>
+        {bande.length ? (
+          <div className="relative -mx-4 overflow-hidden [mask-image:linear-gradient(90deg,transparent,#000_6%,#000_94%,transparent)]">
+            <ul className={`${css.bande} gap-3 px-4 py-1`} style={{ ["--duree" as string]: `${Math.max(40, bande.length * 6)}s` }}>
+              {[...bande, ...bande].map((d, i) => (
+                <li key={`${d.code}-${i}`} aria-hidden={i >= bande.length} className="w-[240px] shrink-0 sm:w-[270px]">
+                  <CartePays d={d} priorite={i < 4} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : (
+          <ul className="flex flex-wrap gap-2">
+            {DESTINATIONS.map((d) => (
+              <li key={d.code}>
+                <Link href={`/destinations/${d.code.toLowerCase()}`} className="carte inline-flex min-h-[44px] items-center gap-2 rounded-full px-4 text-petit font-medium text-ink hover:border-green-600">
+                  <Drapeau code={d.code} /> {d.nom}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        )}
         <p className="mt-3 text-petit text-ink-muted">Au départ du Cameroun, de la Côte d&apos;Ivoire, du Sénégal, de la RD Congo, du Bénin, du Togo, du Mali, du Burkina Faso, de la Guinée, du Gabon, du Congo et d&apos;autres pays.</p>
       </section>
 
-      <section aria-labelledby="titre-atouts" className="py-8">
+      <Reveler comme="section" aria-labelledby="titre-atouts" className="py-8">
         <h2 id="titre-atouts" className="mb-4 text-[22px] text-ink">
           Ce que vous trouvez à l&apos;intérieur
         </h2>
@@ -147,9 +183,9 @@ export default function PageAccueil() {
             </li>
           ))}
         </ul>
-      </section>
+      </Reveler>
 
-      <section aria-labelledby="titre-etapes" className="py-8">
+      <Reveler comme="section" aria-labelledby="titre-etapes" className="py-8">
         <h2 id="titre-etapes" className="mb-4 text-[22px] text-ink">
           Comment ça marche
         </h2>
@@ -164,9 +200,9 @@ export default function PageAccueil() {
             </li>
           ))}
         </ol>
-      </section>
+      </Reveler>
 
-      <section aria-labelledby="titre-questions" className="py-8">
+      <Reveler comme="section" aria-labelledby="titre-questions" className="py-8">
         <h2 id="titre-questions" className="mb-4 text-[22px] text-ink">
           Questions fréquentes
         </h2>
@@ -183,15 +219,15 @@ export default function PageAccueil() {
             </details>
           ))}
         </div>
-      </section>
+      </Reveler>
 
-      <section className="carte-phare mt-6 flex flex-col items-center gap-4 rounded-carte px-5 py-10 text-center">
+      <Reveler comme="section" className="carte-phare mt-6 flex flex-col items-center gap-4 rounded-carte px-5 py-10 text-center">
         <h2 className="titre-lueur max-w-[22ch] text-[28px]">Savoir où vous en êtes prend cinq minutes.</h2>
         <Link href="/bienvenue" className="bouton-vert inline-flex min-h-[54px] items-center justify-center gap-2 rounded-champ px-6 text-[16px] font-semibold">
           Commencer maintenant <ArrowRight aria-hidden size={18} />
         </Link>
         <p className="text-petit text-ink-muted">Gratuit pendant 7 jours. Votre compte sert aussi sur Smart Book.</p>
-      </section>
+      </Reveler>
 
       <footer className="mt-10 flex flex-col gap-1 border-t border-line pt-6 text-mention text-ink-muted">
         <p>{NOM} informe et accompagne. Il ne remplace ni un consulat, ni un avocat, et ne vend aucun visa.</p>

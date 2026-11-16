@@ -1,0 +1,126 @@
+{
+  "code": "AU",
+  "nom": "Australie",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Sydney",
+  "accroche": "Un pays anglophone qui sélectionne ses travailleurs qualifiés par points et laisse ses diplômés travailler après leurs études.",
+  "atouts": [
+    {
+      "titre": "Des visas qualifiés sans employeur",
+      "texte": "Les visas à points (Skilled Independent 189, Skilled Nominated 190, Skilled Work Regional 491) se préparent depuis l'étranger : métier sur la liste, évaluation des compétences, test d'anglais, puis invitation.",
+      "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested"
+    },
+    {
+      "titre": "Un salaire minimum élevé",
+      "texte": "Depuis le 1er juillet 2026, le salaire minimum national est de 26,44 AUD de l'heure, soit 1 004,90 AUD pour une semaine de 38 heures.",
+      "source": "https://www.fairwork.gov.au/about-us/workplace-laws/annual-wage-review/annual-wage-review-2026"
+    },
+    {
+      "titre": "Travailler après le diplôme",
+      "texte": "Le Temporary Graduate visa (485) permet aux diplômés d'une université australienne de rester et travailler de 18 mois à 3 ans selon le diplôme.",
+      "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485"
+    },
+    {
+      "titre": "Des doctorats financés",
+      "texte": "Le Research Training Program finance des étudiants étrangers en master de recherche et en doctorat : exonération des frais de scolarité et allocation de vie, attribuées par les universités.",
+      "source": "https://www.education.gov.au/research-block-grants/research-training-program"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "travail",
+      "titre": "Visas qualifiés à points (189, 190, 491)",
+      "texte": "Pour un professionnel de moins de 45 ans dont le métier figure sur la liste, avec une évaluation de compétences positive, un bon anglais et au moins 65 points. Le 190 (permanent) et le 491 (5 ans en région) demandent en plus la nomination d'un État.",
+      "chiffre": null,
+      "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested"
+    },
+    {
+      "type": "travail",
+      "titre": "Visa Skills in Demand (482)",
+      "texte": "Pour un professionnel parrainé par un employeur australien, avec au moins un an d'expérience. Le salaire proposé doit atteindre le seuil en vigueur depuis le 1er juillet 2026.",
+      "chiffre": { "valeur": 79423, "devise": "AUD", "unite": "an", "libelle": "Salaire annuel minimum du volet Core Skills" },
+      "source": "https://immi.homeaffairs.gov.au/news-media/archive/article?itemId=1416"
+    },
+    {
+      "type": "travail",
+      "titre": "Salaire minimum national",
+      "texte": "Taux horaire minimum d'un salarié à temps plein depuis le 1er juillet 2026 (1 004,90 AUD par semaine de 38 heures). Les conventions de branche fixent souvent des taux plus élevés.",
+      "chiffre": { "valeur": 26.44, "devise": "AUD", "unite": "heure", "libelle": "Salaire minimum national" },
+      "source": "https://www.fairwork.gov.au/about-us/workplace-laws/annual-wage-review/annual-wage-review-2026"
+    },
+    {
+      "type": "etudes",
+      "titre": "Student visa (500)",
+      "texte": "Pour une personne inscrite à un cours avec une confirmation d'inscription (CoE). Tout se fait en ligne. Il faut un bon anglais, une assurance santé étudiante et prouver ses frais de vie, de scolarité et de voyage. Pendant les cours, on peut travailler 48 heures par quinzaine.",
+      "chiffre": { "valeur": 29710, "devise": "AUD", "unite": "an", "libelle": "Frais de vie à prouver pour 12 mois (hors scolarité et voyage)" },
+      "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    {
+      "type": "apres_etudes",
+      "titre": "Temporary Graduate visa (485)",
+      "texte": "Pour un diplômé d'une formation australienne admissible. Il peut vivre et travailler en Australie sans employeur parrain pendant une durée qui dépend de son diplôme.",
+      "chiffre": { "valeur": 3, "devise": null, "unite": "annees", "libelle": "Durée maximale (de 18 mois à 3 ans selon le diplôme)" },
+      "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485"
+    },
+    {
+      "type": "bourse",
+      "titre": "Research Training Program",
+      "texte": "Pour un étudiant étranger admis en master de recherche ou en doctorat. L'université peut payer ses frais de scolarité et lui verser une allocation de vie. Les places pour les étrangers sont limitées et attribuées sur concours.",
+      "chiffre": { "valeur": 34315, "devise": "AUD", "unite": "an", "libelle": "Allocation de base à temps plein en 2026" },
+      "source": "https://www.education.gov.au/research-block-grants/research-training-program"
+    },
+    {
+      "type": "voyage",
+      "titre": "Visitor visa (600)",
+      "texte": "Pour le tourisme, la famille ou un court voyage d'affaires. La demande se fait entièrement en ligne. Le volet tourisme permet de rester jusqu'à 12 mois ; il est interdit de travailler.",
+      "chiffre": { "valeur": 12, "devise": null, "unite": "mois_duree", "libelle": "Durée maximale du séjour touristique" },
+      "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+    }
+  ],
+  "metiers_recherches": [
+    { "nom": "Infirmier diplômé", "source": "https://www.jobsandskills.gov.au/sites/default/files/2025-10/2025_osl_additional_insights_report.pdf" },
+    { "nom": "Médecin généraliste", "source": "https://www.jobsandskills.gov.au/sites/default/files/2025-10/2025_osl_additional_insights_report.pdf" },
+    { "nom": "Chirurgien", "source": "https://www.jobsandskills.gov.au/sites/default/files/2025-10/2025_osl_additional_insights_report.pdf" },
+    { "nom": "Métiers du soin aux personnes", "source": "https://www.jobsandskills.gov.au/sites/default/files/2025-10/2025%20OSL%20Key%20Findings%20Report.pdf" }
+  ],
+  "bourses": [
+    {
+      "nom": "Research Training Program (RTP)",
+      "organisme": "Département de l'Éducation du gouvernement australien, bourses attribuées par les universités",
+      "niveaux": ["master de recherche", "doctorat"],
+      "couvre": "Exonération des frais de scolarité, allocation de vie (34 315 AUD par an au taux de base en 2026) et parfois des frais annexes.",
+      "periode": "Selon le calendrier de chaque université ; candidature auprès de l'université choisie.",
+      "url": "https://www.education.gov.au/research-block-grants/research-training-program"
+    }
+  ],
+  "prudence": [
+    "Il n'y a pas d'ambassade d'Australie au Cameroun : le pays dépend du Haut-commissariat au Nigeria. La biométrie peut obliger à voyager au Nigeria ou au Ghana.",
+    "Depuis le 2 octobre 2026, la famille ne peut plus être incluse dans une demande de Student visa, sauf exceptions (doctorat notamment). Une demande familiale non exemptée est rejetée.",
+    "Le Student visa coûte 2 500 AUD, non remboursés en cas de refus. Le minimum de frais de vie exigé est souvent inférieur au coût réel de la vie.",
+    "Pour un francophone, l'anglais est le premier obstacle. 65 points est un minimum légal, pas un score suffisant : les invitations vont d'abord aux scores les plus hauts.",
+    "Un employeur australien parraine rarement une personne qu'il ne connaît pas et qui vit à l'étranger : se méfier des offres d'emploi « avec visa » trop faciles."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Sydney_Opera_House_-_Dec_2008.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg",
+      "auteur": "Diliff",
+      "licence": "CC BY-SA 3.0",
+      "description": "Sydney, l'Opéra vu depuis le Harbour Bridge"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Melbourne_Skyline_from_Rialto_Crop_-_Nov_2008.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Melbourne_Skyline_from_Rialto_Crop_-_Nov_2008.jpg",
+      "auteur": "Diliff",
+      "licence": "CC BY-SA 3.0",
+      "description": "Melbourne, la ville vue depuis l'observatoire de la tour Rialto"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Princetown_%28AU%29%2C_Port_Campbell_National_Park%2C_Twelve_Apostles_--_2019_--_0930.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Princetown_(AU),_Port_Campbell_National_Park,_Twelve_Apostles_--_2019_--_0930.jpg",
+      "auteur": "Dietmar Rabich",
+      "licence": "CC BY-SA 4.0",
+      "description": "Les Douze Apôtres, parc national de Port Campbell, État de Victoria"
+    }
+  ]
+}

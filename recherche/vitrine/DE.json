@@ -1,0 +1,119 @@
+{
+  "code": "DE",
+  "nom": "Allemagne",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Berlin",
+  "accroche": "Des universités publiques sans frais de scolarité dans la plupart des régions et un pays qui cherche des travailleurs qualifiés.",
+  "atouts": [
+    {
+      "titre": "Études publiques presque sans frais",
+      "texte": "Dans les universités d'État, il n'y a en général pas de frais de scolarité pour la licence et la plupart des masters. Seule une contribution semestrielle est payée. Exceptions : le Bade-Wurtemberg (1 500 EUR par semestre pour les non-Européens) et certaines universités de Bavière.",
+      "source": "https://www.daad.de/en/studying-in-germany/living-in-germany/finances/"
+    },
+    {
+      "titre": "Venir chercher un emploi",
+      "texte": "La carte des chances (Chancenkarte) permet de séjourner jusqu'à un an pour chercher un emploi, avec le droit de travailler jusqu'à 20 heures par semaine en attendant.",
+      "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__20a.html"
+    },
+    {
+      "titre": "Se former en alternance",
+      "texte": "La loi prévoit un titre de séjour pour une formation professionnelle en entreprise (Ausbildung), qui peut inclure un cours d'allemand préparatoire. Le jeune est payé par l'entreprise pendant sa formation.",
+      "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__16a.html"
+    },
+    {
+      "titre": "18 mois pour trouver un emploi",
+      "texte": "Après un diplôme obtenu en Allemagne, l'ancien étudiant peut recevoir un titre de séjour de 18 mois au plus pour chercher un emploi.",
+      "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__20.html"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "travail",
+      "titre": "Visa de travailleur qualifié",
+      "texte": "Pour un diplômé ou un professionnel dont le diplôme est reconnu en Allemagne et qui a signé un contrat. Avec un contrat, l'attente du rendez-vous à Yaoundé est d'un mois au plus. Le salaire minimum légal s'applique à tous les salariés.",
+      "chiffre": { "valeur": 13.90, "devise": "EUR", "unite": "heure", "libelle": "Salaire minimum légal depuis le 1er janvier 2026" },
+      "source": "https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Mindestlohn/mindestlohn.html"
+    },
+    {
+      "type": "travail",
+      "titre": "Carte des chances (Chancenkarte)",
+      "texte": "Pour un professionnel qualifié qui veut chercher un emploi sur place : soit son diplôme est reconnu, soit il atteint le nombre de points demandé (avec au moins un allemand de base ou un anglais B2). Il faut prouver ses moyens de vivre pendant la recherche.",
+      "chiffre": { "valeur": 1091, "devise": "EUR", "unite": "mois", "libelle": "Moyens à prouver par mois de séjour (compte bloqué ou garant)" },
+      "source": "https://jaunde.diplo.de/cm-de/service/2770192-2770192"
+    },
+    {
+      "type": "travail",
+      "titre": "Formation en alternance (Ausbildung)",
+      "texte": "Pour un jeune qui trouve une entreprise prête à le former à un métier. Il faut en général un bon niveau d'allemand. À Yaoundé, l'attente du rendez-vous peut aller jusqu'à neuf mois : fixer avec l'entreprise une date de début assez éloignée.",
+      "chiffre": null,
+      "source": "https://jaunde.diplo.de/cm-de/service/00-terminbuchung"
+    },
+    {
+      "type": "etudes",
+      "titre": "Études et Studienkolleg",
+      "texte": "Pour les bacheliers et diplômés admis dans une université, un Studienkolleg ou un cours d'allemand préparatoire. Il faut bloquer l'argent d'une année sur un compte avant le visa. Pendant les études, on peut travailler 140 jours pleins ou 280 demi-journées par an.",
+      "chiffre": { "valeur": 992, "devise": "EUR", "unite": "mois", "libelle": "Somme à bloquer par mois sur le compte bloqué (montant 2026)" },
+      "source": "https://jaunde.diplo.de/cm-de/service/2770266-2770266"
+    },
+    {
+      "type": "apres_etudes",
+      "titre": "Recherche d'emploi après le diplôme",
+      "texte": "Après des études réussies en Allemagne, un titre de séjour peut être donné pour chercher un emploi qui correspond à la qualification. Il faut pouvoir vivre de ses moyens pendant cette période.",
+      "chiffre": { "valeur": 18, "devise": null, "unite": "mois_duree", "libelle": "Durée maximale pour chercher un emploi après les études" },
+      "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__20.html"
+    },
+    {
+      "type": "bourse",
+      "titre": "Bourses du DAAD",
+      "texte": "Le DAAD finance surtout des masters et doctorats. Certains programmes visent les pays en développement, comme les masters liés au développement (EPOS) et les bourses pour les filières scientifiques et techniques. Les bourses ne se remboursent pas.",
+      "chiffre": { "valeur": 992, "devise": "EUR", "unite": "mois", "libelle": "Bourse mensuelle d'un étudiant (1 300 EUR pour un doctorant)" },
+      "source": "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/"
+    }
+  ],
+  "metiers_recherches": [
+    { "nom": "Métiers des soins infirmiers et de la santé", "source": "https://www.arbeitsagentur.de/presse/2025-25-qualifizierte-fachkraefte-weiterhin-gesucht" },
+    { "nom": "Métiers du bâtiment et de l'artisanat", "source": "https://www.arbeitsagentur.de/presse/2025-25-qualifizierte-fachkraefte-weiterhin-gesucht" },
+    { "nom": "Chauffeur routier professionnel", "source": "https://www.arbeitsagentur.de/presse/2025-25-qualifizierte-fachkraefte-weiterhin-gesucht" },
+    { "nom": "Éducateur de jeunes enfants", "source": "https://www.arbeitsagentur.de/presse/2025-25-qualifizierte-fachkraefte-weiterhin-gesucht" }
+  ],
+  "bourses": [
+    {
+      "nom": "Bourses du DAAD (EPOS, bourses STEM, bourses de recherche pour doctorants)",
+      "organisme": "DAAD (Office allemand d'échanges universitaires)",
+      "niveaux": ["master", "doctorat"],
+      "couvre": "Une allocation mensuelle (992 EUR pour un étudiant, 1 300 EUR pour un doctorant), un forfait de voyage et souvent l'assurance maladie, accident et responsabilité civile.",
+      "periode": "Chaque programme a sa date limite, publiée dans la base de données des bourses du DAAD.",
+      "url": "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/"
+    },
+    {
+      "nom": "Deutschlandstipendium",
+      "organisme": "Gouvernement fédéral allemand et donateurs privés, versé par les universités",
+      "niveaux": ["licence", "master"],
+      "couvre": "300 EUR par mois, pour les étudiants de toutes nationalités inscrits dans une université allemande, choisis sur leurs résultats et leur engagement.",
+      "periode": "Candidature auprès de l'université, selon son calendrier.",
+      "url": "https://www.deutschlandstipendium.de/deutschlandstipendium/de/stipendium/haeufig-gestellte-fragen/haeufig-gestellte-fragen_node.html"
+    }
+  ],
+  "prudence": [
+    "L'attente du rendez-vous de visa à l'ambassade de Yaoundé est très longue pour les études (jusqu'à un an, parfois plus) et pour la carte des chances. Elle est bien plus courte avec un contrat de travail.",
+    "Le diplôme doit souvent être reconnu avant le visa de travail, et la plupart des employeurs demandent un bon niveau d'allemand.",
+    "Le compte bloqué passe par des prestataires privés dont les frais s'ajoutent ; le ministère allemand n'en recommande aucun. Le montant de 2027 n'est pas encore publié.",
+    "Payer un intermédiaire pour obtenir un rendez-vous ne sert à rien : les rendez-vous se prennent sur le portail officiel."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Brandenburger_Tor_morgens.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_morgens.jpg",
+      "auteur": "Thomas Wolf, www.foto-tw.de",
+      "licence": "CC BY-SA 3.0",
+      "description": "Berlin, la porte de Brandebourg au petit matin"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/3/38/Heidelberg-Altstadt.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Heidelberg-Altstadt.jpg",
+      "auteur": "Jörg Braukmann",
+      "licence": "CC BY-SA 4.0",
+      "description": "Heidelberg, ville universitaire, vue depuis le Neckar sur la vieille ville"
+    }
+  ]
+}

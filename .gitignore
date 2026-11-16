@@ -66,3 +66,6 @@ public/noprecache/
 recherche/.dossier-semences-langues
 recherche/ENVOIS-LANGUES.json
 /public/worker-*.js*
+/public/depot-*/
+recherche/ENVOI-*.json
+recherche/vitrine/.photos.json

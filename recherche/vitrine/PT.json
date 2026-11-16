@@ -1,0 +1,124 @@
+{
+  "code": "PT",
+  "nom": "Portugal",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Lisbonne",
+  "accroche": "Un pays atlantique où l'on étudie à prix modéré et où la santé et l'industrie cherchent des bras.",
+  "atouts": [
+    {
+      "titre": "Des études publiques abordables",
+      "texte": "Chaque établissement fixe ses frais pour les étudiants internationaux. Exemple officiel : 1 500 EUR par an en licence à l'Institut polytechnique de Viseu en 2026/2027.",
+      "source": "https://esav.ipv.pt/wp-content/uploads/sites/7/2026/01/Tabela_Propinas_EI202627_aprovConselho_Geral19-12-2025.pdf"
+    },
+    {
+      "titre": "Le visa touristique se demande à Yaoundé",
+      "texte": "Le visa Schengen pour le Portugal se dépose à l'ambassade d'Espagne à Yaoundé, qui représente le Portugal pour les courts séjours.",
+      "source": "https://vistos.mne.gov.pt/pt/vistos-schengen/informacao-geral/onde-deve-solicitar-visto"
+    },
+    {
+      "titre": "Des métiers qui manquent de candidats",
+      "texte": "Infirmiers, médecins, chauffeurs de bus, ingénieurs civils et ouvriers qualifiés de l'industrie figurent parmi les métiers en pénurie relevés par EURES.",
+      "source": "https://eures.europa.eu/living-and-working/labour-market-information/labour-market-information-portugal_en"
+    },
+    {
+      "titre": "Un salaire minimum en hausse",
+      "texte": "Le salaire minimum mensuel est passé à 920 EUR en 2026. C'est aussi la base de calcul des moyens demandés pour un visa long.",
+      "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/meios-de-subsistencia"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "travail",
+      "titre": "Visa de travail salarié",
+      "texte": "Pour qui a un contrat, une promesse de contrat ou une manifestation d'intérêt d'un employeur portugais. Pas de somme à bloquer : le contrat prouve les moyens. Le dépôt se fait à l'ambassade à Abuja, fermée aux nouvelles demandes depuis le 20/07/2026.",
+      "chiffre": { "valeur": 920, "devise": "EUR", "unite": "mois", "libelle": "Salaire minimum national 2026" },
+      "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/residencia"
+    },
+    {
+      "type": "travail",
+      "titre": "Emploi hautement qualifié",
+      "texte": "Pour les diplômés avec un contrat d'au moins six mois bien payé : au moins 1,5 fois le salaire annuel brut moyen du pays, ou 3 fois l'indice des aides sociales (IAS). Le seuil baisse pour les métiers que le gouvernement déclare en pénurie.",
+      "chiffre": null,
+      "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/residencia"
+    },
+    {
+      "type": "etudes",
+      "titre": "Visa d'études supérieures",
+      "texte": "Pour les étudiants admis en licence, master ou doctorat. Il faut prouver 12 mois de moyens sur la base du salaire minimum, sauf bourse ou admission dans un établissement reconnu, qui en dispensent. Dépôt à Abuja, suspendu depuis le 20/07/2026.",
+      "chiffre": { "valeur": 920, "devise": "EUR", "unite": "mois", "libelle": "Moyens à prouver par mois, pendant 12 mois" },
+      "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/meios-de-subsistencia"
+    },
+    {
+      "type": "langue",
+      "titre": "Cours de portugais de moins de 90 jours",
+      "texte": "Un cours court passe par le visa Schengen, déposé à l'ambassade d'Espagne à Yaoundé. Il faut prouver des moyens pour chaque jour du séjour, plus 75 EUR par entrée.",
+      "chiffre": { "valeur": 40, "devise": "EUR", "unite": "jour", "libelle": "Moyens exigés par jour de séjour" },
+      "source": "https://vistos.mne.gov.pt/pt/vistos-schengen/documentacao-instrutoria/meios-de-subsistencia"
+    },
+    {
+      "type": "voyage",
+      "titre": "Visa Schengen tourisme et affaires",
+      "texte": "Pour visiter le Portugal jusqu'à 90 jours. Rendez-vous demandé par e-mail à l'ambassade d'Espagne à Yaoundé, décision en 15 jours en principe.",
+      "chiffre": { "valeur": 59000, "devise": "XAF", "unite": "total", "libelle": "Frais de visa payés à l'ambassade" },
+      "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx"
+    },
+    {
+      "type": "bourse",
+      "titre": "Masters Erasmus Mundus",
+      "texte": "Des masters conjoints de l'Union européenne, ouverts aux étudiants du monde entier, dont certains passent par des universités portugaises. Des bourses sont accordées aux meilleurs candidats.",
+      "chiffre": null,
+      "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en"
+    }
+  ],
+  "metiers_recherches": [
+    { "nom": "Infirmier et sage-femme", "source": "https://eures.europa.eu/living-and-working/labour-market-information/labour-market-information-portugal_en" },
+    { "nom": "Médecin généraliste ou spécialiste", "source": "https://eures.europa.eu/living-and-working/labour-market-information/labour-market-information-portugal_en" },
+    { "nom": "Conducteur de bus et de tramway", "source": "https://eures.europa.eu/living-and-working/labour-market-information/labour-market-information-portugal_en" },
+    { "nom": "Ingénieur civil", "source": "https://eures.europa.eu/living-and-working/labour-market-information/labour-market-information-portugal_en" },
+    { "nom": "Kinésithérapeute", "source": "https://eures.europa.eu/living-and-working/labour-market-information/labour-market-information-portugal_en" },
+    { "nom": "Mécanicien de machines agricoles et industrielles", "source": "https://eures.europa.eu/living-and-working/labour-market-information/labour-market-information-portugal_en" },
+    { "nom": "Monteur et réparateur de lignes électriques", "source": "https://eures.europa.eu/living-and-working/labour-market-information/labour-market-information-portugal_en" },
+    { "nom": "Outilleur", "source": "https://eures.europa.eu/living-and-working/labour-market-information/labour-market-information-portugal_en" },
+    { "nom": "Ingénieur des mines et métallurgiste", "source": "https://eures.europa.eu/living-and-working/labour-market-information/labour-market-information-portugal_en" },
+    { "nom": "Conducteur de grue et d'engins de levage", "source": "https://eures.europa.eu/living-and-working/labour-market-information/labour-market-information-portugal_en" }
+  ],
+  "bourses": [
+    {
+      "nom": "Bourses Erasmus Mundus (masters conjoints)",
+      "organisme": "Agence exécutive européenne pour l'éducation et la culture (EACEA), Union européenne",
+      "niveaux": ["master"],
+      "couvre": "Bourse attribuée par chaque master aux meilleurs candidats ; ce qu'elle paie est précisé par chaque programme",
+      "periode": "Chaque programme a son calendrier ; le catalogue est mis à jour chaque année",
+      "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en"
+    }
+  ],
+  "prudence": [
+    "Visas longs fermés en ce moment : le Portugal n'a pas d'ambassade au Cameroun, et l'ambassade compétente, à Abuja (Nigeria), ne reçoit plus de nouvelle demande de visa depuis le 20 juillet 2026, jusqu'à nouvel avis. Études, travail et cours longs sont donc bloqués pour un dossier déposé depuis le Cameroun.",
+    "Le visa de recherche d'emploi n'existe pas en pratique : le portail officiel le marque « suspendu » et indisponible dans les consulats. Méfiez-vous de quiconque le vend.",
+    "Quand les dépôts rouvriront, il faudra aller au Nigeria (VFS Abuja ou Lagos), où les rendez-vous étaient déjà rares en 2025.",
+    "L'ambassade à Abuja met en garde contre les personnes qui se disent liées à VFS et vendent rendez-vous ou « accélération » du visa."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/3/30/Vistas_de_Lisboa_desde_el_Mirador_de_Santa_Luzia%2C_Portugal%2C_2012-05-12%2C_DD_01.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Vistas_de_Lisboa_desde_el_Mirador_de_Santa_Luzia,_Portugal,_2012-05-12,_DD_01.JPG",
+      "auteur": "Diego Delso",
+      "licence": "CC BY-SA 3.0",
+      "description": "Lisbonne vue du belvédère de Santa Luzia, au-dessus de l'Alfama"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/6/69/View_of_Porto_old_town_from_Cais_de_Gaia_with_Porto_Cathedral%2C_20250605_1623_9881.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_Porto_old_town_from_Cais_de_Gaia_with_Porto_Cathedral,_20250605_1623_9881.jpg",
+      "auteur": "Jakub Hałun",
+      "licence": "CC BY 4.0",
+      "description": "Porto, la vieille ville et la cathédrale vues depuis les quais de Gaia"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/9/90/Coimbra_April_2018-26.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Coimbra_April_2018-26.jpg",
+      "auteur": "Alvesgaspar",
+      "licence": "CC BY-SA 4.0",
+      "description": "Coimbra, la cathédrale vue depuis l'université"
+    }
+  ]
+}

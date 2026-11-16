@@ -1,0 +1,164 @@
+/*
+  Animations des pages publiques (accueil, destinations). Règles :
+  - le contenu est TOUJOURS visible sans JavaScript : seul le script d'apparition le cache, et seulement hors de l'écran ;
+  - transform et opacité seulement (fluide sur un petit téléphone) ;
+  - rien ne bouge pour qui a demandé moins de mouvements dans son téléphone.
+*/
+
+/* Apparition au défilement : posée par <Reveler>. */
+.revele[data-etat="cache"] {
+  opacity: 0;
+  transform: translateY(28px) scale(0.985);
+}
+.revele[data-etat="vu"] {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 700ms cubic-bezier(0.2, 0.8, 0.2, 1) var(--delai, 0ms),
+    transform 800ms cubic-bezier(0.2, 0.8, 0.2, 1) var(--delai, 0ms);
+}
+
+/* Photo du pays : elle avance doucement, comme une caméra (effet « Ken Burns »). */
+.camera {
+  animation: camera 24s ease-in-out infinite alternate;
+  transform-origin: 60% 40%;
+  will-change: transform;
+}
+@keyframes camera {
+  from {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1.14) translate3d(-1.5%, -1%, 0);
+  }
+}
+
+/* Plusieurs photos qui se relaient en fondu (accueil). La durée totale suit le nombre de photos (--n). */
+.diapo {
+  opacity: 0;
+  animation: diapo calc(var(--n, 5) * 6s) linear infinite;
+  animation-delay: calc(var(--i, 0) * 6s);
+}
+.diapo:first-child {
+  opacity: 1;
+}
+@keyframes diapo {
+  0% {
+    opacity: 0;
+  }
+  3% {
+    opacity: 1;
+  }
+  20% {
+    opacity: 1;
+  }
+  24% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* Bande qui défile sans fin (pays, métiers recherchés). La liste est écrite deux fois : on fait glisser de moitié. */
+.bande {
+  display: flex;
+  width: max-content;
+  animation: bande var(--duree, 60s) linear infinite;
+}
+.bande:hover,
+.bande:focus-within {
+  animation-play-state: paused;
+}
+@keyframes bande {
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+/* Halo vert qui respire derrière un chiffre ou un bouton. */
+.pouls {
+  animation: pouls 3.2s ease-in-out infinite;
+}
+@keyframes pouls {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgb(47 209 127 / 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgb(47 209 127 / 0);
+  }
+}
+
+/* Point « en direct » */
+.direct {
+  animation: direct 1.6s ease-in-out infinite;
+}
+@keyframes direct {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+
+/* Carte de pays : la photo grossit doucement au survol. */
+.carte img {
+  transition: transform 900ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.carte:hover img,
+.carte:focus-visible img {
+  transform: scale(1.08);
+}
+
+/* Trajet en pointillés qui avance. */
+.trajet {
+  stroke-dasharray: 2 10;
+  stroke-linecap: round;
+  animation: trajet 2.2s linear infinite;
+}
+@keyframes trajet {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+/* Mots du grand titre qui montent l'un après l'autre (une seule fois, à l'arrivée sur la page). */
+.mot {
+  display: inline-block;
+  animation: mot 900ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  animation-delay: calc(var(--i, 0) * 70ms + 150ms);
+}
+@keyframes mot {
+  from {
+    transform: translateY(0.6em);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .revele[data-etat="cache"] {
+    opacity: 1;
+    transform: none;
+  }
+  .camera,
+  .bande,
+  .pouls,
+  .direct,
+  .trajet,
+  .mot {
+    animation: none;
+  }
+  .diapo {
+    animation: none;
+  }
+  .carte img {
+    transition: none;
+  }
+}

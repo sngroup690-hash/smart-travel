@@ -1,0 +1,132 @@
+{
+  "code": "CA",
+  "nom": "Canada",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Montréal",
+  "accroche": "Un grand pays bilingue qui réserve des invitations aux francophones qualifiés et accueille les étudiants dans ses universités.",
+  "atouts": [
+    {
+      "titre": "Des tirages réservés aux francophones",
+      "texte": "Entrée express organise des tirages pour les candidats qui ont au moins le niveau 7 en français dans les quatre épreuves. En 2026, les scores demandés dans ces tirages (382 à 435 points) étaient bien plus bas que dans les tirages pour les candidats déjà au Canada.",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html"
+    },
+    {
+      "titre": "Un permis de travail sans EIMT",
+      "texte": "La Mobilité francophone permet à un employeur hors Québec d'embaucher un francophone sans prouver qu'il n'a trouvé personne au Canada. L'employeur dépose l'offre et paie ses frais de conformité.",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/special-instructions/francophone-mobility/eligibility.html"
+    },
+    {
+      "titre": "Travailler pendant et après les études",
+      "texte": "Un étudiant à temps plein peut travailler hors campus jusqu'à 24 heures par semaine pendant les cours. Après certains diplômes, un permis de travail postdiplôme peut durer jusqu'à 3 ans.",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html"
+    },
+    {
+      "titre": "Des communautés francophones qui recrutent",
+      "texte": "Le Programme pilote d'immigration dans les communautés francophones donne la résidence permanente à des travailleurs recrutés par des employeurs désignés dans des villes francophones hors Québec.",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/franco-immigration.html"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "travail",
+      "titre": "Entrée express pour francophones",
+      "texte": "Pour un diplômé qui a au moins un an d'expérience qualifiée et un très bon français (niveau 7 dans les quatre épreuves). Pas besoin d'offre d'emploi : on crée un profil, puis on attend une invitation à demander la résidence permanente. Il faut aussi prouver des fonds d'établissement.",
+      "chiffre": { "valeur": 15263, "devise": "CAD", "unite": "total", "libelle": "Fonds d'établissement exigés pour une personne seule" },
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html"
+    },
+    {
+      "type": "travail",
+      "titre": "Permis Mobilité francophone",
+      "texte": "Pour un francophone qui a une offre d'emploi d'un employeur situé hors du Québec. L'employeur n'a pas besoin d'étude d'impact sur le marché du travail ; il donne au candidat un numéro d'offre officiel. Sans ce numéro, il n'y a pas de vraie offre.",
+      "chiffre": null,
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/special-instructions/francophone-mobility/eligibility.html"
+    },
+    {
+      "type": "travail",
+      "titre": "Salaire minimum fédéral",
+      "texte": "Taux horaire minimum pour les salariés des secteurs privés sous réglementation fédérale depuis le 1er avril 2026. Si la province fixe un taux plus élevé, c'est le taux le plus haut qui s'applique.",
+      "chiffre": { "valeur": 18.15, "devise": "CAD", "unite": "heure", "libelle": "Salaire minimum fédéral" },
+      "source": "https://www.canada.ca/en/employment-social-development/news/2026/03/government-of-canada-raises-the-federal-minimum-wage.html"
+    },
+    {
+      "type": "etudes",
+      "titre": "Permis d'études",
+      "texte": "Pour une personne admise dans un établissement désigné pour un programme de plus de 6 mois. Il faut la lettre d'attestation de la province (ou le CAQ au Québec) et prouver ses moyens. Pendant les cours, le travail hors campus est permis à temps partiel.",
+      "chiffre": { "valeur": 24, "devise": null, "unite": "semaine", "libelle": "Heures de travail hors campus permises par semaine pendant les cours" },
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html"
+    },
+    {
+      "type": "apres_etudes",
+      "titre": "Permis de travail postdiplôme",
+      "texte": "Après un programme admissible, le diplômé peut demander un permis de travail ouvert. Un master d'au moins 8 mois ou un programme de 2 ans et plus peut donner jusqu'à 3 ans. Ce permis ne s'obtient qu'une fois.",
+      "chiffre": { "valeur": 3, "devise": null, "unite": "annees", "libelle": "Durée maximale du permis de travail après le diplôme" },
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html"
+    },
+    {
+      "type": "bourse",
+      "titre": "Bourses canadiennes de développement international 2030",
+      "texte": "Le Cameroun fait partie des 26 pays admissibles. Les bourses passent par des partenariats entre un établissement canadien et un établissement du pays : on ne postule pas seul, on répond à l'appel lancé par l'établissement partenaire.",
+      "chiffre": null,
+      "source": "https://www.educanada.ca/scholarships-bourses/non_can/bcdi2030.aspx?lang=fra"
+    },
+    {
+      "type": "langue",
+      "titre": "Cours de langue de 6 mois ou moins",
+      "texte": "Un cours d'anglais ou de français de 6 mois ou moins se suit avec un simple visa de visiteur, sans permis d'études. Ce séjour ne donne pas le droit de travailler.",
+      "chiffre": { "valeur": 6, "devise": null, "unite": "mois_duree", "libelle": "Durée maximale du cours sans permis d'études" },
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/eligibility/study-without-permit.html"
+    }
+  ],
+  "metiers_recherches": [
+    { "nom": "Infirmier praticien", "source": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/02/canada-prioritizes-top-talent-in-2026-immigration-express-entry-categories.html" },
+    { "nom": "Dentiste", "source": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/02/canada-prioritizes-top-talent-in-2026-immigration-express-entry-categories.html" },
+    { "nom": "Pharmacien", "source": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/02/canada-prioritizes-top-talent-in-2026-immigration-express-entry-categories.html" },
+    { "nom": "Psychologue", "source": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/02/canada-prioritizes-top-talent-in-2026-immigration-express-entry-categories.html" },
+    { "nom": "Travailleur social", "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html" },
+    { "nom": "Charpentier", "source": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/02/canada-prioritizes-top-talent-in-2026-immigration-express-entry-categories.html" },
+    { "nom": "Plombier", "source": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/02/canada-prioritizes-top-talent-in-2026-immigration-express-entry-categories.html" },
+    { "nom": "Machiniste", "source": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/02/canada-prioritizes-top-talent-in-2026-immigration-express-entry-categories.html" },
+    { "nom": "Enseignant au primaire et au secondaire", "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html" },
+    { "nom": "Éducateur de la petite enfance", "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html" }
+  ],
+  "bourses": [
+    {
+      "nom": "Bourses canadiennes de développement international 2030 (BCDI 2030)",
+      "organisme": "Affaires mondiales Canada",
+      "niveaux": ["formation professionnelle et technique", "licence", "master", "doctorat"],
+      "couvre": "Études et formation au Canada dans le cadre d'un projet entre un établissement canadien et un établissement d'un pays admissible (le Cameroun en fait partie). Les établissements lancent eux-mêmes l'appel et choisissent les boursiers.",
+      "periode": "Selon l'appel de chaque établissement partenaire ; aucun dépôt individuel auprès du gouvernement.",
+      "url": "https://www.educanada.ca/scholarships-bourses/non_can/bcdi2030.aspx?lang=fra"
+    }
+  ],
+  "prudence": [
+    "Le Canada plafonne les permis d'études et refuse beaucoup : de janvier à avril 2025, seulement 23 % des demandes francophones déposées depuis le Cameroun ont été approuvées. Un dossier refusé laisse une trace : monter un dossier complet dès la première fois.",
+    "Trouver un employeur depuis le Cameroun est très difficile. Les fausses offres d'emploi au Canada sont nombreuses : un vrai employeur ne vend jamais un contrat ni une « EIMT ».",
+    "Les Bourses d'études au Canada d'Affaires mondiales Canada (échanges courts) ne sont pas ouvertes aux citoyens camerounais pour l'année 2026-2027.",
+    "Au Québec, le CAQ ne garantit pas le permis d'études, et une invitation du Programme de sélection des travailleurs qualifiés n'est pas assurée pour un candidat qui vit à l'étranger.",
+    "Les montants exigés (fonds d'établissement, frais de subsistance des étudiants) sont revus chaque année : les relire sur le site officiel le jour du dépôt."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Ville_de_Qu%C3%A9bec01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ville_de_Qu%C3%A9bec01.jpg",
+      "auteur": "Bernard Gagnon",
+      "licence": "CC BY-SA 3.0",
+      "description": "La ville de Québec et le château Frontenac, vus depuis Lévis"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Toronto_August_2017_04.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Toronto_August_2017_04.jpg",
+      "auteur": "Arild Vågen",
+      "licence": "CC BY-SA 4.0",
+      "description": "Toronto, le quartier des affaires et l'ancien hôtel de ville"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Moraine_Lake_17092005.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg",
+      "auteur": "Gorgo",
+      "licence": "Public domain",
+      "description": "Le lac Moraine et la vallée des Dix Pics, parc national de Banff"
+    }
+  ]
+}

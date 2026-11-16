@@ -1,0 +1,761 @@
+{
+  "code": "PT",
+  "nom": "Portugal",
+  "verifie_le": "2026-11-16",
+  "devise": "EUR",
+  "parcours": [
+    {
+      "projet": "ETUDES",
+      "nom_visa": "Visa de résidence pour études supérieures (licence, master, doctorat), demandé à l'ambassade du Portugal à Abuja (Nigeria) par VFS Global",
+      "resume": "Pour les bacheliers et diplômés admis dans une université ou un institut polytechnique portugais. Le Portugal n'a pas d'ambassade au Cameroun : les visas de long séjour des Camerounais relèvent de l'ambassade du Portugal à Abuja, qui reçoit les demandes par VFS Global à Abuja et à Lagos. Depuis le 20 juillet 2026, cette ambassade a suspendu la réception de toute nouvelle demande de visa « jusqu'à nouvelle communication » : au 16 novembre 2026, cette porte est fermée pour un Camerounais qui vit au Cameroun. Quand elle rouvrira, il faudra se rendre au Nigeria pour déposer, et compter 60 jours de décision.",
+      "conditions": [
+        "Être admis (ou remplir les conditions d'admission) dans un établissement d'enseignement supérieur portugais, en général par le concours spécial d'accès pour étudiants internationaux de chaque établissement, et avoir de quoi payer les études.",
+        "Prouver des moyens de subsistance pour 12 mois, calculés sur le salaire minimum portugais (920 EUR par mois en 2026). Ils peuvent être réduits de moitié si le logement est assuré, et jusqu'à 90 % si le logement et les repas sont assurés.",
+        "Dispenses : l'étudiant admis dans un établissement d'enseignement supérieur reconnu au sens de l'article 91.º-B de la loi des étrangers n'a pas à présenter d'assurance santé, de preuve d'admission, d'assurance voyage ni de moyens de subsistance ; les boursiers sont dispensés de la preuve d'admission et des moyens.",
+        "Passeport valable au moins trois mois après la fin du séjour prévu, avec la photocopie de la page d'identité ; deux photos d'identité identiques et récentes.",
+        "Extrait de casier judiciaire du pays d'origine (ou du pays où l'on réside depuis plus d'un an), légalisé ou apostillé selon le cas. Les moins de 16 ans en sont dispensés.",
+        "Assurance voyage qui couvre les soins médicaux urgents et le rapatriement.",
+        "Formulaire de demande de visa national rempli et signé (portail officiel pedidodevistos.mne.gov.pt).",
+        "Si l'on dépose dans un pays dont on n'a pas la nationalité (par exemple au Nigeria en résidant au Cameroun), le portail demande une preuve de séjour régulier dans ce pays ; ce point n'a pas été précisé pour les Camerounais non résidents au Nigeria."
+      ],
+      "preuve_fonds": {
+        "montant": 920,
+        "devise": "EUR",
+        "detail": "par mois, pendant 12 mois : la référence est le salaire minimum portugais de 2026, 920 EUR (décret-loi n.º 139/2025 du 29 décembre). Le portail des visas précise qu'il est pris « net des cotisations sociales » mais ne publie pas de montant net. Réduction de moitié si le logement est assuré, jusqu'à 90 % si le logement et les repas le sont. Dispense pour les boursiers et pour les étudiants admis dans un établissement reconnu (article 91.º-B). Pour 2027, le rapport du budget de l'État cité par la presse prévoit 970 EUR, sans décret publié au 16/11/2026.",
+        "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/meios-de-subsistencia"
+      },
+      "frais_visa": {
+        "montant": 110,
+        "devise": "EUR",
+        "detail": "Frais de traitement d'un visa national (long séjour). Gratuit pour les boursiers de l'État portugais et les enfants de moins de 6 ans. Pas de remboursement en cas de refus. Les frais de service de VFS Global au Nigeria s'ajoutent ; ils sont encaissés au moment de la prise de rendez-vous, mais leur montant n'a pas pu être lu (site VFS bloqué).",
+        "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/emolumentos"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Exemple de frais de scolarité : étudiant international en licence à temps plein, Institut polytechnique de Viseu, par an, 2026/2027 (chaque établissement fixe ses propres frais)",
+          "montant": 1500,
+          "devise": "EUR",
+          "source": "https://esav.ipv.pt/wp-content/uploads/sites/7/2026/01/Tabela_Propinas_EI202627_aprovConselho_Geral19-12-2025.pdf"
+        },
+        {
+          "libelle": "Exemple de frais de scolarité : étudiant international en master à temps plein, Institut polytechnique de Viseu, par an, 2026/2027",
+          "montant": 1600,
+          "devise": "EUR",
+          "source": "https://esav.ipv.pt/wp-content/uploads/sites/7/2026/01/Tabela_Propinas_EI202627_aprovConselho_Geral19-12-2025.pdf"
+        },
+        {
+          "libelle": "Frais de service VFS Global à Abuja ou Lagos (payés au moment du rendez-vous) : montant non trouvé",
+          "montant": null,
+          "devise": "",
+          "source": "https://abuja.embaixadaportugal.mne.gov.pt/pt/seccao-consular/vistos"
+        },
+        {
+          "libelle": "Recours administratif contre un refus de visa (garantie administrative)",
+          "montant": 75,
+          "devise": "EUR",
+          "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/emolumentos"
+        },
+        {
+          "libelle": "Voyage et séjour au Nigeria pour le dépôt à Abuja ou Lagos (et visa nigérian si nécessaire) : non chiffré",
+          "montant": null,
+          "devise": "",
+          "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/onde-deve-solicitar-visto"
+        }
+      ],
+      "delai_jours": {
+        "officiel": 60,
+        "terrain": null,
+        "detail": "Le délai légal de décision d'un visa de résidence est de 60 jours. Aucun délai réel récent n'a pu être relevé pour un Camerounais : les nouveaux dépôts sont suspendus à Abuja depuis le 20/07/2026. Avant la suspension, des demandeurs au Nigeria décrivaient sur Reddit (avril et août 2025) l'absence de créneaux chez VFS.",
+        "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/prazos"
+      },
+      "test_langue": "Fixé par l'établissement : portugais pour une formation en portugais, anglais pour une formation en anglais. Le portail des visas ne demande pas de certificat de langue pour le visa d'études. Les examens officiels de portugais langue étrangère (ACESSO, CIPLE, DEPLE, DIPLE, DAPLE, DUPLE) relèvent du CAPLE ; l'existence d'un centre d'examen au Cameroun n'a pas été vérifiée.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Vérifier que les dépôts sont rouverts",
+          "description": "Avant de payer quoi que ce soit, lire les avis de l'ambassade du Portugal à Abuja, compétente pour le Cameroun. Depuis le 20 juillet 2026, elle ne reçoit plus de nouvelle demande de visa par VFS Global à Abuja et à Lagos, jusqu'à nouvelle communication. Les demandes déposées avant cette date continuent d'être traitées.",
+          "documents": [],
+          "ou": "En ligne : abuja.embaixadaportugal.mne.gov.pt (rubrique Notícias)",
+          "cout": { "montant": null, "devise": "", "source": "https://abuja.embaixadaportugal.mne.gov.pt/pt/a-embaixada/noticias" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Choisir un établissement et candidater",
+          "description": "Choisir une licence ou un master dans une université ou un institut polytechnique officiellement reconnu, puis candidater au concours spécial pour étudiants internationaux de l'établissement, selon son calendrier. Demander à l'établissement s'il est reconnu au sens de l'article 91.º-B de la loi des étrangers : ses étudiants admis sont dispensés de plusieurs pièces (assurance, moyens de subsistance).",
+          "documents": [
+            "Baccalauréat ou GCE A-Level, relevés de notes",
+            "Diplômes universitaires pour un master",
+            "Passeport"
+          ],
+          "ou": "En ligne, sur le site de l'établissement choisi",
+          "cout": { "montant": null, "devise": "", "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/residencia" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Payer l'inscription et préparer le financement",
+          "description": "Payer les frais demandés par l'établissement (exemple : 1 500 EUR par an en licence à l'Institut polytechnique de Viseu en 2026/2027). Réunir la preuve de moyens pour 12 mois sur la base de 920 EUR par mois, sauf dispense (bourse ou établissement reconnu). Les bourses, subventions et l'hébergement assuré comptent dans le calcul.",
+          "documents": [
+            "Reçu de paiement des frais",
+            "Relevés bancaires ou attestation de bourse",
+            "Preuve de logement si l'on veut réduire le montant"
+          ],
+          "ou": "Banque au Cameroun et établissement au Portugal",
+          "cout": { "montant": 1500, "devise": "EUR", "source": "https://esav.ipv.pt/wp-content/uploads/sites/7/2026/01/Tabela_Propinas_EI202627_aprovConselho_Geral19-12-2025.pdf" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Demander le casier judiciaire et le faire légaliser",
+          "description": "Demander l'extrait de casier judiciaire au Cameroun et le faire légaliser (voir la fiche des démarches locales). Le portail des visas exige un casier légalisé, ou apostillé si le pays applique l'apostille.",
+          "documents": [
+            "Carte nationale d'identité",
+            "Acte de naissance"
+          ],
+          "ou": "Au Cameroun (tribunal, puis légalisation)",
+          "cout": { "montant": null, "devise": "", "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/residencia" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Prendre l'assurance voyage",
+          "description": "Souscrire une assurance voyage qui couvre les frais médicaux, les soins urgents et le rapatriement. Les étudiants admis dans un établissement reconnu (article 91.º-B) en sont dispensés.",
+          "documents": [
+            "Attestation d'assurance"
+          ],
+          "ou": "Assureur au Cameroun ou en ligne",
+          "cout": { "montant": null, "devise": "", "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/residencia" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Remplir le formulaire et prendre rendez-vous chez VFS Global au Nigeria",
+          "description": "Remplir le formulaire de visa national en ligne, puis réserver un rendez-vous sur la plateforme de VFS Global (Abuja ou Lagos), quand les dépôts seront rouverts. La plateforme utilise la reconnaissance faciale : il faut être présent avec son passeport et un téléphone ou un ordinateur avec caméra. Choisir exactement la bonne catégorie de visa : un rendez-vous dans la mauvaise catégorie n'est pas accepté. Les frais de service VFS sont encaissés à la réservation. Pour les étudiants admis, l'ambassade a déjà publié des listes de convocation (Portaria n.º 111/2019) : surveiller ses avis.",
+          "documents": [
+            "Passeport",
+            "Formulaire rempli",
+            "Adresse e-mail personnelle"
+          ],
+          "ou": "En ligne : pedidodevistos.mne.gov.pt, puis visa.vfsglobal.com (Nigeria, Portugal)",
+          "cout": { "montant": null, "devise": "", "source": "https://abuja.embaixadaportugal.mne.gov.pt/pt/seccao-consular/vistos" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Déposer le dossier et payer le visa",
+          "description": "Se présenter en personne au centre VFS choisi avec tout le dossier. Payer les frais de visa de 110 EUR (non remboursés en cas de refus). Un dossier incomplet peut entraîner un refus. L'ambassade peut demander d'autres documents.",
+          "documents": [
+            "Formulaire signé",
+            "Deux photos d'identité",
+            "Passeport et copie",
+            "Admission",
+            "Preuve de moyens ou de dispense",
+            "Casier judiciaire légalisé",
+            "Assurance voyage"
+          ],
+          "ou": "VFS Abuja : Sterling Bank Plaza, 3e étage, Plot 1083, Mohammadu Buhari Way, Central Business District ; VFS Lagos : Purple way, Freedom Way, Lekki",
+          "cout": { "montant": 110, "devise": "EUR", "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/emolumentos" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Attendre la décision et récupérer son passeport",
+          "description": "Le délai légal de décision est de 60 jours. Le passeport et la décision sont rendus par VFS Global. Vérifier les dates et le type de visa dès le retrait.",
+          "documents": [
+            "Reçu de dépôt"
+          ],
+          "ou": "VFS Global (Abuja ou Lagos)",
+          "cout": { "montant": null, "devise": "", "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/prazos" }
+        },
+        {
+          "ordre": 9,
+          "titre": "Entrer au Portugal et demander le titre de séjour à l'AIMA",
+          "description": "Le visa de résidence est valable quatre mois et pour deux entrées. Pendant ce temps, il faut demander l'autorisation de résidence à l'AIMA (Agence pour l'intégration, les migrations et l'asile). Demander aussi le numéro fiscal (NIF), le numéro de sécurité sociale (NISS) en cas de travail et la carte d'usager de santé.",
+          "documents": [
+            "Passeport avec visa",
+            "Preuve d'inscription",
+            "Adresse au Portugal"
+          ],
+          "ou": "AIMA (aima.gov.pt), services des impôts, centre de santé",
+          "cout": { "montant": null, "devise": "", "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/tipo-de-visto" }
+        }
+      ],
+      "motifs_refus": [
+        "Dossier incomplet : l'ambassade prévient que l'absence d'une pièce peut entraîner le refus.",
+        "Rendez-vous pris dans une catégorie qui ne correspond pas au visa demandé, ou fausses informations à la réservation : le dépôt n'est pas accepté.",
+        "Moyens de subsistance insuffisants ou mal prouvés, sans dispense.",
+        "Admission dans un établissement qui n'est pas officiellement reconnu.",
+        "Casier judiciaire non légalisé ou trop ancien."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Même avant la suspension, les créneaux VFS pour le Portugal au Nigeria étaient très difficiles à obtenir (témoignages d'avril et d'août 2025).",
+          "source": "https://www.reddit.com/r/SchengenVisa/comments/1mz1q2f/portugal_job_seeker_visa/"
+        },
+        {
+          "texte": "En cas d'urgence prouvée et sans créneau libre, l'ambassade indique un seul contact : abuja@mne.pt.",
+          "source": "https://abuja.embaixadaportugal.mne.gov.pt/pt/a-embaixada/noticias/abertura-de-vagas-para-pedidos-de-visto-schengen"
+        },
+        {
+          "texte": "Choisir de préférence un établissement reconnu au sens de l'article 91.º-B : ses étudiants admis n'ont pas à prouver de moyens ni à présenter d'assurance.",
+          "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/residencia"
+        },
+        {
+          "texte": "Les frais de scolarité des étudiants internationaux varient beaucoup d'un établissement à l'autre : comparer les tableaux officiels de chaque université ou institut polytechnique.",
+          "source": "https://esav.ipv.pt/wp-content/uploads/sites/7/2026/01/Tabela_Propinas_EI202627_aprovConselho_Geral19-12-2025.pdf"
+        }
+      ],
+      "arnaques": [
+        "Personnes qui se disent « en lien » avec VFS et vendent des rendez-vous, une « accélération » du visa, la préparation du dossier ou des documents : l'ambassade demande de ne jamais accepter ces offres et de les signaler.",
+        "Agences qui encaissent de l'argent pour un visa d'études portugais alors que l'ambassade compétente ne reçoit plus de nouvelles demandes depuis le 20/07/2026.",
+        "Fausses lettres d'admission ou faux établissements : vérifier l'établissement et sa reconnaissance avant de payer."
+      ],
+      "sources_officielles": [
+        "https://portaldascomunidades.mne.gov.pt/pt/rede-consular/africa/camaroes",
+        "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/onde-deve-solicitar-visto",
+        "https://abuja.embaixadaportugal.mne.gov.pt/pt/a-embaixada/noticias",
+        "https://abuja.embaixadaportugal.mne.gov.pt/pt/seccao-consular/vistos",
+        "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/residencia",
+        "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/meios-de-subsistencia",
+        "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/emolumentos",
+        "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/prazos",
+        "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/tipo-de-visto",
+        "https://pedidodevistos.mne.gov.pt/VistosOnline/?lang=PT"
+      ]
+    },
+    {
+      "projet": "TRAVAIL",
+      "nom_visa": "Visa de résidence pour activité salariée (trabalho subordinado), ou pour activité hautement qualifiée",
+      "resume": "En temps normal, la voie la plus réaliste est d'obtenir d'un employeur portugais un contrat, une promesse de contrat ou une « manifestation d'intérêt individualisée », puis de demander le visa de résidence à l'ambassade du Portugal à Abuja, par VFS Global. Autres voies : activité hautement qualifiée (salaire annuel d'au moins 1,5 fois le salaire brut moyen national ou 3 fois l'IAS), Tech Visa, Startup Visa, travail indépendant, nomade numérique, recherche. Le visa de recherche d'emploi qualifié est suspendu : il n'est disponible dans aucun consulat, faute du règlement de l'article 57.º-A. Surtout, depuis le 20 juillet 2026, l'ambassade à Abuja ne reçoit plus aucune nouvelle demande de visa : au 16 novembre 2026, un Camerounais qui vit au Cameroun ne peut pas déposer.",
+      "conditions": [
+        "Contrat de travail, promesse de contrat de travail ou manifestation d'intérêt individualisée de l'employeur.",
+        "Si la profession est réglementée au Portugal (santé, ingénierie, etc.), preuve que l'on est habilité à l'exercer.",
+        "Activité hautement qualifiée salariée (article 61.º-A) : contrat ou promesse d'au moins six mois, salaire annuel d'au moins 1,5 fois le salaire annuel brut moyen national ou 3 fois l'IAS (1,2 fois ou 2 fois l'IAS pour les professions déclarées en pénurie par le gouvernement), et qualifications élevées prouvées.",
+        "Passeport valable au moins trois mois après la fin du séjour prévu, deux photos identiques.",
+        "Extrait de casier judiciaire légalisé (ou apostillé selon le cas).",
+        "Assurance voyage couvrant les soins urgents et le rapatriement.",
+        "Preuve de moyens : elle vient du contrat ou de la promesse de contrat, ou d'un engagement de prise en charge signé par l'employeur (signature reconnue)."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "EUR",
+        "detail": "Pas de somme à bloquer : les moyens sont prouvés par le contrat ou la promesse de contrat, ou par un engagement de prise en charge de l'employeur. Repère : le salaire minimum portugais est de 920 EUR par mois en 2026 (décret-loi n.º 139/2025) ; 970 EUR sont prévus pour 2027 selon la presse, sans décret publié au 16/11/2026.",
+        "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/meios-de-subsistencia"
+      },
+      "frais_visa": {
+        "montant": 110,
+        "devise": "EUR",
+        "detail": "Frais de traitement d'un visa national, non remboursés en cas de refus. Les frais de service VFS Global s'ajoutent (montant non trouvé). Gratuit pour la recherche hautement qualifiée.",
+        "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/emolumentos"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Frais de service VFS Global au Nigeria : montant non trouvé",
+          "montant": null,
+          "devise": "",
+          "source": "https://abuja.embaixadaportugal.mne.gov.pt/pt/seccao-consular/vistos"
+        },
+        {
+          "libelle": "Reconnaissance des qualifications pour une profession réglementée : coût fixé par l'ordre ou l'autorité de chaque profession, non relevé",
+          "montant": null,
+          "devise": "",
+          "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/residencia"
+        },
+        {
+          "libelle": "Recours administratif contre un refus de visa",
+          "montant": 75,
+          "devise": "EUR",
+          "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/emolumentos"
+        }
+      ],
+      "delai_jours": {
+        "officiel": 60,
+        "terrain": null,
+        "detail": "Délai légal de décision d'un visa de résidence : 60 jours (30 jours pour un visa de séjour temporaire de moins d'un an). Aucun délai réel n'a pu être relevé pour le Cameroun, les dépôts étant suspendus depuis le 20/07/2026. Selon EURES, un recrutement prend en moyenne un à deux mois au Portugal.",
+        "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/prazos"
+      },
+      "test_langue": "Aucun certificat de langue exigé pour le visa. L'employeur peut exiger le portugais ; les examens officiels (CIPLE, DEPLE, DIPLE, DAPLE, DUPLE) relèvent du CAPLE.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Préparer son CV et sa lettre",
+          "description": "Écrire un CV d'une ou deux pages, du plus récent au plus ancien, et une lettre courte d'une page au plus, qui montre en quoi son expérience répond au poste. Les copies de diplômes ne sont demandées qu'au moment de l'embauche.",
+          "documents": [
+            "CV",
+            "Lettre de motivation"
+          ],
+          "ou": "Chez soi (modèle Europass possible)",
+          "cout": { "montant": null, "devise": "", "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-portugal_en" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Chercher un employeur",
+          "description": "Consulter les offres du service public de l'emploi (IEFP), de la bourse d'emploi public et d'EURES. Viser d'abord les métiers en pénurie listés par EURES (santé, ingénierie civile, conduite de bus, mécanique, industrie).",
+          "documents": [
+            "CV",
+            "Lettre"
+          ],
+          "ou": "En ligne : iefponline.iefp.pt, eures.europa.eu",
+          "cout": { "montant": null, "devise": "", "source": "https://eures.europa.eu/living-and-working/labour-market-information/labour-market-information-portugal_en" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Faire reconnaître sa qualification si le métier est réglementé",
+          "description": "Si la profession est réglementée au Portugal, obtenir la preuve que l'on peut l'exercer auprès de l'autorité ou de l'ordre professionnel compétent. Cette preuve fait partie du dossier de visa.",
+          "documents": [
+            "Diplômes",
+            "Relevés",
+            "Attestations de travail"
+          ],
+          "ou": "Ordre ou autorité de la profession au Portugal",
+          "cout": { "montant": null, "devise": "", "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/residencia" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Obtenir le contrat ou la promesse de contrat",
+          "description": "Obtenir de l'employeur un contrat, une promesse de contrat ou une manifestation d'intérêt individualisée. Il peut aussi signer un engagement de prise en charge (termo de responsabilidade) avec signature reconnue, qui sert de preuve de moyens.",
+          "documents": [
+            "Contrat ou promesse de contrat",
+            "Engagement de prise en charge si besoin"
+          ],
+          "ou": "À distance avec l'employeur",
+          "cout": { "montant": null, "devise": "", "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/residencia" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Réunir le casier judiciaire et l'assurance",
+          "description": "Demander l'extrait de casier judiciaire au Cameroun et le faire légaliser. Souscrire une assurance voyage qui couvre les soins urgents et le rapatriement.",
+          "documents": [
+            "Casier judiciaire légalisé",
+            "Attestation d'assurance"
+          ],
+          "ou": "Au Cameroun (voir la fiche des démarches locales)",
+          "cout": { "montant": null, "devise": "", "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/residencia" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Vérifier la réouverture des dépôts et prendre rendez-vous",
+          "description": "Vérifier sur le site de l'ambassade à Abuja que les nouvelles demandes sont de nouveau reçues. Remplir alors le formulaire de visa national en ligne et réserver un rendez-vous chez VFS Global (Abuja ou Lagos), dans la bonne catégorie, avec reconnaissance faciale.",
+          "documents": [
+            "Passeport",
+            "Formulaire rempli"
+          ],
+          "ou": "En ligne : abuja.embaixadaportugal.mne.gov.pt, pedidodevistos.mne.gov.pt, visa.vfsglobal.com",
+          "cout": { "montant": null, "devise": "", "source": "https://abuja.embaixadaportugal.mne.gov.pt/pt/seccao-consular/vistos" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Déposer le dossier et payer le visa",
+          "description": "Se présenter en personne au centre VFS avec le dossier complet et payer 110 EUR.",
+          "documents": [
+            "Formulaire signé",
+            "Deux photos",
+            "Passeport et copie",
+            "Contrat ou promesse",
+            "Preuve d'habilitation si métier réglementé",
+            "Casier judiciaire",
+            "Assurance voyage"
+          ],
+          "ou": "VFS Global Abuja ou Lagos (Nigeria)",
+          "cout": { "montant": 110, "devise": "EUR", "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/emolumentos" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Attendre la décision",
+          "description": "Le délai légal est de 60 jours. Le passeport est rendu par VFS Global.",
+          "documents": [
+            "Reçu de dépôt"
+          ],
+          "ou": "VFS Global",
+          "cout": { "montant": null, "devise": "", "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/prazos" }
+        },
+        {
+          "ordre": 9,
+          "titre": "Entrer au Portugal et demander l'autorisation de résidence",
+          "description": "Le visa de résidence vaut quatre mois et deux entrées : dans ce délai, demander l'autorisation de résidence à l'AIMA. Demander le NIF, le NISS au début du travail, la carte d'usager de santé, et ouvrir un compte bancaire pour recevoir le salaire.",
+          "documents": [
+            "Passeport avec visa",
+            "Contrat de travail"
+          ],
+          "ou": "AIMA, services des impôts, sécurité sociale, centre de santé",
+          "cout": { "montant": null, "devise": "", "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/tipo-de-visto" }
+        }
+      ],
+      "motifs_refus": [
+        "Dossier incomplet ou documents non conformes.",
+        "Absence de contrat, de promesse de contrat ou de manifestation d'intérêt crédible.",
+        "Métier réglementé sans preuve d'habilitation.",
+        "Rendez-vous dans une mauvaise catégorie : le dépôt n'est pas accepté."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Le marché manque surtout d'infirmiers, de médecins, de chauffeurs de bus, d'ingénieurs civils, de kinésithérapeutes et d'ouvriers qualifiés de l'industrie (relevé EURES du 24/02/2025).",
+          "source": "https://eures.europa.eu/living-and-working/labour-market-information/labour-market-information-portugal_en"
+        },
+        {
+          "texte": "Les entretiens se font de plus en plus par vidéo, et un recrutement prend en moyenne un à deux mois.",
+          "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-portugal_en"
+        },
+        {
+          "texte": "Ne pas compter sur le visa de recherche d'emploi : le portail officiel le marque « suspendu » et indisponible dans les consulats.",
+          "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/procura-de-trabalho"
+        }
+      ],
+      "arnaques": [
+        "Offres de « visa de recherche d'emploi pour le Portugal » vendues par des agents : ce visa n'est pas disponible dans les consulats portugais au 16/11/2026.",
+        "Faux contrats ou fausses promesses d'embauche vendus contre paiement : un vrai employeur ne fait pas payer le contrat.",
+        "Vente de rendez-vous VFS ou d'« accélération » du dossier : l'ambassade à Abuja demande de signaler ces offres."
+      ],
+      "sources_officielles": [
+        "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/residencia",
+        "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/procura-de-trabalho",
+        "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/tipo-de-visto",
+        "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/meios-de-subsistencia",
+        "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/emolumentos",
+        "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/prazos",
+        "https://abuja.embaixadaportugal.mne.gov.pt/pt/a-embaixada/noticias",
+        "https://iefponline.iefp.pt/",
+        "https://eures.europa.eu/living-and-working/labour-market-information/labour-market-information-portugal_en"
+      ]
+    },
+    {
+      "projet": "LANGUE",
+      "nom_visa": "Cours de moins de 90 jours : visa Schengen demandé à l'ambassade d'Espagne à Yaoundé ; cours de plus de trois mois et de moins d'un an : visa de séjour temporaire pour suivre un cours (ambassade du Portugal à Abuja)",
+      "resume": "Pour apprendre le portugais au Portugal. Un cours court (moins de 90 jours) passe par un visa Schengen, que l'ambassade d'Espagne à Yaoundé traite pour le Portugal grâce à un accord de représentation : c'est la seule démarche portugaise faisable au Cameroun en ce moment. Un cours de plus de trois mois et de moins d'un an demande un visa de séjour temporaire, à déposer à Abuja, où les nouvelles demandes sont suspendues depuis le 20 juillet 2026.",
+      "conditions": [
+        "Inscription à un cours dans un établissement d'enseignement ou de formation officiellement reconnu.",
+        "Cours court (Schengen) : moyens de 40 EUR par jour de séjour et 75 EUR par entrée, assurance voyage d'au moins 30 000 EUR, hébergement, réservation de vol et preuves d'attaches au Cameroun.",
+        "Cours de plus de trois mois : preuve d'admission à un cours de moins d'un an, moyens de subsistance et logement."
+      ],
+      "preuve_fonds": {
+        "montant": 40,
+        "devise": "EUR",
+        "detail": "Pour un cours de moins de 90 jours : 40 EUR par jour de séjour, plus 75 EUR par entrée (règle portugaise des visas Schengen). Une prise en charge par une personne qui vit au Portugal peut remplacer ce montant. Pour un cours de plus de trois mois, la référence est le salaire minimum de 920 EUR par mois pendant la durée du séjour.",
+        "source": "https://vistos.mne.gov.pt/pt/vistos-schengen/documentacao-instrutoria/meios-de-subsistencia"
+      },
+      "frais_visa": {
+        "montant": 90,
+        "devise": "EUR",
+        "detail": "Visa Schengen : à l'ambassade d'Espagne à Yaoundé, 59 000 FCFA en espèces au dépôt (30 000 FCFA de 6 à 12 ans, gratuit avant 6 ans). Le portail portugais exonère les étudiants qui voyagent pour un voyage d'études ou une formation ; l'application de cette exonération à un cours de langue n'a pas été confirmée. Visa de séjour temporaire (cours long) : 110 EUR.",
+        "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Frais du cours de portugais : fixés par chaque école, non relevés",
+          "montant": null,
+          "devise": "",
+          "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/estada-temporaria"
+        },
+        {
+          "libelle": "Assurance maladie de voyage (couverture minimale 30 000 EUR) : prix selon l'assureur",
+          "montant": null,
+          "devise": "",
+          "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx"
+        }
+      ],
+      "delai_jours": {
+        "officiel": 15,
+        "terrain": null,
+        "detail": "Visa Schengen à l'ambassade d'Espagne à Yaoundé : décision en 15 jours calendaires, jusqu'à 45 jours si des pièces ou un entretien sont demandés. Déposer au plus tôt 6 mois et au plus tard 15 jours avant le départ. Visa de séjour temporaire (cours long) : 30 jours, mais dépôts suspendus à Abuja.",
+        "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx"
+      },
+      "test_langue": "Aucun test exigé pour le visa.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir un cours et s'inscrire",
+          "description": "Choisir un cours de portugais dans un établissement reconnu et obtenir une attestation d'inscription qui précise les dates. Pour rester moins de 90 jours, le visa Schengen suffit.",
+          "documents": [
+            "Attestation d'inscription"
+          ],
+          "ou": "En ligne, auprès de l'école",
+          "cout": { "montant": null, "devise": "", "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/estada-temporaria" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Demander un rendez-vous à l'ambassade d'Espagne",
+          "description": "Les voyageurs vers le Portugal suivent la même procédure que pour l'Espagne : écrire à emb.yaunde.citvis@maec.es, un e-mail par personne, avec le code du visa en objet, l'image du passeport en pièce jointe (1 Mo au plus) et les données demandées. Attendre au moins 10 jours avant de renvoyer une demande. On reçoit ensuite un mot de passe pour réserver un créneau.",
+          "documents": [
+            "Image du passeport",
+            "Pièces essentielles du type de visa"
+          ],
+          "ou": "Par e-mail : emb.yaunde.citvis@maec.es",
+          "cout": { "montant": null, "devise": "", "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/instructions-visa.aspx" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Réunir le dossier",
+          "description": "Préparer le dossier en deux exemplaires (originaux et photocopies). Relevés bancaires originaux tamponnés des trois derniers mois ; les fonds placés en microfinance ne sont pas pris en compte.",
+          "documents": [
+            "Formulaire Schengen signé",
+            "Photo",
+            "Passeport (délivré il y a moins de 10 ans) et copie",
+            "Copie de la CNI",
+            "Assurance voyage 30 000 EUR",
+            "Relevés bancaires et bulletins de salaire",
+            "Inscription au cours",
+            "Hébergement",
+            "Réservation de vol"
+          ],
+          "ou": "Chez soi",
+          "cout": { "montant": null, "devise": "", "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Déposer la demande et payer",
+          "description": "Se présenter en personne au rendez-vous, donner ses empreintes et payer 59 000 FCFA en espèces, avec l'appoint. Suivre le dossier avec le code remis sur sutramiteconsular.maec.es.",
+          "documents": [
+            "Dossier en deux exemplaires",
+            "Confirmation de rendez-vous"
+          ],
+          "ou": "Ambassade d'Espagne, boulevard de l'URSS, Bastos, Yaoundé",
+          "cout": { "montant": 59000, "devise": "XAF", "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Retirer le passeport et vérifier le visa",
+          "description": "Retirer le passeport au guichet du lundi au jeudi, de 13 h 30 à 14 h, une fois la décision prise. Vérifier le nom, les dates et le nombre d'entrées.",
+          "documents": [
+            "Reçu de dépôt"
+          ],
+          "ou": "Ambassade d'Espagne à Yaoundé",
+          "cout": { "montant": null, "devise": "", "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx" }
+        }
+      ],
+      "motifs_refus": [
+        "But et conditions du séjour mal justifiés.",
+        "Doutes sur la fiabilité des documents.",
+        "Doutes sur la volonté de quitter l'espace Schengen à la fin du visa.",
+        "Moyens insuffisants ou fonds placés en microfinance."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "En 2026, un Camerounais refusé à Yaoundé pour un court séjour en Espagne a obtenu son visa après un recours déposé huit jours plus tard : relire les motifs cochés et y répondre point par point.",
+          "source": "https://www.reddit.com/r/SchengenVisa/comments/1wtc7ae/refused_then_approved_on_appeal_spain_yaound%C3%A9/"
+        }
+      ],
+      "arnaques": [
+        "Vente de rendez-vous : la demande de rendez-vous se fait gratuitement par e-mail à l'ambassade d'Espagne."
+      ],
+      "sources_officielles": [
+        "https://vistos.mne.gov.pt/pt/vistos-schengen/informacao-geral/onde-deve-solicitar-visto",
+        "https://vistos.mne.gov.pt/pt/vistos-schengen/documentacao-instrutoria/meios-de-subsistencia",
+        "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/estada-temporaria",
+        "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx",
+        "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/instructions-visa.aspx"
+      ]
+    },
+    {
+      "projet": "TOURISME",
+      "nom_visa": "Visa Schengen de court séjour (type C) pour le Portugal, traité par l'ambassade d'Espagne à Yaoundé : tourisme, visite familiale, voyage d'affaires",
+      "resume": "Pour un séjour de 90 jours au plus sur 180 jours. Le portail officiel portugais indique que les résidents du Cameroun déposent leur visa Schengen pour le Portugal à l'ambassade d'Espagne à Yaoundé, qui représente le Portugal pour ces visas seulement. On suit exactement la procédure espagnole : rendez-vous demandé par e-mail, dépôt en personne, 59 000 FCFA. L'ambassade regarde surtout le but du voyage, les moyens et les attaches au Cameroun.",
+      "conditions": [
+        "Résider au Cameroun et avoir le Portugal comme destination principale.",
+        "Passeport valable au moins trois mois après la sortie de l'espace Schengen, avec deux pages vierges, délivré il y a moins de 10 ans.",
+        "Assurance maladie de voyage valable dans tout l'espace Schengen, couverture d'au moins 30 000 EUR.",
+        "Moyens : 40 EUR par jour de séjour et 75 EUR par entrée (règle portugaise), prouvés par relevés bancaires originaux des trois derniers mois au moins.",
+        "Preuves d'activité : attestation de travail et trois derniers bulletins (salariés), registre du commerce et documents fiscaux des deux dernières années (commerçants).",
+        "Hébergement (réservation ou invitation) et réservation du billet d'avion.",
+        "Voyage d'affaires : lettre d'invitation de l'entreprise, preuves des relations commerciales, documents de l'entreprise camerounaise."
+      ],
+      "preuve_fonds": {
+        "montant": 40,
+        "devise": "EUR",
+        "detail": "40 EUR par jour de séjour, plus 75 EUR par entrée, selon le portail portugais des visas. Une prise en charge par un hôte au Portugal peut remplacer ce montant. Le demandeur doit toujours montrer sa propre situation financière, même si quelqu'un d'autre paie le voyage.",
+        "source": "https://vistos.mne.gov.pt/pt/vistos-schengen/documentacao-instrutoria/meios-de-subsistencia"
+      },
+      "frais_visa": {
+        "montant": 90,
+        "devise": "EUR",
+        "detail": "Payé à l'ambassade d'Espagne en espèces et en francs CFA : 59 000 FCFA (30 000 FCFA de 6 à 12 ans, gratuit avant 6 ans). Non remboursé en cas de refus.",
+        "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Assurance maladie de voyage (30 000 EUR minimum) : prix selon l'assureur et la durée",
+          "montant": null,
+          "devise": "",
+          "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx"
+        }
+      ],
+      "delai_jours": {
+        "officiel": 15,
+        "terrain": null,
+        "detail": "Officiel : 15 jours calendaires, jusqu'à 45 jours si des pièces ou un entretien sont demandés. Terrain : un Camerounais décrit environ trois semaines et demie d'attente en septembre 2026 pour un visa d'affaires vers l'Espagne. Aucun délai d'obtention du rendez-vous n'est publié.",
+        "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx"
+      },
+      "test_langue": "Aucun.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Demander l'accès aux rendez-vous par e-mail",
+          "description": "Écrire à emb.yaunde.citvis@maec.es, un e-mail par voyageur, avec le code du visa (SCH) en objet, l'image du passeport en pièce jointe et, dans le message, en majuscules sans accents : numéro de passeport, nom et prénom, code du visa, e-mail, motif du voyage, date de départ. Sans réponse après 10 jours, vérifier l'adresse, le code et la forme du message avant de renvoyer.",
+          "documents": [
+            "Image du passeport"
+          ],
+          "ou": "Par e-mail : emb.yaunde.citvis@maec.es",
+          "cout": { "montant": null, "devise": "", "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/instructions-visa.aspx" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Réserver le créneau",
+          "description": "Avec le mot de passe reçu, choisir un créneau libre sur la plateforme. S'il n'y en a pas, revenir à d'autres jours et heures : de nouvelles dates sont publiées régulièrement. Un rendez-vous peut être annulé ou déplacé jusqu'à trois jours avant.",
+          "documents": [],
+          "ou": "Plateforme de réservation de l'ambassade (lien reçu par e-mail)",
+          "cout": { "montant": null, "devise": "", "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/instructions-visa.aspx" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Réunir le dossier en deux exemplaires",
+          "description": "Préparer les originaux et une photocopie complète. Les documents en français, anglais, espagnol ou portugais n'ont pas à être traduits.",
+          "documents": [
+            "Formulaire Schengen signé",
+            "Photo",
+            "Passeport et copies des anciens visas",
+            "Copie de la CNI",
+            "Assurance voyage",
+            "Relevés bancaires originaux tamponnés",
+            "Preuves d'activité",
+            "Hébergement",
+            "Réservation de vol"
+          ],
+          "ou": "Chez soi",
+          "cout": { "montant": null, "devise": "", "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Déposer la demande et payer",
+          "description": "Se présenter en personne, au plus tôt six mois et au plus tard 15 jours avant le départ. Donner ses empreintes et payer 59 000 FCFA en espèces.",
+          "documents": [
+            "Dossier complet",
+            "Confirmation de rendez-vous"
+          ],
+          "ou": "Ambassade d'Espagne, boulevard de l'URSS, Bastos, Yaoundé",
+          "cout": { "montant": 59000, "devise": "XAF", "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Retirer le passeport ou faire un recours",
+          "description": "Suivre le dossier sur sutramiteconsular.maec.es, puis retirer le passeport du lundi au jeudi, de 13 h 30 à 14 h. En cas de refus, un recours gracieux est possible dans le mois, par lettre signée rédigée en espagnol, déposée au guichet aux mêmes heures.",
+          "documents": [
+            "Reçu de dépôt",
+            "Lettre de recours en espagnol si refus"
+          ],
+          "ou": "Ambassade d'Espagne à Yaoundé",
+          "cout": { "montant": null, "devise": "", "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx" }
+        }
+      ],
+      "motifs_refus": [
+        "But et conditions du séjour non justifiés.",
+        "Doutes raisonnables sur la fiabilité des documents fournis.",
+        "Doutes sur la volonté de quitter l'espace Schengen avant la fin du visa.",
+        "Fonds insuffisants, ou fonds en microfinance (non pris en compte)."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Septembre 2026 : un visa d'affaires refusé à Yaoundé (but du séjour non justifié, doutes sur les documents et sur le retour) a été accordé environ une semaine après un recours bien préparé.",
+          "source": "https://www.reddit.com/r/SchengenVisa/comments/1wtc7ae/refused_then_approved_on_appeal_spain_yaound%C3%A9/"
+        },
+        {
+          "texte": "La section des visas n'a pas de téléphone : la seule adresse d'information est emb.yaunde.vis@maec.es, et les questions déjà traitées sur le site restent sans réponse.",
+          "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+        }
+      ],
+      "arnaques": [
+        "Intermédiaires qui vendent des rendez-vous : la demande de rendez-vous est gratuite, par e-mail, et le nombre de demandes par personne est limité.",
+        "Faux relevés bancaires ou fausses invitations : l'ambassade exige des relevés originaux tamponnés par la banque et peut vérifier les documents."
+      ],
+      "sources_officielles": [
+        "https://vistos.mne.gov.pt/pt/vistos-schengen/informacao-geral/onde-deve-solicitar-visto",
+        "https://vistos.mne.gov.pt/pt/vistos-schengen/documentacao-instrutoria/meios-de-subsistencia",
+        "https://vistos.mne.gov.pt/pt/vistos-schengen/informacao-geral/emolumentos",
+        "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx",
+        "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/instructions-visa.aspx"
+      ]
+    }
+  ],
+  "cv": {
+    "format": "CV portugais du plus récent au plus ancien (modèle Europass accepté), avec une lettre de candidature",
+    "regles": [
+      "Longueur : une ou deux pages pour le CV ; la lettre ne dépasse pas une page A4.",
+      "Ordre : du plus récent au plus ancien. Le CV fonctionnel (beaucoup d'expérience) et le CV infographique d'une page (jeunes) sont aussi utilisés.",
+      "Rubriques : coordonnées (ville et pays seulement, pas l'adresse complète), téléphone, e-mail, lien LinkedIn ou portfolio, moyens d'entretien en ligne ; expérience ; études ; formations professionnelles ; langues et informatique, permis de conduire ; loisirs et bénévolat (facultatif).",
+      "Photo : la fiche EURES ne la cite pas parmi les rubriques attendues.",
+      "Ne pas joindre les copies de diplômes : elles sont demandées au moment de l'embauche.",
+      "Le CV vidéo de deux à trois minutes est de plus en plus utilisé."
+    ],
+    "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-portugal_en"
+  },
+  "portails_emploi": [
+    {
+      "nom": "IEFPonline (service public de l'emploi et de la formation)",
+      "url": "https://iefponline.iefp.pt/",
+      "note": "Offres d'emploi publiques du Portugal, en portugais. Pas de filtre « visa » : au Portugal, c'est le candidat qui demande le visa avec son contrat ou sa promesse de contrat."
+    },
+    {
+      "nom": "EURES (portail européen de l'emploi)",
+      "url": "https://eures.europa.eu/index_fr",
+      "note": "Offres de toute l'Europe et fiches sur les métiers en pénurie au Portugal. Pensé d'abord pour les Européens, mais consultable par tous."
+    },
+    {
+      "nom": "Bolsa de Emprego Público (emplois de la fonction publique)",
+      "url": "https://www.bep.gov.pt",
+      "note": "Postes publics ; certains exigent la reconnaissance des diplômes."
+    },
+    {
+      "nom": "Portail officiel des visas portugais",
+      "url": "https://vistos.mne.gov.pt/pt/",
+      "note": "Pas un site d'offres : il liste les pièces exigées pour chaque visa, les frais et les délais."
+    }
+  ],
+  "installation": [
+    {
+      "titre": "Demander l'autorisation de résidence à l'AIMA",
+      "texte": "Le visa de résidence est valable quatre mois et deux entrées. Pendant ce délai, il faut déposer la demande d'autorisation de résidence auprès de l'AIMA (Agence pour l'intégration, les migrations et l'asile).",
+      "source": "https://vistos.mne.gov.pt/pt/vistos-nacionais/informacao-geral/tipo-de-visto"
+    },
+    {
+      "titre": "Obtenir le numéro fiscal (NIF)",
+      "texte": "Demander le numéro d'identification fiscale au service des impôts (Serviço de Finanças). Il est demandé pour le logement, la banque et le travail.",
+      "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-portugal_en"
+    },
+    {
+      "titre": "Sécurité sociale (NISS)",
+      "texte": "Demander le numéro d'identification de sécurité sociale au début du travail.",
+      "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-portugal_en"
+    },
+    {
+      "titre": "Carte d'usager de santé",
+      "texte": "Demander la carte d'usager (Cartão de Utente) au centre de santé du quartier où l'on habite.",
+      "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-portugal_en"
+    },
+    {
+      "titre": "Ouvrir un compte bancaire",
+      "texte": "Les salaires sont en général payés par virement : ouvrir un compte dès l'arrivée.",
+      "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-portugal_en"
+    },
+    {
+      "titre": "Apprendre le portugais",
+      "texte": "Des examens officiels (ACESSO, CIPLE, DEPLE, DIPLE, DAPLE, DUPLE, TEJO) certifient le niveau de A1 à C2 ; ils se passent au Portugal ou dans certains pays. Renseignements auprès du CAPLE.",
+      "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-portugal_en"
+    }
+  ],
+  "vol_depuis_douala": {
+    "depuis": "Douala",
+    "vers": "Lisbonne",
+    "prix_aller_simple_min": 466,
+    "prix_aller_simple_max": null,
+    "devise": "EUR",
+    "compagnies": ["Royal Air Maroc", "Air Europa"],
+    "note": "Estimation relevée le 16/11/2026 sur GO Voyages : aller simple à partir de 466 EUR (semaine du 28 décembre au 3 janvier) ; 470 EUR, prix le plus bas trouvé par les clients sur les 72 dernières heures. Certains prix affichés sont réservés aux membres « Prime ». Le comparateur affiche Royal Air Maroc (AT) à l'aller et Air Europa (UX) au retour, mais ne détaille pas les escales : les vérifier à la réservation.",
+    "source": "https://www.govoyages.com/vols/douala-lisbonne/DLA/LIS"
+  },
+  "points_incertains": [
+    "Porte fermée : depuis le 20/07/2026, l'ambassade du Portugal à Abuja (compétente pour le Cameroun) ne reçoit plus de nouvelle demande de visa par VFS à Abuja et Lagos, « jusqu'à nouvelle communication ». Au 16/11/2026, c'est toujours le dernier avis publié. Une réouverture peut arriver à tout moment : relire la page avant toute démarche.",
+    "Un avis intitulé « suspension des créneaux de visas d'étudiant de longue durée » est lié sur le site de l'ambassade à Abuja mais la page renvoie une erreur 404 : son contenu n'a pas pu être lu.",
+    "Le portail précise que les moyens de subsistance se calculent sur le salaire minimum « net des cotisations sociales », sans publier le montant net : le chiffre retenu (920 EUR par mois) est la valeur brute de référence.",
+    "Salaire minimum 2027 : 970 EUR annoncés dans le rapport du budget 2027 selon la presse (dnoticias.pt, 08/10/2026), décret non publié au 16/11/2026.",
+    "Frais de service de VFS Global pour le Portugal au Nigeria : non lus (le site VFS refuse la lecture automatique).",
+    "Pour déposer à Abuja ou Lagos, un Camerounais doit se rendre au Nigeria : l'obligation d'un visa nigérian et la preuve de « situation régulière » demandée à ceux qui ne sont pas nigérians n'ont pas été vérifiées pour un simple déplacement de dépôt.",
+    "Frais de scolarité : un seul tableau officiel lu (Institut polytechnique de Viseu, 2026/2027). Le tableau de l'Université de Lisbonne existe mais sa mise en page n'a pas permis de lire les montants 2026/2027 sans risque d'erreur.",
+    "Liste officielle des métiers en pénurie : aucune liste nationale de type « visa » trouvée ; les métiers cités viennent de la fiche EURES sur le Portugal (mise à jour du 24/02/2025). La résolution du Conseil des ministres sur les professions en pénurie (article 61.º-A) n'a pas été lue.",
+    "Valeur de l'IAS 2026 (utilisée pour le seuil des emplois hautement qualifiés) : non relevée.",
+    "Centre d'examen CAPLE (portugais langue étrangère) au Cameroun : non vérifié.",
+    "Exonération des frais de visa Schengen pour un cours de langue (le portail exonère les « étudiants en voyage d'études ou de formation ») : application à un cours de langue non confirmée.",
+    "Aucun témoignage vidéo de Camerounais partis au Portugal n'a pu être lu : YouTube a limité les sous-titres (erreur 429)."
+  ]
+}

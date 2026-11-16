@@ -1,0 +1,116 @@
+{
+  "code": "CN",
+  "nom": "Chine",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Shanghai",
+  "accroche": "Des bourses d'État complètes, des universités tournées vers l'ingénierie et le plus grand marché du monde pour les commerçants.",
+  "atouts": [
+    {
+      "titre": "Des bourses d'État complètes",
+      "texte": "La bourse du gouvernement chinois couvre la scolarité, le logement sur le campus, l'assurance médicale et une allocation mensuelle. Au Cameroun, elle passe par le ministère de l'Enseignement supérieur.",
+      "source": "https://www.campuschina.org/content/details3_74775.html"
+    },
+    {
+      "titre": "Un visa traité vite",
+      "texte": "L'ambassade de Chine à Yaoundé annonce normalement 4 jours ouvrables pour un dossier complet, après une demande en ligne et un dépôt au centre de visa de Yaoundé.",
+      "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm"
+    },
+    {
+      "titre": "Des filières techniques ouvertes au Cameroun",
+      "texte": "Pour 2025-2026, les bourses chinoises proposées au Cameroun visaient notamment le génie minier, l'aéronautique, la robotique, le génie électrique, les énergies renouvelables et la sécurité informatique.",
+      "source": "https://minesup.gov.cm/index.php/category/bourses"
+    },
+    {
+      "titre": "Un grand rendez-vous du commerce",
+      "texte": "La foire de Canton, à Guangzhou, réunit chaque année des acheteurs du monde entier. Les commerçants y vont avec un visa d'affaires (visa M) et une lettre d'invitation.",
+      "source": "https://www.cantonfair.org.cn"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "bourse",
+      "titre": "Bourse du gouvernement chinois (CSC)",
+      "texte": "Pour la licence (moins de 25 ans), le master (moins de 35 ans) et le doctorat (moins de 40 ans). La candidature se fait en ligne et le dossier passe par le ministère camerounais de l'Enseignement supérieur, qui fixe sa date limite. Un niveau de chinois (HSK) est demandé pour les filières en chinois.",
+      "chiffre": { "valeur": 3000, "devise": "CNY", "unite": "mois", "libelle": "Allocation mensuelle en master (3 500 CNY en doctorat)" },
+      "source": "https://enghunan.gov.cn/hneng/Services/Education/GovernmentScholarship/202601/t20260120_33743725.html"
+    },
+    {
+      "type": "etudes",
+      "titre": "Études avec ses propres moyens (visa X1)",
+      "texte": "Pour un étudiant admis qui paie lui-même : l'université envoie l'admission et le formulaire JW202, puis on demande le visa X1 à Yaoundé. Il faut le certificat médical de l'équipe médicale chinoise au Cameroun et prouver ses moyens.",
+      "chiffre": { "valeur": 3000000, "devise": "XAF", "unite": "total", "libelle": "Solde bancaire à dépasser sur le relevé des 3 derniers mois" },
+      "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm"
+    },
+    {
+      "type": "langue",
+      "titre": "Bourse des professeurs internationaux de chinois",
+      "texte": "Pour apprendre le mandarin dans une université chinoise pendant un semestre ou une année. La candidature se fait en ligne avec un certificat HSK ; les conditions changent selon l'université d'accueil.",
+      "chiffre": null,
+      "source": "https://cis.chinese.cn"
+    },
+    {
+      "type": "voyage",
+      "titre": "Visa d'affaires pour les commerçants (visa M)",
+      "texte": "Pour aller acheter à Guangzhou, à Yiwu ou à la foire de Canton. Il faut une lettre d'invitation d'un partenaire chinois ou de la foire, les papiers de son entreprise et des relevés bancaires. Pour un premier voyage, l'ambassade demande une invitation de type PU ou TE, ou une invitation confirmée par les autorités chinoises.",
+      "chiffre": null,
+      "source": "http://cm.china-embassy.gov.cn/fra/lsfw_x/ai/202605/t20260514_11910619.htm"
+    },
+    {
+      "type": "travail",
+      "titre": "Visa de travail (visa Z)",
+      "texte": "Pour un professionnel qualifié recruté par un employeur en Chine, souvent une entreprise qui travaille avec l'Afrique ou après des études en Chine. L'employeur obtient d'abord l'autorisation de travail en ligne ; le salarié demande ensuite le visa Z à Yaoundé.",
+      "chiffre": null,
+      "source": "https://fwp.safea.gov.cn/lhgzweb/"
+    }
+  ],
+  "metiers_recherches": [],
+  "bourses": [
+    {
+      "nom": "Bourse du gouvernement chinois, programme bilatéral",
+      "organisme": "China Scholarship Council (CSC), avec le ministère camerounais de l'Enseignement supérieur (MINESUP)",
+      "niveaux": ["licence", "master", "doctorat"],
+      "couvre": "Scolarité, logement sur le campus, assurance médicale et allocation mensuelle (3 000 CNY en master, 3 500 CNY en doctorat pour la bourse complète).",
+      "periode": "En général de début janvier à début avril, mais c'est le MINESUP qui fixe la date limite au Cameroun. Pour 2025-2026, il annonçait 13 bourses.",
+      "url": "https://www.campuschina.org/content/details3_74775.html"
+    },
+    {
+      "nom": "Bourse des professeurs internationaux de chinois",
+      "organisme": "Centre pour l'enseignement du chinois et la coopération (CLEC), gouvernement chinois",
+      "niveaux": ["cours de langue", "licence", "master"],
+      "couvre": "Des études de chinois dans une université chinoise, pour un semestre, une année ou un diplôme selon le programme.",
+      "periode": "En général à partir de mars pour une rentrée en septembre, avec des dates limites propres à chaque université.",
+      "url": "https://cis.chinese.cn"
+    }
+  ],
+  "prudence": [
+    "Il n'y a pas de vol direct entre le Cameroun et la Chine : il faut passer par une escale, par exemple Addis-Abeba.",
+    "Le visa d'études ne donne pas le droit de travailler librement : toute activité payée sans autorisation est illégale.",
+    "Pour un premier voyage d'affaires, sans invitation de type PU ou TE ou invitation confirmée par les autorités chinoises, le visa M est refusé.",
+    "Le certificat médical doit venir de l'équipe médicale chinoise au Cameroun ; l'adresse et le prix ne sont pas publiés : les demander au centre de visa.",
+    "Le nouveau visa K pour jeunes diplômés en sciences ne figure pas dans la liste des visas du centre de Yaoundé : ne pas croire un intermédiaire qui le vend.",
+    "Le tarif réduit du visa à l'ambassade s'applique jusqu'au 31 décembre 2026 ; aucun tarif 2027 n'est encore annoncé."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/d/df/Pudong_Shanghai_November_2017_panorama.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017_panorama.jpg",
+      "auteur": "King of Hearts",
+      "licence": "CC BY-SA 4.0",
+      "description": "Shanghai, le quartier d'affaires de Pudong"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Great_Wall_of_China_July_2006.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG",
+      "auteur": "Velatrix",
+      "licence": "CC0",
+      "description": "La Grande Muraille à Mutianyu, près de Pékin"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/9/93/Zhujiang_New_Town_at_sunset_%28217673035%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Zhujiang_New_Town_at_sunset_(217673035).jpg",
+      "auteur": "William Alen",
+      "licence": "CC BY 3.0",
+      "description": "Guangzhou (Canton), le quartier de Zhujiang New Town au coucher du soleil"
+    }
+  ]
+}

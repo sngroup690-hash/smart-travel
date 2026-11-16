@@ -1,0 +1,95 @@
+{
+  "code": "LU",
+  "nom": "Luxembourg",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Luxembourg",
+  "accroche": "Un petit pays francophone et prospère où les entreprises cherchent des profils qualifiés en finance, en informatique et en santé.",
+  "atouts": [
+    {
+      "titre": "Un salaire minimum élevé",
+      "texte": "Depuis le 1er juin 2026, le salaire social minimum est de 2 771,33 EUR brut par mois, et 3 325,59 EUR pour un salarié qualifié. Ces montants suivent l'indice des salaires.",
+      "source": "https://guichet.public.lu/fr/citoyens/outils/parametres-sociaux.html"
+    },
+    {
+      "titre": "Des démarches en français",
+      "texte": "Le portail officiel Guichet.lu explique en français toutes les démarches d'immigration, du visa D au premier titre de séjour. Sur place, beaucoup d'offres demandent deux ou trois langues : le français en fait souvent partie.",
+      "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/salarie/salarie-pays-tiers.html"
+    },
+    {
+      "titre": "Recrutement rapide des métiers en pénurie",
+      "texte": "Pour un métier de la liste officielle des métiers très en pénurie, l'employeur reçoit de l'agence pour l'emploi (ADEM) son certificat de recrutement en 5 jours ouvrables, sans recherche préalable de candidats locaux.",
+      "source": "https://guichet.public.lu/fr/entreprises/ressources-humaines/recrutement/recherche-candidat/vacance-poste-adem.html"
+    },
+    {
+      "titre": "Un portail pour les talents étrangers",
+      "texte": "Work in Luxembourg, le portail de l'ADEM, met en relation les employeurs avec des candidats de l'étranger dans les métiers très en pénurie.",
+      "source": "https://adem.public.lu/fr/mobilite-internationale/wil.html"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "travail",
+      "titre": "Travailleur salarié dans un métier en pénurie",
+      "texte": "Pour un professionnel recruté par un employeur établi au Luxembourg. L'employeur déclare d'abord le poste à l'ADEM et obtient un certificat ; le candidat demande ensuite son visa D depuis le Cameroun. Le salaire doit atteindre au moins le salaire social minimum.",
+      "chiffre": { "valeur": 2771.33, "devise": "EUR", "unite": "mois", "libelle": "Salaire social minimum brut (non qualifié, 18 ans et plus)" },
+      "source": "https://guichet.public.lu/fr/citoyens/outils/parametres-sociaux.html"
+    },
+    {
+      "type": "travail",
+      "titre": "Carte bleue européenne",
+      "texte": "Pour un emploi hautement qualifié d'au moins un an avec un salaire élevé. Elle donne un titre de séjour adapté aux cadres et spécialistes recrutés hors Union européenne.",
+      "chiffre": { "valeur": 65652, "devise": "EUR", "unite": "an", "libelle": "Salaire brut annuel minimum de la carte bleue" },
+      "source": "https://mae.gouvernement.lu/dam-assets/services-aux-citoyens/visa-long-sejour/fr/checklist/checklist-visa-d-02-carte-bleue-europeenne-fr.pdf"
+    },
+    {
+      "type": "etudes",
+      "titre": "Études à l'Université du Luxembourg",
+      "texte": "Pour une personne admise à l'Université du Luxembourg, dans un BTS ou un établissement privé agréé. Depuis le 1er octobre 2026, on demande directement un visa D. Pendant les études, on peut travailler en moyenne 15 heures par semaine, sans limite pendant les vacances.",
+      "chiffre": { "valeur": 15, "devise": null, "unite": "semaine", "libelle": "Heures de travail permises par semaine en moyenne pendant les études" },
+      "source": "https://guichet.public.lu/fr/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/etudiant/etudiant-pays-tiers.html"
+    },
+    {
+      "type": "apres_etudes",
+      "titre": "Séjour pour chercher un emploi après le master",
+      "texte": "Pour un étudiant qui a réussi au Luxembourg la dernière année d'un master ou soutenu sa thèse de doctorat. Il reçoit un titre de séjour « recherche d'emploi ou création d'entreprise ». Avant la fin, il demande un titre de salarié ou d'indépendant lié à sa formation.",
+      "chiffre": { "valeur": 12, "devise": null, "unite": "mois_duree", "libelle": "Durée du titre de séjour pour chercher un emploi" },
+      "source": "https://guichet.public.lu/dam-assets/catalogue-formulaires/immigration/document/tiers/etudiant/travail-etudiant-apres-etudes/travail-apres-etudes-fr.pdf"
+    }
+  ],
+  "metiers_recherches": [
+    { "nom": "Infirmier en soins généraux", "source": "https://adem.public.lu/content/dam/adem/fr/publications/adem/metiers-penurie.pdf" },
+    { "nom": "Aide-soignant (soins d'hygiène et de confort du patient)", "source": "https://adem.public.lu/content/dam/adem/fr/publications/adem/metiers-penurie.pdf" },
+    { "nom": "Développeur informatique", "source": "https://adem.public.lu/content/dam/adem/fr/publications/adem/metiers-penurie.pdf" },
+    { "nom": "Administrateur de systèmes d'information", "source": "https://adem.public.lu/content/dam/adem/fr/publications/adem/metiers-penurie.pdf" },
+    { "nom": "Technicien support en systèmes d'information", "source": "https://adem.public.lu/content/dam/adem/fr/publications/adem/metiers-penurie.pdf" },
+    { "nom": "Auditeur et contrôleur comptable et financier", "source": "https://adem.public.lu/content/dam/adem/fr/publications/adem/metiers-penurie.pdf" },
+    { "nom": "Analyste crédits et risques bancaires", "source": "https://adem.public.lu/content/dam/adem/fr/publications/adem/metiers-penurie.pdf" },
+    { "nom": "Technicien de maintenance mécanique industrielle", "source": "https://adem.public.lu/content/dam/adem/fr/publications/adem/metiers-penurie.pdf" },
+    { "nom": "Éducateur de jeunes enfants", "source": "https://adem.public.lu/content/dam/adem/fr/publications/adem/metiers-penurie.pdf" },
+    { "nom": "Couvreur", "source": "https://adem.public.lu/content/dam/adem/fr/publications/adem/metiers-penurie.pdf" }
+  ],
+  "bourses": [],
+  "prudence": [
+    "Le Luxembourg n'a pas d'ambassade au Cameroun : les demandes se déposent chez TLScontact à Yaoundé ou à Douala, auprès de l'ambassade de Belgique, et la décision est prise au Luxembourg.",
+    "Le logement est cher et rare. Sans adresse légale, aucun titre de séjour n'est délivré : chercher un logement dès l'admission ou la signature du contrat.",
+    "Entrer avec un visa de court séjour pour chercher du travail, puis demander un titre de séjour sur place, ne marche pas : la demande faite sur place est irrecevable.",
+    "Les règles ont changé le 1er octobre 2026 (fin de l'autorisation de séjour temporaire préalable). Beaucoup de guides en ligne, et même certaines pages officielles, ne sont pas encore à jour.",
+    "Il n'existe pas de titre de séjour pour un simple cours de langue : au-delà de 90 jours, seules les études supérieures ou le séjour au pair (18 à 30 ans) le permettent."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Luxembourg_City_-_Grund_from_Corniche.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Luxembourg_City_-_Grund_from_Corniche.jpg",
+      "auteur": "Cayambe",
+      "licence": "CC BY-SA 4.0",
+      "description": "Luxembourg-ville, le quartier du Grund vu depuis le chemin de la Corniche"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Valley_of_Alzette_river_in_Luxembourg_City_03.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Valley_of_Alzette_river_in_Luxembourg_City_03.jpg",
+      "auteur": "Krzysztof Golik",
+      "licence": "CC BY-SA 4.0",
+      "description": "La vallée de l'Alzette au cœur de Luxembourg-ville"
+    }
+  ]
+}

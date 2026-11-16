@@ -1,0 +1,130 @@
+{
+  "code": "IT",
+  "nom": "Italie",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Bologne",
+  "accroche": "Des universités publiques anciennes et réputées, avec des frais et des bourses calculés selon les revenus de la famille.",
+  "atouts": [
+    {
+      "titre": "Une préinscription en ligne gratuite",
+      "texte": "La candidature à une université italienne passe par une préinscription gratuite sur le portail officiel Universitaly, validée par l'université, avant le dépôt du visa à Yaoundé ou à Douala.",
+      "source": "https://www.universitaly.it"
+    },
+    {
+      "titre": "Des bourses régionales selon les revenus",
+      "texte": "Les régions versent une bourse du droit aux études (DSU) calculée selon les revenus de la famille. Au Piémont, pour 2026-2027, elle va de 3 800 à 8 096,78 EUR par an pour un étudiant logé hors de sa ville.",
+      "source": "https://www.edisu.piemonte.it/sites/default/files/schede-informative-borse-e-contributi-documenti/bando-20262027/Step_by_step_Primi_anni_2026_27.pdf"
+    },
+    {
+      "titre": "Des bourses d'État pour Camerounais",
+      "texte": "Le ministère italien des Affaires étrangères offre des bourses de master et de doctorat aux étudiants du Cameroun, annoncées chaque année par l'ambassade d'Italie à Yaoundé.",
+      "source": "https://ambyaounde.esteri.it/it/news/dall_ambasciata/2026/03/borse-per-studi-post-universitari-aa-2026-27/"
+    },
+    {
+      "titre": "Une carte pour les profils qualifiés",
+      "texte": "La carte bleue européenne permet de venir travailler hors quotas avec un diplôme supérieur et une offre d'emploi d'au moins six mois.",
+      "source": "https://integrazionemigranti.gov.it/AnteprimaPDF.aspx?id=6120"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "etudes",
+      "titre": "Visa pour inscription universitaire",
+      "texte": "Pour un bachelier ou un diplômé préinscrit sur Universitaly et accepté par une université. Le dossier se dépose en personne au centre BLS de Yaoundé ou de Douala. Il faut prouver ses ressources pour l'année et avoir un logement.",
+      "chiffre": { "valeur": 10179.85, "devise": "EUR", "unite": "an", "libelle": "Ressources à prouver par année d'études (2026-2027 et 2027-2028)" },
+      "source": "https://www.unife.it/it/internazionale/venire/iscriversi/informazioni/circolare_2026-2027_studenti_internazionali.pdf"
+    },
+    {
+      "type": "bourse",
+      "titre": "Bourse régionale du droit aux études (DSU)",
+      "texte": "Pour l'étudiant inscrit dont la famille a des revenus modestes. Elle se demande après l'admission, avec des documents sur les revenus de la famille au pays, traduits et visés. Elle ne compte pas dans la preuve de ressources du visa tant qu'elle n'est pas attribuée.",
+      "chiffre": { "valeur": 3800, "devise": "EUR", "unite": "an", "libelle": "Bourse minimale au Piémont pour un étudiant logé hors de sa ville (jusqu'à 8 096,78 EUR)" },
+      "source": "https://www.edisu.piemonte.it/sites/default/files/schede-informative-borse-e-contributi-documenti/bando-20262027/Step_by_step_Primi_anni_2026_27.pdf"
+    },
+    {
+      "type": "bourse",
+      "titre": "Bourses du ministère italien des Affaires étrangères",
+      "texte": "Pour les étudiants du Cameroun qui visent un master (moins de 28 ans) ou un doctorat en Italie. Un niveau B2 en italien est demandé si le cours est en italien. La candidature se fait en ligne au printemps.",
+      "chiffre": null,
+      "source": "https://ambyaounde.esteri.it/it/news/dall_ambasciata/2026/03/borse-per-studi-post-universitari-aa-2026-27/"
+    },
+    {
+      "type": "bourse",
+      "titre": "Programme ITALYOU",
+      "texte": "Programme spécial de l'État italien qui finance un master à l'Université pour étrangers de Pérouse. Le Cameroun fait partie des pays admis pour l'édition 2026-2027.",
+      "chiffre": null,
+      "source": "https://www.esteri.it/it/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/progetti-speciali/italyou-litalia-nel-tuo-futuro/"
+    },
+    {
+      "type": "travail",
+      "titre": "Carte bleue européenne",
+      "texte": "Pour un diplômé du supérieur (ou un professionnel hautement qualifié) qui a une offre d'emploi d'au moins six mois en Italie. C'est l'employeur qui demande l'autorisation de travail ; cette voie est hors quotas, donc ouverte aux Camerounais.",
+      "chiffre": null,
+      "source": "https://integrazionemigranti.gov.it/AnteprimaPDF.aspx?id=6120"
+    },
+    {
+      "type": "langue",
+      "titre": "Apprendre l'italien au Cameroun",
+      "texte": "La voie la plus sûre et la moins chère : apprendre l'italien au Cameroun, y passer un examen reconnu (CILS, CELI ou PLIDA), puis partir avec un visa d'études universitaires.",
+      "chiffre": null,
+      "source": "https://ambyaounde.esteri.it/it/italia-e-camerun/diplomazia-culturale/studiare-in-italia/corsi-di-lingua/"
+    }
+  ],
+  "metiers_recherches": [],
+  "bourses": [
+    {
+      "nom": "Bourses du gouvernement italien pour étudiants étrangers",
+      "organisme": "Ministère italien des Affaires étrangères (MAECI)",
+      "niveaux": ["master", "doctorat"],
+      "couvre": "Une bourse d'études pour suivre un master ou un doctorat dans une université italienne.",
+      "periode": "Au printemps : pour 2026-2027, les candidatures fermaient le 26 mars 2026. Surveiller l'annonce de l'ambassade pour 2027-2028.",
+      "url": "https://ambyaounde.esteri.it/it/news/dall_ambasciata/2026/03/borse-per-studi-post-universitari-aa-2026-27/"
+    },
+    {
+      "nom": "ITALYOU - L'Italia nel tuo futuro",
+      "organisme": "Ministère italien des Affaires étrangères (MAECI)",
+      "niveaux": ["master"],
+      "couvre": "Bourses pour le master « ItAS » de l'Université pour étrangers de Pérouse ; le Cameroun figure parmi les pays admis en 2026-2027.",
+      "periode": "Selon l'appel annuel publié sur le site du ministère.",
+      "url": "https://www.esteri.it/it/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/progetti-speciali/italyou-litalia-nel-tuo-futuro/"
+    },
+    {
+      "nom": "Bourse régionale du droit aux études (exemple : EDISU Piémont)",
+      "organisme": "Agences régionales pour le droit aux études",
+      "niveaux": ["licence", "master", "doctorat"],
+      "couvre": "Une somme annuelle selon les revenus de la famille, parfois un logement et des repas ; au Piémont, de 3 800 à 8 096,78 EUR par an pour un étudiant logé hors de sa ville en 2026-2027.",
+      "periode": "Après l'admission, selon le calendrier de chaque région.",
+      "url": "https://www.edisu.piemonte.it/sites/default/files/schede-informative-borse-e-contributi-documenti/bando-20262027/Step_by_step_Primi_anni_2026_27.pdf"
+    }
+  ],
+  "prudence": [
+    "Le Cameroun ne figure pas dans la liste des pays admis aux quotas de travail (decreto flussi), ni pour 2026 ni pour 2027. Toute offre de « place decreto flussi » vendue à un Camerounais pour l'agriculture, l'hôtellerie ou l'industrie est une arnaque.",
+    "Près de Naples, des travailleurs étrangers ont payé jusqu'à 15 000 EUR à des intermédiaires pour un emploi dans une entreprise qui n'existait pas.",
+    "Les rendez-vous étudiants du centre BLS sont limités : au 15 novembre 2026, ils étaient complets jusqu'à la date limite du 30 novembre 2026, et les catégories « infirmier » et « médecine en italien » étaient fermées.",
+    "La preuve de ressources est passée à 10 179,85 EUR par an. Une bourse ne compte que si elle est déjà attribuée.",
+    "Le rendez-vous est toujours gratuit : l'ambassade demande de signaler toute personne qui vend un rendez-vous."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/8/88/Bologna_-_Piazza_Maggiore_from_Palazzo_Comunale.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bologna_-_Piazza_Maggiore_from_Palazzo_Comunale.jpg",
+      "auteur": "Ingo Mehling",
+      "licence": "CC BY-SA 4.0",
+      "description": "Bologne, ville universitaire : la Piazza Maggiore vue du Palazzo Comunale"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/2/28/Duomo_Firenze_terrace_%2861451p%292.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Duomo_Firenze_terrace_(61451p)2.jpg",
+      "auteur": "Rhododendrites",
+      "licence": "CC BY-SA 4.0",
+      "description": "Florence, la cathédrale vue depuis sa terrasse"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Colosseum_in_Rome-April_2007-1-_copie_2B.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome-April_2007-1-_copie_2B.jpg",
+      "auteur": "Diliff",
+      "licence": "CC BY-SA 2.5",
+      "description": "Rome, le Colisée à la tombée du jour"
+    }
+  ]
+}

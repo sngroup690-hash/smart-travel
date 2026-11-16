@@ -11,7 +11,7 @@ import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 const RACINE = new URL("../", import.meta.url);
 const DOSSIER = new URL("recherche/", RACINE);
 const PROJETS = ["ETUDES", "TRAVAIL", "LANGUE", "TOURISME"];
-const ORDRE = ["CA", "DE", "FR", "BE", "LU", "IT", "GB", "AU", "TR", "CN"];
+const ORDRE = ["CA", "DE", "FR", "BE", "LU", "IT", "GB", "AU", "TR", "CN", "PT", "ES", "CH", "NL", "PL", "IE", "RU", "MA", "AE", "JP"];
 const CATEGORIES = ["AMBASSADE", "CENTRE_VISA", "PASSEPORT", "LEGALISATION", "TEST_LANGUE", "MEDECIN", "TRADUCTEUR", "BANQUE"];
 
 const choisis = process.argv.slice(2).filter((a) => /^[A-Z-]{2,10}$/.test(a));

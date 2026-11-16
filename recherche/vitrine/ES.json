@@ -1,0 +1,137 @@
+{
+  "code": "ES",
+  "nom": "Espagne",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Madrid",
+  "accroche": "Étudier en Espagne, travailler pendant ses études et chercher un emploi après le diplôme, avec un visa demandé à Yaoundé.",
+  "atouts": [
+    {
+      "titre": "Le visa se demande à Yaoundé",
+      "texte": "L'ambassade d'Espagne à Yaoundé reçoit elle-même les demandes de visa, sur rendez-vous demandé gratuitement par e-mail, sans prestataire payant.",
+      "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/instructions-visa.aspx"
+    },
+    {
+      "titre": "Travailler pendant les études",
+      "texte": "L'autorisation d'études supérieures permet de travailler jusqu'à 30 heures par semaine, sans autre démarche.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099"
+    },
+    {
+      "titre": "Deux ans pour trouver un emploi",
+      "texte": "Après une licence ou un master en Espagne, on peut rester jusqu'à 24 mois pour chercher un emploi ou créer son entreprise.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-10074"
+    },
+    {
+      "titre": "Pas de compte bloqué",
+      "texte": "Pour le visa étudiant, il suffit de prouver des moyens mensuels ; un garant de la famille peut montrer les siens, sans compte en Espagne.",
+      "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+    },
+    {
+      "titre": "Un salaire minimum relevé en 2026",
+      "texte": "Le salaire minimum est de 1 221 EUR par mois en 2026, avec au moins 17 094 EUR par an.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-3815"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "travail",
+      "titre": "Contrat dans un métier en pénurie",
+      "texte": "Pour les électriciens, menuisiers aluminium et PVC, grutiers, métiers de la marine marchande et entraîneurs sportifs : l'employeur peut demander l'autorisation de travail sans chercher d'abord un candidat sur place. Le visa se dépose ensuite à Yaoundé.",
+      "chiffre": { "valeur": 1221, "devise": "EUR", "unite": "mois", "libelle": "Salaire minimum 2026" },
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18504"
+    },
+    {
+      "type": "travail",
+      "titre": "Professionnel hautement qualifié",
+      "texte": "Pour les cadres et diplômés recrutés par une entreprise qui obtient leur titre auprès de l'Unité des grandes entreprises (UGE). Le visa est ensuite décidé en dix jours en principe.",
+      "chiffre": { "valeur": 10, "devise": null, "unite": "jour", "libelle": "Délai légal de décision du visa" },
+      "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visado-para-trabajador-altamente-cualificado-y-para-traslado-intraempresarial.aspx"
+    },
+    {
+      "type": "etudes",
+      "titre": "Visa étudiant",
+      "texte": "Pour les admis dans un établissement reconnu. Il faut prouver chaque mois des moyens égaux à l'IPREM et avoir payé une partie des frais. Demander le rendez-vous au moins deux mois avant la rentrée, idéalement un an avant.",
+      "chiffre": { "valeur": 600, "devise": "EUR", "unite": "mois", "libelle": "Moyens à prouver par mois (IPREM affiché par l'ambassade)" },
+      "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+    },
+    {
+      "type": "apres_etudes",
+      "titre": "Recherche d'emploi après le diplôme",
+      "texte": "Avec au moins une licence obtenue en Espagne, autorisation de séjour pour chercher un emploi ou lancer une entreprise, demandée en ligne autour de la fin des études.",
+      "chiffre": { "valeur": 24, "devise": null, "unite": "mois_duree", "libelle": "Durée maximale de l'autorisation" },
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-10074"
+    },
+    {
+      "type": "langue",
+      "titre": "Cours d'espagnol de longue durée",
+      "texte": "Un cours en présentiel dans une école officielle ou accréditée par l'Instituto Cervantes ouvre droit au visa étudiant, avec les mêmes moyens mensuels. Ce visa ne permet pas de travailler.",
+      "chiffre": null,
+      "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+    },
+    {
+      "type": "voyage",
+      "titre": "Visa Schengen tourisme et affaires",
+      "texte": "Pour visiter l'Espagne jusqu'à 90 jours. Décision en 15 jours en principe ; en cas de refus, un recours gracieux est possible dans le mois.",
+      "chiffre": { "valeur": 59000, "devise": "XAF", "unite": "total", "libelle": "Frais de visa payés à l'ambassade" },
+      "source": "https://www.exteriores.gob.es/Embajadas/yaunde/fr/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx"
+    },
+    {
+      "type": "bourse",
+      "titre": "Masters Erasmus Mundus",
+      "texte": "Des masters conjoints de l'Union européenne, ouverts aux étudiants du monde entier, souvent avec des universités espagnoles. Des bourses vont aux meilleurs candidats.",
+      "chiffre": null,
+      "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en"
+    }
+  ],
+  "metiers_recherches": [
+    { "nom": "Électricien du bâtiment et des logements (instalador electricista)", "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18504" },
+    { "nom": "Électricien installateur, en général", "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18504" },
+    { "nom": "Menuisier aluminium, métallique et PVC", "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18504" },
+    { "nom": "Monteur de menuiserie métallique, aluminium et PVC", "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18504" },
+    { "nom": "Conducteur de grue mobile, de grue sur camion ou de grue fixe", "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18504" },
+    { "nom": "Entraîneur sportif", "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18504" },
+    { "nom": "Cuisinier de bord (marine marchande)", "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18504" },
+    { "nom": "Matelot de pont, hors pêche (marine marchande)", "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18504" },
+    { "nom": "Mécanicien naval", "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18504" },
+    { "nom": "Officier de navire marchand (piloto de buque mercante)", "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18504" }
+  ],
+  "bourses": [
+    {
+      "nom": "Bourses Erasmus Mundus (masters conjoints)",
+      "organisme": "Agence exécutive européenne pour l'éducation et la culture (EACEA), Union européenne",
+      "niveaux": ["master"],
+      "couvre": "Bourse attribuée par chaque master aux meilleurs candidats ; ce qu'elle paie est précisé par chaque programme",
+      "periode": "Chaque programme a son calendrier ; le catalogue est mis à jour chaque année",
+      "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en"
+    }
+  ],
+  "prudence": [
+    "Les rendez-vous de visa étudiant manquent à certaines périodes et l'ambassade dit ne pas pouvoir les avancer : un voyage d'études peut devoir être reporté. Il faut s'y prendre un an à l'avance.",
+    "Le travail salarié dépend d'abord de l'employeur : sans autorisation obtenue par lui en Espagne, pas de visa. Hors des métiers du catalogue (surtout marine marchande, sport et quelques métiers du bâtiment), il doit prouver qu'il ne trouve personne sur place.",
+    "Le visa de recherche d'emploi n'est pas ouvert aux Camerounais en général : il vise les descendants d'Espagnols ou des quotas fixés par arrêté.",
+    "Les fonds placés en microfinance ne comptent pas, et les relevés doivent être des originaux tamponnés par la banque.",
+    "Les actes d'état civil établis par jugement supplétif doivent être accompagnés d'autres preuves ; leur vérification à l'ambassade prend au moins trois semaines."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Edificio_Metr%C3%B3polis%2C_calle_de_Alcal%C3%A1%2C_Madrid%2C_Espa%C3%B1a%2C_2017-05-18%2C_DD_08.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Edificio_Metr%C3%B3polis,_calle_de_Alcal%C3%A1,_Madrid,_Espa%C3%B1a,_2017-05-18,_DD_08.jpg",
+      "auteur": "Diego Delso",
+      "licence": "CC BY-SA 4.0",
+      "description": "Madrid, l'édifice Metrópolis, rue d'Alcalá"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Sevilla_-_Plaza_de_Espa%C3%B1a_-_3.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sevilla_-_Plaza_de_Espa%C3%B1a_-_3.jpg",
+      "auteur": "Benjamin Smith",
+      "licence": "CC BY-SA 4.0",
+      "description": "Séville, la place d'Espagne en fin d'après-midi"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/5/58/Plaza_Mayor_de_Madrid_-_01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Madrid_-_01.jpg",
+      "auteur": "Carlos Delgado",
+      "licence": "CC BY-SA 3.0",
+      "description": "Madrid, la Plaza Mayor"
+    }
+  ]
+}

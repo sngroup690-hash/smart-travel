@@ -1,0 +1,111 @@
+{
+  "code": "BE",
+  "nom": "Belgique",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Bruxelles",
+  "accroche": "Étudier en français au cœur de l'Europe, avec une année entière pour trouver son premier emploi après le diplôme.",
+  "atouts": [
+    {
+      "titre": "Des études en français",
+      "texte": "Les universités et hautes écoles de la Fédération Wallonie-Bruxelles enseignent en français. Le visa d'études se dépose chez TLScontact à Yaoundé, auprès de l'ambassade de Belgique.",
+      "source": "https://cameroon.diplomatie.belgium.be/fr/venir-en-belgique/etudier-en-belgique"
+    },
+    {
+      "titre": "Des droits d'inscription réduits",
+      "texte": "À l'université, un étudiant camerounais paie 1 194 EUR par an et non 5 369 EUR, car le Cameroun figure dans la liste des pays qui en sont dispensés.",
+      "source": "https://www.unamur.be/fr/inscription/international/droits"
+    },
+    {
+      "titre": "Une année pour chercher un emploi",
+      "texte": "Après un diplôme de l'enseignement supérieur obtenu en Belgique, on peut demander à rester 12 mois au plus pour trouver un emploi ou créer une entreprise.",
+      "source": "https://dofi.ibz.be/fr/themes/third-country-nationals/study/annee-de-recherche-dun-emploi-apres-les-etudes-superieures"
+    },
+    {
+      "titre": "Des métiers en pénurie publiés",
+      "texte": "La Wallonie publie chaque année la liste des métiers pour lesquels un employeur peut faire venir un travailleur étranger. La liste actuelle vaut du 1er octobre 2026 au 30 septembre 2027.",
+      "source": "https://emploi.wallonie.be/home/travailleurs-etrangers/permis-de-travail/liste-des-metiers-en-penurie.html"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "etudes",
+      "titre": "Visa D pour études",
+      "texte": "Pour un bachelier ou un diplômé admis à temps plein dans une université ou une haute école. Il faut l'admission, souvent l'équivalence du diplôme, et des moyens pour toute l'année. Un étudiant peut travailler sous contrat étudiant 20 heures par semaine pendant l'année.",
+      "chiffre": { "valeur": 1062, "devise": "EUR", "unite": "mois", "libelle": "Moyens à prouver par mois pour l'année 2026-2027" },
+      "source": "https://dofi.ibz.be/fr/themes/ressortissants-dun-pays-tiers/etudes/favoris/moyens-de-subsistance-suffisants"
+    },
+    {
+      "type": "apres_etudes",
+      "titre": "Année de recherche d'emploi",
+      "texte": "Pour un ancien étudiant qui a obtenu son diplôme supérieur en Belgique. La demande se fait à la commune au plus tard 15 jours avant la fin du titre de séjour étudiant. Le but : trouver un emploi ou créer une entreprise, puis passer à un titre de travail.",
+      "chiffre": { "valeur": 12, "devise": null, "unite": "mois_duree", "libelle": "Durée maximale pour chercher un emploi après le diplôme" },
+      "source": "https://dofi.ibz.be/fr/themes/third-country-nationals/study/annee-de-recherche-dun-emploi-apres-les-etudes-superieures"
+    },
+    {
+      "type": "travail",
+      "titre": "Permis unique dans un métier en pénurie",
+      "texte": "Pour un professionnel recruté par un employeur belge sur un métier de la liste de pénurie. C'est l'employeur qui demande le permis unique à la Région ; le travailleur demande ensuite son visa. Infirmiers, aides-soignants et techniciens de maintenance figurent sur la liste wallonne.",
+      "chiffre": null,
+      "source": "https://emploi.wallonie.be/home/travailleurs-etrangers/permis-de-travail/liste-des-metiers-en-penurie.html"
+    },
+    {
+      "type": "travail",
+      "titre": "Personnel hautement qualifié",
+      "texte": "Pour un diplômé de l'enseignement supérieur dont le salaire atteint le seuil fixé par la Région. Le seuil est plus bas pour les moins de 30 ans, ce qui aide les jeunes diplômés.",
+      "chiffre": null,
+      "source": "https://emploi.wallonie.be/home/travailleurs-etrangers/permis-de-travail/vous-etes-employeur/que-devez-vous-faire/personnel-hautement-qualifie-3.html"
+    },
+    {
+      "type": "bourse",
+      "titre": "Bourses de l'ARES",
+      "texte": "Pour des professionnels qui vivent et travaillent dans un pays partenaire, dont le Cameroun, avec au moins deux ans d'expérience après le dernier diplôme. Elles financent un bachelier ou un master de spécialisation d'un an, ou une formation continue de 6 mois.",
+      "chiffre": null,
+      "source": "https://ares-ac.be/fr/bourses-de-formations-internationales-2027-2028"
+    }
+  ],
+  "metiers_recherches": [
+    { "nom": "Infirmier", "source": "https://emploi.wallonie.be/home/travailleurs-etrangers/permis-de-travail/liste-des-metiers-en-penurie.html" },
+    { "nom": "Aide-soignant", "source": "https://emploi.wallonie.be/home/travailleurs-etrangers/permis-de-travail/liste-des-metiers-en-penurie.html" },
+    { "nom": "Technicien de maintenance industrielle", "source": "https://emploi.wallonie.be/home/travailleurs-etrangers/permis-de-travail/liste-des-metiers-en-penurie.html" },
+    { "nom": "Technicien frigoriste", "source": "https://emploi.wallonie.be/home/travailleurs-etrangers/permis-de-travail/liste-des-metiers-en-penurie.html" },
+    { "nom": "Technicien HVAC (chauffage, ventilation, climatisation)", "source": "https://emploi.wallonie.be/home/travailleurs-etrangers/permis-de-travail/liste-des-metiers-en-penurie.html" },
+    { "nom": "Technicien de maintenance et de diagnostic automobile", "source": "https://emploi.wallonie.be/home/travailleurs-etrangers/permis-de-travail/liste-des-metiers-en-penurie.html" },
+    { "nom": "Chef de chantier", "source": "https://emploi.wallonie.be/home/travailleurs-etrangers/permis-de-travail/liste-des-metiers-en-penurie.html" },
+    { "nom": "Métreur", "source": "https://emploi.wallonie.be/home/travailleurs-etrangers/permis-de-travail/liste-des-metiers-en-penurie.html" },
+    { "nom": "Comptable interne", "source": "https://emploi.wallonie.be/home/travailleurs-etrangers/permis-de-travail/liste-des-metiers-en-penurie.html" },
+    { "nom": "Assistant social", "source": "https://emploi.wallonie.be/home/travailleurs-etrangers/permis-de-travail/liste-des-metiers-en-penurie.html" }
+  ],
+  "bourses": [
+    {
+      "nom": "Bourses de formations internationales de l'ARES",
+      "organisme": "ARES (Académie de recherche et d'enseignement supérieur), Fédération Wallonie-Bruxelles",
+      "niveaux": ["bachelier de spécialisation", "master de spécialisation", "formation continue"],
+      "couvre": "Le voyage international, une allocation de subsistance, l'assurance, les frais d'inscription et les frais exceptionnels de visa (ces deux derniers pour les bacheliers et masters de spécialisation).",
+      "periode": "L'appel 2027-2028 est clos (date limite : 18 septembre 2026). Le prochain appel sera publié sur le site de l'ARES.",
+      "url": "https://ares-ac.be/fr/bourses-de-formations-internationales-2027-2028"
+    }
+  ],
+  "prudence": [
+    "Le Cameroun est le premier pays de refus de visas d'études en Belgique : 1 098 refus camerounais en 2025. Le dossier doit être vrai, complet et cohérent ; un seul faux document fait tout tomber.",
+    "Depuis l'année 2026-2027, il faut prouver 1 062 EUR par mois (835 EUR auparavant). Un garant doit gagner au moins 3 279,47 EUR net par mois depuis le 1er septembre 2026.",
+    "L'ambassade déconseille de payer des tiers ou des officines : aucun ne donne d'avantage ni de passe-droit.",
+    "Les règles pour les écoles privées ont été durcies le 1er juin 2026. Vérifier qu'un établissement est reconnu avant de payer quoi que ce soit.",
+    "Les seuils de salaire du permis unique changent selon la Région (Wallonie, Bruxelles, Flandre) et chaque année : les vérifier pour l'année du contrat."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/2/26/Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand-Place,_Brussels_-_panorama,_June_2018.jpg",
+      "auteur": "Celuici",
+      "licence": "CC BY-SA 4.0",
+      "description": "Bruxelles, la Grand-Place en juin"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/1/10/Br%C3%BCgge_%28B%29%2C_Groenerei_--_2018_--_8493-7.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_(B),_Groenerei_--_2018_--_8493-7.jpg",
+      "auteur": "Dietmar Rabich",
+      "licence": "CC BY-SA 4.0",
+      "description": "Bruges, les maisons anciennes le long du canal Groenerei"
+    }
+  ]
+}
