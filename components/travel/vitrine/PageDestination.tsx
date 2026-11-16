@@ -343,7 +343,6 @@ export function PageDestination({ d, autres }: { d: DestinationPublique; autres:
           <BoutonDepart destination={d.code} className={cx("bouton-vert inline-flex min-h-[54px] items-center justify-center gap-2 rounded-champ px-6 text-[16px] font-semibold", css.pouls)}>
             Commencer maintenant <ArrowRight aria-hidden size={18} />
           </BoutonDepart>
-          <p className="text-petit text-ink-muted">7 jours gratuits, sans carte bancaire.</p>
         </Reveler>
 
         {/* ---------------------------------------------------------------- Autres pays */}
