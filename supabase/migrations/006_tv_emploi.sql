@@ -465,3 +465,29 @@ as $$
 $$;
 revoke all on function public.tv_complet_de(uuid) from public, anon, authenticated;
 grant execute on function public.tv_complet_de(uuid) to service_role;
+
+-- ================================================================ Correction (16/11/2026, appliquée sous le nom tv_candidatures_limite)
+-- La limite de 300 candidatures par personne était écrite dans la règle d'insertion, qui relisait sa propre table :
+-- « infinite recursion detected in policy » dès la première candidature (trouvé par l'essai SQL avec un compte simulé).
+-- Elle passe dans un déclencheur.
+drop policy if exists tv_candidatures_creer on public.tv_candidatures;
+create policy tv_candidatures_creer on public.tv_candidatures for insert to authenticated
+  with check (user_id = (select auth.uid()));
+
+create or replace function public.tv_candidatures_limite()
+returns trigger
+language plpgsql
+security definer
+set search_path = ''
+as $$
+begin
+  if (select count(*) from public.tv_candidatures c where c.user_id = new.user_id) >= 300 then
+    raise exception 'Vous avez déjà 300 candidatures notées. Supprimez les plus anciennes pour en ajouter.' using errcode = '54000';
+  end if;
+  return new;
+end;
+$$;
+revoke all on function public.tv_candidatures_limite() from public, anon, authenticated;
+drop trigger if exists tv_candidatures_limite on public.tv_candidatures;
+create trigger tv_candidatures_limite before insert on public.tv_candidatures
+  for each row execute function public.tv_candidatures_limite();
