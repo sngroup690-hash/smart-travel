@@ -234,6 +234,8 @@ try {
   await envoyer("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 2, mobile: true });
   await ouvrir("/hors-ligne");
   await evaluer(`localStorage.setItem("tv-session", ${JSON.stringify(JSON.stringify(SESSION))})`);
+  // La fenêtre « Bienvenue » de l'essai (Garde.tsx) a déjà été vue : elle ne couvre pas les captures.
+  await evaluer(`localStorage.setItem(${JSON.stringify(`tv-annonce-essai:${UTILISATEUR}`)}, "1")`);
 
   // 1. L'onglet existe dans l'espace emploi et s'ouvre d'un geste.
   await ouvrir("/emploi");
@@ -260,13 +262,16 @@ try {
     noter(!/SN GROUP/i.test(t), "aucune mention de SN GROUP");
     const liensNous = JSON.parse(await evaluer(`JSON.stringify([...document.querySelectorAll("section[aria-labelledby=nos-formations] a")].map((a) => [a.href, a.target]))`));
     noter(liensNous.length === 3 && liensNous[0][0] === "https://www.smartgainia.tech/atelier" && liensNous.every(([h, cible]) => h.startsWith("https://") && cible === "_blank"), `nos formations : 3 liens, le premier vers l'atelier, ouverts dans un nouvel onglet`);
+    const rognees = await evaluer(`[...document.querySelectorAll("section[aria-labelledby=nos-formations] img")].filter((i) => getComputedStyle(i).objectFit !== "contain").length`);
+    noter(rognees === 0, "affiches de nos formations montrées entières (jamais rognées)");
     const premiereFormation = await evaluer(`(() => { const t = document.querySelector("main").innerText; return t.indexOf("Nos formations, avec Frank Simo") < t.search(/\\nFormation\\n/) || t.search(/\\nFormation\\n/) < 0; })()`);
     noter(premiereFormation === true, "aucune autre formation n'apparaît avant les nôtres");
 
     const locales = TOUTES.filter((o) => o.pays === "CM" && o.publie).length;
     const afrique = visibles("CM").length - locales;
     if (locales) noter(t.includes("Cameroun") && (await evaluer(`document.querySelectorAll("main article").length`)) === visibles("CM").length, `opportunités : ${locales} au Cameroun et ${afrique} pour toute l'Afrique, toutes affichées`);
-    if (afrique) noter(t.includes("Ouvert à toute l'Afrique et en ligne"), "section « Ouvert à toute l'Afrique et en ligne »");
+    // Les titres de section sont écrits en majuscules par le style : on compare sans tenir compte de la casse.
+    if (afrique) noter(t.toLowerCase().includes("ouvert à toute l'afrique et en ligne"), "section « Ouvert à toute l'Afrique et en ligne »");
     const liens = JSON.parse(await evaluer(`JSON.stringify([...document.querySelectorAll("main article a")].map((a) => [a.href, a.target, a.innerText.trim()]))`));
     noter(liens.length === visibles("CM").length && liens.every(([h, c, l]) => h.startsWith("https://") && c === "_blank" && l.startsWith("Voir la page officielle")), "chaque opportunité a son lien vers la page officielle (https, nouvel onglet)");
     noter(t.includes("méfiez-vous de quiconque vous demande de l'argent"), "mise en garde contre les demandes d'argent");

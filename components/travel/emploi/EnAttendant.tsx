@@ -174,8 +174,9 @@ function CarteNotreFormation({ f }: { f: NotreFormation }) {
     <Carte phare className="flex flex-col gap-3 overflow-hidden p-0">
       {image && f.image ? (
         // Image hébergée sur le site de la formation : si elle ne se charge pas, la carte reste lisible sans elle.
+        // Les affiches portent du texte : elles sont montrées entières (jamais rognées), sur fond de nuit.
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={f.image} alt="" loading="lazy" onError={() => setImage(false)} className="aspect-[1200/630] w-full object-cover" />
+        <img src={f.image} alt="" loading="lazy" onError={() => setImage(false)} className="h-auto max-h-[380px] w-full bg-[#011A14] object-contain" />
       ) : null}
       <div className={cx("flex flex-col gap-2 px-4 pb-4", !image && "pt-4")}>
         <div className="flex flex-wrap items-center gap-2">
