@@ -28,6 +28,7 @@ import { destination as trouverDestination } from "@/lib/travel/pays";
 import type { Projet } from "@/lib/travel/types";
 import { Drapeau } from "../Drapeau";
 import { useSession } from "../Session";
+import { LienBillet } from "../agences/Champs";
 import { CarteVerrou, LigneMontant, Puces, Source } from "./elements";
 import { CarteGroupe } from "./Groupe";
 import { Filigrane, PROTEGER, STYLE_IMPRESSION_BLOQUEE, useLectureSeule } from "./Protection";
@@ -84,6 +85,8 @@ function Essentiel({ g }: { g: GuideType }) {
             <p className="text-mention text-ink-muted">Billet d&apos;avion depuis {g.vol.depuis || "le Cameroun"} (aller simple, estimation)</p>
             <p className="montant font-semibold text-ink">{g.vol.min !== null ? `dès ${ecrire(g.vol.min, g.vol.devise)}` : "à confirmer"}</p>
             {g.vol.source ? <Source url={g.vol.source} /> : null}
+            {/* Agences partenaires (session « agences », 16/11/2026). */}
+            <LienBillet destination={g.destination.code} className="text-petit" />
           </div>
         ) : null}
       </Carte>

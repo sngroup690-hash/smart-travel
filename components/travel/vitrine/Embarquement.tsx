@@ -199,6 +199,12 @@ export function Embarquement({ destinations, className = "" }: { destinations?: 
               {texte}
             </li>
           ))}
+          {/* Agences partenaires (session « agences », 16/11/2026) : le billet s'achète auprès d'une agence validée. */}
+          <li className={css.atterrit} style={{ ["--delai" as string]: `${2300 + chiffres.length * 160}ms` }}>
+            <Link href={`/billet?destination=${courant.code.toUpperCase()}`} className="inline-flex items-center gap-1.5 rounded-full bg-[#3fe08e] px-3 py-1.5 text-mention font-semibold text-[#04140b]">
+              <Plane aria-hidden size={14} /> Mon billet avec une agence partenaire
+            </Link>
+          </li>
         </ul>
 
         {/* Choix du trajet et temps restant */}

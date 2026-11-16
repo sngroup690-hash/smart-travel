@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowDown, ArrowRight, ArrowUpRight, Award, BadgeCheck, Briefcase, Camera, Clock, GraduationCap, Languages, Plane, Rocket, ShieldAlert, Sparkles, Wallet } from "lucide-react";
 import { Drapeau } from "@/components/travel/Drapeau";
 import { NOM } from "@/components/travel/Coque";
+import { LienBillet } from "@/components/travel/agences/Champs";
 import { cx } from "@/components/ui/base";
 import { dateCourte } from "@/lib/travel/conseiller";
 import {
@@ -302,18 +303,22 @@ export function PageDestination({ d, autres }: { d: DestinationPublique; autres:
             {d.vol?.min ? (
               <Reveler className="mt-4 flex items-start gap-3 rounded-carte border border-line p-4">
                 <Plane aria-hidden size={20} className="mt-0.5 shrink-0 text-green-700" />
-                <p className="text-petit text-ink-muted">
-                  Billet d&apos;avion : à partir de <span className="montant font-semibold text-ink">{ecrireMontantPublic({ montant: d.vol.min, devise: d.vol.devise })}</span> l&apos;aller simple depuis {d.vol.depuis || "Douala"} (estimation relevée sur un comparateur
-                  {d.vol.source ? (
-                    <>
-                      ,{" "}
-                      <a href={d.vol.source} target="_blank" rel="noopener noreferrer" className="underline">
-                        voir la source
-                      </a>
-                    </>
-                  ) : null}
-                  ). Ne l&apos;achetez qu&apos;une fois le visa obtenu.
-                </p>
+                <div className="flex min-w-0 flex-col gap-1">
+                  <p className="text-petit text-ink-muted">
+                    Billet d&apos;avion : à partir de <span className="montant font-semibold text-ink">{ecrireMontantPublic({ montant: d.vol.min, devise: d.vol.devise })}</span> l&apos;aller simple depuis {d.vol.depuis || "Douala"} (estimation relevée sur un comparateur
+                    {d.vol.source ? (
+                      <>
+                        ,{" "}
+                        <a href={d.vol.source} target="_blank" rel="noopener noreferrer" className="underline">
+                          voir la source
+                        </a>
+                      </>
+                    ) : null}
+                    ). Ne l&apos;achetez qu&apos;une fois le visa obtenu.
+                  </p>
+                  {/* Agences partenaires (session « agences », 16/11/2026). */}
+                  <LienBillet destination={d.code} className="text-petit" />
+                </div>
               </Reveler>
             ) : null}
           </Section>

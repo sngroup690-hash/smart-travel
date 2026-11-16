@@ -36,6 +36,16 @@ export function PiedPublic() {
       <p>
         Les offres d&apos;emploi viennent de sites publics : vérifiez toujours l&apos;employeur, et ne payez jamais pour être embauché. Un service de Frank Simo.
       </p>
+      {/* Agences partenaires (session « agences », 16/11/2026). */}
+      <p>
+        <Link href="/billet" className="underline">
+          Acheter un billet d&apos;avion
+        </Link>{" "}
+        ·{" "}
+        <Link href="/agences" className="underline">
+          Agences de voyage : devenez partenaire
+        </Link>
+      </p>
     </footer>
   );
 }

@@ -261,7 +261,13 @@ export default async function PageAccueil() {
                 </Reveler>
               ))}
             </ul>
-            <p className="mt-2 text-mention text-ink-muted">Prix du billet : aller simple depuis Douala, estimation relevée sur un comparateur, à vérifier au moment de réserver.</p>
+            <p className="mt-2 text-mention text-ink-muted">
+              Prix du billet : aller simple depuis Douala, estimation relevée sur un comparateur, à vérifier au moment de réserver.{" "}
+              {/* Agences partenaires (session « agences », 16/11/2026). */}
+              <Link href="/billet" className="font-semibold text-green-700 underline">
+                Acheter mon billet auprès d&apos;une agence partenaire
+              </Link>
+            </p>
           </>
         ) : (
           <ul className="flex flex-wrap gap-2">

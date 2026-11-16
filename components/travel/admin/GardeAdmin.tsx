@@ -9,7 +9,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { ArrowLeft, Eye, EyeOff, LayoutDashboard, Library, LogOut, ShieldCheck, SlidersHorizontal, Users } from "lucide-react";
+import { ArrowLeft, Eye, EyeOff, LayoutDashboard, Library, LogOut, Plane, ShieldCheck, SlidersHorizontal, Users } from "lucide-react";
 import { Bouton, Carte, cx } from "@/components/ui/base";
 import { messageAdmin } from "@/lib/travel/admin";
 import { Logo, NOM } from "../Coque";
@@ -21,6 +21,8 @@ const MENU = [
   { href: "/admin/clients", nom: "Clients", court: "Clients", Icone: Users },
   { href: "/admin/reglages", nom: "Réglages", court: "Réglages", Icone: SlidersHorizontal },
   { href: "/admin/contenu", nom: "Contenu", court: "Contenu", Icone: Library },
+  // Agences partenaires (session « agences », 16/11/2026).
+  { href: "/admin/agences", nom: "Agences", court: "Agences", Icone: Plane },
 ] as const;
 
 function estActif(chemin: string, href: string): boolean {
@@ -151,7 +153,7 @@ function Menu({ email, sortir }: { email: string | null; sortir: () => void }) {
           </button>
         </div>
         <nav aria-label="Menu de l'administration" className="mx-auto max-w-[900px] px-2 pb-2">
-          <ul className="grid grid-cols-4 gap-1">
+          <ul className="grid grid-cols-5 gap-1">
             {MENU.map(({ href, nom, court, Icone }) => {
               const actif = estActif(chemin, href);
               return (

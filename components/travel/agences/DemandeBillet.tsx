@@ -1,0 +1,326 @@
+"use client";
+
+// Côté voyageur (demande de Frank, 16/11/2026) : acheter son billet d'avion auprès d'une agence partenaire validée.
+// La demande porte une référence « ST-… » ; le numéro de l'agence n'est donné qu'à ce moment-là, pour que chaque
+// billet passé par Smart TRAVEL soit noté (et la commission due calculée quand l'agence déclare le billet émis).
+
+import { useEffect, useId, useMemo, useState } from "react";
+import Link from "next/link";
+import { BadgeCheck, CheckCircle2, Loader2, MapPin, MessageCircle, Plane, ShieldCheck } from "lucide-react";
+import { Bouton, Carte, cx } from "@/components/ui/base";
+import { useSession } from "@/components/travel/Session";
+import { EnTetePublic, PiedPublic } from "@/components/travel/vitrine/Coque";
+import {
+  DESTINATIONS_BILLET,
+  PAYS_AGENCES,
+  agencesPour,
+  lienWhatsApp,
+  messageAgences,
+  messageVersAgence,
+  nomPays,
+  telephoneInternational,
+  type AgencePublique,
+} from "@/lib/travel/agences";
+import { Avis, CHAMP, Champ } from "./Champs";
+
+const AUTRE = "AUTRE";
+const aujourdhui = () => new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+
+type Resultat = { reference: string; agence: { nom: string; ville: string; telephone: string } | null; message: string; telephone: string };
+
+export function DemandeBillet({ destinationDepart }: { destinationDepart: string | null }) {
+  const id = useId();
+  const session = useSession();
+  const r = session.reponses;
+  const destInitiale = DESTINATIONS_BILLET.find((d) => d.code === (destinationDepart ?? r.destination ?? ""))?.code ?? "";
+
+  const [agences, setAgences] = useState<AgencePublique[] | null>(null);
+  const [destination, setDestination] = useState(destInitiale);
+  const [autreDestination, setAutreDestination] = useState("");
+  const [villeArrivee, setVilleArrivee] = useState(DESTINATIONS_BILLET.find((d) => d.code === destInitiale)?.ville ?? "");
+  const [paysDepart, setPaysDepart] = useState(r.paysDepart && PAYS_AGENCES.some((p) => p.code === r.paysDepart) ? r.paysDepart : "CM");
+  const [villeDepart, setVilleDepart] = useState(r.villeDepart ?? "");
+  const [dateDepart, setDateDepart] = useState("");
+  const [dateRetour, setDateRetour] = useState("");
+  const [passagers, setPassagers] = useState(1);
+  const [nom, setNom] = useState("");
+  const [telephone, setTelephone] = useState("");
+  const [email, setEmail] = useState("");
+  const [message, setMessage] = useState("");
+  const [agence, setAgence] = useState<string>("");
+  const [enCours, setEnCours] = useState(false);
+  const [erreur, setErreur] = useState("");
+  const [resultat, setResultat] = useState<Resultat | null>(null);
+
+  // Préremplissage avec ce que le site sait déjà de la personne (réponses, compte).
+  useEffect(() => {
+    setNom((v) => v || session.nom || session.nomCompte);
+    setTelephone((v) => v || session.telephone || session.telephoneCompte);
+    setEmail((v) => v || session.email || "");
+    if (r.villeDepart) setVilleDepart((v) => v || r.villeDepart || "");
+  }, [session.nom, session.nomCompte, session.telephone, session.telephoneCompte, session.email, r.villeDepart]);
+
+  useEffect(() => {
+    import("@/lib/travel/agences-base")
+      .then(({ lireAgencesPubliques }) => lireAgencesPubliques())
+      .then(setAgences)
+      .catch(() => setAgences([]));
+  }, []);
+
+  const pays = PAYS_AGENCES.find((p) => p.code === paysDepart);
+  const triees = useMemo(() => agencesPour(agences ?? [], paysDepart, villeDepart, destination && destination !== AUTRE ? destination : null), [agences, paysDepart, villeDepart, destination]);
+  // On ne propose que les agences du pays de départ (on achète son billet là où l'on vit).
+  const proches = triees.filter((a) => a.pays === paysDepart);
+
+  function choisirDestination(code: string) {
+    setDestination(code);
+    const d = DESTINATIONS_BILLET.find((x) => x.code === code);
+    setVilleArrivee(d ? d.ville : "");
+  }
+
+  async function envoyer(e: React.FormEvent) {
+    e.preventDefault();
+    if (enCours) return;
+    setErreur("");
+    const dest = destination === AUTRE ? autreDestination.trim() : destination;
+    if (!dest || dest.length < 2) return setErreur("Choisissez votre destination.");
+    if (villeDepart.trim().length < 2) return setErreur("Écrivez la ville d'où vous partez.");
+    if (nom.replace(/[^\p{L}]/gu, "").length < 2) return setErreur("Écrivez votre nom.");
+    const tel = telephoneInternational(telephone, paysDepart);
+    if (!tel) return setErreur("Écrivez un numéro WhatsApp valide.");
+    if (dateDepart && dateRetour && dateRetour < dateDepart) return setErreur("La date de retour doit venir après la date de départ.");
+    setEnCours(true);
+    try {
+      const { demanderBillet } = await import("@/lib/travel/agences-base");
+      const choisie = proches.some((a) => a.id === agence) ? agence : null;
+      const d = {
+        agence: choisie,
+        nom: nom.trim(),
+        telephone: tel,
+        email: email.trim(),
+        depart_pays: paysDepart,
+        depart_ville: villeDepart.trim(),
+        destination: dest,
+        ville_arrivee: villeArrivee.trim(),
+        date_depart: dateDepart,
+        date_retour: dateRetour,
+        passagers,
+        message: message.trim(),
+      };
+      const rep = await demanderBillet(d);
+      setResultat({
+        reference: rep.reference,
+        agence: rep.agence,
+        telephone: tel,
+        message: messageVersAgence(rep.reference, { nom: d.nom, departVille: d.depart_ville, destination: dest, villeArrivee: d.ville_arrivee, dateDepart: dateDepart || null, dateRetour: dateRetour || null, passagers }),
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } catch (err) {
+      setErreur(messageAgences(err));
+    } finally {
+      setEnCours(false);
+    }
+  }
+
+  return (
+    <div className="min-h-dvh">
+      <EnTetePublic />
+      <main className="mx-auto flex w-full max-w-[760px] flex-col gap-6 px-4 pb-12 pt-4">
+        <section className="flex flex-col gap-3">
+          <p className="inline-flex w-fit items-center gap-2 rounded-full bg-green-100 px-3 py-1 text-mention font-semibold text-green-700">
+            <Plane aria-hidden size={16} /> Billet d&apos;avion
+          </p>
+          <h1 className="titre-lueur font-titre text-[30px] font-bold leading-[1.1] sm:text-[40px]">Achetez votre billet auprès d&apos;une agence partenaire</h1>
+          <p className="text-[16px] text-ink-muted">
+            Dites-nous votre trajet : une agence de voyage vérifiée par Smart TRAVEL vous fait ses propositions sur WhatsApp. Vous payez l&apos;agence directement ; Smart
+            TRAVEL ne vous facture rien pour cette mise en relation.
+          </p>
+        </section>
+
+        {resultat ? (
+          <Confirmation r={resultat} recommencer={() => setResultat(null)} />
+        ) : (
+          <Carte className="p-5 sm:p-6">
+            <form onSubmit={envoyer} noValidate className="flex flex-col gap-5">
+              <fieldset className="grid gap-4 sm:grid-cols-2">
+                <legend className="mb-3 text-[17px] font-semibold text-ink">Votre trajet</legend>
+                <Champ id={`${id}-pays`} libelle="Pays de départ" obligatoire>
+                  <select id={`${id}-pays`} className={CHAMP} value={paysDepart} onChange={(e) => setPaysDepart(e.target.value)}>
+                    {PAYS_AGENCES.map((p) => (
+                      <option key={p.code} value={p.code}>
+                        {p.nom}
+                      </option>
+                    ))}
+                  </select>
+                </Champ>
+                <Champ id={`${id}-ville`} libelle="Ville de départ" obligatoire>
+                  <input id={`${id}-ville`} className={CHAMP} list={`${id}-villes`} value={villeDepart} onChange={(e) => setVilleDepart(e.target.value)} placeholder={pays?.villes[0] ?? "Douala"} maxLength={80} />
+                  <datalist id={`${id}-villes`}>
+                    {(pays?.villes ?? []).map((v) => (
+                      <option key={v} value={v} />
+                    ))}
+                  </datalist>
+                </Champ>
+                <Champ id={`${id}-dest`} libelle="Destination" obligatoire>
+                  <select id={`${id}-dest`} className={CHAMP} value={destination} onChange={(e) => choisirDestination(e.target.value)}>
+                    <option value="">Choisissez un pays</option>
+                    {DESTINATIONS_BILLET.map((d) => (
+                      <option key={d.code} value={d.code}>
+                        {d.nom}
+                      </option>
+                    ))}
+                    <option value={AUTRE}>Un autre pays</option>
+                  </select>
+                </Champ>
+                {destination === AUTRE ? (
+                  <Champ id={`${id}-autre`} libelle="Quel pays ?" obligatoire>
+                    <input id={`${id}-autre`} className={CHAMP} value={autreDestination} onChange={(e) => setAutreDestination(e.target.value)} maxLength={80} />
+                  </Champ>
+                ) : null}
+                <Champ id={`${id}-arrivee`} libelle="Ville d'arrivée">
+                  <input id={`${id}-arrivee`} className={CHAMP} value={villeArrivee} onChange={(e) => setVilleArrivee(e.target.value)} maxLength={80} />
+                </Champ>
+                <Champ id={`${id}-aller`} libelle="Date de départ" aide="Laissez vide si vous ne savez pas encore.">
+                  <input id={`${id}-aller`} type="date" className={CHAMP} min={aujourdhui()} value={dateDepart} onChange={(e) => setDateDepart(e.target.value)} />
+                </Champ>
+                <Champ id={`${id}-retour`} libelle="Date de retour" aide="Vide = aller simple.">
+                  <input id={`${id}-retour`} type="date" className={CHAMP} min={dateDepart || aujourdhui()} value={dateRetour} onChange={(e) => setDateRetour(e.target.value)} />
+                </Champ>
+                <Champ id={`${id}-pass`} libelle="Passagers" obligatoire>
+                  <select id={`${id}-pass`} className={CHAMP} value={passagers} onChange={(e) => setPassagers(Number(e.target.value))}>
+                    {Array.from({ length: 9 }, (_, i) => i + 1).map((n) => (
+                      <option key={n} value={n}>
+                        {n}
+                      </option>
+                    ))}
+                  </select>
+                </Champ>
+              </fieldset>
+
+              <fieldset className="grid gap-4 sm:grid-cols-2">
+                <legend className="mb-3 text-[17px] font-semibold text-ink">Vous</legend>
+                <Champ id={`${id}-nom`} libelle="Votre nom" obligatoire>
+                  <input id={`${id}-nom`} className={CHAMP} value={nom} onChange={(e) => setNom(e.target.value)} autoComplete="name" maxLength={80} />
+                </Champ>
+                <Champ id={`${id}-tel`} libelle="Votre numéro WhatsApp" obligatoire>
+                  <input id={`${id}-tel`} className={CHAMP} type="tel" inputMode="tel" value={telephone} onChange={(e) => setTelephone(e.target.value)} placeholder="6 77 12 34 56" autoComplete="tel" maxLength={24} />
+                </Champ>
+                <Champ id={`${id}-email`} libelle="Votre e-mail" className="sm:col-span-2">
+                  <input id={`${id}-email`} className={CHAMP} type="email" inputMode="email" value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email" maxLength={160} />
+                </Champ>
+                <Champ id={`${id}-msg`} libelle="Précisions pour l'agence" className="sm:col-span-2">
+                  <textarea
+                    id={`${id}-msg`}
+                    className={cx(CHAMP, "min-h-[84px] py-3")}
+                    value={message}
+                    onChange={(e) => setMessage(e.target.value)}
+                    placeholder="Exemple : bagages en plus, dates souples, compagnie préférée"
+                    maxLength={1000}
+                  />
+                </Champ>
+              </fieldset>
+
+              <fieldset className="flex flex-col gap-2">
+                <legend className="mb-2 text-[17px] font-semibold text-ink">L&apos;agence</legend>
+                {agences === null ? (
+                  <p className="flex items-center gap-2 text-petit text-ink-muted" aria-busy>
+                    <Loader2 aria-hidden size={16} className="animate-spin" /> Recherche des agences partenaires…
+                  </p>
+                ) : (
+                  <div className="flex flex-col gap-2">
+                    {proches.map((a) => (
+                      <ChoixAgence key={a.id} nom={`${id}-agence`} actif={agence === a.id} choisir={() => setAgence(a.id)}>
+                        <span className="flex flex-wrap items-center gap-2 font-semibold text-ink">
+                          {a.nom}
+                          {a.iata ? (
+                            <span className="inline-flex items-center gap-1 rounded-full bg-green-100 px-2 py-0.5 text-mention text-green-700">
+                              <BadgeCheck aria-hidden size={13} /> IATA
+                            </span>
+                          ) : null}
+                        </span>
+                        <span className="flex items-center gap-1 text-mention text-ink-muted">
+                          <MapPin aria-hidden size={13} /> {[a.quartier, a.ville, nomPays(a.pays)].filter(Boolean).join(", ")}
+                        </span>
+                        {a.compagnies ? <span className="text-mention text-ink-muted">{a.compagnies}</span> : null}
+                      </ChoixAgence>
+                    ))}
+                    <ChoixAgence nom={`${id}-agence`} actif={!proches.some((a) => a.id === agence)} choisir={() => setAgence("")}>
+                      <span className="font-semibold text-ink">{proches.length ? "Laisser Smart TRAVEL choisir l'agence" : "Smart TRAVEL choisit pour vous une agence vérifiée"}</span>
+                      <span className="text-mention text-ink-muted">Nous transmettons votre demande à une agence partenaire, qui vous écrit sur WhatsApp.</span>
+                    </ChoixAgence>
+                  </div>
+                )}
+              </fieldset>
+
+              {erreur ? <Avis ton="refus">{erreur}</Avis> : null}
+              <Bouton type="submit" disabled={enCours} className="w-full">
+                {enCours ? <Loader2 aria-hidden size={18} className="animate-spin" /> : <Plane aria-hidden size={18} />}
+                Envoyer ma demande de billet
+              </Bouton>
+            </form>
+          </Carte>
+        )}
+
+        <Carte className="flex flex-col gap-2">
+          <h2 className="flex items-center gap-2 text-[16px] font-semibold text-ink">
+            <ShieldCheck aria-hidden size={18} className="text-green-700" /> Avant de payer votre billet
+          </h2>
+          <ul className="flex list-disc flex-col gap-1 pl-5 text-petit text-ink-muted">
+            <li>Demandez le détail du prix : billet, taxes et frais de l&apos;agence.</li>
+            <li>Avec votre code de réservation, vérifiez le billet sur le site de la compagnie aérienne.</li>
+            <li>Payez seulement l&apos;agence. Smart TRAVEL ne vous demandera jamais d&apos;argent pour un billet.</li>
+          </ul>
+        </Carte>
+
+        <p className="text-petit text-ink-muted">
+          Vous êtes une agence de voyage ?{" "}
+          <Link href="/agences" className="font-semibold text-green-700 underline">
+            Devenez partenaire de Smart TRAVEL
+          </Link>
+        </p>
+        <PiedPublic />
+      </main>
+    </div>
+  );
+}
+
+function ChoixAgence({ nom, actif, choisir, children }: { nom: string; actif: boolean; choisir: () => void; children: React.ReactNode }) {
+  return (
+    <label className={cx("flex cursor-pointer items-start gap-3 rounded-champ border p-3.5 transition-colors", actif ? "border-green-600 bg-green-100" : "border-line hover:border-green-600")}>
+      <input type="radio" name={nom} checked={actif} onChange={choisir} className="mt-1 h-5 w-5 shrink-0 accent-green-600" />
+      <span className="flex min-w-0 flex-col gap-0.5">{children}</span>
+    </label>
+  );
+}
+
+function Confirmation({ r, recommencer }: { r: Resultat; recommencer: () => void }) {
+  return (
+    <Carte phare className="flex flex-col gap-4 p-5 sm:p-6">
+      <div className="flex items-start gap-3">
+        <CheckCircle2 aria-hidden size={28} className="shrink-0 text-green-700" />
+        <div className="flex flex-col gap-1">
+          <h2 className="text-[20px] font-semibold text-ink">Demande envoyée</h2>
+          <p className="text-petit text-ink-muted">
+            Votre référence : <strong className="font-titre text-[18px] text-ink">{r.reference}</strong>. Gardez-la : elle vous suit jusqu&apos;à l&apos;achat du billet.
+          </p>
+        </div>
+      </div>
+      {r.agence ? (
+        <>
+          <p className="text-petit text-ink">
+            <strong>{r.agence.nom}</strong> ({r.agence.ville}) a reçu votre demande dans son espace. Pour aller plus vite, envoyez-la aussi sur WhatsApp :
+          </p>
+          <a href={lienWhatsApp(r.agence.telephone, r.message)} target="_blank" rel="noopener noreferrer" className="bouton-vert inline-flex min-h-[52px] items-center justify-center gap-2 rounded-champ px-5 text-[15px] font-semibold">
+            <MessageCircle aria-hidden size={19} /> Écrire à {r.agence.nom} sur WhatsApp
+          </a>
+          <p className="text-mention text-ink-muted">Numéro de l&apos;agence : {r.agence.telephone}</p>
+        </>
+      ) : (
+        <p className="text-petit text-ink">Smart TRAVEL transmet votre demande à une agence partenaire vérifiée. Elle vous écrit sur WhatsApp au {r.telephone}.</p>
+      )}
+      <button type="button" onClick={recommencer} className="w-fit text-petit font-semibold text-green-700 underline">
+        Faire une autre demande
+      </button>
+    </Carte>
+  );
+}
