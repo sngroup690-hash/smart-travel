@@ -1,0 +1,47 @@
+{
+  "examen": "GOETHE_B2",
+  "epreuve": "SPRECHEN",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du Goethe-Zertifikat B2, épreuve Sprechen (Teil 1 : exposé d'environ 4 minutes ; Teil 2 : discussion d'environ 5 minutes sur une question qui divise). Aucun document officiel n'est repris.",
+  "textes": [],
+  "questions": [],
+  "taches": [
+    {
+      "ordre": 1,
+      "partie": 1,
+      "titre": "Teil 1",
+      "consigne": "Halten Sie einen Vortrag (circa 4 Minuten) zum Thema „Fachkräfte wandern aus – Chance oder Verlust für ihr Herkunftsland?“. Sie haben 15 Minuten Zeit zur Vorbereitung. Gliedern Sie Ihren Vortrag nach den vier Punkten unten und sprechen Sie möglichst frei. (Aide : exposé d'environ 4 minutes, après 15 minutes de préparation, sur le thème « Les professionnels qualifiés qui partent à l'étranger : une chance ou une perte pour leur pays d'origine ? ». Suivez les 4 étapes : présenter le thème, raconter des expériences, peser les avantages et les inconvénients, conclure avec votre position.)",
+      "documents": [
+        {
+          "titre": "Ideen (Sie müssen nicht alle verwenden)",
+          "texte": "Geld, das an die Familie geschickt wird – Wissen und Erfahrung, die zurückkommen – fehlendes Personal in Krankenhäusern und Schulen – Rückkehr nach einigen Jahren – Kontakte zwischen zwei Ländern"
+        }
+      ],
+      "points": [
+        "Stellen Sie das Thema vor: Worum geht es, und warum ist es heute wichtig?",
+        "Berichten Sie von Erfahrungen – Ihren eigenen oder denen von Menschen aus Ihrem Umfeld.",
+        "Nennen Sie Vor- und Nachteile für das Herkunftsland und bewerten Sie sie.",
+        "Ziehen Sie ein Fazit und sagen Sie, welche Position Sie vertreten."
+      ]
+    },
+    {
+      "ordre": 2,
+      "partie": 2,
+      "titre": "Teil 2",
+      "consigne": "Diskutieren Sie mit Ihrem Partner über die Frage: „Sollten anonyme Bewerbungen – ohne Foto, Namen, Alter und Angaben zur Herkunft – für alle Arbeitgeber Pflicht werden?“ Vertreten Sie Ihre Position mit Argumenten und Beispielen, gehen Sie auf die Argumente Ihres Partners ein und fassen Sie am Ende die wichtigsten Punkte zusammen (circa 5 Minuten). (Aide : discussion d'environ 5 minutes avec votre partenaire sur la question « Les candidatures anonymes, sans photo, nom, âge ni origine, devraient-elles être obligatoires pour tous les employeurs ? ». Défendez votre position avec des arguments et des exemples, répondez à ceux de votre partenaire, puis résumez les points d'accord et de désaccord.)",
+      "documents": [
+        {
+          "titre": "Mögliche Aspekte",
+          "texte": "Chancengleichheit – Aufwand für kleine Betriebe – erster persönlicher Eindruck – Diskriminierung im Vorstellungsgespräch – Erfahrungen von Bewerberinnen und Bewerbern aus dem Ausland"
+        }
+      ],
+      "examinateur": {
+        "role": "Le partenaire d'examen, Felix Wagner (joué par l'IA), niveau B2. Il parle uniquement allemand et vouvoie la personne (il passe au « du » si elle le tutoie). Poli mais engagé, il défend une position claire, avance un argument à la fois, réagit précisément à ce que dit la personne (accord partiel, contre-argument, demande d'exemple) et lui laisse au moins autant de temps de parole qu'à lui. Vers la fin, il propose de résumer les points d'accord et de désaccord.",
+        "infos": "Sa position : plutôt CONTRE une obligation pour tous les employeurs (il n'est pas contre l'idée, mais contre une loi pour toutes les entreprises). Ses arguments, un à la fois : 1) pour une petite entreprise, par exemple un artisan avec cinq salariés, c'est un travail administratif en plus ; 2) la discrimination ne disparaît pas, elle se déplace à l'entretien d'embauche, où le recruteur voit quand même la personne ; 3) pour certains postes, l'employeur a besoin d'informations qu'une candidature anonyme cache, par exemple l'autorisation de travail ou l'expérience à l'étranger ; 4) il vaudrait mieux former les recruteurs et sanctionner les entreprises qui discriminent ; 5) une photo ou une lettre personnelle peut aussi aider un candidat à se faire remarquer. Il reconnaît qu'un nom qui sonne étranger peut faire perdre des chances d'être invité à un entretien, et il accepte une solution intermédiaire : candidature anonyme volontaire, ou obligatoire seulement pour les grandes entreprises et les administrations. Si la personne est elle aussi contre l'obligation, il change de rôle et défend le POUR pour que la discussion vive : égalité des chances dès le premier tri, l'entreprise ne juge que les compétences, certaines entreprises et administrations l'ont déjà essayé, le candidat peut ensuite convaincre à l'entretien. Expressions qu'il utilise : « Da gebe ich Ihnen teilweise recht, aber … », « Haben Sie dafür ein Beispiel? », « Ich sehe das etwas anders. », « Was halten Sie von einem Kompromiss? »",
+        "ouverture": "Ich sage es ganz offen: Anonyme Bewerbungen für alle Firmen vorzuschreiben, halte ich für keine gute Idee – wie sehen Sie das?"
+      }
+    }
+  ]
+}

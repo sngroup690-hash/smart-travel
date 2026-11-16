@@ -1,0 +1,667 @@
+{
+  "examen": "TCF_TP",
+  "epreuve": "CE",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du TCF tout public (compréhension écrite : 29 questions, 4 choix, difficulté progressive). Aucun document officiel n'est repris.",
+  "textes": [
+    {
+      "ordre": 1,
+      "genre": "Message",
+      "titre": "",
+      "contenu": "Salut Koffi,\nJe suis à la bibliothèque jusqu'à 18 h. Il n'y a plus de pain à la maison. Tu peux en acheter, s'il te plaît ? La clé est chez la voisine.\nMerci !\nInès"
+    },
+    {
+      "ordre": 2,
+      "genre": "Panneau",
+      "titre": "",
+      "contenu": "LAVERIE\nRez-de-chaussée, à côté de l'ascenseur.\nOuverte tous les jours, de 7 h à 22 h.\nJetons en vente à l'accueil.\nUn jeton = un lavage."
+    },
+    {
+      "ordre": 3,
+      "genre": "Note",
+      "titre": "",
+      "contenu": "COURS DE CHIMIE\nMme Lambert est malade aujourd'hui.\nLe cours de 10 h n'a pas lieu.\nProchain cours : lundi, à 10 h, salle 204."
+    },
+    {
+      "ordre": 4,
+      "genre": "Courriel",
+      "titre": "Votre arrivée à la résidence",
+      "contenu": "Bonjour Samuel,\nVotre studio à la résidence Les Glycines est prêt à partir du 1er septembre. L'accueil est ouvert du lundi au vendredi, de 9 h à 17 h. Si vous arrivez le samedi ou le dimanche, prévenez-nous par courriel deux jours avant : le gardien vous donnera vos clés à l'entrée du bâtiment A.\nBonne fin d'été,\nLe service d'accueil"
+    },
+    {
+      "ordre": 5,
+      "genre": "Convocation",
+      "titre": "",
+      "contenu": "Madame Kouassi,\nPour votre inscription à la commune, merci de vous présenter le jeudi 8 octobre à 10 h 30, au guichet 4. Apportez votre passeport, votre contrat de location et deux photos d'identité récentes. En cas d'empêchement, appelez-nous au moins 48 heures à l'avance.\nLe service Population"
+    },
+    {
+      "ordre": 6,
+      "genre": "Message",
+      "titre": "",
+      "contenu": "Bonjour Aminata,\nBienvenue dans l'équipe de la boulangerie ! Ton premier jour, c'est samedi. Le magasin ouvre à 6 h 30, mais viens un quart d'heure avant pour te changer. On te donne le tablier ; toi, apporte des chaussures fermées. Tu finis à 13 h.\nÀ samedi !\nHélène"
+    },
+    {
+      "ordre": 7,
+      "genre": "Affiche",
+      "titre": "Atelier : réussir son entretien d'embauche",
+      "contenu": "Vous cherchez un job étudiant ou un stage ? Venez vous entraîner à l'entretien d'embauche avec une conseillère du service emploi de l'université.\nJeudi 12 novembre, de 12 h 30 à 14 h, salle B12.\nGratuit. 12 places seulement.\nInscription obligatoire par courriel avant le mardi 10 novembre."
+    },
+    {
+      "ordre": 8,
+      "genre": "Avis",
+      "titre": "Aux habitants de l'immeuble",
+      "contenu": "Depuis le 1er mars, le tri change dans notre immeuble. Les poubelles jaunes reçoivent le papier, le carton et les emballages en plastique. Le verre ne va plus dans la cour : déposez-le dans le conteneur vert, au coin de la rue. Attention : les sacs laissés par terre ne sont plus ramassés.\nLe syndic"
+    },
+    {
+      "ordre": 9,
+      "genre": "Courriel",
+      "titre": "Changement de date d'examen",
+      "contenu": "Chers étudiants de première année,\nL'examen de statistiques, prévu le lundi 12 janvier, est avancé au vendredi 9 janvier, de 9 h à 11 h, dans l'amphithéâtre C. Ce changement est dû à des travaux dans le bâtiment. Si vous avez déjà un autre examen le 9 janvier, écrivez au secrétariat avant le 20 décembre : une autre date vous sera proposée. Les autres étudiants n'ont rien à faire. La séance de révision du 5 janvier est maintenue.\nLe secrétariat de licence"
+    },
+    {
+      "ordre": 10,
+      "genre": "Témoignage",
+      "titre": "",
+      "contenu": "Arrivée de Yaoundé à Toulouse pour mon master, j'ai trouvé un emploi de caissière dès la deuxième semaine. Je voulais travailler le plus possible pour ne rien demander à ma famille, alors j'ai accepté vingt-cinq heures par semaine. Résultat : au premier semestre, j'ai raté deux matières sur cinq. Au second semestre, je suis passée à douze heures, seulement le soir et le samedi. J'ai moins d'argent et je fais plus attention à mes dépenses, mais j'ai validé toute mon année. Mon conseil aux nouveaux : calculez d'abord votre budget, puis les heures dont vous avez vraiment besoin."
+    },
+    {
+      "ordre": 11,
+      "genre": "Règlement",
+      "titre": "Résidence du Parc : les visites",
+      "contenu": "Vous pouvez recevoir des visiteurs dans votre chambre de 8 h à minuit. Un ami peut aussi y dormir, trois nuits par mois au maximum, à condition d'être déclaré à l'accueil la veille au plus tard. Le visiteur doit montrer une pièce d'identité. Vous restez responsable de son comportement : en cas de bruit ou de dégât, c'est vous qui recevez l'avertissement. Les fêtes sont interdites dans les chambres ; la salle commune peut être réservée le vendredi et le samedi soir."
+    },
+    {
+      "ordre": 12,
+      "genre": "Article",
+      "titre": "Liège : une épicerie pour les étudiants",
+      "contenu": "Depuis la rentrée, les étudiants liégeois qui ont du mal à boucler leurs fins de mois peuvent faire leurs courses dans une épicerie solidaire installée près du campus. Fruits, légumes, pâtes, produits d'hygiène : tout y coûte bien moins cher qu'en supermarché. Pour y accéder, il ne suffit pas de présenter sa carte d'étudiant : il faut d'abord rencontrer une assistante sociale, qui étudie la situation de chacun. L'accès est accordé pour trois mois et peut être renouvelé. Une centaine d'étudiants en profitent déjà, et l'association qui gère l'épicerie cherche des bénévoles pour ouvrir aussi le samedi."
+    },
+    {
+      "ordre": 13,
+      "genre": "Courriel",
+      "titre": "Re : mes horaires en janvier",
+      "contenu": "Bonjour Moussa,\nJ'ai bien reçu ta demande. Pendant tes examens, du 5 au 16 janvier, tu ne travailleras pas en semaine : c'est d'accord. En revanche, je ne peux pas te libérer le samedi 10 : c'est le premier week-end des soldes et nous aurons besoin de tout le monde. Si un collègue accepte de te remplacer ce jour-là, préviens-moi au plus vite et je modifierai le planning.\nBon courage pour tes révisions !\nCorinne"
+    },
+    {
+      "ordre": 14,
+      "genre": "Courriel",
+      "titre": "Votre demande de bourse de mobilité",
+      "contenu": "Madame,\nNous avons bien reçu votre demande de bourse de mobilité pour le second semestre. Votre dossier est cependant incomplet : il manque votre relevé de notes du dernier semestre. S'il est rédigé dans une autre langue que le français ou l'anglais, joignez-y une traduction. Vous pouvez déposer ce document sur la plateforme jusqu'au 15 mars. Passé ce délai, votre dossier ne sera pas examiné cette année ; vous pourrez toutefois présenter une nouvelle demande l'année prochaine.\nLe service des relations internationales"
+    },
+    {
+      "ordre": 15,
+      "genre": "Message sur un forum",
+      "titre": "Trouver un logement sans garant",
+      "contenu": "Quand on arrive de Douala ou d'Abidjan, le plus difficile n'est pas toujours de trouver un appartement : c'est de trouver un garant, c'est-à-dire une personne qui s'engage à payer le loyer si le locataire ne peut plus le faire. Beaucoup de propriétaires exigent un garant qui vit en France. Moi, je n'en avais pas. J'ai finalement trouvé une chambre grâce au service logement de mon université : il travaille avec des propriétaires qui acceptent d'autres solutions. Alors, avant de visiter des dizaines d'appartements, passez d'abord à ce service !"
+    },
+    {
+      "ordre": 16,
+      "genre": "Article",
+      "titre": "Sous le même toit, à cinquante ans d'écart",
+      "contenu": "À Lyon comme à Bruxelles, de plus en plus d'étudiants partagent le logement d'une personne âgée. Le principe est simple : le senior loue une chambre à un prix modeste, ou la prête gratuitement ; en échange, l'étudiant assure une présence le soir et rend de petits services, comme porter les courses ou aider à se servir d'un téléphone. Les associations qui organisent ces cohabitations insistent sur un point : il ne s'agit ni d'un emploi d'aide à domicile ni d'un service de soins. L'étudiant n'est pas là pour faire le ménage ou donner des médicaments.\nLe dispositif séduit, mais il reste modeste. Les demandes d'étudiants sont trois fois plus nombreuses que les chambres proposées. Selon les associations, le frein principal ne vient pas des personnes âgées elles-mêmes, souvent enthousiastes, mais de leurs enfants, qui redoutent de voir un inconnu s'installer chez leur parent. Pour les rassurer, les binômes sont désormais formés après plusieurs rencontres et une période d'essai d'un mois."
+    },
+    {
+      "ordre": 17,
+      "genre": "Compte rendu de réunion",
+      "titre": "Essai de la semaine de quatre jours",
+      "contenu": "Réunion du personnel du 3 février, agence de Nantes.\nLa direction a présenté le projet de semaine de quatre jours, qui sera testé à partir du 1er avril pendant six mois. Les salariés volontaires travailleront 35 heures en quatre jours, sans baisse de salaire. Le jour libre sera fixé avec chaque équipe, afin que l'agence reste ouverte du lundi au vendredi. Les représentants du personnel ont exprimé deux inquiétudes : la fatigue liée à des journées plus longues et le risque de voir les collègues restés à cinq jours absorber le travail urgent. La direction s'est engagée à ne pas imposer le dispositif et à permettre à chacun d'y renoncer au bout de deux mois. À la fin de l'essai, la décision de le prolonger ou non sera prise après une enquête auprès des salariés et l'examen des délais de réponse aux clients."
+    },
+    {
+      "ordre": 18,
+      "genre": "Lettre",
+      "titre": "Objet : chauffage en panne, demande de réduction de loyer",
+      "contenu": "Madame la Directrice,\nJe loue depuis septembre le studio 214 de la résidence des Acacias. Depuis le 4 décembre, le chauffage de mon logement ne fonctionne plus. J'ai signalé la panne le jour même à l'accueil, puis à deux reprises par courriel, sans obtenir de réponse. Un technicien est passé le 18 décembre, mais la réparation n'a toujours pas été faite. Pendant ces trois semaines, j'ai dû acheter un radiateur d'appoint, ce qui a fortement augmenté ma consommation d'électricité.\nJe comprends que des pannes puissent survenir. En revanche, je trouve anormal de payer le loyer complet d'un logement qui ne peut pas être chauffé en plein hiver. Je vous demande donc de faire réparer le chauffage dans les plus brefs délais et de réduire mon loyer de décembre en proportion des jours sans chauffage. Je tiens à votre disposition les copies de mes courriels.\nJe vous prie d'agréer, Madame la Directrice, mes salutations distinguées.\nFatoumata Sow"
+    },
+    {
+      "ordre": 19,
+      "genre": "Article",
+      "titre": "Le premier semestre, ce choc silencieux",
+      "contenu": "Pour beaucoup d'étudiants venus d'Afrique francophone, la langue n'est pas l'obstacle principal quand ils arrivent dans une université française ou belge. Le choc est ailleurs : dans la manière d'apprendre. Souvent habitués à des cours très encadrés, où l'enseignant explique, dicte et vérifie, ils découvrent des amphithéâtres de trois cents personnes, des professeurs qu'on ne voit qu'en cours magistral et une bibliographie qu'on est censé lire seul. Personne ne contrôle la présence ni le travail fourni entre deux partiels.\nCette autonomie, présentée comme une liberté, est souvent vécue comme un abandon. Les plus fragiles sont paradoxalement les meilleurs élèves de leur pays d'origine : ayant toujours réussi en suivant les consignes, ils attendent des consignes qui ne viennent pas. Plusieurs universités ont donc créé des programmes de parrainage, où un étudiant de deuxième ou de troisième année accompagne un nouvel arrivant pendant les premiers mois. Les résultats sont encourageants, à une condition : que le parrainage commence dès la rentrée, et non après les premiers échecs."
+    },
+    {
+      "ordre": 20,
+      "genre": "Éditorial",
+      "titre": "Des lits, mais à quelle distance ?",
+      "contenu": "Chaque rentrée, le même constat revient : les étudiants ne trouvent pas à se loger. Et chaque rentrée, la même réponse est annoncée : construire davantage de résidences. Personne ne contestera qu'il en faut. Encore faut-il se demander où on les construit. Faute de terrains disponibles en centre-ville, de nombreux projets récents ont vu le jour en périphérie, à quarante minutes de bus des facultés. On y loue une chambre bon marché, mais on la paie autrement : en heures de trajet, en cours du matin manqués, en soirées de bibliothèque abandonnées. Le logement étudiant ne se mesure pas seulement en nombre de lits ; il se mesure aussi en minutes. Plutôt que d'aligner des chiffres de construction, les villes universitaires gagneraient à transformer en logements les bureaux vides de leurs centres, devenus nombreux ces dernières années. Ce serait moins spectaculaire qu'une inauguration, mais bien plus utile à ceux qui étudient."
+    },
+    {
+      "ordre": 21,
+      "genre": "Offre d'emploi",
+      "titre": "Chargé(e) d'accueil des étudiants internationaux (contrat de 10 mois)",
+      "contenu": "Le service des relations internationales d'une université lilloise recrute un ou une chargé(e) d'accueil pour la rentrée. Vous accueillerez les étudiants étrangers à leur arrivée, les aiderez dans leurs démarches (logement, assurance, ouverture d'un compte bancaire, titre de séjour) et organiserez des activités d'intégration.\nProfil recherché : diplôme de niveau licence au minimum. Une première expérience dans l'accueil du public est souhaitée, mais les candidatures de jeunes diplômés seront étudiées avec attention. La maîtrise de l'anglais est indispensable ; la connaissance d'une autre langue, notamment l'arabe ou le portugais, serait un atout. Le permis de conduire n'est pas nécessaire. Disponibilité exigée en septembre, période où le service est ouvert le samedi matin.\nEnvoyez votre CV et votre lettre de motivation avant le 30 juin."
+    },
+    {
+      "ordre": 22,
+      "genre": "Courrier des lecteurs",
+      "titre": "",
+      "contenu": "Votre dossier consacré à l'intégration des diplômés étrangers m'a semblé très complet, mais il passe à côté d'un sujet que tous les candidats venus d'Afrique connaissent : l'accent. Ingénieur formé à Dakar, installé à Bruxelles depuis quatre ans, j'ai passé une quinzaine d'entretiens. À plusieurs reprises, on m'a félicité pour mon « excellent français », comme si la chose était surprenante, avant de me demander si les clients « me comprendraient bien au téléphone ». Je parle français depuis l'enfance : c'est ma langue de travail, et même celle de mes rêves.\nJe ne prétends pas que ces recruteurs soient malveillants. La plupart croient sincèrement faire un compliment. C'est justement ce qui me gêne : on ne combat pas un préjugé que personne ne voit. J'aurais aimé que votre dossier ouvre ce débat plutôt que de s'en tenir aux diplômes et aux démarches administratives.\nAbdoulaye N., Bruxelles"
+    },
+    {
+      "ordre": 23,
+      "genre": "Article",
+      "titre": "« Fuite des cerveaux » : un mot qui ne dit pas tout",
+      "contenu": "Chaque fois qu'un médecin formé à Yaoundé s'installe à Lille ou qu'une ingénieure d'Abidjan rejoint une entreprise lyonnaise, le même diagnostic tombe : fuite des cerveaux. L'expression a le mérite d'être frappante ; elle a l'inconvénient de figer une réalité qui ne cesse de bouger. Car une fuite suppose une perte définitive, comme l'eau qui s'échappe d'un réservoir percé. Or les trajectoires observées par les chercheurs ressemblent rarement à cette image.\nCertains de ceux qui partent reviennent, parfois au bout de dix ou quinze ans, avec un réseau, une expérience et souvent un capital qu'ils n'auraient pas réunis sur place. Ceux qui restent à l'étranger ne coupent pas pour autant les ponts : ils financent des études, encadrent à distance des mémoires, créent des entreprises dans leur pays d'origine. Certains économistes préfèrent ainsi parler de « circulation des compétences ».\nFaut-il pour autant se réjouir de ces départs ? Ce serait tomber dans l'excès inverse. Lorsqu'un hôpital régional perd en deux ans la moitié de ses spécialistes, aucun transfert d'argent ne remplace les consultations qui n'ont plus lieu. La circulation profite d'abord à ceux qui ont les moyens de circuler, et aux pays qui savent attirer, pas forcément à ceux qui ont formé.\nLe vrai débat n'est donc pas de savoir s'il faut partir ou rester, question à laquelle chacun répond selon sa vie. Il est de savoir ce que les pays d'origine font pour que le retour, réel ou à distance, devienne un choix raisonnable plutôt qu'un sacrifice."
+    },
+    {
+      "ordre": 24,
+      "genre": "Chronique",
+      "titre": "Le français n'a pas de propriétaire",
+      "contenu": "À Dakar, on fait le plein à l'« essencerie » ; à Abidjan, on « cadeaute » un ami ; à Douala, on cherche un « gombo » pour arrondir ses fins de mois. Longtemps, ces usages ont été rangés dans la catégorie commode des « africanismes », c'est-à-dire, à demi-mot, des écarts tolérés par rapport au bon usage, celui de Paris. Le terme lui-même trahit une hiérarchie : personne ne songe à ranger le français de Paris parmi les variantes régionales, comme s'il n'avait ni accent, ni région, ni histoire particulière.\nLes choses changent, lentement. Les dictionnaires accueillent chaque année quelques mots venus d'Afrique, de Belgique, de Suisse ou du Québec, et les spécialistes parlent désormais de « variétés » du français plutôt que d'écarts. Mais il serait naïf de croire la querelle close. Dans les entretiens d'embauche comme dans les copies d'examen, la norme reste parisienne, et le candidat qui écrit « essencerie » prend un risque que ne court pas celui qui écrit « station-service ».\nFaut-il pour autant apprendre aux étudiants sénégalais ou camerounais à se défaire de leurs mots ? Ce serait confondre deux compétences. Savoir passer d'un usage à l'autre, écrire « station-service » dans une lettre de motivation envoyée à Lyon et dire « essencerie » à Dakar, ce n'est pas renier sa langue : c'est la maîtriser. Le français n'a pas de propriétaire ; il a des usages, et celui qui les connaît tous en est, au fond, le meilleur héritier."
+    },
+    {
+      "ordre": 25,
+      "genre": "Article",
+      "titre": "Simplifier, disent-ils",
+      "contenu": "Il y a quelques années, une administration régionale a voulu rendre ses courriers plus lisibles. L'intention était louable : remplacer « Vous voudrez bien vous présenter muni des pièces justificatives afférentes à votre demande » par « Venez avec les documents demandés ». Une équipe a été constituée, un guide de quarante pages rédigé, des formations organisées. Deux ans plus tard, les courriers avaient effectivement raccourci. La liste des « documents demandés », en revanche, s'était allongée, et nul ne savait plus très bien ce qu'il fallait entendre par « récent » dans « justificatif de domicile récent ».\nCette anecdote, qu'on pourrait multiplier, montre les limites d'une croyance tenace : celle selon laquelle l'opacité administrative serait d'abord une affaire de vocabulaire. On traque les mots savants, les tournures passives, les phrases interminables, et l'on a raison. Mais un texte limpide qui décrit une procédure absurde ne rend pas la procédure moins absurde ; il la rend seulement plus lisible. Parfois même, il la rend plus brutale : ce que l'ancienne formule enveloppait de précautions, la nouvelle l'énonce sans détour.\nLes usagers étrangers en savent quelque chose. Pour eux, la difficulté tient moins au sens des mots qu'aux règles implicites : quel document fait foi, quel délai est réellement respecté, quel guichet peut débloquer un dossier. Aucune réforme du style ne leur apprendra ce que les agents eux-mêmes ignorent parfois. Simplifier la langue est une politesse ; simplifier les démarches serait une politique. On a trop souvent pris l'une pour l'autre."
+    },
+    {
+      "ordre": 26,
+      "genre": "Essai",
+      "titre": "",
+      "contenu": "On croit volontiers que l'exilé souffre d'avoir quitté un lieu. Il souffre plutôt d'avoir quitté un temps. Le pays qu'il porte en lui n'existe plus nulle part : ni là-bas, où la ville a changé de visage, où les amis ont vieilli sans lui, où l'on rit de plaisanteries qu'il ne comprend pas ; ni ici, où ce pays intérieur n'intéresse personne, sinon sous la forme pittoresque qu'on lui réclame les soirs de fête. Il habite une époque révolue, dont il est à la fois le gardien et le seul visiteur.\nD'où cette expérience singulière du retour, que tant de récits décrivent comme une déception et qu'il faudrait plutôt décrire comme une révélation. Revenu au pays, l'exilé découvre qu'on l'y appelle désormais « le Parisien » ou « le Belge », qu'on corrige son accent, qu'on s'étonne de ses étonnements. L'étranger qu'il était devenu en exil, il l'est aussi chez lui ; et la double appartenance qu'on lui promettait se change en double absence.\nFaut-il y voir une malédiction ? Ce serait oublier ce que cette position a d'irremplaçable. Celui qui n'est tout à fait chez lui nulle part voit ce que les autres ne voient plus : l'arbitraire des usages que chacun croit naturels, la part de convention dans ce que l'on nomme le bon sens. Le sédentaire prend sa coutume pour la nature ; l'exilé sait qu'elle aurait pu être autre. Cette lucidité a un prix, et nul ne devrait la souhaiter à personne. Mais elle explique peut-être pourquoi tant d'écrivains, de penseurs et de savants ont été des gens du seuil, ni dedans ni dehors : on ne décrit bien une maison qu'après en avoir franchi la porte dans les deux sens."
+    },
+    {
+      "ordre": 27,
+      "genre": "Essai",
+      "titre": "",
+      "contenu": "Toutes les administrations du monde ont leurs files d'attente, et l'on aurait tort d'y voir seulement un défaut d'organisation. L'attente est aussi un langage : elle dit, sans un mot, qui dispose du temps de qui. Le guichetier qui termine sa conversation avant de lever les yeux, le service qui fixe un rendez-vous à trois mois sans possibilité de le déplacer, le courrier qui promet une réponse « dans les meilleurs délais » : chacun rappelle à l'usager que son temps vaut moins que celui de l'institution.\nRien n'est plus révélateur, à cet égard, que la manière dont l'attente se répartit. Le cadre pressé obtient un rendez-vous par un appel bien placé ; l'étudiant étranger, lui, découvre l'art de se lever à cinq heures pour figurer parmi les premiers d'une file qui ne garantit rien. Ce n'est pas qu'on veuille l'humilier ; c'est que personne, de l'autre côté du guichet, n'a jamais eu à se demander ce que coûte une matinée perdue. L'humiliation, ici, n'a pas d'auteur, et c'est précisément ce qui la rend si difficile à contester.\nOn objectera que la numérisation a changé la donne : plus de file, plus de guichet, un formulaire en ligne accessible à toute heure. Il suffit pourtant d'avoir guetté pendant des semaines l'apparition d'un créneau sur un écran pour savoir que l'attente n'a pas disparu ; elle s'est seulement rendue invisible, et donc indiscutable. On ne peut même plus s'en plaindre à son voisin de file.\nIl ne s'agit pas d'exiger des administrations qu'elles n'imposent aucun délai, ce qui n'aurait pas de sens. Il s'agit de leur demander de tenir le temps des usagers pour ce qu'il est : une ressource, et non une variable d'ajustement."
+    }
+  ],
+  "questions": [
+    {
+      "ordre": 1, "partie": 1, "niveau": "A1", "competence": "detail", "texte": 1,
+      "enonce": "Qu'est-ce qu'Inès demande à Koffi ?",
+      "choix": [
+        { "cle": "A", "texte": "De venir à la bibliothèque" },
+        { "cle": "B", "texte": "D'acheter du pain" },
+        { "cle": "C", "texte": "De donner la clé à la voisine" },
+        { "cle": "D", "texte": "De rentrer à 18 h" }
+      ],
+      "bonne": "B",
+      "explication": "Inès écrit : « Il n'y a plus de pain à la maison. Tu peux en acheter, s'il te plaît ? » Elle lui demande d'acheter du pain.",
+      "explications": {
+        "A": "La bibliothèque est l'endroit où se trouve Inès : « Je suis à la bibliothèque jusqu'à 18 h ».",
+        "C": "La clé est déjà « chez la voisine » : Koffi n'a pas à la lui donner.",
+        "D": "18 h est l'heure où Inès quitte la bibliothèque, pas une heure demandée à Koffi."
+      }
+    },
+    {
+      "ordre": 2, "partie": 1, "niveau": "A1", "competence": "detail", "texte": 2,
+      "enonce": "Où peut-on acheter des jetons ?",
+      "choix": [
+        { "cle": "A", "texte": "Dans la laverie" },
+        { "cle": "B", "texte": "À côté de l'ascenseur" },
+        { "cle": "C", "texte": "Au supermarché" },
+        { "cle": "D", "texte": "À l'accueil" }
+      ],
+      "bonne": "D",
+      "explication": "Le panneau indique : « Jetons en vente à l'accueil ».",
+      "explications": {
+        "A": "La laverie sert à laver le linge ; les jetons sont « en vente à l'accueil ».",
+        "B": "« À côté de l'ascenseur » est l'adresse de la laverie, pas le lieu de vente des jetons.",
+        "C": "Le panneau ne parle pas de supermarché."
+      }
+    },
+    {
+      "ordre": 3, "partie": 1, "niveau": "A1", "competence": "detail", "texte": 3,
+      "enonce": "Quand a lieu le prochain cours de chimie ?",
+      "choix": [
+        { "cle": "A", "texte": "Lundi, à 10 h" },
+        { "cle": "B", "texte": "Aujourd'hui, à 10 h" },
+        { "cle": "C", "texte": "Lundi, à 14 h" },
+        { "cle": "D", "texte": "Mardi, dans la salle 204" }
+      ],
+      "bonne": "A",
+      "explication": "La note dit : « Prochain cours : lundi, à 10 h, salle 204 ».",
+      "explications": {
+        "B": "Le cours d'aujourd'hui « n'a pas lieu » : la professeure est malade.",
+        "C": "Le cours de lundi est « à 10 h », pas à 14 h.",
+        "D": "Le cours a bien lieu dans la salle 204, mais le lundi, pas le mardi."
+      }
+    },
+    {
+      "ordre": 4, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 4,
+      "enonce": "Samuel arrive un samedi. Que doit-il faire ?",
+      "choix": [
+        { "cle": "A", "texte": "Attendre le lundi pour avoir ses clés" },
+        { "cle": "B", "texte": "Passer à l'accueil avant 17 h" },
+        { "cle": "C", "texte": "Envoyer un courriel deux jours avant" },
+        { "cle": "D", "texte": "Demander les clés à un autre étudiant" }
+      ],
+      "bonne": "C",
+      "explication": "Le courriel dit : « Si vous arrivez le samedi ou le dimanche, prévenez-nous par courriel deux jours avant ».",
+      "explications": {
+        "A": "Il n'a pas besoin d'attendre : le week-end, « le gardien vous donnera vos clés ».",
+        "B": "L'accueil est ouvert « du lundi au vendredi » : il est fermé le samedi.",
+        "D": "Le week-end, c'est « le gardien », pas un étudiant, qui donne les clés."
+      }
+    },
+    {
+      "ordre": 5, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 5,
+      "enonce": "Qu'est-ce que Mme Kouassi doit apporter ?",
+      "choix": [
+        { "cle": "A", "texte": "Son passeport et son diplôme" },
+        { "cle": "B", "texte": "Son contrat de travail et deux photos" },
+        { "cle": "C", "texte": "Son passeport, son contrat de location et des photos" },
+        { "cle": "D", "texte": "Une lettre de son propriétaire" }
+      ],
+      "bonne": "C",
+      "explication": "La convocation dit : « Apportez votre passeport, votre contrat de location et deux photos d'identité récentes ».",
+      "explications": {
+        "A": "Le diplôme n'est pas demandé, et il manque le contrat de location et les photos.",
+        "B": "Il faut un « contrat de location », pas un contrat de travail.",
+        "D": "On demande le « contrat de location », pas une lettre du propriétaire."
+      }
+    },
+    {
+      "ordre": 6, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 6,
+      "enonce": "À quelle heure Aminata doit-elle arriver samedi ?",
+      "choix": [
+        { "cle": "A", "texte": "À 6 h 30" },
+        { "cle": "B", "texte": "À 13 h" },
+        { "cle": "C", "texte": "À 6 h" },
+        { "cle": "D", "texte": "À 6 h 15" }
+      ],
+      "bonne": "D",
+      "explication": "« Le magasin ouvre à 6 h 30, mais viens un quart d'heure avant » : 6 h 30 moins un quart d'heure, cela fait 6 h 15.",
+      "explications": {
+        "A": "6 h 30 est l'heure d'ouverture du magasin ; Aminata doit venir « un quart d'heure avant ».",
+        "B": "13 h est l'heure où elle finit : « Tu finis à 13 h ».",
+        "C": "6 h, c'est une demi-heure avant l'ouverture ; Hélène demande seulement « un quart d'heure avant »."
+      }
+    },
+    {
+      "ordre": 7, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 7,
+      "enonce": "Que faut-il faire pour participer à cet atelier ?",
+      "choix": [
+        { "cle": "A", "texte": "Payer sa place à l'entrée" },
+        { "cle": "B", "texte": "S'inscrire par courriel avant le 10 novembre" },
+        { "cle": "C", "texte": "Apporter son CV le jour de l'atelier" },
+        { "cle": "D", "texte": "Avoir déjà trouvé un stage" }
+      ],
+      "bonne": "B",
+      "explication": "L'affiche indique : « Inscription obligatoire par courriel avant le mardi 10 novembre ».",
+      "explications": {
+        "A": "L'atelier est « Gratuit » : on ne paie pas.",
+        "C": "L'affiche ne demande pas d'apporter un CV.",
+        "D": "L'atelier s'adresse justement à ceux qui cherchent « un job étudiant ou un stage »."
+      }
+    },
+    {
+      "ordre": 8, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 8,
+      "enonce": "Où faut-il mettre les bouteilles en verre ?",
+      "choix": [
+        { "cle": "A", "texte": "Dans le conteneur vert, au coin de la rue" },
+        { "cle": "B", "texte": "Dans les poubelles jaunes" },
+        { "cle": "C", "texte": "Dans la cour de l'immeuble" },
+        { "cle": "D", "texte": "Dans un sac posé à côté des poubelles" }
+      ],
+      "bonne": "A",
+      "explication": "L'avis dit : « Le verre ne va plus dans la cour : déposez-le dans le conteneur vert, au coin de la rue ».",
+      "explications": {
+        "B": "Les poubelles jaunes « reçoivent le papier, le carton et les emballages en plastique », pas le verre.",
+        "C": "Le verre « ne va plus dans la cour ».",
+        "D": "« les sacs laissés par terre ne sont plus ramassés »."
+      }
+    },
+    {
+      "ordre": 9, "partie": 2, "niveau": "B1", "competence": "detail", "texte": 9,
+      "enonce": "Que doivent faire les étudiants qui ont déjà un autre examen le 9 janvier ?",
+      "choix": [
+        { "cle": "A", "texte": "Passer l'examen de statistiques le 12 janvier" },
+        { "cle": "B", "texte": "Venir à la séance de révision du 5 janvier" },
+        { "cle": "C", "texte": "Choisir eux-mêmes une nouvelle date" },
+        { "cle": "D", "texte": "Écrire au secrétariat avant le 20 décembre" }
+      ],
+      "bonne": "D",
+      "explication": "Le courriel dit : « Si vous avez déjà un autre examen le 9 janvier, écrivez au secrétariat avant le 20 décembre ».",
+      "explications": {
+        "A": "Le 12 janvier était la date prévue au départ ; l'examen « est avancé au vendredi 9 janvier ».",
+        "B": "La séance du 5 janvier « est maintenue » pour tous ; ce n'est pas la démarche demandée à ces étudiants.",
+        "C": "Ils ne choisissent pas la date : « une autre date vous sera proposée »."
+      }
+    },
+    {
+      "ordre": 10, "partie": 2, "niveau": "B1", "competence": "idee_generale", "texte": 10,
+      "enonce": "Quelle leçon l'auteure tire-t-elle de son expérience ?",
+      "choix": [
+        { "cle": "A", "texte": "Il faut limiter ses heures de travail pour réussir ses études." },
+        { "cle": "B", "texte": "Il vaut mieux demander de l'argent à sa famille." },
+        { "cle": "C", "texte": "Il ne faut pas travailler pendant un master." },
+        { "cle": "D", "texte": "Il faut chercher un emploi mieux payé que celui de caissière." }
+      ],
+      "bonne": "A",
+      "explication": "Avec vingt-cinq heures par semaine, elle a « raté deux matières sur cinq » ; à douze heures : « j'ai validé toute mon année ». Elle conseille donc de calculer « les heures dont vous avez vraiment besoin ».",
+      "explications": {
+        "B": "Elle ne le conseille pas : elle voulait justement « ne rien demander à ma famille ».",
+        "C": "Elle continue de travailler douze heures par semaine et réussit : elle ne déconseille pas tout emploi.",
+        "D": "Elle ne parle pas de salaire ; son conseil porte sur le nombre d'heures."
+      }
+    },
+    {
+      "ordre": 11, "partie": 2, "niveau": "B1", "competence": "detail", "texte": 11,
+      "enonce": "Un étudiant veut qu'un ami dorme dans sa chambre samedi soir. Que doit-il faire ?",
+      "choix": [
+        { "cle": "A", "texte": "Réserver la salle commune pour le samedi soir" },
+        { "cle": "B", "texte": "Demander l'accord des autres résidents" },
+        { "cle": "C", "texte": "Déclarer son ami à l'accueil au plus tard le vendredi" },
+        { "cle": "D", "texte": "Laisser la pièce d'identité de son ami à l'accueil pendant son séjour" }
+      ],
+      "bonne": "C",
+      "explication": "Un ami peut dormir dans la chambre « à condition d'être déclaré à l'accueil la veille au plus tard » : pour le samedi soir, la veille est le vendredi.",
+      "explications": {
+        "A": "Réserver la salle commune n'est pas une condition pour héberger un ami ; c'est la déclaration à l'accueil qui est demandée.",
+        "B": "Le règlement ne demande pas l'accord des autres résidents.",
+        "D": "Le visiteur doit seulement « montrer une pièce d'identité », pas la laisser à l'accueil."
+      }
+    },
+    {
+      "ordre": 12, "partie": 2, "niveau": "B1", "competence": "detail", "texte": 12,
+      "enonce": "Que faut-il faire pour pouvoir acheter dans cette épicerie ?",
+      "choix": [
+        { "cle": "A", "texte": "Montrer sa carte d'étudiant à l'entrée" },
+        { "cle": "B", "texte": "Rencontrer d'abord une assistante sociale" },
+        { "cle": "C", "texte": "Travailler comme bénévole le samedi" },
+        { "cle": "D", "texte": "Habiter à côté du campus" }
+      ],
+      "bonne": "B",
+      "explication": "L'article précise : « il ne suffit pas de présenter sa carte d'étudiant : il faut d'abord rencontrer une assistante sociale ».",
+      "explications": {
+        "A": "La carte ne suffit pas : « il ne suffit pas de présenter sa carte d'étudiant ».",
+        "C": "L'association « cherche des bénévoles pour ouvrir aussi le samedi », mais ce n'est pas une condition pour acheter.",
+        "D": "C'est l'épicerie qui est « installée près du campus » ; rien n'est exigé sur le logement des étudiants."
+      }
+    },
+    {
+      "ordre": 13, "partie": 2, "niveau": "B1", "competence": "intention", "texte": 13,
+      "enonce": "Que répond Corinne à la demande de Moussa ?",
+      "choix": [
+        { "cle": "A", "texte": "Elle refuse sa demande à cause des soldes." },
+        { "cle": "B", "texte": "Elle accepte tout ce qu'il demande." },
+        { "cle": "C", "texte": "Elle accepte en partie et propose une solution pour le samedi." },
+        { "cle": "D", "texte": "Elle lui demande de remplacer un collègue." }
+      ],
+      "bonne": "C",
+      "explication": "Pour la semaine, « c'est d'accord », mais « je ne peux pas te libérer le samedi 10 » ; elle ajoute : « Si un collègue accepte de te remplacer ce jour-là, préviens-moi ».",
+      "explications": {
+        "A": "Elle ne refuse pas tout : pour les jours de semaine, « c'est d'accord ».",
+        "B": "Elle écrit : « je ne peux pas te libérer le samedi 10 ».",
+        "D": "C'est l'inverse : c'est un collègue qui pourrait remplacer Moussa."
+      }
+    },
+    {
+      "ordre": 14, "partie": 2, "niveau": "B1", "competence": "detail", "texte": 14,
+      "enonce": "Que se passera-t-il si l'étudiante n'envoie pas le document avant le 15 mars ?",
+      "choix": [
+        { "cle": "A", "texte": "Elle devra traduire tout son dossier en français." },
+        { "cle": "B", "texte": "Elle recevra une bourse moins élevée." },
+        { "cle": "C", "texte": "Elle ne pourra plus jamais demander de bourse." },
+        { "cle": "D", "texte": "Sa demande ne sera pas étudiée cette année." }
+      ],
+      "bonne": "D",
+      "explication": "Le courriel l'annonce : « Passé ce délai, votre dossier ne sera pas examiné cette année ».",
+      "explications": {
+        "A": "La traduction concerne seulement un relevé « rédigé dans une autre langue que le français ou l'anglais ».",
+        "B": "Le courriel ne parle pas du montant de la bourse.",
+        "C": "Elle pourra « présenter une nouvelle demande l'année prochaine »."
+      }
+    },
+    {
+      "ordre": 15, "partie": 2, "niveau": "B1", "competence": "vocabulaire", "texte": 15,
+      "enonce": "Dans ce message, qu'est-ce qu'un « garant » ?",
+      "choix": [
+        { "cle": "A", "texte": "Une personne qui paiera le loyer si le locataire ne peut plus payer" },
+        { "cle": "B", "texte": "Le propriétaire qui loue l'appartement" },
+        { "cle": "C", "texte": "Un employé du service logement de l'université" },
+        { "cle": "D", "texte": "Un étudiant qui partage l'appartement" }
+      ],
+      "bonne": "A",
+      "explication": "Le message le définit : un garant est « une personne qui s'engage à payer le loyer si le locataire ne peut plus le faire ».",
+      "explications": {
+        "B": "Le propriétaire est celui qui exige un garant : « Beaucoup de propriétaires exigent un garant ».",
+        "C": "Le service logement a aidé l'auteur à trouver une chambre ; il n'est pas présenté comme un garant.",
+        "D": "Le message ne parle pas de colocataire."
+      }
+    },
+    {
+      "ordre": 16, "partie": 3, "niveau": "B2", "competence": "detail", "texte": 16,
+      "enonce": "Selon les associations, qu'est-ce qui freine le développement de ces cohabitations ?",
+      "choix": [
+        { "cle": "A", "texte": "Le manque d'intérêt des étudiants" },
+        { "cle": "B", "texte": "Le refus des personnes âgées de partager leur logement" },
+        { "cle": "C", "texte": "Les craintes des enfants des personnes âgées" },
+        { "cle": "D", "texte": "Le prix trop élevé des chambres" }
+      ],
+      "bonne": "C",
+      "explication": "« le frein principal ne vient pas des personnes âgées elles-mêmes, souvent enthousiastes, mais de leurs enfants, qui redoutent de voir un inconnu s'installer chez leur parent ».",
+      "explications": {
+        "A": "Les étudiants sont nombreux : « Les demandes d'étudiants sont trois fois plus nombreuses que les chambres proposées ».",
+        "B": "Les personnes âgées sont « souvent enthousiastes » : le frein ne vient pas d'elles.",
+        "D": "La chambre est louée « à un prix modeste », voire prêtée « gratuitement » : le prix n'est pas le problème."
+      }
+    },
+    {
+      "ordre": 17, "partie": 3, "niveau": "B2", "competence": "detail", "texte": 17,
+      "enonce": "Comment sera prise la décision de prolonger ou non l'essai ?",
+      "choix": [
+        { "cle": "A", "texte": "En tenant compte de l'avis des salariés et de la rapidité du service aux clients" },
+        { "cle": "B", "texte": "Par un vote des représentants du personnel au bout de deux mois" },
+        { "cle": "C", "texte": "Par chaque équipe, selon la fatigue de ses membres" },
+        { "cle": "D", "texte": "Par la direction seule, dès le 1er avril" }
+      ],
+      "bonne": "A",
+      "explication": "Le compte rendu indique : « la décision de le prolonger ou non sera prise après une enquête auprès des salariés et l'examen des délais de réponse aux clients ».",
+      "explications": {
+        "B": "Au bout de deux mois, chaque salarié peut « y renoncer » ; il n'est pas question d'un vote des représentants.",
+        "C": "Chaque équipe fixe seulement son « jour libre », pas la suite de l'essai.",
+        "D": "Le 1er avril est le début de l'essai, pas le moment de la décision, qui viendra « À la fin de l'essai »."
+      }
+    },
+    {
+      "ordre": 18, "partie": 3, "niveau": "B2", "competence": "intention", "texte": 18,
+      "enonce": "Que demande Fatoumata Sow ?",
+      "choix": [
+        { "cle": "A", "texte": "Le remboursement de son radiateur d'appoint" },
+        { "cle": "B", "texte": "Le paiement de sa facture d'électricité par la résidence" },
+        { "cle": "C", "texte": "L'annulation de son loyer de décembre" },
+        { "cle": "D", "texte": "Une réparation rapide et une baisse de loyer pour les jours sans chauffage" }
+      ],
+      "bonne": "D",
+      "explication": "Elle écrit : « Je vous demande donc de faire réparer le chauffage dans les plus brefs délais et de réduire mon loyer de décembre en proportion des jours sans chauffage ».",
+      "explications": {
+        "A": "Le radiateur d'appoint explique ses frais, mais elle ne demande pas qu'on le lui rembourse.",
+        "B": "La hausse de sa « consommation d'électricité » est un argument, pas l'objet de sa demande.",
+        "C": "Elle ne demande pas d'annuler le loyer, seulement de le réduire « en proportion des jours sans chauffage »."
+      }
+    },
+    {
+      "ordre": 19, "partie": 3, "niveau": "B2", "competence": "idee_generale", "texte": 19,
+      "enonce": "Selon cet article, quelle est la principale difficulté de ces étudiants à leur arrivée ?",
+      "choix": [
+        { "cle": "A", "texte": "Ils ne maîtrisent pas assez bien le français." },
+        { "cle": "B", "texte": "Ils doivent s'adapter à une façon d'étudier beaucoup plus autonome." },
+        { "cle": "C", "texte": "Leurs professeurs les contrôlent trop." },
+        { "cle": "D", "texte": "Leur niveau scolaire est insuffisant." }
+      ],
+      "bonne": "B",
+      "explication": "« Le choc est ailleurs : dans la manière d'apprendre » ; ils découvrent que « Personne ne contrôle la présence ni le travail fourni entre deux partiels ».",
+      "explications": {
+        "A": "L'article dit le contraire : « la langue n'est pas l'obstacle principal ».",
+        "C": "C'est l'inverse : « Personne ne contrôle la présence ni le travail fourni ».",
+        "D": "Les plus fragiles sont « paradoxalement les meilleurs élèves de leur pays d'origine »."
+      }
+    },
+    {
+      "ordre": 20, "partie": 3, "niveau": "B2", "competence": "idee_generale", "texte": 20,
+      "enonce": "Quelle est la position de l'auteur ?",
+      "choix": [
+        { "cle": "A", "texte": "Il est inutile de construire de nouvelles résidences étudiantes." },
+        { "cle": "B", "texte": "Les étudiants devraient accepter de vivre en périphérie pour payer moins cher." },
+        { "cle": "C", "texte": "Il faut tenir compte de l'emplacement des logements, pas seulement de leur nombre." },
+        { "cle": "D", "texte": "Les transports en commun devraient être gratuits pour les étudiants." }
+      ],
+      "bonne": "C",
+      "explication": "L'auteur écrit : « Le logement étudiant ne se mesure pas seulement en nombre de lits ; il se mesure aussi en minutes », et propose de créer des logements dans les centres-villes.",
+      "explications": {
+        "A": "Il ne dit pas que c'est inutile : « Personne ne contestera qu'il en faut ».",
+        "B": "Il montre au contraire le coût caché de la périphérie : « on la paie autrement : en heures de trajet ».",
+        "D": "L'éditorial ne parle pas du prix des transports."
+      }
+    },
+    {
+      "ordre": 21, "partie": 3, "niveau": "B2", "competence": "detail", "texte": 21,
+      "enonce": "Parmi ces conditions, laquelle est obligatoire pour obtenir ce poste ?",
+      "choix": [
+        { "cle": "A", "texte": "Avoir déjà travaillé dans l'accueil du public" },
+        { "cle": "B", "texte": "Parler arabe ou portugais" },
+        { "cle": "C", "texte": "Avoir le permis de conduire" },
+        { "cle": "D", "texte": "Bien maîtriser l'anglais" }
+      ],
+      "bonne": "D",
+      "explication": "L'offre précise : « La maîtrise de l'anglais est indispensable ».",
+      "explications": {
+        "A": "Une première expérience est seulement « souhaitée » ; les jeunes diplômés peuvent aussi postuler.",
+        "B": "Une autre langue « serait un atout » : elle n'est pas obligatoire.",
+        "C": "« Le permis de conduire n'est pas nécessaire »."
+      }
+    },
+    {
+      "ordre": 22, "partie": 3, "niveau": "B2", "competence": "intention", "texte": 22,
+      "enonce": "Que reproche l'auteur de la lettre au dossier du journal ?",
+      "choix": [
+        { "cle": "A", "texte": "Il contient des erreurs sur les démarches administratives." },
+        { "cle": "B", "texte": "Il accuse les recruteurs d'être malveillants." },
+        { "cle": "C", "texte": "Il est trop long et trop détaillé." },
+        { "cle": "D", "texte": "Il ne parle pas des préjugés liés à l'accent." }
+      ],
+      "bonne": "D",
+      "explication": "Selon l'auteur, le dossier « passe à côté d'un sujet que tous les candidats venus d'Afrique connaissent : l'accent » ; il aurait aimé que le dossier « ouvre ce débat ».",
+      "explications": {
+        "A": "Il ne relève aucune erreur : le dossier lui « a semblé très complet ».",
+        "B": "Le dossier ne parle pas de l'accent ; c'est l'auteur qui évoque les recruteurs, et il précise : « Je ne prétends pas que ces recruteurs soient malveillants ».",
+        "C": "Il ne critique pas la longueur du dossier, qu'il trouve « très complet »."
+      }
+    },
+    {
+      "ordre": 23, "partie": 4, "niveau": "C1", "competence": "idee_generale", "texte": 23,
+      "enonce": "Quelle est la thèse principale de l'auteur ?",
+      "choix": [
+        { "cle": "A", "texte": "Les départs de diplômés sont une chance pour tous les pays d'origine." },
+        { "cle": "B", "texte": "L'expression « fuite des cerveaux » simplifie une réalité complexe, sans que les départs soient pour autant sans conséquences." },
+        { "cle": "C", "texte": "Les diplômés africains devraient rester dans leur pays d'origine." },
+        { "cle": "D", "texte": "Les économistes ont prouvé que les départs n'entraînent aucune perte." }
+      ],
+      "bonne": "B",
+      "explication": "L'expression « a l'inconvénient de figer une réalité qui ne cesse de bouger », mais l'auteur refuse aussi « l'excès inverse » : « aucun transfert d'argent ne remplace les consultations qui n'ont plus lieu ».",
+      "explications": {
+        "A": "L'auteur refuse de « se réjouir de ces départs » : ce serait « tomber dans l'excès inverse ».",
+        "C": "Il ne tranche pas : partir ou rester est une « question à laquelle chacun répond selon sa vie ».",
+        "D": "Les économistes proposent seulement un autre nom, « circulation des compétences » ; le texte cite au contraire une perte réelle, l'hôpital qui perd « la moitié de ses spécialistes »."
+      }
+    },
+    {
+      "ordre": 24, "partie": 4, "niveau": "C1", "competence": "implicite", "texte": 23,
+      "enonce": "Que sous-entend la phrase « La circulation profite d'abord à ceux qui ont les moyens de circuler, et aux pays qui savent attirer, pas forcément à ceux qui ont formé » ?",
+      "choix": [
+        { "cle": "A", "texte": "Les pays qui ont payé la formation des diplômés n'en recueillent pas toujours les bénéfices." },
+        { "cle": "B", "texte": "Seuls les diplômés les plus riches décident de partir à l'étranger." },
+        { "cle": "C", "texte": "Les pays d'origine profitent davantage des départs que les pays d'accueil." },
+        { "cle": "D", "texte": "Les pays d'accueil devraient rembourser les frais de formation." }
+      ],
+      "bonne": "A",
+      "explication": "Les bénéfices vont « aux pays qui savent attirer, pas forcément à ceux qui ont formé » : le pays qui a formé le diplômé peut ne rien récupérer de cet investissement.",
+      "explications": {
+        "B": "La phrase dit qui profite le plus de la circulation ; elle n'affirme pas que seuls les plus riches partent.",
+        "C": "C'est l'inverse : les pays d'origine, « ceux qui ont formé », n'en profitent « pas forcément ».",
+        "D": "Le texte ne propose aucun remboursement."
+      }
+    },
+    {
+      "ordre": 25, "partie": 4, "niveau": "C1", "competence": "vocabulaire", "texte": 24,
+      "enonce": "Dans le texte, que signifie l'expression « à demi-mot » ?",
+      "choix": [
+        { "cle": "A", "texte": "En plaisantant" },
+        { "cle": "B", "texte": "Sans le dire ouvertement" },
+        { "cle": "C", "texte": "Avec un profond mépris" },
+        { "cle": "D", "texte": "En employant peu de mots" }
+      ],
+      "bonne": "B",
+      "explication": "« à demi-mot » veut dire de façon sous-entendue, sans le dire clairement : le terme « africanismes » ne dit pas franchement qu'il s'agit d'« écarts tolérés », mais il le laisse entendre.",
+      "explications": {
+        "A": "Rien n'indique une plaisanterie : selon l'auteur, ce terme « trahit une hiérarchie ».",
+        "C": "L'expression ne dit rien de la force du jugement ; elle indique seulement qu'il est sous-entendu.",
+        "D": "C'est un sens littéral trompeur : il ne s'agit pas du nombre de mots, mais du fait de suggérer sans dire."
+      }
+    },
+    {
+      "ordre": 26, "partie": 4, "niveau": "C1", "competence": "implicite", "texte": 25,
+      "enonce": "Que veut dire l'auteur par « Simplifier la langue est une politesse ; simplifier les démarches serait une politique » ?",
+      "choix": [
+        { "cle": "A", "texte": "Les agents de l'administration devraient être plus polis avec les usagers." },
+        { "cle": "B", "texte": "Il est inutile de réécrire les courriers administratifs." },
+        { "cle": "C", "texte": "Rendre les textes clairs ne suffit pas : ce sont les procédures elles-mêmes qu'il faudrait changer." },
+        { "cle": "D", "texte": "La simplification du vocabulaire doit être décidée par les responsables politiques." }
+      ],
+      "bonne": "C",
+      "explication": "Pour l'auteur, « un texte limpide qui décrit une procédure absurde ne rend pas la procédure moins absurde » : la clarté des mots est un geste utile mais limité ; la vraie réforme porterait sur les démarches.",
+      "explications": {
+        "A": "« politesse » est employé au sens figuré : il ne s'agit pas du comportement des agents.",
+        "B": "L'auteur approuve la chasse aux mots savants (« et l'on a raison ») ; il dit seulement que cela ne suffit pas.",
+        "D": "« politique » désigne ici une transformation des démarches, pas une décision réservée aux élus."
+      }
+    },
+    {
+      "ordre": 27, "partie": 4, "niveau": "C2", "competence": "implicite", "texte": 26,
+      "enonce": "Selon l'auteur, qu'est-ce que l'exilé a réellement perdu ?",
+      "choix": [
+        { "cle": "A", "texte": "Son pays tel qu'il était à son départ, et qui n'existe plus" },
+        { "cle": "B", "texte": "Sa langue maternelle, remplacée par celle du pays d'accueil" },
+        { "cle": "C", "texte": "Le droit de retourner dans son pays d'origine" },
+        { "cle": "D", "texte": "Le souvenir de son pays, effacé par les années" }
+      ],
+      "bonne": "A",
+      "explication": "« Il souffre plutôt d'avoir quitté un temps. Le pays qu'il porte en lui n'existe plus nulle part » : il a perdu une époque, « une époque révolue ».",
+      "explications": {
+        "B": "Le texte évoque son accent qu'on « corrige » au retour, mais ne dit pas qu'il a perdu sa langue.",
+        "C": "Il peut revenir : le texte décrit justement « cette expérience singulière du retour ».",
+        "D": "C'est l'inverse : il garde ce pays en mémoire, il en est « le gardien »."
+      }
+    },
+    {
+      "ordre": 28, "partie": 4, "niveau": "C2", "competence": "idee_generale", "texte": 26,
+      "enonce": "Comment l'auteur juge-t-il, finalement, la condition de l'exilé ?",
+      "choix": [
+        { "cle": "A", "texte": "Comme une malédiction sans aucune compensation" },
+        { "cle": "B", "texte": "Comme une chance qu'il faudrait souhaiter à chacun" },
+        { "cle": "C", "texte": "Comme une étape provisoire qui prend fin avec le retour" },
+        { "cle": "D", "texte": "Comme une épreuve douloureuse qui donne pourtant un regard lucide sur les usages" }
+      ],
+      "bonne": "D",
+      "explication": "L'auteur souligne « ce que cette position a d'irremplaçable » : l'exilé voit « l'arbitraire des usages que chacun croit naturels ». Mais il ajoute : « Cette lucidité a un prix ».",
+      "explications": {
+        "A": "Il écarte cette lecture : « Faut-il y voir une malédiction ? Ce serait oublier ce que cette position a d'irremplaçable ».",
+        "B": "Il précise que « nul ne devrait la souhaiter à personne ».",
+        "C": "Le retour ne met pas fin à l'exil : « L'étranger qu'il était devenu en exil, il l'est aussi chez lui »."
+      }
+    },
+    {
+      "ordre": 29, "partie": 4, "niveau": "C2", "competence": "implicite", "texte": 27,
+      "enonce": "Que signifie la phrase « L'humiliation, ici, n'a pas d'auteur, et c'est précisément ce qui la rend si difficile à contester » ?",
+      "choix": [
+        { "cle": "A", "texte": "Les agents humilient volontairement les usagers étrangers." },
+        { "cle": "B", "texte": "L'humiliation naît d'une indifférence générale, sans intention de personne, et l'on ne peut donc désigner aucun responsable." },
+        { "cle": "C", "texte": "Les usagers n'osent pas porter plainte contre l'administration." },
+        { "cle": "D", "texte": "Personne ne se sent vraiment humilié par l'attente." }
+      ],
+      "bonne": "B",
+      "explication": "« Ce n'est pas qu'on veuille l'humilier ; c'est que personne, de l'autre côté du guichet, n'a jamais eu à se demander ce que coûte une matinée perdue » : sans intention ni responsable, il n'y a personne à qui s'en prendre.",
+      "explications": {
+        "A": "L'auteur écarte cette idée : « Ce n'est pas qu'on veuille l'humilier ».",
+        "C": "Le texte ne parle pas de la peur des usagers : s'il est difficile de contester, c'est faute de responsable.",
+        "D": "Le texte parle bien d'« humiliation » : l'usager la subit, même si personne ne la veut."
+      }
+    }
+  ]
+}

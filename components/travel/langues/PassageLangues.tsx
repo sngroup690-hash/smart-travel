@@ -12,6 +12,8 @@ import { Bouton, Carte, Progression, cx } from "@/components/ui/base";
 import { NOMS_MODES, adresseExamen, ecrireMinuteur, ficheEpreuve, ficheExamen } from "@/lib/travel/langues/formats";
 import type { Passage, QuestionPassage } from "@/lib/travel/langues/types";
 import { BilanPassage } from "./Bilan";
+import { Ecoute } from "./Ecoute";
+import { PassageProduction } from "./Production";
 import { DocumentALire, Explications, ListeChoix } from "./Question";
 
 function consigneDe(passage: Passage, question: QuestionPassage): string {
@@ -29,7 +31,7 @@ function CorpsQuestion({ passage, question, langue, children }: { passage: Passa
   return (
     <div className="flex flex-col gap-3">
       {consigne ? <p className="text-petit text-ink-muted">{consigne}</p> : null}
-      {texte ? <DocumentALire texte={texte} langue={langue} /> : null}
+      {texte?.ecoute ? <Ecoute key={texte.id} passageId={passage.id} texte={texte} langue={langue} libre={question.correction !== null} /> : texte ? <DocumentALire texte={texte} langue={langue} /> : null}
       <p className="text-[17px] font-semibold leading-snug text-ink" lang={langue}>
         {question.enonce}
       </p>
@@ -235,7 +237,12 @@ function Entrainement({ passage, surChange }: { passage: Passage; surChange: (p:
         if (suite.passage) surChange(suite.passage);
       } else if (suite.correction) {
         const correction = suite.correction;
-        surChange({ ...passage, questions: passage.questions.map((q) => (q.id === question.id ? { ...q, reponse: suite.reponse, correction } : q)) });
+        surChange({
+          ...passage,
+          questions: passage.questions.map((q) => (q.id === question.id ? { ...q, reponse: suite.reponse, correction } : q)),
+          // Écoute : la transcription arrive avec la correction.
+          textes: suite.transcription ? passage.textes.map((t) => (t.id === question.texteId ? { ...t, contenu: suite.transcription } : t)) : passage.textes,
+        });
       }
     } catch (e) {
       const { messageLangues, estLimiteAcces } = await import("@/lib/travel/langues/base");
@@ -383,6 +390,7 @@ export function PassageLangues({ id }: { id: string }) {
       </Carte>
     );
   }
+  if (passage.taches.length) return <PassageProduction passage={passage} surChange={setPassage} />;
   if (passage.termine) return <BilanPassage passage={passage} />;
   if (passage.mode === "EXAMEN") return <ExamenBlanc passage={passage} surTermine={setPassage} />;
   return <Entrainement passage={passage} surChange={setPassage} />;

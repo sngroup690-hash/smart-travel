@@ -1,0 +1,1036 @@
+{
+  "examen": "TEF_CANADA",
+  "epreuve": "CO",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du TEF Canada, compréhension orale (40 questions, 4 choix, une seule écoute, 4 sections). Aucun document officiel n'est repris.",
+  "textes": [
+    {
+      "ordre": 1,
+      "genre": "Conversation",
+      "titre": "Vous entendez cette conversation dans un café, à Montréal.",
+      "audio": {
+        "accent": "fr-CA",
+        "repliques": [
+          { "voix": "femme", "texte": "Bonjour ! Qu'est-ce que je vous sers ?" },
+          { "voix": "homme", "texte": "Bonjour. Un café, s'il vous plaît, et un muffin aux bleuets." },
+          { "voix": "femme", "texte": "C'est pour manger ici ou pour emporter ?" },
+          { "voix": "homme", "texte": "Pour emporter. Je suis un peu pressé ce matin." },
+          { "voix": "femme", "texte": "Parfait. Ça fait six dollars vingt-cinq. Vous payez comment ?" },
+          { "voix": "homme", "texte": "Par carte, s'il vous plaît." },
+          { "voix": "femme", "texte": "Allez-y, vous pouvez approcher votre carte. Voilà votre sac. Bonne journée !" }
+        ]
+      }
+    },
+    {
+      "ordre": 2,
+      "genre": "Conversation",
+      "titre": "Vous entendez cette conversation dans une pharmacie, à Douala.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "femme", "texte": "Bonjour monsieur. Je peux vous aider ?" },
+          { "voix": "homme", "texte": "Bonjour madame. J'ai mal à la gorge depuis hier soir, et je tousse beaucoup." },
+          { "voix": "femme", "texte": "Vous avez de la fièvre ?" },
+          { "voix": "homme", "texte": "Non, je ne pense pas." },
+          { "voix": "femme", "texte": "Bon. Alors je vous donne ce sirop. Une cuillère le matin, une cuillère le soir. Si ça ne va pas mieux dans trois jours, il faut voir un médecin." },
+          { "voix": "homme", "texte": "D'accord. Merci beaucoup, madame." }
+        ]
+      }
+    },
+    {
+      "ordre": 3,
+      "genre": "Conversation",
+      "titre": "Vous entendez cette conversation à un arrêt d'autobus, à Québec.",
+      "audio": {
+        "accent": "fr-CA",
+        "repliques": [
+          { "voix": "femme", "texte": "Excusez-moi, monsieur, est-ce que le onze est déjà passé ?" },
+          { "voix": "homme", "texte": "Non, je l'attends moi aussi. Avec la tempête, il a au moins dix minutes de retard." },
+          { "voix": "femme", "texte": "Ah non… J'ai oublié mes mitaines à la maison. J'ai les mains gelées." },
+          { "voix": "homme", "texte": "Venez vous mettre dans l'abribus avec moi, on est moins dans le vent. Oh, regardez, au bout de la rue : je pense que c'est lui qui arrive." },
+          { "voix": "femme", "texte": "Ah, enfin !" }
+        ]
+      }
+    },
+    {
+      "ordre": 4,
+      "genre": "Conversation",
+      "titre": "Vous entendez cette conversation dans un magasin de vêtements, à Bruxelles.",
+      "audio": {
+        "accent": "fr-BE",
+        "repliques": [
+          { "voix": "homme", "texte": "Alors, monsieur, ce manteau bleu, il vous plaît ?" },
+          { "voix": "homme2", "texte": "La couleur, oui, mais il est beaucoup trop grand. Regardez les manches : on ne voit même plus mes mains !" },
+          { "voix": "homme", "texte": "Ah oui, en effet. Il vous faut la taille en dessous. Par contre, en bleu, je n'en ai plus ; je l'ai seulement en noir. Ça vous va ?" },
+          { "voix": "homme2", "texte": "Noir, c'est parfait. C'est pour partir à Montréal en janvier, il me faut quelque chose de vraiment chaud." },
+          { "voix": "homme", "texte": "Alors tenez, voici le noir, une taille en dessous. Essayez-le." }
+        ]
+      }
+    },
+    {
+      "ordre": 5,
+      "genre": "Annonce",
+      "titre": "Vous entendez cette annonce dans un supermarché.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "femme", "texte": "Chers clients, votre attention, s'il vous plaît. Notre magasin va fermer dans quinze minutes, à vingt et une heures. Merci de vous diriger vers les caisses avec vos achats." },
+          { "voix": "femme", "texte": "Demain, dimanche, le magasin ouvrira à huit heures, et la pharmacie à neuf heures. Merci, et bonne soirée !" }
+        ]
+      }
+    },
+    {
+      "ordre": 6,
+      "genre": "Message sur répondeur",
+      "titre": "Vous écoutez un message sur votre répondeur.",
+      "audio": {
+        "accent": "fr-CH",
+        "repliques": [
+          { "voix": "femme", "texte": "Salut Moussa, c'est Aminata. Dis, on se voit toujours ce soir pour le cinéma ? Moi, je ne peux pas à dix-neuf heures : je finis le travail plus tard que prévu." },
+          { "voix": "femme", "texte": "On peut aller à la séance de vingt et une heures ? Rappelle-moi vite, s'il te plaît. À ce soir !" }
+        ]
+      }
+    },
+    {
+      "ordre": 7,
+      "genre": "Annonce",
+      "titre": "Vous entendez cette annonce à l'aéroport de Douala.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "homme", "texte": "Mesdames et messieurs, votre attention, s'il vous plaît. Les passagers du vol à destination de Montréal, avec escale à Paris, sont priés de se présenter à la porte numéro quatre, et non à la porte numéro deux comme annoncé." },
+          { "voix": "homme", "texte": "L'embarquement commencera à vingt-deux heures trente. Nous vous rappelons que chaque passager ne peut garder avec lui qu'un seul bagage à main. Merci." }
+        ]
+      }
+    },
+    {
+      "ordre": 8,
+      "genre": "Message sur répondeur",
+      "titre": "Vous écoutez un message sur votre boîte vocale.",
+      "audio": {
+        "accent": "fr-CA",
+        "repliques": [
+          { "voix": "femme", "texte": "Bonjour, ici Josée Tremblay, de la garderie Les Petits Flocons. C'est un message pour madame Kouassi, la maman de Yanis. Tout va bien, rassurez-vous !" },
+          { "voix": "femme", "texte": "Je vous appelle parce que demain matin, on va aller glisser au parc, juste à côté de la garderie. Est-ce que vous pouvez apporter un habit de neige, des bottes et une deuxième paire de mitaines ? Les enfants se mouillent beaucoup." },
+          { "voix": "femme", "texte": "Et pour la sortie, il faut aussi signer l'autorisation que j'ai mise dans le sac de Yanis. Merci, et bonne soirée !" }
+        ]
+      }
+    },
+    {
+      "ordre": 9,
+      "genre": "Message à la radio",
+      "titre": "Vous entendez ce message à la radio, à Montréal.",
+      "audio": {
+        "accent": "fr-CA",
+        "repliques": [
+          { "voix": "homme", "texte": "Message de la Ville. Une opération de déneigement commence ce soir, à dix-neuf heures, dans votre arrondissement. Pendant l'opération, il est interdit de stationner du côté de la rue où des panneaux orange ont été installés." },
+          { "voix": "homme", "texte": "Les véhicules qui n'auront pas été déplacés seront remorqués, et leurs propriétaires devront payer une amende. Pour éviter ces frais, vous pouvez stationner gratuitement toute la nuit dans la cour de l'école primaire du quartier et dans le stationnement de l'aréna. Merci de votre collaboration, et bonne soirée." }
+        ]
+      }
+    },
+    {
+      "ordre": 10,
+      "genre": "Micro-trottoir",
+      "titre": "Vous entendez ce micro-trottoir à la radio, à Montréal.",
+      "audio": {
+        "accent": "fr-CA",
+        "repliques": [
+          { "voix": "femme", "texte": "Bonjour ! On fait un petit sondage pour l'émission : qu'est-ce qui vous a le plus surpris en arrivant au Canada ?" },
+          { "voix": "homme", "texte": "Moi, je suis arrivé de Douala il y a deux ans. Le froid, je m'y attendais. Ce qui m'a surpris, c'est que les gens s'excusent tout le temps ! Même quand c'est moi qui les bouscule dans le métro, ce sont eux qui disent pardon." },
+          { "voix": "femme2", "texte": "Pour moi, c'est la place des enfants. Ici, les parents vont patiner, faire du ski, même avec des bébés, par moins quinze degrés ! À Abidjan, on garde les petits bien au chaud à la maison. Au début, ça me faisait peur. Maintenant, je fais pareil avec ma fille." },
+          { "voix": "homme2", "texte": "Moi, honnêtement, c'est la façon de parler au travail. Mon patron m'a tutoyé dès le premier jour. J'ai cru qu'il me manquait de respect, mais en fait, ici, c'est tout à fait normal." }
+        ]
+      }
+    },
+    {
+      "ordre": 11,
+      "genre": "Message sur répondeur",
+      "titre": "Vous écoutez un message sur votre boîte vocale.",
+      "audio": {
+        "accent": "fr-CA",
+        "repliques": [
+          { "voix": "homme", "texte": "Oui, bonjour, ici Marc-André Gagnon, de la résidence Les Érables, à Ottawa. Je vous rappelle pour l'appartement de deux chambres à coucher que vous avez vu sur notre site. Il est toujours disponible à partir du premier décembre, et je peux vous le faire visiter jeudi, vers dix-sept heures trente." },
+          { "voix": "homme", "texte": "Si vous voulez déposer une demande le jour même, apportez une preuve de revenus : par exemple vos trois derniers talons de paie, ou une lettre de votre employeur. Le chauffage et l'eau chaude sont inclus dans le loyer, mais pas l'électricité." },
+          { "voix": "homme", "texte": "Rappelez-moi au six-un-trois, cinq-cinq-cinq, zéro-un-quatre-deux pour confirmer la visite. Merci, bonne journée !" }
+        ]
+      }
+    },
+    {
+      "ordre": 12,
+      "genre": "Message à la radio",
+      "titre": "Vous entendez ce message à la radio communautaire, à Winnipeg.",
+      "audio": {
+        "accent": "fr-CA",
+        "repliques": [
+          { "voix": "femme", "texte": "Vous venez d'arriver au Manitoba et vous cherchez votre place ? Le Centre communautaire des Rivières, à Saint-Boniface, lance cet hiver son programme Premiers pas. Que vous soyez arrivés la semaine dernière ou il y a un an, ce programme est fait pour vous." },
+          { "voix": "femme", "texte": "Chaque mardi soir, de janvier à mars, des ateliers gratuits vous aideront à adapter votre curriculum vitæ aux attentes des employeurs d'ici, à préparer vos entrevues et à comprendre les codes du milieu de travail canadien." },
+          { "voix": "femme", "texte": "Nouveauté cette année : chaque participant sera jumelé avec un bénévole qui travaille dans son domaine, pour des rencontres informelles autour d'un café." },
+          { "voix": "femme", "texte": "Une halte-garderie accueillera les enfants pendant les ateliers, mais les places sont limitées : il faut la réserver au moment de l'inscription, et non le soir même. Les ateliers se donnent en français, et aucun niveau d'anglais n'est exigé." },
+          { "voix": "femme", "texte": "Pour vous inscrire, présentez-vous à l'accueil du centre, du lundi au vendredi, avant le quinze décembre." }
+        ]
+      }
+    },
+    {
+      "ordre": 13,
+      "genre": "Micro-trottoir",
+      "titre": "Vous entendez ce micro-trottoir à la radio, à Abidjan.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "homme", "texte": "Travailler depuis Abidjan pour une entreprise de Montréal ou de Paris, sans quitter le pays : c'est le rêve de beaucoup de jeunes. Nous sommes allés leur demander ce qu'ils en pensent." },
+          { "voix": "femme", "texte": "Moi, je le fais depuis un an : je suis graphiste pour une agence québécoise. Le salaire est correct, mais le plus dur, c'est le décalage horaire. Quand mes collègues commencent leur journée, ici, c'est déjà l'après-midi. Alors je travaille souvent jusqu'à minuit." },
+          { "voix": "homme2", "texte": "C'est bien beau, mais avec les coupures d'électricité et la connexion qui saute, on fait comment ? Moi, j'ai perdu un client comme ça : une réunion importante, et plus de réseau pendant deux heures. Depuis, j'ai acheté un groupe électrogène… qui m'a coûté trois mois de revenus." },
+          { "voix": "femme2", "texte": "Moi, je pense que c'est une étape. On gagne en expérience, on se fait connaître, et le jour où on demande un visa de travail, on a déjà des références à l'étranger. Pour moi, ce n'est pas un rêve, c'est un tremplin." }
+        ]
+      }
+    },
+    {
+      "ordre": 14,
+      "genre": "Message sur répondeur",
+      "titre": "Vous écoutez un message sur votre répondeur.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "femme", "texte": "Bonjour monsieur Ebongué, c'est Claire Dumas, du cabinet Dumas et Associés. Je vous appelle au sujet du poste de chef de projet à Montréal. Je préfère être franche avec vous, et je pense que vous l'apprécierez." },
+          { "voix": "femme", "texte": "Votre entretien avec notre client s'est très bien passé : ils ont aimé votre parcours, votre aisance et votre connaissance du secteur. Il y a simplement un point qui les fait hésiter, c'est votre expérience de la gestion d'équipe. Pour un poste de ce niveau, elle leur paraît un peu légère." },
+          { "voix": "femme", "texte": "Ils ne ferment pas la porte, loin de là. Ils envisagent plutôt de vous proposer, dans un premier temps, un poste de coordonnateur de projet, avec la possibilité, si tout se passe bien, d'évoluer vers la direction de projet au bout d'un an. Vous resteriez dans la même équipe, avec la directrice que vous avez rencontrée, mais évidemment, le salaire ne serait pas tout à fait le même au départ. Personnellement, je trouve que c'est une proposition à considérer sérieusement : beaucoup de candidats commencent comme ça et montent vite." },
+          { "voix": "femme", "texte": "Avant de leur donner la moindre réponse, je voudrais connaître votre sentiment. Vous n'êtes pas obligé de décider tout de suite, mais j'aimerais qu'on en parle de vive voix. Rappelez-moi quand vous voulez, aujourd'hui jusqu'à dix-huit heures ou demain matin. Bonne journée !" }
+        ]
+      }
+    },
+    {
+      "ordre": 15,
+      "genre": "Micro-trottoir",
+      "titre": "Vous entendez ce micro-trottoir à la radio, à Ottawa.",
+      "audio": {
+        "accent": "fr-CA",
+        "repliques": [
+          { "voix": "homme", "texte": "À Ottawa, dans la capitale d'un pays officiellement bilingue, est-ce qu'on peut vraiment faire carrière en français ? On a posé la question à des passants, au marché By." },
+          { "voix": "femme", "texte": "Officiellement, oui. Ça fait quinze ans que je travaille dans la fonction publique, et dans les faits… disons que les réunions commencent en français et finissent en anglais. Il suffit d'une seule personne autour de la table qui ne parle pas français, et tout le monde change de langue. Personne ne l'impose, hein. C'est juste que ça se passe toujours dans le même sens." },
+          { "voix": "homme2", "texte": "Moi, je suis ingénieur, je suis arrivé de Douala il y a trois ans. J'ai trouvé mon premier emploi grâce au français, c'est vrai. Mais pour monter, il m'a fallu l'anglais. Je ne me plains pas : j'ai appris. Cours du soir, séries en version originale, tout y est passé. Et aujourd'hui, c'est un atout de plus. Mon conseil, c'est de ne pas attendre d'être au Canada pour s'y mettre." },
+          { "voix": "femme2", "accent": "fr-FR", "texte": "Je suis arrivée de Lyon il y a deux ans, et moi, je trouve qu'on dramatise un peu. Mes collègues anglophones font de vrais efforts : ils prennent des cours, ils essaient de me répondre en français, même avec des fautes. Ce qui me gêne davantage, ce sont les francophones qui passent à l'anglais dès qu'ils entendent mon accent, comme s'ils voulaient me rendre service." }
+        ]
+      }
+    },
+    {
+      "ordre": 16,
+      "genre": "Chronique radio",
+      "titre": "Vous entendez cette chronique à la radio, à Québec.",
+      "audio": {
+        "accent": "fr-CA",
+        "repliques": [
+          { "voix": "femme", "texte": "Et c'est l'heure de notre chronique Nouveaux arrivants, avec Kevin Bouchard. Kevin, cette semaine, tu nous parles de la première année au Québec." },
+          { "voix": "homme", "texte": "Oui, Nathalie. Les spécialistes de l'accueil des immigrants décrivent souvent cette première année comme une courbe. Les premières semaines, c'est la lune de miel : tout est nouveau, tout est beau, même la première neige. Puis arrive, souvent vers le troisième ou le quatrième mois, ce qu'on appelle le choc culturel. Les journées raccourcissent, la famille est loin, on ne comprend pas toujours les blagues des collègues, et on se demande si on a fait le bon choix." },
+          { "voix": "femme", "texte": "Et c'est souvent en plein hiver, en plus." },
+          { "voix": "homme", "texte": "Exactement. Et c'est là que je veux insister : ce passage difficile est normal. Ce n'est pas un échec personnel. Les gens qui le traversent le mieux, ce sont ceux qui ne restent pas seuls. Inscrivez-vous à une activité, même modeste : une ligue de soccer intérieur, une chorale, un cours de cuisine. Et surtout, sortez dehors ! Ceux qui apprennent à aimer l'hiver, en patinant ou en marchant en raquettes, s'adaptent beaucoup plus vite que ceux qui l'attendent derrière la fenêtre." },
+          { "voix": "femme", "texte": "Et après, ça va mieux ?" },
+          { "voix": "homme", "texte": "Pour la plupart des gens, oui. Petit à petit, on se crée des habitudes, des amitiés, et un jour, on se surprend à dire « chez nous » en parlant du Québec." }
+        ]
+      }
+    },
+    {
+      "ordre": 17,
+      "genre": "Interview",
+      "titre": "Vous entendez cette interview à la radio, à Moncton.",
+      "audio": {
+        "accent": "fr-CA",
+        "repliques": [
+          { "voix": "homme", "texte": "Mireille Ngo, bonjour. Vous êtes infirmière à Moncton depuis deux ans, mais vous avez d'abord exercé huit ans à Douala. Est-ce que votre diplôme a été reconnu facilement ?" },
+          { "voix": "femme", "accent": "fr-FR", "texte": "Facilement, non ! Il a fallu faire évaluer mon dossier, passer un examen, puis suivre un stage d'un semestre dans un hôpital d'ici. En tout, presque deux ans entre mon arrivée et mon premier poste d'infirmière." },
+          { "voix": "homme", "texte": "Et pendant ces deux ans, comment vous avez fait ?" },
+          { "voix": "femme", "accent": "fr-FR", "texte": "J'ai travaillé comme préposée aux bénéficiaires, dans une résidence pour personnes âgées. Sur le moment, c'était dur pour l'orgueil : je faisais des toilettes, je servais des repas, alors que je savais faire bien plus. Mais avec le recul, c'est ce qui m'a le plus aidée. J'ai appris le vocabulaire des patients, l'accent acadien, la façon dont on parle aux familles ici. Quand j'ai enfin commencé comme infirmière, je n'étais plus une étrangère dans le service." },
+          { "voix": "homme", "texte": "Qu'est-ce que vous diriez à une infirmière qui prépare son départ ?" },
+          { "voix": "femme", "accent": "fr-FR", "texte": "Commencez les démarches avant de partir, et gardez une copie de tout : diplômes, relevés de notes, attestations de vos employeurs. Ce qui m'a fait perdre le plus de temps, ce n'est pas l'examen, c'est d'attendre des papiers qui étaient restés au Cameroun." }
+        ]
+      }
+    },
+    {
+      "ordre": 18,
+      "genre": "Reportage",
+      "titre": "Vous entendez ce reportage à la radio.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "femme", "texte": "Un dimanche par mois, dans un sous-sol de Montréal-Nord, une vingtaine de personnes se retrouvent autour d'un repas camerounais. Mais on ne vient pas seulement pour le ndolè : on vient pour la tontine. Hervé, comptable de formation, l'organise depuis six ans." },
+          { "voix": "homme", "texte": "Le principe est simple. Chaque membre verse la même somme chaque mois, et chaque mois, un membre différent reçoit toute la cagnotte. Il n'y a pas d'intérêts, pas de formulaire, pas d'enquête de crédit. Ce qui remplace le contrat, c'est la confiance… et la peur de perdre la face devant tout le monde." },
+          { "voix": "femme", "texte": "Pour beaucoup de nouveaux arrivants, qui n'ont encore aucun historique de crédit au Canada, la tontine est une porte d'entrée. Grâce à elle, certains ont acheté leur première voiture, d'autres ont payé la formation qui leur a permis d'exercer à nouveau leur métier. Mais le système a ses limites, souligne cet économiste spécialiste de la finance solidaire." },
+          { "voix": "homme2", "accent": "fr-CA", "texte": "La tontine rend de vrais services, mais elle ne laisse aucune trace. Quelqu'un qui verse fidèlement sa part pendant dix ans n'a toujours, aux yeux d'une banque, aucun historique de crédit. Autrement dit, elle aide à démarrer, mais elle peut aussi retarder l'entrée dans le système bancaire. Et quand un membre disparaît après avoir touché la cagnotte, il n'y a aucun recours." },
+          { "voix": "femme", "texte": "Hervé, lui, reconnaît le risque. Mais il a sa méthode." },
+          { "voix": "homme", "texte": "Les nouveaux venus reçoivent la cagnotte en dernier. Le temps de faire leurs preuves." }
+        ]
+      }
+    },
+    {
+      "ordre": 19,
+      "genre": "Chronique radio",
+      "titre": "Vous entendez cette chronique à la radio.",
+      "audio": {
+        "accent": "fr-BE",
+        "repliques": [
+          { "voix": "femme", "texte": "Il paraît que nous, les Belges, nous parlons un français « un peu particulier ». On me l'a dit à Paris, avec un grand sourire. On me l'a redit à Montréal, avec un sourire plus grand encore. Et j'ai fini par remarquer une chose curieuse : ceux qui s'excusent de leur accent sont rarement ceux qu'on a du mal à comprendre. Mes amis de Douala ou d'Abidjan parlent souvent un français d'une précision à faire pâlir un académicien ; et pourtant, ce sont eux qui commencent leurs phrases par « pardon pour mon français »." },
+          { "voix": "femme", "texte": "Les linguistes ont un nom pour ce malaise : l'insécurité linguistique. C'est l'idée, bien ancrée, qu'il existerait quelque part un français pur, situé, comme par hasard, à quelques arrondissements de la Seine, et que tous les autres n'en seraient que des copies plus ou moins réussies. Or une langue parlée sur cinq continents n'a pas de centre ; elle a des foyers. Le Québécois qui va magasiner, l'Ivoirien qui s'enjaille, le Belge qui compte jusqu'à septante : aucun ne déforme le français, chacun l'enrichit." },
+          { "voix": "femme", "texte": "Alors, le jour de votre examen, ou de votre premier entretien d'embauche, faites-moi une faveur : ne vous excusez pas. Personne ne vous demande de parler comme un présentateur de journal télévisé. On vous demande d'être compris. Et ça, croyez-moi, vous le faites déjà très bien." }
+        ]
+      }
+    },
+    {
+      "ordre": 20,
+      "genre": "Consignes de sécurité",
+      "titre": "Vous entendez ce message dans un immeuble de bureaux, à Ottawa.",
+      "audio": {
+        "accent": "fr-CA",
+        "repliques": [
+          { "voix": "homme", "texte": "Attention, s'il vous plaît. Ceci est un exercice d'évacuation. Je répète : ceci est un exercice. Veuillez quitter l'immeuble dès maintenant par l'escalier le plus proche. N'utilisez pas les ascenseurs. Laissez vos affaires à votre bureau, et ne revenez pas les chercher." },
+          { "voix": "homme", "texte": "Une fois dehors, rendez-vous au point de rassemblement, dans le stationnement situé derrière l'immeuble, et restez avec votre équipe : votre responsable doit vérifier que personne ne manque." },
+          { "voix": "homme", "texte": "Les personnes qui ont besoin d'aide pour descendre doivent attendre près de la porte de l'escalier, où un membre de l'équipe de sécurité viendra les chercher. Vous pourrez rentrer seulement quand vous entendrez le signal de fin d'exercice." }
+        ]
+      }
+    },
+    {
+      "ordre": 21,
+      "genre": "Publicité radio",
+      "titre": "Vous entendez cette publicité à la radio, à Québec.",
+      "audio": {
+        "accent": "fr-CA",
+        "repliques": [
+          { "voix": "homme", "texte": "Premier hiver au volant ?" },
+          { "voix": "femme", "texte": "Moi, la première fois que j'ai roulé sur de la glace noire, j'ai freiné d'un coup… et je me suis retrouvée dans le banc de neige !" },
+          { "voix": "homme", "texte": "À l'école de conduite Grand-Hiver, on vous prépare à l'hiver québécois avant qu'il vous surprenne. Notre cours de conduite hivernale, c'est trois heures de théorie en ligne, puis deux heures de pratique sur une piste fermée et glacée, avec un moniteur assis à côté de vous. Vous apprendrez à freiner sur la glace, à reprendre le contrôle après un dérapage et à bien préparer votre véhicule." },
+          { "voix": "homme", "texte": "Jusqu'au trente novembre, le cours est offert à cent quatre-vingt-neuf dollars au lieu de deux cent quarante-neuf. Et si vous vous inscrivez avec un ami, vous recevez chacun un grattoir et un balai à neige. Attention : les places sur la piste sont limitées à huit élèves par séance. École de conduite Grand-Hiver : l'hiver, on l'apprivoise ensemble !" }
+        ]
+      }
+    },
+    {
+      "ordre": 22,
+      "genre": "Réunion",
+      "titre": "Vous entendez un extrait d'une réunion de travail dans une entreprise d'Abidjan ; un collègue participe depuis Genève.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "femme", "texte": "Bon, il nous reste un dernier point avant de terminer : le lancement de l'application de paiement. Laurent, tu nous entends bien depuis Genève ?" },
+          { "voix": "homme2", "accent": "fr-CH", "texte": "Très bien, merci. Alors je vais être direct : le siège souhaite avancer le lancement d'un mois. Donc début février, au lieu de début mars." },
+          { "voix": "femme", "texte": "Koffi, côté technique, c'est faisable ?" },
+          { "voix": "homme", "texte": "Début février ? Franchement, ça me paraît risqué. On n'a pas fini les tests sur les petits téléphones, et c'est justement ce qu'utilisent la plupart de nos clients." },
+          { "voix": "femme2", "texte": "Et moi, au service client, j'ai un autre souci : la formation des agents. S'ils ne savent pas expliquer l'application, les clients vont nous appeler, et ce sont mes équipes qui vont tout recevoir." },
+          { "voix": "homme2", "accent": "fr-CH", "texte": "J'entends bien. Mais la concurrence lance quelque chose de très proche au printemps. Si on arrive après eux, on perd notre avance." },
+          { "voix": "femme", "texte": "Je vous propose un compromis. On lance en février, mais uniquement à Abidjan, auprès de cinq cents clients volontaires. Ça nous laisse le temps de terminer les tests et de former les agents, et on ouvre à tout le pays en mars, comme prévu. Koffi, ça te va ?" },
+          { "voix": "homme", "texte": "Si on se limite vraiment à cinq cents clients, oui. Je peux m'engager là-dessus." },
+          { "voix": "homme2", "accent": "fr-CH", "texte": "Très bien. Je présente ça au siège demain. Je pense qu'ils l'accepteront, à condition d'avoir un premier bilan chiffré à la mi-février." }
+        ]
+      }
+    },
+    {
+      "ordre": 23,
+      "genre": "Conférence",
+      "titre": "Vous entendez un extrait d'une conférence en ligne pour des personnes qui préparent leur immigration.",
+      "audio": {
+        "accent": "fr-CH",
+        "repliques": [
+          { "voix": "femme", "texte": "Je voudrais m'arrêter sur un phénomène que je rencontre chez presque toutes les personnes que j'accompagne : le déclassement. Vous étiez cadre, médecin, enseignante ; vous arrivez, et pendant des mois, parfois des années, vous occupez un poste bien en dessous de vos qualifications. On parle beaucoup de l'aspect financier. On parle beaucoup moins de ce que cela fait à l'identité. Car notre métier ne nous donne pas seulement un revenu : il nous dit qui nous sommes." },
+          { "voix": "femme", "texte": "Quand il disparaît, beaucoup de gens se mettent à douter, non pas de leur avenir, mais de leur valeur. Et c'est là que le piège se referme : à force de douter, on n'ose plus postuler aux emplois qui correspondent réellement à son niveau. On se dit : ils ne voudront jamais de moi. Le déclassement, qui devait être provisoire, devient durable, non parce que la société l'impose, mais parce qu'on a fini par l'accepter soi-même." },
+          { "voix": "femme", "texte": "Alors, que faire ? Je ne vous dirai pas qu'il suffit d'y croire ; ce serait malhonnête. Mais je vous propose une discipline simple : gardez un pied dans votre métier, quoi qu'il arrive. Une formation en soirée, du bénévolat dans votre domaine, une association professionnelle, un article que vous écrivez. Ce fil-là, si mince soit-il, est ce qui vous permettra, le moment venu, de vous présenter non pas comme un ancien ingénieur, mais comme un ingénieur." }
+        ]
+      }
+    },
+    {
+      "ordre": 24,
+      "genre": "Débat",
+      "titre": "Vous entendez cet extrait d'un débat à la radio, à Montréal.",
+      "audio": {
+        "accent": "fr-CA",
+        "repliques": [
+          { "voix": "femme", "texte": "On en parle depuis des années : l'expérience canadienne, exigée par de nombreux employeurs. Pour en débattre, Denis Lavoie, qui dirige une entreprise de génie-conseil, et Fatou Diallo, chercheuse en sociologie du travail. Monsieur Lavoie, pourquoi tenez-vous à cette expérience ?" },
+          { "voix": "homme", "texte": "Je vais être honnête : ce n'est pas le diplôme étranger qui m'inquiète. Un ingénieur formé à Dakar ou à Yaoundé connaît la résistance des matériaux aussi bien qu'un ingénieur formé ici. Ce que je cherche, c'est quelqu'un qui connaît nos normes, nos clients, notre façon de travailler. Quand je recrute, je prends un risque ; l'expérience canadienne, c'est une façon de le réduire." },
+          { "voix": "femme2", "accent": "fr-FR", "texte": "Je comprends la logique, mais elle produit exactement l'inverse de ce qu'elle prétend. Pour obtenir de l'expérience canadienne, il faut un premier emploi ; pour obtenir ce premier emploi, il faut de l'expérience canadienne. C'est le serpent qui se mord la queue. Et ce critère, présenté comme technique, sert parfois de paravent : il permet d'écarter un candidat sans avoir à dire pourquoi." },
+          { "voix": "homme", "texte": "Paravent, le mot est fort. Je ne nie pas que ça puisse arriver, mais la plupart des employeurs que je connais sont de bonne foi." },
+          { "voix": "femme2", "accent": "fr-FR", "texte": "Je ne parle pas d'intentions, je parle d'effets. On peut être parfaitement de bonne foi et produire, au bout du compte, de l'exclusion. Ce que je propose, c'est de remplacer une exigence vague par des compétences précises : si ce sont les normes qui comptent, eh bien, testez la connaissance des normes." },
+          { "voix": "homme", "texte": "Là-dessus, je vous rejoins volontiers. Encore faut-il que quelqu'un prenne le temps de construire ces tests… et ce ne sont pas les petites entreprises comme la mienne qui en ont les moyens." }
+        ]
+      }
+    }
+  ],
+  "questions": [
+    {
+      "ordre": 1, "partie": 1, "niveau": "A1", "competence": "detail", "texte": 1,
+      "enonce": "Quelle image correspond à la conversation ?",
+      "choix": [
+        { "cle": "A", "texte": "Image A : un homme mange un muffin et boit un café, assis à une table." },
+        { "cle": "B", "texte": "Image B : au comptoir, un homme paie en billets un café et un muffin à emporter." },
+        { "cle": "C", "texte": "Image C : au comptoir, un homme paie par carte un café et un muffin à emporter." },
+        { "cle": "D", "texte": "Image D : au comptoir, un homme paie par carte un thé et un croissant à emporter." }
+      ],
+      "bonne": "C",
+      "explication": "Le client commande « Un café, s'il vous plaît, et un muffin aux bleuets », le veut « Pour emporter » et paie « Par carte » : c'est l'image C.",
+      "explications": {
+        "A": "Il ne reste pas assis à une table : il répond « Pour emporter. Je suis un peu pressé ce matin. »",
+        "B": "Il ne paie pas en billets : à « Vous payez comment ? », il répond « Par carte, s'il vous plaît. »",
+        "D": "Il ne prend ni thé ni croissant : il commande « Un café » et « un muffin aux bleuets »."
+      }
+    },
+    {
+      "ordre": 2, "partie": 1, "niveau": "A1", "competence": "detail", "texte": 2,
+      "enonce": "Quelle image correspond à la conversation ?",
+      "choix": [
+        { "cle": "A", "texte": "Image A : une pharmacienne donne une bouteille de sirop à un homme qui tousse." },
+        { "cle": "B", "texte": "Image B : une pharmacienne donne une boîte de comprimés à un homme qui tousse." },
+        { "cle": "C", "texte": "Image C : une pharmacienne prend la température d'un homme qui tousse." },
+        { "cle": "D", "texte": "Image D : un pharmacien donne une bouteille de sirop à une femme qui tousse." }
+      ],
+      "bonne": "A",
+      "explication": "L'homme dit « je tousse beaucoup » et la pharmacienne répond « je vous donne ce sirop. Une cuillère le matin, une cuillère le soir » : c'est l'image A.",
+      "explications": {
+        "B": "Ce ne sont pas des comprimés : elle donne « ce sirop », qui se prend à la cuillère.",
+        "C": "Elle ne prend pas sa température ; elle demande seulement « Vous avez de la fièvre ? ».",
+        "D": "Les rôles sont inversés : c'est une femme qui sert (le client lui dit « Bonjour madame ») et c'est l'homme qui dit « je tousse beaucoup »."
+      }
+    },
+    {
+      "ordre": 3, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 3,
+      "enonce": "Quelle image correspond à la conversation ?",
+      "choix": [
+        { "cle": "A", "texte": "Image A : sous la neige, une femme court derrière un autobus qui s'éloigne ; un homme la regarde depuis l'abribus." },
+        { "cle": "B", "texte": "Image B : sous la neige, un homme et une femme montent dans un autobus arrêté devant l'abribus." },
+        { "cle": "C", "texte": "Image C : sous la neige, une femme attend seule dans un abribus ; au bout de la rue, un autobus arrive." },
+        { "cle": "D", "texte": "Image D : sous la neige, un homme et une femme attendent dans un abribus ; au bout de la rue, un autobus arrive." }
+      ],
+      "bonne": "D",
+      "explication": "L'homme attend aussi (« je l'attends moi aussi »), il invite la femme dans l'abribus (« Venez vous mettre dans l'abribus avec moi ») et voit le bus arriver : « regardez, au bout de la rue : je pense que c'est lui qui arrive ».",
+      "explications": {
+        "A": "L'autobus n'est pas encore passé : « Non, je l'attends moi aussi. »",
+        "B": "Ils ne montent pas encore : l'autobus est seulement en train d'arriver, « au bout de la rue ».",
+        "C": "La femme n'attend pas seule : l'homme lui dit « Venez vous mettre dans l'abribus avec moi »."
+      }
+    },
+    {
+      "ordre": 4, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 4,
+      "enonce": "Quelle image correspond à la conversation ?",
+      "choix": [
+        { "cle": "A", "texte": "Image A : un client porte un manteau bleu trop petit ; le vendeur lui tend un manteau noir plus grand." },
+        { "cle": "B", "texte": "Image B : un client porte un manteau bleu trop grand ; le vendeur lui tend un manteau noir plus petit." },
+        { "cle": "C", "texte": "Image C : un client porte un manteau noir trop grand ; le vendeur lui tend un manteau bleu plus petit." },
+        { "cle": "D", "texte": "Image D : à la caisse, un client paie un manteau noir ; le vendeur le met dans un sac." }
+      ],
+      "bonne": "B",
+      "explication": "Le client porte le manteau bleu, « beaucoup trop grand » ; le vendeur n'a plus de bleu et lui tend le noir : « voici le noir, une taille en dessous. Essayez-le. »",
+      "explications": {
+        "A": "Le manteau bleu n'est pas trop petit mais « beaucoup trop grand », et le noir est « une taille en dessous ».",
+        "C": "Le client porte le bleu (« ce manteau bleu, il vous plaît ? ») ; c'est le noir qu'on lui apporte, car « en bleu, je n'en ai plus ».",
+        "D": "Il n'achète pas encore : le vendeur lui dit d'abord « Essayez-le »."
+      }
+    },
+    {
+      "ordre": 5, "partie": 2, "niveau": "A1", "competence": "detail", "texte": 5,
+      "enonce": "À quelle heure le magasin ouvre-t-il demain ?",
+      "choix": [
+        { "cle": "A", "texte": "À 21 h." },
+        { "cle": "B", "texte": "À 8 h." },
+        { "cle": "C", "texte": "À 9 h." },
+        { "cle": "D", "texte": "À 15 h." }
+      ],
+      "bonne": "B",
+      "explication": "L'annonce dit : « Demain, dimanche, le magasin ouvrira à huit heures ».",
+      "explications": {
+        "A": "Vingt et une heures, c'est l'heure de fermeture ce soir : « Notre magasin va fermer dans quinze minutes, à vingt et une heures ».",
+        "C": "Neuf heures, c'est l'ouverture de la pharmacie : « et la pharmacie à neuf heures ».",
+        "D": "Quinze, ce sont les minutes avant la fermeture : « dans quinze minutes »."
+      }
+    },
+    {
+      "ordre": 6, "partie": 2, "niveau": "A1", "competence": "detail", "texte": 6,
+      "enonce": "Qu'est-ce qu'Aminata propose ?",
+      "choix": [
+        { "cle": "A", "texte": "D'aller au cinéma à 19 h." },
+        { "cle": "B", "texte": "D'aller au restaurant ce soir." },
+        { "cle": "C", "texte": "De se voir demain après le travail." },
+        { "cle": "D", "texte": "D'aller au cinéma à 21 h." }
+      ],
+      "bonne": "D",
+      "explication": "Aminata demande : « On peut aller à la séance de vingt et une heures ? » Elle propose donc le cinéma à 21 h.",
+      "explications": {
+        "A": "Dix-neuf heures ne lui convient pas : « je ne peux pas à dix-neuf heures ».",
+        "B": "Elle parle du « cinéma », pas d'un restaurant.",
+        "C": "Le rendez-vous reste fixé à « ce soir » ; elle change seulement l'heure de la séance."
+      }
+    },
+    {
+      "ordre": 7, "partie": 2, "niveau": "A2", "competence": "detail", "texte": 7,
+      "enonce": "Que doivent faire les passagers du vol pour Montréal ?",
+      "choix": [
+        { "cle": "A", "texte": "Aller à la porte 4." },
+        { "cle": "B", "texte": "Aller à la porte 2." },
+        { "cle": "C", "texte": "Monter dans l'avion tout de suite." },
+        { "cle": "D", "texte": "Faire enregistrer leur bagage à main." }
+      ],
+      "bonne": "A",
+      "explication": "Les passagers « sont priés de se présenter à la porte numéro quatre ».",
+      "explications": {
+        "B": "La porte deux était l'ancienne information : « et non à la porte numéro deux comme annoncé ».",
+        "C": "L'embarquement n'a pas commencé : il « commencera à vingt-deux heures trente ».",
+        "D": "Le bagage à main reste avec le passager : « chaque passager ne peut garder avec lui qu'un seul bagage à main »."
+      }
+    },
+    {
+      "ordre": 8, "partie": 2, "niveau": "A2", "competence": "idee_generale", "texte": 8,
+      "enonce": "Pourquoi l'employée de la garderie appelle-t-elle ?",
+      "choix": [
+        { "cle": "A", "texte": "Parce que Yanis est malade." },
+        { "cle": "B", "texte": "Parce que la garderie sera fermée demain." },
+        { "cle": "C", "texte": "Pour préparer la sortie au parc de demain." },
+        { "cle": "D", "texte": "Pour demander à la maman de venir chercher Yanis plus tôt." }
+      ],
+      "bonne": "C",
+      "explication": "Josée appelle « parce que demain matin, on va aller glisser au parc » et demande des vêtements pour cette sortie.",
+      "explications": {
+        "A": "Yanis n'est pas malade : « Tout va bien, rassurez-vous ! »",
+        "B": "La garderie n'est pas fermée : les enfants vont au parc « juste à côté de la garderie ».",
+        "D": "Elle ne demande pas de venir chercher Yanis ; elle demande d'« apporter un habit de neige, des bottes et une deuxième paire de mitaines »."
+      }
+    },
+    {
+      "ordre": 9, "partie": 2, "niveau": "A2", "competence": "detail", "texte": 8,
+      "enonce": "Qu'est-ce que la maman de Yanis doit faire ?",
+      "choix": [
+        { "cle": "A", "texte": "Apporter une seule paire de mitaines pour la sortie." },
+        { "cle": "B", "texte": "Rappeler la garderie ce soir pour confirmer la sortie." },
+        { "cle": "C", "texte": "Venir signer une autorisation à la garderie demain." },
+        { "cle": "D", "texte": "Signer le papier rangé dans le sac de son fils." }
+      ],
+      "bonne": "D",
+      "explication": "Il faut « signer l'autorisation que j'ai mise dans le sac de Yanis » : le papier est déjà dans le sac de l'enfant.",
+      "explications": {
+        "A": "Il faut au contraire « une deuxième paire de mitaines », donc deux paires.",
+        "B": "Josée ne demande pas qu'on la rappelle ; elle termine par « Merci, et bonne soirée ! »",
+        "C": "La maman n'a pas besoin de venir : l'autorisation est déjà « dans le sac de Yanis »."
+      }
+    },
+    {
+      "ordre": 10, "partie": 2, "niveau": "B1", "competence": "detail", "texte": 9,
+      "enonce": "Que risque un automobiliste qui laisse sa voiture du côté des panneaux orange ?",
+      "choix": [
+        { "cle": "A", "texte": "Sa voiture sera remorquée et il devra payer une amende." },
+        { "cle": "B", "texte": "Il devra payer pour laisser sa voiture dans la cour de l'école." },
+        { "cle": "C", "texte": "Il devra déneiger lui-même la rue devant sa voiture." },
+        { "cle": "D", "texte": "Il ne pourra plus stationner dans sa rue de tout l'hiver." }
+      ],
+      "bonne": "A",
+      "explication": "Le message dit : « Les véhicules qui n'auront pas été déplacés seront remorqués, et leurs propriétaires devront payer une amende. »",
+      "explications": {
+        "B": "Le stationnement de l'école est gratuit : « vous pouvez stationner gratuitement toute la nuit dans la cour de l'école primaire du quartier ».",
+        "C": "Ce n'est pas aux automobilistes de déneiger : c'est la Ville qui fait une « opération de déneigement ».",
+        "D": "L'interdiction vaut « Pendant l'opération », qui commence « ce soir » ; il ne s'agit pas de tout l'hiver."
+      }
+    },
+    {
+      "ordre": 11, "partie": 2, "niveau": "B1", "competence": "detail", "texte": 10,
+      "enonce": "Qu'est-ce qui a surpris l'homme arrivé de Douala ?",
+      "choix": [
+        { "cle": "A", "texte": "Le froid de l'hiver." },
+        { "cle": "B", "texte": "Le monde dans le métro." },
+        { "cle": "C", "texte": "La politesse des gens." },
+        { "cle": "D", "texte": "La familiarité de son patron." }
+      ],
+      "bonne": "C",
+      "explication": "Il dit : « Ce qui m'a surpris, c'est que les gens s'excusent tout le temps ! » C'est leur politesse qui l'a surpris.",
+      "explications": {
+        "A": "Le froid ne l'a pas surpris : « Le froid, je m'y attendais. »",
+        "B": "Le métro est seulement le lieu de son exemple : « quand c'est moi qui les bouscule dans le métro ».",
+        "D": "C'est le dernier passant qui parle de son patron : « Mon patron m'a tutoyé dès le premier jour »."
+      }
+    },
+    {
+      "ordre": 12, "partie": 2, "niveau": "B1", "competence": "implicite", "texte": 10,
+      "enonce": "Que dit la femme venue d'Abidjan ?",
+      "choix": [
+        { "cle": "A", "texte": "Elle refuse encore de sortir avec sa fille en hiver." },
+        { "cle": "B", "texte": "Elle a fini par faire comme les parents d'ici." },
+        { "cle": "C", "texte": "Elle explique aux parents d'ici que c'est dangereux." },
+        { "cle": "D", "texte": "Elle garde sa fille au chaud à la maison, comme à Abidjan." }
+      ],
+      "bonne": "B",
+      "explication": "Elle avait peur au début, puis : « Maintenant, je fais pareil avec ma fille. » Elle sort donc avec sa fille en hiver, comme les parents d'ici.",
+      "explications": {
+        "A": "Elle ne refuse plus : « Maintenant, je fais pareil avec ma fille. »",
+        "C": "Elle dit seulement « Au début, ça me faisait peur » ; elle ne fait la leçon à personne.",
+        "D": "Garder les petits « bien au chaud à la maison », c'est l'habitude d'Abidjan, qu'elle a abandonnée."
+      }
+    },
+    {
+      "ordre": 13, "partie": 2, "niveau": "B1", "competence": "detail", "texte": 11,
+      "enonce": "Que faut-il apporter pour déposer une demande le jour de la visite ?",
+      "choix": [
+        { "cle": "A", "texte": "Des documents qui prouvent ses revenus." },
+        { "cle": "B", "texte": "Un chèque pour le premier mois de loyer." },
+        { "cle": "C", "texte": "Une facture d'électricité." },
+        { "cle": "D", "texte": "Une lettre de son ancien propriétaire." }
+      ],
+      "bonne": "A",
+      "explication": "M. Gagnon dit : « apportez une preuve de revenus : par exemple vos trois derniers talons de paie, ou une lettre de votre employeur ».",
+      "explications": {
+        "B": "Le message ne parle d'aucun chèque ; il demande seulement « une preuve de revenus ».",
+        "C": "L'électricité est citée seulement parce qu'elle n'est pas incluse : « mais pas l'électricité ».",
+        "D": "La lettre demandée est celle de « votre employeur », pas celle d'un ancien propriétaire."
+      }
+    },
+    {
+      "ordre": 14, "partie": 2, "niveau": "B2", "competence": "detail", "texte": 12,
+      "enonce": "Quelle est la nouveauté du programme Premiers pas cette année ?",
+      "choix": [
+        { "cle": "A", "texte": "Les ateliers deviennent gratuits pour tous les participants." },
+        { "cle": "B", "texte": "Les ateliers ont lieu chaque mardi soir, de janvier à mars." },
+        { "cle": "C", "texte": "Une halte-garderie accueille les enfants des participants." },
+        { "cle": "D", "texte": "Chaque participant rencontre un bénévole de son métier." }
+      ],
+      "bonne": "D",
+      "explication": "L'annonce dit : « Nouveauté cette année : chaque participant sera jumelé avec un bénévole qui travaille dans son domaine ».",
+      "explications": {
+        "A": "Les ateliers sont « gratuits », mais l'annonce ne présente pas cela comme une nouveauté.",
+        "B": "Le mardi soir est l'horaire des ateliers (« Chaque mardi soir, de janvier à mars »), pas la nouveauté.",
+        "C": "La halte-garderie existe, mais seul le jumelage avec un bénévole est présenté comme « Nouveauté cette année »."
+      }
+    },
+    {
+      "ordre": 15, "partie": 2, "niveau": "B2", "competence": "detail", "texte": 12,
+      "enonce": "Que doivent savoir les parents qui veulent participer aux ateliers ?",
+      "choix": [
+        { "cle": "A", "texte": "Les enfants ne sont pas acceptés au centre." },
+        { "cle": "B", "texte": "La halte-garderie est réservée aux enfants qui parlent français." },
+        { "cle": "C", "texte": "Il faut réserver la halte-garderie en s'inscrivant." },
+        { "cle": "D", "texte": "On peut réserver la halte-garderie le soir de l'atelier." }
+      ],
+      "bonne": "C",
+      "explication": "Pour la halte-garderie, « il faut la réserver au moment de l'inscription, et non le soir même ».",
+      "explications": {
+        "A": "Les enfants sont acceptés : « Une halte-garderie accueillera les enfants pendant les ateliers ».",
+        "B": "La langue concerne les ateliers, pas les enfants : « Les ateliers se donnent en français ».",
+        "D": "C'est justement impossible : il faut réserver « au moment de l'inscription, et non le soir même »."
+      }
+    },
+    {
+      "ordre": 16, "partie": 2, "niveau": "B2", "competence": "detail", "texte": 13,
+      "enonce": "Selon la graphiste, quelle est la principale difficulté du télétravail pour l'étranger ?",
+      "choix": [
+        { "cle": "A", "texte": "Son salaire est trop bas pour le travail demandé." },
+        { "cle": "B", "texte": "Elle travaille tard à cause du décalage horaire." },
+        { "cle": "C", "texte": "Ses collègues de Montréal la comprennent mal." },
+        { "cle": "D", "texte": "Elle n'a pas assez de clients pour en vivre." }
+      ],
+      "bonne": "B",
+      "explication": "La graphiste dit : « le plus dur, c'est le décalage horaire » et « je travaille souvent jusqu'à minuit ».",
+      "explications": {
+        "A": "Elle trouve au contraire que « Le salaire est correct ».",
+        "C": "Elle ne parle de ses collègues que pour leurs horaires : « Quand mes collègues commencent leur journée, ici, c'est déjà l'après-midi ».",
+        "D": "C'est l'homme qui parle de clients : « j'ai perdu un client comme ça »."
+      }
+    },
+    {
+      "ordre": 17, "partie": 2, "niveau": "B2", "competence": "implicite", "texte": 13,
+      "enonce": "Pour la dernière personne interrogée, le télétravail pour une entreprise étrangère est surtout…",
+      "choix": [
+        { "cle": "A", "texte": "un rêve impossible à réaliser depuis Abidjan." },
+        { "cle": "B", "texte": "une façon de travailler sans jamais quitter son pays." },
+        { "cle": "C", "texte": "un moyen rapide de gagner beaucoup d'argent." },
+        { "cle": "D", "texte": "une manière de préparer un départ à l'étranger." }
+      ],
+      "bonne": "D",
+      "explication": "Elle explique que « le jour où on demande un visa de travail, on a déjà des références à l'étranger » ; pour elle, « c'est un tremplin » vers un départ.",
+      "explications": {
+        "A": "Elle dit le contraire : « Pour moi, ce n'est pas un rêve, c'est un tremplin. »",
+        "B": "Rester au pays, c'est l'idée du journaliste (« sans quitter le pays ») ; elle, elle pense au « visa de travail ».",
+        "C": "Elle ne parle pas d'argent, mais d'expérience et de « références à l'étranger »."
+      }
+    },
+    {
+      "ordre": 18, "partie": 2, "niveau": "C1", "competence": "implicite", "texte": 14,
+      "enonce": "Que comprend-on du message laissé à M. Ebongué ?",
+      "choix": [
+        { "cle": "A", "texte": "Le client pense à lui proposer un poste inférieur à celui prévu." },
+        { "cle": "B", "texte": "Le client a écarté sa candidature, faute d'expérience en gestion d'équipe." },
+        { "cle": "C", "texte": "Le client lui propose directement un poste de direction mieux payé." },
+        { "cle": "D", "texte": "Claire Dumas a déjà accepté la nouvelle offre au nom de M. Ebongué." }
+      ],
+      "bonne": "A",
+      "explication": "Le client hésite à cause de « votre expérience de la gestion d'équipe » et envisage « un poste de coordonnateur de projet », avec la possibilité « d'évoluer vers la direction de projet au bout d'un an » : c'est un poste en dessous de celui prévu.",
+      "explications": {
+        "B": "La candidature n'est pas écartée : « Ils ne ferment pas la porte, loin de là. »",
+        "C": "C'est l'inverse : la direction de projet ne viendrait qu'« au bout d'un an », et « le salaire ne serait pas tout à fait le même au départ ».",
+        "D": "Elle n'a rien accepté : « Avant de leur donner la moindre réponse, je voudrais connaître votre sentiment. »"
+      }
+    },
+    {
+      "ordre": 19, "partie": 2, "niveau": "C1", "competence": "implicite", "texte": 15,
+      "enonce": "Que veut dire la première passante ?",
+      "choix": [
+        { "cle": "A", "texte": "L'anglais est imposé par la direction dans toutes les réunions." },
+        { "cle": "B", "texte": "En réunion, on finit presque toujours par parler anglais." },
+        { "cle": "C", "texte": "Les francophones refusent de parler anglais pendant les réunions." },
+        { "cle": "D", "texte": "Les réunions se déroulent surtout en français, du début à la fin." }
+      ],
+      "bonne": "B",
+      "explication": "Elle dit que « les réunions commencent en français et finissent en anglais » et que « ça se passe toujours dans le même sens ».",
+      "explications": {
+        "A": "Ce n'est pas une règle : « Personne ne l'impose ».",
+        "C": "Ce sont au contraire les francophones qui changent de langue : « tout le monde change de langue ».",
+        "D": "Les réunions commencent en français, mais elles « finissent en anglais »."
+      }
+    },
+    {
+      "ordre": 20, "partie": 2, "niveau": "C1", "competence": "intention", "texte": 15,
+      "enonce": "Qu'est-ce qui gêne la dernière passante ?",
+      "choix": [
+        { "cle": "A", "texte": "Ses collègues anglophones refusent de lui répondre en français." },
+        { "cle": "B", "texte": "Ses collègues anglophones font trop de fautes en français." },
+        { "cle": "C", "texte": "Certains francophones lui parlent anglais à cause de son accent." },
+        { "cle": "D", "texte": "Elle est obligée de suivre des cours d'anglais après le travail." }
+      ],
+      "bonne": "C",
+      "explication": "Elle dit : « Ce qui me gêne davantage, ce sont les francophones qui passent à l'anglais dès qu'ils entendent mon accent ».",
+      "explications": {
+        "A": "Elle dit le contraire : « Mes collègues anglophones font de vrais efforts ».",
+        "B": "Les fautes ne la gênent pas : elle salue leurs efforts, « même avec des fautes ».",
+        "D": "Ce sont ses collègues anglophones qui « prennent des cours », pas elle."
+      }
+    },
+    {
+      "ordre": 21, "partie": 3, "niveau": "B1", "competence": "detail", "texte": 16,
+      "enonce": "Selon le chroniqueur, quand arrive souvent le choc culturel ?",
+      "choix": [
+        { "cle": "A", "texte": "Après trois ou quatre mois." },
+        { "cle": "B", "texte": "Dès les premières semaines." },
+        { "cle": "C", "texte": "À la première neige." },
+        { "cle": "D", "texte": "Au bout d'un an." }
+      ],
+      "bonne": "A",
+      "explication": "Le chroniqueur dit que le choc culturel arrive « souvent vers le troisième ou le quatrième mois ».",
+      "explications": {
+        "B": "Les premières semaines, c'est autre chose : « Les premières semaines, c'est la lune de miel ».",
+        "C": "La première neige fait partie de la lune de miel : « tout est beau, même la première neige ».",
+        "D": "La chronique parle de « la première année » en entier ; le choc arrive bien avant la fin de cette année."
+      }
+    },
+    {
+      "ordre": 22, "partie": 3, "niveau": "B1", "competence": "detail", "texte": 16,
+      "enonce": "Que conseille le chroniqueur ?",
+      "choix": [
+        { "cle": "A", "texte": "Rester bien au chaud à la maison jusqu'au printemps." },
+        { "cle": "B", "texte": "Téléphoner souvent à sa famille restée au pays." },
+        { "cle": "C", "texte": "Changer d'emploi si on ne comprend pas ses collègues." },
+        { "cle": "D", "texte": "Faire une activité et sortir profiter de l'hiver." }
+      ],
+      "bonne": "D",
+      "explication": "Il conseille : « Inscrivez-vous à une activité, même modeste » et « surtout, sortez dehors ! ».",
+      "explications": {
+        "A": "Il critique ceux qui attendent l'hiver « derrière la fenêtre ».",
+        "B": "La famille est citée comme une cause de tristesse, « la famille est loin », pas comme un conseil.",
+        "C": "Ne pas comprendre « les blagues des collègues » est un signe du choc culturel, pas une raison de changer d'emploi."
+      }
+    },
+    {
+      "ordre": 23, "partie": 3, "niveau": "B2", "competence": "implicite", "texte": 16,
+      "enonce": "Pour le chroniqueur, que montre le fait de dire « chez nous » en parlant du Québec ?",
+      "choix": [
+        { "cle": "A", "texte": "On a décidé de rentrer dans son pays d'origine." },
+        { "cle": "B", "texte": "On se sent désormais chez soi au Québec." },
+        { "cle": "C", "texte": "On a acheté une maison au Québec." },
+        { "cle": "D", "texte": "On a obtenu la citoyenneté canadienne." }
+      ],
+      "bonne": "B",
+      "explication": "Dire « chez nous » en parlant du Québec, c'est s'y sentir chez soi : c'est la fin de l'adaptation, quand « on se crée des habitudes, des amitiés ».",
+      "explications": {
+        "A": "C'est l'inverse : « chez nous » désigne ici le Québec, pas le pays d'origine.",
+        "C": "Il ne parle pas de maison, mais « des habitudes, des amitiés ».",
+        "D": "Il n'est pas question de papiers : il parle de se créer « des habitudes, des amitiés »."
+      }
+    },
+    {
+      "ordre": 24, "partie": 3, "niveau": "B2", "competence": "intention", "texte": 17,
+      "enonce": "Comment Mireille juge-t-elle aujourd'hui son emploi de préposée aux bénéficiaires ?",
+      "choix": [
+        { "cle": "A", "texte": "Elle le regrette, car il a retardé sa carrière d'infirmière." },
+        { "cle": "B", "texte": "Elle le trouvait facile et plutôt bien payé." },
+        { "cle": "C", "texte": "Il a été dur à vivre, mais c'est ce qui l'a le plus aidée." },
+        { "cle": "D", "texte": "Elle l'a quitté au bout de quelques semaines seulement." }
+      ],
+      "bonne": "C",
+      "explication": "Elle dit : « Sur le moment, c'était dur pour l'orgueil », puis « avec le recul, c'est ce qui m'a le plus aidée ».",
+      "explications": {
+        "A": "Elle ne regrette pas : « avec le recul, c'est ce qui m'a le plus aidée ».",
+        "B": "Elle ne parle pas de salaire, et ce n'était pas facile : « c'était dur pour l'orgueil ».",
+        "D": "Elle a fait ce travail « pendant ces deux ans », jusqu'à son premier poste d'infirmière."
+      }
+    },
+    {
+      "ordre": 25, "partie": 3, "niveau": "B2", "competence": "detail", "texte": 17,
+      "enonce": "Qu'est-ce qui a fait perdre le plus de temps à Mireille ?",
+      "choix": [
+        { "cle": "A", "texte": "La préparation de l'examen d'infirmière." },
+        { "cle": "B", "texte": "L'attente de documents restés au Cameroun." },
+        { "cle": "C", "texte": "La recherche d'un stage dans un hôpital." },
+        { "cle": "D", "texte": "L'apprentissage de l'accent acadien des patients." }
+      ],
+      "bonne": "B",
+      "explication": "Elle dit : « Ce qui m'a fait perdre le plus de temps, ce n'est pas l'examen, c'est d'attendre des papiers qui étaient restés au Cameroun. »",
+      "explications": {
+        "A": "Elle précise justement : « ce n'est pas l'examen ».",
+        "C": "Le stage est une étape (« suivre un stage d'un semestre »), mais elle ne dit pas qu'il a été long à trouver.",
+        "D": "L'accent acadien fait partie de ce que l'emploi de préposée lui a apporté : « J'ai appris le vocabulaire des patients, l'accent acadien »."
+      }
+    },
+    {
+      "ordre": 26, "partie": 3, "niveau": "C1", "competence": "detail", "texte": 18,
+      "enonce": "Selon Hervé, qu'est-ce qui fait fonctionner la tontine ?",
+      "choix": [
+        { "cle": "A", "texte": "La confiance et la crainte d'être mal vu." },
+        { "cle": "B", "texte": "Un contrat signé par chaque membre à son arrivée." },
+        { "cle": "C", "texte": "Les intérêts que chaque membre verse tous les mois." },
+        { "cle": "D", "texte": "Une enquête de crédit sur chaque nouveau membre." }
+      ],
+      "bonne": "A",
+      "explication": "Hervé dit : « Ce qui remplace le contrat, c'est la confiance… et la peur de perdre la face devant tout le monde. »",
+      "explications": {
+        "B": "Il n'y a pas de contrat : la confiance est « Ce qui remplace le contrat », et il n'y a « pas de formulaire ».",
+        "C": "Hervé précise : « Il n'y a pas d'intérêts ».",
+        "D": "Il n'y a « pas d'enquête de crédit »."
+      }
+    },
+    {
+      "ordre": 27, "partie": 3, "niveau": "C1", "competence": "implicite", "texte": 18,
+      "enonce": "Quelle limite de la tontine l'économiste souligne-t-il ?",
+      "choix": [
+        { "cle": "A", "texte": "Les sommes versées sont trop faibles pour être vraiment utiles." },
+        { "cle": "B", "texte": "Les banques interdisent à leurs clients ce type d'épargne." },
+        { "cle": "C", "texte": "Les membres paient des intérêts beaucoup trop élevés." },
+        { "cle": "D", "texte": "Elle ne permet pas de se bâtir un historique de crédit." }
+      ],
+      "bonne": "D",
+      "explication": "Il dit : « Quelqu'un qui verse fidèlement sa part pendant dix ans n'a toujours, aux yeux d'une banque, aucun historique de crédit. »",
+      "explications": {
+        "A": "Il reconnaît au contraire que « La tontine rend de vrais services » ; il ne parle pas du montant des sommes.",
+        "B": "Il ne parle pas d'interdiction : les banques ne voient simplement pas la tontine, qui « ne laisse aucune trace ».",
+        "C": "Il n'y a pas d'intérêts dans cette tontine : « Il n'y a pas d'intérêts »."
+      }
+    },
+    {
+      "ordre": 28, "partie": 3, "niveau": "C1", "competence": "implicite", "texte": 18,
+      "enonce": "Pourquoi Hervé fait-il passer les nouveaux membres en dernier ?",
+      "choix": [
+        { "cle": "A", "texte": "Pour les récompenser d'avoir attendu patiemment leur tour." },
+        { "cle": "B", "texte": "Parce qu'ils versent chaque mois moins d'argent que les autres." },
+        { "cle": "C", "texte": "Pour éviter qu'ils partent avec la cagnotte." },
+        { "cle": "D", "texte": "Parce qu'ils n'ont pas encore d'historique de crédit au Canada." }
+      ],
+      "bonne": "C",
+      "explication": "L'économiste évoque le cas où « un membre disparaît après avoir touché la cagnotte » ; Hervé « reconnaît le risque » et paie les nouveaux en dernier, « Le temps de faire leurs preuves » : ils ont alors déjà tout versé.",
+      "explications": {
+        "A": "Ce n'est pas une récompense, mais une précaution : « Le temps de faire leurs preuves ».",
+        "B": "Tout le monde verse la même chose : « Chaque membre verse la même somme chaque mois ».",
+        "D": "L'historique de crédit compte pour les banques ; la tontine, elle, se fait sans « enquête de crédit »."
+      }
+    },
+    {
+      "ordre": 29, "partie": 3, "niveau": "C2", "competence": "intention", "texte": 19,
+      "enonce": "Quand la chroniqueuse situe le français pur « comme par hasard, à quelques arrondissements de la Seine », elle…",
+      "choix": [
+        { "cle": "A", "texte": "se moque de l'idée que le bon français serait celui de Paris." },
+        { "cle": "B", "texte": "conseille d'aller perfectionner son français à Paris." },
+        { "cle": "C", "texte": "rappelle où se trouvent les grandes institutions de la langue." },
+        { "cle": "D", "texte": "regrette que le français de Paris soit en train de disparaître." }
+      ],
+      "bonne": "A",
+      "explication": "« Comme par hasard » est ironique : elle se moque de l'idée d'un français pur parisien, et ajoute qu'« une langue parlée sur cinq continents n'a pas de centre ».",
+      "explications": {
+        "B": "Elle ne conseille pas d'aller à Paris ; elle dit au contraire que la langue « n'a pas de centre ».",
+        "C": "Elle ne donne pas d'information sur des institutions : « comme par hasard » montre qu'elle critique une idée reçue.",
+        "D": "Elle ne parle pas d'un français qui disparaît ; elle critique l'idée qu'il existerait « un français pur »."
+      }
+    },
+    {
+      "ordre": 30, "partie": 3, "niveau": "C2", "competence": "idee_generale", "texte": 19,
+      "enonce": "Quelle est l'idée principale de la chronique ?",
+      "choix": [
+        { "cle": "A", "texte": "Il faut corriger son accent avant de passer un examen ou un entretien." },
+        { "cle": "B", "texte": "Toutes les variétés du français se valent ; l'essentiel est d'être compris." },
+        { "cle": "C", "texte": "Les Africains francophones parlent un meilleur français que les Belges." },
+        { "cle": "D", "texte": "Les mots régionaux, comme septante ou magasiner, appauvrissent la langue." }
+      ],
+      "bonne": "B",
+      "explication": "Pour elle, « aucun ne déforme le français, chacun l'enrichit », et le jour de l'examen, « On vous demande d'être compris ».",
+      "explications": {
+        "A": "Elle dit le contraire : « ne vous excusez pas. Personne ne vous demande de parler comme un présentateur de journal télévisé ».",
+        "C": "Elle salue la précision de ses amis de Douala et d'Abidjan, mais ne classe personne : « aucun ne déforme le français ».",
+        "D": "Selon elle, le Québécois « qui va magasiner » ou le Belge « qui compte jusqu'à septante » ne déforment rien : « chacun l'enrichit »."
+      }
+    },
+    {
+      "ordre": 31, "partie": 4, "niveau": "A2", "competence": "detail", "texte": 20,
+      "enonce": "Comment faut-il sortir de l'immeuble ?",
+      "choix": [
+        { "cle": "A", "texte": "Par l'ascenseur." },
+        { "cle": "B", "texte": "Par la porte principale." },
+        { "cle": "C", "texte": "Avec ses affaires personnelles." },
+        { "cle": "D", "texte": "Par l'escalier le plus proche." }
+      ],
+      "bonne": "D",
+      "explication": "Le message dit : « Veuillez quitter l'immeuble dès maintenant par l'escalier le plus proche. »",
+      "explications": {
+        "A": "C'est interdit : « N'utilisez pas les ascenseurs. »",
+        "B": "Le message ne parle pas de la porte principale, mais de « l'escalier le plus proche ».",
+        "C": "Il faut partir sans ses affaires : « Laissez vos affaires à votre bureau »."
+      }
+    },
+    {
+      "ordre": 32, "partie": 4, "niveau": "B1", "competence": "detail", "texte": 20,
+      "enonce": "Que doivent faire les personnes qui ont du mal à descendre les escaliers ?",
+      "choix": [
+        { "cle": "A", "texte": "Prendre l'ascenseur avec un collègue." },
+        { "cle": "B", "texte": "Rester à leur bureau." },
+        { "cle": "C", "texte": "Attendre près de la porte de l'escalier." },
+        { "cle": "D", "texte": "Aller seules au point de rassemblement." }
+      ],
+      "bonne": "C",
+      "explication": "« Les personnes qui ont besoin d'aide pour descendre doivent attendre près de la porte de l'escalier ».",
+      "explications": {
+        "A": "Les ascenseurs sont interdits à tout le monde : « N'utilisez pas les ascenseurs. »",
+        "B": "Elles ne restent pas à leur bureau, mais « près de la porte de l'escalier ».",
+        "D": "Elles ne descendent pas seules : « un membre de l'équipe de sécurité viendra les chercher »."
+      }
+    },
+    {
+      "ordre": 33, "partie": 4, "niveau": "B1", "competence": "detail", "texte": 21,
+      "enonce": "Où se passe la partie pratique du cours ?",
+      "choix": [
+        { "cle": "A", "texte": "Dans les rues de Québec." },
+        { "cle": "B", "texte": "Sur une piste fermée et glacée." },
+        { "cle": "C", "texte": "En ligne, sur un simulateur." },
+        { "cle": "D", "texte": "Sur une autoroute enneigée." }
+      ],
+      "bonne": "B",
+      "explication": "Le cours comprend « deux heures de pratique sur une piste fermée et glacée ».",
+      "explications": {
+        "A": "La pratique ne se fait pas dans les rues, mais « sur une piste fermée ».",
+        "C": "En ligne, c'est la théorie : « trois heures de théorie en ligne ».",
+        "D": "Aucune autoroute n'est citée : la piste est « fermée et glacée »."
+      }
+    },
+    {
+      "ordre": 34, "partie": 4, "niveau": "B2", "competence": "detail", "texte": 21,
+      "enonce": "Qu'est-ce qui est vrai à propos de l'offre de l'école ?",
+      "choix": [
+        { "cle": "A", "texte": "Le prix réduit est valable jusqu'au 30 novembre." },
+        { "cle": "B", "texte": "Le cours coûte 249 $ jusqu'au 30 novembre." },
+        { "cle": "C", "texte": "Chaque élève reçoit un grattoir et un balai à neige." },
+        { "cle": "D", "texte": "Chaque séance sur la piste accueille jusqu'à dix élèves." }
+      ],
+      "bonne": "A",
+      "explication": "La publicité dit : « Jusqu'au trente novembre, le cours est offert à cent quatre-vingt-neuf dollars au lieu de deux cent quarante-neuf. »",
+      "explications": {
+        "B": "Jusqu'au 30 novembre, le cours coûte « cent quatre-vingt-neuf dollars » ; 249 $ est le prix habituel.",
+        "C": "Le cadeau est seulement pour ceux qui viennent à deux : « si vous vous inscrivez avec un ami, vous recevez chacun un grattoir et un balai à neige ».",
+        "D": "Les places sont « limitées à huit élèves par séance »."
+      }
+    },
+    {
+      "ordre": 35, "partie": 4, "niveau": "B2", "competence": "detail", "texte": 22,
+      "enonce": "Pourquoi Koffi, côté technique, trouve-t-il risqué d'avancer le lancement ?",
+      "choix": [
+        { "cle": "A", "texte": "Les agents du service client ne sont pas encore recrutés." },
+        { "cle": "B", "texte": "La concurrence a déjà lancé une application semblable." },
+        { "cle": "C", "texte": "Les tests sur les petits téléphones ne sont pas terminés." },
+        { "cle": "D", "texte": "Le siège de Genève n'a pas encore donné son accord." }
+      ],
+      "bonne": "C",
+      "explication": "Koffi répond : « On n'a pas fini les tests sur les petits téléphones, et c'est justement ce qu'utilisent la plupart de nos clients. »",
+      "explications": {
+        "A": "Personne ne parle de recruter ; c'est la responsable du service client qui évoque « la formation des agents ».",
+        "B": "La concurrence n'a pas encore lancé son produit : elle « lance quelque chose de très proche au printemps ».",
+        "D": "C'est le siège qui demande ce changement : « le siège souhaite avancer le lancement d'un mois »."
+      }
+    },
+    {
+      "ordre": 36, "partie": 4, "niveau": "C1", "competence": "idee_generale", "texte": 22,
+      "enonce": "Sur quoi la réunion se termine-t-elle ?",
+      "choix": [
+        { "cle": "A", "texte": "Le lancement reste prévu en mars pour tout le pays, sans aucun changement." },
+        { "cle": "B", "texte": "Le lancement dans tout le pays est avancé à février." },
+        { "cle": "C", "texte": "Le siège a déjà accepté le compromis." },
+        { "cle": "D", "texte": "Un lancement limité en février, si le siège l'accepte." }
+      ],
+      "bonne": "D",
+      "explication": "La directrice propose de lancer « en février, mais uniquement à Abidjan, auprès de cinq cents clients volontaires », et Laurent répond : « Je présente ça au siège demain. Je pense qu'ils l'accepteront ».",
+      "explications": {
+        "A": "Il y a bien un changement : un premier lancement a lieu « en février, mais uniquement à Abidjan ».",
+        "B": "Seul un petit lancement est avancé ; on « ouvre à tout le pays en mars, comme prévu ».",
+        "C": "Le siège n'a pas encore répondu : « Je présente ça au siège demain. Je pense qu'ils l'accepteront »."
+      }
+    },
+    {
+      "ordre": 37, "partie": 4, "niveau": "C1", "competence": "implicite", "texte": 23,
+      "enonce": "Selon la conférencière, pourquoi le déclassement peut-il devenir durable ?",
+      "choix": [
+        { "cle": "A", "texte": "Parce que les employeurs refusent encore trop souvent les diplômes étrangers." },
+        { "cle": "B", "texte": "Parce qu'en doutant d'elles, les personnes n'osent plus viser plus haut." },
+        { "cle": "C", "texte": "Parce que les personnes déclassées gagnent trop peu pour reprendre des études." },
+        { "cle": "D", "texte": "Parce que la société impose ce déclassement à la plupart des immigrés." }
+      ],
+      "bonne": "B",
+      "explication": "Elle explique : « à force de douter, on n'ose plus postuler aux emplois qui correspondent réellement à son niveau », et le déclassement devient durable « parce qu'on a fini par l'accepter soi-même ».",
+      "explications": {
+        "A": "Elle ne parle pas des employeurs ; elle parle du doute des personnes elles-mêmes : « on n'ose plus postuler ».",
+        "C": "L'argent n'est pas la cause : « On parle beaucoup de l'aspect financier », mais elle s'intéresse à « l'identité ».",
+        "D": "Elle dit précisément : « non parce que la société l'impose »."
+      }
+    },
+    {
+      "ordre": 38, "partie": 4, "niveau": "C1", "competence": "detail", "texte": 23,
+      "enonce": "Que conseille la conférencière ?",
+      "choix": [
+        { "cle": "A", "texte": "Rester en lien avec son métier, même de façon modeste." },
+        { "cle": "B", "texte": "Se persuader qu'on réussira forcément." },
+        { "cle": "C", "texte": "Accepter son nouveau poste pour retrouver confiance." },
+        { "cle": "D", "texte": "Présenter son métier d'avant comme un ancien métier." }
+      ],
+      "bonne": "A",
+      "explication": "Elle conseille : « gardez un pied dans votre métier, quoi qu'il arrive », par une formation, du bénévolat ou une association : « Ce fil-là, si mince soit-il ».",
+      "explications": {
+        "B": "Elle refuse ce conseil : « Je ne vous dirai pas qu'il suffit d'y croire ; ce serait malhonnête. »",
+        "C": "C'est le piège qu'elle décrit : le déclassement devient durable « parce qu'on a fini par l'accepter soi-même ».",
+        "D": "C'est l'inverse : il faut se présenter « non pas comme un ancien ingénieur, mais comme un ingénieur »."
+      }
+    },
+    {
+      "ordre": 39, "partie": 4, "niveau": "C2", "competence": "vocabulaire", "texte": 24,
+      "enonce": "Que veut dire Fatou Diallo quand elle affirme que ce critère « sert parfois de paravent » ?",
+      "choix": [
+        { "cle": "A", "texte": "Il protège les nouveaux arrivants contre des emplois mal payés." },
+        { "cle": "B", "texte": "Il permet aux employeurs de vérifier les diplômes étrangers." },
+        { "cle": "C", "texte": "Il oblige les employeurs à justifier leurs refus." },
+        { "cle": "D", "texte": "Il peut cacher la vraie raison d'un refus." }
+      ],
+      "bonne": "D",
+      "explication": "Un paravent sert à cacher : selon elle, le critère « permet d'écarter un candidat sans avoir à dire pourquoi ».",
+      "explications": {
+        "A": "Il ne protège pas les candidats : il sert à les « écarter ».",
+        "B": "Les diplômes ne sont pas en cause ; Denis Lavoie le dit lui-même : « ce n'est pas le diplôme étranger qui m'inquiète ».",
+        "C": "C'est l'inverse : le critère permet d'écarter quelqu'un « sans avoir à dire pourquoi »."
+      }
+    },
+    {
+      "ordre": 40, "partie": 4, "niveau": "C2", "competence": "intention", "texte": 24,
+      "enonce": "À la fin de l'extrait, quelle est la position de Denis Lavoie ?",
+      "choix": [
+        { "cle": "A", "texte": "Il refuse de changer sa façon de recruter, malgré les arguments de la chercheuse." },
+        { "cle": "B", "texte": "Il admet que l'expérience canadienne sert surtout à écarter des candidats." },
+        { "cle": "C", "texte": "Il approuve l'idée, sans être sûr que les petites entreprises puissent suivre." },
+        { "cle": "D", "texte": "Il accuse la chercheuse de mettre en doute la bonne foi des employeurs." }
+      ],
+      "bonne": "C",
+      "explication": "Il approuve (« Là-dessus, je vous rejoins volontiers ») mais doute de la mise en œuvre : « ce ne sont pas les petites entreprises comme la mienne qui en ont les moyens ».",
+      "explications": {
+        "A": "Il ne refuse pas : « je vous rejoins volontiers ».",
+        "B": "Il dit au contraire que « la plupart des employeurs que je connais sont de bonne foi ».",
+        "D": "Plus tôt, il a seulement trouvé le mot fort (« Paravent, le mot est fort ») ; à la fin, il est d'accord avec elle."
+      }
+    }
+  ]
+}

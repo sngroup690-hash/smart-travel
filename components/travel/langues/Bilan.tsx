@@ -11,6 +11,7 @@ import { Badge, Bouton, Carte, Progression, Puce, TitreCarte, cx } from "@/compo
 import { NOMS_MODES, adresseExamen, ficheEpreuve, ficheExamen, nomSavoirFaire } from "@/lib/travel/langues/formats";
 import { ecrireCecrl, ecrireFourchette, ecrireNclc, estimer, lignesParNiveau, situerObjectif } from "@/lib/travel/langues/score";
 import type { EstimationScore, FicheExamen, Passage, QuestionPassage } from "@/lib/travel/langues/types";
+import { Ecoute } from "./Ecoute";
 import { DocumentALire, Explications, ListeChoix } from "./Question";
 
 function CarteEstimation({ estimation, examen }: { estimation: EstimationScore; examen: FicheExamen }) {
@@ -92,7 +93,7 @@ function LigneCorrection({ question, passage, langue, ouverteAuDepart }: { quest
       </button>
       {ouverte ? (
         <div className="flex flex-col gap-3 border-t border-line p-3">
-          {texte ? <DocumentALire texte={texte} langue={langue} /> : null}
+          {texte?.ecoute ? <Ecoute passageId={passage.id} texte={texte} langue={langue} libre /> : texte ? <DocumentALire texte={texte} langue={langue} /> : null}
           <p className="text-[16px] font-semibold leading-snug text-ink" lang={langue}>
             {question.enonce}
           </p>

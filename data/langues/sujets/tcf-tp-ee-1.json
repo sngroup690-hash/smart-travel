@@ -1,0 +1,40 @@
+{
+  "examen": "TCF_TP",
+  "epreuve": "EE",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du TCF tout public (expression écrite : 3 tâches en 60 minutes). Aucun document officiel n'est repris.",
+  "textes": [],
+  "questions": [],
+  "taches": [
+    {
+      "ordre": 1,
+      "partie": 1,
+      "titre": "Tâche 1",
+      "consigne": "Vous faites vos études à Liège, en Belgique. Votre ami Ibrahim, qui habite à Dakar, va venir étudier dans votre université en septembre. Écrivez-lui un message : décrivez la ville et la vie des étudiants, puis donnez-lui deux conseils pour bien préparer son arrivée. Votre message doit compter de 60 à 120 mots. Temps conseillé : 15 minutes."
+    },
+    {
+      "ordre": 2,
+      "partie": 2,
+      "titre": "Tâche 2",
+      "consigne": "Pendant vos études en France, vous avez travaillé quelques mois pour payer vos dépenses (dans un restaurant, un magasin, comme baby-sitter, etc.). Le journal des étudiants de votre université prépare un dossier sur les « jobs étudiants ». Vous écrivez un article : racontez votre expérience (le travail, les horaires, une difficulté, un bon souvenir), puis dites si vous conseillez aux autres étudiants de travailler pendant leurs études. Votre article doit compter de 120 à 150 mots. Temps conseillé : 20 minutes."
+    },
+    {
+      "ordre": 3,
+      "partie": 3,
+      "titre": "Tâche 3",
+      "consigne": "Le site d'information de votre université organise un débat : « Les cours en ligne peuvent-ils remplacer les cours en amphithéâtre ? » Vous avez lu les deux opinions ci-dessous. Écrivez un texte pour ce site. Dans une première partie (40 à 60 mots), présentez les deux points de vue. Dans une seconde partie (80 à 120 mots), donnez votre propre avis et justifiez-le avec des exemples. Votre texte doit compter de 120 à 180 mots. Temps conseillé : 25 minutes.",
+      "documents": [
+        {
+          "titre": "Document 1 — Léa, étudiante en droit à Lyon",
+          "texte": "Depuis que plusieurs de mes cours sont en ligne, j'organise beaucoup mieux mon temps. Je regarde les vidéos quand je veux, je fais des pauses et je réécoute deux fois les passages difficiles. Je travaille trois après-midi par semaine dans une boulangerie : sans les cours à distance, je n'aurais pas pu continuer mes études. En plus, je gagne deux heures de transport par jour. Pour moi, l'université de demain sera en ligne."
+        },
+        {
+          "titre": "Document 2 — Karim, étudiant en économie à Bruxelles",
+          "texte": "Un cours, ce n'est pas seulement une vidéo. En amphithéâtre, je peux poser une question au professeur au moment exact où je ne comprends plus. Et surtout, je rencontre les autres étudiants : on révise ensemble, on s'entraide, on se motive. Seul devant mon écran, je décroche au bout de vingt minutes et je finis sur mon téléphone. L'université doit rester un lieu de rencontres, pas une simple plateforme de vidéos."
+        }
+      ]
+    }
+  ]
+}

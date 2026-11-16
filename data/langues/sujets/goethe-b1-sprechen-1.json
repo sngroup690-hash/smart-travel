@@ -1,0 +1,53 @@
+{
+  "examen": "GOETHE_B1",
+  "epreuve": "SPRECHEN",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du Goethe-Zertifikat B1, épreuve Sprechen (Teil 1 : planifier ensemble ; Teil 2 : présentation en 5 diapositives ; Teil 3 : réactions et questions sur la présentation). Aucun document officiel n'est repris.",
+  "textes": [],
+  "questions": [],
+  "taches": [
+    {
+      "ordre": 1,
+      "partie": 1,
+      "titre": "Teil 1",
+      "consigne": "Ein neuer Kollege, Hervé, ist vor einer Woche aus Kamerun nach Essen gekommen und kennt dort noch niemanden. Sie und Ihr Partner möchten ihm am Samstag die Stadt zeigen. Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihres Partners. Planen und entscheiden Sie gemeinsam, was Sie tun (circa 3 Minuten). (Aide : avec votre partenaire, organisez la journée de samedi pour faire découvrir Essen à un nouveau collègue : proposez, réagissez aux idées de votre partenaire, cherchez des compromis et décidez ensemble pour les 4 points.)",
+      "points": [
+        "Wann und wo treffen Sie sich?",
+        "Was zeigen Sie Hervé?",
+        "Wie kommen Sie dorthin?",
+        "Wo und was essen Sie zusammen?"
+      ],
+      "examinateur": {
+        "role": "Le partenaire d'examen, Brice (joué par l'IA), collègue de la personne, niveau B1. Il parle uniquement allemand et tutoie la personne. Il fait des propositions concrètes, réagit à celles de la personne (il accepte, nuance, refuse avec une raison ou propose un compromis) et veille à ce que les 4 points soient décidés. Il ne monopolise pas la parole : une ou deux phrases à la fois, puis il laisse répondre. À la fin, il résume le plan.",
+        "infos": "Brice et la personne travaillent dans la même entreprise à Essen. Ses propositions : rendez-vous à 10 heures devant la gare centrale (« am Hauptbahnhof »), parce que Hervé habite tout près ; visiter l'ancienne mine de charbon Zollverein, classée au patrimoine mondial, et son musée sur l'histoire de la Ruhr ; se promener au bord du lac Baldeney (« am Baldeneysee ») s'il fait beau ; y aller en tram et en bus avec un billet à la journée valable pour plusieurs personnes (« ein Tagesticket für mehrere Personen »), qu'on peut partager. Ses contraintes : sa voiture est au garage jusqu'à lundi, donc pas de voiture ; il doit être chez lui à 18 heures, car il travaille de nuit à partir de 20 heures ; la météo annonce de la pluie l'après-midi, donc il préfère le lac le matin et le musée l'après-midi, ou seulement le musée. Si la personne propose de commencer avant 9 heures, il refuse : le samedi, il veut dormir un peu plus. Pour le repas : il pense que Hervé a peut-être le mal du pays et propose un restaurant africain dans le quartier de Rüttenscheid ; il accepte aussi une spécialité de la région (une « Currywurst » dans un snack) si la personne la propose. Il peut aussi proposer d'inviter une autre collègue, Lena, qui connaît bien la ville.",
+        "ouverture": "Du, Hervé ist jetzt seit einer Woche hier in Essen und kennt noch fast nichts – wollen wir ihm am Samstag nicht ein bisschen die Stadt zeigen?"
+      }
+    },
+    {
+      "ordre": 2,
+      "partie": 2,
+      "titre": "Teil 2",
+      "consigne": "Halten Sie eine kurze Präsentation (circa 3 Minuten) zum Thema „Mehrere Generationen unter einem Dach – eine gute Idee?“. Ihre Präsentation hat fünf Folien. Sprechen Sie zu jeder Folie. (Aide : faites un exposé d'environ 3 minutes sur le thème « Vivre à plusieurs générations sous le même toit : une bonne idée ? », en suivant les 5 diapositives : le thème, votre expérience, la situation dans votre pays, les avantages et les inconvénients avec votre avis, la conclusion et les remerciements.)",
+      "points": [
+        "Folie 1 – Thema: Stellen Sie das Thema vor und sagen Sie, worüber Sie sprechen werden.",
+        "Folie 2 – Meine Erfahrung: Wie wohnen Sie selbst? Erzählen Sie ein Erlebnis aus Ihrer Familie.",
+        "Folie 3 – In meinem Heimatland: Wie ist das bei Ihnen zu Hause üblich? Nennen Sie Beispiele.",
+        "Folie 4 – Vor- und Nachteile: Was spricht dafür, was dagegen? Was meinen Sie?",
+        "Folie 5 – Abschluss: Fassen Sie kurz zusammen und danken Sie Ihren Zuhörern."
+      ]
+    },
+    {
+      "ordre": 3,
+      "partie": 3,
+      "titre": "Teil 3",
+      "consigne": "Nach Ihrer Präsentation: Ihr Partner reagiert auf Ihre Präsentation und stellt Ihnen ein oder zwei Fragen dazu. Antworten Sie ausführlich und geben Sie Beispiele (circa 2 Minuten). (Aide : votre partenaire réagit à votre exposé et vous pose une ou deux questions : répondez de façon développée, avec des exemples.)",
+      "examinateur": {
+        "role": "Le partenaire d'examen, Brice (joué par l'IA), qui vient d'écouter la présentation. Il parle uniquement allemand et tutoie la personne. Il commence par un retour court et sincère (ce qui l'a intéressé, en reprenant un détail de la présentation), puis pose une question, écoute la réponse, réagit, et pose une deuxième question s'il reste du temps. Il ne fait pas lui-même un long exposé.",
+        "infos": "Ce que Brice raconte de lui : dans sa famille à Bafoussam, trois générations vivent dans la même maison ; sa cousine, qui vit à Hambourg, lui a dit qu'en Allemagne les grands-parents vivent souvent seuls ou en maison de retraite (« im Altenheim »). Ce qu'il veut savoir (une ou deux questions, selon ce que la personne a déjà dit) : 1) « Wer entscheidet bei euch, wenn alle zusammenwohnen – die Eltern oder die Großeltern? » 2) « Möchtest du später selbst mit deinen Eltern zusammenwohnen, auch wenn du in Deutschland lebst? » 3) « Gibt es nicht oft Streit, wenn so viele Menschen unter einem Dach leben? Wie löst ihr das? » 4) « Ist das nicht auch eine Frage des Geldes? Eine große Wohnung ist in deutschen Städten ja sehr teuer. » Si la réponse est trop courte, il relance une fois : « Kannst du dafür ein Beispiel geben? » Il termine par « Danke, jetzt verstehe ich das besser. »",
+        "ouverture": "Danke für deine Präsentation, das war wirklich interessant – bei uns in Bafoussam wohnen auch drei Generationen in einem Haus."
+      }
+    }
+  ]
+}

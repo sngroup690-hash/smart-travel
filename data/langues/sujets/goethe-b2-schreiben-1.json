@@ -1,0 +1,48 @@
+{
+  "examen": "GOETHE_B2",
+  "epreuve": "SCHREIBEN",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du Goethe-Zertifikat B2, épreuve Schreiben (Teil 1 : contribution à un forum, environ 150 mots ; Teil 2 : message à une responsable, environ 100 mots). Aucun document officiel n'est repris.",
+  "textes": [],
+  "questions": [],
+  "taches": [
+    {
+      "ordre": 1,
+      "partie": 1,
+      "titre": "Teil 1",
+      "consigne": "Sie lesen in einem Online-Forum zum Thema „Arbeitswelt von morgen“ den folgenden Beitrag über die Vier-Tage-Woche. Schreiben Sie einen eigenen Forumsbeitrag (circa 150 Wörter) und gehen Sie dabei auf die vier Punkte unten ein. Überlegen Sie sich eine sinnvolle Reihenfolge der Punkte sowie eine passende Einleitung und einen passenden Schluss. (Aide : écrivez une contribution d'environ 150 mots pour un forum sur la semaine de quatre jours : votre avis, les raisons pour lesquelles beaucoup d'entreprises ne l'ont pas encore adoptée, une autre façon de rendre le temps de travail plus flexible, et les avantages pour la société. Introduction et conclusion obligatoires.)",
+      "documents": [
+        {
+          "titre": "Beitrag von Katja M. (Moderatorin)",
+          "texte": "Vier Tage arbeiten, drei Tage frei – und das bei vollem Lohn? Was vor ein paar Jahren noch wie ein Traum klang, probieren inzwischen Unternehmen in mehreren europäischen Ländern aus. Befürworter berichten von zufriedeneren Beschäftigten, die seltener krank sind und konzentrierter arbeiten. Kritiker halten dagegen: In der Pflege, im Handwerk oder im Einzelhandel fehlen schon heute Fachkräfte – wer soll da noch einen Tag weniger arbeiten? Und ist ein Zehnstundentag an vier Tagen wirklich entspannter als acht Stunden an fünf Tagen? Uns interessiert Ihre Meinung: Ist die Vier-Tage-Woche ein Modell für alle oder nur für bestimmte Berufe?"
+        }
+      ],
+      "points": [
+        "Äußern Sie Ihre Meinung zur Vier-Tage-Woche.",
+        "Nennen Sie Gründe, warum viele Betriebe sie noch nicht eingeführt haben.",
+        "Beschreiben Sie eine andere Möglichkeit, die Arbeitszeit flexibler zu gestalten.",
+        "Nennen Sie Vorteile einer kürzeren Arbeitswoche für die Gesellschaft."
+      ]
+    },
+    {
+      "ordre": 2,
+      "partie": 2,
+      "titre": "Teil 2",
+      "consigne": "Sie haben vor drei Monaten Ihr Masterstudium an einer Universität in Linz begonnen. Frau Seidel vom Büro für internationale Studierende möchte das Begrüßungsprogramm für neue Studierende aus dem Ausland verbessern und bittet um Rückmeldungen (siehe E-Mail). Schreiben Sie Frau Seidel eine E-Mail (circa 100 Wörter) und gehen Sie dabei auf die vier Punkte unten ein. Überlegen Sie sich eine passende Reihenfolge der Punkte und vergessen Sie Anrede und Gruß nicht. (Aide : e-mail formel d'environ 100 mots à la responsable du bureau des étudiants internationaux : remerciez-la pour l'aide reçue, décrivez une difficulté du début, proposez une amélioration pour les nouveaux étudiants et demandez poliment des informations sur un cours d'allemand de niveau avancé. Ton poli, avec « Sie » et « Sehr geehrte Frau Seidel ».)",
+      "documents": [
+        {
+          "titre": "E-Mail von Frau Seidel",
+          "texte": "Liebe internationale Studierende,\nSie sind nun seit einigen Wochen bei uns in Linz. Wir möchten unser Begrüßungsprogramm für das nächste Semester verbessern und brauchen dafür Ihre Erfahrungen: Was hat Ihnen am Anfang geholfen, was war schwierig, und was sollten wir anders machen? Schreiben Sie mir gern bis Ende des Monats.\nMit freundlichen Grüßen\nMag. Sabine Seidel\nBüro für internationale Studierende"
+        }
+      ],
+      "points": [
+        "Bedanken Sie sich für die Unterstützung in den ersten Wochen.",
+        "Beschreiben Sie eine Schwierigkeit, die Sie am Anfang hatten.",
+        "Machen Sie einen Vorschlag, wie man neuen Studierenden aus dem Ausland besser helfen könnte.",
+        "Bitten Sie um Informationen über einen Deutschkurs für Fortgeschrittene an der Universität."
+      ]
+    }
+  ]
+}

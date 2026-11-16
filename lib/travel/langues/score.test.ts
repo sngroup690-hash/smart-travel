@@ -136,7 +136,8 @@ describe("estimation sur l'échelle du TCF", () => {
     expect(estimer(tcf, ce, bilan({ A1: 4, A2: 6, B1: 9, B2: 7, C1: 2 }))).not.toBeNull();
     const partiel: Bilan = { total: 10, repondues: 10, justes: 8, parNiveau: { A1: { total: 4, justes: 4 }, A2: { total: 6, justes: 4 } }, parPartie: {}, parCompetence: {} };
     expect(estimer(tcf, ce, partiel)).toBeNull();
-    expect(estimer(tcf, ficheEpreuve("TCF_CANADA", "CO")!, bilan({ A1: 4 }))).toBeNull();
+    expect(estimer(tcf, ficheEpreuve("TCF_CANADA", "EE")!, bilan({ A1: 4 }))).toBeNull();
+    expect(estimer(tcf, ficheEpreuve("TCF_CANADA", "CO")!, bilan({ A1: 4 }))).not.toBeNull();
   });
 });
 
@@ -160,6 +161,13 @@ describe("estimation en points du Goethe-Zertifikat A1", () => {
     expect(estimer(goethe, lesen, points(7))).toMatchObject({ verdict: "en-dessous" });
     expect(estimer(goethe, lesen, points(0))).toMatchObject({ pointsMin: 0, pointsMax: 1.7, verdict: "en-dessous" });
     expect(estimer(goethe, lesen, points(15))).toMatchObject({ pointsMin: 23.2, pointsMax: 24.9, verdict: "au-dessus" });
+  });
+
+  it("ramène les 30 questions du B1 et du B2 sur 100 points, réussite à 18 bonnes réponses", () => {
+    const regle = { type: "points" as const, sur: 100, seuil: 0.6, niveau: "B1" as const };
+    expect(estimerPoints(regle, 18, 30)).toMatchObject({ pointsMin: 57, pointsMax: 63, pointsSur: 100, bonnesPourSeuil: 18, verdict: "autour" });
+    expect(estimerPoints(regle, 30, 30)).toMatchObject({ pointsMin: 97, pointsMax: 100, verdict: "au-dessus" });
+    expect(ecrireFourchette(estimerPoints(regle, 24, 30))).toBe("entre 77 et 83 points sur 100");
   });
 
   it("reste un calcul de points simple", () => {

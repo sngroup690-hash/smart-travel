@@ -66,7 +66,7 @@ export function Academie() {
           <GraduationCap aria-hidden size={16} /> Académie de langues
         </p>
         <h1 className="titre-lueur text-[24px]">Préparez votre test de langue</h1>
-        <p className="mt-1 text-petit text-ink-muted">Entraînement corrigé, examen blanc minuté et révision de vos erreurs, au format exact de chaque examen.</p>
+        <p className="mt-1 text-petit text-ink-muted">Les quatre épreuves de chaque examen, au format exact : lecture, écoute, écrit et oral. Entraînement corrigé, examen blanc minuté, révision de vos erreurs, et correction de l&apos;écrit et de l&apos;oral sur la grille officielle.</p>
       </div>
 
       {/* L'autre porte de l'académie : apprendre la langue en jouant, selon ses goûts (les tests, eux, ne changent pas). */}
@@ -87,18 +87,19 @@ export function Academie() {
         </Carte>
       ) : null}
 
-      {catalogue?.acces === "EXPIRE" ? (
+      {catalogue && !catalogue.complet ? (
         <Carte phare className="flex flex-col gap-2">
           <p className="flex items-center gap-2 font-semibold text-ink">
-            <Lock aria-hidden size={18} className="text-yellow-500" /> Votre essai est terminé
+            <Lock aria-hidden size={18} className="text-yellow-500" /> {catalogue.acces === "EXPIRE" ? "Votre essai est terminé" : "Les langues complètes sont dans la formule Complet"}
           </p>
           <p className="text-petit text-ink-muted">
             Il vous reste l&apos;entraînement corrigé : <strong className="montant text-ink">{catalogue.entrainementJour} questions par jour</strong>
-            {catalogue.faitesAujourdhui > 0 ? ` (${Math.min(catalogue.faitesAujourdhui, catalogue.entrainementJour)} déjà faites aujourd'hui)` : ""}.
-            {catalogue.examensApresEssai > 0 ? "" : " Les examens blancs minutés sont réservés aux abonnés."}
+            {catalogue.faitesAujourdhui > 0 ? ` (${Math.min(catalogue.faitesAujourdhui, catalogue.entrainementJour)} déjà faites aujourd'hui)` : ""}
+            {catalogue.correctionsJour > 0 ? `, et ${catalogue.correctionsJour} correction${catalogue.correctionsJour > 1 ? "s" : ""} de l'écrit ou de l'oral par jour` : ""}.
+            {catalogue.examensApresEssai > 0 ? "" : " Les examens blancs minutés sont réservés à la formule Complet."}
           </p>
           <Link href="/abonnement" className="bouton-or inline-flex min-h-[46px] items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
-            S&apos;abonner
+            Voir la formule Complet
           </Link>
         </Carte>
       ) : null}

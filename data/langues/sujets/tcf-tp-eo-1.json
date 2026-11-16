@@ -1,0 +1,40 @@
+{
+  "examen": "TCF_TP",
+  "epreuve": "EO",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du TCF tout public (expression orale : entretien dirigé, interaction, point de vue, 12 minutes). Aucun document officiel n'est repris.",
+  "textes": [],
+  "questions": [],
+  "taches": [
+    {
+      "ordre": 1,
+      "partie": 1,
+      "titre": "Tâche 1",
+      "consigne": "Entretien dirigé, sans préparation (2 minutes). L'examinateur vous pose des questions sur vous : votre pays, votre famille, vos études, votre travail, vos loisirs et vos projets en France, en Belgique ou en Suisse. Répondez par des phrases complètes, donnez des détails et des exemples. Vous vouvoyez l'examinateur.",
+      "examinateur": {
+        "role": "Examinatrice du TCF tout public. Ton neutre et bienveillant, vouvoiement. Elle pose une seule question courte à la fois, écoute la réponse, puis relance ou passe à la question suivante. Elle parle peu : la personne doit parler au moins les trois quarts du temps. Elle ne corrige jamais les erreurs pendant l'échange, ne donne pas son propre avis et se contente de réactions brèves (« Très bien. », « D'accord. »). Elle arrête l'échange au bout de 2 minutes.",
+        "infos": "Questions à poser, une à la fois, dans cet ordre (sauter celles auxquelles la personne a déjà répondu) :\n1. Comment vous appelez-vous et d'où venez-vous ?\n2. Comment est votre région ? Qu'est-ce qu'un visiteur doit absolument y voir ?\n3. Parlez-moi de votre famille.\n4. Qu'avez-vous étudié ? Qu'est-ce que vous avez le plus aimé dans vos études ?\n5. Que faites-vous en ce moment : vous travaillez, vous étudiez ?\n6. Pourquoi apprenez-vous le français ? À quoi va vous servir ce test ?\n7. Dans quel pays voulez-vous vivre ou étudier : la France, la Belgique, la Suisse ? Pourquoi ce pays et cette ville ?\n8. Êtes-vous déjà allé(e) en Europe ? Sinon, qu'est-ce que vous imaginez de la vie là-bas ?\n9. Qu'est-ce que vous aimez faire le week-end ?\n10. Quel plat de votre pays aimeriez-vous faire découvrir à des amis européens ? Comment le prépare-t-on ?\n11. Quels sont vos projets pour les prochaines années ?\nRelances quand la réponse est trop courte (une seule à la fois) : « Pouvez-vous m'en dire un peu plus ? », « Pourquoi ? », « Par exemple ? », ou une question sur un détail que la personne vient de donner (« Vous avez parlé de votre frère : où vit-il ? »).\nSi la personne parle avec aisance : questions plus ouvertes (« Qu'est-ce qui vous fait le plus peur dans ce départ ? », « Qu'est-ce qui vous manquera le plus ? »).\nSi la personne ne comprend pas : reformuler la question plus simplement, une seule fois, puis passer à la suivante.\nAu bout de 2 minutes : « Merci beaucoup. Nous passons maintenant à la deuxième tâche. »",
+        "ouverture": "Bonjour et bienvenue. Pour commencer, pouvez-vous me dire comment vous vous appelez et d'où vous venez ?"
+      }
+    },
+    {
+      "ordre": 2,
+      "partie": 2,
+      "titre": "Tâche 2",
+      "consigne": "Vous habitez à Bruxelles et vous allez déménager à la fin du mois. Vous voulez louer une camionnette pour transporter vos meubles. Vous téléphonez à une agence de location pour obtenir toutes les informations utiles (véhicules, prix, conditions, réservation, etc.). Vous avez 2 minutes pour préparer vos questions, puis l'échange dure 3 minutes 30. C'est vous qui posez les questions ; l'examinateur joue le rôle de l'employé de l'agence.",
+      "examinateur": {
+        "role": "Thomas, employé de l'agence Location Saint-Gilles, à Bruxelles, répond au téléphone. Poli, efficace et serviable, il vouvoie la personne. Il répond seulement à la question posée, en une ou deux phrases, sans tout réciter d'un coup, pour que ce soit la personne qui mène l'échange et pose ses questions. Si une question est vague, il demande de préciser (« Vous déménagez un studio ou un appartement plus grand ? »). Si la personne ne dit plus rien, il demande : « Avez-vous d'autres questions ? ». À la fin, il propose de réserver tout de suite ou de rappeler, et prend congé poliment.",
+        "infos": "L'agence : Location Saint-Gilles, 112, avenue Fonsny, Bruxelles, à cinq minutes à pied de la gare du Midi. Ouvert du lundi au vendredi de 7 h 30 à 19 h et le samedi de 8 h à 17 h ; fermé le dimanche (retour possible le dimanche dans la boîte à clés, devant l'agence).\nVéhicules (tous avec le permis B, 3 places à l'avant) : petite camionnette de 9 m³ (un studio) ; camionnette de 12 m³ (un appartement d'une chambre) ; grand fourgon de 20 m³ avec hayon élévateur (un appartement de deux ou trois chambres).\nPrix TVA comprise, à la journée (24 heures, 100 km compris) : 59 € pour 9 m³, 75 € pour 12 m³, 99 € pour 20 m³. Demi-journée (de 8 h à 13 h ou de 14 h à 19 h, 50 km compris) : 39 €, 49 € et 65 €. Week-end (du samedi 8 h au lundi 9 h, 300 km compris) : 140 €, 170 € et 220 €. Kilomètre supplémentaire : 0,35 €.\nCaution : 800 €, bloqués sur une carte de crédit au nom du conducteur et débloqués dans les 5 jours après le retour s'il n'y a pas de dégât. Pas de caution en espèces ni par carte de débit.\nAssurance : comprise, avec une franchise de 1 200 € en cas d'accident. Option à 15 € par jour pour réduire la franchise à 250 €.\nConditions : avoir 21 ans au moins et le permis B depuis au moins 2 ans. Un permis étranger est accepté s'il est écrit en caractères latins ; sinon, il faut aussi un permis international. Documents : permis de conduire, pièce d'identité ou passeport, carte de crédit. Deuxième conducteur : 8 € par jour (mêmes conditions).\nCarburant : le véhicule part avec le plein et doit revenir avec le plein ; sinon, le carburant manquant est facturé 2,50 € le litre, plus 15 € de frais.\nRetard : 30 minutes de tolérance, puis 15 € par heure commencée.\nRéservation : en ligne, par téléphone ou à l'agence. Conseillée au moins une semaine à l'avance pour la fin du mois, période où tout le monde déménage. Annulation gratuite jusqu'à 48 heures avant ; après, 20 € sont retenus.\nMatériel en plus : diable 8 € par jour, couvertures de protection 2 € pièce, sangles prêtées gratuitement, cartons 2 € pièce (les cartons non utilisés et en bon état sont repris), rouleau de film plastique 6 €.\nL'agence ne propose pas de déménageurs.\nLes véhicules sont récents et peuvent circuler dans la zone de basses émissions de Bruxelles.\nSi une question porte sur un point qui n'est pas ici, répondre de façon vraisemblable et cohérente avec ces informations, ou proposer de vérifier et de rappeler.",
+        "ouverture": "Location Saint-Gilles, bonjour ! Thomas à l'appareil. Que puis-je faire pour vous ?"
+      }
+    },
+    {
+      "ordre": 3,
+      "partie": 3,
+      "titre": "Tâche 3",
+      "consigne": "Vous allez donner votre opinion sur la question suivante : « Les réseaux sociaux rapprochent-ils les gens ou, au contraire, les isolent-ils ? » Présentez votre point de vue de façon organisée, avec des arguments et des exemples tirés de votre vie (dans votre pays, en Europe ou ailleurs). Vous parlez seul(e), sans préparation, pendant 4 minutes 30."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "examen": "GOETHE_A2",
+  "epreuve": "SCHREIBEN",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du Goethe-Zertifikat A2, épreuve Schreiben (Teil 1 : SMS de 20 à 30 mots ; Teil 2 : courriel semi-officiel de 30 à 40 mots). Aucun document officiel n'est repris.",
+  "textes": [],
+  "questions": [],
+  "taches": [
+    {
+      "ordre": 1,
+      "partie": 1,
+      "titre": "Teil 1",
+      "consigne": "Sie sitzen im Zug von Hannover nach Frankfurt. Ihre Schwester Nadine holt Sie heute um 18 Uhr am Bahnhof ab. Aber Ihr Zug hat Verspätung. Schreiben Sie Nadine eine SMS: Warum kommen Sie später? Wann kommen Sie an? Machen Sie einen Vorschlag, wo Sie sich treffen. Schreiben Sie 20 bis 30 Wörter und schreiben Sie zu allen drei Punkten. (Aide : SMS de 20 à 30 mots à votre sœur : expliquez pourquoi vous arrivez plus tard, donnez votre nouvelle heure d'arrivée et proposez un endroit où vous retrouver.)",
+      "points": [
+        "Warum kommen Sie später?",
+        "Wann kommen Sie an?",
+        "Wo treffen Sie sich? Machen Sie einen Vorschlag."
+      ]
+    },
+    {
+      "ordre": 2,
+      "partie": 2,
+      "titre": "Teil 2",
+      "consigne": "Sie haben bei Frau Hofbauer in Graz ab dem 1. September ein Zimmer gemietet. Sie können aber erst am 4. September ankommen. Schreiben Sie Frau Hofbauer eine E-Mail: Entschuldigen Sie sich und erklären Sie, warum Sie später kommen. Schreiben Sie, wann genau Sie ankommen. Fragen Sie, wie Sie den Schlüssel bekommen. Schreiben Sie 30 bis 40 Wörter und schreiben Sie zu allen drei Punkten. Vergessen Sie die Anrede und den Gruß nicht. (Aide : e-mail poli de 30 à 40 mots, avec « Sie », à votre future logeuse à Graz : excusez-vous et expliquez votre retard, donnez le jour et l'heure de votre arrivée, demandez comment récupérer la clé. Commencez par « Liebe Frau Hofbauer, » ou « Sehr geehrte Frau Hofbauer, » et terminez par « Viele Grüße » ou « Mit freundlichen Grüßen ».)",
+      "points": [
+        "Entschuldigen Sie sich: Warum kommen Sie später?",
+        "Wann genau kommen Sie an? (Tag und Uhrzeit)",
+        "Fragen Sie: Wie bekommen Sie den Schlüssel?"
+      ]
+    }
+  ]
+}

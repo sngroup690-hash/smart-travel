@@ -12,7 +12,7 @@ export function DocumentALire({ texte, langue }: { texte: TextePassage; langue: 
     <div className="carte rounded-carte p-4" lang={langue}>
       {texte.genre ? <p className="mb-1 text-mention font-semibold uppercase tracking-wide text-green-700">{texte.genre}</p> : null}
       {texte.titre ? <p className="mb-2 font-titre text-[16px] font-semibold text-ink">{texte.titre}</p> : null}
-      <p className="whitespace-pre-line text-[16px] leading-relaxed text-ink">{texte.contenu}</p>
+      <p className="whitespace-pre-line text-[16px] leading-relaxed text-ink">{texte.contenu ?? ""}</p>
     </div>
   );
 }

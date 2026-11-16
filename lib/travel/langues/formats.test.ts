@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { compterMots, controlerSujet, type Sujet } from "./controle";
+import { controlerSujet, transcription, type Sujet } from "./controle";
 import { EXAMENS, MODULES, adresseExamen, examenDepuisAdresse, ficheEpreuve, ficheExamen, modulesPour } from "./formats";
 
 const RACINE = process.cwd();
@@ -31,6 +31,27 @@ describe("fiches de format", () => {
       for (const epreuve of examen.epreuves) {
         if (!epreuve.parties.length) continue;
         expect(epreuve.parties.reduce((s, p) => s + p.questions, 0), `${examen.code} ${epreuve.code}`).toBe(epreuve.questions);
+      }
+    }
+  });
+
+  it("donne à chaque épreuve soit un calcul de score, soit une grille d'expression", () => {
+    for (const examen of EXAMENS) {
+      for (const e of examen.epreuves) {
+        const ou = `${examen.code} ${e.code}`;
+        if (e.production) {
+          expect(e.notation, ou).toBeTruthy();
+          expect(e.parties.length, ou).toBe(e.questions);
+          if (e.notation?.type === "goethe") {
+            expect(e.notation.taches.map((t) => t.numero), ou).toEqual(e.parties.map((p) => p.numero));
+            const total = e.notation.taches.reduce((s, t) => s + t.criteres.reduce((x, c) => x + Math.max(...c.points), 0), 0);
+            if (e.notation.sur) expect(total, `${ou} : total des points`).toBe(e.notation.sur);
+          } else expect((e.criteres ?? []).length, ou).toBeGreaterThan(1);
+        } else {
+          expect(e.estimation, ou).toBeTruthy();
+          for (const p of e.parties) expect(p.choix ?? e.choix, `${ou} partie ${p.numero} : forme des choix`).toBeTruthy();
+          if (e.competence === "CO") for (const p of e.parties) expect(p.ecoutes ?? e.ecoutes, `${ou} partie ${p.numero} : écoutes`).toBeGreaterThan(0);
+        }
       }
     }
   });
@@ -111,23 +132,7 @@ describe("sujets originaux (data/langues/sujets)", () => {
     expect(cles).toContain("GOETHE_A1/LESEN");
   });
 
-  it("respecte le format exact de l'épreuve, avec une bonne réponse et une explication par choix", () => {
-    for (const { fichier, sujet } of sujets) {
-      expect(controlerSujet(sujet, ficheEpreuve(sujet.examen, sujet.epreuve)), fichier).toEqual([]);
-    }
-  });
-
-  it("fait grandir les textes du TCF avec le niveau", () => {
-    for (const { fichier, sujet } of sujets) {
-      if (sujet.examen !== "TCF_CANADA") continue;
-      const moyenne = (niveaux: string[]) => {
-        const mots = sujet.questions.filter((q) => niveaux.includes(q.niveau) && q.texte != null).map((q) => compterMots(sujet.textes.find((t) => t.ordre === q.texte)!.contenu));
-        return mots.reduce((s, m) => s + m, 0) / Math.max(1, mots.length);
-      };
-      expect(moyenne(["A1", "A2"]), `${fichier} débutant`).toBeLessThan(moyenne(["B1", "B2"]));
-      expect(moyenne(["B1", "B2"]), `${fichier} intermédiaire`).toBeLessThan(moyenne(["C1", "C2"]));
-    }
-  });
+  // Le contrôle complet de chaque fichier est dans sujets.test.ts (un essai par fichier).
 
   it("repère un sujet mal formé", () => {
     const fiche = ficheEpreuve("GOETHE_A1", "LESEN");
@@ -141,5 +146,35 @@ describe("sujets originaux (data/langues/sujets)", () => {
     expect(defauts).toContain("il manque l'explication");
     expect(defauts).toContain("niveau B2 au lieu de A1");
     expect(controlerSujet(faux, null)).toHaveLength(1);
+    const mauvaisesCles: Sujet = { ...faux, questions: [{ ...faux.questions[0], choix: [{ cle: "a", texte: "Richtig" }, { cle: "b", texte: "Falsch" }], bonne: "a", explications: { b: "Le texte dit le contraire." } }] };
+    expect(controlerSujet(mauvaisesCles, fiche).join(" | ")).toContain("les choix doivent être R, F");
+  });
+
+  it("repère une écoute et une tâche d'expression mal formées", () => {
+    const ecoute: Sujet = {
+      examen: "GOETHE_A1", epreuve: "HOEREN", numero: 9,
+      textes: [{ ordre: 1, audio: { accent: "fr-FR", repliques: [{ voix: "femme", texte: "Hallo <b>" }] } }],
+      questions: [{ ordre: 1, partie: 1, niveau: "A1", texte: null, enonce: "Was?", choix: [{ cle: "a", texte: "x" }, { cle: "b", texte: "y" }, { cle: "c", texte: "z" }], bonne: "a", explication: "Parce que le texte le dit.", explications: { b: "Ce n'est pas dit dans le texte.", c: "Ce n'est pas dit dans le texte." } }],
+    };
+    const d1 = controlerSujet(ecoute, ficheEpreuve("GOETHE_A1", "HOEREN")).join(" | ");
+    expect(d1).toContain("mauvaise langue");
+    expect(d1).toContain("signes qui ne se disent pas");
+    expect(d1).toContain("doit renvoyer à son enregistrement");
+    expect(d1).toContain("aucune question ne s'en sert");
+
+    const ecrit: Sujet = { examen: "GOETHE_A1", epreuve: "SCHREIBEN", numero: 9, textes: [], questions: [], taches: [{ ordre: 1, consigne: "Trop court." }] };
+    const d2 = controlerSujet(ecrit, ficheEpreuve("GOETHE_A1", "SCHREIBEN")).join(" | ");
+    expect(d2).toContain("1 tâches au lieu de 2");
+    expect(d2).toContain("consigne trop courte");
+    expect(d2).toContain("5 cases à remplir");
+
+    const oral: Sujet = { examen: "TEF_CANADA", epreuve: "EO", numero: 9, textes: [], questions: [], taches: [{ ordre: 1, consigne: "Vous téléphonez pour obtenir des renseignements sur cette annonce de location." }, { ordre: 2, consigne: "Vous présentez cette annonce à un ami pour le convaincre de venir avec vous." }] };
+    expect(controlerSujet(oral, ficheEpreuve("TEF_CANADA", "EO")).join(" | ")).toContain("rôle de l'examinateur");
+  });
+
+  it("écrit la transcription d'une écoute à partir des répliques", () => {
+    expect(transcription({ ordre: 1, audio: { accent: "fr-CA", repliques: [{ voix: "femme", texte: "Bonjour." }, { voix: "homme", texte: "Salut !" }] } })).toBe("— Bonjour.\n— Salut !");
+    expect(transcription({ ordre: 1, audio: { accent: "fr-CA", repliques: [{ voix: "femme", texte: "Attention." }, { voix: "femme", texte: "Le train part." }] } })).toBe("Attention.\nLe train part.");
+    expect(transcription({ ordre: 1, contenu: "Texte écrit." })).toBe("Texte écrit.");
   });
 });

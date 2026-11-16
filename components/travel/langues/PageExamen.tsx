@@ -24,17 +24,23 @@ function CarteEpreuve({
   ouverte,
   expire,
   examensApresEssai,
+  complet,
+  correctionsJour,
   enAction,
   surLancer,
 }: {
   examen: FicheExamen;
   epreuve: FicheEpreuve;
   ouverte: EpreuveOuverte | null;
+  /** Vrai sans la formule Complet (ni essai en cours). */
   expire: boolean;
   examensApresEssai: number;
+  complet: boolean;
+  correctionsJour: number;
   enAction: string | null;
   surLancer: (mode: Mode, partie: number | null) => void;
 }) {
+  const production = Boolean(epreuve.production);
   const jouable = ouverte !== null && ouverte.sujets > 0;
   const examenEnCours = ouverte?.enCours.find((p) => p.mode === "EXAMEN") ?? null;
   const examenFerme = expire && examensApresEssai <= 0 && !examenEnCours;
@@ -76,11 +82,14 @@ function CarteEpreuve({
               <Timer aria-hidden size={18} className="text-green-700" /> Examen blanc
             </p>
             <p className="text-petit text-ink-muted">
-              {epreuve.questions} questions en {ecrireDuree(epreuve.duree)}, comme le jour de l&apos;examen. Aucune aide pendant l&apos;épreuve : la correction complète arrive à la fin.
+              {production
+                ? `Les ${epreuve.questions} tâches en ${ecrireDuree(epreuve.duree)}, comme le jour de l'examen. À la fin, chaque tâche est corrigée sur la grille officielle et vous recevez une note estimée.`
+                : `${epreuve.questions} questions en ${ecrireDuree(epreuve.duree)}, comme le jour de l'examen. Aucune aide pendant l'épreuve : la correction complète arrive à la fin.`}
             </p>
+            {epreuve.production === "oral" ? <p className="text-mention text-ink-muted">Il faut un micro (celui du téléphone suffit) et un endroit calme. À l&apos;oral, chaque échange passe par l&apos;intelligence artificielle : comptez un peu plus que la durée officielle.</p> : null}
             {examenFerme ? (
               <Link href="/abonnement" className="bouton-or inline-flex min-h-[46px] items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
-                Réservé aux abonnés : s&apos;abonner
+                Réservé à la formule Complet
               </Link>
             ) : (
               <Bouton disabled={occupe} onClick={() => surLancer("EXAMEN", null)}>
@@ -94,8 +103,13 @@ function CarteEpreuve({
             <p className="flex items-center gap-2 text-[15px] font-semibold text-ink">
               <BookOpenCheck aria-hidden size={18} className="text-green-700" /> Entraînement corrigé
             </p>
-            <p className="text-petit text-ink-muted">Une question à la fois. Après chaque réponse : la bonne réponse, et pourquoi chacun des autres choix est faux.</p>
+            <p className="text-petit text-ink-muted">
+              {production
+                ? `Une tâche à la fois, sans minuteur. ${epreuve.production === "oral" ? "Vous parlez au micro" : "Vous écrivez"}, puis une intelligence artificielle corrige sur la grille officielle : vos erreurs, ce qui est réussi, et une version améliorée.`
+                : "Une question à la fois. Après chaque réponse : la bonne réponse, et pourquoi chacun des autres choix est faux."}
+            </p>
             {epreuve.partiesMaison ? <p className="text-mention text-ink-muted">Le découpage ci-dessous est le nôtre, pour s&apos;entraîner par niveau : l&apos;examen réel enchaîne les {epreuve.questions} questions.</p> : null}
+            {production && correctionsJour > 0 ? <p className="text-mention text-ink-muted">{correctionsJour} correction{correctionsJour > 1 ? "s" : ""} par jour{complet ? "" : " sans la formule Complet"}.</p> : null}
             <div className="flex flex-col gap-2">
               {epreuve.parties.map((p) => (
                 <button
@@ -109,17 +123,19 @@ function CarteEpreuve({
                     <span className="block text-[15px] font-semibold text-ink">{p.titre}</span>
                     <span className="block text-mention text-ink-muted">{p.detail}</span>
                   </span>
-                  <span className="montant shrink-0 text-mention text-ink-muted">{enAction === cle("ENTRAINEMENT", p.numero) ? "Un instant" : `${p.questions} questions`}</span>
+                  <span className="montant shrink-0 text-mention text-ink-muted">{enAction === cle("ENTRAINEMENT", p.numero) ? "Un instant" : production ? "1 tâche" : `${p.questions} questions`}</span>
                 </button>
               ))}
-              <Bouton variante="secondaire" disabled={occupe} onClick={() => surLancer("ENTRAINEMENT", null)}>
-                {enAction === cle("ENTRAINEMENT", null) ? "Un instant" : `Tout le sujet (${epreuve.questions} questions)`}
-              </Bouton>
+              {production ? null : (
+                <Bouton variante="secondaire" disabled={occupe} onClick={() => surLancer("ENTRAINEMENT", null)}>
+                  {enAction === cle("ENTRAINEMENT", null) ? "Un instant" : `Tout le sujet (${epreuve.questions} questions)`}
+                </Bouton>
+              )}
             </div>
           </div>
 
-          {/* Révision des erreurs */}
-          <div className="flex flex-col gap-2 rounded-champ border border-line p-3">
+          {/* Révision des erreurs (questions à choix seulement) */}
+          {production ? null : <div className="flex flex-col gap-2 rounded-champ border border-line p-3">
             <p className="flex items-center gap-2 text-[15px] font-semibold text-ink">
               <RotateCcw aria-hidden size={18} className="text-green-700" /> Révision des erreurs
             </p>
@@ -133,19 +149,22 @@ function CarteEpreuve({
                 {enAction === cle("REVISION", null) ? "Un instant" : `Revoir mes erreurs${ouverte.erreurs > 20 ? " (20 à la fois)" : ""}`}
               </Bouton>
             ) : null}
-          </div>
+          </div>}
 
           {ouverte.resultats.length ? (
             <div>
-              <p className="mb-1 text-petit font-semibold text-ink">Mes derniers examens blancs</p>
+              <p className="mb-1 text-petit font-semibold text-ink">{production ? "Mes dernières corrections" : "Mes derniers examens blancs"}</p>
               <ul className="flex flex-col gap-2">
                 {ouverte.resultats.map((r) => {
-                  const e = r.bilan ? estimer(examen, epreuve, r.bilan) : null;
+                  const e = r.bilan && !production ? estimer(examen, epreuve, r.bilan) : null;
                   return (
                     <li key={r.id}>
                       <Link href={`/langues/passage/${r.id}`} className="flex items-center justify-between gap-3 rounded-champ border border-line px-3 py-2 text-petit transition-colors hover:border-green-600">
                         <span className="min-w-0">
-                          <span className="block font-medium text-ink">{jour(r.termineLe)}{r.bilan ? ` · ${r.bilan.justes}/${r.bilan.total}` : ""}</span>
+                          <span className="block font-medium text-ink">
+                            {jour(r.termineLe)}
+                            {production ? ` · ${r.mode === "EXAMEN" ? "examen blanc" : "entraînement"}` : r.bilan ? ` · ${r.bilan.justes}/${r.bilan.total}` : ""}
+                          </span>
                           {e ? <span className="montant block text-mention text-ink-muted">Estimation : {ecrireFourchette(e)}{ecrireNclc(e) ? ` · ${ecrireNclc(e)}` : ecrireCecrl(e) ? ` · ${ecrireCecrl(e)}` : ""}</span> : null}
                         </span>
                         <span className="shrink-0 text-mention font-medium text-green-700">Voir la correction</span>
@@ -234,8 +253,10 @@ export function PageExamen({ examen }: { examen: FicheExamen }) {
               examen={examen}
               epreuve={epreuve}
               ouverte={catalogue?.epreuves.find((e) => e.examen === examen.code && e.epreuve === epreuve.code) ?? null}
-              expire={catalogue?.acces === "EXPIRE"}
+              expire={catalogue ? !catalogue.complet : false}
               examensApresEssai={catalogue?.examensApresEssai ?? 0}
+              complet={catalogue?.complet ?? true}
+              correctionsJour={catalogue?.correctionsJour ?? 0}
               enAction={enAction}
               surLancer={(mode, partie) => lancer(epreuve.code, mode, partie)}
             />

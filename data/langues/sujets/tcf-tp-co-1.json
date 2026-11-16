@@ -1,0 +1,903 @@
+{
+  "examen": "TCF_TP",
+  "epreuve": "CO",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du TCF tout public, compréhension orale (29 questions, 4 choix, une seule écoute, difficulté progressive). Aucun document officiel n'est repris.",
+  "textes": [
+    {
+      "ordre": 1,
+      "genre": "Annonce",
+      "titre": "Vous entendez cette annonce dans un supermarché, à Lille.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "femme", "texte": "Chers clients, bonjour. Notre magasin ferme dans quinze minutes, à vingt heures. Merci de vous diriger vers les caisses. Ce soir, les fruits et les légumes sont à moitié prix, au fond du magasin, à côté de la boulangerie. Merci, et bonne soirée." }
+        ]
+      }
+    },
+    {
+      "ordre": 2,
+      "genre": "Message sur répondeur",
+      "titre": "Vous écoutez votre messagerie, à Lyon.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "homme", "texte": "Salut Aminata, c'est Kevin. Je suis devant la bibliothèque de l'université, mais elle est fermée aujourd'hui. On travaille chez moi ? J'habite au trois, rue Pasteur, au deuxième étage. Apporte ton cahier de maths, s'il te plaît. À tout à l'heure." }
+        ]
+      }
+    },
+    {
+      "ordre": 3,
+      "genre": "Annonce",
+      "titre": "Vous entendez cette annonce dans une gare, à Toulouse.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "femme2", "texte": "Mesdames et messieurs, votre attention, s'il vous plaît. Le train à destination de Bordeaux, prévu à dix heures douze, partira avec environ vingt minutes de retard. Il partira bien de la voie trois. Nous vous prions de nous excuser pour ce retard." }
+        ]
+      }
+    },
+    {
+      "ordre": 4,
+      "genre": "Dialogue",
+      "titre": "Vous entendez cette conversation dans une pharmacie, à Liège.",
+      "audio": {
+        "accent": "fr-BE",
+        "repliques": [
+          { "voix": "femme", "texte": "Bonjour monsieur, je vous écoute." },
+          { "voix": "homme", "texte": "Bonjour madame. J'ai mal à la gorge depuis hier soir, et je tousse un peu." },
+          { "voix": "femme", "texte": "Vous avez de la fièvre ?" },
+          { "voix": "homme", "texte": "Non, je ne crois pas." },
+          { "voix": "femme", "texte": "Alors prenez ces pastilles : une toutes les trois heures, mais pas plus de six par jour. Si ça ne va pas mieux dans trois jours, allez voir un médecin." },
+          { "voix": "homme", "texte": "D'accord. Je vous dois combien ?" },
+          { "voix": "femme", "texte": "Six euros cinquante, s'il vous plaît." }
+        ]
+      }
+    },
+    {
+      "ordre": 5,
+      "genre": "Message sur répondeur",
+      "titre": "Vous écoutez votre messagerie. Vous cherchez un logement à Toulouse.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "femme", "texte": "Bonjour, ici Sandrine Lefèvre, de la résidence universitaire Les Tilleuls, à Toulouse. Je vous appelle pour votre demande de logement. Une chambre est libre à partir du premier septembre. Vous pouvez la visiter jeudi, à quatorze heures trente. Apportez votre pièce d'identité et votre attestation d'inscription à l'université. Si jeudi ne vous convient pas, rappelez-moi à l'accueil de la résidence, le matin, entre neuf heures et midi. Merci, au revoir." }
+        ]
+      }
+    },
+    {
+      "ordre": 6,
+      "genre": "Dialogue",
+      "titre": "Deux étudiants discutent à la cafétéria de l'université, à Genève.",
+      "audio": {
+        "accent": "fr-CH",
+        "repliques": [
+          { "voix": "femme", "texte": "Salut Ibrahim ! Alors, tu as trouvé un petit job, finalement ?" },
+          { "voix": "homme", "texte": "Oui, je travaille dans une boulangerie, près de la gare." },
+          { "voix": "femme", "texte": "Super ! Et tu travailles quand ?" },
+          { "voix": "homme", "texte": "Le samedi et le dimanche matin, de six heures à midi. C'est tôt, mais comme ça, j'ai mes après-midi libres pour réviser." },
+          { "voix": "femme", "texte": "Et c'est bien payé ?" },
+          { "voix": "homme", "texte": "Ça va, sans plus. Mais le patron est sympa : le dimanche, il me laisse emporter les croissants qui restent." }
+        ]
+      }
+    },
+    {
+      "ordre": 7,
+      "genre": "Annonce",
+      "titre": "Vous entendez cette annonce à l'aéroport de Bruxelles.",
+      "audio": {
+        "accent": "fr-BE",
+        "repliques": [
+          { "voix": "homme", "texte": "Mesdames et messieurs, les passagers du vol à destination de Douala, départ prévu à treize heures quarante, sont priés de se présenter à la porte B douze. L'embarquement commencera dans dix minutes. Les familles avec de jeunes enfants embarqueront en premier. Nous rappelons que chaque passager ne peut garder qu'un seul bagage en cabine. Merci." }
+        ]
+      }
+    },
+    {
+      "ordre": 8,
+      "genre": "Dialogue",
+      "titre": "Vous entendez cette conversation au service de la scolarité d'une université, à Lille.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "femme", "texte": "Bonjour, c'est pour quoi ?" },
+          { "voix": "homme", "texte": "Bonjour madame. J'ai perdu ma carte d'étudiant. Je voudrais en refaire une." },
+          { "voix": "femme", "texte": "D'accord. Vous avez une photo d'identité ?" },
+          { "voix": "homme", "texte": "Euh, non, pas sur moi." },
+          { "voix": "femme", "texte": "Ce n'est pas grave, on peut vous prendre en photo ici. La nouvelle carte coûte dix euros, seulement par carte bancaire." },
+          { "voix": "homme", "texte": "Pas de problème. Et je l'aurai quand ?" },
+          { "voix": "femme", "texte": "Tout de suite. Dans cinq minutes, c'est prêt." }
+        ]
+      }
+    },
+    {
+      "ordre": 9,
+      "genre": "Extrait de radio",
+      "titre": "Vous entendez ce flash d'information sur une radio de Lyon.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "homme", "texte": "Il est sept heures et demie, voici le point sur les transports à Lyon ce matin. Des travaux sur les rails perturbent la ligne B du métro jusqu'à dimanche soir. Au sud de la ville, sur quatre stations, aucune rame ne circule : des bus de remplacement passent toutes les cinq minutes, mais il faut compter un bon quart d'heure de plus pour le trajet. Si vous devez être à l'heure en cours ou au travail ce matin, mieux vaut donc partir plus tôt que d'habitude. Bonne nouvelle en revanche pour les cyclistes : pendant toute la durée des travaux, la première demi-heure des vélos en libre-service est gratuite. Sur la route, par contre, ça roule mal sur le périphérique nord, où un camion en panne bloque une voie depuis six heures. Prochain point à huit heures." }
+        ]
+      }
+    },
+    {
+      "ordre": 10,
+      "genre": "Dialogue",
+      "titre": "Deux colocataires discutent dans leur appartement, à Paris.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "femme2", "accent": "fr-CA", "texte": "Dis donc, Moussa, on a reçu la facture d'électricité. Cent vingt euros pour deux mois. C'est beaucoup plus que l'hiver passé." },
+          { "voix": "homme", "texte": "Cent vingt ? Ah oui, quand même. Désolé, Émilie, c'est sûrement à cause du radiateur de ma chambre. Je le laisse allumé toute la journée, même quand je suis en cours." },
+          { "voix": "femme2", "accent": "fr-CA", "texte": "Ben oui, ça doit être ça. Écoute, je te propose quelque chose : on continue à partager les factures moitié-moitié, mais à partir de maintenant, on éteint le chauffage quand on sort." },
+          { "voix": "homme", "texte": "D'accord, c'est juste. Mais pour cette facture-là, c'est normal que je paie un peu plus. Je mets soixante-dix euros, et toi cinquante, ça te va ?" },
+          { "voix": "femme2", "accent": "fr-CA", "texte": "T'es sûr ? Bon, d'accord, merci, c'est gentil. Par contre, n'oublie pas que c'est ton tour de faire l'épicerie cette semaine." },
+          { "voix": "homme", "texte": "Oui, oui, samedi matin, promis." }
+        ]
+      }
+    },
+    {
+      "ordre": 11,
+      "genre": "Message sur répondeur",
+      "titre": "Vous écoutez votre messagerie. Vous avez demandé un stage à Lausanne.",
+      "audio": {
+        "accent": "fr-CH",
+        "repliques": [
+          { "voix": "femme", "texte": "Bonjour monsieur Kamga, ici Nathalie Berset, du service du personnel du bureau d'architectes Morel et associés, à Lausanne. Je vous appelle au sujet de votre candidature pour notre stage de six mois. Votre dossier nous a beaucoup intéressés, et nous aimerions vous rencontrer. Je vous propose un entretien mardi prochain, à dix heures, dans nos bureaux de l'avenue de la Gare, au quatrième étage. Vous verrez le chef de projet et moi-même, pendant trois quarts d'heure environ. Si votre école vous a déjà envoyé votre convention de stage, apportez-en une copie ; sinon, ce n'est pas grave, nous la signerons plus tard. Merci de me confirmer votre présence par courriel avant vendredi midi. Je vous souhaite une très belle journée." }
+        ]
+      }
+    },
+    {
+      "ordre": 12,
+      "genre": "Interview",
+      "titre": "Vous écoutez une émission de radio, à Liège.",
+      "audio": {
+        "accent": "fr-BE",
+        "repliques": [
+          { "voix": "femme", "texte": "Dans notre série sur les étudiants venus de loin, nous recevons aujourd'hui Junior. Il est arrivé de Yaoundé il y a un an pour étudier l'informatique à Liège. Junior, qu'est-ce qui vous a le plus surpris en arrivant ?" },
+          { "voix": "homme", "texte": "Franchement, ce n'est pas le froid : ça, je m'y attendais. Non, c'est la manière de travailler. Au Cameroun, on avait surtout des cours magistraux : le professeur parlait, on prenait des notes. Ici, on doit beaucoup travailler seul, préparer des projets en groupe, et les professeurs nous demandent souvent notre avis. Les premières semaines, j'étais un peu perdu." },
+          { "voix": "femme", "texte": "Et comment vous vous en êtes sorti ?" },
+          { "voix": "homme", "texte": "Grâce au parrainage. L'université met chaque nouvel étudiant en contact avec un étudiant de deuxième année. Le mien, Thomas, m'a montré comment organiser mon travail, où trouver les bonnes salles, à qui poser mes questions. Et cette année, c'est moi qui suis le parrain d'un étudiant qui arrive de Dakar." }
+        ]
+      }
+    },
+    {
+      "ordre": 13,
+      "genre": "Dialogue",
+      "titre": "Vous entendez cette conversation à l'accueil d'une préfecture.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "homme", "texte": "Bonjour madame, vous avez un rendez-vous ?" },
+          { "voix": "femme", "texte": "Bonjour. Non, justement. Je voudrais renouveler mon titre de séjour étudiant, mais je n'arrive pas à prendre rendez-vous sur Internet. Il n'y a jamais de place." },
+          { "voix": "homme", "texte": "C'est normal, madame : pour les étudiants, ça ne se passe plus au guichet. Vous déposez votre demande directement en ligne, sans rendez-vous, sur le site de l'administration." },
+          { "voix": "femme", "texte": "Ah bon ? Je ne savais pas. Mon titre se termine le quinze mars, j'ai encore le temps ?" },
+          { "voix": "homme", "texte": "Oui, mais n'attendez pas le dernier moment. Préparez votre attestation d'inscription pour cette année, votre passeport et un justificatif de ressources, et faites-le dès cette semaine." },
+          { "voix": "femme", "texte": "Et si mon titre expire avant la réponse ?" },
+          { "voix": "homme", "texte": "Une fois votre demande déposée, vous recevez une attestation par courriel. Elle vous permet de rester en règle en attendant la décision." }
+        ]
+      }
+    },
+    {
+      "ordre": 14,
+      "genre": "Annonce",
+      "titre": "Vous assistez à la journée d'accueil des étudiants internationaux, à l'université de Toulouse.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "homme2", "texte": "Bonjour à toutes et à tous, et bienvenue à l'université. Quelques informations pratiques pour cette journée d'accueil des étudiants internationaux. Ce matin, jusqu'à midi, vous restez dans cet amphithéâtre : le service des relations internationales va vous présenter l'organisation des cours et des examens. À midi, un repas vous est offert au restaurant universitaire, juste en face. Gardez bien le ticket qu'on vous a donné à l'entrée : on vous le demandera à la caisse. Cet après-midi, à partir de quatorze heures, des étudiants bénévoles vous feront visiter le campus par petits groupes. Ceux qui cherchent encore un logement, ou qui n'ont pas encore ouvert de compte bancaire, pourront rencontrer nos conseillers dans le hall B, jusqu'à dix-sept heures. Et pour finir la journée, une soirée de bienvenue vous attend à la maison des étudiants, à partir de dix-neuf heures. Bonne journée à tous." }
+        ]
+      }
+    },
+    {
+      "ordre": 15,
+      "genre": "Dialogue",
+      "titre": "Vous entendez cette conversation dans un magasin, à Luxembourg.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "femme", "texte": "Kofi, tu as deux minutes ? C'est pour ton planning du mois prochain." },
+          { "voix": "homme", "texte": "Oui, bien sûr." },
+          { "voix": "femme", "texte": "Tu m'avais demandé de ne plus travailler le jeudi, à cause de tes cours. C'est noté, pas de souci. Par contre, j'aurais besoin de toi deux samedis de plus : le six et le vingt." },
+          { "voix": "homme", "texte": "Le six, ça me va. Le vingt, c'est plus compliqué : j'ai un examen le lundi d'après, et je comptais réviser tout le week-end." },
+          { "voix": "femme", "texte": "Je comprends. Et si tu venais seulement le matin, le vingt ? De huit heures à midi. L'après-midi, Clara pourrait te remplacer." },
+          { "voix": "homme", "texte": "Ah oui, comme ça, c'est possible. Merci." },
+          { "voix": "femme", "texte": "Parfait. Et n'oublie pas de passer au bureau avant vendredi pour signer l'avenant à ton contrat. Sinon, je ne pourrai pas te payer ces heures en plus." }
+        ]
+      }
+    },
+    {
+      "ordre": 16,
+      "genre": "Reportage radio",
+      "titre": "Vous écoutez un reportage à la radio, à Lille.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "homme", "texte": "À Lille, comme dans beaucoup de villes universitaires, trouver un logement à la rentrée relève parfois du parcours du combattant. Une association propose une solution originale : loger des étudiants chez des personnes âgées qui vivent seules. Nous avons rencontré Jeanne, quatre-vingt-un ans, et Fatoumata, vingt-deux ans, qui partagent un appartement près de la gare depuis septembre." },
+          { "voix": "femme", "texte": "Depuis la mort de mon mari, l'appartement était devenu bien silencieux. Mes enfants habitent loin, l'un à Marseille, l'autre à Nantes. Attention, hein, je ne cherchais pas une infirmière, je me débrouille très bien toute seule. Je voulais une présence, quelqu'un avec qui dîner de temps en temps." },
+          { "voix": "homme", "texte": "Et vous, Fatoumata, qu'est-ce qui vous a décidée ?" },
+          { "voix": "femme2", "texte": "Au départ, je ne vais pas mentir, c'était surtout le prix. Je verse juste une petite participation aux charges, alors que les studios du quartier dépassent les cinq cents euros par mois. En échange, je m'engage à être là le soir, trois jours par semaine. Mais aujourd'hui, ce n'est plus l'argent qui compte le plus. Jeanne m'a appris à faire la carbonade flamande, et moi, je lui ai appris à appeler ses petits-enfants en vidéo." },
+          { "voix": "homme", "texte": "Avant de signer quoi que ce soit, l'association organise une rencontre, puis un mois d'essai, pour vérifier que les deux colocataires s'entendent vraiment." }
+        ]
+      }
+    },
+    {
+      "ordre": 17,
+      "genre": "Débat radio",
+      "titre": "Vous écoutez un débat à la radio, à Lausanne.",
+      "audio": {
+        "accent": "fr-CH",
+        "repliques": [
+          { "voix": "femme", "texte": "Faut-il travailler pendant ses études ? Beaucoup d'étudiants n'ont pas le choix, et la question divise. Nous en parlons avec Pierre-Alain Favre, professeur d'économie, et Awa Sylla, qui préside une association d'étudiants. Monsieur Favre, vous êtes contre le travail étudiant ?" },
+          { "voix": "homme", "texte": "Pas du tout, au contraire. Quelques heures par semaine, c'est formateur : on apprend à s'organiser, on découvre le monde de l'entreprise. Mais au-delà d'une quinzaine d'heures, on le voit bien dans nos auditoires : les étudiants arrivent fatigués, ils manquent des cours, et leurs résultats baissent." },
+          { "voix": "femme2", "texte": "Là-dessus, je suis d'accord avec vous : le constat est juste. C'est la conclusion qui me gêne. Vous parlez comme si les étudiants travaillaient trop par choix. Or, quand votre loyer, ici, à Lausanne, mange déjà l'essentiel de votre budget, vous ne vous demandez pas si quinze heures, c'est raisonnable. Vous prenez les heures qu'on vous donne." },
+          { "voix": "homme", "texte": "Certes, mais dans ce cas, c'est le montant des bourses qu'il faut revoir, pas le travail en lui-même." },
+          { "voix": "femme2", "texte": "Eh bien, c'est exactement ce que nous demandons. Des bourses plus élevées, oui, mais aussi des horaires qui tiennent compte de ceux qui travaillent. Aujourd'hui, un étudiant qui commence son service à dix-huit heures ne peut tout simplement pas suivre un séminaire qui finit à dix-neuf heures." }
+        ]
+      }
+    },
+    {
+      "ordre": 18,
+      "genre": "Interview",
+      "titre": "Vous écoutez une émission de santé à la radio.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "homme", "texte": "Les partiels approchent, et avec eux, les nuits blanches. Le docteur Hélène Marchand est médecin au service de santé de l'université de Toulouse. Docteur, réviser la nuit, c'est une mauvaise idée ?" },
+          { "voix": "femme", "texte": "Oui, c'est un calcul perdant. Beaucoup d'étudiants pensent gagner du temps en dormant moins. Or, c'est pendant le sommeil que le cerveau trie et fixe ce qu'on a appris dans la journée. Quelqu'un qui révise jusqu'à quatre heures du matin la veille d'un examen aura peut-être lu plus de pages, mais il en retiendra moins, et il réfléchira moins bien le jour de l'épreuve." },
+          { "voix": "homme", "texte": "Alors, que conseillez-vous ?" },
+          { "voix": "femme", "texte": "D'abord, garder des horaires réguliers, même le week-end. Ensuite, poser le téléphone une heure avant de se coucher : la lumière des écrans retarde l'endormissement. Et puis, contrairement à une idée reçue, une sieste courte en début d'après-midi, vingt minutes au maximum, est plutôt bénéfique. C'est au-delà qu'on se réveille plus fatigué qu'avant. Enfin, on évite le café après seize heures. Et si le stress vous empêche de dormir plusieurs nuits de suite, venez nous voir : c'est notre travail, et vous n'êtes pas les seuls, loin de là." }
+        ]
+      }
+    },
+    {
+      "ordre": 19,
+      "genre": "Réunion de travail",
+      "titre": "Vous assistez à une réunion d'équipe dans une entreprise, à Bruxelles.",
+      "audio": {
+        "accent": "fr-BE",
+        "repliques": [
+          { "voix": "femme", "texte": "Bon, je vous ai réunis pour parler du télétravail. Comme vous le savez, l'essai de six mois s'est terminé fin septembre, et la direction a décidé de le garder, avec quelques changements. À partir de janvier, chacun pourra travailler de chez lui deux jours par semaine, au lieu d'un. Par contre, le mardi devient un jour de présence obligatoire pour toute l'équipe. Pendant l'essai, on s'est rendu compte que certains projets avançaient moins vite, tout simplement parce qu'on n'arrivait plus à se réunir." },
+          { "voix": "homme", "texte": "Et les deux jours de télétravail, on les choisit comme on veut ?" },
+          { "voix": "femme", "texte": "Oui, à condition de les noter dans l'agenda partagé au plus tard le vendredi de la semaine précédente. Et il faut toujours au moins deux personnes au bureau pour l'accueil des clients. Donc, si tout le monde choisit le lundi, il faudra vous arranger entre vous." },
+          { "voix": "femme2", "texte": "Et pour les frais ? Chez moi, avec le chauffage et la connexion, ça finit par coûter." },
+          { "voix": "femme", "texte": "C'est prévu. Ceux qui télétravaillent régulièrement recevront une indemnité chaque mois. Le montant vous sera communiqué par les ressources humaines la semaine prochaine." }
+        ]
+      }
+    },
+    {
+      "ordre": 20,
+      "genre": "Reportage radio",
+      "titre": "Vous écoutez un reportage dans une bibliothèque universitaire, à Paris.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "femme", "texte": "Il est vingt-deux heures, et la salle de lecture est encore pleine. Depuis la rentrée, cette bibliothèque universitaire du cinquième arrondissement reste ouverte jusqu'à minuit en semaine, et même le dimanche après-midi. C'est une expérience d'un an, que l'université évaluera en juin." },
+          { "voix": "homme", "texte": "Moi, je travaille dans un restaurant jusqu'à dix-neuf heures, alors avant, je ne pouvais jamais venir. Chez moi, on est quatre dans un deux-pièces, impossible de se concentrer. Ici, j'ai le calme, le chauffage, une bonne connexion. C'est devenu mon deuxième bureau." },
+          { "voix": "femme", "texte": "Pour ouvrir plus tard sans recruter de bibliothécaires, l'université emploie des étudiants, formés à l'accueil et au prêt des livres. Mais le projet ne fait pas l'unanimité. Une bibliothécaire, qui préfère rester anonyme, s'interroge." },
+          { "voix": "femme2", "texte": "On nous dit que c'est provisoire. Mais j'ai peur qu'à force, on finisse par se dire qu'on n'a plus besoin de professionnels pour faire tourner une bibliothèque. Les étudiants font très bien leur travail, là n'est pas la question. La question, c'est : qui aidera un lecteur à mener une vraie recherche documentaire, à vingt-trois heures ?" }
+        ]
+      }
+    },
+    {
+      "ordre": 21,
+      "genre": "Message sur répondeur",
+      "titre": "Vous écoutez votre messagerie. Vous quittez votre studio, à Genève.",
+      "audio": {
+        "accent": "fr-CH",
+        "repliques": [
+          { "voix": "homme", "texte": "Bonjour madame Mbarga, ici Laurent Chappuis, de la régie du Lac. Je vous appelle au sujet de l'état des lieux de sortie de votre studio, à la rue de Carouge. Nous l'avions fixé au trente juin, à neuf heures, mais le propriétaire ne pourra pas être présent ce jour-là. Je vous propose donc de l'avancer au vingt-huit, à la même heure. Si cela ne vous arrange pas, nous pouvons aussi le faire le trente, mais en fin de journée, à dix-sept heures. Pour votre garantie de loyer, je sais que vous vous faites du souci : rassurez-vous, elle vous sera rendue en entier si le studio est propre et sans dégâts, en dehors de l'usure normale, bien sûr. Le petit trou dans le mur de la cuisine dont vous m'avez parlé, vous pouvez tout à fait le reboucher vous-même : ce sera plus simple et moins cher que de faire venir un artisan. Pensez aussi à bien nettoyer le four : c'est souvent là-dessus que les propriétaires retiennent de l'argent. Et n'oubliez pas de rapporter les trois jeux de clés, y compris la clé de la cave. Rappelez-moi à la régie pour me dire quelle date vous convient. Bonne journée." }
+        ]
+      }
+    },
+    {
+      "ordre": 22,
+      "genre": "Exposé",
+      "titre": "Vous assistez au premier cours d'une matière, à l'université de Lyon.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "femme", "texte": "Avant de commencer, je voudrais vous expliquer comment vous serez évalués dans cette matière, parce que chaque année, des étudiants découvrent les règles trop tard. La note finale se compose de deux parties. D'abord, le contrôle continu, qui compte pour quarante pour cent : deux devoirs sur table, en octobre et en novembre, et un exposé en groupe. Ensuite, l'examen final, en janvier, qui compte pour soixante pour cent. Attention : une absence non justifiée à un devoir sur table, c'est zéro, sans discussion. En revanche, si vous êtes malade et que vous apportez un certificat médical dans les huit jours, vous pourrez passer une épreuve de remplacement. Pour l'exposé, c'est vous qui formez les groupes : trois ou quatre personnes, pas plus. Je noterai le travail du groupe, mais aussi la prise de parole de chacun. Quelqu'un qui reste muet pendant l'exposé n'aura donc pas la même note que les autres. Enfin, ceux d'entre vous qui ont un emploi à côté de leurs études peuvent demander une dispense de contrôle continu au secrétariat. Dans ce cas, c'est l'examen de janvier qui compte pour la totalité de la note." }
+        ]
+      }
+    },
+    {
+      "ordre": 23,
+      "genre": "Débat radio",
+      "titre": "Vous écoutez un débat à la radio, à Lyon, sur le logement des étudiants.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "homme", "texte": "Rentrée après rentrée, le constat est le même : à Lyon, les étudiants peinent à se loger, et beaucoup accusent les locations touristiques de courte durée. Pour en débattre, nous recevons Mathilde Rivière, sociologue spécialiste des questions urbaines, et Gérard Vasseur, qui loue deux appartements dans le centre. Mathilde Rivière, ces locations sont-elles responsables de la crise ?" },
+          { "voix": "femme", "texte": "Il faut être précis. Je ne dirai pas qu'elles en sont la cause unique : depuis des années, on ne construit pas assez de logements pour accueillir des étudiants toujours plus nombreux. Mais elles jouent un rôle d'accélérateur, et précisément là où la demande est la plus forte, dans les quartiers proches des facultés et des transports. Chaque studio qui passe à la location touristique, c'est un studio de moins pour un étudiant, et c'est une pression de plus sur les loyers de tous les autres." },
+          { "voix": "homme", "texte": "Gérard Vasseur, vous avez fait ce choix. Pourquoi ?" },
+          { "voix": "homme2", "texte": "Je vais vous répondre franchement. J'ai loué à des étudiants pendant quinze ans. Et puis, il y a eu deux années de loyers impayés, une procédure interminable, des frais d'avocat. Aujourd'hui, avec les touristes, je suis payé d'avance. Je ne suis pas un spéculateur : je suis quelqu'un qui a eu peur. Si demain on me garantit le paiement du loyer, je reloue à un étudiant sans hésiter." },
+          { "voix": "femme", "texte": "Et c'est là que le débat devient intéressant. Ce que décrit monsieur Vasseur, c'est un problème de confiance, pas de rentabilité. Or, des dispositifs publics de garantie existent déjà, mais ils sont très mal connus, des propriétaires comme des étudiants. Avant d'interdire, on pourrait peut-être commencer par informer." }
+        ]
+      }
+    },
+    {
+      "ordre": 24,
+      "genre": "Interview",
+      "titre": "Vous écoutez une interview à la radio, à Genève.",
+      "audio": {
+        "accent": "fr-CH",
+        "repliques": [
+          { "voix": "femme", "texte": "Lors d'un entretien d'embauche, on vous a peut-être déjà fait remarquer votre accent. Est-ce un handicap pour trouver du travail ? Nous en parlons avec Laure Benhamou, linguiste, qui étudie les discriminations liées à la façon de parler. Laure Benhamou, beaucoup de nos auditeurs aimeraient parler sans accent. Est-ce possible ?" },
+          { "voix": "femme2", "accent": "fr-FR", "texte": "Non, et pour une raison simple : ça n'existe pas. Tout le monde a un accent. Ce qu'on appelle parler sans accent, c'est en réalité parler avec l'accent d'un groupe que l'on considère comme la norme. En France, en général, c'est celui des milieux favorisés de la région parisienne, tel qu'on l'entend à la télévision. Le Genevois, le Marseillais, le Dakarois ou le Montréalais ne parlent pas un français moins correct : ils parlent un français qui a moins de prestige, ce qui n'est pas du tout la même chose." },
+          { "voix": "femme", "texte": "Mais concrètement, dans un recrutement, l'accent joue-t-il un rôle ?" },
+          { "voix": "femme2", "accent": "fr-FR", "texte": "Oui, et souvent sans que le recruteur s'en rende compte. Il croit juger la compétence, alors qu'en fait, il juge la familiarité. Une voix qui ressemble à la sienne lui paraît plus claire, plus sérieuse, plus fiable." },
+          { "voix": "femme", "texte": "Alors, que conseillez-vous aux personnes concernées ? De gommer leur accent ?" },
+          { "voix": "femme2", "accent": "fr-FR", "texte": "Ni le gommer à tout prix, ni le garder par principe. Ce qui compte, c'est d'être compris : bien articuler, ne pas parler trop vite, adapter son vocabulaire. Pour le reste, je dirais surtout : n'en faites pas une affaire de honte. Et je renverrais volontiers la question aux employeurs. Quand un poste exige de parler au public, qu'ils évaluent la clarté du message, pas sa conformité à un modèle." }
+        ]
+      }
+    },
+    {
+      "ordre": 25,
+      "genre": "Conférence",
+      "titre": "Vous assistez à une conférence sur les migrations d'étudiants et de diplômés, à Bruxelles.",
+      "audio": {
+        "accent": "fr-BE",
+        "repliques": [
+          { "voix": "homme", "texte": "On parle depuis longtemps de fuite des cerveaux. L'image est forte : un pays forme à grands frais des médecins, des ingénieurs, et ces diplômés partent exercer ailleurs. Pendant des décennies, ce fut la grille de lecture dominante, et elle n'était pas fausse. Mais elle repose sur une idée implicite : partir serait une perte définitive, que seul le retour pourrait compenser. Or, ce que nous observons aujourd'hui est plus complexe. Une ingénieure camerounaise installée à Bruxelles peut conseiller une entreprise de Douala, former à distance de jeunes développeurs, investir dans un projet au pays, sans jamais y retourner vivre. Les chercheurs ont forgé pour cela une autre expression : la circulation des compétences. On ne raisonne plus en termes de départ ou de retour, mais de réseaux, d'allers-retours, de liens maintenus." },
+          { "voix": "homme", "texte": "Je voudrais cependant mettre en garde contre un excès d'optimisme. Ce modèle suppose que l'on puisse circuler. Pour la personne qui dispose d'une double nationalité ou d'un titre de séjour stable, rien de plus simple : elle peut passer trois mois à Douala et revenir. Mais pour l'étudiant dont le visa dépend de son inscription, ou pour le travailleur dont le titre de séjour est lié à son employeur, quitter le territoire, même quelques semaines, c'est prendre le risque de ne pas pouvoir revenir. Paradoxalement, ce sont donc souvent les règles censées limiter l'installation durable qui figent les gens sur place, et qui empêchent cette circulation dont tout le monde, dans les discours, vante les mérites." }
+        ]
+      }
+    },
+    {
+      "ordre": 26,
+      "genre": "Reportage radio",
+      "titre": "Vous écoutez un reportage dans un atelier de réparation, à Lille.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "femme", "texte": "Un samedi par mois, la salle des fêtes de ce quartier de Lille se transforme en atelier. On y apporte un grille-pain qui ne chauffe plus, une lampe, un pantalon déchiré, et des bénévoles aident à les réparer, gratuitement. Marcel, ancien électricien, est là depuis le début." },
+          { "voix": "homme", "texte": "Le principe, c'est qu'on ne répare pas à votre place : on répare avec vous. Vous restez à côté, on démonte ensemble, je vous montre. La prochaine fois, peut-être que vous n'aurez plus besoin de nous. Et ça, pour moi, c'est la plus belle réussite." },
+          { "voix": "femme", "texte": "Et ça marche à tous les coups ?" },
+          { "voix": "homme", "texte": "Oh non. Une fois sur deux, à peu près. Il y a des appareils qu'on ne peut même pas ouvrir sans les casser. Mais vous savez, au fond, on ne répare pas que des grille-pain. Regardez la dame, là-bas, avec sa machine à coudre. Elle habite juste en face de l'immeuble du jeune homme qui l'aide. Ils se croisaient depuis dix ans sans se dire bonjour. Maintenant, il lui monte ses courses." },
+          { "voix": "femme", "texte": "Le jeune homme en question, c'est Yannick, étudiant en génie mécanique." },
+          { "voix": "homme2", "texte": "Au début, honnêtement, je venais pour pratiquer, et pour mon CV. Et puis je suis resté pour l'ambiance. Ici, personne ne regarde qui a fait des études et qui n'en a pas fait. On a un appareil en panne devant nous, et on cherche ensemble." }
+        ]
+      }
+    },
+    {
+      "ordre": 27,
+      "genre": "Émission de radio",
+      "titre": "Vous écoutez une émission de philosophie à la radio.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "homme", "texte": "Nous n'avons jamais eu autant d'outils pour gagner du temps : la machine à laver, le train rapide, le paiement sans contact, la réunion en visioconférence qui évite le déplacement. Et pourtant, nous courons. Agnès Morvan, vous êtes philosophe, et vous parlez dans votre dernier livre d'un paradoxe du temps gagné. De quoi s'agit-il ?" },
+          { "voix": "femme", "texte": "Le paradoxe est simple à énoncer, beaucoup moins à vivre. Chaque technique nous promet de libérer du temps, et chacune tient sa promesse, du moins sur le papier. Le problème, c'est que ce temps libéré ne reste jamais libre très longtemps. Il est aussitôt réinvesti. Prenez la visioconférence : elle supprime le trajet, c'est vrai. Mais comme il n'y a plus de trajet, on enchaîne les réunions sans pause, on en accepte trois là où on en aurait accepté une, et l'on finit la journée plus épuisé qu'avant. Le temps gagné n'a pas été perdu : il a été dépensé avant même qu'on ait eu le loisir de le regarder." },
+          { "voix": "homme", "texte": "On vous objectera que vous faites l'éloge de la lenteur, voire du retour en arrière." },
+          { "voix": "femme", "texte": "Je ne prêche pas le retour à la lessive au lavoir, rassurez-vous. Ce serait une nostalgie de confort, celle des gens qui n'ont jamais eu à frotter le linge à la main. Je dis autre chose. Le temps n'est pas une marchandise qu'on met de côté. Si personne ne décide de ce qu'on fait du temps gagné, la logique de l'efficacité en décidera à notre place, et elle a une réponse toute prête : en faire davantage. Le véritable luxe, aujourd'hui, ce n'est pas d'aller vite. C'est de pouvoir décider qu'une heure libérée restera vide." }
+        ]
+      }
+    },
+    {
+      "ordre": 28,
+      "genre": "Débat radio",
+      "titre": "Vous écoutez un débat à la radio, à Bruxelles.",
+      "audio": {
+        "accent": "fr-BE",
+        "repliques": [
+          { "voix": "femme", "texte": "Les applications de traduction automatique font aujourd'hui des progrès spectaculaires. Faut-il encore apprendre les langues étrangères ? Nous en débattons avec Thibault Desmet, ingénieur spécialisé en intelligence artificielle, et Geneviève Tremblay, interprète de conférence, installée à Bruxelles depuis vingt ans." },
+          { "voix": "homme", "texte": "Soyons lucides. Pour commander un repas, lire un contrat de location ou comprendre un médecin à l'étranger, la machine suffit déjà, et elle sera bientôt meilleure que la plupart des gens qui ont appris une langue pendant trois ans à l'école. Je ne dis pas que l'apprentissage va disparaître. Je dis qu'il deviendra un loisir, comme le latin ou le piano : quelque chose de beau, mais qui ne sera plus indispensable." },
+          { "voix": "femme2", "accent": "fr-CA", "texte": "Je ne vais pas vous contredire sur les performances : je les vois tous les jours, et elles m'impressionnent. Mais vous parlez de la langue comme d'un code. Vous avez un message dans une langue, vous voulez le même message dans une autre, et la machine fait le passage. Or, quand je parle à quelqu'un dans sa langue, je ne transmets pas seulement un message : je lui montre que j'ai fait l'effort d'aller vers lui. Et ça, aucune application ne peut le faire à ma place. La machine vous donnera toujours la réponse ; elle ne vous donnera jamais la conversation." },
+          { "voix": "homme", "texte": "C'est joliment dit, mais c'est un argument de privilégiée. Tout le monde n'a pas des années devant soi pour apprendre une langue." },
+          { "voix": "femme2", "accent": "fr-CA", "texte": "Justement. Je ne demande pas à chacun de devenir interprète. Je dis qu'il y a une différence entre comprendre un pays et y être compris. Quelqu'un qui arrive à Bruxelles avec son téléphone pourra régler toutes ses démarches. Mais le jour où il voudra faire rire un collègue, consoler une voisine ou défendre son idée en réunion, le téléphone restera dans sa poche." }
+        ]
+      }
+    },
+    {
+      "ordre": 29,
+      "genre": "Chronique radio",
+      "titre": "Vous écoutez la chronique d'humeur d'une radio, à Paris.",
+      "audio": {
+        "accent": "fr-FR",
+        "repliques": [
+          { "voix": "homme2", "texte": "Bonjour à toutes et à tous. Réjouissons-nous : l'administration se simplifie. On nous l'annonce chaque année, avec la régularité des marées, et cette année encore, la promesse a été tenue. Il n'y a plus de file d'attente devant les guichets, et pour cause : il n'y a presque plus de guichets. Plus besoin de poser une demi-journée de congé pour obtenir un document. Il suffit désormais d'un ordinateur, d'une connexion fiable, d'un scanner, d'une adresse électronique que l'on consulte, d'un mot de passe de douze caractères, dont une majuscule, un chiffre et un signe particulier, et d'un dimanche après-midi. Que demande le peuple ?" },
+          { "voix": "homme2", "texte": "Je plaisante à peine. Car la simplification est bien réelle, mais elle a un sens de circulation. Le travail qu'accomplissait hier un agent derrière son guichet, vérifier les pièces, repérer l'oubli, expliquer la case incompréhensible, n'a pas disparu : il a simplement changé de bureau. Il est désormais accompli, gratuitement et sans formation, par l'usager lui-même, qui découvre à vingt-trois heures qu'il lui manque un justificatif de moins de trois mois. On a appelé cela de la modernisation. On aurait pu l'appeler, plus honnêtement, de la sous-traitance." },
+          { "voix": "homme2", "texte": "Et pour ceux qui n'ont ni scanner ni dimanche libre, ni l'habitude des formulaires rédigés dans une langue qui n'est pas tout à fait la leur, on a tout prévu : un numéro d'assistance, joignable du lundi au vendredi, aux heures de bureau. C'est-à-dire précisément aux heures où l'on n'est pas devant son ordinateur, puisqu'on est soi-même au bureau. La boucle est bouclée. Franchement, on ne voit pas comment faire plus simple." }
+        ]
+      }
+    }
+  ],
+  "questions": [
+    {
+      "ordre": 1, "partie": 1, "niveau": "A1", "competence": "detail", "texte": 1,
+      "enonce": "À quelle heure le magasin ferme-t-il ?",
+      "choix": [
+        { "cle": "A", "texte": "À 19 h 45" },
+        { "cle": "B", "texte": "À 15 h" },
+        { "cle": "C", "texte": "À 20 h" },
+        { "cle": "D", "texte": "À 21 h" }
+      ],
+      "bonne": "C",
+      "explication": "L'annonce dit : « Notre magasin ferme dans quinze minutes, à vingt heures. »",
+      "explications": {
+        "A": "19 h 45, c'est le moment de l'annonce : le magasin ferme « dans quinze minutes », donc à 20 h.",
+        "B": "« Quinze » est le nombre de minutes avant la fermeture : « dans quinze minutes ».",
+        "D": "21 h n'est pas dit ; le magasin ferme « à vingt heures »."
+      }
+    },
+    {
+      "ordre": 2, "partie": 1, "niveau": "A1", "competence": "detail", "texte": 2,
+      "enonce": "Où Kevin propose-t-il de travailler ?",
+      "choix": [
+        { "cle": "A", "texte": "Chez lui" },
+        { "cle": "B", "texte": "À la bibliothèque" },
+        { "cle": "C", "texte": "Dans une salle de cours" },
+        { "cle": "D", "texte": "Chez Aminata" }
+      ],
+      "bonne": "A",
+      "explication": "Kevin dit : « On travaille chez moi ? J'habite au trois, rue Pasteur ». Il propose de travailler chez lui.",
+      "explications": {
+        "B": "La bibliothèque est « fermée aujourd'hui » : c'est pour cela que Kevin propose autre chose.",
+        "C": "Kevin ne parle pas de salle de cours ; il propose de travailler « chez moi ».",
+        "D": "Kevin dit « chez moi », donc chez lui, et pas chez Aminata, à qui il laisse le message."
+      }
+    },
+    {
+      "ordre": 3, "partie": 1, "niveau": "A1", "competence": "idee_generale", "texte": 3,
+      "enonce": "Quel est le problème du train pour Bordeaux ?",
+      "choix": [
+        { "cle": "A", "texte": "Il est annulé." },
+        { "cle": "B", "texte": "Il change de voie." },
+        { "cle": "C", "texte": "Il part plus tôt, à 10 h." },
+        { "cle": "D", "texte": "Il part environ vingt minutes plus tard." }
+      ],
+      "bonne": "D",
+      "explication": "L'annonce dit que le train « partira avec environ vingt minutes de retard ».",
+      "explications": {
+        "A": "Le train n'est pas annulé : il « partira », mais en retard.",
+        "B": "La voie ne change pas : « Il partira bien de la voie trois. »",
+        "C": "« Dix heures douze » est l'heure prévue ; le train part plus tard, pas plus tôt."
+      }
+    },
+    {
+      "ordre": 4, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 4,
+      "enonce": "Combien de pastilles l'homme peut-il prendre au maximum par jour ?",
+      "choix": [
+        { "cle": "A", "texte": "Trois" },
+        { "cle": "B", "texte": "Six" },
+        { "cle": "C", "texte": "Une" },
+        { "cle": "D", "texte": "Huit" }
+      ],
+      "bonne": "B",
+      "explication": "La pharmacienne dit : « une toutes les trois heures, mais pas plus de six par jour ».",
+      "explications": {
+        "A": "« Trois », ce sont les heures entre deux pastilles et les jours avant d'aller chez le médecin, pas le nombre de pastilles.",
+        "C": "« Une », c'est la quantité à chaque prise : « une toutes les trois heures ».",
+        "D": "Une pastille toutes les trois heures ferait huit par jour, mais la pharmacienne fixe une limite : « pas plus de six par jour »."
+      }
+    },
+    {
+      "ordre": 5, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 5,
+      "enonce": "Qu'est-ce qu'il faut apporter pour visiter la chambre ?",
+      "choix": [
+        { "cle": "A", "texte": "Une pièce d'identité et une attestation d'inscription" },
+        { "cle": "B", "texte": "Un justificatif de domicile" },
+        { "cle": "C", "texte": "Le premier mois de loyer" },
+        { "cle": "D", "texte": "Le formulaire de demande de logement" }
+      ],
+      "bonne": "A",
+      "explication": "Sandrine Lefèvre dit : « Apportez votre pièce d'identité et votre attestation d'inscription à l'université. »",
+      "explications": {
+        "B": "Le message ne demande pas de justificatif de domicile, seulement la pièce d'identité et l'attestation d'inscription.",
+        "C": "Le message ne parle ni d'argent ni de loyer.",
+        "D": "La « demande de logement » est la raison de l'appel ; on ne demande pas de l'apporter."
+      }
+    },
+    {
+      "ordre": 6, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 6,
+      "enonce": "Pourquoi Ibrahim aime-t-il ses horaires de travail ?",
+      "choix": [
+        { "cle": "A", "texte": "Il commence tard le matin." },
+        { "cle": "B", "texte": "Il ne travaille pas le week-end." },
+        { "cle": "C", "texte": "Il peut réviser l'après-midi." },
+        { "cle": "D", "texte": "Il gagne beaucoup d'argent." }
+      ],
+      "bonne": "C",
+      "explication": "Ibrahim dit : « comme ça, j'ai mes après-midi libres pour réviser ».",
+      "explications": {
+        "A": "C'est le contraire : il commence à six heures et dit lui-même « C'est tôt ».",
+        "B": "Il travaille justement le week-end : « Le samedi et le dimanche matin ».",
+        "D": "Pour le salaire, il répond « Ça va, sans plus » : ce n'est pas la raison."
+      }
+    },
+    {
+      "ordre": 7, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 7,
+      "enonce": "Que demande-t-on aux passagers du vol pour Douala ?",
+      "choix": [
+        { "cle": "A", "texte": "D'enregistrer leurs bagages au comptoir." },
+        { "cle": "B", "texte": "D'attendre, car le vol est retardé." },
+        { "cle": "C", "texte": "D'embarquer tout de suite." },
+        { "cle": "D", "texte": "D'aller à la porte B 12." }
+      ],
+      "bonne": "D",
+      "explication": "L'annonce dit que les passagers « sont priés de se présenter à la porte B douze ».",
+      "explications": {
+        "A": "L'annonce ne parle pas d'enregistrement ; elle rappelle seulement la règle d'« un seul bagage en cabine ».",
+        "B": "Aucun retard n'est annoncé : le « départ prévu à treize heures quarante » n'est pas modifié.",
+        "C": "L'embarquement « commencera dans dix minutes », pas tout de suite."
+      }
+    },
+    {
+      "ordre": 8, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 8,
+      "enonce": "Quand l'étudiant aura-t-il sa nouvelle carte ?",
+      "choix": [
+        { "cle": "A", "texte": "Dans dix jours" },
+        { "cle": "B", "texte": "Dans cinq minutes" },
+        { "cle": "C", "texte": "Demain, quand il apportera une photo" },
+        { "cle": "D", "texte": "La semaine prochaine, par la poste" }
+      ],
+      "bonne": "B",
+      "explication": "L'employée répond : « Tout de suite. Dans cinq minutes, c'est prêt. »",
+      "explications": {
+        "A": "« Dix », c'est le prix de la carte, « dix euros », pas un délai.",
+        "C": "Il n'a pas besoin de revenir avec une photo : « on peut vous prendre en photo ici ».",
+        "D": "La carte n'est pas envoyée par la poste ; elle est prête « tout de suite »."
+      }
+    },
+    {
+      "ordre": 9, "partie": 2, "niveau": "B1", "competence": "intention", "texte": 9,
+      "enonce": "Que conseille le journaliste aux personnes qui prennent la ligne B ce matin ?",
+      "choix": [
+        { "cle": "A", "texte": "Prendre le métro jusqu'au sud de la ville." },
+        { "cle": "B", "texte": "Prendre un vélo, gratuit pendant toute la journée." },
+        { "cle": "C", "texte": "Partir plus tôt que d'habitude." },
+        { "cle": "D", "texte": "Préférer les bus, plus rapides que le métro." }
+      ],
+      "bonne": "C",
+      "explication": "Le journaliste dit : « mieux vaut donc partir plus tôt que d'habitude », car avec les bus de remplacement, « il faut compter un bon quart d'heure de plus pour le trajet ».",
+      "explications": {
+        "A": "Au sud de la ville, justement, « aucune rame ne circule » sur quatre stations.",
+        "B": "Seule « la première demi-heure des vélos en libre-service est gratuite », pas toute la journée.",
+        "D": "Les bus passent souvent, mais le trajet est plus long : « un bon quart d'heure de plus »."
+      }
+    },
+    {
+      "ordre": 10, "partie": 2, "niveau": "B1", "competence": "detail", "texte": 10,
+      "enonce": "Comment Émilie et Moussa vont-ils payer cette facture ?",
+      "choix": [
+        { "cle": "A", "texte": "Moussa va payer un peu plus qu'Émilie." },
+        { "cle": "B", "texte": "Chacun va payer la moitié, comme d'habitude." },
+        { "cle": "C", "texte": "Émilie va payer toute la facture." },
+        { "cle": "D", "texte": "Moussa va payer toute la facture." }
+      ],
+      "bonne": "A",
+      "explication": "Moussa propose : « Je mets soixante-dix euros, et toi cinquante » ; Émilie accepte : « Bon, d'accord, merci ».",
+      "explications": {
+        "B": "Le partage « moitié-moitié » reste la règle pour la suite, mais « pour cette facture-là », Moussa paie plus.",
+        "C": "Émilie ne paie que cinquante euros sur cent vingt : « et toi cinquante ».",
+        "D": "Moussa paie soixante-dix euros, pas les cent vingt euros de la facture."
+      }
+    },
+    {
+      "ordre": 11, "partie": 2, "niveau": "B1", "competence": "detail", "texte": 11,
+      "enonce": "Que doit faire M. Kamga avant vendredi midi ?",
+      "choix": [
+        { "cle": "A", "texte": "Envoyer une copie de sa convention de stage." },
+        { "cle": "B", "texte": "Rappeler Mme Berset au téléphone." },
+        { "cle": "C", "texte": "Signer sa convention de stage." },
+        { "cle": "D", "texte": "Confirmer sa venue par courriel." }
+      ],
+      "bonne": "D",
+      "explication": "Mme Berset dit : « Merci de me confirmer votre présence par courriel avant vendredi midi. »",
+      "explications": {
+        "A": "La copie de la convention est à apporter à l'entretien, et seulement s'il l'a déjà : « sinon, ce n'est pas grave ».",
+        "B": "Mme Berset demande une réponse « par courriel », pas un appel.",
+        "C": "La convention sera signée plus tard : « nous la signerons plus tard »."
+      }
+    },
+    {
+      "ordre": 12, "partie": 2, "niveau": "B1", "competence": "detail", "texte": 12,
+      "enonce": "Qu'est-ce qui a le plus surpris Junior en arrivant à Liège ?",
+      "choix": [
+        { "cle": "A", "texte": "Le froid" },
+        { "cle": "B", "texte": "La façon de travailler à l'université" },
+        { "cle": "C", "texte": "Le grand nombre de cours magistraux" },
+        { "cle": "D", "texte": "L'aide apportée par les autres étudiants" }
+      ],
+      "bonne": "B",
+      "explication": "Junior répond : « Non, c'est la manière de travailler » : travailler seul, préparer des projets en groupe, donner son avis aux professeurs.",
+      "explications": {
+        "A": "Junior écarte cette idée : « ce n'est pas le froid : ça, je m'y attendais ».",
+        "C": "C'est au Cameroun qu'il avait « surtout des cours magistraux » ; à Liège, il travaille davantage seul et en groupe.",
+        "D": "Le parrainage l'a aidé ensuite (« Grâce au parrainage »), mais Junior ne le présente pas comme une surprise."
+      }
+    },
+    {
+      "ordre": 13, "partie": 2, "niveau": "B1", "competence": "idee_generale", "texte": 13,
+      "enonce": "Que doit faire Mme Diallo pour renouveler son titre de séjour ?",
+      "choix": [
+        { "cle": "A", "texte": "Prendre rendez-vous au guichet de la préfecture." },
+        { "cle": "B", "texte": "Attendre la fin de son titre, le 15 mars." },
+        { "cle": "C", "texte": "Revenir à la préfecture avec son passeport." },
+        { "cle": "D", "texte": "Déposer sa demande sur Internet, sans rendez-vous." }
+      ],
+      "bonne": "D",
+      "explication": "L'agent explique : « Vous déposez votre demande directement en ligne, sans rendez-vous, sur le site de l'administration. »",
+      "explications": {
+        "A": "Pour les étudiants, l'agent précise que « ça ne se passe plus au guichet ».",
+        "B": "L'agent lui dit au contraire : « n'attendez pas le dernier moment ».",
+        "C": "Le passeport fait partie des documents à préparer pour la demande en ligne ; l'agent ne lui demande pas de revenir."
+      }
+    },
+    {
+      "ordre": 14, "partie": 2, "niveau": "B1", "competence": "detail", "texte": 14,
+      "enonce": "À quoi sert le ticket donné à l'entrée ?",
+      "choix": [
+        { "cle": "A", "texte": "À obtenir le repas offert à midi." },
+        { "cle": "B", "texte": "À entrer à la soirée de bienvenue." },
+        { "cle": "C", "texte": "À participer à la visite du campus." },
+        { "cle": "D", "texte": "À rencontrer un conseiller dans le hall B." }
+      ],
+      "bonne": "A",
+      "explication": "Le repas de midi est « offert au restaurant universitaire », et pour le ticket, l'orateur précise : « on vous le demandera à la caisse ».",
+      "explications": {
+        "B": "Pour la soirée, l'annonce donne seulement le lieu et l'heure, « à partir de dix-neuf heures », sans parler de ticket.",
+        "C": "La visite se fait « par petits groupes » avec des étudiants bénévoles ; aucun ticket n'est demandé.",
+        "D": "Les conseillers du hall B reçoivent ceux qui cherchent un logement ou un compte bancaire ; le ticket n'est pas mentionné."
+      }
+    },
+    {
+      "ordre": 15, "partie": 2, "niveau": "B1", "competence": "detail", "texte": 15,
+      "enonce": "Que va faire Kofi le samedi 20 ?",
+      "choix": [
+        { "cle": "A", "texte": "Réviser toute la journée." },
+        { "cle": "B", "texte": "Travailler toute la journée." },
+        { "cle": "C", "texte": "Travailler seulement le matin." },
+        { "cle": "D", "texte": "Remplacer Clara l'après-midi." }
+      ],
+      "bonne": "C",
+      "explication": "La responsable propose : « Et si tu venais seulement le matin, le vingt ? De huit heures à midi. » Kofi accepte : « comme ça, c'est possible ».",
+      "explications": {
+        "A": "C'était son projet au départ (« je comptais réviser tout le week-end »), mais il accepte de travailler le matin.",
+        "B": "Il ne travaillera que « de huit heures à midi » ; l'après-midi, il sera remplacé.",
+        "D": "C'est l'inverse : c'est Clara qui « pourrait te remplacer » l'après-midi."
+      }
+    },
+    {
+      "ordre": 16, "partie": 3, "niveau": "B2", "competence": "idee_generale", "texte": 16,
+      "enonce": "Que dit Fatoumata de ses raisons d'habiter chez Jeanne ?",
+      "choix": [
+        { "cle": "A", "texte": "Elle est venue pour s'occuper d'une personne malade." },
+        { "cle": "B", "texte": "L'économie d'argent l'a d'abord attirée, mais elle compte moins aujourd'hui." },
+        { "cle": "C", "texte": "Elle compte partir dès qu'elle trouvera un studio dans le quartier." },
+        { "cle": "D", "texte": "Elle doit être présente tous les soirs en échange du logement." }
+      ],
+      "bonne": "B",
+      "explication": "Fatoumata dit : « Au départ, je ne vais pas mentir, c'était surtout le prix », puis : « aujourd'hui, ce n'est plus l'argent qui compte le plus ».",
+      "explications": {
+        "A": "Jeanne précise : « je ne cherchais pas une infirmière, je me débrouille très bien toute seule ».",
+        "C": "Fatoumata ne parle pas de partir ; elle cite les studios du quartier, qui « dépassent les cinq cents euros par mois », pour comparer les prix.",
+        "D": "Elle s'engage à être là le soir « trois jours par semaine », pas tous les soirs."
+      }
+    },
+    {
+      "ordre": 17, "partie": 3, "niveau": "B2", "competence": "implicite", "texte": 17,
+      "enonce": "Sur quel point Awa Sylla donne-t-elle raison au professeur ?",
+      "choix": [
+        { "cle": "A", "texte": "Trop d'heures de travail nuisent aux études." },
+        { "cle": "B", "texte": "Le travail étudiant devrait être limité par la loi." },
+        { "cle": "C", "texte": "Les étudiants choisissent librement leur nombre d'heures." },
+        { "cle": "D", "texte": "Les séminaires devraient finir plus tard le soir." }
+      ],
+      "bonne": "A",
+      "explication": "Le professeur constate qu'au-delà d'une quinzaine d'heures, « les étudiants arrivent fatigués, ils manquent des cours, et leurs résultats baissent ». Awa Sylla répond : « Là-dessus, je suis d'accord avec vous : le constat est juste. »",
+      "explications": {
+        "B": "Personne ne parle de loi ; le professeur trouve même que quelques heures par semaine, « c'est formateur ».",
+        "C": "Awa Sylla dit le contraire : « Vous prenez les heures qu'on vous donne. »",
+        "D": "Elle regrette au contraire qu'un séminaire « qui finit à dix-neuf heures » empêche les étudiants salariés d'y assister."
+      }
+    },
+    {
+      "ordre": 18, "partie": 3, "niveau": "B2", "competence": "detail", "texte": 18,
+      "enonce": "Que dit la docteure à propos de la sieste ?",
+      "choix": [
+        { "cle": "A", "texte": "Il vaut mieux l'éviter en période de révisions." },
+        { "cle": "B", "texte": "Elle doit durer au moins vingt minutes." },
+        { "cle": "C", "texte": "Elle peut remplacer une partie du sommeil de la nuit." },
+        { "cle": "D", "texte": "Elle est utile si elle reste courte." }
+      ],
+      "bonne": "D",
+      "explication": "La docteure dit : « une sieste courte en début d'après-midi, vingt minutes au maximum, est plutôt bénéfique ».",
+      "explications": {
+        "A": "Elle dit au contraire que, « contrairement à une idée reçue », une sieste courte « est plutôt bénéfique ».",
+        "B": "Vingt minutes est un maximum, pas un minimum : « vingt minutes au maximum ». Au-delà, « on se réveille plus fatigué qu'avant ».",
+        "C": "Elle ne dit pas cela ; elle insiste sur le sommeil, pendant lequel « le cerveau trie et fixe ce qu'on a appris »."
+      }
+    },
+    {
+      "ordre": 19, "partie": 3, "niveau": "B2", "competence": "detail", "texte": 19,
+      "enonce": "Pourquoi le mardi devient-il un jour de présence obligatoire ?",
+      "choix": [
+        { "cle": "A", "texte": "Parce que les clients viennent surtout le mardi." },
+        { "cle": "B", "texte": "Parce que l'essai de télétravail a été un échec." },
+        { "cle": "C", "texte": "Parce que le manque de réunions a ralenti certains projets." },
+        { "cle": "D", "texte": "Parce que l'agenda partagé est mis à jour ce jour-là." }
+      ],
+      "bonne": "C",
+      "explication": "La directrice explique : « certains projets avançaient moins vite, tout simplement parce qu'on n'arrivait plus à se réunir ».",
+      "explications": {
+        "A": "Pour l'accueil des clients, il faut « toujours au moins deux personnes au bureau », chaque jour et pas spécialement le mardi.",
+        "B": "L'essai n'a pas échoué : « la direction a décidé de le garder », et même de passer à deux jours.",
+        "D": "L'agenda doit être rempli « au plus tard le vendredi de la semaine précédente »."
+      }
+    },
+    {
+      "ordre": 20, "partie": 3, "niveau": "B2", "competence": "implicite", "texte": 20,
+      "enonce": "Qu'est-ce qui inquiète la bibliothécaire ?",
+      "choix": [
+        { "cle": "A", "texte": "Que les étudiants employés fassent mal leur travail." },
+        { "cle": "B", "texte": "Que les bibliothécaires de métier soient peu à peu jugés inutiles." },
+        { "cle": "C", "texte": "Que la bibliothèque ferme définitivement en juin." },
+        { "cle": "D", "texte": "Que les lecteurs fassent trop de bruit le soir." }
+      ],
+      "bonne": "B",
+      "explication": "Elle craint « qu'à force, on finisse par se dire qu'on n'a plus besoin de professionnels pour faire tourner une bibliothèque ».",
+      "explications": {
+        "A": "Elle dit le contraire : « Les étudiants font très bien leur travail, là n'est pas la question. »",
+        "C": "En juin, l'université « évaluera » l'expérience ; personne ne parle de fermeture.",
+        "D": "Le bruit n'est pas évoqué ; l'étudiant parle même du « calme » de la bibliothèque."
+      }
+    },
+    {
+      "ordre": 21, "partie": 3, "niveau": "B2", "competence": "detail", "texte": 21,
+      "enonce": "Que conseille M. Chappuis à Mme Mbarga ?",
+      "choix": [
+        { "cle": "A", "texte": "Reboucher elle-même le trou du mur de la cuisine." },
+        { "cle": "B", "texte": "Faire réparer la cuisine par un artisan." },
+        { "cle": "C", "texte": "Garder un jeu de clés jusqu'au remboursement de la garantie." },
+        { "cle": "D", "texte": "Maintenir l'état des lieux au 30 juin à 9 h." }
+      ],
+      "bonne": "A",
+      "explication": "M. Chappuis dit : « vous pouvez tout à fait le reboucher vous-même : ce sera plus simple et moins cher que de faire venir un artisan ».",
+      "explications": {
+        "B": "C'est l'inverse : il juge plus simple et moins cher qu'elle le fasse elle-même plutôt « que de faire venir un artisan ».",
+        "C": "Elle doit rapporter « les trois jeux de clés, y compris la clé de la cave ».",
+        "D": "Ce rendez-vous n'est plus possible : « le propriétaire ne pourra pas être présent ce jour-là ». Le trente, il ne reste que dix-sept heures."
+      }
+    },
+    {
+      "ordre": 22, "partie": 3, "niveau": "B2", "competence": "detail", "texte": 22,
+      "enonce": "Comment sera noté un étudiant salarié qui obtient une dispense ?",
+      "choix": [
+        { "cle": "A", "texte": "Par une épreuve de remplacement." },
+        { "cle": "B", "texte": "Uniquement sur l'exposé en groupe." },
+        { "cle": "C", "texte": "Par l'examen final, qui compte pour 60 % de la note." },
+        { "cle": "D", "texte": "Uniquement par l'examen de janvier." }
+      ],
+      "bonne": "D",
+      "explication": "L'enseignante précise : « Dans ce cas, c'est l'examen de janvier qui compte pour la totalité de la note. »",
+      "explications": {
+        "A": "L'épreuve de remplacement concerne l'étudiant malade qui apporte « un certificat médical dans les huit jours ».",
+        "B": "L'exposé fait partie du contrôle continu, dont l'étudiant salarié est justement dispensé.",
+        "C": "« Soixante pour cent », c'est le poids de l'examen pour les autres étudiants ; avec la dispense, il compte pour « la totalité de la note »."
+      }
+    },
+    {
+      "ordre": 23, "partie": 4, "niveau": "C1", "competence": "idee_generale", "texte": 23,
+      "enonce": "Quelle est la position de la sociologue sur les locations touristiques ?",
+      "choix": [
+        { "cle": "A", "texte": "Elles sont la principale cause du manque de logements étudiants." },
+        { "cle": "B", "texte": "Elles n'ont aucun effet sur le niveau des loyers." },
+        { "cle": "C", "texte": "Elles aggravent la crise sans en être la seule cause." },
+        { "cle": "D", "texte": "Elles devraient être interdites près des facultés." }
+      ],
+      "bonne": "C",
+      "explication": "Elle dit : « Je ne dirai pas qu'elles en sont la cause unique », puis : « elles jouent un rôle d'accélérateur ».",
+      "explications": {
+        "A": "Elle refuse justement d'en faire la cause unique et rappelle qu'« on ne construit pas assez de logements ».",
+        "B": "Elle affirme le contraire : chaque studio touristique ajoute « une pression de plus sur les loyers de tous les autres ».",
+        "D": "Elle propose plutôt d'informer : « Avant d'interdire, on pourrait peut-être commencer par informer. »"
+      }
+    },
+    {
+      "ordre": 24, "partie": 4, "niveau": "C1", "competence": "vocabulaire", "texte": 24,
+      "enonce": "Selon la linguiste, que signifie en réalité « parler sans accent » ?",
+      "choix": [
+        { "cle": "A", "texte": "Parler un français plus correct grammaticalement." },
+        { "cle": "B", "texte": "Parler avec l'accent d'un groupe considéré comme la norme." },
+        { "cle": "C", "texte": "Parler lentement et bien articuler pour être compris." },
+        { "cle": "D", "texte": "Avoir perdu tout accent grâce à un long entraînement." }
+      ],
+      "bonne": "B",
+      "explication": "La linguiste explique que parler sans accent, « c'est en réalité parler avec l'accent d'un groupe que l'on considère comme la norme ».",
+      "explications": {
+        "A": "Pour elle, les autres accents ne correspondent pas à « un français moins correct », mais à un français « qui a moins de prestige ».",
+        "C": "Bien articuler et ne pas parler trop vite, c'est son conseil pour « être compris », pas la définition de parler sans accent.",
+        "D": "Pour elle, c'est impossible : « ça n'existe pas. Tout le monde a un accent. »"
+      }
+    },
+    {
+      "ordre": 25, "partie": 4, "niveau": "C1", "competence": "intention", "texte": 25,
+      "enonce": "Quelle réserve le conférencier exprime-t-il à propos de la « circulation des compétences » ?",
+      "choix": [
+        { "cle": "A", "texte": "Elle profite surtout aux pays d'origine des diplômés." },
+        { "cle": "B", "texte": "Elle n'existe que dans les discours officiels." },
+        { "cle": "C", "texte": "Elle a fait disparaître la fuite des cerveaux." },
+        { "cle": "D", "texte": "Elle suppose une liberté de déplacement dont tous ne disposent pas." }
+      ],
+      "bonne": "D",
+      "explication": "Il prévient : « Ce modèle suppose que l'on puisse circuler. » C'est simple pour qui a « un titre de séjour stable », mais pour l'étudiant ou le travailleur dont le titre dépend de l'inscription ou de l'employeur, partir, « c'est prendre le risque de ne pas pouvoir revenir ».",
+      "explications": {
+        "A": "Le conférencier ne dit pas qui en profite le plus ; sa réserve porte sur ceux qui ne peuvent pas circuler.",
+        "B": "Il évoque les discours où tout le monde en « vante les mérites », mais il décrit aussi un cas réel : l'ingénieure de Bruxelles qui peut « conseiller une entreprise de Douala ».",
+        "C": "Il ne dit pas que la fuite des cerveaux a disparu ; cette lecture « n'était pas fausse », mais la réalité est devenue « plus complexe »."
+      }
+    },
+    {
+      "ordre": 26, "partie": 4, "niveau": "C1", "competence": "implicite", "texte": 26,
+      "enonce": "Que veut dire Marcel quand il affirme qu'on « ne répare pas que des grille-pain » ?",
+      "choix": [
+        { "cle": "A", "texte": "L'atelier crée aussi des liens entre les habitants." },
+        { "cle": "B", "texte": "L'atelier se spécialise désormais dans les machines à coudre." },
+        { "cle": "C", "texte": "L'atelier accepte des appareils de plus en plus complexes." },
+        { "cle": "D", "texte": "L'atelier aide surtout les étudiants à enrichir leur CV." }
+      ],
+      "bonne": "A",
+      "explication": "Juste après, Marcel raconte que deux voisins « se croisaient depuis dix ans sans se dire bonjour » et que, maintenant, le jeune homme « lui monte ses courses » : l'atelier répare aussi les relations entre voisins.",
+      "explications": {
+        "B": "La machine à coudre n'est qu'un exemple d'objet apporté ; elle sert à introduire l'histoire des deux voisins.",
+        "C": "Marcel dit au contraire qu'il y a des appareils « qu'on ne peut même pas ouvrir sans les casser ».",
+        "D": "Le CV, c'est la raison de départ de Yannick (« pour mon CV »), pas le sens de la phrase de Marcel."
+      }
+    },
+    {
+      "ordre": 27, "partie": 4, "niveau": "C2", "competence": "idee_generale", "texte": 27,
+      "enonce": "Quelle est l'idée principale de la philosophe ?",
+      "choix": [
+        { "cle": "A", "texte": "Les techniques modernes nous font en réalité perdre du temps." },
+        { "cle": "B", "texte": "Il faudrait renoncer à certaines machines pour retrouver du temps." },
+        { "cle": "C", "texte": "Le temps libéré par les techniques est aussitôt absorbé par de nouvelles tâches." },
+        { "cle": "D", "texte": "La lenteur est préférable à la vitesse dans toutes nos activités." }
+      ],
+      "bonne": "C",
+      "explication": "La philosophe dit que le temps libéré « ne reste jamais libre très longtemps. Il est aussitôt réinvesti », et que, si personne ne décide, l'efficacité répond : « en faire davantage ».",
+      "explications": {
+        "A": "Elle précise : « Le temps gagné n'a pas été perdu : il a été dépensé ». Les techniques tiennent leur promesse, « du moins sur le papier ».",
+        "B": "Elle s'en défend : « Je ne prêche pas le retour à la lessive au lavoir, rassurez-vous. »",
+        "D": "À l'animateur qui lui parle d'« éloge de la lenteur », elle répond : « Je dis autre chose. » Le luxe, pour elle, est de « pouvoir décider qu'une heure libérée restera vide »."
+      }
+    },
+    {
+      "ordre": 28, "partie": 4, "niveau": "C2", "competence": "implicite", "texte": 28,
+      "enonce": "Que veut dire l'interprète par « La machine vous donnera toujours la réponse ; elle ne vous donnera jamais la conversation » ?",
+      "choix": [
+        { "cle": "A", "texte": "Les traductions automatiques restent souvent inexactes." },
+        { "cle": "B", "texte": "Comprendre un message ne suffit pas à créer une relation avec quelqu'un." },
+        { "cle": "C", "texte": "Les applications ne savent pas encore traduire les questions." },
+        { "cle": "D", "texte": "Il faut connaître les langues pour vérifier le travail des machines." }
+      ],
+      "bonne": "B",
+      "explication": "Pour l'interprète, parler la langue de l'autre, c'est lui montrer « que j'ai fait l'effort d'aller vers lui », et « aucune application ne peut le faire à ma place » : la machine transmet l'information, pas le lien.",
+      "explications": {
+        "A": "Elle reconnaît au contraire les performances des machines : « elles m'impressionnent ».",
+        "C": "Elle ne parle pas de la traduction des questions ; « la réponse » désigne l'information que la machine permet d'obtenir.",
+        "D": "Personne ne parle de vérifier les traductions ; son argument porte sur « l'effort d'aller vers » l'autre."
+      }
+    },
+    {
+      "ordre": 29, "partie": 4, "niveau": "C2", "competence": "intention", "texte": 29,
+      "enonce": "Que reproche le chroniqueur à la simplification administrative ?",
+      "choix": [
+        { "cle": "A", "texte": "D'avoir fait passer le travail des agents sur les usagers." },
+        { "cle": "B", "texte": "D'avoir conservé trop de guichets inutiles." },
+        { "cle": "C", "texte": "De refuser de proposer les démarches en ligne." },
+        { "cle": "D", "texte": "D'avoir supprimé le numéro d'assistance téléphonique." }
+      ],
+      "bonne": "A",
+      "explication": "Le travail de l'agent « n'a pas disparu : il a simplement changé de bureau. Il est désormais accompli, gratuitement et sans formation, par l'usager lui-même », ce que le chroniqueur appelle « de la sous-traitance ».",
+      "explications": {
+        "B": "Il dit le contraire : « il n'y a presque plus de guichets ».",
+        "C": "Les démarches se font justement en ligne : selon lui, il suffit désormais « d'un ordinateur, d'une connexion fiable, d'un scanner ».",
+        "D": "Le numéro existe : il est « joignable du lundi au vendredi, aux heures de bureau ». Le chroniqueur se moque de ses horaires, pas de sa suppression."
+      }
+    }
+  ]
+}

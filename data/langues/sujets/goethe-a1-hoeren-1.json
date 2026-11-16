@@ -1,0 +1,420 @@
+{
+  "examen": "GOETHE_A1",
+  "epreuve": "HOEREN",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du Goethe-Zertifikat A1 : Start Deutsch 1, épreuve Hören (Teil 1 : 6 courts dialogues ; Teil 2 : 4 annonces ; Teil 3 : 5 messages sur répondeur). Aucun document officiel n'est repris.",
+  "textes": [
+    {
+      "ordre": 1,
+      "genre": "Gespräch",
+      "titre": "In einer Sprachschule",
+      "audio": {
+        "accent": "de-DE",
+        "repliques": [
+          { "voix": "femme", "texte": "Guten Tag. Ich suche einen Deutschkurs am Vormittag. Wann beginnt der Kurs?" },
+          { "voix": "homme", "texte": "Der Kurs am Vormittag beginnt am Montag, um halb neun. Er geht bis zwölf Uhr." },
+          { "voix": "femme", "texte": "Um halb neun. Gibt es auch einen Kurs am Nachmittag?" },
+          { "voix": "homme", "texte": "Ja, um zwei Uhr. Aber der Kurs ist leider schon voll." },
+          { "voix": "femme", "texte": "Gut, dann nehme ich den Kurs am Vormittag." }
+        ]
+      }
+    },
+    {
+      "ordre": 2,
+      "genre": "Gespräch",
+      "titre": "In einem Kleidergeschäft",
+      "audio": {
+        "accent": "de-DE",
+        "repliques": [
+          { "voix": "homme", "texte": "Entschuldigung, was kostet die schwarze Jacke hier?" },
+          { "voix": "femme", "texte": "Die schwarze Jacke kostet neunundsiebzig Euro." },
+          { "voix": "homme", "texte": "Oh, das ist teuer. Und die blaue Jacke?" },
+          { "voix": "femme", "texte": "Die blaue ist heute im Angebot. Sie kostet nur neunundvierzig Euro." },
+          { "voix": "homme", "texte": "Gut, dann nehme ich die blaue Jacke." }
+        ]
+      }
+    },
+    {
+      "ordre": 3,
+      "genre": "Gespräch",
+      "titre": "Frau Mbarga ruft in einer Arztpraxis in Wien an.",
+      "audio": {
+        "accent": "de-AT",
+        "repliques": [
+          { "voix": "femme", "texte": "Praxis Doktor Huber, grüß Gott." },
+          { "voix": "femme2", "texte": "Grüß Gott, hier ist Mbarga. Ich möchte bitte einen Termin. Geht es am Dienstag?" },
+          { "voix": "femme", "texte": "Am Dienstag ist leider alles voll. Am Mittwoch oder am Donnerstag?" },
+          { "voix": "femme2", "texte": "Am Mittwoch arbeite ich. Am Donnerstag, bitte." },
+          { "voix": "femme", "texte": "Gut, dann am Donnerstag um zehn Uhr." },
+          { "voix": "femme2", "texte": "Danke schön. Auf Wiederhören." }
+        ]
+      }
+    },
+    {
+      "ordre": 4,
+      "genre": "Gespräch",
+      "titre": "Auf der Straße",
+      "audio": {
+        "accent": "de-DE",
+        "repliques": [
+          { "voix": "homme", "texte": "Entschuldigung, wie komme ich zum Hauptbahnhof? Fährt hier ein Bus?" },
+          { "voix": "femme", "texte": "Heute leider nicht. Hier ist eine Baustelle. Nehmen Sie die Straßenbahn, die Linie drei." },
+          { "voix": "homme", "texte": "Die Linie drei. Und wo ist die Haltestelle?" },
+          { "voix": "femme", "texte": "Da vorne links. Zu Fuß ist es zu weit, das sind vier Kilometer." },
+          { "voix": "homme", "texte": "Vielen Dank!" }
+        ]
+      }
+    },
+    {
+      "ordre": 5,
+      "genre": "Gespräch",
+      "titre": "Eine Frau ruft ihren Mann an.",
+      "audio": {
+        "accent": "de-CH",
+        "repliques": [
+          { "voix": "femme", "texte": "Hallo Samuel, bist du noch im Supermarkt?" },
+          { "voix": "homme", "texte": "Ja, ich bin gleich an der Kasse. Brauchst du noch etwas?" },
+          { "voix": "femme", "texte": "Ja, bitte kauf noch Reis. Wir haben keinen Reis mehr." },
+          { "voix": "homme", "texte": "Reis, gut. Und Brot?" },
+          { "voix": "femme", "texte": "Nein, Brot haben wir noch. Und Milch habe ich heute Morgen gekauft." },
+          { "voix": "homme", "texte": "Okay, dann nur Reis. Bis gleich!" }
+        ]
+      }
+    },
+    {
+      "ordre": 6,
+      "genre": "Gespräch",
+      "titre": "Am Empfang",
+      "audio": {
+        "accent": "de-DE",
+        "repliques": [
+          { "voix": "femme", "texte": "Guten Morgen. Ich habe um zehn Uhr einen Termin bei Herrn Schulz. Wo ist sein Zimmer?" },
+          { "voix": "homme", "texte": "Herr Schulz ist in Zimmer zweihundertzwölf. Das ist im zweiten Stock." },
+          { "voix": "femme", "texte": "Im zweiten Stock. Gibt es hier einen Aufzug?" },
+          { "voix": "homme", "texte": "Ja, da rechts. Aber er ist heute leider kaputt. Bitte nehmen Sie die Treppe." },
+          { "voix": "femme", "texte": "Kein Problem. Danke!" }
+        ]
+      }
+    },
+    {
+      "ordre": 7,
+      "genre": "Durchsage",
+      "titre": "Am Bahnhof",
+      "audio": {
+        "accent": "de-DE",
+        "repliques": [
+          { "voix": "femme", "texte": "Achtung, eine Information für die Fahrgäste nach Köln. Der Zug nach Köln, Abfahrt zehn Uhr fünfzehn, fährt heute nicht von Gleis sieben. Er fährt heute von Gleis zwölf. Ich wiederhole: Der Zug nach Köln fährt heute von Gleis zwölf." }
+        ]
+      }
+    },
+    {
+      "ordre": 8,
+      "genre": "Durchsage",
+      "titre": "Am Flughafen Wien",
+      "audio": {
+        "accent": "de-AT",
+        "repliques": [
+          { "voix": "homme", "texte": "Sehr geehrte Fluggäste, eine Information zum Flug nach Brüssel. Der Flug hat leider Verspätung. Die neue Abflugzeit ist vierzehn Uhr dreißig. Bitte kommen Sie um vierzehn Uhr zum Ausgang B zweiundzwanzig. Vielen Dank." }
+        ]
+      }
+    },
+    {
+      "ordre": 9,
+      "genre": "Durchsage",
+      "titre": "Im Kaufhaus",
+      "audio": {
+        "accent": "de-DE",
+        "repliques": [
+          { "voix": "femme2", "texte": "Liebe Kundinnen und Kunden, heute im dritten Stock: Alle Kinderschuhe kosten nur die Hälfte. Und in unserem Café im Erdgeschoss gibt es bis zwölf Uhr Kaffee und Kuchen für vier Euro fünfzig. Wir wünschen Ihnen einen schönen Tag." }
+        ]
+      }
+    },
+    {
+      "ordre": 10,
+      "genre": "Radio",
+      "titre": "Im Radio",
+      "audio": {
+        "accent": "de-CH",
+        "repliques": [
+          { "voix": "homme2", "texte": "Und jetzt das Wetter für Zürich und die Region. Heute Vormittag scheint noch die Sonne, aber am Nachmittag kommt Regen. Es wird nicht sehr warm, nur sechzehn Grad. Morgen ist das Wetter wieder schön, mit viel Sonne und bis zu einundzwanzig Grad." }
+        ]
+      }
+    },
+    {
+      "ordre": 11,
+      "genre": "Telefonnachricht",
+      "titre": "Auf dem Anrufbeantworter",
+      "audio": {
+        "accent": "de-DE",
+        "repliques": [
+          { "voix": "femme", "texte": "Guten Tag, Herr Tchoumi, hier ist Petra Lange von der Sprachschule am Markt. Ihr Kurs morgen ist nicht in Raum vier. Er ist in Raum neun, im ersten Stock. Der Kurs beginnt wie immer um sechs Uhr abends. Bitte bringen Sie Ihr Buch mit. Bis morgen!" }
+        ]
+      }
+    },
+    {
+      "ordre": 12,
+      "genre": "Telefonnachricht",
+      "titre": "Auf dem Anrufbeantworter",
+      "audio": {
+        "accent": "de-AT",
+        "repliques": [
+          { "voix": "homme", "texte": "Servus Aïcha, hier ist Lukas. Am Samstag habe ich Geburtstag und ich mache eine kleine Party bei mir zu Hause. Kannst du kommen? Wir fangen um sieben an. Bring bitte kein Geschenk mit. Getränke habe ich genug. Aber kannst du vielleicht einen Salat mitbringen? Ruf mich bitte bis Freitag an. Tschüss!" }
+        ]
+      }
+    },
+    {
+      "ordre": 13,
+      "genre": "Telefonnachricht",
+      "titre": "Auf dem Anrufbeantworter",
+      "audio": {
+        "accent": "de-DE",
+        "repliques": [
+          { "voix": "homme2", "texte": "Guten Tag, Frau Diallo, hier spricht Bernd Koch. Sie möchten die Wohnung in der Gartenstraße sehen. Das geht am Mittwoch um fünf Uhr. Bitte rufen Sie mich zurück. Meine Handynummer ist null eins sieben null, dreiundvierzig, achtundzwanzig, fünfzehn. Ich wiederhole: null eins sieben null, dreiundvierzig, achtundzwanzig, fünfzehn. Danke und auf Wiederhören." }
+        ]
+      }
+    },
+    {
+      "ordre": 14,
+      "genre": "Telefonnachricht",
+      "titre": "Auf dem Anrufbeantworter",
+      "audio": {
+        "accent": "de-CH",
+        "repliques": [
+          { "voix": "femme2", "texte": "Grüezi Herr Ndiaye, hier ist die Apotheke zur Linde. Ihr Medikament ist leider noch nicht da. Es kommt morgen früh. Sie können es also ab morgen abholen. Wir sind von acht bis halb sieben offen, am Samstag nur bis vier. Auf Wiederhören." }
+        ]
+      }
+    },
+    {
+      "ordre": 15,
+      "genre": "Telefonnachricht",
+      "titre": "Auf dem Anrufbeantworter",
+      "audio": {
+        "accent": "de-DE",
+        "repliques": [
+          { "voix": "homme", "texte": "Hallo Kofi, hier ist Markus vom Restaurant. Jana ist krank, sie kommt morgen nicht. Kannst du für sie arbeiten? Nicht am Abend wie immer, sondern am Mittag, von elf bis drei. Bitte schreib mir kurz eine Nachricht. Danke!" }
+        ]
+      }
+    }
+  ],
+  "questions": [
+    {
+      "ordre": 1, "partie": 1, "niveau": "A1", "competence": "detail", "texte": 1,
+      "enonce": "Wann beginnt der Kurs der Frau?",
+      "choix": [
+        { "cle": "a", "texte": "Um 9.30 Uhr" },
+        { "cle": "b", "texte": "Um 8.30 Uhr" },
+        { "cle": "c", "texte": "Um 14.00 Uhr" }
+      ],
+      "bonne": "b",
+      "explication": "« Der Kurs am Vormittag beginnt am Montag, um halb neun » : le cours du matin commence lundi à 8 h 30. En allemand, « halb neun » veut dire « à mi-chemin vers neuf heures », donc 8 h 30. Et la femme prend ce cours : « dann nehme ich den Kurs am Vormittag ».",
+      "explications": {
+        "a": "Piège classique : « halb neun » ne veut pas dire 9 h 30 mais 8 h 30 (la demi-heure qui mène à neuf heures).",
+        "c": "Le cours de l'après-midi commence « um zwei Uhr » (à 14 h), mais « der Kurs ist leider schon voll » : il est déjà complet."
+      }
+    },
+    {
+      "ordre": 2, "partie": 1, "niveau": "A1", "competence": "detail", "texte": 2,
+      "enonce": "Wie viel bezahlt der Mann für seine Jacke?",
+      "choix": [
+        { "cle": "a", "texte": "49 Euro" },
+        { "cle": "b", "texte": "79 Euro" },
+        { "cle": "c", "texte": "94 Euro" }
+      ],
+      "bonne": "a",
+      "explication": "La vendeuse dit de la veste bleue : « Sie kostet nur neunundvierzig Euro » (elle ne coûte que 49 euros), et l'homme répond : « dann nehme ich die blaue Jacke » (alors je prends la veste bleue).",
+      "explications": {
+        "b": "« neunundsiebzig Euro » (79 euros) est le prix de la veste noire. L'homme la trouve trop chère : « das ist teuer ».",
+        "c": "Piège des nombres : en allemand, l'unité se dit avant la dizaine. « neunundvierzig » (neuf et quarante) fait 49, pas 94."
+      }
+    },
+    {
+      "ordre": 3, "partie": 1, "niveau": "A1", "competence": "detail", "texte": 3,
+      "enonce": "Wann hat Frau Mbarga ihren Termin?",
+      "choix": [
+        { "cle": "a", "texte": "Am Dienstag" },
+        { "cle": "b", "texte": "Am Mittwoch" },
+        { "cle": "c", "texte": "Am Donnerstag" }
+      ],
+      "bonne": "c",
+      "explication": "Mme Mbarga choisit : « Am Donnerstag, bitte » (jeudi, s'il vous plaît), et l'assistante confirme : « dann am Donnerstag um zehn Uhr » (donc jeudi à 10 h).",
+      "explications": {
+        "a": "Mme Mbarga demande d'abord mardi, mais « Am Dienstag ist leider alles voll » : mardi, tout est complet.",
+        "b": "Le mercredi ne lui convient pas : « Am Mittwoch arbeite ich » (le mercredi, je travaille)."
+      }
+    },
+    {
+      "ordre": 4, "partie": 1, "niveau": "A1", "competence": "detail", "texte": 4,
+      "enonce": "Wie kommt der Mann zum Hauptbahnhof?",
+      "choix": [
+        { "cle": "a", "texte": "Mit dem Bus" },
+        { "cle": "b", "texte": "Mit der Straßenbahn" },
+        { "cle": "c", "texte": "Zu Fuß" }
+      ],
+      "bonne": "b",
+      "explication": "La femme conseille : « Nehmen Sie die Straßenbahn, die Linie drei » (prenez le tramway, la ligne 3). L'homme demande ensuite où est l'arrêt (« die Haltestelle ») : il va prendre le tram.",
+      "explications": {
+        "a": "L'homme demande s'il y a un bus, et la femme répond : « Heute leider nicht. Hier ist eine Baustelle » (aujourd'hui malheureusement pas, il y a des travaux).",
+        "c": "À pied, c'est trop loin : « Zu Fuß ist es zu weit, das sind vier Kilometer » (à pied, c'est trop loin, il y a quatre kilomètres)."
+      }
+    },
+    {
+      "ordre": 5, "partie": 1, "niveau": "A1", "competence": "detail", "texte": 5,
+      "enonce": "Was kauft der Mann noch?",
+      "choix": [
+        { "cle": "a", "texte": "Brot" },
+        { "cle": "b", "texte": "Milch" },
+        { "cle": "c", "texte": "Reis" }
+      ],
+      "bonne": "c",
+      "explication": "La femme demande : « bitte kauf noch Reis. Wir haben keinen Reis mehr » (achète encore du riz, nous n'en avons plus). L'homme conclut : « dann nur Reis » (alors seulement du riz).",
+      "explications": {
+        "a": "Du pain, il y en a encore à la maison : « Nein, Brot haben wir noch » (non, du pain, nous en avons encore).",
+        "b": "Le lait est déjà acheté : « Milch habe ich heute Morgen gekauft » (j'ai acheté du lait ce matin)."
+      }
+    },
+    {
+      "ordre": 6, "partie": 1, "niveau": "A1", "competence": "detail", "texte": 6,
+      "enonce": "In welchem Zimmer ist Herr Schulz?",
+      "choix": [
+        { "cle": "a", "texte": "Zimmer 212" },
+        { "cle": "b", "texte": "Zimmer 202" },
+        { "cle": "c", "texte": "Zimmer 221" }
+      ],
+      "bonne": "a",
+      "explication": "L'homme de l'accueil dit : « Herr Schulz ist in Zimmer zweihundertzwölf » : M. Schulz est dans le bureau 212, au deuxième étage (« im zweiten Stock »).",
+      "explications": {
+        "b": "202 se dirait « zweihundertzwei ». On entend « zweihundertzwölf » : deux cent douze.",
+        "c": "221 se dirait « zweihunderteinundzwanzig » (deux cent un et vingt). On entend « zweihundertzwölf » : 212."
+      }
+    },
+    {
+      "ordre": 7, "partie": 2, "niveau": "A1", "competence": "detail", "texte": 7,
+      "enonce": "Der Zug nach Köln fährt heute von Gleis 7.",
+      "choix": [
+        { "cle": "R", "texte": "Richtig" },
+        { "cle": "F", "texte": "Falsch" }
+      ],
+      "bonne": "F",
+      "explication": "Falsch. L'annonce dit : « Er fährt heute von Gleis zwölf » (il part aujourd'hui de la voie 12), et non de la voie 7.",
+      "explications": {
+        "R": "La voie 7 est citée avec « nicht » : « fährt heute nicht von Gleis sieben » (ne part pas aujourd'hui de la voie 7)."
+      }
+    },
+    {
+      "ordre": 8, "partie": 2, "niveau": "A1", "competence": "idee_generale", "texte": 8,
+      "enonce": "Das Flugzeug nach Brüssel startet später.",
+      "choix": [
+        { "cle": "R", "texte": "Richtig" },
+        { "cle": "F", "texte": "Falsch" }
+      ],
+      "bonne": "R",
+      "explication": "Richtig. « Der Flug hat leider Verspätung. Die neue Abflugzeit ist vierzehn Uhr dreißig » : le vol a du retard, la nouvelle heure de départ est 14 h 30. L'avion part donc plus tard.",
+      "explications": {
+        "F": "« Verspätung » veut dire retard, et l'annonce donne une « neue Abflugzeit » (nouvelle heure de départ) : l'avion part bien plus tard."
+      }
+    },
+    {
+      "ordre": 9, "partie": 2, "niveau": "A1", "competence": "detail", "texte": 9,
+      "enonce": "Die Kinderschuhe sind im Erdgeschoss.",
+      "choix": [
+        { "cle": "R", "texte": "Richtig" },
+        { "cle": "F", "texte": "Falsch" }
+      ],
+      "bonne": "F",
+      "explication": "Falsch. Les chaussures pour enfants sont au troisième étage : « heute im dritten Stock: Alle Kinderschuhe kosten nur die Hälfte » (aujourd'hui au troisième étage, toutes les chaussures pour enfants sont à moitié prix).",
+      "explications": {
+        "R": "Au rez-de-chaussée (« im Erdgeschoss »), il y a le café, avec « Kaffee und Kuchen », pas les chaussures."
+      }
+    },
+    {
+      "ordre": 10, "partie": 2, "niveau": "A1", "competence": "detail", "texte": 10,
+      "enonce": "Heute Nachmittag regnet es.",
+      "choix": [
+        { "cle": "R", "texte": "Richtig" },
+        { "cle": "F", "texte": "Falsch" }
+      ],
+      "bonne": "R",
+      "explication": "Richtig. « Heute Vormittag scheint noch die Sonne, aber am Nachmittag kommt Regen » : ce matin, il fait encore soleil, mais l'après-midi, la pluie arrive.",
+      "explications": {
+        "F": "Le soleil, c'est pour ce matin (« Heute Vormittag ») et pour demain (« Morgen »). Pour l'après-midi : « am Nachmittag kommt Regen »."
+      }
+    },
+    {
+      "ordre": 11, "partie": 3, "niveau": "A1", "competence": "detail", "texte": 11,
+      "enonce": "In welchem Raum ist der Kurs morgen?",
+      "choix": [
+        { "cle": "a", "texte": "In Raum 4" },
+        { "cle": "b", "texte": "In Raum 6" },
+        { "cle": "c", "texte": "In Raum 9" }
+      ],
+      "bonne": "c",
+      "explication": "« Ihr Kurs morgen ist nicht in Raum vier. Er ist in Raum neun » : votre cours de demain n'est pas dans la salle 4, il est dans la salle 9.",
+      "explications": {
+        "a": "La salle 4 est citée avec « nicht » (ne… pas) : « Ihr Kurs morgen ist nicht in Raum vier » (votre cours de demain n'est pas dans la salle 4).",
+        "b": "« sechs » (six) est l'heure du cours (« um sechs Uhr abends », à 18 h), pas le numéro de la salle."
+      }
+    },
+    {
+      "ordre": 12, "partie": 3, "niveau": "A1", "competence": "detail", "texte": 12,
+      "enonce": "Was soll Aïcha mitbringen?",
+      "choix": [
+        { "cle": "a", "texte": "Einen Salat" },
+        { "cle": "b", "texte": "Ein Geschenk" },
+        { "cle": "c", "texte": "Getränke" }
+      ],
+      "bonne": "a",
+      "explication": "Lukas demande : « kannst du vielleicht einen Salat mitbringen? » (est-ce que tu peux apporter une salade ?).",
+      "explications": {
+        "b": "Lukas dit le contraire : « Bring bitte kein Geschenk mit » (n'apporte pas de cadeau, s'il te plaît).",
+        "c": "Des boissons, Lukas en a assez : « Getränke habe ich genug »."
+      }
+    },
+    {
+      "ordre": 13, "partie": 3, "niveau": "A1", "competence": "detail", "texte": 13,
+      "enonce": "Wie ist die Handynummer von Herrn Koch?",
+      "choix": [
+        { "cle": "a", "texte": "0170 34 28 15" },
+        { "cle": "b", "texte": "0170 43 28 15" },
+        { "cle": "c", "texte": "0170 43 82 15" }
+      ],
+      "bonne": "b",
+      "explication": "M. Koch dit deux fois : « null eins sieben null, dreiundvierzig, achtundzwanzig, fünfzehn », c'est-à-dire 0170 43 28 15.",
+      "explications": {
+        "a": "« dreiundvierzig » (trois et quarante) fait 43, pas 34 : en allemand, l'unité se dit avant la dizaine.",
+        "c": "Le troisième nombre est « achtundzwanzig » (huit et vingt) : 28, pas 82."
+      }
+    },
+    {
+      "ordre": 14, "partie": 3, "niveau": "A1", "competence": "detail", "texte": 14,
+      "enonce": "Wann kann Herr Ndiaye sein Medikament abholen?",
+      "choix": [
+        { "cle": "a", "texte": "Heute" },
+        { "cle": "b", "texte": "Ab morgen" },
+        { "cle": "c", "texte": "Erst am Samstag" }
+      ],
+      "bonne": "b",
+      "explication": "« Es kommt morgen früh. Sie können es also ab morgen abholen » : le médicament arrive demain matin, vous pouvez donc le retirer à partir de demain.",
+      "explications": {
+        "a": "Aujourd'hui, c'est impossible : « Ihr Medikament ist leider noch nicht da » (votre médicament n'est malheureusement pas encore là).",
+        "c": "Le samedi n'est cité que pour les horaires : « am Samstag nur bis vier » (le samedi, seulement jusqu'à 16 h)."
+      }
+    },
+    {
+      "ordre": 15, "partie": 3, "niveau": "A1", "competence": "intention", "texte": 15,
+      "enonce": "Was soll Kofi machen?",
+      "choix": [
+        { "cle": "a", "texte": "Morgen am Mittag arbeiten" },
+        { "cle": "b", "texte": "Morgen am Abend arbeiten" },
+        { "cle": "c", "texte": "Jana besuchen" }
+      ],
+      "bonne": "a",
+      "explication": "Markus demande : « Kannst du für sie arbeiten? Nicht am Abend wie immer, sondern am Mittag, von elf bis drei » : peux-tu travailler à sa place ? Pas le soir comme d'habitude, mais à midi, de 11 h à 15 h.",
+      "explications": {
+        "b": "« Nicht am Abend wie immer » : pas le soir comme d'habitude. Demain, Markus a besoin de Kofi à midi.",
+        "c": "Jana est malade (« Jana ist krank »), mais Markus ne demande pas à Kofi de lui rendre visite : il lui demande de la remplacer au travail."
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "examen": "GOETHE_A1",
+  "epreuve": "SCHREIBEN",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du Goethe-Zertifikat A1 : Start Deutsch 1, épreuve Schreiben (Teil 1 : formulaire de 5 cases ; Teil 2 : message d'environ 30 mots). Aucun document officiel n'est repris.",
+  "textes": [],
+  "questions": [],
+  "taches": [
+    {
+      "ordre": 1,
+      "partie": 1,
+      "titre": "Teil 1",
+      "consigne": "Ihre Freundin Amina Tchoumi möchte in Leipzig einen Deutschkurs machen. Sie spricht noch nicht gut Deutsch, und Sie helfen ihr. Lesen Sie die Informationen und ergänzen Sie das Anmeldeformular: Schreiben Sie die fünf fehlenden Informationen in das Formular. (Aide : votre amie Amina veut s'inscrire à un cours d'allemand à Leipzig. Lisez le texte, puis écrivez dans le formulaire les 5 informations qui manquent.)",
+      "documents": [
+        {
+          "titre": "Die Situation",
+          "texte": "Amina Tchoumi kommt aus Kamerun. Sie ist am 14. März 1998 in Bafoussam geboren. Ihre Familie wohnt in Douala, aber Amina wohnt seit Oktober in Leipzig, in der Lindenstraße 12. Am Vormittag arbeitet sie in einem Hotel. Sie möchte am Abend Deutsch lernen: Der Kurs „Deutsch A1“ ist am Montag und am Mittwoch von 18 bis 20 Uhr. Am Freitag hat sie keine Zeit. Amina möchte nicht bar bezahlen. Sie bezahlt mit Karte."
+        },
+        {
+          "titre": "Anmeldeformular",
+          "texte": "Sprachschule am Markt, Leipzig – Anmeldung\n\nFamilienname: Tchoumi\nVorname: (1) ________\nGeburtsdatum: (2) ________\nHerkunftsland: Kamerun\nWohnort: (3) ________\nStraße, Hausnummer: Lindenstraße 12\nKurs: Deutsch A1, Abendkurs, 18 bis 20 Uhr\nKurstage: (4) ________\nZahlungsweise (bar, mit Karte oder Überweisung): (5) ________"
+        }
+      ],
+      "formulaire": [
+        { "champ": "Vorname", "attendu": ["Amina"] },
+        { "champ": "Geburtsdatum", "attendu": ["14.03.1998", "14.3.1998", "14. März 1998", "14 März 1998", "14/03/1998", "14.03.98", "14-03-1998"] },
+        { "champ": "Wohnort", "attendu": ["Leipzig"] },
+        { "champ": "Kurstage", "attendu": ["Montag und Mittwoch", "Montag, Mittwoch", "montags und mittwochs", "Mo und Mi", "Mo., Mi.", "Mittwoch und Montag"] },
+        { "champ": "Zahlungsweise", "attendu": ["mit Karte", "Karte", "Kartenzahlung", "mit Bankkarte", "mit Kreditkarte"] }
+      ]
+    },
+    {
+      "ordre": 2,
+      "partie": 2,
+      "titre": "Teil 2",
+      "consigne": "Ihr Freund Jonas wohnt in Köln. Am Samstag besuchen Sie ihn mit dem Zug. Schreiben Sie Jonas eine E-Mail: Wann kommen Sie an? Jonas soll Sie am Bahnhof abholen. Was möchten Sie in Köln zusammen machen? Schreiben Sie zu jedem Punkt ein oder zwei Sätze (circa 30 Wörter). Vergessen Sie die Anrede und den Gruß nicht. (Aide : écrivez un e-mail d'environ 30 mots à votre ami Jonas : dites quand vous arrivez, demandez-lui de venir vous chercher à la gare et dites ce que vous voulez faire ensemble à Cologne. Commencez par « Lieber Jonas, » et terminez par une salutation, par exemple « Viele Grüße ».)",
+      "points": [
+        "Wann kommen Sie am Samstag an? (Uhrzeit)",
+        "Bitte: Jonas soll Sie am Bahnhof abholen.",
+        "Was möchten Sie in Köln zusammen machen?"
+      ]
+    }
+  ]
+}

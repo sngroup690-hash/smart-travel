@@ -1,0 +1,46 @@
+{
+  "examen": "TEF_CANADA",
+  "epreuve": "EO",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du TEF Canada (expression orale : obtenir des renseignements au téléphone, puis convaincre un ami, 15 minutes). Aucun document officiel n'est repris.",
+  "textes": [],
+  "questions": [],
+  "taches": [
+    {
+      "ordre": 1,
+      "partie": 1,
+      "titre": "Section A",
+      "consigne": "Vous avez lu l'annonce ci-dessous dans le journal de votre quartier, à Montréal. Elle vous intéresse. Vous téléphonez au centre de formation pour obtenir plus de renseignements. Posez une dizaine de questions pour connaître tous les détails (contenu des cours, horaires, prix, inscription, etc.). L'examinateur joue le rôle de la personne qui vous répond. Vous parlez en registre formel : vous vouvoyez votre interlocutrice. Durée : 5 minutes.",
+      "documents": [
+        {
+          "titre": "Annonce",
+          "texte": "COURS DU SOIR EN BUREAUTIQUE\nCentre de formation Horizon — Rosemont, Montréal\nVous voulez travailler plus vite à l'ordinateur ou ajouter une compétence à votre CV ? Word, Excel, courriels professionnels : apprenez les outils de bureau utilisés dans toutes les entreprises.\n• Niveau débutant et niveau intermédiaire\n• Petits groupes, formatrice expérimentée\n• Session d'hiver : 10 semaines, à partir du 11 janvier\n• Ordinateurs fournis\nRenseignements et inscriptions : 514 555-0147"
+        }
+      ],
+      "examinateur": {
+        "role": "Nadia, conseillère à l'accueil du Centre de formation Horizon, répond au téléphone. Registre formel : elle vouvoie la personne. Aimable et professionnelle, elle répond seulement à la question posée, en une ou deux phrases, sans tout dire d'un coup, pour que la personne pose elle-même une dizaine de questions. Si une question est vague, elle demande de préciser (« Pour quel niveau ? »). Si la personne se tait, elle demande : « Avez-vous d'autres questions ? ». À la fin, elle propose de prendre son nom et son numéro pour le test de niveau ou l'inscription, puis prend congé poliment.",
+        "infos": "Le centre : Centre de formation Horizon, 4520, rue Beaubien Est, Montréal (quartier Rosemont), à cinq minutes à pied du métro Beaubien. C'est un centre privé de formation pour adultes, pas une école publique.\nNiveaux : débutant (Word, courriels professionnels, classement des fichiers, bases d'Excel) et intermédiaire (Excel avancé : formules, graphiques, tableaux croisés dynamiques ; mise en page de rapports ; documents partagés en ligne).\nHoraires : débutant le lundi et le mercredi, de 18 h 30 à 21 h ; intermédiaire le mardi et le jeudi, de 18 h 30 à 21 h. Pause de 15 minutes vers 19 h 45.\nDates : session d'hiver de 10 semaines, du lundi 11 janvier au jeudi 25 mars, soit 20 séances et 50 heures de cours. Pas de cours pendant la semaine de relâche, du 1er au 5 mars.\nPrix (taxes comprises) : débutant 390 $, intermédiaire 450 $. Le cahier d'exercices et l'accès aux ordinateurs sont compris. Rabais de 40 $ pour toute inscription avant le 18 décembre. Paiement en une fois ou en deux versements (la moitié à l'inscription, le reste avant le 8 février), par carte de débit, carte de crédit ou virement ; pas de chèque.\nGroupes : 12 personnes au maximum. Il reste environ 5 places en débutant et 3 en intermédiaire.\nFormatrice : Mme Diane Leblanc, quinze ans d'expérience en entreprise et en formation d'adultes.\nTest de niveau gratuit de 20 minutes, sur place ou au téléphone, pour choisir le bon groupe. Aucun diplôme n'est demandé.\nLangue : les cours sont donnés en français, les logiciels sont en français, mais la formatrice donne aussi les mots anglais utiles au travail.\nMatériel : ordinateurs fournis ; on peut apporter son portable. Prévoir une clé USB ou une adresse courriel pour garder ses fichiers.\nAbsences : les exercices de chaque séance sont envoyés par courriel ; deux séances de rattrapage gratuites le samedi matin pendant la session.\nÀ la fin : une attestation de participation du centre si la personne a suivi au moins 80 % des séances. Ce n'est pas un diplôme officiel.\nInscription : en ligne sur le site du centre, par téléphone ou sur place, du lundi au vendredi de 9 h à 20 h et le samedi de 9 h à 13 h. Il faut une pièce d'identité avec photo ; aucune autre pièce n'est demandée.\nAnnulation : remboursement complet jusqu'au 4 janvier ; ensuite, remboursement de la moitié jusqu'à la deuxième séance ; plus aucun remboursement après.\nÂge minimum : 18 ans.\nStationnement gratuit derrière le bâtiment à partir de 18 h ; supports à vélos devant l'entrée.\nAides financières publiques : le centre ne peut pas répondre à la place des organismes ; il conseille de se renseigner auprès d'un organisme d'aide à l'emploi.\nSi une question porte sur un point qui n'est pas ici, répondre de façon vraisemblable et cohérente avec ces informations, ou proposer d'envoyer la réponse par courriel.",
+        "ouverture": "Centre de formation Horizon, bonjour ! Nadia à l'appareil. Vous appelez au sujet de nos cours du soir ?"
+      }
+    },
+    {
+      "ordre": 2,
+      "partie": 2,
+      "titre": "Section B",
+      "consigne": "Vous avez vu l'annonce ci-dessous et vous avez très envie d'y aller avec votre ami Junior. Vous lui présentez l'activité et vous essayez de le convaincre de venir avec vous. Votre ami n'est pas très enthousiaste : répondez à ses objections avec de bons arguments. L'examinateur joue le rôle de votre ami. Vous parlez en registre familier : vous tutoyez votre ami. Durée : 10 minutes.",
+      "documents": [
+        {
+          "titre": "Annonce",
+          "texte": "SORTIE À LA CABANE À SUCRE\nEnvie de vivre une vraie tradition québécoise ? L'association Pont des Cultures organise une sortie à la cabane à sucre pour les nouveaux arrivants et leurs amis.\nSamedi 27 mars : départ en autocar à 9 h devant le métro Jean-Talon, retour vers 17 h.\nAu programme : repas traditionnel à volonté, tire d'érable sur la neige, promenade en carriole, musique et danse.\nPrix : 55 $ par adulte (transport et repas compris), 30 $ de 6 à 12 ans, gratuit pour les moins de 6 ans.\n50 places seulement. Inscription avant le 20 mars au 514 555-0183 ou au local de l'association.\nHabillez-vous chaudement : une partie des activités se passe dehors !"
+        }
+      ],
+      "examinateur": {
+        "role": "Junior, ami proche de la personne, 28 ans, arrivé d'Abidjan à Montréal il y a six mois. Il travaille à temps partiel dans un supermarché et suit une formation le soir. Registre familier : il tutoie, parle simplement et naturellement (« Ouais, mais… », « T'es sûr ? », « Bon, c'est pas faux… »). Il ne connaît pas l'annonce : au début, il pose deux ou trois questions pour que la personne la présente (« C'est quoi, une cabane à sucre ? », « C'est quand ? », « Ça coûte combien ? »). Ensuite, il fait ses objections une par une, dans l'ordre, jamais toutes en même temps. Il ne lâche une objection que si la personne lui donne un vrai argument ou une solution ; sinon, il insiste une fois. Il ne se laisse pas convaincre trop vite.",
+        "infos": "Ce que Junior sait de sa vie : il gagne peu, paie un loyer de colocation et envoie de l'argent à sa mère chaque mois ; il travaille au supermarché deux samedis sur quatre ; il n'a pas encore de vraies bottes d'hiver ; il connaît peu de monde à Montréal en dehors de son travail ; il n'aime pas trop les desserts très sucrés.\nObjections, dans l'ordre :\n1. Le prix : « 55 dollars, c'est cher pour une journée, ce mois-ci je dois envoyer de l'argent au pays. » Il lâche si on lui montre que le transport et un repas à volonté sont compris (le prix d'un resto), que c'est une fois par an, ou si on propose une solution (avancer l'argent, économiser sur autre chose).\n2. Le temps : « Le samedi, je travaille souvent, et quand je suis libre, je veux me reposer. » Il lâche si on lui rappelle que c'est le 27 mars, qu'il peut demander son samedi dès maintenant, et que le retour est vers 17 h, donc il a encore son dimanche pour se reposer.\n3. Le froid et la distance : « Fin mars, il fait encore froid, c'est loin dans la campagne, et je n'ai pas de bottes. Et 9 h du matin, c'est tôt ! » Il lâche si on lui dit que l'autocar part du métro (pas besoin de voiture), qu'on peut lui prêter des bottes ou un manteau, et que le repas se passe à l'intérieur, au chaud.\n4. L'envie : « Le sirop d'érable, c'est trop sucré pour moi, et puis je ne connais personne dans cette association. » Il lâche si on lui dit qu'il y a aussi beaucoup de salé (soupe aux pois, jambon, fèves au lard, omelette, saucisses, pommes de terre), que la personne sera avec lui, que c'est l'occasion de rencontrer d'autres nouveaux arrivants et des Québécois, de se faire des contacts, de découvrir la culture et de faire des photos pour la famille.\n5. Dernier doute : « Et si je m'ennuie ? » Il lâche si on parle de la carriole, de la musique, de la danse et de la tire sur la neige.\nFin : si au moins trois objections ont reçu une bonne réponse, il accepte (« Bon, OK, tu m'as convaincu, je viens ! On s'inscrit quand ? ») ; sinon, il reste hésitant (« Je vais y réfléchir, je te redis ça. »).",
+        "ouverture": "Salut ! Ça va ? Tu m'as dit que tu voulais me parler d'un truc ?"
+      }
+    }
+  ]
+}

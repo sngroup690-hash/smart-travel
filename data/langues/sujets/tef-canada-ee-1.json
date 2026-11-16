@@ -1,0 +1,36 @@
+{
+  "examen": "TEF_CANADA",
+  "epreuve": "EE",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du TEF Canada (expression écrite : suite d'un fait divers puis lettre au journal, 60 minutes). Aucun document officiel n'est repris.",
+  "textes": [],
+  "questions": [],
+  "taches": [
+    {
+      "ordre": 1,
+      "partie": 1,
+      "titre": "Section A",
+      "consigne": "Vous avez lu le début de cet article sur le site d'un journal de Sherbrooke. Terminez l'article : racontez la suite et la fin de cette histoire, comme un journaliste (à la troisième personne, au passé). Votre texte doit compter au moins 80 mots et être organisé en plusieurs paragraphes. Temps conseillé : 25 minutes.",
+      "documents": [
+        {
+          "titre": "Frayeur dans une maison de Sherbrooke",
+          "texte": "SHERBROOKE — Dimanche soir, la famille Mbarga est rentrée plus tôt que prévu d'un week-end chez des amis à Montréal. En ouvrant la porte de la maison, Mme Mbarga a tout de suite entendu des bruits étranges dans la cuisine. Les placards étaient ouverts, des céréales couvraient le sol et un sac de farine avait été renversé sur la table. Persuadée qu'un cambrioleur se trouvait encore à l'intérieur, elle a fait sortir ses deux enfants et a appelé le 911. Quelques minutes plus tard, deux policiers sont arrivés sur place."
+        }
+      ]
+    },
+    {
+      "ordre": 2,
+      "partie": 2,
+      "titre": "Section B",
+      "consigne": "Vous avez lu cette affirmation dans un journal de Montréal. Elle vous fait réagir : vous écrivez une lettre au courrier des lecteurs de ce journal pour donner votre point de vue. Vous pouvez être d'accord ou non, mais défendez votre opinion avec au moins trois arguments, illustrés par des exemples. Votre lettre doit compter au moins 200 mots. Temps conseillé : 35 minutes.",
+      "documents": [
+        {
+          "titre": "Lu dans la presse",
+          "texte": "« Avec les applications de traduction instantanée, apprendre une langue étrangère ne sert plus à rien. Les élèves devraient consacrer ces heures de cours à d'autres matières. » (Extrait d'une chronique parue dans un quotidien de Montréal)"
+        }
+      ]
+    }
+  ]
+}

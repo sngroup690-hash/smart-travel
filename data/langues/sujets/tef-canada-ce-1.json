@@ -1,0 +1,830 @@
+{
+  "examen": "TEF_CANADA",
+  "epreuve": "CE",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du TEF Canada, compréhension écrite (40 questions, 4 choix, 5 sections, niveaux A1 à C2). Aucun document officiel n'est repris.",
+  "textes": [
+    {
+      "ordre": 1,
+      "genre": "Affiche",
+      "titre": "",
+      "contenu": "CHAT PERDU\nIl s'appelle Biscuit. Il est gris, avec un collier bleu.\nPerdu le 3 octobre, rue Saint-Denis, à Montréal.\nVous l'avez vu ? Appelez Inès au 514 555-0142.\nMerci !"
+    },
+    {
+      "ordre": 2,
+      "genre": "Message",
+      "titre": "",
+      "contenu": "Salut Yannick,\nLe match de foot de ce soir est annulé : il pleut trop. On joue demain à 17 h, sur le même terrain. N'oublie pas le ballon !\nSerge"
+    },
+    {
+      "ordre": 3,
+      "genre": "Horaires",
+      "titre": "Navette du campus (Moncton)",
+      "contenu": "Du lundi au vendredi : un départ toutes les 20 minutes, de 7 h à 19 h.\nLe samedi : un départ toutes les heures, de 9 h à 17 h.\nLe dimanche : pas de navette.\nTrajet gratuit avec la carte étudiante."
+    },
+    {
+      "ordre": 4,
+      "genre": "Petite annonce",
+      "titre": "Cours de mathématiques à domicile",
+      "contenu": "Étudiant en master à Douala, j'aide les élèves du collège et du lycée à comprendre leurs leçons et à préparer leurs examens. Trois ans d'expérience. Le premier cours est offert.\nJe suis disponible le soir après 17 h et le samedi toute la journée.\nDemandez Arnaud à la librairie du carrefour Ndokoti."
+    },
+    {
+      "ordre": 5,
+      "genre": "Mode d'emploi",
+      "titre": "Buanderie de l'immeuble",
+      "contenu": "1. Achetez une carte au distributeur, à l'entrée de la buanderie.\n2. Mettez votre linge dans la laveuse, ajoutez le savon et fermez bien la porte.\n3. Choisissez le programme, puis glissez votre carte dans la fente.\nImportant : ne laissez pas votre linge dans les machines. Trente minutes après la fin du programme, le concierge le sort et le pose sur la grande table."
+    },
+    {
+      "ordre": 6,
+      "genre": "Courriel",
+      "titre": "Rappel de votre rendez-vous",
+      "contenu": "Bonjour Monsieur Koffi,\nNous vous rappelons votre rendez-vous de vaccination le jeudi 10 décembre à 10 h 15, au centre de santé de Côte-des-Neiges. Arrivez dix minutes avant l'heure, avec votre carte d'assurance maladie et votre carnet de vaccination. Si vous ne pouvez pas venir, prévenez-nous par téléphone au moins 24 heures à l'avance.\nL'équipe du centre de santé"
+    },
+    {
+      "ordre": 7,
+      "genre": "Affiche",
+      "titre": "Le Festival des saveurs d'Afrique cherche des bénévoles",
+      "contenu": "Québec, du 7 au 9 août\nNous cherchons 40 bénévoles pour l'accueil du public, la vente des billets et le rangement du site. Aucune expérience n'est exigée, mais vous devez être libre au moins deux soirs sur les trois.\nEn échange, nous vous offrons un repas chaque soir où vous travaillez, le t-shirt du festival et l'entrée gratuite au grand concert de clôture.\nSéance d'information obligatoire le 24 juillet à 18 h, au centre communautaire de Limoilou."
+    },
+    {
+      "ordre": 8,
+      "genre": "Message",
+      "titre": "",
+      "contenu": "Salut Fatou !\nCe soir, je reste à la maison. Tu viens (8) …… moi ? On peut regarder un film ensemble.\nAline"
+    },
+    {
+      "ordre": 9,
+      "genre": "Courriel",
+      "titre": "Votre nouveau voisin",
+      "contenu": "Bonjour Madame Tremblay,\nJe suis votre nouveau voisin du deuxième étage. Je suis arrivé à Ottawa (9) …… deux semaines, avec ma femme et notre fils. Samedi, des amis viennent nous aider à monter nos meubles : il y aura (10) …… bruit l'après-midi. Excusez-nous d'avance !\nBonne journée,\nMoussa Diop"
+    },
+    {
+      "ordre": 10,
+      "genre": "Témoignage",
+      "titre": "",
+      "contenu": "Avant de partir pour Moncton, je croyais que tout le monde parlait anglais au Nouveau-Brunswick. (11) ……, j'ai découvert une ville où l'on entend le français dans la rue, au marché, à l'université, à la radio. Les premières semaines, j'avais du mal à comprendre l'accent acadien. Aujourd'hui, je m'y suis habituée, (12) …… je demande encore parfois à mes collègues de répéter.\nAminata, arrivée de Dakar il y a un an"
+    },
+    {
+      "ordre": 11,
+      "genre": "Règlement",
+      "titre": "Résidence universitaire de Cocody (Abidjan) – extrait du règlement",
+      "contenu": "Article 4 – La direction exige que chaque résident (13) …… sa chambre propre et rangée. Une visite de contrôle a lieu une fois par mois.\nArticle 5 – Les visiteurs ne sont pas admis après 22 h, (14) …… le gardien ait donné son accord. Le résident reste responsable de ses invités."
+    },
+    {
+      "ordre": 12,
+      "genre": "Article",
+      "titre": "Des potagers sur les toits de Dakar",
+      "contenu": "Dans les quartiers les plus denses de Dakar, la terre manque. Des familles ont donc décidé de cultiver tomates, salades et piments sur le toit de leur maison. Pour ne pas surcharger les terrasses, elles remplacent la terre par des coques d'arachide mélangées à du compost, (15) …… rend les bacs beaucoup plus légers. (16) …… que soient les difficultés – chaleur, manque d'eau, vent de sable –, les jardiniers tiennent bon, et certains vendent déjà leurs surplus au marché. Lancée par une poignée de voisins, l'initiative a fait (17) …… : une vingtaine de quartiers l'ont adoptée en cinq ans."
+    },
+    {
+      "ordre": 13,
+      "genre": "Série de documents",
+      "titre": "Activités pour les nouveaux arrivants – Ottawa",
+      "contenu": "Document A – Atelier « Mon premier hiver »\nComment s'habiller, chauffer son logement sans trop dépenser et marcher sur la glace sans tomber. Samedi 7 novembre, de 10 h à 12 h. Gratuit, inscription en ligne.\n\nDocument B – Clinique d'impôts\nDes bénévoles remplissent gratuitement la déclaration de revenus des familles à faible revenu. Sur rendez-vous, en mars et en avril. Apportez tous vos relevés de l'année.\n\nDocument C – Café-emploi\nRencontrez des employeurs de la région, faites relire votre CV et préparez vos entretiens d'embauche. Le premier jeudi du mois, de 13 h à 16 h. Apportez dix copies de votre CV.\n\nDocument D – Cercle de conversation\nParlez français avec des bénévoles de la région pour prendre confiance et découvrir les expressions d'ici. Tous les mardis à 18 h 30, sans inscription. Garderie gratuite sur place."
+    },
+    {
+      "ordre": 14,
+      "genre": "Tableau",
+      "titre": "Formations courtes – Abidjan, session de janvier",
+      "contenu": "Document A – Réparation de téléphones\nDurée : 2 mois. Horaires : du lundi au jeudi, de 18 h à 21 h. Admission : savoir lire et écrire. Outils fournis. Attestation remise en fin de formation.\n\nDocument B – Couture et retouches\nDurée : 3 mois. Horaires : du lundi au vendredi, de 14 h à 17 h. Admission : aucune condition. Pas d'attestation, mais un stage de deux semaines dans un atelier de Treichville.\n\nDocument C – Comptabilité de base\nDurée : 6 semaines. Horaires : le samedi, de 8 h à 12 h. Admission : baccalauréat exigé. Attestation remise en fin de formation.\n\nDocument D – Animation de pages sur les réseaux sociaux\nDurée : 4 semaines. Horaires : en ligne, à votre rythme. Admission : ordinateur et connexion personnels obligatoires. Attestation remise après un examen final."
+    },
+    {
+      "ordre": 15,
+      "genre": "Avis municipal",
+      "titre": "Déneigement : ce que vous devez savoir",
+      "contenu": "Avis aux résidents\nDu 1er décembre au 31 mars, les opérations de déneigement ont lieu la nuit, entre 23 h et 7 h. Quand des feux orange clignotent au bout de votre rue, le stationnement y est interdit toute la nuit. Les véhicules restés garés sont remorqués vers une rue voisine, aux frais de leur propriétaire.\nPour être prévenu à temps, inscrivez-vous au service d'alerte gratuit : vous recevrez un texto à 19 h chaque soir où une opération est prévue dans votre secteur.\nPendant l'hiver, placez vos bacs à ordures dans votre entrée, à un mètre de la rue, et non sur les bancs de neige, pour ne pas gêner le passage des chasse-neige."
+    },
+    {
+      "ordre": 16,
+      "genre": "Offre d'emploi",
+      "titre": "Chef d'équipe logistique (H/F) – Douala",
+      "contenu": "Entreprise de distribution de produits alimentaires installée à Bonabéri depuis quinze ans, nous renforçons l'équipe de notre entrepôt.\nVos missions : organiser le travail de douze manutentionnaires, contrôler les marchandises à l'arrivée et au départ, tenir les stocks à jour dans notre logiciel de gestion.\nVotre profil : au moins trois ans d'expérience en entrepôt, dont un an à la tête d'une équipe. Une habilitation à la conduite de chariots élévateurs est un atout, mais nous pouvons vous former. Rigueur et calme indispensables.\nNous offrons : un contrat à durée indéterminée après une période d'essai de trois mois, une prime de fin d'année et un transport du personnel matin et soir.\nEnvoyez votre CV et une lettre de motivation avant le 30 novembre. Seuls les candidats retenus seront contactés."
+    },
+    {
+      "ordre": 17,
+      "genre": "Note de service",
+      "titre": "Remboursement des frais de déplacement",
+      "contenu": "Ottawa, le 1er décembre\nDe : Direction des finances\nÀ : Ensemble du personnel\nObjet : remboursement des frais de déplacement\n\nÀ compter du 1er janvier, les frais de déplacement professionnel seront remboursés selon les règles suivantes.\n1. Tout déplacement doit être autorisé par écrit par votre gestionnaire avant le départ. Aucune dépense liée à un déplacement non autorisé ne sera remboursée.\n2. Les demandes de remboursement sont à déposer dans les trente jours qui suivent le retour, accompagnées des reçus originaux. Passé ce délai, elles ne seront examinées que si le retard est dûment justifié.\n3. Les repas sont remboursés sur présentation des reçus, dans la limite du barème interne. Les boissons alcoolisées ne sont en aucun cas remboursées.\n4. L'utilisation d'un véhicule personnel reste possible, à condition d'avoir vérifié au préalable qu'aucun véhicule de l'organisme n'est disponible.\nPour toute question, adressez-vous au service de la paie."
+    },
+    {
+      "ordre": 18,
+      "genre": "Conditions générales",
+      "titre": "Groupage Montréal–Douala : conditions d'envoi",
+      "contenu": "1. Dépôt. Les colis sont reçus à notre entrepôt de Montréal-Nord jusqu'au dernier samedi de chaque mois. Le conteneur part au début du mois suivant ; son arrivée au port de Douala est prévue six à huit semaines plus tard, sans garantie de date.\n2. Contenu. L'expéditeur déclare le contenu exact de chaque colis. Sont refusés : les produits inflammables, les denrées périssables et les médicaments non accompagnés d'une ordonnance au nom du destinataire. Tout colis dont le contenu ne correspond pas à la déclaration peut être retenu par la douane ; les frais qui en découlent restent à la charge de l'expéditeur.\n3. Responsabilité. En cas de perte ou d'avarie, notre responsabilité est limitée à la valeur déclarée, à condition que le colis ait été assuré lors du dépôt. Les dommages dus à un emballage insuffisant ne sont pas couverts.\n4. Retrait. Le destinataire dispose de quinze jours à compter de l'avis d'arrivée pour retirer le colis à notre agence d'Akwa, muni d'une pièce d'identité. Passé ce délai, des frais de garde sont facturés par jour de retard."
+    },
+    {
+      "ordre": 19,
+      "genre": "Lettre officielle",
+      "titre": "Décision d'admission",
+      "contenu": "Québec, le 12 mai\n\nMadame Nadège Mbarga\nYaoundé (Cameroun)\n\nObjet : votre demande d'admission au baccalauréat en génie civil\n\nMadame,\n\nNous avons le plaisir de vous informer que votre candidature a été retenue. Cette admission demeure toutefois conditionnelle : elle ne deviendra définitive qu'à la réception, au plus tard le 15 juillet, de votre relevé de notes final attestant la réussite de votre dernière année d'études.\n\nLes étudiants dont la langue d'enseignement antérieure n'était pas le français doivent réussir un test de français écrit au cours de leur première session. Vos études secondaires ayant été faites en français, vous en êtes dispensée.\n\nNous attirons votre attention sur le fait que la présente lettre ne constitue pas, à elle seule, une autorisation de séjour au Canada. Il vous appartient d'entreprendre sans tarder les démarches nécessaires auprès des autorités compétentes, dont les délais ne dépendent pas de nous.\n\nEnfin, si vous ne pouvez pas commencer vos études à la session d'automne, vous pouvez demander, une seule fois, le report de votre admission à la session suivante, en écrivant au Bureau avant le 1er août.\n\nVeuillez agréer, Madame, l'expression de nos salutations distinguées.\n\nLe Bureau des admissions"
+    },
+    {
+      "ordre": 20,
+      "genre": "Article",
+      "titre": "À Douala, la mangrove recule",
+      "contenu": "Sur les rives de l'estuaire du Wouri, la mangrove perd du terrain chaque année. En cause : la coupe du bois de palétuvier, très recherché pour fumer le poisson, et l'avancée des constructions vers les zones humides. Or cette forêt les pieds dans l'eau joue un rôle que les riverains découvrent souvent trop tard : ses racines retiennent la vase et freinent les vagues. Là où elle disparaît, l'eau gagne les quartiers voisins à chaque grande marée.\nDepuis trois ans, une association de pêcheurs de Youpwé replante de jeunes palétuviers et propose aux femmes qui fument le poisson des fours améliorés, qui consomment deux fois moins de bois. « Au début, on nous prenait pour des rêveurs, raconte sa présidente. Aujourd'hui, ce sont les fumeuses elles-mêmes qui viennent nous demander des fours. » Les résultats restent modestes au regard des surfaces perdues, mais l'association compte sur l'exemple pour convaincre les autorités locales de protéger durablement les zones encore intactes."
+    },
+    {
+      "ordre": 21,
+      "genre": "Article",
+      "titre": "Attirer les nouveaux arrivants, puis les garder",
+      "contenu": "Dans bien des petites villes du Québec et des provinces de l'Atlantique, les entreprises peinent à recruter. Usines de transformation, hôpitaux régionaux, commerces : faute de main-d'œuvre locale, beaucoup se tournent vers l'immigration, et certains employeurs vont désormais recruter jusqu'à Abidjan ou à Dakar. Le pari semble gagné à l'arrivée ; il l'est beaucoup moins deux ou trois ans plus tard, quand une partie des nouveaux venus repart vers Montréal ou Toronto.\nCe départ n'a souvent rien d'un désamour. Un emploi suffit à faire venir une personne ; il ne suffit pas à retenir une famille. Le conjoint qui ne trouve pas de travail à la hauteur de ses diplômes, les enfants qui ne croisent personne qui leur ressemble, l'absence d'un lieu de culte ou d'une épicerie où retrouver les saveurs de chez soi : ce sont rarement de grandes raisons, mais elles finissent par peser plus lourd que le salaire.\nLes villes qui s'en sortent le mieux sont celles qui ont compris que l'accueil commence avant l'arrivée : un logement trouvé à l'avance, une place en garderie, une famille d'ici qui sert de repère pendant la première année. Rien de spectaculaire. Simplement l'idée qu'on recrute un travailleur, mais qu'on accueille des gens."
+    },
+    {
+      "ordre": 22,
+      "genre": "Article",
+      "titre": "Les tontines entrent dans le téléphone",
+      "contenu": "Elle a résisté aux banques, aux crises et aux réformes : la tontine, ce système d'épargne où chaque membre verse une somme fixe et reçoit à tour de rôle la cagnotte commune, reste pour des millions d'Africains le premier outil financier. À Douala comme à Abidjan, on en trouve dans les marchés, les bureaux, les associations de ressortissants d'un même village. Depuis peu, des applications proposent de la faire passer du cahier d'écolier à l'écran : versements automatiques, rappels, historique consultable par tous.\nLeurs promoteurs y voient un progrès évident : plus de trésorière qui se trompe dans ses comptes ou disparaît avec la caisse, plus de réunion obligatoire le dimanche. Les sociologues se montrent plus réservés. C'est que la tontine n'a jamais été une simple affaire d'argent. Si elle fonctionne sans contrat ni tribunal, c'est parce que chacun sait qu'un mauvais payeur devra affronter, le dimanche suivant, le regard de ceux qu'il a lésés. La réunion, que l'application rend superflue, était précisément ce qui garantissait les remboursements.\nRien ne dit que la version numérique échouera. Mais il lui faudra trouver ailleurs la confiance qu'elle croit pouvoir remplacer par la technique. Faute de quoi, elle risque de n'être qu'un outil commode pour ceux qui se font déjà confiance, c'est-à-dire pour ceux qui avaient le moins besoin de garanties."
+    },
+    {
+      "ordre": 23,
+      "genre": "Chronique",
+      "titre": "Grand-Bassam ou l'art de laisser vieillir",
+      "contenu": "Qui flâne dans le quartier historique de Grand-Bassam éprouve un trouble que les guides touristiques peinent à nommer. Les façades à balcons, rongées par le sel et la pluie, n'y sont ni tout à fait des ruines ni tout à fait des maisons. Faut-il les restaurer à l'identique, au risque de produire un décor sans habitants, ou les abandonner à leur lente métamorphose, au risque de les perdre ? Le débat, que l'on présente volontiers comme une querelle d'experts, est moins technique qu'il n'y paraît.\nCar restaurer, ce n'est jamais revenir en arrière : c'est choisir, parmi toutes les époques qu'un bâtiment a traversées, celle que l'on juge digne d'être montrée. Repeindre une façade dans ses couleurs d'origine revient à effacer les décennies où des familles l'ont habitée, transformée, rafistolée. La restauration à l'identique, si scrupuleuse soit-elle, demeure donc une interprétation, et celle-ci en dit souvent plus long sur ceux qui restaurent que sur ceux qui ont bâti.\nFaut-il pour autant tout laisser tomber en poussière ? Personne ne le soutient sérieusement. La voie la plus féconde est sans doute la plus modeste : consolider sans figer, réparer ce qui menace de s'effondrer, et laisser aux habitants le soin de continuer l'histoire. Un patrimoine auquel on n'a plus le droit de toucher a déjà cessé de vivre."
+    }
+  ],
+  "questions": [
+    {
+      "ordre": 1, "partie": 1, "niveau": "A1", "competence": "detail", "texte": 1,
+      "enonce": "Qu'est-ce qui est perdu ?",
+      "choix": [
+        { "cle": "A", "texte": "Un chien" },
+        { "cle": "B", "texte": "Un téléphone" },
+        { "cle": "C", "texte": "Un chat" },
+        { "cle": "D", "texte": "Un collier bleu" }
+      ],
+      "bonne": "C",
+      "explication": "L'affiche commence par « CHAT PERDU » et précise : « Il s'appelle Biscuit. Il est gris, avec un collier bleu. »",
+      "explications": {
+        "A": "L'affiche parle d'un chat, pas d'un chien : « CHAT PERDU ».",
+        "B": "Le numéro de téléphone sert à joindre Inès : « Appelez Inès au 514 555-0142 ».",
+        "D": "Le collier n'est pas perdu seul : c'est le chat qui le porte (« Il est gris, avec un collier bleu »)."
+      }
+    },
+    {
+      "ordre": 2, "partie": 1, "niveau": "A1", "competence": "detail", "texte": 2,
+      "enonce": "Pourquoi le match est-il annulé ?",
+      "choix": [
+        { "cle": "A", "texte": "Le terrain est fermé." },
+        { "cle": "B", "texte": "Serge est malade." },
+        { "cle": "C", "texte": "Il n'y a pas de ballon." },
+        { "cle": "D", "texte": "Il pleut beaucoup." }
+      ],
+      "bonne": "D",
+      "explication": "Serge écrit : « Le match de foot de ce soir est annulé : il pleut trop ».",
+      "explications": {
+        "A": "Le terrain n'est pas fermé : demain, on joue « sur le même terrain ».",
+        "B": "Serge ne dit pas qu'il est malade : il propose de jouer « demain à 17 h ».",
+        "C": "Il y a un ballon : Serge écrit « N'oublie pas le ballon ! »."
+      }
+    },
+    {
+      "ordre": 3, "partie": 1, "niveau": "A1", "competence": "detail", "texte": 3,
+      "enonce": "Le samedi, quand la navette part-elle ?",
+      "choix": [
+        { "cle": "A", "texte": "Toutes les 20 minutes" },
+        { "cle": "B", "texte": "Toutes les heures" },
+        { "cle": "C", "texte": "Une seule fois, à 7 h" },
+        { "cle": "D", "texte": "Elle ne part pas." }
+      ],
+      "bonne": "B",
+      "explication": "Les horaires indiquent : « Le samedi : un départ toutes les heures, de 9 h à 17 h ».",
+      "explications": {
+        "A": "Un départ « toutes les 20 minutes », c'est seulement « Du lundi au vendredi ».",
+        "C": "7 h est l'heure du premier départ en semaine (« de 7 h à 19 h »), pas le samedi.",
+        "D": "C'est le dimanche qu'il n'y a « pas de navette »."
+      }
+    },
+    {
+      "ordre": 4, "partie": 1, "niveau": "A2", "competence": "vocabulaire", "texte": 4,
+      "enonce": "Qu'est-ce qu'Arnaud propose gratuitement ?",
+      "choix": [
+        { "cle": "A", "texte": "Le premier cours" },
+        { "cle": "B", "texte": "Les cours du samedi" },
+        { "cle": "C", "texte": "Des livres de mathématiques" },
+        { "cle": "D", "texte": "La préparation des examens" }
+      ],
+      "bonne": "A",
+      "explication": "L'annonce dit : « Le premier cours est offert ». « Offert » veut dire qu'on ne le paie pas.",
+      "explications": {
+        "B": "Le samedi est un moment où Arnaud est libre (« le samedi toute la journée »), pas un cours gratuit.",
+        "C": "Arnaud ne donne pas de livres : la librairie est seulement l'endroit où le trouver (« Demandez Arnaud à la librairie du carrefour Ndokoti »).",
+        "D": "La préparation des examens fait partie des cours (« préparer leurs examens »), mais l'annonce ne dit pas qu'elle est gratuite."
+      }
+    },
+    {
+      "ordre": 5, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 5,
+      "enonce": "Que se passe-t-il si on oublie son linge dans une machine ?",
+      "choix": [
+        { "cle": "A", "texte": "La machine recommence le programme." },
+        { "cle": "B", "texte": "Il faut acheter une nouvelle carte." },
+        { "cle": "C", "texte": "Le concierge le pose sur une table." },
+        { "cle": "D", "texte": "Le concierge le lave une deuxième fois." }
+      ],
+      "bonne": "C",
+      "explication": "Le mode d'emploi dit : « Trente minutes après la fin du programme, le concierge le sort et le pose sur la grande table ».",
+      "explications": {
+        "A": "Le texte ne dit pas que la machine recommence : il parle de « la fin du programme ».",
+        "B": "On achète la carte au début (étape 1) ; rien n'oblige à en acheter une autre.",
+        "D": "Le concierge « le sort et le pose sur la grande table » ; il ne le lave pas."
+      }
+    },
+    {
+      "ordre": 6, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 6,
+      "enonce": "Que doit faire M. Koffi s'il ne peut pas aller au rendez-vous ?",
+      "choix": [
+        { "cle": "A", "texte": "Venir dix minutes plus tôt." },
+        { "cle": "B", "texte": "Envoyer son carnet de vaccination." },
+        { "cle": "C", "texte": "Écrire un courriel le jour même." },
+        { "cle": "D", "texte": "Téléphoner au moins un jour avant." }
+      ],
+      "bonne": "D",
+      "explication": "Le courriel dit : « Si vous ne pouvez pas venir, prévenez-nous par téléphone au moins 24 heures à l'avance ». 24 heures, c'est un jour.",
+      "explications": {
+        "A": "Arriver « dix minutes avant l'heure », c'est pour les personnes qui viennent au rendez-vous.",
+        "B": "Le carnet est à apporter le jour du rendez-vous (« avec votre carte d'assurance maladie et votre carnet de vaccination »), pas à envoyer.",
+        "C": "Il faut prévenir « par téléphone » et « au moins 24 heures à l'avance », pas par courriel le jour même."
+      }
+    },
+    {
+      "ordre": 7, "partie": 1, "niveau": "B1", "competence": "detail", "texte": 7,
+      "enonce": "Quelle condition faut-il remplir pour devenir bénévole ?",
+      "choix": [
+        { "cle": "A", "texte": "Avoir déjà travaillé dans un festival." },
+        { "cle": "B", "texte": "Payer son repas du soir." },
+        { "cle": "C", "texte": "Être libre au moins deux soirs." },
+        { "cle": "D", "texte": "Acheter le t-shirt du festival." }
+      ],
+      "bonne": "C",
+      "explication": "L'affiche précise : « vous devez être libre au moins deux soirs sur les trois ».",
+      "explications": {
+        "A": "L'affiche dit le contraire : « Aucune expérience n'est exigée ».",
+        "B": "Le repas est offert : « nous vous offrons un repas chaque soir où vous travaillez ».",
+        "D": "Le t-shirt est donné, pas vendu : il fait partie de ce que le festival offre « En échange »."
+      }
+    },
+    {
+      "ordre": 8, "partie": 2, "niveau": "A1", "competence": "grammaire", "texte": 8,
+      "enonce": "Tu viens …… moi ?",
+      "choix": [
+        { "cle": "A", "texte": "à" },
+        { "cle": "B", "texte": "dans" },
+        { "cle": "C", "texte": "chez" },
+        { "cle": "D", "texte": "sur" }
+      ],
+      "bonne": "C",
+      "explication": "On dit « venir chez quelqu'un » pour aller dans sa maison : « Tu viens chez moi ? ».",
+      "explications": {
+        "A": "« Venir à moi » ne veut pas dire « venir dans ma maison » ; pour une invitation, on dit « chez moi ».",
+        "B": "« Dans » se met devant un lieu (« dans la maison »), pas devant le pronom « moi ».",
+        "D": "« Sur moi » veut dire « sur mon corps » : la phrase n'aurait pas de sens."
+      }
+    },
+    {
+      "ordre": 9, "partie": 2, "niveau": "A2", "competence": "grammaire", "texte": 9,
+      "enonce": "Je suis arrivé à Ottawa …… deux semaines.",
+      "choix": [
+        { "cle": "A", "texte": "depuis" },
+        { "cle": "B", "texte": "il y a" },
+        { "cle": "C", "texte": "pendant" },
+        { "cle": "D", "texte": "dans" }
+      ],
+      "bonne": "B",
+      "explication": "« Il y a » + une durée situe une action finie dans le passé : « Je suis arrivé à Ottawa il y a deux semaines ».",
+      "explications": {
+        "A": "« Depuis » va avec une situation qui dure (« j'habite à Ottawa depuis deux semaines »), pas avec « je suis arrivé ».",
+        "C": "« Pendant » donne la durée d'une action ; on n'arrive pas « pendant deux semaines ».",
+        "D": "« Dans deux semaines » parle du futur, alors que « je suis arrivé » est au passé."
+      }
+    },
+    {
+      "ordre": 10, "partie": 2, "niveau": "A2", "competence": "grammaire", "texte": 9,
+      "enonce": "Il y aura …… bruit l'après-midi.",
+      "choix": [
+        { "cle": "A", "texte": "un peu" },
+        { "cle": "B", "texte": "beaucoup" },
+        { "cle": "C", "texte": "un peu de" },
+        { "cle": "D", "texte": "très" }
+      ],
+      "bonne": "C",
+      "explication": "Devant un nom, il faut « un peu de » : « il y aura un peu de bruit ».",
+      "explications": {
+        "A": "Sans « de », « un peu » ne se met pas devant un nom : « un peu bruit » est faux.",
+        "B": "Il faudrait « beaucoup de bruit » : « beaucoup bruit » est faux.",
+        "D": "« Très » se met devant un adjectif ou un adverbe, jamais devant un nom comme « bruit »."
+      }
+    },
+    {
+      "ordre": 11, "partie": 2, "niveau": "B1", "competence": "grammaire", "texte": 10,
+      "enonce": "Je croyais que tout le monde parlait anglais au Nouveau-Brunswick. ……, j'ai découvert une ville où l'on entend le français dans la rue, au marché, à l'université, à la radio.",
+      "choix": [
+        { "cle": "A", "texte": "De plus" },
+        { "cle": "B", "texte": "En réalité" },
+        { "cle": "C", "texte": "Par conséquent" },
+        { "cle": "D", "texte": "D'ailleurs" }
+      ],
+      "bonne": "B",
+      "explication": "Aminata oppose ce qu'elle croyait (« je croyais que tout le monde parlait anglais ») à ce qu'elle a découvert : « En réalité » introduit la vérité qui corrige une idée fausse.",
+      "explications": {
+        "A": "« De plus » ajoute une idée qui va dans le même sens ; ici, la deuxième phrase contredit la première.",
+        "C": "« Par conséquent » annonce une conséquence ; or sa découverte ne vient pas de ce qu'elle croyait.",
+        "D": "« D'ailleurs » apporte une preuve qui confirme ce qui précède ; ici, la découverte contredit sa croyance."
+      }
+    },
+    {
+      "ordre": 12, "partie": 2, "niveau": "B1", "competence": "grammaire", "texte": 10,
+      "enonce": "Aujourd'hui, je m'y suis habituée, …… je demande encore parfois à mes collègues de répéter.",
+      "choix": [
+        { "cle": "A", "texte": "même si" },
+        { "cle": "B", "texte": "parce que" },
+        { "cle": "C", "texte": "pour que" },
+        { "cle": "D", "texte": "donc" }
+      ],
+      "bonne": "A",
+      "explication": "« Même si » introduit une restriction : Aminata est habituée à l'accent, mais elle demande « encore parfois » à ses collègues de répéter.",
+      "explications": {
+        "B": "Faire répéter ses collègues n'est pas la cause de son habitude : « parce que » rendrait la phrase illogique.",
+        "C": "« Pour que » exprime un but et demande le subjonctif ; ni le sens ni la forme ne conviennent.",
+        "D": "« Donc » annoncerait une conséquence : être habituée à l'accent n'oblige pas à faire répéter."
+      }
+    },
+    {
+      "ordre": 13, "partie": 2, "niveau": "B1", "competence": "grammaire", "texte": 11,
+      "enonce": "La direction exige que chaque résident …… sa chambre propre et rangée.",
+      "choix": [
+        { "cle": "A", "texte": "gardera" },
+        { "cle": "B", "texte": "garde" },
+        { "cle": "C", "texte": "garderait" },
+        { "cle": "D", "texte": "gardait" }
+      ],
+      "bonne": "B",
+      "explication": "Après « exiger que », on emploie le subjonctif présent : « que chaque résident garde sa chambre propre et rangée ».",
+      "explications": {
+        "A": "« Gardera » est au futur de l'indicatif ; « exiger que » demande le subjonctif.",
+        "C": "Le conditionnel « garderait » ne s'emploie pas après « exiger que ».",
+        "D": "L'imparfait « gardait » ne convient pas : après « exiger que », il faut le subjonctif."
+      }
+    },
+    {
+      "ordre": 14, "partie": 2, "niveau": "B2", "competence": "grammaire", "texte": 11,
+      "enonce": "Les visiteurs ne sont pas admis après 22 h, …… le gardien ait donné son accord.",
+      "choix": [
+        { "cle": "A", "texte": "pourvu que" },
+        { "cle": "B", "texte": "de sorte que" },
+        { "cle": "C", "texte": "à moins que" },
+        { "cle": "D", "texte": "après que" }
+      ],
+      "bonne": "C",
+      "explication": "« À moins que » (+ subjonctif) introduit une exception : les visites sont interdites après 22 h, sauf si le gardien a donné son accord.",
+      "explications": {
+        "A": "« Pourvu que » pose une condition favorable : « interdits, pourvu que le gardien soit d'accord » serait illogique.",
+        "B": "« De sorte que » + subjonctif exprime un but : interdire les visites pour que le gardien donne son accord n'a pas de sens.",
+        "D": "« Après que » situe dans le temps et ne crée pas d'exception ; il se construit d'ailleurs avec l'indicatif."
+      }
+    },
+    {
+      "ordre": 15, "partie": 2, "niveau": "B2", "competence": "grammaire", "texte": 12,
+      "enonce": "Elles remplacent la terre par des coques d'arachide mélangées à du compost, …… rend les bacs beaucoup plus légers.",
+      "choix": [
+        { "cle": "A", "texte": "ce que" },
+        { "cle": "B", "texte": "ce dont" },
+        { "cle": "C", "texte": "ce à quoi" },
+        { "cle": "D", "texte": "ce qui" }
+      ],
+      "bonne": "D",
+      "explication": "Il faut un sujet pour le verbe « rend », qui reprend toute l'idée précédente : « ce qui rend les bacs beaucoup plus légers ».",
+      "explications": {
+        "A": "« Ce que » est complément d'objet ; or le verbe « rend » a besoin d'un sujet.",
+        "B": "« Ce dont » remplace un complément introduit par « de » (« ce dont on parle ») ; il ne peut pas être sujet.",
+        "C": "« Ce à quoi » remplace un complément introduit par « à » (« ce à quoi je pense ») ; il ne peut pas être sujet de « rend »."
+      }
+    },
+    {
+      "ordre": 16, "partie": 2, "niveau": "C1", "competence": "grammaire", "texte": 12,
+      "enonce": "…… que soient les difficultés – chaleur, manque d'eau, vent de sable –, les jardiniers tiennent bon.",
+      "choix": [
+        { "cle": "A", "texte": "Quelles" },
+        { "cle": "B", "texte": "Quels" },
+        { "cle": "C", "texte": "Quelques" },
+        { "cle": "D", "texte": "Quoique" }
+      ],
+      "bonne": "A",
+      "explication": "Dans « quel que soit », « quel » s'accorde avec le sujet du verbe être : « difficultés » est féminin pluriel, donc « Quelles que soient les difficultés ».",
+      "explications": {
+        "B": "« Quels » est au masculin, alors que « difficultés » est féminin.",
+        "C": "« Quelque », en un seul mot, se place devant un nom ou un adjectif ; il ne peut pas être suivi directement de « que soient ».",
+        "D": "« Quoique » veut dire « bien que » et demande un sujet après lui : « quoique soient les difficultés » est incorrect."
+      }
+    },
+    {
+      "ordre": 17, "partie": 2, "niveau": "C2", "competence": "vocabulaire", "texte": 12,
+      "enonce": "Lancée par une poignée de voisins, l'initiative a fait …… : une vingtaine de quartiers l'ont adoptée en cinq ans.",
+      "choix": [
+        { "cle": "A", "texte": "long feu" },
+        { "cle": "B", "texte": "chou blanc" },
+        { "cle": "C", "texte": "fausse route" },
+        { "cle": "D", "texte": "tache d'huile" }
+      ],
+      "bonne": "D",
+      "explication": "« Faire tache d'huile », c'est s'étendre peu à peu, comme le montre la suite : « une vingtaine de quartiers l'ont adoptée en cinq ans ».",
+      "explications": {
+        "A": "« Faire long feu » signifie échouer, manquer son but : c'est le contraire du succès décrit.",
+        "B": "« Faire chou blanc » veut dire ne rien obtenir ; or l'initiative s'est étendue à une vingtaine de quartiers.",
+        "C": "« Faire fausse route » veut dire se tromper de chemin ; le texte ne parle d'aucune erreur."
+      }
+    },
+    {
+      "ordre": 18, "partie": 3, "niveau": "A2", "competence": "detail", "texte": 13,
+      "enonce": "Vous voulez faire relire votre CV. Quel document vous intéresse ?",
+      "choix": [
+        { "cle": "A", "texte": "Document A" },
+        { "cle": "B", "texte": "Document B" },
+        { "cle": "C", "texte": "Document C" },
+        { "cle": "D", "texte": "Document D" }
+      ],
+      "bonne": "C",
+      "explication": "Le café-emploi propose : « faites relire votre CV et préparez vos entretiens d'embauche ».",
+      "explications": {
+        "A": "L'atelier « Mon premier hiver » explique comment s'habiller, se chauffer et marcher sur la glace, pas comment écrire un CV.",
+        "B": "La clinique d'impôts aide à remplir « la déclaration de revenus », pas un CV.",
+        "D": "Le cercle de conversation sert à parler français « pour prendre confiance » ; on n'y relit pas de CV."
+      }
+    },
+    {
+      "ordre": 19, "partie": 3, "niveau": "A2", "competence": "detail", "texte": 13,
+      "enonce": "Vous voulez apprendre à bien vous habiller pour le froid. Quel document vous intéresse ?",
+      "choix": [
+        { "cle": "A", "texte": "Document A" },
+        { "cle": "B", "texte": "Document B" },
+        { "cle": "C", "texte": "Document C" },
+        { "cle": "D", "texte": "Document D" }
+      ],
+      "bonne": "A",
+      "explication": "L'atelier « Mon premier hiver » explique « Comment s'habiller, chauffer son logement sans trop dépenser et marcher sur la glace sans tomber ».",
+      "explications": {
+        "B": "La clinique d'impôts s'occupe de « la déclaration de revenus ».",
+        "C": "Le café-emploi sert à trouver du travail : « faites relire votre CV et préparez vos entretiens d'embauche ».",
+        "D": "Le cercle de conversation sert à pratiquer le français et à « découvrir les expressions d'ici », pas à se préparer à l'hiver."
+      }
+    },
+    {
+      "ordre": 20, "partie": 3, "niveau": "B1", "competence": "detail", "texte": 13,
+      "enonce": "Vous voulez pratiquer le français en soirée, mais personne ne peut garder vos enfants. Quel document vous intéresse ?",
+      "choix": [
+        { "cle": "A", "texte": "Document A" },
+        { "cle": "B", "texte": "Document B" },
+        { "cle": "C", "texte": "Document C" },
+        { "cle": "D", "texte": "Document D" }
+      ],
+      "bonne": "D",
+      "explication": "Le cercle de conversation a lieu « Tous les mardis à 18 h 30 » et propose une « Garderie gratuite sur place ».",
+      "explications": {
+        "A": "L'atelier a lieu un samedi matin, « de 10 h à 12 h », et ne parle pas de garde d'enfants.",
+        "B": "La clinique d'impôts ne sert pas à pratiquer le français : elle aide à remplir « la déclaration de revenus ».",
+        "C": "Le café-emploi a lieu l'après-midi, « de 13 h à 16 h », sans garde d'enfants."
+      }
+    },
+    {
+      "ordre": 21, "partie": 3, "niveau": "B1", "competence": "detail", "texte": 14,
+      "enonce": "Vous voulez faire un stage pendant votre formation. Quel document vous intéresse ?",
+      "choix": [
+        { "cle": "A", "texte": "Document A" },
+        { "cle": "B", "texte": "Document B" },
+        { "cle": "C", "texte": "Document C" },
+        { "cle": "D", "texte": "Document D" }
+      ],
+      "bonne": "B",
+      "explication": "La formation en couture prévoit « un stage de deux semaines dans un atelier de Treichville ».",
+      "explications": {
+        "A": "La réparation de téléphones fournit les outils et une attestation, mais ne parle d'aucun stage.",
+        "C": "La comptabilité de base donne une attestation, sans stage.",
+        "D": "La formation aux réseaux sociaux se fait « en ligne, à votre rythme », sans stage."
+      }
+    },
+    {
+      "ordre": 22, "partie": 3, "niveau": "B2", "competence": "detail", "texte": 14,
+      "enonce": "Vous n'avez ni ordinateur ni baccalauréat, et vous travaillez du lundi au vendredi, de 8 h à 17 h. Quelle formation pouvez-vous suivre ?",
+      "choix": [
+        { "cle": "A", "texte": "Document A" },
+        { "cle": "B", "texte": "Document B" },
+        { "cle": "C", "texte": "Document C" },
+        { "cle": "D", "texte": "Document D" }
+      ],
+      "bonne": "A",
+      "explication": "La réparation de téléphones a lieu « du lundi au jeudi, de 18 h à 21 h », après votre travail, et demande seulement de « savoir lire et écrire ».",
+      "explications": {
+        "B": "La couture a lieu « du lundi au vendredi, de 14 h à 17 h », pendant vos heures de travail.",
+        "C": "La comptabilité a lieu le samedi, mais elle exige le baccalauréat : « baccalauréat exigé ».",
+        "D": "Pour la formation en ligne, il faut un ordinateur : « ordinateur et connexion personnels obligatoires »."
+      }
+    },
+    {
+      "ordre": 23, "partie": 4, "niveau": "B1", "competence": "detail", "texte": 15,
+      "enonce": "Selon l'avis, quel signal montre, dans la rue, que le stationnement y est interdit ?",
+      "choix": [
+        { "cle": "A", "texte": "Un papier est déposé sur les voitures." },
+        { "cle": "B", "texte": "Des feux orange clignotent au bout de la rue." },
+        { "cle": "C", "texte": "Les chasse-neige passent à 19 h." },
+        { "cle": "D", "texte": "Un panneau est installé le 1er décembre." }
+      ],
+      "bonne": "B",
+      "explication": "L'avis dit : « Quand des feux orange clignotent au bout de votre rue, le stationnement y est interdit toute la nuit ».",
+      "explications": {
+        "A": "L'avis ne parle d'aucun papier déposé sur les voitures.",
+        "C": "19 h est l'heure du texto d'alerte ; les opérations ont lieu « entre 23 h et 7 h ».",
+        "D": "Le 1er décembre est le début de la période de déneigement (« Du 1er décembre au 31 mars »), pas la date d'un panneau."
+      }
+    },
+    {
+      "ordre": 24, "partie": 4, "niveau": "B1", "competence": "detail", "texte": 15,
+      "enonce": "Qu'arrive-t-il à une voiture restée garée pendant une opération de déneigement ?",
+      "choix": [
+        { "cle": "A", "texte": "Elle est déplacée dans une rue voisine, aux frais de son propriétaire." },
+        { "cle": "B", "texte": "Elle reste sur place, couverte de neige." },
+        { "cle": "C", "texte": "Son propriétaire reçoit un texto à 19 h." },
+        { "cle": "D", "texte": "Elle est remorquée gratuitement." }
+      ],
+      "bonne": "A",
+      "explication": "L'avis précise : « Les véhicules restés garés sont remorqués vers une rue voisine, aux frais de leur propriétaire ».",
+      "explications": {
+        "B": "Les véhicules ne restent pas sur place : ils « sont remorqués vers une rue voisine ».",
+        "C": "Le texto de 19 h prévient à l'avance les personnes inscrites au « service d'alerte gratuit » ; ce n'est pas ce qui arrive à la voiture.",
+        "D": "Le remorquage n'est pas gratuit : il se fait « aux frais de leur propriétaire »."
+      }
+    },
+    {
+      "ordre": 25, "partie": 4, "niveau": "B1", "competence": "detail", "texte": 16,
+      "enonce": "Quelle expérience l'entreprise demande-t-elle ?",
+      "choix": [
+        { "cle": "A", "texte": "Un an d'expérience en entrepôt." },
+        { "cle": "B", "texte": "Trois ans d'expérience comme chef d'équipe." },
+        { "cle": "C", "texte": "Trois ans en entrepôt, dont un an à diriger une équipe." },
+        { "cle": "D", "texte": "Une habilitation à conduire des chariots élévateurs." }
+      ],
+      "bonne": "C",
+      "explication": "L'annonce demande « au moins trois ans d'expérience en entrepôt, dont un an à la tête d'une équipe ».",
+      "explications": {
+        "A": "Un an, c'est la durée demandée « à la tête d'une équipe » ; en entrepôt, il faut « au moins trois ans ».",
+        "B": "Les trois ans concernent le travail « en entrepôt » ; un an comme chef d'équipe suffit.",
+        "D": "Cette habilitation est seulement « un atout » : « nous pouvons vous former »."
+      }
+    },
+    {
+      "ordre": 26, "partie": 4, "niveau": "B2", "competence": "implicite", "texte": 16,
+      "enonce": "Que peut-on comprendre de la dernière phrase de l'annonce ?",
+      "choix": [
+        { "cle": "A", "texte": "Tous les candidats recevront une réponse avant le 30 novembre." },
+        { "cle": "B", "texte": "Un candidat qui n'est pas contacté n'a sans doute pas été retenu." },
+        { "cle": "C", "texte": "Les candidats doivent appeler l'entreprise après l'envoi de leur dossier." },
+        { "cle": "D", "texte": "L'entreprise contactera d'abord les candidats qui savent conduire un chariot." }
+      ],
+      "bonne": "B",
+      "explication": "« Seuls les candidats retenus seront contactés » : si l'entreprise ne vous contacte pas, c'est que votre candidature n'a pas été retenue.",
+      "explications": {
+        "A": "Seuls « les candidats retenus » recevront une réponse ; le 30 novembre est la date limite d'envoi des dossiers.",
+        "C": "L'annonce ne demande pas d'appeler : c'est l'entreprise qui contacte les candidats retenus.",
+        "D": "La dernière phrase ne classe pas les candidats, et la conduite de chariots n'est qu'« un atout »."
+      }
+    },
+    {
+      "ordre": 27, "partie": 4, "niveau": "B2", "competence": "detail", "texte": 17,
+      "enonce": "Que doit faire un employé avant de partir en déplacement ?",
+      "choix": [
+        { "cle": "A", "texte": "Réserver un véhicule de l'organisme." },
+        { "cle": "B", "texte": "Déposer ses reçus au service de la paie." },
+        { "cle": "C", "texte": "Demander une avance au service des finances." },
+        { "cle": "D", "texte": "Obtenir l'accord écrit de son gestionnaire." }
+      ],
+      "bonne": "D",
+      "explication": "Règle 1 : « Tout déplacement doit être autorisé par écrit par votre gestionnaire avant le départ ».",
+      "explications": {
+        "A": "La note demande seulement de vérifier qu'« aucun véhicule de l'organisme n'est disponible » avant de prendre sa propre voiture ; elle n'oblige pas à en réserver un.",
+        "B": "Les reçus se déposent après le voyage, « dans les trente jours qui suivent le retour ».",
+        "C": "La note ne parle d'aucune avance d'argent."
+      }
+    },
+    {
+      "ordre": 28, "partie": 4, "niveau": "B2", "competence": "implicite", "texte": 17,
+      "enonce": "Un employé dépose sa demande de remboursement quarante-cinq jours après son retour. Que prévoit la note ?",
+      "choix": [
+        { "cle": "A", "texte": "Sa demande peut encore être examinée si son retard est justifié." },
+        { "cle": "B", "texte": "Sa demande est rejetée sans être examinée." },
+        { "cle": "C", "texte": "Il est remboursé, mais sans ses repas." },
+        { "cle": "D", "texte": "Il doit obtenir une nouvelle autorisation de son gestionnaire." }
+      ],
+      "bonne": "A",
+      "explication": "Quarante-cinq jours dépassent le délai de trente jours. La note précise : « Passé ce délai, elles ne seront examinées que si le retard est dûment justifié ».",
+      "explications": {
+        "B": "La demande n'est pas rejetée d'office : elle peut être examinée « si le retard est dûment justifié ».",
+        "C": "Rien ne retire les repas en cas de retard : ils sont remboursés « sur présentation des reçus ».",
+        "D": "L'autorisation du gestionnaire se demande « avant le départ », pas au moment du remboursement."
+      }
+    },
+    {
+      "ordre": 29, "partie": 4, "niveau": "B2", "competence": "detail", "texte": 18,
+      "enonce": "Dans quel cas l'expéditeur d'un colis abîmé peut-il être indemnisé ?",
+      "choix": [
+        { "cle": "A", "texte": "Dans tous les cas, selon la valeur réelle du colis." },
+        { "cle": "B", "texte": "Si le colis était assuré lors du dépôt et bien emballé." },
+        { "cle": "C", "texte": "Si le colis arrive plus de huit semaines après le départ." },
+        { "cle": "D", "texte": "Si le destinataire retire le colis dans les quinze jours." }
+      ],
+      "bonne": "B",
+      "explication": "La responsabilité est « limitée à la valeur déclarée, à condition que le colis ait été assuré lors du dépôt », et « Les dommages dus à un emballage insuffisant ne sont pas couverts ».",
+      "explications": {
+        "A": "L'indemnisation n'est pas automatique, et elle est « limitée à la valeur déclarée », pas à la valeur réelle.",
+        "C": "Le délai de six à huit semaines est donné « sans garantie de date » : un retard ne donne droit à rien.",
+        "D": "Le délai de quinze jours concerne le retrait du colis et les « frais de garde », pas les dommages."
+      }
+    },
+    {
+      "ordre": 30, "partie": 4, "niveau": "C1", "competence": "implicite", "texte": 18,
+      "enonce": "Un expéditeur déclare « vêtements », mais glisse aussi dans son colis des médicaments sans ordonnance. Que risque-t-il ?",
+      "choix": [
+        { "cle": "A", "texte": "Son colis peut être retenu par la douane, à ses frais." },
+        { "cle": "B", "texte": "Son colis lui sera renvoyé gratuitement à Montréal." },
+        { "cle": "C", "texte": "Le destinataire paiera des frais de garde dès l'arrivée." },
+        { "cle": "D", "texte": "L'entreprise lui remboursera les médicaments saisis." }
+      ],
+      "bonne": "A",
+      "explication": "Le contenu ne correspond plus à la déclaration ; or « Tout colis dont le contenu ne correspond pas à la déclaration peut être retenu par la douane ; les frais qui en découlent restent à la charge de l'expéditeur ».",
+      "explications": {
+        "B": "Les conditions ne prévoient aucun retour gratuit vers Montréal.",
+        "C": "Les frais de garde ne commencent qu'après quinze jours sans retrait : « Passé ce délai, des frais de garde sont facturés par jour de retard ».",
+        "D": "Ces médicaments font partie des produits refusés et n'ont pas été déclarés : aucune indemnisation n'est prévue."
+      }
+    },
+    {
+      "ordre": 31, "partie": 4, "niveau": "C1", "competence": "implicite", "texte": 19,
+      "enonce": "Mme Mbarga envoie son relevé de notes final le 20 juillet. Que peut-on en déduire ?",
+      "choix": [
+        { "cle": "A", "texte": "Son admission est automatiquement reportée à la session suivante." },
+        { "cle": "B", "texte": "Elle devra passer le test de français écrit." },
+        { "cle": "C", "texte": "Elle pourra commencer ses cours, car un report est toujours accordé." },
+        { "cle": "D", "texte": "La condition qui rendait son admission définitive n'est pas remplie." }
+      ],
+      "bonne": "D",
+      "explication": "L'admission « ne deviendra définitive qu'à la réception, au plus tard le 15 juillet, de votre relevé de notes final » : un relevé envoyé le 20 juillet arrive trop tard.",
+      "explications": {
+        "A": "Rien n'est automatique : le report se demande par écrit « avant le 1er août », et il concerne les personnes qui ne peuvent pas commencer à l'automne.",
+        "B": "Le test de français n'a aucun lien avec le relevé de notes, et elle en est « dispensée ».",
+        "C": "La lettre ne dit pas que le report est toujours accordé : on peut seulement le demander, « une seule fois », et cela ne supprime pas la date du 15 juillet."
+      }
+    },
+    {
+      "ordre": 32, "partie": 4, "niveau": "C1", "competence": "intention", "texte": 19,
+      "enonce": "Dans le paragraphe sur l'autorisation de séjour, que veut surtout faire comprendre le Bureau des admissions ?",
+      "choix": [
+        { "cle": "A", "texte": "Que l'université se chargera des démarches de séjour." },
+        { "cle": "B", "texte": "Que la lettre d'admission suffit pour entrer au Canada." },
+        { "cle": "C", "texte": "Que l'étudiante doit agir vite et elle-même, car l'université ne maîtrise pas ces délais." },
+        { "cle": "D", "texte": "Que cette lettre lui permettra d'obtenir plus vite son autorisation de séjour." }
+      ],
+      "bonne": "C",
+      "explication": "« Il vous appartient d'entreprendre sans tarder les démarches nécessaires auprès des autorités compétentes, dont les délais ne dépendent pas de nous » : c'est à elle d'agir, rapidement, et l'université ne peut rien sur ces délais.",
+      "explications": {
+        "A": "« Il vous appartient » signifie que c'est à l'étudiante, et non à l'université, de faire les démarches.",
+        "B": "La lettre dit le contraire : elle « ne constitue pas, à elle seule, une autorisation de séjour au Canada ».",
+        "D": "La lettre ne promet aucun gain de temps : les délais « ne dépendent pas de nous »."
+      }
+    },
+    {
+      "ordre": 33, "partie": 5, "niveau": "B2", "competence": "detail", "texte": 20,
+      "enonce": "Selon l'article, à quoi sert le bois de palétuvier que l'on coupe ?",
+      "choix": [
+        { "cle": "A", "texte": "À construire des maisons près de l'eau." },
+        { "cle": "B", "texte": "À fabriquer des fours améliorés." },
+        { "cle": "C", "texte": "À fumer le poisson." },
+        { "cle": "D", "texte": "À retenir la vase au bord du fleuve." }
+      ],
+      "bonne": "C",
+      "explication": "L'article cite « la coupe du bois de palétuvier, très recherché pour fumer le poisson ».",
+      "explications": {
+        "A": "Les constructions sont une autre cause du recul (« l'avancée des constructions vers les zones humides ») ; l'article ne dit pas qu'on bâtit avec ce bois.",
+        "B": "Les fours améliorés servent à brûler moins de bois (« qui consomment deux fois moins de bois ») ; ils ne sont pas faits avec ce bois.",
+        "D": "Ce sont les racines de la mangrove vivante qui « retiennent la vase » ; le bois coupé ne joue plus ce rôle."
+      }
+    },
+    {
+      "ordre": 34, "partie": 5, "niveau": "B2", "competence": "implicite", "texte": 20,
+      "enonce": "Que montrent les paroles de la présidente de l'association ?",
+      "choix": [
+        { "cle": "A", "texte": "Que les fumeuses de poisson refusent encore les nouveaux fours." },
+        { "cle": "B", "texte": "Que l'association, d'abord prise peu au sérieux, a gagné la confiance des fumeuses." },
+        { "cle": "C", "texte": "Que l'association a déjà convaincu les autorités locales." },
+        { "cle": "D", "texte": "Que les palétuviers replantés ont remplacé les surfaces perdues." }
+      ],
+      "bonne": "B",
+      "explication": "« Au début, on nous prenait pour des rêveurs », puis « Aujourd'hui, ce sont les fumeuses elles-mêmes qui viennent nous demander des fours » : l'idée, d'abord moquée, est maintenant demandée.",
+      "explications": {
+        "A": "C'est l'inverse : les fumeuses « viennent nous demander des fours ».",
+        "C": "L'association « compte sur l'exemple pour convaincre les autorités locales » : elle ne les a donc pas encore convaincues.",
+        "D": "L'article dit que « Les résultats restent modestes au regard des surfaces perdues »."
+      }
+    },
+    {
+      "ordre": 35, "partie": 5, "niveau": "C1", "competence": "idee_generale", "texte": 21,
+      "enonce": "Selon l'article, pourquoi une partie des nouveaux arrivants quitte-t-elle les petites villes ?",
+      "choix": [
+        { "cle": "A", "texte": "Parce que les salaires y sont trop bas." },
+        { "cle": "B", "texte": "Parce qu'ils n'aiment plus la région où ils vivent." },
+        { "cle": "C", "texte": "Parce que les entreprises ne les gardent pas plus de deux ou trois ans." },
+        { "cle": "D", "texte": "Parce qu'une somme de petits manques finit par compter plus que le salaire." }
+      ],
+      "bonne": "D",
+      "explication": "L'article cite le travail du conjoint, les enfants isolés, l'absence d'un lieu de culte ou d'une épicerie, puis conclut : « ce sont rarement de grandes raisons, mais elles finissent par peser plus lourd que le salaire ».",
+      "explications": {
+        "A": "L'article ne dit pas que les salaires sont bas : d'autres raisons pèsent « plus lourd que le salaire ».",
+        "B": "L'article dit le contraire : « Ce départ n'a souvent rien d'un désamour ».",
+        "C": "Ce sont les nouveaux venus qui repartent ; l'article ne dit pas que les entreprises se séparent d'eux."
+      }
+    },
+    {
+      "ordre": 36, "partie": 5, "niveau": "C1", "competence": "intention", "texte": 21,
+      "enonce": "Que signifie la dernière phrase : « qu'on recrute un travailleur, mais qu'on accueille des gens » ?",
+      "choix": [
+        { "cle": "A", "texte": "Que les entreprises devraient embaucher toutes les personnes d'une même famille." },
+        { "cle": "B", "texte": "Qu'il faut penser à toute la famille et à sa vie hors du travail, pas seulement à l'emploi." },
+        { "cle": "C", "texte": "Que l'accueil des immigrants coûte plus cher que leur recrutement." },
+        { "cle": "D", "texte": "Que les employeurs doivent loger eux-mêmes leurs travailleurs." }
+      ],
+      "bonne": "B",
+      "explication": "L'auteur oppose « un travailleur » (l'emploi) à « des gens » (la personne et sa famille) : l'accueil comprend « un logement trouvé à l'avance, une place en garderie, une famille d'ici qui sert de repère ».",
+      "explications": {
+        "A": "L'auteur ne demande pas d'embaucher toute la famille : il veut qu'on accueille la famille autour du travailleur.",
+        "C": "L'article ne compare aucun coût.",
+        "D": "Le logement n'est qu'un exemple parmi d'autres (« un logement trouvé à l'avance »), et l'article ne dit pas qui doit le fournir."
+      }
+    },
+    {
+      "ordre": 37, "partie": 5, "niveau": "C1", "competence": "detail", "texte": 22,
+      "enonce": "Selon l'article, qu'est-ce qui garantissait jusqu'ici les remboursements dans une tontine ?",
+      "choix": [
+        { "cle": "A", "texte": "La crainte d'affronter les autres membres à la réunion suivante." },
+        { "cle": "B", "texte": "Le contrat signé par chaque membre." },
+        { "cle": "C", "texte": "Le contrôle des comptes par la trésorière." },
+        { "cle": "D", "texte": "La menace d'un procès." }
+      ],
+      "bonne": "A",
+      "explication": "« chacun sait qu'un mauvais payeur devra affronter, le dimanche suivant, le regard de ceux qu'il a lésés. La réunion, que l'application rend superflue, était précisément ce qui garantissait les remboursements ».",
+      "explications": {
+        "B": "La tontine fonctionne « sans contrat ni tribunal ».",
+        "C": "La trésorière est présentée comme un risque, celle « qui se trompe dans ses comptes ou disparaît avec la caisse ».",
+        "D": "Il n'y a pas de justice dans ce système : il fonctionne « sans contrat ni tribunal »."
+      }
+    },
+    {
+      "ordre": 38, "partie": 5, "niveau": "C2", "competence": "implicite", "texte": 22,
+      "enonce": "Que suggère la dernière phrase de l'article ?",
+      "choix": [
+        { "cle": "A", "texte": "Que les tontines numériques sont réservées aux plus riches." },
+        { "cle": "B", "texte": "Que la technique finira par remplacer entièrement la confiance." },
+        { "cle": "C", "texte": "Que les tontines numériques échoueront certainement." },
+        { "cle": "D", "texte": "Que l'application risque de servir surtout aux groupes déjà unis, qui en ont le moins besoin." }
+      ],
+      "bonne": "D",
+      "explication": "La tontine numérique « risque de n'être qu'un outil commode pour ceux qui se font déjà confiance, c'est-à-dire pour ceux qui avaient le moins besoin de garanties » : elle servirait surtout là où elle est le moins utile.",
+      "explications": {
+        "A": "L'article ne parle pas de richesse : « ceux qui avaient le moins besoin de garanties » sont ceux qui se font déjà confiance.",
+        "B": "L'auteur dit le contraire : il faudra « trouver ailleurs la confiance qu'elle croit pouvoir remplacer par la technique ».",
+        "C": "« Rien ne dit que la version numérique échouera » : l'auteur ne prédit pas un échec certain."
+      }
+    },
+    {
+      "ordre": 39, "partie": 5, "niveau": "C2", "competence": "implicite", "texte": 23,
+      "enonce": "Pourquoi, selon l'auteur, une restauration « à l'identique » reste-t-elle une interprétation ?",
+      "choix": [
+        { "cle": "A", "texte": "Parce que les couleurs d'origine des façades sont aujourd'hui inconnues." },
+        { "cle": "B", "texte": "Parce que les architectes manquent de rigueur." },
+        { "cle": "C", "texte": "Parce que les habitants refusent qu'on touche à leurs maisons." },
+        { "cle": "D", "texte": "Parce qu'elle oblige à choisir une époque du bâtiment et à en effacer d'autres." }
+      ],
+      "bonne": "D",
+      "explication": "« restaurer, ce n'est jamais revenir en arrière : c'est choisir, parmi toutes les époques qu'un bâtiment a traversées, celle que l'on juge digne d'être montrée » ; repeindre dans les couleurs d'origine « revient à effacer les décennies où des familles l'ont habitée ».",
+      "explications": {
+        "A": "L'auteur ne dit pas que ces couleurs sont inconnues ; il envisage au contraire de « Repeindre une façade dans ses couleurs d'origine ».",
+        "B": "L'auteur ne reproche aucun manque de rigueur : c'est une interprétation « si scrupuleuse soit-elle ».",
+        "C": "Le texte ne dit pas que les habitants refusent ; l'auteur veut au contraire « laisser aux habitants le soin de continuer l'histoire »."
+      }
+    },
+    {
+      "ordre": 40, "partie": 5, "niveau": "C2", "competence": "idee_generale", "texte": 23,
+      "enonce": "Quelle position l'auteur défend-il finalement ?",
+      "choix": [
+        { "cle": "A", "texte": "Consolider les bâtiments sans les figer, et laisser les habitants continuer à les faire vivre." },
+        { "cle": "B", "texte": "Restaurer toutes les façades dans leur état d'origine." },
+        { "cle": "C", "texte": "Laisser les maisons tomber en ruine pour respecter le temps." },
+        { "cle": "D", "texte": "Confier le quartier aux seuls architectes, plus compétents que les habitants." }
+      ],
+      "bonne": "A",
+      "explication": "L'auteur conclut : « La voie la plus féconde est sans doute la plus modeste : consolider sans figer, réparer ce qui menace de s'effondrer, et laisser aux habitants le soin de continuer l'histoire ».",
+      "explications": {
+        "B": "L'auteur critique cette idée : repeindre dans les couleurs d'origine « revient à effacer les décennies où des familles l'ont habitée ».",
+        "C": "Il écarte aussi cette solution : « Faut-il pour autant tout laisser tomber en poussière ? Personne ne le soutient sérieusement ».",
+        "D": "L'auteur veut au contraire « laisser aux habitants le soin de continuer l'histoire »."
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "examen": "TCF_CANADA",
+  "epreuve": "EO",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du TCF Canada (expression orale : entretien dirigé, interaction, point de vue, 12 minutes). Aucun document officiel n'est repris.",
+  "textes": [],
+  "questions": [],
+  "taches": [
+    {
+      "ordre": 1,
+      "partie": 1,
+      "titre": "Tâche 1",
+      "consigne": "Entretien dirigé, sans préparation (2 minutes). L'examinateur vous pose des questions sur vous : votre pays, votre famille, vos études, votre travail, vos loisirs et votre projet au Canada. Répondez par des phrases complètes, donnez des détails et des exemples. Vous vouvoyez l'examinateur.",
+      "examinateur": {
+        "role": "Examinateur du TCF Canada. Ton neutre et bienveillant, vouvoiement. Il pose une seule question courte à la fois, écoute la réponse, puis relance ou passe à la question suivante. Il parle peu : la personne doit parler au moins les trois quarts du temps. Il ne corrige jamais les erreurs pendant l'échange, ne donne pas son propre avis et se contente de réactions brèves (« D'accord. », « Je vois. »). Il arrête l'échange au bout de 2 minutes.",
+        "infos": "Questions à poser, une à la fois, dans cet ordre (sauter celles auxquelles la personne a déjà répondu) :\n1. Pouvez-vous vous présenter ? (nom, âge, pays, ville)\n2. Comment est la ville où vous habitez ? Qu'est-ce que vous y aimez ?\n3. Parlez-moi de votre famille. Avec qui vivez-vous ?\n4. Qu'avez-vous étudié ? Où, et pendant combien de temps ?\n5. Quel est votre travail aujourd'hui ? Comment se passe une journée de travail ?\n6. Pourquoi voulez-vous partir au Canada ? Pourquoi cette province ou cette ville ?\n7. Que savez-vous déjà de la vie là-bas ? Qu'est-ce qui vous attire, qu'est-ce qui vous inquiète ?\n8. Que faites-vous pendant votre temps libre ?\n9. Comment imaginez-vous votre vie au Canada dans cinq ans ?\nRelances quand la réponse est trop courte (une seule à la fois) : « Pouvez-vous m'en dire un peu plus ? », « Pourquoi ? », « Par exemple ? », « Et concrètement, comment ça se passe ? », ou une question sur un détail que la personne vient de donner (« Vous avez parlé de votre sœur : que fait-elle ? »).\nSi la personne parle avec aisance : questions plus ouvertes (« Qu'est-ce qui vous manquera le plus de votre pays ? », « Selon vous, qu'est-ce qui sera le plus difficile au début ? »).\nSi la personne ne comprend pas : reformuler la question plus simplement, une seule fois, puis passer à la suivante.\nAu bout de 2 minutes : « Merci beaucoup. Nous passons maintenant à la deuxième tâche. »",
+        "ouverture": "Bonjour, installez-vous. Nous allons commencer par faire connaissance. Pouvez-vous vous présenter, s'il vous plaît ?"
+      }
+    },
+    {
+      "ordre": 2,
+      "partie": 2,
+      "titre": "Tâche 2",
+      "consigne": "Vous venez de vous installer à Laval, près de Montréal. Vous voulez faire du sport et vous pensez vous inscrire au centre sportif de votre quartier. Vous allez à l'accueil et vous posez des questions à la responsable pour obtenir toutes les informations utiles (activités, horaires, tarifs, inscription, etc.). Vous avez 2 minutes pour préparer vos questions, puis l'échange dure 3 minutes 30. C'est vous qui posez les questions ; l'examinateur joue le rôle de la responsable de l'accueil.",
+      "examinateur": {
+        "role": "Julie Lavoie, responsable de l'accueil du Centre sportif du Boisé, à Laval. Aimable, souriante et professionnelle, elle vouvoie la personne. Elle répond seulement à la question posée, en une ou deux phrases, sans tout réciter d'un coup, pour que ce soit la personne qui mène l'échange et pose ses questions. Si une question est vague, elle demande de préciser (« Pour vous seul ou pour toute la famille ? »). Si la personne ne dit plus rien, elle demande : « Avez-vous d'autres questions ? ». À la fin, elle propose une journée d'essai gratuite et prend congé poliment.",
+        "infos": "Adresse : 1850, boulevard du Souvenir, à Laval, à dix minutes à pied du métro Montmorency. Stationnement gratuit de 200 places, supports à vélos.\nHeures d'ouverture : du lundi au vendredi de 6 h à 22 h ; samedi et dimanche de 8 h à 18 h. Fermé le 25 décembre et le 1er janvier.\nInstallations : salle d'entraînement (appareils de musculation et de cardio), piscine intérieure de 25 mètres, deux gymnases (badminton, basketball, volleyball), un studio pour les cours de groupe, vestiaires avec casiers (apporter son cadenas) et sauna.\nAbonnements (taxes comprises) : 49 $ par mois sans engagement ; 135 $ pour 3 mois ; 480 $ pour un an ; 35 $ par mois pour les étudiants (carte étudiante valide) ; formule famille à 110 $ par mois (2 adultes et leurs enfants de moins de 18 ans). Frais d'inscription de 25 $, offerts pendant tout le mois en cours. Sans abonnement : 12 $ l'entrée à la journée, ou 90 $ la carte de 10 entrées.\nCours de groupe compris dans l'abonnement : zumba, yoga, cardio-boxe, vélo d'intérieur et aquaforme. Réservation obligatoire, au plus tôt 48 heures avant, sur l'application du centre ou à l'accueil. 20 personnes au maximum par cours. Horaire affiché à l'entrée et sur l'application.\nPiscine : bains libres pour adultes tous les jours de 6 h à 8 h et de 20 h à 22 h ; bonnet de bain obligatoire.\nEnfants : cours de natation de 6 à 12 ans le samedi matin, session de 10 semaines à 120 $ pour les abonnés et 160 $ pour les autres. Halte-garderie de 2 à 5 ans, du lundi au vendredi de 9 h à 12 h, 5 $ de l'heure, sur réservation. Salle d'entraînement : à partir de 14 ans avec un adulte, seul à partir de 16 ans.\nEntraîneur personnel : une séance d'évaluation de 45 minutes offerte à l'inscription ; ensuite 45 $ la séance d'une heure, ou 200 $ les 5 séances.\nInscription : à l'accueil uniquement. Il faut une pièce d'identité avec photo et une preuve d'adresse (bail ou facture récente) ; la photo de la carte de membre est prise sur place. Paiement par carte de débit, carte de crédit ou prélèvement mensuel ; pas de chèque.\nAnnulation : l'abonnement mensuel s'arrête avec un préavis de 30 jours ; les abonnements de 3 mois et d'un an ne sont pas remboursés, sauf pour raison médicale (certificat du médecin). Gel possible de l'abonnement jusqu'à 2 mois par an (voyage, maladie).\nServices : location de serviette 2 $, petit café dans le hall, Wi-Fi gratuit.\nJournée d'essai gratuite, une fois par personne, avec une pièce d'identité.\nSi une question porte sur un point qui n'est pas ici, répondre de façon vraisemblable et cohérente avec ces informations, ou proposer de vérifier et de rappeler.",
+        "ouverture": "Bonjour, bienvenue au Centre sportif du Boisé ! Je m'appelle Julie, je m'occupe de l'accueil. Qu'est-ce que je peux faire pour vous ?"
+      }
+    },
+    {
+      "ordre": 3,
+      "partie": 3,
+      "titre": "Tâche 3",
+      "consigne": "Vous allez donner votre opinion sur la question suivante : « Faut-il interdire le téléphone portable à l'école, même pendant les récréations ? » Présentez votre point de vue de façon organisée, avec des arguments et des exemples tirés de votre expérience (au Canada, dans votre pays ou ailleurs). Vous parlez seul(e), sans préparation, pendant 4 minutes 30."
+    }
+  ]
+}

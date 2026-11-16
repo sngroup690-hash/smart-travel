@@ -1,0 +1,40 @@
+{
+  "examen": "TCF_CANADA",
+  "epreuve": "EE",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du TCF Canada (expression écrite : 3 tâches en 60 minutes). Aucun document officiel n'est repris.",
+  "textes": [],
+  "questions": [],
+  "taches": [
+    {
+      "ordre": 1,
+      "partie": 1,
+      "titre": "Tâche 1",
+      "consigne": "Vous habitez à Montréal depuis un an. Pour fêter cet anniversaire, vous organisez un repas chez vous et vous voulez inviter vos collègues de travail. Écrivez-leur un courriel : présentez la fête (jour, heure, adresse), décrivez le repas que vous allez préparer et expliquez comment venir chez vous. Votre message doit compter de 60 à 120 mots. Temps conseillé : 15 minutes."
+    },
+    {
+      "ordre": 2,
+      "partie": 2,
+      "titre": "Tâche 2",
+      "consigne": "Vous venez de passer votre premier hiver au Canada. L'association des nouveaux arrivants de votre quartier vous demande d'écrire un article pour son blog. Racontez votre premier hiver (ce qui vous a surpris, un moment difficile ou au contraire agréable), puis donnez votre avis : l'hiver canadien est-il aussi terrible qu'on le dit ? Terminez par un conseil pour les personnes qui vont bientôt arriver. Votre article doit compter de 120 à 150 mots. Temps conseillé : 20 minutes."
+    },
+    {
+      "ordre": 3,
+      "partie": 3,
+      "titre": "Tâche 3",
+      "consigne": "Sur son site, un journal de Montréal pose la question : « Les transports en commun devraient-ils être gratuits ? » Vous avez lu les deux opinions ci-dessous et vous participez au débat. Dans une première partie (40 à 60 mots), présentez les deux points de vue. Dans une seconde partie (80 à 120 mots), donnez votre avis et justifiez-le avec des exemples. Votre texte doit compter de 120 à 180 mots. Temps conseillé : 25 minutes.",
+      "documents": [
+        {
+          "titre": "Document 1 — Mélanie Côté, mère de deux enfants, Montréal",
+          "texte": "Chaque mois, notre famille dépense une bonne partie de son budget en titres de transport pour aller au travail et à l'école. Si l'autobus et le métro étaient gratuits, beaucoup de familles comme la mienne respireraient enfin. Et ce n'est pas qu'une question d'argent : moins de voitures, c'est moins d'embouteillages et un air plus propre. Plusieurs villes dans le monde ont déjà fait ce choix. Pourquoi pas la nôtre ?"
+        },
+        {
+          "titre": "Document 2 — Patrick Nguyen, chauffeur d'autobus, Laval",
+          "texte": "Rien n'est vraiment gratuit : si les passagers ne paient plus, ce sont tous les contribuables qui paieront, même ceux qui ne prennent jamais l'autobus. Et le vrai problème, ce n'est pas le prix du billet, c'est le service. Dans certains quartiers, on attend vingt minutes un autobus déjà plein. Avant de parler de gratuité, il faut plus de lignes, plus de passages et des véhicules en bon état. Un service gratuit mais lent ne fera lâcher sa voiture à personne."
+        }
+      ]
+    }
+  ]
+}

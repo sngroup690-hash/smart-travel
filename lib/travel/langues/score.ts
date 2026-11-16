@@ -72,11 +72,14 @@ export function estimerPoints(regle: EstimationPoints, justes: number, total: nu
   const bonnesPourSeuil = Math.ceil(regle.seuil * total - 1e-9);
   const bas = Math.max(0, justes - 1);
   const haut = Math.min(total, justes + 1);
+  // Coefficient officiel (A1 : 1,66 par bonne réponse) ou épreuve ramenée sur un total (B1, B2 : 30 questions = 100 points).
+  const parBonne = regle.sur ? regle.sur / Math.max(1, total) : (regle.coefficient ?? 1);
+  const points = (n: number) => (regle.sur ? Math.round(n * parBonne) : unDixieme(n * parBonne));
   return {
     type: "points",
-    pointsMin: unDixieme(bas * regle.coefficient),
-    pointsMax: unDixieme(haut * regle.coefficient),
-    pointsSur: unDixieme(total * regle.coefficient),
+    pointsMin: points(bas),
+    pointsMax: points(haut),
+    pointsSur: regle.sur ?? unDixieme(total * parBonne),
     bonnesPourSeuil,
     seuil: regle.seuil,
     niveau: regle.niveau,

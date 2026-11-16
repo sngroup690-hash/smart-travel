@@ -1,0 +1,548 @@
+{
+  "examen": "GOETHE_A2",
+  "epreuve": "HOEREN",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du Goethe-Zertifikat A2, épreuve Hören (Teil 1 : 5 textes courts ; Teil 2 : une conversation et 9 images ; Teil 3 : 5 courts dialogues ; Teil 4 : une interview de radio). Aucun document officiel n'est repris.",
+  "textes": [
+    {
+      "ordre": 1,
+      "genre": "Radio",
+      "titre": "Sie hören einen Tipp für das Wochenende im Radio.",
+      "audio": {
+        "accent": "de-DE",
+        "repliques": [
+          { "voix": "femme", "texte": "Und hier noch ein Tipp für das Wochenende. Im Rheinpark in Köln gibt es am Samstag und am Sonntag ein großes afrikanisches Musikfest. Bands aus Kamerun, dem Senegal und der Elfenbeinküste spielen, und es gibt natürlich viel gutes Essen. Los geht es am Samstag um vierzehn Uhr. Eine Karte für Erwachsene kostet zwölf Euro fünfzig, Kinder unter zwölf Jahren bezahlen nichts. Karten bekommen Sie an der Kasse am Eingang." }
+        ]
+      }
+    },
+    {
+      "ordre": 2,
+      "genre": "Telefonnachricht",
+      "titre": "Sie hören eine Nachricht auf dem Anrufbeantworter.",
+      "audio": {
+        "accent": "de-AT",
+        "repliques": [
+          { "voix": "femme", "texte": "Grüß Gott, Herr Fotso, hier spricht Sabine Gruber von der Hausverwaltung. Es geht um die Wohnung in der Kaiserstraße. Der Besichtigungstermin am Freitag fällt leider aus, der Mieter ist krank. Wir können Ihnen aber den Montag anbieten, um halb fünf. Wenn Sie am Montag keine Zeit haben, schreiben Sie mir bitte eine E-Mail. Anrufen ist diese Woche schwierig, ich bin viel unterwegs. Dann finden wir einen anderen Termin. Auf Wiederhören!" }
+        ]
+      }
+    },
+    {
+      "ordre": 3,
+      "genre": "Durchsage",
+      "titre": "Sie hören eine Durchsage am Bahnhof.",
+      "audio": {
+        "accent": "de-DE",
+        "repliques": [
+          { "voix": "homme", "texte": "Sehr geehrte Fahrgäste, bitte beachten Sie: Wegen Bauarbeiten fahren von Montag bis Freitag keine S-Bahnen zwischen Hauptbahnhof und Flughafen. Bitte nehmen Sie in dieser Zeit die Busse vor dem Hauptbahnhof, am Ausgang Nord. Die Busse fahren alle zehn Minuten. Ab Samstag fahren die S-Bahnen dann wieder normal. Vielen Dank für Ihr Verständnis." }
+        ]
+      }
+    },
+    {
+      "ordre": 4,
+      "genre": "Radio",
+      "titre": "Sie hören den Wetterbericht im Radio.",
+      "audio": {
+        "accent": "de-CH",
+        "repliques": [
+          { "voix": "homme", "texte": "Und nun das Wetter für morgen, Samstag. Am Vormittag ist es in der ganzen Schweiz noch bewölkt, und es kann ein bisschen regnen. Ab Mittag kommt dann die Sonne, und es wird warm, bis vierundzwanzig Grad. Am Sonntag gibt es am Nachmittag Gewitter. Machen Sie Ihren Ausflug also lieber am Samstagnachmittag." }
+        ]
+      }
+    },
+    {
+      "ordre": 5,
+      "genre": "Telefonnachricht",
+      "titre": "Sie hören eine Nachricht auf dem Anrufbeantworter.",
+      "audio": {
+        "accent": "de-DE",
+        "repliques": [
+          { "voix": "femme2", "texte": "Hallo, hier ist Andrea Krüger von der Volkshochschule. Das ist eine Nachricht für Frau Nana Owusu. Ihr Einstufungstest für den Deutschkurs ist am Dienstag um neun Uhr zwanzig, in Raum drei null fünf. Bitte bringen Sie Ihren Pass und einen Kugelschreiber mit. Ein Wörterbuch brauchen Sie nicht, das dürfen Sie beim Test nicht benutzen. Der Test dauert ungefähr eine Stunde. Bis Dienstag, auf Wiederhören!" }
+        ]
+      }
+    },
+    {
+      "ordre": 6,
+      "genre": "Gespräch",
+      "titre": "Clarisse erzählt ihrem Kollegen Tobias von ihrem Umzug. Was haben die Personen gemacht?",
+      "audio": {
+        "accent": "de-DE",
+        "repliques": [
+          { "voix": "homme", "texte": "Hallo Clarisse! Na, wie war der Umzug am Samstag?" },
+          { "voix": "femme", "texte": "Hallo Tobias! Anstrengend, aber gut. Wir wohnen jetzt endlich in der neuen Wohnung. Und zum Glück hatte ich viel Hilfe." },
+          { "voix": "homme", "texte": "Ach ja? Wer hat dir denn geholfen?" },
+          { "voix": "femme", "texte": "Mein Bruder Serge ist extra aus Frankfurt gekommen. Er hat einen Transporter gemietet und ist den ganzen Tag zwischen der alten und der neuen Wohnung hin und her gefahren. Viermal!" },
+          { "voix": "homme", "texte": "Nicht schlecht. Und dein Mann? Hat Jonas die ganzen Kartons getragen?" },
+          { "voix": "femme", "texte": "Nein, das haben zwei Freunde von ihm gemacht. Jonas hat die Möbel aufgebaut, die Betten, den Tisch und den großen Schrank. Um Mitternacht war er endlich fertig." },
+          { "voix": "homme", "texte": "Und eure Kinder? Waren die nicht im Weg?" },
+          { "voix": "femme", "texte": "Die Kleinen waren gar nicht da. Meine Freundin Amina hat auf sie aufgepasst. Sie wollte zuerst mit ihnen auf den Spielplatz, aber der ist im Moment geschlossen. Also ist sie mit ihnen in den Zoo gegangen. Die Kinder waren total glücklich." },
+          { "voix": "homme", "texte": "Und Noah? War er auch im Zoo?" },
+          { "voix": "femme", "texte": "Nein, Noah ist schon vierzehn, er wollte nicht mit. Er hat schon am Freitag alle Bücher in Kartons gepackt, ganz allein. Ich war so stolz!" },
+          { "voix": "homme", "texte": "Und hattet ihr überhaupt Zeit zum Essen?" },
+          { "voix": "femme", "texte": "Unsere neue Nachbarin, Frau Wagner, hat uns am Nachmittag einen Kuchen gebracht. Total nett, oder? Und am Abend habe ich dann Pizza für alle bestellt." },
+          { "voix": "homme", "texte": "Und dein altes Fahrrad? Du wolltest es doch verkaufen." },
+          { "voix": "femme", "texte": "Dafür hatte ich keine Zeit. Das steht jetzt im Keller. Vielleicht nächsten Monat." }
+        ]
+      }
+    },
+    {
+      "ordre": 7,
+      "genre": "Gespräch",
+      "titre": "Zwei Kollegen sprechen im Büro.",
+      "audio": {
+        "accent": "de-DE",
+        "repliques": [
+          { "voix": "femme", "texte": "Du, Stefan, Frau Brandt geht doch Ende Mai in Rente. Was schenken wir ihr? Blumen?" },
+          { "voix": "homme", "texte": "Nur Blumen? Das ist ein bisschen wenig, finde ich. Sie liest doch gern. Vielleicht ein Buch?" },
+          { "voix": "femme", "texte": "Hm, Bücher hat sie schon so viele. Aber sie hat mir mal erzählt, dass sie sehr gern essen geht. Was meinst du: ein Gutschein für ein gutes Restaurant?" },
+          { "voix": "homme", "texte": "Super Idee. Das machen wir. Ich sammle das Geld im Team." }
+        ]
+      }
+    },
+    {
+      "ordre": 8,
+      "genre": "Gespräch",
+      "titre": "Zwei Freundinnen sprechen über eine Wohnung.",
+      "audio": {
+        "accent": "de-DE",
+        "repliques": [
+          { "voix": "femme", "texte": "Und, Awa? Wie war die Wohnung in der Lindenstraße?" },
+          { "voix": "femme2", "texte": "Eigentlich sehr schön. Sie ist hell, sie hat einen Balkon, und die Küche ist ganz neu." },
+          { "voix": "femme", "texte": "Und die Miete? Ist sie teuer?" },
+          { "voix": "femme2", "texte": "Nein, das geht. Siebenhundertvierzig Euro warm, das ist in Ordnung. Aber die Wohnung liegt ganz am Stadtrand. Ich brauche mehr als eine Stunde zur Arbeit. Das möchte ich nicht jeden Tag machen." },
+          { "voix": "femme", "texte": "Schade. Dann suchst du also weiter?" },
+          { "voix": "femme2", "texte": "Ja, leider." }
+        ]
+      }
+    },
+    {
+      "ordre": 9,
+      "genre": "Gespräch",
+      "titre": "In einer Apotheke in Zürich",
+      "audio": {
+        "accent": "de-CH",
+        "repliques": [
+          { "voix": "homme", "texte": "Grüezi. Ich habe hier ein Rezept von meiner Ärztin." },
+          { "voix": "femme", "texte": "Grüezi. Einen Moment, bitte. So, das sind Ihre Tabletten. Nehmen Sie bitte dreimal am Tag eine Tablette, immer nach dem Essen." },
+          { "voix": "homme", "texte": "Dreimal am Tag, nach dem Essen. Und wie lange?" },
+          { "voix": "femme", "texte": "Eine Woche. Und trinken Sie in dieser Zeit bitte keinen Alkohol." },
+          { "voix": "homme", "texte": "In Ordnung. Vielen Dank." }
+        ]
+      }
+    },
+    {
+      "ordre": 10,
+      "genre": "Gespräch",
+      "titre": "Ein Paar in Wien plant einen Ausflug.",
+      "audio": {
+        "accent": "de-AT",
+        "repliques": [
+          { "voix": "femme", "texte": "Florian, fahren wir am Samstag mit dem Auto nach Salzburg?" },
+          { "voix": "homme", "texte": "Mit dem Auto, Julia? Am Wochenende gibt es auf der Autobahn immer Stau. Und das Parken in Salzburg ist sehr teuer." },
+          { "voix": "femme", "texte": "Und mit dem Bus? Der ist billig." },
+          { "voix": "homme", "texte": "Ja, aber er braucht fast vier Stunden. Mit dem Zug geht es viel schneller. Und wenn wir heute buchen, sind die Tickets auch nicht so teuer." },
+          { "voix": "femme", "texte": "Na gut, du hast recht. Buchst du die Tickets?" },
+          { "voix": "homme", "texte": "Mach ich, gleich heute Abend." }
+        ]
+      }
+    },
+    {
+      "ordre": 11,
+      "genre": "Gespräch",
+      "titre": "Ein Paar spricht über den Abend.",
+      "audio": {
+        "accent": "de-DE",
+        "repliques": [
+          { "voix": "homme2", "texte": "Esther, das Kino heute Abend können wir vergessen. Der Film ist ausverkauft." },
+          { "voix": "femme2", "texte": "Ach, schade! Und morgen?" },
+          { "voix": "homme2", "texte": "Morgen muss ich lange arbeiten. Gehen wir doch heute Abend einfach essen. Das neue äthiopische Restaurant am Markt soll sehr gut sein." },
+          { "voix": "femme2", "texte": "Gute Idee. Aber erst nach acht, ich habe bis halb acht Sport." },
+          { "voix": "homme2", "texte": "Kein Problem. Ich reserviere einen Tisch für halb neun." }
+        ]
+      }
+    },
+    {
+      "ordre": 12,
+      "genre": "Interview",
+      "titre": "Sie hören ein Interview im Radio mit Grace Ewane aus Kamerun.",
+      "audio": {
+        "accent": "de-DE",
+        "repliques": [
+          { "voix": "homme", "texte": "Guten Tag, liebe Hörerinnen und Hörer, und herzlich willkommen zu unserer Sendung Neu in Leipzig. Heute ist Grace Ewane bei mir im Studio. Sie kommt aus Kamerun und lebt seit vier Jahren hier in Leipzig. Hallo, Frau Ewane!" },
+          { "voix": "femme", "texte": "Hallo, und danke für die Einladung." },
+          { "voix": "homme", "texte": "Frau Ewane, warum sind Sie nach Deutschland gekommen?" },
+          { "voix": "femme", "texte": "Wegen der Liebe! Mein Mann hat hier in Leipzig studiert und danach eine Stelle gefunden. Wir haben in Douala geheiratet, und ein Jahr später bin ich zu ihm nach Leipzig gekommen." },
+          { "voix": "homme", "texte": "Konnten Sie damals schon Deutsch?" },
+          { "voix": "femme", "texte": "Nur ein bisschen. In Douala habe ich sechs Monate lang einen Kurs gemacht. Aber am Anfang habe ich hier fast nichts verstanden. Die Leute sprechen so schnell!" },
+          { "voix": "homme", "texte": "Und wie haben Sie dann richtig Deutsch gelernt?" },
+          { "voix": "femme", "texte": "Ich habe jeden Vormittag einen Deutschkurs besucht. Und am Nachmittag habe ich in einem Café gearbeitet. Das war sehr gut für mein Deutsch, denn dort musste ich mit allen Gästen sprechen." },
+          { "voix": "homme", "texte": "Was haben Sie in Kamerun beruflich gemacht?" },
+          { "voix": "femme", "texte": "Ich war Krankenschwester, zehn Jahre lang, in einem Krankenhaus in Douala." },
+          { "voix": "homme", "texte": "Und arbeiten Sie hier auch als Krankenschwester?" },
+          { "voix": "femme", "texte": "Noch nicht. In Deutschland muss ich dafür zuerst noch eine Prüfung machen. Im Moment arbeite ich als Pflegehelferin in einem Altenheim. Die Prüfung ist im Frühling, und danach möchte ich unbedingt wieder als Krankenschwester arbeiten." },
+          { "voix": "homme", "texte": "Was war am Anfang am schwierigsten für Sie? Das Wetter?" },
+          { "voix": "femme", "texte": "Der erste Winter war wirklich hart, ja. Aber am schwierigsten war etwas anderes: Ich hatte keine Freunde. Mein Mann war den ganzen Tag bei der Arbeit, und ich war allein zu Hause." },
+          { "voix": "homme", "texte": "Und heute?" },
+          { "voix": "femme", "texte": "Heute ist alles anders. Ich singe in einem Chor hier im Viertel. Dort habe ich viele Freundinnen gefunden, deutsche und afrikanische." },
+          { "voix": "homme", "texte": "Vermissen Sie Kamerun?" },
+          { "voix": "femme", "texte": "Natürlich. Vor allem meine Mutter und das Essen! Wir fliegen jedes Jahr im Dezember nach Douala. Und dieses Jahr besucht uns meine Mutter zum ersten Mal hier in Leipzig. Ich freue mich schon sehr." },
+          { "voix": "homme", "texte": "Zum Schluss: Was raten Sie Menschen, die bald nach Deutschland kommen?" },
+          { "voix": "femme", "texte": "Lernen Sie schon zu Hause so viel Deutsch wie möglich. Und haben Sie keine Angst vor Fehlern. Die meisten Leute hier sind freundlich, wenn man es versucht." },
+          { "voix": "homme", "texte": "Frau Ewane, vielen Dank für das Gespräch und alles Gute!" }
+        ]
+      }
+    }
+  ],
+  "questions": [
+    {
+      "ordre": 1, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 1,
+      "enonce": "Wie viel kostet eine Karte für Erwachsene?",
+      "choix": [
+        { "cle": "a", "texte": "12,50 Euro" },
+        { "cle": "b", "texte": "14 Euro" },
+        { "cle": "c", "texte": "Nichts, der Eintritt ist frei." }
+      ],
+      "bonne": "a",
+      "explication": "« Eine Karte für Erwachsene kostet zwölf Euro fünfzig » : une entrée pour adulte coûte 12,50 euros.",
+      "explications": {
+        "b": "« vierzehn » (14) est l'heure du début : « Los geht es am Samstag um vierzehn Uhr » (ça commence samedi à 14 h). Ce n'est pas un prix.",
+        "c": "Seuls les enfants entrent sans payer : « Kinder unter zwölf Jahren bezahlen nichts » (les enfants de moins de douze ans ne paient rien)."
+      }
+    },
+    {
+      "ordre": 2, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 2,
+      "enonce": "Was soll Herr Fotso machen, wenn er am Montag keine Zeit hat?",
+      "choix": [
+        { "cle": "a", "texte": "Am Freitag zur Wohnung kommen" },
+        { "cle": "b", "texte": "Frau Gruber anrufen" },
+        { "cle": "c", "texte": "Eine E-Mail schreiben" }
+      ],
+      "bonne": "c",
+      "explication": "Mme Gruber dit : « Wenn Sie am Montag keine Zeit haben, schreiben Sie mir bitte eine E-Mail » : si vous n'avez pas le temps lundi, écrivez-moi un e-mail, s'il vous plaît.",
+      "explications": {
+        "a": "La visite de vendredi est annulée : « Der Besichtigungstermin am Freitag fällt leider aus » (le rendez-vous de visite de vendredi n'a malheureusement pas lieu).",
+        "b": "Elle déconseille de téléphoner : « Anrufen ist diese Woche schwierig, ich bin viel unterwegs » (appeler est difficile cette semaine, je suis souvent en déplacement)."
+      }
+    },
+    {
+      "ordre": 3, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 3,
+      "enonce": "Ab wann fahren die S-Bahnen zum Flughafen wieder normal?",
+      "choix": [
+        { "cle": "a", "texte": "Ab Freitag" },
+        { "cle": "b", "texte": "Ab Samstag" },
+        { "cle": "c", "texte": "Ab Montag" }
+      ],
+      "bonne": "b",
+      "explication": "« Ab Samstag fahren die S-Bahnen dann wieder normal » : à partir de samedi, les trains de banlieue (S-Bahn) circulent de nouveau normalement.",
+      "explications": {
+        "a": "Le vendredi fait encore partie des travaux : « von Montag bis Freitag keine S-Bahnen » (pas de S-Bahn du lundi au vendredi).",
+        "c": "Lundi, c'est le début des travaux (« von Montag bis Freitag »), pas le retour à la normale."
+      }
+    },
+    {
+      "ordre": 4, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 4,
+      "enonce": "Wie wird das Wetter am Samstagnachmittag?",
+      "choix": [
+        { "cle": "a", "texte": "Sonnig und warm" },
+        { "cle": "b", "texte": "Bewölkt mit etwas Regen" },
+        { "cle": "c", "texte": "Es gibt Gewitter." }
+      ],
+      "bonne": "a",
+      "explication": "« Ab Mittag kommt dann die Sonne, und es wird warm, bis vierundzwanzig Grad » : à partir de midi, le soleil arrive et il fait chaud, jusqu'à 24 degrés. Le présentateur conseille même de faire son excursion « am Samstagnachmittag ».",
+      "explications": {
+        "b": "Les nuages et un peu de pluie, c'est pour samedi matin : « Am Vormittag ist es in der ganzen Schweiz noch bewölkt, und es kann ein bisschen regnen ».",
+        "c": "Les orages sont annoncés pour dimanche, pas pour samedi : « Am Sonntag gibt es am Nachmittag Gewitter »."
+      }
+    },
+    {
+      "ordre": 5, "partie": 1, "niveau": "A2", "competence": "detail", "texte": 5,
+      "enonce": "Was soll Frau Owusu zum Test mitbringen?",
+      "choix": [
+        { "cle": "a", "texte": "Ihren Pass und ein Wörterbuch" },
+        { "cle": "b", "texte": "Ein Wörterbuch und einen Kugelschreiber" },
+        { "cle": "c", "texte": "Ihren Pass und einen Kugelschreiber" }
+      ],
+      "bonne": "c",
+      "explication": "« Bitte bringen Sie Ihren Pass und einen Kugelschreiber mit » : apportez votre passeport et un stylo, s'il vous plaît.",
+      "explications": {
+        "a": "Le passeport, oui, mais pas le dictionnaire : « Ein Wörterbuch brauchen Sie nicht, das dürfen Sie beim Test nicht benutzen » (vous n'avez pas besoin de dictionnaire, il est interdit pendant le test).",
+        "b": "Le stylo, oui, mais pas le dictionnaire : « Ein Wörterbuch brauchen Sie nicht » (vous n'avez pas besoin de dictionnaire). Et il manque le passeport."
+      }
+    },
+    {
+      "ordre": 6, "partie": 2, "niveau": "A2", "competence": "detail", "texte": 6,
+      "enonce": "Was hat Serge, der Bruder von Clarisse, gemacht?",
+      "choix": [
+        { "cle": "a", "texte": "Fahrrad" },
+        { "cle": "b", "texte": "Kuchen" },
+        { "cle": "c", "texte": "Transporter" },
+        { "cle": "d", "texte": "Kartons tragen" },
+        { "cle": "e", "texte": "Pizza" },
+        { "cle": "f", "texte": "Schrank aufbauen" },
+        { "cle": "g", "texte": "Zoo" },
+        { "cle": "h", "texte": "Bücher einpacken" },
+        { "cle": "i", "texte": "Spielplatz" }
+      ],
+      "bonne": "c",
+      "explication": "Clarisse raconte : « Er hat einen Transporter gemietet und ist den ganzen Tag zwischen der alten und der neuen Wohnung hin und her gefahren » : Serge a loué une camionnette et a fait l'aller-retour toute la journée entre l'ancien et le nouvel appartement.",
+      "explications": {
+        "a": "Personne ne s'est occupé du vélo : Clarisse n'a pas eu le temps de le vendre (« Dafür hatte ich keine Zeit. Das steht jetzt im Keller »).",
+        "b": "Le gâteau, c'est la voisine : « Unsere neue Nachbarin, Frau Wagner, hat uns am Nachmittag einen Kuchen gebracht ».",
+        "d": "Ce sont deux amis de Jonas qui ont porté les cartons : « das haben zwei Freunde von ihm gemacht ».",
+        "e": "C'est Clarisse elle-même qui a commandé la pizza : « am Abend habe ich dann Pizza für alle bestellt ».",
+        "f": "Le montage des meubles, c'est Jonas, le mari : « Jonas hat die Möbel aufgebaut » (Jonas a monté les meubles).",
+        "g": "Le zoo, c'est Amina avec les petits : « Also ist sie mit ihnen in den Zoo gegangen ».",
+        "h": "Les livres dans les cartons, c'est Noah, le fils : « Er hat schon am Freitag alle Bücher in Kartons gepackt ».",
+        "i": "Personne n'est allé à l'aire de jeux : elle est « im Moment geschlossen » (fermée en ce moment)."
+      }
+    },
+    {
+      "ordre": 7, "partie": 2, "niveau": "A2", "competence": "detail", "texte": 6,
+      "enonce": "Was hat Jonas, der Mann von Clarisse, gemacht?",
+      "choix": [
+        { "cle": "a", "texte": "Fahrrad" },
+        { "cle": "b", "texte": "Kuchen" },
+        { "cle": "c", "texte": "Transporter" },
+        { "cle": "d", "texte": "Kartons tragen" },
+        { "cle": "e", "texte": "Pizza" },
+        { "cle": "f", "texte": "Schrank aufbauen" },
+        { "cle": "g", "texte": "Zoo" },
+        { "cle": "h", "texte": "Bücher einpacken" },
+        { "cle": "i", "texte": "Spielplatz" }
+      ],
+      "bonne": "f",
+      "explication": "« Jonas hat die Möbel aufgebaut, die Betten, den Tisch und den großen Schrank » : Jonas a monté les meubles, les lits, la table et la grande armoire.",
+      "explications": {
+        "a": "Personne ne s'est occupé du vélo : Clarisse n'a pas eu le temps de le vendre (« Dafür hatte ich keine Zeit. Das steht jetzt im Keller »).",
+        "b": "Le gâteau, c'est la voisine : « Unsere neue Nachbarin, Frau Wagner, hat uns am Nachmittag einen Kuchen gebracht ».",
+        "c": "La camionnette, c'est Serge, le frère : « Er hat einen Transporter gemietet » (il a loué une camionnette).",
+        "d": "Piège : Tobias demande si Jonas a porté les cartons, et Clarisse répond « Nein, das haben zwei Freunde von ihm gemacht » (non, ce sont deux de ses amis).",
+        "e": "C'est Clarisse elle-même qui a commandé la pizza : « am Abend habe ich dann Pizza für alle bestellt ».",
+        "g": "Le zoo, c'est Amina avec les petits : « Also ist sie mit ihnen in den Zoo gegangen ».",
+        "h": "Les livres dans les cartons, c'est Noah, le fils : « Er hat schon am Freitag alle Bücher in Kartons gepackt ».",
+        "i": "Personne n'est allé à l'aire de jeux : elle est « im Moment geschlossen » (fermée en ce moment)."
+      }
+    },
+    {
+      "ordre": 8, "partie": 2, "niveau": "A2", "competence": "detail", "texte": 6,
+      "enonce": "Was hat Amina, die Freundin von Clarisse, gemacht?",
+      "choix": [
+        { "cle": "a", "texte": "Fahrrad" },
+        { "cle": "b", "texte": "Kuchen" },
+        { "cle": "c", "texte": "Transporter" },
+        { "cle": "d", "texte": "Kartons tragen" },
+        { "cle": "e", "texte": "Pizza" },
+        { "cle": "f", "texte": "Schrank aufbauen" },
+        { "cle": "g", "texte": "Zoo" },
+        { "cle": "h", "texte": "Bücher einpacken" },
+        { "cle": "i", "texte": "Spielplatz" }
+      ],
+      "bonne": "g",
+      "explication": "Amina a gardé les petits : « Also ist sie mit ihnen in den Zoo gegangen » (alors elle est allée au zoo avec eux).",
+      "explications": {
+        "a": "Personne ne s'est occupé du vélo : Clarisse n'a pas eu le temps de le vendre (« Dafür hatte ich keine Zeit. Das steht jetzt im Keller »).",
+        "b": "Le gâteau, c'est la voisine : « Unsere neue Nachbarin, Frau Wagner, hat uns am Nachmittag einen Kuchen gebracht ».",
+        "c": "La camionnette, c'est Serge, le frère : « Er hat einen Transporter gemietet » (il a loué une camionnette).",
+        "d": "Ce sont deux amis de Jonas qui ont porté les cartons : « das haben zwei Freunde von ihm gemacht ».",
+        "e": "C'est Clarisse elle-même qui a commandé la pizza : « am Abend habe ich dann Pizza für alle bestellt ».",
+        "f": "Le montage des meubles, c'est Jonas, le mari : « Jonas hat die Möbel aufgebaut » (Jonas a monté les meubles).",
+        "h": "Les livres dans les cartons, c'est Noah, le fils : « Er hat schon am Freitag alle Bücher in Kartons gepackt ».",
+        "i": "Piège : Amina voulait aller à l'aire de jeux (« Sie wollte zuerst mit ihnen auf den Spielplatz »), mais « der ist im Moment geschlossen » (elle est fermée en ce moment)."
+      }
+    },
+    {
+      "ordre": 9, "partie": 2, "niveau": "A2", "competence": "detail", "texte": 6,
+      "enonce": "Was hat Noah, der Sohn von Clarisse, gemacht?",
+      "choix": [
+        { "cle": "a", "texte": "Fahrrad" },
+        { "cle": "b", "texte": "Kuchen" },
+        { "cle": "c", "texte": "Transporter" },
+        { "cle": "d", "texte": "Kartons tragen" },
+        { "cle": "e", "texte": "Pizza" },
+        { "cle": "f", "texte": "Schrank aufbauen" },
+        { "cle": "g", "texte": "Zoo" },
+        { "cle": "h", "texte": "Bücher einpacken" },
+        { "cle": "i", "texte": "Spielplatz" }
+      ],
+      "bonne": "h",
+      "explication": "« Er hat schon am Freitag alle Bücher in Kartons gepackt, ganz allein » : dès le vendredi, Noah a mis tous les livres dans des cartons, tout seul.",
+      "explications": {
+        "a": "Personne ne s'est occupé du vélo : Clarisse n'a pas eu le temps de le vendre (« Dafür hatte ich keine Zeit. Das steht jetzt im Keller »).",
+        "b": "Le gâteau, c'est la voisine : « Unsere neue Nachbarin, Frau Wagner, hat uns am Nachmittag einen Kuchen gebracht ».",
+        "c": "La camionnette, c'est Serge, le frère : « Er hat einen Transporter gemietet » (il a loué une camionnette).",
+        "d": "Noah a rempli des cartons, il ne les a pas portés : ce sont deux amis de Jonas qui les ont portés (« das haben zwei Freunde von ihm gemacht »).",
+        "e": "C'est Clarisse elle-même qui a commandé la pizza : « am Abend habe ich dann Pizza für alle bestellt ».",
+        "f": "Le montage des meubles, c'est Jonas, le mari : « Jonas hat die Möbel aufgebaut » (Jonas a monté les meubles).",
+        "g": "Piège : Tobias demande si Noah était au zoo, et Clarisse répond « Nein, Noah ist schon vierzehn, er wollte nicht mit » (non, il ne voulait pas venir).",
+        "i": "Personne n'est allé à l'aire de jeux : elle est « im Moment geschlossen » (fermée en ce moment)."
+      }
+    },
+    {
+      "ordre": 10, "partie": 2, "niveau": "A2", "competence": "detail", "texte": 6,
+      "enonce": "Was hat Frau Wagner, die Nachbarin, gemacht?",
+      "choix": [
+        { "cle": "a", "texte": "Fahrrad" },
+        { "cle": "b", "texte": "Kuchen" },
+        { "cle": "c", "texte": "Transporter" },
+        { "cle": "d", "texte": "Kartons tragen" },
+        { "cle": "e", "texte": "Pizza" },
+        { "cle": "f", "texte": "Schrank aufbauen" },
+        { "cle": "g", "texte": "Zoo" },
+        { "cle": "h", "texte": "Bücher einpacken" },
+        { "cle": "i", "texte": "Spielplatz" }
+      ],
+      "bonne": "b",
+      "explication": "« Unsere neue Nachbarin, Frau Wagner, hat uns am Nachmittag einen Kuchen gebracht » : notre nouvelle voisine, Mme Wagner, nous a apporté un gâteau l'après-midi.",
+      "explications": {
+        "a": "Personne ne s'est occupé du vélo : Clarisse n'a pas eu le temps de le vendre (« Dafür hatte ich keine Zeit. Das steht jetzt im Keller »).",
+        "c": "La camionnette, c'est Serge, le frère : « Er hat einen Transporter gemietet » (il a loué une camionnette).",
+        "d": "Ce sont deux amis de Jonas qui ont porté les cartons : « das haben zwei Freunde von ihm gemacht ».",
+        "e": "Piège : la pizza vient juste après le gâteau, mais c'est Clarisse qui l'a commandée : « am Abend habe ich dann Pizza für alle bestellt ».",
+        "f": "Le montage des meubles, c'est Jonas, le mari : « Jonas hat die Möbel aufgebaut » (Jonas a monté les meubles).",
+        "g": "Le zoo, c'est Amina avec les petits : « Also ist sie mit ihnen in den Zoo gegangen ».",
+        "h": "Les livres dans les cartons, c'est Noah, le fils : « Er hat schon am Freitag alle Bücher in Kartons gepackt ».",
+        "i": "Personne n'est allé à l'aire de jeux : elle est « im Moment geschlossen » (fermée en ce moment)."
+      }
+    },
+    {
+      "ordre": 11, "partie": 3, "niveau": "A2", "competence": "detail", "texte": 7,
+      "enonce": "Was schenken die Kollegen Frau Brandt?",
+      "choix": [
+        { "cle": "a", "texte": "Blumen" },
+        { "cle": "b", "texte": "Einen Gutschein für ein Restaurant" },
+        { "cle": "c", "texte": "Ein Buch" }
+      ],
+      "bonne": "b",
+      "explication": "La collègue propose « ein Gutschein für ein gutes Restaurant » (un bon pour un bon restaurant), et Stefan répond : « Super Idee. Das machen wir » (super idée, on fait ça).",
+      "explications": {
+        "a": "Stefan trouve que des fleurs seules, c'est trop peu : « Nur Blumen? Das ist ein bisschen wenig, finde ich ».",
+        "c": "L'idée du livre est écartée : « Bücher hat sie schon so viele » (des livres, elle en a déjà tellement)."
+      }
+    },
+    {
+      "ordre": 12, "partie": 3, "niveau": "A2", "competence": "implicite", "texte": 8,
+      "enonce": "Warum nimmt Awa die Wohnung nicht?",
+      "choix": [
+        { "cle": "a", "texte": "Der Weg zur Arbeit ist zu lang." },
+        { "cle": "b", "texte": "Die Miete ist zu hoch." },
+        { "cle": "c", "texte": "Die Wohnung ist zu dunkel." }
+      ],
+      "bonne": "a",
+      "explication": "Awa explique : « Ich brauche mehr als eine Stunde zur Arbeit. Das möchte ich nicht jeden Tag machen » : il lui faut plus d'une heure pour aller au travail, et elle ne veut pas faire ce trajet tous les jours.",
+      "explications": {
+        "b": "Le loyer lui convient : « Nein, das geht » et « das ist in Ordnung » (non, ça va ; c'est correct).",
+        "c": "Au contraire, l'appartement est lumineux : « Sie ist hell » (il est clair)."
+      }
+    },
+    {
+      "ordre": 13, "partie": 3, "niveau": "A2", "competence": "detail", "texte": 9,
+      "enonce": "Wie soll der Mann die Tabletten nehmen?",
+      "choix": [
+        { "cle": "a", "texte": "Einmal am Tag, eine Woche lang" },
+        { "cle": "b", "texte": "Dreimal am Tag vor dem Essen" },
+        { "cle": "c", "texte": "Dreimal am Tag nach dem Essen" }
+      ],
+      "bonne": "c",
+      "explication": "La pharmacienne dit : « Nehmen Sie bitte dreimal am Tag eine Tablette, immer nach dem Essen » : prenez un comprimé trois fois par jour, toujours après le repas.",
+      "explications": {
+        "a": "« Eine Woche » (une semaine) est bien la durée du traitement, mais c'est « dreimal am Tag » (trois fois par jour), pas une fois.",
+        "b": "Piège : c'est « nach dem Essen » (après le repas), pas « vor dem Essen » (avant le repas)."
+      }
+    },
+    {
+      "ordre": 14, "partie": 3, "niveau": "A2", "competence": "detail", "texte": 10,
+      "enonce": "Wie fahren Julia und Florian nach Salzburg?",
+      "choix": [
+        { "cle": "a", "texte": "Mit dem Auto" },
+        { "cle": "b", "texte": "Mit dem Zug" },
+        { "cle": "c", "texte": "Mit dem Bus" }
+      ],
+      "bonne": "b",
+      "explication": "Florian dit : « Mit dem Zug geht es viel schneller » (en train, c'est beaucoup plus rapide), et Julia accepte : « Na gut, du hast recht. Buchst du die Tickets? » (bon, tu as raison ; tu réserves les billets ?).",
+      "explications": {
+        "a": "Florian refuse la voiture : le week-end, il y a toujours des bouchons (« immer Stau ») et le parking à Salzbourg est « sehr teuer » (très cher).",
+        "c": "Le bus est bon marché, mais trop lent : « er braucht fast vier Stunden » (il met presque quatre heures)."
+      }
+    },
+    {
+      "ordre": 15, "partie": 3, "niveau": "A2", "competence": "idee_generale", "texte": 11,
+      "enonce": "Was machen die beiden heute Abend?",
+      "choix": [
+        { "cle": "a", "texte": "Sie gehen essen." },
+        { "cle": "b", "texte": "Sie gehen ins Kino." },
+        { "cle": "c", "texte": "Sie machen zusammen Sport." }
+      ],
+      "bonne": "a",
+      "explication": "Il propose : « Gehen wir doch heute Abend einfach essen » (allons simplement manger ce soir), Esther répond « Gute Idee », et il réserve une table pour 20 h 30 (« einen Tisch für halb neun »).",
+      "explications": {
+        "b": "Le cinéma est impossible : « Der Film ist ausverkauft » (la séance est complète).",
+        "c": "Esther fait du sport, mais seule et avant le restaurant : « ich habe bis halb acht Sport » (j'ai sport jusqu'à 19 h 30)."
+      }
+    },
+    {
+      "ordre": 16, "partie": 4, "niveau": "A2", "competence": "detail", "texte": 12,
+      "enonce": "Frau Ewane hat in Leipzig geheiratet.",
+      "choix": [
+        { "cle": "J", "texte": "Ja" },
+        { "cle": "N", "texte": "Nein" }
+      ],
+      "bonne": "N",
+      "explication": "Nein. Grace dit : « Wir haben in Douala geheiratet » (nous nous sommes mariés à Douala). Elle n'est venue à Leipzig qu'un an plus tard.",
+      "explications": {
+        "J": "Leipzig est la ville où son mari a étudié (« Mein Mann hat hier in Leipzig studiert ») ; le mariage, lui, a eu lieu à Douala."
+      }
+    },
+    {
+      "ordre": 17, "partie": 4, "niveau": "A2", "competence": "detail", "texte": 12,
+      "enonce": "Am Anfang hat Frau Ewane in Leipzig wenig verstanden.",
+      "choix": [
+        { "cle": "J", "texte": "Ja" },
+        { "cle": "N", "texte": "Nein" }
+      ],
+      "bonne": "J",
+      "explication": "Ja. « Aber am Anfang habe ich hier fast nichts verstanden. Die Leute sprechen so schnell! » : mais au début, je ne comprenais presque rien ici, les gens parlent si vite.",
+      "explications": {
+        "N": "Elle dit le contraire : « am Anfang habe ich hier fast nichts verstanden » (au début, je ne comprenais presque rien ici)."
+      }
+    },
+    {
+      "ordre": 18, "partie": 4, "niveau": "A2", "competence": "detail", "texte": 12,
+      "enonce": "Frau Ewane hat am Vormittag in einem Café gearbeitet.",
+      "choix": [
+        { "cle": "J", "texte": "Ja" },
+        { "cle": "N", "texte": "Nein" }
+      ],
+      "bonne": "N",
+      "explication": "Nein. Le matin, elle allait en cours : « Ich habe jeden Vormittag einen Deutschkurs besucht ». Le café, c'était l'après-midi : « am Nachmittag habe ich in einem Café gearbeitet ».",
+      "explications": {
+        "J": "Elle a bien travaillé dans un café, mais « am Nachmittag » (l'après-midi), pas le matin."
+      }
+    },
+    {
+      "ordre": 19, "partie": 4, "niveau": "A2", "competence": "intention", "texte": 12,
+      "enonce": "Frau Ewane möchte wieder als Krankenschwester arbeiten.",
+      "choix": [
+        { "cle": "J", "texte": "Ja" },
+        { "cle": "N", "texte": "Nein" }
+      ],
+      "bonne": "J",
+      "explication": "Ja. « danach möchte ich unbedingt wieder als Krankenschwester arbeiten » : après l'examen, je veux absolument travailler de nouveau comme infirmière.",
+      "explications": {
+        "N": "Elle n'est pas encore infirmière en Allemagne (« Noch nicht »), mais c'est bien son projet : « danach möchte ich unbedingt wieder als Krankenschwester arbeiten »."
+      }
+    },
+    {
+      "ordre": 20, "partie": 4, "niveau": "A2", "competence": "detail", "texte": 12,
+      "enonce": "Die Mutter von Frau Ewane war schon oft in Leipzig.",
+      "choix": [
+        { "cle": "J", "texte": "Ja" },
+        { "cle": "N", "texte": "Nein" }
+      ],
+      "bonne": "N",
+      "explication": "Nein. « dieses Jahr besucht uns meine Mutter zum ersten Mal hier in Leipzig » : cette année, ma mère vient nous voir pour la première fois ici, à Leipzig.",
+      "explications": {
+        "J": "« zum ersten Mal » veut dire pour la première fois : sa mère n'est encore jamais venue à Leipzig. C'est Grace qui va à Douala chaque année en décembre."
+      }
+    }
+  ]
+}

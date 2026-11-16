@@ -21,23 +21,48 @@ const examens = fiches.examens.map((e) => ({
   langue: e.langue,
   pays: e.pays,
   ordre: e.ordre,
-  epreuves: e.epreuves.map((p) => ({ code: p.code, nom: p.nom, competence: p.competence, questions: p.questions, duree: p.duree, ordre: p.ordre })),
+  epreuves: e.epreuves.map((p) => ({
+    code: p.code,
+    nom: p.nom,
+    competence: p.competence,
+    questions: p.questions,
+    duree: p.duree,
+    ordre: p.ordre,
+    // Lue par le relais pour corriger l'écrit et l'oral sur la grille officielle.
+    grille: p.production ? { production: p.production, notation: p.notation, criteres: p.criteres ?? [], parties: p.parties } : null,
+  })),
 }));
+const ficheEpreuve = (examen, epreuve) => fiches.examens.find((e) => e.code === examen)?.epreuves.find((p) => p.code === epreuve);
+
+// La transcription d'une écoute : une ligne par réplique (« — » quand la voix change). Même règle que lib/travel/langues/controle.ts.
+function transcription(t) {
+  if (!t.audio) return t.contenu ?? "";
+  const lignes = t.audio.repliques.map((r) => r.texte.trim()).filter(Boolean);
+  return new Set(t.audio.repliques.map((r) => r.voix)).size > 1 ? lignes.map((l) => `— ${l}`).join("\n") : lignes.join("\n");
+}
 
 const sujets = [];
 const defauts = [];
 for (const fichier of (await readdir(new URL("sujets/", DONNEES))).filter((f) => f.endsWith(".json")).sort()) {
   const s = JSON.parse(await readFile(new URL(`sujets/${fichier}`, DONNEES), "utf8"));
-  const epreuve = examens.find((e) => e.code === s.examen)?.epreuves.find((p) => p.code === s.epreuve);
-  if (!epreuve) defauts.push(`${fichier} : épreuve ${s.examen} ${s.epreuve} absente des fiches.`);
-  else if (s.publie && s.questions.length !== epreuve.questions) defauts.push(`${fichier} : ${s.questions.length} questions au lieu de ${epreuve.questions}.`);
+  const fiche = ficheEpreuve(s.examen, s.epreuve);
+  const taches = s.taches ?? [];
+  if (!fiche) defauts.push(`${fichier} : épreuve ${s.examen} ${s.epreuve} absente des fiches.`);
+  else if (s.publie && (fiche.production ? taches.length : s.questions.length) !== fiche.questions) defauts.push(`${fichier} : nombre de questions ou de tâches différent de la fiche (${fiche.questions}).`);
   for (const q of s.questions) {
     const cles = q.choix.map((c) => c.cle);
     if (!cles.includes(q.bonne)) defauts.push(`${fichier}, question ${q.ordre} : bonne réponse hors des choix.`);
     for (const cle of cles) if (cle !== q.bonne && !q.explications?.[cle]) defauts.push(`${fichier}, question ${q.ordre} : explication du choix ${cle} manquante.`);
   }
-  sujets.push({ examen: s.examen, epreuve: s.epreuve, numero: s.numero, titre: s.titre ?? "", publie: s.publie === true, textes: s.textes, questions: s.questions });
-  console.log(`${fichier} : ${s.examen} ${s.epreuve} n° ${s.numero}, ${s.textes.length} textes, ${s.questions.length} questions, ${s.publie ? "à publier" : "brouillon"}`);
+  // Nombre d'écoutes d'un enregistrement : celui de la partie de sa première question, sinon celui de l'épreuve.
+  const textes = s.textes.map((t) => {
+    if (!t.audio) return t;
+    const premiere = s.questions.find((q) => q.texte === t.ordre);
+    const partie = fiche?.parties.find((p) => p.numero === (premiere?.partie ?? 1));
+    return { ...t, contenu: transcription(t), ecoutes: partie?.ecoutes ?? fiche?.ecoutes ?? 1 };
+  });
+  sujets.push({ examen: s.examen, epreuve: s.epreuve, numero: s.numero, titre: s.titre ?? "", publie: s.publie === true, textes, questions: s.questions, taches });
+  console.log(`${fichier} : ${s.examen} ${s.epreuve} n° ${s.numero}, ${textes.length} textes (${textes.filter((t) => t.audio).length} écoutes), ${s.questions.length} questions, ${taches.length} tâches, ${s.publie ? "à publier" : "brouillon"}`);
 }
 if (defauts.length) {
   console.log(defauts.join("\n"));

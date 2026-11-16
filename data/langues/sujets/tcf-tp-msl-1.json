@@ -1,0 +1,317 @@
+{
+  "examen": "TCF_TP",
+  "epreuve": "MSL",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du TCF tout public (maîtrise des structures de la langue : 18 questions, 4 choix, difficulté progressive). Aucun document officiel n'est repris.",
+  "textes": [],
+  "questions": [
+    {
+      "ordre": 1, "partie": 1, "niveau": "A1", "competence": "grammaire", "texte": null,
+      "enonce": "Complétez : « Je …… étudiante à Lille. »",
+      "choix": [
+        { "cle": "A", "texte": "ai" },
+        { "cle": "B", "texte": "es" },
+        { "cle": "C", "texte": "suis" },
+        { "cle": "D", "texte": "est" }
+      ],
+      "bonne": "C",
+      "explication": "Il faut le verbe être, qui se conjugue « je suis » : « Je suis étudiante à Lille. »",
+      "explications": {
+        "A": "« ai » vient du verbe avoir ; ici, il faut le verbe être (et on écrirait « j'ai »).",
+        "B": "« es » va avec « tu » : « tu es ».",
+        "D": "« est » va avec « il » ou « elle » : « elle est »."
+      }
+    },
+    {
+      "ordre": 2, "partie": 1, "niveau": "A1", "competence": "grammaire", "texte": null,
+      "enonce": "Complétez : « Ma sœur habite …… Belgique. »",
+      "choix": [
+        { "cle": "A", "texte": "en" },
+        { "cle": "B", "texte": "au" },
+        { "cle": "C", "texte": "à" },
+        { "cle": "D", "texte": "aux" }
+      ],
+      "bonne": "A",
+      "explication": "Devant un nom de pays féminin comme « la Belgique », on emploie « en » : « en Belgique ».",
+      "explications": {
+        "B": "« au » s'emploie devant un pays masculin : « au Cameroun ».",
+        "C": "« à » s'emploie devant un nom de ville : « à Bruxelles ».",
+        "D": "« aux » s'emploie devant un pays au pluriel : « aux Pays-Bas »."
+      }
+    },
+    {
+      "ordre": 3, "partie": 1, "niveau": "A2", "competence": "grammaire", "texte": null,
+      "enonce": "Complétez : « Hier, nous …… au secrétariat pour nous inscrire. »",
+      "choix": [
+        { "cle": "A", "texte": "allons" },
+        { "cle": "B", "texte": "irons" },
+        { "cle": "C", "texte": "avons allé" },
+        { "cle": "D", "texte": "sommes allés" }
+      ],
+      "bonne": "D",
+      "explication": "« Hier » demande un temps du passé, ici le passé composé ; le verbe aller se conjugue avec être : « nous sommes allés ».",
+      "explications": {
+        "A": "« allons » est au présent ; « Hier » demande un temps du passé.",
+        "B": "« irons » est au futur ; « Hier » demande un temps du passé.",
+        "C": "Au passé composé, aller se conjugue avec être, jamais avec avoir."
+      }
+    },
+    {
+      "ordre": 4, "partie": 1, "niveau": "A2", "competence": "vocabulaire", "texte": null,
+      "enonce": "Complétez : « Je cherche un studio. Je lis les petites …… sur internet. »",
+      "choix": [
+        { "cle": "A", "texte": "nouvelles" },
+        { "cle": "B", "texte": "annonces" },
+        { "cle": "C", "texte": "histoires" },
+        { "cle": "D", "texte": "lettres" }
+      ],
+      "bonne": "B",
+      "explication": "Les offres de logement à louer se trouvent dans les « petites annonces » : c'est l'expression habituelle.",
+      "explications": {
+        "A": "Les « nouvelles » donnent des informations ; on n'y cherche pas un logement.",
+        "C": "Les « histoires » sont des récits, pas des offres de location.",
+        "D": "« petites lettres » ne désigne pas des offres de location."
+      }
+    },
+    {
+      "ordre": 5, "partie": 1, "niveau": "A2", "competence": "vocabulaire", "texte": null,
+      "enonce": "Vous écrivez pour la première fois à votre professeure. Quelle formule choisissez-vous pour commencer votre courriel ?",
+      "choix": [
+        { "cle": "A", "texte": "Salut Madame !" },
+        { "cle": "B", "texte": "Bonjour Madame," },
+        { "cle": "C", "texte": "Coucou !" },
+        { "cle": "D", "texte": "Hé, Madame !" }
+      ],
+      "bonne": "B",
+      "explication": "Pour écrire à une professeure, on reste poli et neutre : « Bonjour Madame, » est la formule qui convient.",
+      "explications": {
+        "A": "« Salut » est familier : on l'emploie avec des amis.",
+        "C": "« Coucou » est très familier, réservé aux proches.",
+        "D": "« Hé » sert à interpeller quelqu'un à l'oral ; c'est impoli dans un courriel."
+      }
+    },
+    {
+      "ordre": 6, "partie": 2, "niveau": "B1", "competence": "grammaire", "texte": null,
+      "enonce": "Complétez : « Il faut que tu …… rendez-vous à la préfecture avant la fin du mois. »",
+      "choix": [
+        { "cle": "A", "texte": "prends" },
+        { "cle": "B", "texte": "prendras" },
+        { "cle": "C", "texte": "prendre" },
+        { "cle": "D", "texte": "prennes" }
+      ],
+      "bonne": "D",
+      "explication": "« Il faut que » est toujours suivi du subjonctif : « que tu prennes ».",
+      "explications": {
+        "A": "« prends » est l'indicatif présent ; après « Il faut que », il faut le subjonctif.",
+        "B": "« prendras » est le futur ; après « Il faut que », il faut le subjonctif.",
+        "C": "L'infinitif « prendre » ne peut pas suivre « que tu »."
+      }
+    },
+    {
+      "ordre": 7, "partie": 2, "niveau": "B1", "competence": "grammaire", "texte": null,
+      "enonce": "Complétez : « La colocataire …… je t'ai parlé arrive demain. »",
+      "choix": [
+        { "cle": "A", "texte": "dont" },
+        { "cle": "B", "texte": "que" },
+        { "cle": "C", "texte": "qui" },
+        { "cle": "D", "texte": "où" }
+      ],
+      "bonne": "A",
+      "explication": "On dit « parler de quelqu'un » : le pronom relatif qui remplace un complément introduit par « de » est « dont ».",
+      "explications": {
+        "B": "« que » remplace un complément d'objet direct ; or on dit « parler de » quelqu'un.",
+        "C": "« qui » serait le sujet du verbe, mais le sujet de « ai parlé » est déjà « je ».",
+        "D": "« où » indique un lieu ou un moment, pas une personne dont on parle."
+      }
+    },
+    {
+      "ordre": 8, "partie": 2, "niveau": "B1", "competence": "vocabulaire", "texte": null,
+      "enonce": "« Je suis souvent à court d'argent en fin de mois. » Quelle phrase a le même sens ?",
+      "choix": [
+        { "cle": "A", "texte": "En fin de mois, j'ai souvent beaucoup d'argent." },
+        { "cle": "B", "texte": "Je dépense souvent mon argent très vite." },
+        { "cle": "C", "texte": "En fin de mois, il ne me reste souvent presque plus d'argent." },
+        { "cle": "D", "texte": "Je reçois souvent mon salaire en fin de mois." }
+      ],
+      "bonne": "C",
+      "explication": "« Être à court de » quelque chose, c'est ne plus en avoir assez : « En fin de mois, il ne me reste souvent presque plus d'argent. »",
+      "explications": {
+        "A": "C'est le contraire de « à court d'argent ».",
+        "B": "La phrase dit qu'il lui manque de l'argent, pas comment il le dépense.",
+        "D": "« à court d'argent » ne parle pas du moment où l'on est payé."
+      }
+    },
+    {
+      "ordre": 9, "partie": 2, "niveau": "B1", "competence": "grammaire", "texte": null,
+      "enonce": "Complétez : « Si j'avais une bourse, je …… moins d'heures au restaurant. »",
+      "choix": [
+        { "cle": "A", "texte": "travaille" },
+        { "cle": "B", "texte": "travaillerais" },
+        { "cle": "C", "texte": "travaillerai" },
+        { "cle": "D", "texte": "travaillais" }
+      ],
+      "bonne": "B",
+      "explication": "Après « si » suivi de l'imparfait (« Si j'avais »), la conséquence se met au conditionnel présent : « je travaillerais ».",
+      "explications": {
+        "A": "Le présent ne va pas avec « Si j'avais ».",
+        "C": "« travaillerai » est le futur : il irait avec « si j'ai », pas avec « Si j'avais ».",
+        "D": "L'imparfait est déjà après « si » ; la conséquence se met au conditionnel."
+      }
+    },
+    {
+      "ordre": 10, "partie": 2, "niveau": "B2", "competence": "grammaire", "texte": null,
+      "enonce": "Complétez : « Bien qu'il …… son master en France, il n'a pas trouvé de travail tout de suite. »",
+      "choix": [
+        { "cle": "A", "texte": "a obtenu" },
+        { "cle": "B", "texte": "obtiendra" },
+        { "cle": "C", "texte": "avait obtenu" },
+        { "cle": "D", "texte": "ait obtenu" }
+      ],
+      "bonne": "D",
+      "explication": "« Bien que » est toujours suivi du subjonctif ; l'action étant passée, on emploie le subjonctif passé : « bien qu'il ait obtenu ».",
+      "explications": {
+        "A": "« a obtenu » est à l'indicatif ; « Bien que » exige le subjonctif.",
+        "B": "Le futur est exclu après « Bien que », et l'action est déjà passée.",
+        "C": "Le plus-que-parfait de l'indicatif est exclu après « Bien que »."
+      }
+    },
+    {
+      "ordre": 11, "partie": 2, "niveau": "B2", "competence": "vocabulaire", "texte": null,
+      "enonce": "« Après la réunion, le propriétaire a mis de l'eau dans son vin. » Quelle phrase a le même sens ?",
+      "choix": [
+        { "cle": "A", "texte": "Après la réunion, le propriétaire s'est montré moins exigeant." },
+        { "cle": "B", "texte": "Après la réunion, le propriétaire a refusé toute discussion." },
+        { "cle": "C", "texte": "Après la réunion, le propriétaire a fêté l'accord." },
+        { "cle": "D", "texte": "Après la réunion, le propriétaire a augmenté le loyer." }
+      ],
+      "bonne": "A",
+      "explication": "« Mettre de l'eau dans son vin » signifie modérer ses exigences, accepter de faire des concessions.",
+      "explications": {
+        "B": "C'est presque le contraire : celui qui met de l'eau dans son vin devient plus souple.",
+        "C": "L'expression n'a rien à voir avec une fête : le vin est ici une image.",
+        "D": "Augmenter le loyer, ce serait devenir plus exigeant, donc l'inverse."
+      }
+    },
+    {
+      "ordre": 12, "partie": 2, "niveau": "B2", "competence": "vocabulaire", "texte": null,
+      "enonce": "Vous terminez une lettre de motivation. Quelle phrase convient le mieux ?",
+      "choix": [
+        { "cle": "A", "texte": "J'espère que vous allez me répondre vite." },
+        { "cle": "B", "texte": "Appelez-moi si ça vous intéresse." },
+        { "cle": "C", "texte": "Je me tiens à votre disposition pour un entretien à votre convenance." },
+        { "cle": "D", "texte": "En attendant votre réponse, je vous fais la bise." }
+      ],
+      "bonne": "C",
+      "explication": "Une lettre de motivation demande un registre soutenu : « Je me tiens à votre disposition pour un entretien à votre convenance » est la formule attendue.",
+      "explications": {
+        "A": "La phrase est correcte, mais « me répondre vite » est trop pressant et trop familier pour une lettre de motivation.",
+        "B": "« ça » et l'ordre « Appelez-moi » relèvent du registre familier.",
+        "D": "« je vous fais la bise » est réservé aux proches."
+      }
+    },
+    {
+      "ordre": 13, "partie": 2, "niveau": "B2", "competence": "grammaire", "texte": null,
+      "enonce": "Complétez : « Les attestations que la banque m'a …… sont arrivées ce matin. »",
+      "choix": [
+        { "cle": "A", "texte": "envoyé" },
+        { "cle": "B", "texte": "envoyés" },
+        { "cle": "C", "texte": "envoyée" },
+        { "cle": "D", "texte": "envoyées" }
+      ],
+      "bonne": "D",
+      "explication": "Avec avoir, le participe passé s'accorde avec le complément d'objet direct placé avant le verbe : « que » reprend « Les attestations » (féminin pluriel), donc « envoyées ».",
+      "explications": {
+        "A": "Le participe doit s'accorder, car le complément d'objet direct « que » (les attestations) est placé avant le verbe.",
+        "B": "« attestations » est un nom féminin : il faut « -ées », pas « -és ».",
+        "C": "« attestations » est au pluriel : il faut un « s », « envoyées »."
+      }
+    },
+    {
+      "ordre": 14, "partie": 3, "niveau": "C1", "competence": "grammaire", "texte": null,
+      "enonce": "Complétez : « …… vous décidiez, prévenez le service des admissions avant le 1er juillet. »",
+      "choix": [
+        { "cle": "A", "texte": "Quoique" },
+        { "cle": "B", "texte": "Quoi que" },
+        { "cle": "C", "texte": "Bien que" },
+        { "cle": "D", "texte": "Malgré que" }
+      ],
+      "bonne": "B",
+      "explication": "« Quoi que » en deux mots signifie « quelle que soit la chose que » : « Quoi que vous décidiez » veut dire « quelle que soit votre décision ».",
+      "explications": {
+        "A": "« Quoique » en un mot signifie « bien que » et exprime une concession, ce qui n'a pas de sens ici.",
+        "C": "« Bien que » exprime une concession ; la phrase veut dire « quelle que soit votre décision ».",
+        "D": "« Malgré que » est critiqué par la norme et exprime lui aussi une concession, pas « quelle que soit la chose »."
+      }
+    },
+    {
+      "ordre": 15, "partie": 3, "niveau": "C1", "competence": "vocabulaire", "texte": null,
+      "enonce": "« Le nouveau directeur a pris le contre-pied de son prédécesseur. » Quelle phrase a le même sens ?",
+      "choix": [
+        { "cle": "A", "texte": "Le nouveau directeur a fait exactement le contraire de son prédécesseur." },
+        { "cle": "B", "texte": "Le nouveau directeur a suivi la même politique que son prédécesseur." },
+        { "cle": "C", "texte": "Le nouveau directeur a critiqué son prédécesseur en public." },
+        { "cle": "D", "texte": "Le nouveau directeur a remplacé son prédécesseur plus tôt que prévu." }
+      ],
+      "bonne": "A",
+      "explication": "« Prendre le contre-pied de » quelqu'un, c'est adopter la position ou l'attitude exactement opposée à la sienne.",
+      "explications": {
+        "B": "C'est l'inverse : prendre le contre-pied, c'est faire le contraire.",
+        "C": "On peut faire le contraire de quelqu'un sans le critiquer en public : l'expression ne parle pas de critique.",
+        "D": "L'expression ne dit rien de la date du remplacement."
+      }
+    },
+    {
+      "ordre": 16, "partie": 3, "niveau": "C1", "competence": "vocabulaire", "texte": null,
+      "enonce": "Vous écrivez au doyen de votre faculté pour obtenir une dérogation. Quelle formulation est la plus adaptée ?",
+      "choix": [
+        { "cle": "A", "texte": "Je veux que vous m'accordiez une dérogation." },
+        { "cle": "B", "texte": "Ce serait cool si vous pouviez m'accorder une dérogation." },
+        { "cle": "C", "texte": "Je me permets de solliciter de votre bienveillance une dérogation." },
+        { "cle": "D", "texte": "Vous devez m'accorder une dérogation." }
+      ],
+      "bonne": "C",
+      "explication": "Une demande officielle à un doyen exige un registre soutenu et mesuré : « Je me permets de solliciter de votre bienveillance une dérogation ».",
+      "explications": {
+        "A": "« Je veux que » est trop direct : c'est presque un ordre, déplacé dans une demande officielle.",
+        "B": "« cool » est familier, déplacé dans un courrier administratif.",
+        "D": "« Vous devez » est une injonction, impolie envers un doyen."
+      }
+    },
+    {
+      "ordre": 17, "partie": 3, "niveau": "C2", "competence": "grammaire", "texte": null,
+      "enonce": "Complétez : « Si brillant ……, ce candidat devra passer l'entretien comme les autres. »",
+      "choix": [
+        { "cle": "A", "texte": "est-il" },
+        { "cle": "B", "texte": "il est" },
+        { "cle": "C", "texte": "il soit" },
+        { "cle": "D", "texte": "soit-il" }
+      ],
+      "bonne": "D",
+      "explication": "Pour exprimer une concession avec « si » + adjectif, on emploie le subjonctif avec le sujet inversé : « Si brillant soit-il » (même s'il est très brillant).",
+      "explications": {
+        "A": "Le sens est concessif : il faut le subjonctif « soit », pas l'indicatif « est ».",
+        "B": "« il est » est à l'indicatif et sans inversion : il faudrait « soit-il », ou bien « qu'il soit » avec « que ».",
+        "C": "Sans « que », le sujet doit être inversé : « soit-il », et non « il soit »."
+      }
+    },
+    {
+      "ordre": 18, "partie": 3, "niveau": "C2", "competence": "vocabulaire", "texte": null,
+      "enonce": "« Malgré ses efforts, le candidat n'a pas eu l'heur de plaire au jury. » Quelle phrase a le même sens ?",
+      "choix": [
+        { "cle": "A", "texte": "Malgré ses efforts, le candidat n'a pas eu le temps de convaincre le jury." },
+        { "cle": "B", "texte": "Malgré ses efforts, le candidat n'a pas eu la chance de plaire au jury." },
+        { "cle": "C", "texte": "Malgré ses efforts, le candidat est arrivé en retard devant le jury." },
+        { "cle": "D", "texte": "Malgré ses efforts, le candidat n'a pas voulu plaire au jury." }
+      ],
+      "bonne": "B",
+      "explication": "« Avoir l'heur de » est une expression littéraire où « heur » signifie « chance », comme dans « bonheur » et « malheur » : il n'a pas eu la chance de plaire au jury.",
+      "explications": {
+        "A": "« heur » n'a rien à voir avec « heure » : il ne s'agit pas de temps.",
+        "C": "Le piège vient de la ressemblance avec « heure » ; l'expression ne parle pas de retard.",
+        "D": "La phrase ne parle pas de sa volonté : « Malgré ses efforts », il cherchait à plaire."
+      }
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
-  "verifieLe": "2026-11-15",
-  "origine": "Fiches tirées de recherche/LANGUES.json (pages officielles lues le 15/11/2026). Un nouvel examen = une nouvelle fiche ici, pas un nouveau code.",
+  "verifieLe": "2026-11-16",
+  "origine": "Fiches tirées de recherche/LANGUES.json (pages officielles lues le 15/11/2026) et des modèles d'examen officiels du Goethe-Institut B1 et B2 (grilles de l'écrit relues le 16/11/2026). Un nouvel examen = une nouvelle fiche ici, pas un nouveau code.",
   "modules": [
     { "code": "francais-canada", "nom": "Français pour le Canada", "pays": ["CA"], "examens": ["TCF_CANADA", "TEF_CANADA"] },
-    { "code": "allemand", "nom": "Allemand", "pays": ["DE", "LU"], "examens": ["GOETHE_A1", "GOETHE_A2", "GOETHE_B1", "GOETHE_B2"] },
-    { "code": "francais", "nom": "Français (France, Belgique, Luxembourg)", "pays": ["FR", "BE", "LU"], "examens": ["TCF_TP"] }
+    { "code": "allemand", "nom": "Allemand", "pays": ["DE", "LU", "CH"], "examens": ["GOETHE_A1", "GOETHE_A2", "GOETHE_B1", "GOETHE_B2"] },
+    { "code": "francais", "nom": "Français (France, Belgique, Luxembourg, Suisse, Maroc)", "pays": ["FR", "BE", "LU", "CH", "MA"], "examens": ["TCF_TP"] }
   ],
   "examens": [
     {
@@ -57,12 +57,22 @@
         {
           "code": "CO", "nom": "Compréhension orale", "competence": "CO", "questions": 39, "duree": 35, "ordre": 1,
           "format": ["39 questions à 4 choix (A, B, C, D), une seule bonne réponse", "Chaque enregistrement passe une seule fois ; la question est posée après l'écoute", "Du plus facile au plus difficile : dialogues, annonces, messages, émissions, exposés"],
-          "parties": [], "estimation": null
+          "partiesMaison": true, "progressif": true, "choix": "ABCD", "ecoutes": 1,
+          "niveaux": { "A1": 4, "A2": 6, "B1": 9, "B2": 10, "C1": 6, "C2": 4 },
+          "consigne": "Écoutez le document (une seule écoute), puis choisissez la seule bonne réponse.",
+          "parties": [
+            { "numero": 1, "titre": "Questions 1 à 10", "detail": "Niveaux A1 et A2 : messages, annonces, courts dialogues", "questions": 10 },
+            { "numero": 2, "titre": "Questions 11 à 19", "detail": "Niveau B1 : conversations, messages sur répondeur, annonces", "questions": 9 },
+            { "numero": 3, "titre": "Questions 20 à 29", "detail": "Niveau B2 : émissions de radio, interviews, débats", "questions": 10 },
+            { "numero": 4, "titre": "Questions 30 à 39", "detail": "Niveaux C1 et C2 : exposés, chroniques, discours", "questions": 10 }
+          ],
+          "estimation": { "type": "echelle", "min": 100, "max": 699, "marge": 30, "hasard": 0.25 }
         },
         {
           "code": "CE", "nom": "Compréhension écrite", "competence": "CE", "questions": 39, "duree": 60, "ordre": 2,
           "format": ["39 questions à 4 choix (A, B, C, D), une seule bonne réponse", "Du plus facile au plus difficile", "Messages, lettres, petites annonces, horaires, textes du quotidien et du travail, articles d'opinion, textes longs et spécialisés"],
-          "partiesMaison": true,
+          "partiesMaison": true, "progressif": true, "choix": "ABCD",
+          "niveaux": { "A1": 4, "A2": 6, "B1": 9, "B2": 10, "C1": 6, "C2": 4 },
           "consigne": "Lisez le document, puis choisissez la seule bonne réponse.",
           "parties": [
             { "numero": 1, "titre": "Questions 1 à 10", "detail": "Niveaux A1 et A2 : messages, panneaux, petites annonces", "questions": 10 },
@@ -75,12 +85,38 @@
         {
           "code": "EE", "nom": "Expression écrite", "competence": "EE", "questions": 3, "duree": 60, "ordre": 3,
           "format": ["Tâche 1 : message pour décrire, raconter ou expliquer (60 à 120 mots)", "Tâche 2 : article, courrier ou note avec récit et opinion (120 à 150 mots)", "Tâche 3 : comparer deux points de vue puis donner son avis (120 à 180 mots)"],
-          "parties": [], "estimation": null
+          "production": "ecrit",
+          "consigne": "Les 3 tâches se font dans l'ordre, en 60 minutes en tout. Un mot = tout ensemble de signes entre deux espaces (« c'est-à-dire » = 1 mot).",
+          "parties": [
+            { "numero": 1, "titre": "Tâche 1", "detail": "Message de 60 à 120 mots", "questions": 1, "mots": { "min": 60, "max": 120 } },
+            { "numero": 2, "titre": "Tâche 2", "detail": "Article, courrier ou note de 120 à 150 mots", "questions": 1, "mots": { "min": 120, "max": 150 } },
+            { "numero": 3, "titre": "Tâche 3", "detail": "Deux points de vue puis votre avis, 120 à 180 mots", "questions": 1, "mots": { "min": 120, "max": 180 } }
+          ],
+          "notation": { "type": "sur20", "texte": "Note sur 20 pour l'ensemble des 3 tâches, puis niveau du CECRL et NCLC (table d'IRCC)." },
+          "criteres": [
+            { "nom": "Linguistique", "description": "Étendue du vocabulaire, grammaire, orthographe, construction des phrases." },
+            { "nom": "Pragmatique", "description": "Cohérence, enchaînement et développement des idées, respect de la tâche et du nombre de mots." },
+            { "nom": "Sociolinguistique", "description": "Texte adapté à la situation et au destinataire (registre, formules)." }
+          ],
+          "estimation": null
         },
         {
           "code": "EO", "nom": "Expression orale", "competence": "EO", "questions": 3, "duree": 12, "ordre": 4,
-          "format": ["Tâche 1 : entretien dirigé, sans préparation (2 minutes)", "Tâche 2 : poser des questions dans une situation de la vie courante (5 minutes 30, dont 2 minutes de préparation)", "Tâche 3 : défendre un point de vue, sans préparation (4 minutes 30)"],
-          "parties": [], "estimation": null
+          "format": ["Tâche 1 : entretien dirigé, sans préparation (2 minutes) : parler de soi avec l'examinateur", "Tâche 2 : poser des questions dans une situation de la vie courante (5 minutes 30, dont 2 minutes de préparation)", "Tâche 3 : défendre un point de vue, sans préparation (4 minutes 30)"],
+          "production": "oral",
+          "consigne": "Face à face avec un examinateur, enregistré. Ici, l'examinateur est une intelligence artificielle : elle vous écoute, vous répond et vous note sur la grille officielle.",
+          "parties": [
+            { "numero": 1, "titre": "Tâche 1", "detail": "Entretien dirigé : parler de vous (2 minutes)", "questions": 1, "mode": "dialogue", "parole": 120, "preparation": 0 },
+            { "numero": 2, "titre": "Tâche 2", "detail": "Obtenir des informations en posant des questions (2 minutes de préparation, 3 minutes 30 d'échange)", "questions": 1, "mode": "dialogue", "parole": 210, "preparation": 120 },
+            { "numero": 3, "titre": "Tâche 3", "detail": "Défendre un point de vue (4 minutes 30)", "questions": 1, "mode": "oral", "parole": 270, "preparation": 0 }
+          ],
+          "notation": { "type": "sur20", "texte": "Note sur 20 pour l'ensemble des 3 tâches, puis niveau du CECRL et NCLC (table d'IRCC)." },
+          "criteres": [
+            { "nom": "Linguistique", "description": "Vocabulaire, grammaire, aisance (la prononciation n'est pas jugée ici : seule la transcription de votre voix est lue)." },
+            { "nom": "Pragmatique", "description": "Interaction, structure du discours, cohérence, réponses complètes." },
+            { "nom": "Sociolinguistique", "description": "Adaptation à la situation et à l'interlocuteur (vouvoiement, formules)." }
+          ],
+          "estimation": null
         }
       ],
       "liens": [
@@ -102,7 +138,15 @@
       "dureeTotale": "2 heures 55",
       "notation": "Chaque épreuve reçoit un score de 0 à 699 et un niveau NCLC de 1 à 12. L'attestation donne aussi l'« équivalence ancien score » : c'est ce nombre-là qu'il faut saisir dans le profil IRCC.",
       "objectif": { "nclc": 7, "texte": "Entrée express demande par exemple le niveau NCLC 7 dans les 4 épreuves." },
-      "bandes": [],
+      "bandes": [
+        { "niveau": "A1", "min": 100, "max": 199 },
+        { "niveau": "A2", "min": 200, "max": 299 },
+        { "niveau": "B1", "min": 300, "max": 399 },
+        { "niveau": "B2", "min": 400, "max": 499 },
+        { "niveau": "C1", "min": 500, "max": 599 },
+        { "niveau": "C2", "min": 600, "max": 699 }
+      ],
+      "bandesNote": "Tranches de 100 points par niveau d'après le document « Correspondance Score TEF – Niveau CECR » de la CCI (2024), lu par un moteur de recherche le 16/11/2026 et non relu en entier : à confirmer. Les niveaux NCLC, eux, viennent de la table officielle.",
       "nclc": {
         "source": "Table « Correspondance Score TEF – Niveau NCLC » de la CCI Paris Île-de-France (tests passés à partir du 11 décembre 2023).",
         "url": "https://www.lefrancaisdesaffaires.fr/wp-content/uploads/2024/10/correspondance-tef-nclc.pdf",
@@ -132,23 +176,62 @@
       "epreuves": [
         {
           "code": "CE", "nom": "Compréhension écrite", "competence": "CE", "questions": 40, "duree": 60, "ordre": 1,
-          "format": ["Questions 1 à 7 : documents de la vie quotidienne", "Questions 8 à 17 : phrases et textes à trous", "Questions 18 à 22 : lecture rapide de séries de textes et de graphiques", "Questions 23 à 32 : documents administratifs et professionnels", "Questions 33 à 40 : articles de presse"],
-          "parties": [], "estimation": null
+          "format": ["Questions 1 à 7 : documents de la vie quotidienne", "Questions 8 à 17 : phrases et textes à trous", "Questions 18 à 22 : lecture rapide de séries de textes et de tableaux", "Questions 23 à 32 : documents administratifs et professionnels", "Questions 33 à 40 : articles de presse"],
+          "choix": "ABCD",
+          "consigne": "Lisez le document, puis choisissez la seule bonne réponse.",
+          "parties": [
+            { "numero": 1, "titre": "Section A", "detail": "Questions 1 à 7 : documents de la vie quotidienne", "questions": 7 },
+            { "numero": 2, "titre": "Section B", "detail": "Questions 8 à 17 : phrases et textes à trous", "questions": 10, "consigne": "Choisissez le mot ou la phrase qui complète le texte." },
+            { "numero": 3, "titre": "Section C", "detail": "Questions 18 à 22 : lecture rapide de séries de textes et de tableaux", "questions": 5, "consigne": "Parcourez rapidement les documents et trouvez celui qui répond à la question." },
+            { "numero": 4, "titre": "Section D", "detail": "Questions 23 à 32 : documents administratifs et professionnels", "questions": 10 },
+            { "numero": 5, "titre": "Section E", "detail": "Questions 33 à 40 : articles de presse", "questions": 8 }
+          ],
+          "estimation": { "type": "echelle", "min": 100, "max": 699, "marge": 30, "hasard": 0.25 }
         },
         {
           "code": "CO", "nom": "Compréhension orale", "competence": "CO", "questions": 40, "duree": 40, "ordre": 2,
-          "format": ["Questions 1 à 4 : conversations à associer à un dessin", "Questions 5 à 20 : annonces publiques, messages sur répondeur, micros-trottoirs", "Questions 21 à 30 : chroniques radio, interviews, reportages", "Questions 31 à 40 : documents audio de la vie quotidienne"],
-          "parties": [], "estimation": null
+          "format": ["Questions 1 à 4 : conversations à associer à une image", "Questions 5 à 20 : annonces publiques, messages sur répondeur, micros-trottoirs", "Questions 21 à 30 : chroniques radio, interviews, reportages", "Questions 31 à 40 : documents audio de la vie quotidienne"],
+          "choix": "ABCD", "ecoutes": 1,
+          "consigne": "Écoutez le document (une seule écoute), puis choisissez la seule bonne réponse.",
+          "parties": [
+            { "numero": 1, "titre": "Section A", "detail": "Questions 1 à 4 : quelle image correspond à la conversation", "questions": 4, "consigne": "Écoutez la conversation, puis choisissez l'image qui lui correspond (les images sont décrites en quelques mots)." },
+            { "numero": 2, "titre": "Section B", "detail": "Questions 5 à 20 : annonces, messages, micros-trottoirs", "questions": 16 },
+            { "numero": 3, "titre": "Section C", "detail": "Questions 21 à 30 : chroniques, interviews, reportages", "questions": 10 },
+            { "numero": 4, "titre": "Section D", "detail": "Questions 31 à 40 : documents de la vie quotidienne", "questions": 10 }
+          ],
+          "estimation": { "type": "echelle", "min": 100, "max": 699, "marge": 30, "hasard": 0.25 }
         },
         {
           "code": "EE", "nom": "Expression écrite", "competence": "EE", "questions": 2, "duree": 60, "ordre": 3,
-          "format": ["Section A (25 minutes) : écrire la suite d'un article de fait divers, 80 mots minimum", "Section B (35 minutes) : lettre au journal pour donner son point de vue, 200 mots minimum, au moins 3 arguments"],
-          "parties": [], "estimation": null
+          "format": ["Section A (25 minutes) : écrire la suite d'un article de presse (fait divers), 80 mots minimum, en plusieurs paragraphes", "Section B (35 minutes) : lettre au journal pour donner son point de vue sur une affirmation, 200 mots minimum, au moins 3 arguments"],
+          "production": "ecrit",
+          "consigne": "Deux textes, en 60 minutes en tout (25 minutes conseillées pour la section A, 35 pour la section B).",
+          "parties": [
+            { "numero": 1, "titre": "Section A", "detail": "Suite d'un fait divers, 80 mots minimum", "questions": 1, "mots": { "min": 80, "max": 0 } },
+            { "numero": 2, "titre": "Section B", "detail": "Lettre au journal, 200 mots minimum, 3 arguments", "questions": 1, "mots": { "min": 200, "max": 0 } }
+          ],
+          "notation": { "type": "tef", "texte": "Niveau du CECRL donné par la grille, puis score estimé sur 699 et niveau NCLC (table de la CCI)." },
+          "criteres": [
+            { "nom": "Qualité et efficacité du texte", "description": "Respect de la situation, organisation, clarté de l'information ou de l'argumentation, capacité à développer, nuancer et préciser." },
+            { "nom": "Richesse et maîtrise de la langue", "description": "Lexique, syntaxe, temps et modes, orthographe." }
+          ],
+          "estimation": null
         },
         {
           "code": "EO", "nom": "Expression orale", "competence": "EO", "questions": 2, "duree": 15, "ordre": 4,
-          "format": ["Section A (5 minutes) : téléphoner pour obtenir des renseignements à partir d'une annonce, registre formel", "Section B (10 minutes) : présenter une annonce à un ami et le convaincre, registre familier"],
-          "parties": [], "estimation": null
+          "format": ["Section A (5 minutes) : à partir d'une annonce, téléphoner pour obtenir des renseignements : poser une dizaine de questions, registre formel", "Section B (10 minutes) : présenter une annonce à un ami et le convaincre d'y participer, registre familier ; l'examinateur joue l'ami et réagit"],
+          "production": "oral",
+          "consigne": "Deux jeux de rôles avec un examinateur, enregistrés. Ici, l'examinateur est une intelligence artificielle : elle joue son rôle, vous répond et vous note sur la grille officielle.",
+          "parties": [
+            { "numero": 1, "titre": "Section A", "detail": "Obtenir des renseignements au téléphone (5 minutes, vouvoiement)", "questions": 1, "mode": "dialogue", "parole": 300, "preparation": 0 },
+            { "numero": 2, "titre": "Section B", "detail": "Convaincre un ami (10 minutes, tutoiement)", "questions": 1, "mode": "dialogue", "parole": 600, "preparation": 0 }
+          ],
+          "notation": { "type": "tef", "texte": "Niveau du CECRL donné par la grille, puis score estimé sur 699 et niveau NCLC (table de la CCI)." },
+          "criteres": [
+            { "nom": "Qualité et efficacité du discours", "description": "S'informer, faire préciser, présenter, développer, tenir une conversation formelle puis informelle, réactions adaptées et naturelles." },
+            { "nom": "Richesse et maîtrise de la langue", "description": "Lexique, syntaxe (la prononciation n'est pas jugée ici : seule la transcription de votre voix est lue)." }
+          ],
+          "estimation": null
         }
       ],
       "liens": [
@@ -163,7 +246,7 @@
       "nomComplet": "Test de connaissance du français, tout public",
       "organisme": "France Éducation international",
       "langue": "fr",
-      "pays": ["FR", "BE", "LU"],
+      "pays": ["FR", "BE", "LU", "CH", "MA"],
       "ordre": 3,
       "niveaux": "Un seul test, de A1 à C2. Il sert surtout aux études en France, au travail et aux raisons personnelles.",
       "dureeTotale": "1 heure 25 pour les épreuves obligatoires",
@@ -181,27 +264,80 @@
       "epreuves": [
         {
           "code": "CO", "nom": "Compréhension orale", "competence": "CO", "questions": 29, "duree": 25, "ordre": 1,
-          "format": ["29 questions à 4 choix, une seule bonne réponse"], "parties": [], "estimation": null
+          "format": ["29 questions à 4 choix, une seule bonne réponse", "Une seule écoute, du plus facile au plus difficile"],
+          "partiesMaison": true, "progressif": true, "choix": "ABCD", "ecoutes": 1,
+          "niveaux": { "A1": 3, "A2": 5, "B1": 7, "B2": 7, "C1": 4, "C2": 3 },
+          "consigne": "Écoutez le document (une seule écoute), puis choisissez la seule bonne réponse.",
+          "parties": [
+            { "numero": 1, "titre": "Questions 1 à 8", "detail": "Niveaux A1 et A2", "questions": 8 },
+            { "numero": 2, "titre": "Questions 9 à 15", "detail": "Niveau B1", "questions": 7 },
+            { "numero": 3, "titre": "Questions 16 à 22", "detail": "Niveau B2", "questions": 7 },
+            { "numero": 4, "titre": "Questions 23 à 29", "detail": "Niveaux C1 et C2", "questions": 7 }
+          ],
+          "estimation": { "type": "echelle", "min": 100, "max": 699, "marge": 30, "hasard": 0.25 }
         },
         {
           "code": "MSL", "nom": "Maîtrise des structures de la langue", "competence": "LANGUE", "questions": 18, "duree": 15, "ordre": 2,
           "format": ["18 questions à 4 choix : choisir le mot ou la forme correcte, repérer l'équivalent d'une expression, choisir la formulation adaptée à la situation"],
-          "parties": [], "estimation": { "type": "echelle", "min": 100, "max": 699, "marge": 30, "hasard": 0.25 }
+          "partiesMaison": true, "progressif": true, "choix": "ABCD",
+          "niveaux": { "A1": 2, "A2": 3, "B1": 4, "B2": 4, "C1": 3, "C2": 2 },
+          "consigne": "Choisissez la seule bonne réponse.",
+          "parties": [
+            { "numero": 1, "titre": "Questions 1 à 5", "detail": "Niveaux A1 et A2", "questions": 5 },
+            { "numero": 2, "titre": "Questions 6 à 13", "detail": "Niveaux B1 et B2", "questions": 8 },
+            { "numero": 3, "titre": "Questions 14 à 18", "detail": "Niveaux C1 et C2", "questions": 5 }
+          ],
+          "estimation": { "type": "echelle", "min": 100, "max": 699, "marge": 30, "hasard": 0.25 }
         },
         {
           "code": "CE", "nom": "Compréhension écrite", "competence": "CE", "questions": 29, "duree": 45, "ordre": 3,
-          "format": ["29 questions à 4 choix, une seule bonne réponse"],
-          "parties": [], "estimation": { "type": "echelle", "min": 100, "max": 699, "marge": 30, "hasard": 0.25 }
+          "format": ["29 questions à 4 choix, une seule bonne réponse", "Du plus facile au plus difficile"],
+          "partiesMaison": true, "progressif": true, "choix": "ABCD",
+          "niveaux": { "A1": 3, "A2": 5, "B1": 7, "B2": 7, "C1": 4, "C2": 3 },
+          "consigne": "Lisez le document, puis choisissez la seule bonne réponse.",
+          "parties": [
+            { "numero": 1, "titre": "Questions 1 à 8", "detail": "Niveaux A1 et A2", "questions": 8 },
+            { "numero": 2, "titre": "Questions 9 à 15", "detail": "Niveau B1", "questions": 7 },
+            { "numero": 3, "titre": "Questions 16 à 22", "detail": "Niveau B2", "questions": 7 },
+            { "numero": 4, "titre": "Questions 23 à 29", "detail": "Niveaux C1 et C2", "questions": 7 }
+          ],
+          "estimation": { "type": "echelle", "min": 100, "max": 699, "marge": 30, "hasard": 0.25 }
         },
         {
           "code": "EE", "nom": "Expression écrite (facultative)", "competence": "EE", "questions": 3, "duree": 60, "ordre": 4,
           "format": ["Tâche 1 : message, 60 à 120 mots", "Tâche 2 : article, courrier ou note avec récit et opinion, 120 à 150 mots", "Tâche 3 : comparer deux points de vue et donner son avis, 120 à 180 mots"],
-          "parties": [], "estimation": null
+          "production": "ecrit",
+          "consigne": "Les 3 tâches se font dans l'ordre, en 60 minutes en tout.",
+          "parties": [
+            { "numero": 1, "titre": "Tâche 1", "detail": "Message de 60 à 120 mots", "questions": 1, "mots": { "min": 60, "max": 120 } },
+            { "numero": 2, "titre": "Tâche 2", "detail": "Article, courrier ou note de 120 à 150 mots", "questions": 1, "mots": { "min": 120, "max": 150 } },
+            { "numero": 3, "titre": "Tâche 3", "detail": "Deux points de vue puis votre avis, 120 à 180 mots", "questions": 1, "mots": { "min": 120, "max": 180 } }
+          ],
+          "notation": { "type": "sur20", "texte": "Note sur 20 pour l'ensemble des 3 tâches, puis niveau du CECRL." },
+          "criteres": [
+            { "nom": "Linguistique", "description": "Étendue du vocabulaire, grammaire, orthographe, construction des phrases." },
+            { "nom": "Pragmatique", "description": "Cohérence, enchaînement et développement des idées, respect de la tâche et du nombre de mots." },
+            { "nom": "Sociolinguistique", "description": "Texte adapté à la situation et au destinataire (registre, formules)." }
+          ],
+          "estimation": null
         },
         {
           "code": "EO", "nom": "Expression orale (facultative)", "competence": "EO", "questions": 3, "duree": 12, "ordre": 5,
           "format": ["Tâche 1 : entretien dirigé (2 minutes)", "Tâche 2 : interaction avec 2 minutes de préparation (5 minutes 30 en tout)", "Tâche 3 : point de vue (4 minutes 30)"],
-          "parties": [], "estimation": null
+          "production": "oral",
+          "consigne": "Face à face avec un examinateur, enregistré. Ici, l'examinateur est une intelligence artificielle : elle vous écoute, vous répond et vous note sur la grille officielle.",
+          "parties": [
+            { "numero": 1, "titre": "Tâche 1", "detail": "Entretien dirigé : parler de vous (2 minutes)", "questions": 1, "mode": "dialogue", "parole": 120, "preparation": 0 },
+            { "numero": 2, "titre": "Tâche 2", "detail": "Obtenir des informations en posant des questions (2 minutes de préparation, 3 minutes 30 d'échange)", "questions": 1, "mode": "dialogue", "parole": 210, "preparation": 120 },
+            { "numero": 3, "titre": "Tâche 3", "detail": "Défendre un point de vue (4 minutes 30)", "questions": 1, "mode": "oral", "parole": 270, "preparation": 0 }
+          ],
+          "notation": { "type": "sur20", "texte": "Note sur 20 pour l'ensemble des 3 tâches, puis niveau du CECRL." },
+          "criteres": [
+            { "nom": "Linguistique", "description": "Vocabulaire, grammaire, aisance (la prononciation n'est pas jugée ici : seule la transcription de votre voix est lue)." },
+            { "nom": "Pragmatique", "description": "Interaction, structure du discours, cohérence, réponses complètes." },
+            { "nom": "Sociolinguistique", "description": "Adaptation à la situation et à l'interlocuteur (vouvoiement, formules)." }
+          ],
+          "estimation": null
         }
       ],
       "liens": [
@@ -228,27 +364,62 @@
         {
           "code": "HOEREN", "nom": "Hören (compréhension orale)", "competence": "CO", "questions": 15, "duree": 20, "ordre": 1,
           "format": ["Teil 1 : 6 questions à 3 choix sur de courts dialogues, 2 écoutes", "Teil 2 : 4 vrai ou faux sur des annonces, 1 seule écoute", "Teil 3 : 5 questions à 3 choix sur des messages, 2 écoutes"],
-          "parties": [], "estimation": null
+          "parties": [
+            { "numero": 1, "titre": "Teil 1", "detail": "Courts dialogues : a, b ou c (2 écoutes)", "questions": 6, "choix": "abc", "ecoutes": 2, "consigne": "Was ist richtig? Kreuzen Sie an: a, b oder c. Sie hören jeden Text zweimal. (Écoutez deux fois, puis choisissez a, b ou c.)" },
+            { "numero": 2, "titre": "Teil 2", "detail": "Annonces : richtig ou falsch (1 écoute)", "questions": 4, "choix": "RF", "ecoutes": 1, "consigne": "Richtig oder falsch? Sie hören jeden Text einmal. (Une seule écoute : la phrase est-elle juste ou fausse ?)" },
+            { "numero": 3, "titre": "Teil 3", "detail": "Messages : a, b ou c (2 écoutes)", "questions": 5, "choix": "abc", "ecoutes": 2, "consigne": "Was ist richtig? Kreuzen Sie an: a, b oder c. Sie hören jeden Text zweimal. (Écoutez deux fois, puis choisissez a, b ou c.)" }
+          ],
+          "estimation": { "type": "points", "coefficient": 1.66, "seuil": 0.6, "niveau": "A1" }
         },
         {
           "code": "LESEN", "nom": "Lesen (compréhension écrite)", "competence": "CE", "questions": 15, "duree": 25, "ordre": 2,
-          "format": ["Teil 1 : 5 vrai ou faux sur deux courts messages", "Teil 2 : 5 questions à 2 choix (a ou b) : quelle annonce ou quel site répond au besoin", "Teil 3 : 5 vrai ou faux sur des panneaux et des affiches"],
+          "format": ["Teil 1 : 5 vrai ou faux sur deux courts messages", "Teil 2 : 5 questions à 2 choix (a ou b) : quelle annonce ou quel site répond au besoin", "Teil 3 : 5 vrai ou faux sur des panneaux et affiches"],
           "parties": [
-            { "numero": 1, "titre": "Teil 1", "detail": "Deux courts messages : richtig ou falsch", "questions": 5, "consigne": "Lesen Sie den Text und die Aussage. Richtig oder falsch? (Lisez le texte et la phrase : est-elle juste ou fausse ?)" },
-            { "numero": 2, "titre": "Teil 2", "detail": "Quelle annonce répond au besoin : a ou b", "questions": 5, "consigne": "Lesen Sie die Aufgabe und die zwei Anzeigen. Wo finden Sie die Information: a oder b? (Lisez la situation et les deux annonces : laquelle répond au besoin ?)" },
-            { "numero": 3, "titre": "Teil 3", "detail": "Panneaux et affiches : richtig ou falsch", "questions": 5, "consigne": "Lesen Sie das Schild und die Aussage. Richtig oder falsch? (Lisez le panneau et la phrase : est-elle juste ou fausse ?)" }
+            { "numero": 1, "titre": "Teil 1", "detail": "Deux courts messages : richtig ou falsch", "questions": 5, "choix": "RF", "consigne": "Lesen Sie den Text und die Aussage. Richtig oder falsch? (Lisez le texte et la phrase : est-elle juste ou fausse ?)" },
+            { "numero": 2, "titre": "Teil 2", "detail": "Quelle annonce répond au besoin : a ou b", "questions": 5, "choix": "ab", "consigne": "Lesen Sie die Aufgabe und die zwei Anzeigen. Wo finden Sie die Information: a oder b? (Lisez la situation et les deux annonces : laquelle répond au besoin ?)" },
+            { "numero": 3, "titre": "Teil 3", "detail": "Panneaux et affiches : richtig ou falsch", "questions": 5, "choix": "RF", "consigne": "Lesen Sie das Schild und die Aussage. Richtig oder falsch? (Lisez le panneau et la phrase : est-elle juste ou fausse ?)" }
           ],
           "estimation": { "type": "points", "coefficient": 1.66, "seuil": 0.6, "niveau": "A1" }
         },
         {
           "code": "SCHREIBEN", "nom": "Schreiben (expression écrite)", "competence": "EE", "questions": 2, "duree": 20, "ordre": 3,
           "format": ["Teil 1 : remplir un formulaire (5 informations manquantes)", "Teil 2 : court message personnel d'environ 30 mots sur 3 points imposés"],
-          "parties": [], "estimation": null
+          "production": "ecrit",
+          "consigne": "Deux tâches, en 20 minutes.",
+          "parties": [
+            { "numero": 1, "titre": "Teil 1", "detail": "Formulaire : 5 informations à écrire", "questions": 1, "formulaire": true },
+            { "numero": 2, "titre": "Teil 2", "detail": "Message d'environ 30 mots sur 3 points", "questions": 1, "mots": { "min": 20, "max": 50 } }
+          ],
+          "notation": {
+            "type": "goethe", "coefficient": 1.66, "seuil": 0.6, "niveau": "A1",
+            "texte": "Teil 1 : 1 point par information juste (5 points). Teil 2 : 3 points par point imposé traité (1,5 s'il l'est en partie), plus 1 point pour la forme du message (formule d'appel et de fin). Total multiplié par 1,66.",
+            "taches": [
+              { "numero": 1, "criteres": [{ "nom": "Informations du formulaire", "points": [5, 4, 3, 2, 1, 0], "echelle": "nombre" }] },
+              { "numero": 2, "criteres": [{ "nom": "Point 1", "points": [3, 1.5, 0] }, { "nom": "Point 2", "points": [3, 1.5, 0] }, { "nom": "Point 3", "points": [3, 1.5, 0] }, { "nom": "Forme du message (appel, fin)", "points": [1, 0.5, 0] }] }
+            ]
+          },
+          "estimation": null
         },
         {
           "code": "SPRECHEN", "nom": "Sprechen (expression orale)", "competence": "EO", "questions": 3, "duree": 15, "ordre": 4,
-          "format": ["Teil 1 : se présenter, puis épeler un mot et dire un numéro", "Teil 2 : poser une question et répondre sur 2 thèmes du quotidien", "Teil 3 : formuler une demande et y répondre"],
-          "parties": [], "estimation": null
+          "format": ["Teil 1 : se présenter, puis épeler un mot et dire un numéro", "Teil 2 : poser une question et répondre sur 2 thèmes du quotidien, à partir de cartes-mots", "Teil 3 : formuler une demande et y répondre, à partir de cartes-images"],
+          "production": "oral",
+          "consigne": "À l'examen, l'oral se passe en groupe. Ici, l'examinateur et le partenaire sont une intelligence artificielle : elle vous écoute, vous répond et vous note sur la grille officielle.",
+          "parties": [
+            { "numero": 1, "titre": "Teil 1", "detail": "Se présenter, épeler, dire un numéro", "questions": 1, "mode": "dialogue", "parole": 90, "preparation": 0 },
+            { "numero": 2, "titre": "Teil 2", "detail": "Poser une question et répondre (cartes-mots)", "questions": 1, "mode": "dialogue", "parole": 120, "preparation": 0 },
+            { "numero": 3, "titre": "Teil 3", "detail": "Faire une demande et répondre (cartes-images)", "questions": 1, "mode": "dialogue", "parole": 120, "preparation": 0 }
+          ],
+          "notation": {
+            "type": "goethe", "coefficient": 1.66, "seuil": 0.6, "niveau": "A1",
+            "texte": "Pour chaque tâche : tous les points si elle est réussie et compréhensible, la moitié si elle l'est en partie, 0 sinon. Total multiplié par 1,66. (Répartition des 15 points entre les tâches : 3, 6 et 6, à relire dans le règlement officiel.)",
+            "taches": [
+              { "numero": 1, "criteres": [{ "nom": "Présentation, mot épelé, numéro", "points": [3, 1.5, 0] }] },
+              { "numero": 2, "criteres": [{ "nom": "Questions posées", "points": [3, 1.5, 0] }, { "nom": "Réponses données", "points": [3, 1.5, 0] }] },
+              { "numero": 3, "criteres": [{ "nom": "Demandes formulées", "points": [3, 1.5, 0] }, { "nom": "Réactions aux demandes", "points": [3, 1.5, 0] }] }
+            ]
+          },
+          "estimation": null
         }
       ],
       "liens": [
@@ -275,22 +446,64 @@
         {
           "code": "LESEN", "nom": "Lesen (compréhension écrite)", "competence": "CE", "questions": 20, "duree": 30, "ordre": 1,
           "format": ["Teil 1 : 5 questions à 3 choix sur un article de presse", "Teil 2 : 5 questions à 3 choix sur un panneau d'information ou un programme", "Teil 3 : 5 questions à 3 choix sur un courriel", "Teil 4 : 5 associations : quelle annonce convient à quelle personne"],
-          "parties": [], "estimation": { "type": "points", "coefficient": 1.25, "seuil": 0.6, "niveau": "A2" }
+          "parties": [
+            { "numero": 1, "titre": "Teil 1", "detail": "Article de presse : a, b ou c", "questions": 5, "choix": "abc", "consigne": "Lesen Sie den Text und die Aufgaben. Wählen Sie die richtige Lösung a, b oder c." },
+            { "numero": 2, "titre": "Teil 2", "detail": "Panneau d'information ou programme : a, b ou c", "questions": 5, "choix": "abc", "consigne": "Lesen Sie die Informationstafel und die Aufgaben. Wählen Sie die richtige Lösung a, b oder c." },
+            { "numero": 3, "titre": "Teil 3", "detail": "Courriel : a, b ou c", "questions": 5, "choix": "abc", "consigne": "Lesen Sie die E-Mail und die Aufgaben. Wählen Sie die richtige Lösung a, b oder c." },
+            { "numero": 4, "titre": "Teil 4", "detail": "Quelle annonce pour quelle personne", "questions": 5, "choix": "liste", "consigne": "Fünf Personen suchen im Internet. Welche Anzeige passt zu welcher Person? Für eine Person gibt es keine passende Anzeige: Wählen Sie dann « x »." }
+          ],
+          "estimation": { "type": "points", "coefficient": 1.25, "seuil": 0.6, "niveau": "A2" }
         },
         {
           "code": "HOEREN", "nom": "Hören (compréhension orale)", "competence": "CO", "questions": 20, "duree": 30, "ordre": 2,
-          "format": ["Teil 1 : 5 questions à 3 choix sur 5 textes courts, 2 écoutes", "Teil 2 : 5 associations d'une image à ce qui est dit, 1 écoute", "Teil 3 : 5 questions à 3 choix sur 5 courts dialogues, 1 écoute", "Teil 4 : 5 oui ou non sur une interview de radio, 2 écoutes"],
-          "parties": [], "estimation": null
+          "format": ["Teil 1 : 5 questions à 3 choix sur 5 textes courts (radio, répondeur, annonces), 2 écoutes", "Teil 2 : 5 associations entre une image et ce qui est dit dans une conversation, 1 écoute", "Teil 3 : 5 questions à 3 choix sur 5 courts dialogues, 1 écoute", "Teil 4 : 5 oui ou non sur une interview de radio, 2 écoutes"],
+          "parties": [
+            { "numero": 1, "titre": "Teil 1", "detail": "Textes courts : a, b ou c (2 écoutes)", "questions": 5, "choix": "abc", "ecoutes": 2, "consigne": "Sie hören fünf kurze Texte. Sie hören jeden Text zweimal. Wählen Sie die richtige Lösung a, b oder c." },
+            { "numero": 2, "titre": "Teil 2", "detail": "Conversation : quelle image pour chaque personne (1 écoute)", "questions": 5, "choix": "liste", "ecoutes": 1, "consigne": "Sie hören ein Gespräch. Sie hören den Text einmal. Was passt zu wem? Wählen Sie für jede Aufgabe ein passendes Bild (les images sont décrites en quelques mots)." },
+            { "numero": 3, "titre": "Teil 3", "detail": "Courts dialogues : a, b ou c (1 écoute)", "questions": 5, "choix": "abc", "ecoutes": 1, "consigne": "Sie hören fünf kurze Gespräche. Sie hören jeden Text einmal. Wählen Sie die richtige Lösung a, b oder c." },
+            { "numero": 4, "titre": "Teil 4", "detail": "Interview de radio : ja ou nein (2 écoutes)", "questions": 5, "choix": "JN", "ecoutes": 2, "consigne": "Sie hören ein Interview. Sie hören den Text zweimal. Wählen Sie: Ja oder Nein." }
+          ],
+          "estimation": { "type": "points", "coefficient": 1.25, "seuil": 0.6, "niveau": "A2" }
         },
         {
           "code": "SCHREIBEN", "nom": "Schreiben (expression écrite)", "competence": "EE", "questions": 2, "duree": 30, "ordre": 3,
           "format": ["Teil 1 : SMS à un proche, 20 à 30 mots, 3 points à traiter", "Teil 2 : courriel semi-officiel, 30 à 40 mots, 3 points à traiter"],
-          "parties": [], "estimation": null
+          "production": "ecrit",
+          "consigne": "Deux textes, en 30 minutes.",
+          "parties": [
+            { "numero": 1, "titre": "Teil 1", "detail": "SMS de 20 à 30 mots, 3 points", "questions": 1, "mots": { "min": 20, "max": 30 } },
+            { "numero": 2, "titre": "Teil 2", "detail": "Courriel de 30 à 40 mots, 3 points", "questions": 1, "mots": { "min": 30, "max": 40 } }
+          ],
+          "notation": {
+            "type": "goethe", "coefficient": 1.25, "seuil": 0.6, "niveau": "A2",
+            "texte": "Pour chaque texte, deux critères notés A, B, C, D ou E (5 ; 3,5 ; 2 ; 0,5 ; 0 point) : la tâche et la langue. Moins de la moitié des mots demandés ou hors sujet = 0 pour le texte. 20 points multipliés par 1,25.",
+            "taches": [
+              { "numero": 1, "criteres": [{ "nom": "Erfüllung (la tâche)", "points": [5, 3.5, 2, 0.5, 0] }, { "nom": "Sprache (la langue)", "points": [5, 3.5, 2, 0.5, 0] }] },
+              { "numero": 2, "criteres": [{ "nom": "Erfüllung (la tâche)", "points": [5, 3.5, 2, 0.5, 0] }, { "nom": "Sprache (la langue)", "points": [5, 3.5, 2, 0.5, 0] }] }
+            ]
+          },
+          "estimation": null
         },
         {
           "code": "SPRECHEN", "nom": "Sprechen (expression orale)", "competence": "EO", "questions": 3, "duree": 15, "ordre": 4,
           "format": ["Teil 1 : se poser des questions à deux à partir de cartes-mots", "Teil 2 : parler de sa vie à partir d'une carte, puis questions de l'examinateur", "Teil 3 : organiser une activité à deux"],
-          "parties": [], "estimation": null
+          "production": "oral",
+          "consigne": "À l'examen, l'oral se passe à deux. Ici, l'examinateur et le partenaire sont une intelligence artificielle : elle vous écoute, vous répond et vous note sur la grille officielle.",
+          "parties": [
+            { "numero": 1, "titre": "Teil 1", "detail": "Questions et réponses à partir de cartes-mots", "questions": 1, "mode": "dialogue", "parole": 120, "preparation": 0 },
+            { "numero": 2, "titre": "Teil 2", "detail": "Parler de sa vie, puis répondre aux questions", "questions": 1, "mode": "dialogue", "parole": 150, "preparation": 0 },
+            { "numero": 3, "titre": "Teil 3", "detail": "Organiser quelque chose ensemble", "questions": 1, "mode": "dialogue", "parole": 180, "preparation": 0 }
+          ],
+          "notation": {
+            "type": "goethe", "coefficient": 1.25, "seuil": 0.6, "niveau": "A2",
+            "texte": "Oral sur 25 points. Répartition entre les tâches établie par Smart TRAVEL (le règlement détaillé n'a pas été relu) : 4, 8 et 4 points, plus 4 points d'aisance, puis multipliés par 1,25.",
+            "taches": [
+              { "numero": 1, "criteres": [{ "nom": "Questions et réponses", "points": [4, 3, 2, 1, 0] }] },
+              { "numero": 2, "criteres": [{ "nom": "Parler de sa vie", "points": [4, 3, 2, 1, 0] }, { "nom": "Réponses aux questions", "points": [4, 3, 2, 1, 0] }] },
+              { "numero": 3, "criteres": [{ "nom": "Organiser ensemble", "points": [4, 3, 2, 1, 0] }, { "nom": "Aisance et langue sur l'ensemble", "points": [4, 3, 2, 1, 0] }] }
+            ]
+          },
+          "estimation": null
         }
       ],
       "liens": [
@@ -316,22 +529,67 @@
         {
           "code": "LESEN", "nom": "Lesen (compréhension écrite)", "competence": "CE", "questions": 30, "duree": 65, "ordre": 1,
           "format": ["Teil 1 : 6 vrai ou faux sur un blog ou un courriel", "Teil 2 : 6 questions à 3 choix sur deux articles de presse", "Teil 3 : 7 associations : quelle annonce convient à quelle situation", "Teil 4 : 7 oui ou non : la personne est-elle pour ou contre", "Teil 5 : 4 questions à 3 choix sur un règlement ou un mode d'emploi"],
-          "parties": [], "estimation": null
+          "parties": [
+            { "numero": 1, "titre": "Teil 1", "detail": "Blog ou courriel : richtig ou falsch (10 minutes)", "questions": 6, "choix": "RF", "consigne": "Lesen Sie den Text. Sind die Aussagen richtig oder falsch?" },
+            { "numero": 2, "titre": "Teil 2", "detail": "Deux articles de presse : a, b ou c (20 minutes)", "questions": 6, "choix": "abc", "consigne": "Lesen Sie den Text und die Aufgaben. Wählen Sie die richtige Lösung a, b oder c." },
+            { "numero": 3, "titre": "Teil 3", "detail": "Quelle annonce pour quelle situation (10 minutes)", "questions": 7, "choix": "liste", "consigne": "Lesen Sie die Situationen und die Anzeigen. Welche Anzeige passt zu welcher Situation? Für eine Situation gibt es keine passende Anzeige: Wählen Sie dann « 0 »." },
+            { "numero": 4, "titre": "Teil 4", "detail": "Avis de lecteurs : pour (ja) ou contre (nein) (15 minutes)", "questions": 7, "choix": "JN", "consigne": "Lesen Sie die Texte. Ist die Person für das Thema? Wählen Sie Ja oder Nein." },
+            { "numero": 5, "titre": "Teil 5", "detail": "Règlement ou mode d'emploi : a, b ou c (10 minutes)", "questions": 4, "choix": "abc", "consigne": "Lesen Sie die Aufgaben und den Text. Wählen Sie die richtige Lösung a, b oder c." }
+          ],
+          "estimation": { "type": "points", "sur": 100, "seuil": 0.6, "niveau": "B1" }
         },
         {
           "code": "HOEREN", "nom": "Hören (compréhension orale)", "competence": "CO", "questions": 30, "duree": 40, "ordre": 2,
-          "format": ["Teil 1 : 5 textes courts, 2 questions chacun, 2 écoutes", "Teil 2 : 5 questions à 3 choix sur un exposé ou une visite guidée, 1 écoute", "Teil 3 : 7 vrai ou faux sur une conversation, 1 écoute", "Teil 4 : 8 associations « qui dit quoi » dans un débat de radio, 2 écoutes"],
-          "parties": [], "estimation": null
+          "format": ["Teil 1 : 5 textes courts, 2 questions chacun (1 vrai ou faux + 1 question à 3 choix), 2 écoutes", "Teil 2 : 5 questions à 3 choix sur un exposé ou une visite guidée, 1 écoute", "Teil 3 : 7 vrai ou faux sur une conversation, 1 écoute", "Teil 4 : 8 associations « qui dit quoi » dans un débat de radio, 2 écoutes"],
+          "parties": [
+            { "numero": 1, "titre": "Teil 1", "detail": "5 textes courts, 2 questions chacun (2 écoutes)", "questions": 10, "choix": "melange", "ecoutes": 2, "consigne": "Sie hören fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben." },
+            { "numero": 2, "titre": "Teil 2", "detail": "Exposé ou visite guidée : a, b ou c (1 écoute)", "questions": 5, "choix": "abc", "ecoutes": 1, "consigne": "Sie hören einen Text. Sie hören den Text einmal. Wählen Sie die richtige Lösung a, b oder c." },
+            { "numero": 3, "titre": "Teil 3", "detail": "Conversation : richtig ou falsch (1 écoute)", "questions": 7, "choix": "RF", "ecoutes": 1, "consigne": "Sie hören ein Gespräch. Sie hören das Gespräch einmal. Sind die Aussagen richtig oder falsch?" },
+            { "numero": 4, "titre": "Teil 4", "detail": "Débat de radio : qui dit quoi (2 écoutes)", "questions": 8, "choix": "abc", "ecoutes": 2, "consigne": "Sie hören eine Diskussion. Sie hören die Diskussion zweimal. Wer sagt was? (a, b ou c : les trois personnes sont présentées au début.)" }
+          ],
+          "estimation": { "type": "points", "sur": 100, "seuil": 0.6, "niveau": "B1" }
         },
         {
           "code": "SCHREIBEN", "nom": "Schreiben (expression écrite)", "competence": "EE", "questions": 3, "duree": 60, "ordre": 3,
-          "format": ["Aufgabe 1 : courriel personnel, environ 80 mots, 3 points à traiter", "Aufgabe 2 : donner son opinion dans un forum, environ 80 mots", "Aufgabe 3 : courriel formel (s'excuser, demander), environ 40 mots"],
-          "parties": [], "estimation": null
+          "format": ["Aufgabe 1 : courriel personnel, environ 80 mots, 3 points à traiter (20 minutes)", "Aufgabe 2 : donner son opinion dans un forum, environ 80 mots (25 minutes)", "Aufgabe 3 : courriel formel (s'excuser, demander), environ 40 mots (15 minutes)"],
+          "production": "ecrit",
+          "consigne": "Trois textes, en 60 minutes en tout.",
+          "parties": [
+            { "numero": 1, "titre": "Aufgabe 1", "detail": "Courriel personnel, environ 80 mots", "questions": 1, "mots": { "min": 60, "max": 110 } },
+            { "numero": 2, "titre": "Aufgabe 2", "detail": "Avis dans un forum, environ 80 mots", "questions": 1, "mots": { "min": 60, "max": 110 } },
+            { "numero": 3, "titre": "Aufgabe 3", "detail": "Courriel formel, environ 40 mots", "questions": 1, "mots": { "min": 30, "max": 60 } }
+          ],
+          "notation": {
+            "type": "goethe", "sur": 100, "seuil": 0.6, "niveau": "B1",
+            "texte": "Chaque texte est noté de A à E sur 4 critères : Erfüllung, Kohärenz, Wortschatz, Strukturen. Aufgaben 1 et 2 : 40 points chacune ; Aufgabe 3 : 20 points. Si « Erfüllung » vaut E, le texte vaut 0.",
+            "taches": [
+              { "numero": 1, "criteres": [{ "nom": "Erfüllung", "points": [10, 7.5, 5, 2.5, 0] }, { "nom": "Kohärenz", "points": [10, 7.5, 5, 2.5, 0] }, { "nom": "Wortschatz", "points": [10, 7.5, 5, 2.5, 0] }, { "nom": "Strukturen", "points": [10, 7.5, 5, 2.5, 0] }] },
+              { "numero": 2, "criteres": [{ "nom": "Erfüllung", "points": [10, 7.5, 5, 2.5, 0] }, { "nom": "Kohärenz", "points": [10, 7.5, 5, 2.5, 0] }, { "nom": "Wortschatz", "points": [10, 7.5, 5, 2.5, 0] }, { "nom": "Strukturen", "points": [10, 7.5, 5, 2.5, 0] }] },
+              { "numero": 3, "criteres": [{ "nom": "Erfüllung", "points": [5, 3.75, 2.5, 1.25, 0] }, { "nom": "Kohärenz", "points": [5, 3.75, 2.5, 1.25, 0] }, { "nom": "Wortschatz", "points": [5, 3.75, 2.5, 1.25, 0] }, { "nom": "Strukturen", "points": [5, 3.75, 2.5, 1.25, 0] }] }
+            ]
+          },
+          "estimation": null
         },
         {
           "code": "SPRECHEN", "nom": "Sprechen (expression orale)", "competence": "EO", "questions": 3, "duree": 15, "ordre": 4,
-          "format": ["Teil 1 : organiser quelque chose à deux à partir de 4 points donnés", "Teil 2 : présenter un thème à l'aide de 5 diapositives imposées", "Teil 3 : réagir à l'exposé de l'autre et poser une question"],
-          "parties": [], "estimation": null
+          "format": ["Teil 1 : organiser quelque chose à deux à partir de 4 points donnés (environ 3 minutes)", "Teil 2 : présenter un thème à l'aide de 5 diapositives imposées (environ 3 minutes)", "Teil 3 : réagir à l'exposé de l'autre et poser une question (environ 2 minutes)"],
+          "production": "oral",
+          "consigne": "À l'examen, l'oral se passe à deux. Ici, le partenaire est une intelligence artificielle : elle vous écoute, vous répond et vous note sur la grille officielle.",
+          "parties": [
+            { "numero": 1, "titre": "Teil 1", "detail": "Organiser quelque chose ensemble (environ 3 minutes)", "questions": 1, "mode": "dialogue", "parole": 180, "preparation": 0 },
+            { "numero": 2, "titre": "Teil 2", "detail": "Présenter un thème en 5 étapes (environ 3 minutes)", "questions": 1, "mode": "oral", "parole": 180, "preparation": 0 },
+            { "numero": 3, "titre": "Teil 3", "detail": "Réagir et répondre aux questions (environ 2 minutes)", "questions": 1, "mode": "dialogue", "parole": 120, "preparation": 0 }
+          ],
+          "notation": {
+            "type": "goethe", "sur": 100, "seuil": 0.6, "niveau": "B1",
+            "texte": "Critères officiels : Erfüllung, Interaktion, Kohärenz, Wortschatz, Strukturen. Répartition des 100 points établie par Smart TRAVEL (le règlement détaillé n'a pas été relu) : 28, 40 et 12 points, plus 20 points pour la langue sur l'ensemble. La prononciation n'est pas jugée ici.",
+            "taches": [
+              { "numero": 1, "criteres": [{ "nom": "Erfüllung", "points": [10, 7.5, 5, 2.5, 0] }, { "nom": "Interaktion", "points": [10, 7.5, 5, 2.5, 0] }, { "nom": "Wortschatz", "points": [8, 6, 4, 2, 0] }] },
+              { "numero": 2, "criteres": [{ "nom": "Erfüllung", "points": [16, 12, 8, 4, 0] }, { "nom": "Kohärenz", "points": [12, 9, 6, 3, 0] }, { "nom": "Strukturen", "points": [12, 9, 6, 3, 0] }] },
+              { "numero": 3, "criteres": [{ "nom": "Erfüllung", "points": [6, 4.5, 3, 1.5, 0] }, { "nom": "Interaktion", "points": [6, 4.5, 3, 1.5, 0] }, { "nom": "Wortschatz et Strukturen sur l'ensemble", "points": [20, 15, 10, 5, 0] }] }
+            ]
+          },
+          "estimation": null
         }
       ],
       "liens": [
@@ -356,23 +614,64 @@
       "epreuves": [
         {
           "code": "LESEN", "nom": "Lesen (compréhension écrite)", "competence": "CE", "questions": 30, "duree": 65, "ordre": 1,
-          "format": ["Teil 1 : 9 associations : quelle personne dit quoi (4 textes d'avis)", "Teil 2 : 6 phrases à replacer dans un article à trous", "Teil 3 : 6 questions à 3 choix sur un article", "Teil 4 : 6 associations entre des titres et des prises de position", "Teil 5 : 3 associations entre des titres et les paragraphes d'un règlement"],
-          "parties": [], "estimation": null
+          "format": ["Teil 1 : 9 associations : quelle personne (4 textes d'avis) dit quoi", "Teil 2 : 6 phrases à replacer dans un article à trous", "Teil 3 : 6 questions à 3 choix sur un article", "Teil 4 : 6 associations entre des prises de position et des titres", "Teil 5 : 3 associations entre des titres et les paragraphes d'un règlement"],
+          "parties": [
+            { "numero": 1, "titre": "Teil 1", "detail": "Qui dit quoi : 4 personnes, 9 affirmations (18 minutes)", "questions": 9, "choix": "liste", "consigne": "Lesen Sie die Texte. Zu welcher Person passen die Aussagen? Die Personen können mehrmals gewählt werden." },
+            { "numero": 2, "titre": "Teil 2", "detail": "Phrases à replacer dans un article (12 minutes)", "questions": 6, "choix": "liste", "consigne": "Lesen Sie den Text. Welcher Satz passt in welche Lücke? Zwei Sätze passen nicht." },
+            { "numero": 3, "titre": "Teil 3", "detail": "Article : a, b ou c (12 minutes)", "questions": 6, "choix": "abc", "consigne": "Lesen Sie den Text und die Aufgaben. Wählen Sie die richtige Lösung a, b oder c." },
+            { "numero": 4, "titre": "Teil 4", "detail": "Prises de position et titres (12 minutes)", "questions": 6, "choix": "liste", "consigne": "Lesen Sie die Meinungen. Welche Überschrift passt zu welchem Text? Zwei Überschriften passen nicht." },
+            { "numero": 5, "titre": "Teil 5", "detail": "Règlement : titres et paragraphes (6 minutes)", "questions": 3, "choix": "liste", "consigne": "Lesen Sie die Überschriften und den Text. Welche Überschrift passt zu welchem Paragraphen?" }
+          ],
+          "estimation": { "type": "points", "sur": 100, "seuil": 0.6, "niveau": "B2" }
         },
         {
           "code": "HOEREN", "nom": "Hören (compréhension orale)", "competence": "CO", "questions": 30, "duree": 40, "ordre": 2,
-          "format": ["Teil 1 : 5 textes courts, 2 questions chacun, 1 écoute", "Teil 2 : 6 questions à 3 choix sur une interview de radio, 2 écoutes", "Teil 3 : 6 associations « qui dit quoi » dans une discussion, 1 écoute", "Teil 4 : 8 questions à 3 choix sur un exposé, 2 écoutes"],
-          "parties": [], "estimation": null
+          "format": ["Teil 1 : 5 textes courts, 2 questions chacun (1 vrai ou faux + 1 question à 3 choix), 1 écoute", "Teil 2 : 6 questions à 3 choix sur une interview de radio, 2 écoutes", "Teil 3 : 6 associations « qui dit quoi » dans une discussion, 1 écoute", "Teil 4 : 8 questions à 3 choix sur un exposé, 2 écoutes"],
+          "parties": [
+            { "numero": 1, "titre": "Teil 1", "detail": "5 textes courts, 2 questions chacun (1 écoute)", "questions": 10, "choix": "melange", "ecoutes": 1, "consigne": "Sie hören fünf kurze Texte. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben." },
+            { "numero": 2, "titre": "Teil 2", "detail": "Interview de radio : a, b ou c (2 écoutes)", "questions": 6, "choix": "abc", "ecoutes": 2, "consigne": "Sie hören ein Interview. Sie hören das Interview zweimal. Wählen Sie die richtige Lösung a, b oder c." },
+            { "numero": 3, "titre": "Teil 3", "detail": "Discussion : qui dit quoi (1 écoute)", "questions": 6, "choix": "abc", "ecoutes": 1, "consigne": "Sie hören eine Diskussion. Sie hören die Diskussion einmal. Wer sagt was? (a, b ou c : les trois personnes sont présentées au début.)" },
+            { "numero": 4, "titre": "Teil 4", "detail": "Exposé : a, b ou c (2 écoutes)", "questions": 8, "choix": "abc", "ecoutes": 2, "consigne": "Sie hören einen Vortrag. Sie hören den Vortrag zweimal. Wählen Sie die richtige Lösung a, b oder c." }
+          ],
+          "estimation": { "type": "points", "sur": 100, "seuil": 0.6, "niveau": "B2" }
         },
         {
           "code": "SCHREIBEN", "nom": "Schreiben (expression écrite)", "competence": "EE", "questions": 2, "duree": 75, "ordre": 3,
-          "format": ["Teil 1 : contribution à un forum, environ 150 mots", "Teil 2 : message à un responsable, environ 100 mots"],
-          "parties": [], "estimation": null
+          "format": ["Teil 1 : contribution à un forum : donner son avis, le justifier, proposer, peser le pour et le contre, environ 150 mots (50 minutes)", "Teil 2 : message à un responsable (expliquer, décrire, proposer, demander poliment), environ 100 mots (25 minutes)"],
+          "production": "ecrit",
+          "consigne": "Deux textes, en 75 minutes en tout (50 minutes conseillées pour le premier, 25 pour le second).",
+          "parties": [
+            { "numero": 1, "titre": "Teil 1", "detail": "Forum : environ 150 mots", "questions": 1, "mots": { "min": 120, "max": 190 } },
+            { "numero": 2, "titre": "Teil 2", "detail": "Message à un responsable : environ 100 mots", "questions": 1, "mots": { "min": 80, "max": 130 } }
+          ],
+          "notation": {
+            "type": "goethe", "sur": 100, "seuil": 0.6, "niveau": "B2",
+            "texte": "Grille officielle « Bewertungskriterien Schreiben » : Teil 1 sur 60 points, Teil 2 sur 40 points, 4 critères notés de A à E. Si « Erfüllung » vaut E, le texte vaut 0.",
+            "taches": [
+              { "numero": 1, "criteres": [{ "nom": "Erfüllung", "points": [16, 12, 8, 4, 0] }, { "nom": "Kohärenz", "points": [14, 10.5, 7, 3.5, 0] }, { "nom": "Wortschatz", "points": [14, 10.5, 7, 3.5, 0] }, { "nom": "Strukturen", "points": [16, 12, 8, 4, 0] }] },
+              { "numero": 2, "criteres": [{ "nom": "Erfüllung", "points": [10, 7.5, 5, 2.5, 0] }, { "nom": "Kohärenz", "points": [10, 7.5, 5, 2.5, 0] }, { "nom": "Wortschatz", "points": [10, 7.5, 5, 2.5, 0] }, { "nom": "Strukturen", "points": [10, 7.5, 5, 2.5, 0] }] }
+            ]
+          },
+          "estimation": null
         },
         {
           "code": "SPRECHEN", "nom": "Sprechen (expression orale)", "competence": "EO", "questions": 2, "duree": 15, "ordre": 4,
-          "format": ["Teil 1 : exposé préparé sur un thème choisi parmi 2, puis questions", "Teil 2 : discussion à deux sur une question qui divise"],
-          "parties": [], "estimation": null
+          "format": ["Teil 1 : exposé préparé sur un thème choisi parmi 2 (environ 4 minutes), puis questions", "Teil 2 : discussion à deux sur une question qui divise, chacun défend une position (environ 5 minutes)"],
+          "production": "oral",
+          "consigne": "À l'examen, l'oral se passe à deux après 15 minutes de préparation. Ici, le partenaire est une intelligence artificielle : elle vous écoute, vous répond et vous note sur la grille officielle.",
+          "parties": [
+            { "numero": 1, "titre": "Teil 1", "detail": "Exposé d'environ 4 minutes (15 minutes de préparation)", "questions": 1, "mode": "oral", "parole": 240, "preparation": 900 },
+            { "numero": 2, "titre": "Teil 2", "detail": "Discussion d'environ 5 minutes", "questions": 1, "mode": "dialogue", "parole": 300, "preparation": 0 }
+          ],
+          "notation": {
+            "type": "goethe", "sur": 100, "seuil": 0.6, "niveau": "B2",
+            "texte": "Critères officiels de la grille « Bewertungskriterien Sprechen ». Répartition des 100 points établie par Smart TRAVEL (le barème détaillé n'a pas été relu en entier) : 40 points par tâche, plus 20 points pour la langue sur l'ensemble. La prononciation n'est pas jugée ici.",
+            "taches": [
+              { "numero": 1, "criteres": [{ "nom": "Erfüllung", "points": [16, 12, 8, 4, 0] }, { "nom": "Kohärenz", "points": [12, 9, 6, 3, 0] }, { "nom": "Wortschatz", "points": [12, 9, 6, 3, 0] }] },
+              { "numero": 2, "criteres": [{ "nom": "Erfüllung", "points": [16, 12, 8, 4, 0] }, { "nom": "Interaktion", "points": [12, 9, 6, 3, 0] }, { "nom": "Strukturen", "points": [12, 9, 6, 3, 0] }, { "nom": "Langue sur l'ensemble", "points": [20, 15, 10, 5, 0] }] }
+            ]
+          },
+          "estimation": null
         }
       ],
       "liens": [

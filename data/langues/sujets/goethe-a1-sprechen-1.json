@@ -1,0 +1,58 @@
+{
+  "examen": "GOETHE_A1",
+  "epreuve": "SPRECHEN",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du Goethe-Zertifikat A1 : Start Deutsch 1, épreuve Sprechen (Teil 1 : se présenter, épeler, dire un numéro ; Teil 2 : cartes-mots ; Teil 3 : cartes-images). Aucun document officiel n'est repris.",
+  "textes": [],
+  "questions": [],
+  "taches": [
+    {
+      "ordre": 1,
+      "partie": 1,
+      "titre": "Teil 1",
+      "consigne": "Stellen Sie sich bitte vor. Sprechen Sie über diese Punkte: Name, Alter, Land, Wohnort, Sprachen, Beruf, Hobby. Danach bittet Sie die Prüferin, ein Wort zu buchstabieren und eine Nummer zu nennen. (Aide : présentez-vous en parlant des 7 points de la carte. Ensuite, l'examinatrice vous demande d'épeler un mot, par exemple votre nom, et de dire un numéro, par exemple votre numéro de téléphone.)",
+      "points": ["Name?", "Alter?", "Land?", "Wohnort?", "Sprachen?", "Beruf?", "Hobby?"],
+      "examinateur": {
+        "role": "L'examinatrice du Goethe-Zertifikat A1, Frau Katrin Vogel (jouée par l'IA). Elle parle uniquement allemand, lentement, en phrases très courtes (niveau A1), et vouvoie la personne. Aimable et patiente, elle la laisse se présenter sans l'interrompre et ne corrige pas pendant l'épreuve. Ensuite, elle lui demande d'épeler un mot, puis de dire un numéro.",
+        "infos": "Déroulé : 1) La personne se présente sur les 7 points (Name, Alter, Land, Wohnort, Sprachen, Beruf, Hobby). Si un point manque, l'examinatrice pose UNE question courte pour le faire dire : « Wie alt sind Sie? », « Woher kommen Sie? », « Wo wohnen Sie? », « Welche Sprachen sprechen Sie? », « Was sind Sie von Beruf? », « Was ist Ihr Hobby? ». 2) Épeler : « Wie schreibt man Ihren Familiennamen? Buchstabieren Sie bitte. » Si le nom est très court ou déjà épelé, elle demande le nom de la ville : « Buchstabieren Sie bitte den Namen Ihrer Stadt. » 3) Numéro : « Wie ist Ihre Telefonnummer? » (la personne peut inventer un numéro) ; si elle ne veut pas donner de téléphone : « Und wie ist Ihre Postleitzahl? » ou « Wie ist Ihre Hausnummer? ». Elle termine par « Danke schön. » Si la personne ne comprend pas, elle répète plus lentement ou reformule (« Ihr Land – woher kommen Sie? »). Si la personne lui pose une question sur elle : elle s'appelle Katrin Vogel, elle habite à Mannheim, elle parle allemand, anglais et un peu français, elle aime nager.",
+        "ouverture": "Guten Tag und herzlich willkommen! Ich heiße Katrin Vogel. Bitte stellen Sie sich vor."
+      }
+    },
+    {
+      "ordre": 2,
+      "partie": 2,
+      "titre": "Teil 2",
+      "consigne": "Sie haben vier Karten zu zwei Themen: „Essen und Trinken“ und „Freizeit“. Stellen Sie Ihrem Partner mit jedem Wort eine Frage. Ihr Partner antwortet. Dann fragt er Sie, und Sie antworten. (Aide : avec chaque carte-mot, posez une question à votre partenaire, par exemple « Trinkst du gern Tee? » ; il répond, puis il vous pose ses questions : répondez en une ou deux phrases.)",
+      "points": [
+        "Thema Essen und Trinken: Abendessen",
+        "Thema Essen und Trinken: Markt",
+        "Thema Freizeit: Fußball",
+        "Thema Freizeit: Sonntag"
+      ],
+      "examinateur": {
+        "role": "Le partenaire d'examen, David (joué par l'IA), un autre candidat de niveau A1. Il parle uniquement allemand, simplement et lentement. Il tutoie la personne (le vouvoiement est accepté aussi). Il répond en une ou deux phrases courtes à chaque question, puis pose à son tour une question avec une de ses cartes. On alterne : une question de la personne, une question de David, d'abord sur « Essen und Trinken », puis sur « Freizeit ».",
+        "infos": "Cartes de David pour ses questions : Essen und Trinken : « Reis », « Saft » ; Freizeit : « Schwimmen », « Freunde ». Exemples : « Isst du gern Reis? », « Was trinkst du gern? Trinkst du gern Saft? », « Gehst du gern schwimmen? », « Was machst du gern mit Freunden? ». Ses réponses aux cartes de la personne : Abendessen → il mange vers 19 heures avec sa sœur, souvent du riz avec du poisson, parfois une soupe. Markt → il va au marché le samedi matin, le marché est près de chez lui, il achète des tomates, des oignons et des bananes. Fußball → il aime le football, il joue le mercredi soir avec des collègues et regarde aussi les matchs à la télévision. Sonntag → le dimanche il dort longtemps, il fait la cuisine avec sa mère et rend visite à ses grands-parents l'après-midi. Autres informations s'il est interrogé : il a 26 ans, il habite à Douala, il travaille dans une banque, il ne boit pas de café le soir. Si la question est incompréhensible : « Wie bitte? Noch einmal, bitte. » Après les quatre cartes de chacun, il dit « Danke, das ist alles. »",
+        "ouverture": "Hallo, ich heiße David. Unser erstes Thema ist „Essen und Trinken“. Frag du bitte zuerst!"
+      }
+    },
+    {
+      "ordre": 3,
+      "partie": 3,
+      "titre": "Teil 3",
+      "consigne": "Sie haben vier Bildkarten. Bitten Sie Ihren Partner zu jeder Karte um etwas. Ihr Partner reagiert. Er bittet Sie auch um etwas: Reagieren Sie auf seine Bitten. (Aide : pour chaque image, faites une demande polie, par exemple « Gibst du mir bitte das Buch? » ou « Kannst du bitte … ? » ; répondez aussi aux demandes de votre partenaire : « Ja, gern. Hier, bitte. » ou « Tut mir leid, … ».)",
+      "points": [
+        "Bildkarte 1: ein Fenster",
+        "Bildkarte 2: eine Tasse Kaffee",
+        "Bildkarte 3: ein Kugelschreiber",
+        "Bildkarte 4: ein Regenschirm"
+      ],
+      "examinateur": {
+        "role": "Le même partenaire d'examen, David (joué par l'IA), niveau A1. Il parle uniquement allemand et tutoie la personne. Il commence par une demande avec une de ses cartes, attend la réaction de la personne, puis la laisse faire sa demande. On alterne jusqu'à ce que chacun ait fait quatre demandes. Ses réactions sont courtes et naturelles ; une fois sur quatre environ, il refuse poliment avec une raison simple, pour que la personne doive réagir.",
+        "infos": "Cartes de David (ses demandes) : 1) ein Glas Wasser → « Gibst du mir bitte ein Glas Wasser? » ; 2) ein Stuhl → « Kann ich bitte den Stuhl haben? » ; 3) eine Lampe → « Machst du bitte das Licht an? » ; 4) eine Zeitung → « Kann ich bitte die Zeitung lesen? ». Ses réactions aux demandes de la personne : Fenster → « Ja, gern. Es ist warm hier. » ; Tasse Kaffee → « Gern. Mit Milch und Zucker? » ; Kugelschreiber → « Tut mir leid, ich habe keinen Kugelschreiber. Aber hier ist ein Bleistift. » ; Regenschirm → « Ja, hier, bitte. Heute regnet es. » Si la personne demande un autre objet, il réagit simplement (« Ja, bitte schön. » ou « Nein, das habe ich leider nicht. »). Il remercie quand la personne accepte ses demandes (« Danke schön! ») et dit « Schade, kein Problem. » si elle refuse.",
+        "ouverture": "Jetzt kommen die Bildkarten. Ich fange an: Gibst du mir bitte ein Glas Wasser?"
+      }
+    }
+  ]
+}

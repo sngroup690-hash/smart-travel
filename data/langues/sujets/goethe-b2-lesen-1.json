@@ -1,0 +1,603 @@
+{
+  "examen": "GOETHE_B2",
+  "epreuve": "LESEN",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du Goethe-Zertifikat B2, épreuve Lesen (5 parties, 30 questions). Aucun document officiel n'est repris.",
+  "textes": [
+    {
+      "ordre": 1,
+      "genre": "Meinungen",
+      "titre": "Mit über dreißig noch eine neue Sprache lernen – lohnt sich das?",
+      "contenu": "Für unsere Reihe „Ihre Meinung“ haben wir vier Leserinnen und Leser gefragt, welche Erfahrungen sie als Erwachsene mit dem Sprachenlernen gemacht haben.\n\na – Kwame Asante, 36, Pflegefachmann in Hamburg\nAls ich mit 33 Jahren nach Hamburg kam, konnte ich kaum mehr sagen als „Guten Tag“ und „Danke“. Heute arbeite ich auf einer Intensivstation und verstehe die Übergaben im Team fast vollständig. Geschafft habe ich das nicht mit Talent, sondern mit Disziplin: Jeden Morgen habe ich vor der Schicht zwanzig Minuten lang Vokabeln wiederholt, auch an Sonn- und Feiertagen. Ein Kurs allein hätte mir nicht gereicht, denn dort sitzt man zweimal pro Woche und hat dazwischen die Hälfte wieder vergessen. Am meisten geholfen haben mir allerdings meine Kolleginnen, mit denen ich ausdrücklich vereinbart hatte, dass sie mich jederzeit verbessern dürfen. Das war nicht immer angenehm, gerade wenn Patienten danebenstanden. Aber ein Fehler, über den man sich einmal richtig geärgert hat, passiert einem kein zweites Mal. Wer behauptet, Erwachsene könnten keine Sprache mehr richtig lernen, sucht meiner Meinung nach nur eine Ausrede.\n\nb – Ingrid Wallner, 67, pensionierte Lehrerin aus Graz\nMit 64 habe ich begonnen, Portugiesisch zu lernen, weil meine Tochter in Lissabon lebt und ich mich mit meinen Enkeln unterhalten möchte. Illusionen mache ich mir keine: Mein Gedächtnis ist nicht mehr das, was es mit zwanzig war, und ohne Akzent werde ich nie sprechen. Das ist aber auch gar nicht mein Anspruch. Ich will verstanden werden, nicht wie eine Einheimische klingen. Überrascht hat mich etwas anderes: Die Grammatik fällt mir heute leichter als damals in der Schule, weil ich neue Regeln mit dem vergleichen kann, was ich aus anderen Sprachen schon kenne. Außerdem habe ich eine Geduld, die ich als junge Frau nicht hatte. Wenig anfangen kann ich dagegen mit den Lern-Apps, die mir meine Tochter empfohlen hat. Dort wird man für jede richtige Antwort mit Punkten und kleinen Pokalen belohnt, als wäre man ein Schulkind. Ich lerne lieber mit einem richtigen Buch und mit einer Lehrerin, die mir gegenübersitzt.\n\nc – Rosalie Ngo Bassong, 29, Bauingenieurin aus Douala, lebt in Stuttgart\nDeutsch habe ich in Douala gelernt, bevor ich für meinen Master nach Stuttgart gezogen bin. Mein B2-Zertifikat hatte ich in der Tasche, und trotzdem habe ich in den ersten Wochen in der Kantine kaum etwas verstanden – auf den schwäbischen Dialekt hatte mich niemand vorbereitet. Deshalb sollte man die Bedeutung von Prüfungen nicht überschätzen. Sie öffnen Türen, das stimmt, aber die eigentliche Arbeit beginnt erst danach. Mein Rat an alle, die eine Auswanderung planen: Sucht schon im Heimatland den Kontakt zu Muttersprachlern, zum Beispiel über ein Online-Tandem. Ich selbst habe damit erst in Deutschland angefangen, und das war eindeutig zu spät. Was das Alter betrifft, sehe ich übrigens keinen großen Unterschied. In meinem Kurs in Douala saßen Studenten von achtzehn Jahren neben einem Arzt von fünfzig, und der Arzt gehörte am Ende zu den Besten im Kurs.\n\nd – Thomas Berger, 52, Personalberater aus Zürich\nIn meinem Beruf lese ich täglich Lebensläufe, in denen „verhandlungssicheres Englisch“ oder „gute Spanischkenntnisse“ steht. Im Vorstellungsgespräch zeigt sich dann oft, dass davon nicht viel übrig ist. Viele Erwachsene beginnen eine Sprache mit großer Begeisterung, melden sich für einen Abendkurs an und hören nach drei Monaten wieder auf, weil Beruf und Familie mehr Zeit verlangen. Ein Versagen ist das für mich nicht, eher eine Frage der Prioritäten. Mein Eindruck ist allerdings: Wer eine Sprache im Alltag nicht wirklich braucht, bringt sie als Erwachsener kaum auf ein hohes Niveau. Ich selbst habe zweimal versucht, Italienisch zu lernen, und bin beide Male gescheitert. Unternehmen sollten Sprachkurse deshalb nur dann bezahlen, wenn ihre Mitarbeitenden die Sprache auch tatsächlich im Beruf einsetzen. Alles andere ist hinausgeworfenes Geld, so hart das klingen mag."
+    },
+    {
+      "ordre": 2,
+      "genre": "Zeitungsartikel",
+      "titre": "Wohnen für Hilfe: Wenn Studierende bei Seniorinnen und Senioren einziehen",
+      "contenu": "Wer zum Studium nach München, Köln oder Hamburg zieht, merkt schnell: Ein bezahlbares Zimmer zu finden, ist oft schwieriger, als einen Studienplatz zu bekommen. Gerade internationale Studierende, die vor ihrer Ankunft niemanden in der Stadt kennen, verschicken häufig Dutzende Anfragen, ohne je eine Antwort zu erhalten. Gleichzeitig leben in denselben Städten viele ältere Menschen allein in Wohnungen, die nach dem Auszug der Kinder viel zu groß geworden sind. (1) ………… Das Prinzip ist einfach: Die jungen Leute zahlen keine oder nur eine geringe Miete und helfen dafür im Alltag mit.\n\nIn vielen Städten gilt dabei eine Faustregel: Pro Quadratmeter Wohnfläche leisten die Studierenden eine Stunde Hilfe im Monat. Wer ein Zimmer von 15 Quadratmetern bewohnt, hilft also etwa 15 Stunden monatlich – beim Einkaufen, im Garten, bei Fragen rund um Handy und Computer oder einfach, indem er Gesellschaft leistet. (2) ………… Diese klare Abgrenzung schützt beide Seiten: Die Studierenden werden nicht überfordert, und die älteren Menschen erhalten die nötige Pflege weiterhin von Fachkräften.\n\nVermittelt werden die Wohnpartnerschaften meist von Studierendenwerken oder Seniorenbüros. Deren Mitarbeiterinnen führen zunächst mit beiden Seiten getrennte Gespräche über Gewohnheiten, Erwartungen und mögliche Streitpunkte. (3) ………… Erst wenn sich beide nach diesem Treffen einig sind, wird ein schriftlicher Vertrag geschlossen, in dem die Aufgaben genau festgehalten werden. Darin steht auch, wie lange die Partnerschaft vorerst dauern soll und wie beide Seiten sie gegebenenfalls beenden können.\n\nFür Babacar Thiam, der aus Dakar stammt und in Köln Maschinenbau studiert, war das Angebot ein Glücksfall. Seit einem Jahr wohnt er bei der 81-jährigen Witwe Gerda Lindner in einem Haus mit Garten. (4) ………… „Mein Deutsch ist dadurch besser geworden als in jedem Kurs“, sagt er und lacht. Frau Lindner wiederum schätzt vor allem, abends nicht mehr allein im Haus zu sein. „Seit Babacar da ist, gehe ich wieder öfter aus dem Haus“, erzählt sie. „Er hat mir sogar gezeigt, wie man mit den Enkeln per Video telefoniert.“\n\nGanz ohne Reibung verlaufen solche Partnerschaften allerdings nicht. (5) ………… Manche Seniorinnen und Senioren erwarten mehr Unterstützung als vereinbart, manche Studierende unterschätzen, wie verbindlich ihre Zusagen sind. Die Vermittlungsstellen bleiben deshalb auch nach dem Einzug ansprechbar und helfen, wenn Konflikte entstehen.\n\nFachleute sehen in dem Modell mehr als eine Notlösung für den angespannten Wohnungsmarkt. (6) ………… Zudem werde vorhandener Wohnraum besser genutzt, ohne dass neu gebaut werden müsse. Dass es die Wohnungsnot in den Hochschulstädten beheben kann, bezweifeln sie allerdings: Dafür sei die Zahl der Partnerschaften bislang viel zu klein."
+    },
+    {
+      "ordre": 3,
+      "genre": "Zeitschriftenartikel",
+      "titre": "Schatten statt Klimaanlage: Wie Bäume unsere Städte kühlen sollen",
+      "contenu": "Wenn das Thermometer im Sommer in Berlin, Wien oder Zürich wochenlang über dreißig Grad steigt, wird die Stadt zur Hitzefalle. Asphalt, Beton und Glas speichern die Wärme des Tages und geben sie nachts nur langsam wieder ab. Während es auf dem Land nach Sonnenuntergang spürbar abkühlt, bleiben die Temperaturen in dicht bebauten Vierteln oft so hoch, dass an erholsamen Schlaf kaum zu denken ist. Fachleute sprechen in diesem Zusammenhang von städtischen Wärmeinseln. Besonders gefährlich ist das für ältere Menschen, Kleinkinder und chronisch Kranke.\n\nLange galt die Klimaanlage als naheliegende Lösung. Stadtklimaforscher wie Jonas Ehrlich, der an einer Universität in Hannover den Einfluss von Grünflächen auf die Temperatur untersucht, halten das jedoch für einen Irrweg. „Jedes Klimagerät kühlt einen einzelnen Raum und bläst die warme Luft nach draußen“, sagt er. „Die Straße wird dadurch noch heißer, und der Stromverbrauch steigt genau dann, wenn das Netz ohnehin stark belastet ist.“ Viel wirksamer sei es, die Stadt selbst zu kühlen – und dafür gebe es kein besseres Mittel als Bäume.\n\nDas liegt nicht allein am Schatten. Ein großer Baum verdunstet an einem heißen Tag mehrere hundert Liter Wasser über seine Blätter. Dabei entzieht er der Umgebung Wärme, ähnlich wie Schweiß die Haut kühlt. Ehrlichs Messungen zeigen, dass die gefühlte Temperatur unter einer alten Linde bis zu zehn Grad niedriger liegen kann als auf einem sonnigen Parkplatz in unmittelbarer Nähe. Entscheidend ist dabei das Alter: Ein frisch gepflanzter Baum braucht Jahrzehnte, bis seine Krone eine vergleichbare Wirkung entfaltet.\n\nGenau darin liegt das Problem. Stadtbäume leben unter schwierigen Bedingungen. Ihre Wurzeln finden zwischen Leitungen, Kellern und verdichtetem Boden kaum Platz, im Winter setzt ihnen das Streusalz zu, und in trockenen Sommern fehlt ihnen schlicht das Wasser. Viele sterben, lange bevor sie ihre volle Größe erreicht haben. Hinzu kommt, dass bei Bauarbeiten immer wieder alte Bäume gefällt werden, weil ihr Schutz zu aufwendig erscheint. Zwar werden dafür meist neue gepflanzt, doch bis diese die Lücke schließen, vergehen Jahrzehnte. „Es reicht nicht, Bäume zu pflanzen und sich dabei fotografieren zu lassen“, kritisiert Ehrlich. „Wir müssen dafür sorgen, dass sie alt werden können.“\n\nEinige Städte setzen deshalb auf das Prinzip der sogenannten Schwammstadt. Regenwasser wird dabei nicht mehr möglichst schnell in die Kanalisation geleitet, sondern unter Straßen und Plätzen in speziellen Bodenschichten gespeichert, aus denen sich die Bäume in Trockenzeiten versorgen können. Der Umbau ist teuer und langwierig, weil dafür oft ganze Straßen aufgerissen werden müssen. Ehrlich hält die Investition dennoch für sinnvoll: Sie schütze zugleich vor Überschwemmungen nach Starkregen, die ebenfalls zunähmen.\n\nBis solche Strukturen fertig sind, sind die Städte allerdings auf ihre Bewohnerinnen und Bewohner angewiesen. In mehreren Vierteln übernehmen Nachbarschaftsinitiativen Patenschaften für einzelne Bäume und gießen sie in heißen Wochen regelmäßig. Manche Städte verteilen dafür Wassersäcke, die man um den Stamm legt und die ihren Inhalt langsam an den Boden abgeben. Ehrlich begrüßt dieses Engagement ausdrücklich, warnt aber davor, die Verantwortung auf Freiwillige abzuwälzen. Die Pflege des Stadtgrüns sei eine öffentliche Aufgabe und müsse auch aus öffentlichen Mitteln bezahlt werden."
+    },
+    {
+      "ordre": 4,
+      "genre": "Leserbriefe",
+      "titre": "Leserbriefe zum Artikel „Bewerben ohne Foto und Namen – Sollen anonyme Bewerbungen Pflicht werden?“",
+      "contenu": "Meinung 1 – Abena Owusu, Bremen\nNach meinem Pflegestudium habe ich mich zwei Jahre lang bei Krankenhäusern beworben, mit Foto und vollem Namen. Auf mehr als dreißig Bewerbungen kamen ganze drei Einladungen. Dann habe ich auf Rat einer Freundin das Foto weggelassen und nur meine Initialen angegeben – bei gleichen Zeugnissen und gleichem Lebenslauf. Plötzlich wurde ich zu fast jedem zweiten Gespräch eingeladen. Wer immer noch behauptet, Name und Foto spielten bei der Auswahl keine Rolle, sollte diesen Versuch einmal selbst wagen.\n\nMeinung 2 – Markus Feldner, Personalleiter, Linz\nIch leite seit fünfzehn Jahren Auswahlverfahren und halte die Debatte für zu kurz gedacht. Natürlich kann man Namen und Fotos aus den Unterlagen entfernen. Spätestens im Vorstellungsgespräch sitzt man der Person dann aber doch gegenüber, und wer Vorurteile hat, legt sie nicht an der Tür ab. Wer dank der anonymen Unterlagen eingeladen wurde, wird dann eben im Gespräch abgelehnt – mit einer Begründung, die niemand überprüfen kann. Die anonyme Bewerbung ist gut gemeint, verlegt die Benachteiligung aber nur in eine spätere Runde.\n\nMeinung 3 – Sabine Roth, Inhaberin einer Schreinerei, Freiburg\nIch führe einen Handwerksbetrieb mit acht Beschäftigten. Eine Personalabteilung habe ich nicht; die Bewerbungen lese ich abends nach Feierabend selbst. Wenn ich künftig jede Unterlage erst schwärzen oder in ein vorgeschriebenes Formular übertragen lassen muss, kostet mich das Zeit und Geld, die ich schlicht nicht habe. Große Konzerne mögen das stemmen können. Für Betriebe wie meinen wäre eine solche Pflicht eine Last mehr – freiwillig ja, verpflichtend nein.\n\nMeinung 4 – Dr. Helene Brunner, Arbeitspsychologin, Bern\nAnonyme Unterlagen können höchstens ein erster Schritt sein. Viel wirksamer ist es, die Menschen zu schulen, die über Einstellungen entscheiden. Die meisten Personalverantwortlichen halten sich für völlig objektiv und merken gar nicht, wie sehr sie Kandidaten bevorzugen, die ihnen selbst ähnlich sind. Wer das in einem Training einmal an sich selbst beobachtet hat, liest Lebensläufe danach mit anderen Augen. Sinnvoll sind außerdem Auswahlgremien, in denen Menschen mit unterschiedlichen Hintergründen sitzen.\n\nMeinung 5 – Brice Tagne, Informatikstudent, Aachen\nIch verstehe die gute Absicht, aber ich selbst möchte mich nicht anonym bewerben. Mein Name zeigt, dass ich aus Kamerun komme, und darauf bin ich stolz. Ich spreche vier Sprachen und bin in zwei Kulturen zu Hause – für viele international tätige Firmen ist genau das ein Gewinn. Warum sollte ich es verstecken? Ein Arbeitgeber, der mich wegen meines Namens aussortiert, wäre ohnehin nicht der richtige für mich.\n\nMeinung 6 – Renate Kühn, Buchhalterin, Dortmund\nIn der ganzen Debatte geht es fast nur um Herkunft und Geschlecht. Dabei werden Menschen über fünfzig mindestens genauso oft aussortiert. Seit meiner Kündigung mit 57 habe ich Dutzende Absagen erhalten, manche schon wenige Stunden nach dem Absenden. Gelesen hat meine Unterlagen offenbar niemand – das Geburtsdatum hat gereicht. Wenn man Bewerbungen anonymisiert, dann bitte konsequent: auch ohne Geburtsjahr und ohne Jahreszahlen im Lebenslauf."
+    },
+    {
+      "ordre": 5,
+      "genre": "Benutzungsordnung",
+      "titre": "Benutzungsordnung der Universitätsbibliothek (Auszug)",
+      "contenu": "§ 1\n(1) Die Arbeitsplätze in den Lesesälen stehen allen Nutzerinnen und Nutzern mit gültigem Bibliotheksausweis zur Verfügung. Ein Anspruch auf einen bestimmten Platz besteht nicht.\n(2) Wer seinen Platz für eine Pause verlässt, stellt die am Eingang erhältliche Pausenscheibe auf die voraussichtliche Rückkehrzeit ein und legt sie gut sichtbar auf den Tisch. Eine Pause darf höchstens 60 Minuten dauern.\n(3) Plätze, die ohne Pausenscheibe oder länger als erlaubt nicht genutzt werden, gelten als frei. Das Aufsichtspersonal ist berechtigt, dort liegende Gegenstände zu entfernen und an der Information aufzubewahren.\n\n§ 2\n(1) In allen Lesebereichen ist auf die übrigen Nutzerinnen und Nutzer Rücksicht zu nehmen. Mobiltelefone sind lautlos zu stellen; Gespräche, auch am Telefon, sind nur im Foyer und in den Gruppenräumen gestattet.\n(2) Wasser in durchsichtigen, verschließbaren Flaschen darf mitgebracht werden. Andere Getränke sowie Speisen dürfen ausschließlich in der Cafeteria im Erdgeschoss verzehrt werden.\n(3) Bei wiederholten Verstößen kann die Bibliotheksleitung Nutzerinnen und Nutzer für bis zu vier Wochen von der Benutzung der Lesesäle ausschließen.\n\n§ 3\n(1) Der Verlust oder die Beschädigung eines entliehenen Mediums ist der Bibliothek unverzüglich zu melden. Eigene Reparaturversuche, etwa mit Klebeband, sind zu unterlassen.\n(2) Die Bibliothek entscheidet, ob die Nutzerin oder der Nutzer ein gleichwertiges Ersatzexemplar beschafft oder die Kosten für die Wiederbeschaffung und Einarbeitung trägt.\n(3) Bis der Schaden geregelt ist, können keine weiteren Medien entliehen werden."
+    }
+  ],
+  "questions": [
+    {
+      "ordre": 1, "partie": 1, "niveau": "B2", "competence": "detail", "texte": 1,
+      "enonce": "Eine Aussprache ganz ohne Akzent ist für diese Person kein Ziel.",
+      "choix": [{ "cle": "a", "texte": "Kwame Asante" }, { "cle": "b", "texte": "Ingrid Wallner" }, { "cle": "c", "texte": "Rosalie Ngo Bassong" }, { "cle": "d", "texte": "Thomas Berger" }],
+      "bonne": "b",
+      "explication": "Ingrid Wallner écrit « ohne Akzent werde ich nie sprechen. Das ist aber auch gar nicht mein Anspruch. Ich will verstanden werden, nicht wie eine Einheimische klingen » : je ne parlerai jamais sans accent, et ce n'est d'ailleurs pas mon ambition ; je veux être comprise, pas sonner comme une native.",
+      "explications": {
+        "a": "Kwame parle de sa discipline (« zwanzig Minuten lang Vokabeln ») et des corrections de ses collègues, jamais de son accent.",
+        "c": "Rosalie évoque le dialecte souabe des autres (« den schwäbischen Dialekt »), qu'elle ne comprenait pas, pas sa propre prononciation.",
+        "d": "Thomas parle des CV exagérés et des cours abandonnés (« Abendkurs ») ; la prononciation n'apparaît pas dans son avis."
+      }
+    },
+    {
+      "ordre": 2, "partie": 1, "niveau": "B2", "competence": "implicite", "texte": 1,
+      "enonce": "Wer einen Sprachkurs abbricht, hat deshalb noch nicht versagt.",
+      "choix": [{ "cle": "a", "texte": "Kwame Asante" }, { "cle": "b", "texte": "Ingrid Wallner" }, { "cle": "c", "texte": "Rosalie Ngo Bassong" }, { "cle": "d", "texte": "Thomas Berger" }],
+      "bonne": "d",
+      "explication": "Thomas Berger parle des adultes qui « hören nach drei Monaten wieder auf » (arrêtent au bout de trois mois) et ajoute « Ein Versagen ist das für mich nicht, eher eine Frage der Prioritäten » : pour moi, ce n'est pas un échec, plutôt une question de priorités.",
+      "explications": {
+        "a": "Kwame ne parle pas d'abandon ; il dit au contraire que ceux qui se disent trop vieux cherchent « nur eine Ausrede » (seulement une excuse).",
+        "b": "Ingrid n'a pas abandonné et ne juge pas ceux qui arrêtent ; elle parle de sa mémoire (« Mein Gedächtnis ») et des applications.",
+        "c": "Rosalie parle des examens (« die Bedeutung von Prüfungen ») et du dialecte ; elle ne dit rien des personnes qui arrêtent un cours."
+      }
+    },
+    {
+      "ordre": 3, "partie": 1, "niveau": "B2", "competence": "idee_generale", "texte": 1,
+      "enonce": "Auch mit einem bestandenen Sprachtest kann der Alltag im neuen Land anfangs schwierig sein.",
+      "choix": [{ "cle": "a", "texte": "Kwame Asante" }, { "cle": "b", "texte": "Ingrid Wallner" }, { "cle": "c", "texte": "Rosalie Ngo Bassong" }, { "cle": "d", "texte": "Thomas Berger" }],
+      "bonne": "c",
+      "explication": "Rosalie écrit « Mein B2-Zertifikat hatte ich in der Tasche, und trotzdem habe ich in den ersten Wochen in der Kantine kaum etwas verstanden » : j'avais mon certificat B2 en poche et pourtant, les premières semaines, je ne comprenais presque rien à la cantine.",
+      "explications": {
+        "a": "Kwame a eu des débuts difficiles (« konnte ich kaum mehr sagen als „Guten Tag“ »), mais il ne parle d'aucun examen réussi avant son arrivée.",
+        "b": "Ingrid apprend le portugais pour parler à ses petits-enfants (« mit meinen Enkeln ») ; elle n'a pas émigré et ne parle d'aucun examen.",
+        "d": "Thomas critique des CV qui exagèrent (« verhandlungssicheres Englisch »), mais il ne parle ni de test réussi ni d'arrivée dans un nouveau pays."
+      }
+    },
+    {
+      "ordre": 4, "partie": 1, "niveau": "B2", "competence": "detail", "texte": 1,
+      "enonce": "Sich korrigieren zu lassen, ist manchmal unangenehm, bringt aber viel.",
+      "choix": [{ "cle": "a", "texte": "Kwame Asante" }, { "cle": "b", "texte": "Ingrid Wallner" }, { "cle": "c", "texte": "Rosalie Ngo Bassong" }, { "cle": "d", "texte": "Thomas Berger" }],
+      "bonne": "a",
+      "explication": "Kwame a convenu avec ses collègues « dass sie mich jederzeit verbessern dürfen » (qu'elles pouvaient le corriger à tout moment). « Das war nicht immer angenehm » (ce n'était pas toujours agréable), mais « ein Fehler, über den man sich einmal richtig geärgert hat, passiert einem kein zweites Mal » : une faute qui vous a vraiment agacé une fois ne se répète pas.",
+      "explications": {
+        "b": "Ingrid veut une professeure « die mir gegenübersitzt » (assise en face d'elle), mais elle ne parle ni de corrections ni de leur côté désagréable.",
+        "c": "Rosalie conseille un échange avec des natifs (« Online-Tandem ») ; elle ne dit rien du fait d'être corrigée.",
+        "d": "Thomas raconte ses deux échecs en italien (« bin beide Male gescheitert »), sans parler de corrections."
+      }
+    },
+    {
+      "ordre": 5, "partie": 1, "niveau": "B2", "competence": "implicite", "texte": 1,
+      "enonce": "Lernprogramme, die mit Punkten belohnen, sind nicht für jeden das Richtige.",
+      "choix": [{ "cle": "a", "texte": "Kwame Asante" }, { "cle": "b", "texte": "Ingrid Wallner" }, { "cle": "c", "texte": "Rosalie Ngo Bassong" }, { "cle": "d", "texte": "Thomas Berger" }],
+      "bonne": "b",
+      "explication": "Ingrid écrit « Wenig anfangen kann ich dagegen mit den Lern-Apps … Dort wird man für jede richtige Antwort mit Punkten und kleinen Pokalen belohnt, als wäre man ein Schulkind » : les applications qui récompensent par des points et de petites coupes, comme un écolier, ne lui conviennent pas.",
+      "explications": {
+        "a": "Kwame révisait son vocabulaire chaque matin (« Vokabeln wiederholt ») sans dire avec quel outil ni critiquer les applications.",
+        "c": "Rosalie recommande un « Online-Tandem », c'est-à-dire un échange avec une personne, pas un programme à points ; elle ne critique aucune application.",
+        "d": "Thomas ne parle d'aucune application : il parle de cours du soir (« Abendkurs ») et de CV."
+      }
+    },
+    {
+      "ordre": 6, "partie": 1, "niveau": "B2", "competence": "detail", "texte": 1,
+      "enonce": "Sprachkurse auf Kosten des Arbeitgebers sind nur sinnvoll, wenn die Sprache im Beruf gebraucht wird.",
+      "choix": [{ "cle": "a", "texte": "Kwame Asante" }, { "cle": "b", "texte": "Ingrid Wallner" }, { "cle": "c", "texte": "Rosalie Ngo Bassong" }, { "cle": "d", "texte": "Thomas Berger" }],
+      "bonne": "d",
+      "explication": "Thomas écrit « Unternehmen sollten Sprachkurse deshalb nur dann bezahlen, wenn ihre Mitarbeitenden die Sprache auch tatsächlich im Beruf einsetzen » : les entreprises ne devraient payer des cours que si leurs salariés utilisent vraiment la langue au travail.",
+      "explications": {
+        "a": "Kwame a appris la langue pour son travail (« auf einer Intensivstation »), mais il ne dit pas qui doit payer les cours.",
+        "b": "Ingrid est retraitée (« pensionierte Lehrerin ») et apprend pour sa famille ; il n'est pas question d'employeur.",
+        "c": "Rosalie parle de son master et de son cours à Douala (« In meinem Kurs in Douala »), pas d'un employeur qui paierait."
+      }
+    },
+    {
+      "ordre": 7, "partie": 1, "niveau": "B2", "competence": "detail", "texte": 1,
+      "enonce": "Kurze tägliche Lerneinheiten bringen mehr als ein Kurs allein.",
+      "choix": [{ "cle": "a", "texte": "Kwame Asante" }, { "cle": "b", "texte": "Ingrid Wallner" }, { "cle": "c", "texte": "Rosalie Ngo Bassong" }, { "cle": "d", "texte": "Thomas Berger" }],
+      "bonne": "a",
+      "explication": "Kwame révisait « Jeden Morgen … zwanzig Minuten lang » (chaque matin, vingt minutes) et ajoute « Ein Kurs allein hätte mir nicht gereicht, denn dort sitzt man zweimal pro Woche und hat dazwischen die Hälfte wieder vergessen » : un cours seul ne lui aurait pas suffi, car entre deux séances on oublie la moitié.",
+      "explications": {
+        "b": "Ingrid préfère « einem richtigen Buch » et une professeure, mais elle ne parle ni de séances quotidiennes ni des limites d'un cours.",
+        "c": "Rosalie a suivi un cours à Douala et conseille un tandem, sans parler de petites séances quotidiennes.",
+        "d": "Thomas parle des cours du soir que l'on abandonne (« hören nach drei Monaten wieder auf »), pas de l'efficacité de courtes séances quotidiennes."
+      }
+    },
+    {
+      "ordre": 8, "partie": 1, "niveau": "B2", "competence": "implicite", "texte": 1,
+      "enonce": "Den Kontakt zu Muttersprachlern sollte man schon vor der Ausreise suchen.",
+      "choix": [{ "cle": "a", "texte": "Kwame Asante" }, { "cle": "b", "texte": "Ingrid Wallner" }, { "cle": "c", "texte": "Rosalie Ngo Bassong" }, { "cle": "d", "texte": "Thomas Berger" }],
+      "bonne": "c",
+      "explication": "Rosalie conseille « Sucht schon im Heimatland den Kontakt zu Muttersprachlern » (cherchez déjà dans votre pays le contact avec des natifs) et regrette : « Ich selbst habe damit erst in Deutschland angefangen, und das war eindeutig zu spät » (moi, je n'ai commencé qu'en Allemagne, et c'était clairement trop tard).",
+      "explications": {
+        "a": "Kwame a progressé avec ses collègues une fois arrivé à Hambourg (« meine Kolleginnen ») ; il ne donne aucun conseil pour la période avant le départ.",
+        "b": "Ingrid n'émigre pas : elle apprend le portugais à Graz pour parler avec ses petits-enfants (« meine Tochter in Lissabon »).",
+        "d": "Thomas ne parle ni de natifs ni d'émigration ; il parle de priorités et d'argent (« hinausgeworfenes Geld »)."
+      }
+    },
+    {
+      "ordre": 9, "partie": 1, "niveau": "B2", "competence": "detail", "texte": 1,
+      "enonce": "Diese Person lernt manches heute leichter als in ihrer Schulzeit.",
+      "choix": [{ "cle": "a", "texte": "Kwame Asante" }, { "cle": "b", "texte": "Ingrid Wallner" }, { "cle": "c", "texte": "Rosalie Ngo Bassong" }, { "cle": "d", "texte": "Thomas Berger" }],
+      "bonne": "b",
+      "explication": "Ingrid écrit « Die Grammatik fällt mir heute leichter als damals in der Schule » : la grammaire lui paraît plus facile aujourd'hui qu'autrefois à l'école, parce qu'elle peut comparer avec les langues qu'elle connaît déjà.",
+      "explications": {
+        "a": "Kwame dit que sa réussite vient de la discipline (« nicht mit Talent, sondern mit Disziplin »), sans comparer avec sa jeunesse.",
+        "c": "Rosalie ne voit « keinen großen Unterschied » (pas de grande différence) selon l'âge et cite un médecin de cinquante ans, mais elle ne parle pas de sa propre scolarité.",
+        "d": "Thomas a échoué deux fois en italien (« bin beide Male gescheitert ») : rien ne lui a paru plus facile."
+      }
+    },
+    {
+      "ordre": 10, "partie": 2, "niveau": "B2", "competence": "grammaire", "texte": 2,
+      "enonce": "Lücke 1",
+      "choix": [
+        { "cle": "a", "texte": "Pflegeleistungen wie Waschen oder das Verabreichen von Medikamenten gehören dagegen ausdrücklich nicht dazu." },
+        { "cle": "b", "texte": "Viele von ihnen möchten ihre Wohnung deshalb so schnell wie möglich verkaufen." },
+        { "cle": "c", "texte": "Es bringe Generationen zusammen, die sich sonst kaum begegnen würden, und könne der Einsamkeit im Alter vorbeugen." },
+        { "cle": "d", "texte": "Genau hier setzt das Modell „Wohnen für Hilfe“ an, das inzwischen in zahlreichen Hochschulstädten angeboten wird." },
+        { "cle": "e", "texte": "Zweimal pro Woche kocht er für sie beide, und beim Essen erzählt sie ihm Geschichten aus dem alten Köln." },
+        { "cle": "f", "texte": "Für ihre Hilfe bekommen die Studierenden außerdem einen festen Stundenlohn." },
+        { "cle": "g", "texte": "Meist entsteht Streit, weil beide Seiten unter „Hilfe“ ganz Unterschiedliches verstehen." },
+        { "cle": "h", "texte": "Anschließend lernen sich die künftigen Wohnpartner bei einem ersten Treffen persönlich kennen, oft bei Kaffee und Kuchen." }
+      ],
+      "bonne": "d",
+      "explication": "Avant la lacune, le texte pose deux problèmes : les étudiants ne trouvent pas de chambre abordable et des personnes âgées vivent seules dans des logements « viel zu groß » (beaucoup trop grands). La phrase d, « Genau hier setzt das Modell „Wohnen für Hilfe“ an » (c'est exactement là qu'intervient le modèle « Wohnen für Hilfe »), présente la solution, et la suite « Das Prinzip ist einfach » (le principe est simple) explique ce modèle.",
+      "explications": {
+        "a": "« Pflegeleistungen … gehören dagegen nicht dazu » limite une liste d'aides qui n'existe pas encore ici : elle va dans la lacune 2, après « indem er Gesellschaft leistet ».",
+        "b": "Piège : « Viele von ihnen » pourrait renvoyer aux personnes âgées, mais alors « Das Prinzip ist einfach » n'aurait aucun modèle auquel se rapporter. Cette phrase ne va dans aucune lacune.",
+        "c": "« Es bringe Generationen zusammen » rapporte l'avis des experts au subjonctif I : elle va dans la lacune 6, après « Fachleute sehen in dem Modell … ».",
+        "e": "« kocht er für sie beide » renvoie à Babacar et à Mme Lindner, qui ne sont présentés qu'au 4e paragraphe : lacune 4.",
+        "f": "Un « Stundenlohn » (salaire horaire) contredit le principe : l'aide remplace le loyer (« helfen dafür im Alltag mit »). Cette phrase ne va dans aucune lacune.",
+        "g": "« Meist entsteht Streit » parle de disputes entre colocataires déjà installés : elle va dans la lacune 5, après « Ganz ohne Reibung … nicht ».",
+        "h": "La première rencontre (« bei einem ersten Treffen ») suit les entretiens de l'organisme du 3e paragraphe : lacune 3."
+      }
+    },
+    {
+      "ordre": 11, "partie": 2, "niveau": "B2", "competence": "grammaire", "texte": 2,
+      "enonce": "Lücke 2",
+      "choix": [
+        { "cle": "a", "texte": "Pflegeleistungen wie Waschen oder das Verabreichen von Medikamenten gehören dagegen ausdrücklich nicht dazu." },
+        { "cle": "b", "texte": "Viele von ihnen möchten ihre Wohnung deshalb so schnell wie möglich verkaufen." },
+        { "cle": "c", "texte": "Es bringe Generationen zusammen, die sich sonst kaum begegnen würden, und könne der Einsamkeit im Alter vorbeugen." },
+        { "cle": "d", "texte": "Genau hier setzt das Modell „Wohnen für Hilfe“ an, das inzwischen in zahlreichen Hochschulstädten angeboten wird." },
+        { "cle": "e", "texte": "Zweimal pro Woche kocht er für sie beide, und beim Essen erzählt sie ihm Geschichten aus dem alten Köln." },
+        { "cle": "f", "texte": "Für ihre Hilfe bekommen die Studierenden außerdem einen festen Stundenlohn." },
+        { "cle": "g", "texte": "Meist entsteht Streit, weil beide Seiten unter „Hilfe“ ganz Unterschiedliches verstehen." },
+        { "cle": "h", "texte": "Anschließend lernen sich die künftigen Wohnpartner bei einem ersten Treffen persönlich kennen, oft bei Kaffee und Kuchen." }
+      ],
+      "bonne": "a",
+      "explication": "Avant la lacune, le texte énumère les aides (« beim Einkaufen, im Garten … indem er Gesellschaft leistet ») ; la phrase a en exclut les soins : « Pflegeleistungen … gehören dagegen ausdrücklich nicht dazu » (les soins n'en font expressément pas partie). La suite le confirme : « Diese klare Abgrenzung » (cette délimitation claire) et « die nötige Pflege weiterhin von Fachkräften » (les soins restent assurés par des professionnels).",
+      "explications": {
+        "b": "« Viele von ihnen möchten … verkaufen » ne parle pas de l'aide fournie et n'explique pas « Diese klare Abgrenzung ». Cette phrase ne va dans aucune lacune.",
+        "c": "Le subjonctif « Es bringe … » rapporte l'avis des « Fachleute » du dernier paragraphe : lacune 6.",
+        "d": "« Genau hier setzt das Modell … an » présente le modèle pour la première fois : elle va dans la lacune 1, avant « Das Prinzip ist einfach ».",
+        "e": "« kocht er für sie beide » renvoie à Babacar et à Mme Lindner, présentés au 4e paragraphe : lacune 4.",
+        "f": "Piège : la phrase parle d'heures, mais un « Stundenlohn » (salaire horaire) n'est pas une « Abgrenzung » et contredit l'échange chambre contre aide. Cette phrase ne va dans aucune lacune.",
+        "g": "Les disputes (« Streit ») sont le sujet du 5e paragraphe (« Ganz ohne Reibung ») : lacune 5.",
+        "h": "La première rencontre (« bei einem ersten Treffen ») vient après les entretiens de l'organisme : lacune 3."
+      }
+    },
+    {
+      "ordre": 12, "partie": 2, "niveau": "B2", "competence": "idee_generale", "texte": 2,
+      "enonce": "Lücke 3",
+      "choix": [
+        { "cle": "a", "texte": "Pflegeleistungen wie Waschen oder das Verabreichen von Medikamenten gehören dagegen ausdrücklich nicht dazu." },
+        { "cle": "b", "texte": "Viele von ihnen möchten ihre Wohnung deshalb so schnell wie möglich verkaufen." },
+        { "cle": "c", "texte": "Es bringe Generationen zusammen, die sich sonst kaum begegnen würden, und könne der Einsamkeit im Alter vorbeugen." },
+        { "cle": "d", "texte": "Genau hier setzt das Modell „Wohnen für Hilfe“ an, das inzwischen in zahlreichen Hochschulstädten angeboten wird." },
+        { "cle": "e", "texte": "Zweimal pro Woche kocht er für sie beide, und beim Essen erzählt sie ihm Geschichten aus dem alten Köln." },
+        { "cle": "f", "texte": "Für ihre Hilfe bekommen die Studierenden außerdem einen festen Stundenlohn." },
+        { "cle": "g", "texte": "Meist entsteht Streit, weil beide Seiten unter „Hilfe“ ganz Unterschiedliches verstehen." },
+        { "cle": "h", "texte": "Anschließend lernen sich die künftigen Wohnpartner bei einem ersten Treffen persönlich kennen, oft bei Kaffee und Kuchen." }
+      ],
+      "bonne": "h",
+      "explication": "Après les entretiens séparés (« zunächst … getrennte Gespräche ») vient la rencontre : « Anschließend lernen sich die künftigen Wohnpartner bei einem ersten Treffen persönlich kennen » (ensuite, les futurs colocataires font connaissance lors d'une première rencontre). La phrase suivante reprend ce mot : « Erst wenn sich beide nach diesem Treffen einig sind » (seulement quand les deux sont d'accord après cette rencontre).",
+      "explications": {
+        "a": "Les soins exclus (« Pflegeleistungen … nicht dazu ») complètent la liste des aides du 2e paragraphe : lacune 2.",
+        "b": "« Viele von ihnen möchten ihre Wohnung … verkaufen » n'a aucun rapport avec les entretiens de mise en relation. Cette phrase ne va dans aucune lacune.",
+        "c": "« Es bringe Generationen zusammen » rapporte l'avis des « Fachleute » : lacune 6.",
+        "d": "Le modèle est déjà présenté à ce stade ; « Genau hier setzt das Modell … an » l'introduit au 1er paragraphe : lacune 1.",
+        "e": "« kocht er für sie beide » renvoie à des personnes précises, Babacar et Mme Lindner, présentées au 4e paragraphe : lacune 4.",
+        "f": "Un salaire (« Stundenlohn ») contredit le principe de l'échange (« helfen dafür im Alltag mit ») et n'annonce pas « diesem Treffen ». Cette phrase ne va dans aucune lacune.",
+        "g": "Piège : les entretiens parlent de « mögliche Streitpunkte », mais ici les partenaires ne vivent pas encore ensemble et « nach diesem Treffen » exige une rencontre. Cette phrase va dans la lacune 5."
+      }
+    },
+    {
+      "ordre": 13, "partie": 2, "niveau": "B2", "competence": "grammaire", "texte": 2,
+      "enonce": "Lücke 4",
+      "choix": [
+        { "cle": "a", "texte": "Pflegeleistungen wie Waschen oder das Verabreichen von Medikamenten gehören dagegen ausdrücklich nicht dazu." },
+        { "cle": "b", "texte": "Viele von ihnen möchten ihre Wohnung deshalb so schnell wie möglich verkaufen." },
+        { "cle": "c", "texte": "Es bringe Generationen zusammen, die sich sonst kaum begegnen würden, und könne der Einsamkeit im Alter vorbeugen." },
+        { "cle": "d", "texte": "Genau hier setzt das Modell „Wohnen für Hilfe“ an, das inzwischen in zahlreichen Hochschulstädten angeboten wird." },
+        { "cle": "e", "texte": "Zweimal pro Woche kocht er für sie beide, und beim Essen erzählt sie ihm Geschichten aus dem alten Köln." },
+        { "cle": "f", "texte": "Für ihre Hilfe bekommen die Studierenden außerdem einen festen Stundenlohn." },
+        { "cle": "g", "texte": "Meist entsteht Streit, weil beide Seiten unter „Hilfe“ ganz Unterschiedliches verstehen." },
+        { "cle": "h", "texte": "Anschließend lernen sich die künftigen Wohnpartner bei einem ersten Treffen persönlich kennen, oft bei Kaffee und Kuchen." }
+      ],
+      "bonne": "e",
+      "explication": "Après la présentation de Babacar et de Mme Lindner, « Zweimal pro Woche kocht er für sie beide, und beim Essen erzählt sie ihm Geschichten » (deux fois par semaine, il cuisine pour eux deux, et pendant le repas elle lui raconte des histoires) explique la phrase suivante : « Mein Deutsch ist dadurch besser geworden » (grâce à cela, mon allemand s'est amélioré).",
+      "explications": {
+        "a": "« Pflegeleistungen … gehören dagegen nicht dazu » limite la liste générale des aides du 2e paragraphe : lacune 2.",
+        "b": "« Viele von ihnen möchten … verkaufen » ne peut pas expliquer « Mein Deutsch ist dadurch besser geworden ». Cette phrase ne va dans aucune lacune.",
+        "c": "« Es bringe Generationen zusammen » est l'avis des « Fachleute » au subjonctif I : lacune 6.",
+        "d": "« Genau hier setzt das Modell … an » introduit le modèle au 1er paragraphe : lacune 1.",
+        "f": "Piège : un salaire ne rend pas le « Deutsch … besser » et contredit l'échange chambre contre aide (« helfen dafür im Alltag mit »). Cette phrase ne va dans aucune lacune.",
+        "g": "« Meist entsteht Streit » ne prépare pas une phrase joyeuse (« sagt er und lacht ») ; elle va dans la lacune 5.",
+        "h": "La première rencontre (« bei einem ersten Treffen ») fait partie de la procédure du 3e paragraphe ; ici, Babacar habite chez Mme Lindner « Seit einem Jahr » : lacune 3."
+      }
+    },
+    {
+      "ordre": 14, "partie": 2, "niveau": "B2", "competence": "idee_generale", "texte": 2,
+      "enonce": "Lücke 5",
+      "choix": [
+        { "cle": "a", "texte": "Pflegeleistungen wie Waschen oder das Verabreichen von Medikamenten gehören dagegen ausdrücklich nicht dazu." },
+        { "cle": "b", "texte": "Viele von ihnen möchten ihre Wohnung deshalb so schnell wie möglich verkaufen." },
+        { "cle": "c", "texte": "Es bringe Generationen zusammen, die sich sonst kaum begegnen würden, und könne der Einsamkeit im Alter vorbeugen." },
+        { "cle": "d", "texte": "Genau hier setzt das Modell „Wohnen für Hilfe“ an, das inzwischen in zahlreichen Hochschulstädten angeboten wird." },
+        { "cle": "e", "texte": "Zweimal pro Woche kocht er für sie beide, und beim Essen erzählt sie ihm Geschichten aus dem alten Köln." },
+        { "cle": "f", "texte": "Für ihre Hilfe bekommen die Studierenden außerdem einen festen Stundenlohn." },
+        { "cle": "g", "texte": "Meist entsteht Streit, weil beide Seiten unter „Hilfe“ ganz Unterschiedliches verstehen." },
+        { "cle": "h", "texte": "Anschließend lernen sich die künftigen Wohnpartner bei einem ersten Treffen persönlich kennen, oft bei Kaffee und Kuchen." }
+      ],
+      "bonne": "g",
+      "explication": "« Ganz ohne Reibung verlaufen solche Partnerschaften allerdings nicht » (ces partenariats ne vont pas sans frictions) ; la phrase g en donne la cause principale : « Meist entsteht Streit, weil beide Seiten unter „Hilfe“ ganz Unterschiedliches verstehen » (le plus souvent, la dispute naît parce que chacun entend autre chose par « aide »). Les exemples suivent : « mehr Unterstützung als vereinbart » (plus d'aide que prévu).",
+      "explications": {
+        "a": "« Pflegeleistungen … gehören dagegen nicht dazu » ne parle pas de frictions ; elle limite la liste des aides du 2e paragraphe : lacune 2.",
+        "b": "« Viele von ihnen » ne peut pas renvoyer aux « Partnerschaften », et la vente du logement n'explique pas les frictions. Cette phrase ne va dans aucune lacune.",
+        "c": "Le subjonctif « Es bringe … » rapporte l'avis positif des « Fachleute » : lacune 6.",
+        "d": "« Genau hier setzt das Modell … an » présente le modèle au 1er paragraphe : lacune 1.",
+        "e": "Le repas partagé (« kocht er für sie beide ») est un exemple heureux qui va avec Babacar : lacune 4.",
+        "f": "Piège : un salaire pourrait faire penser à un conflit d'argent, mais il contredit l'échange chambre contre aide (« helfen dafür im Alltag mit »). Cette phrase ne va dans aucune lacune.",
+        "h": "La première rencontre (« bei einem ersten Treffen ») a lieu avant l'emménagement, pas pendant la vie commune : lacune 3."
+      }
+    },
+    {
+      "ordre": 15, "partie": 2, "niveau": "B2", "competence": "grammaire", "texte": 2,
+      "enonce": "Lücke 6",
+      "choix": [
+        { "cle": "a", "texte": "Pflegeleistungen wie Waschen oder das Verabreichen von Medikamenten gehören dagegen ausdrücklich nicht dazu." },
+        { "cle": "b", "texte": "Viele von ihnen möchten ihre Wohnung deshalb so schnell wie möglich verkaufen." },
+        { "cle": "c", "texte": "Es bringe Generationen zusammen, die sich sonst kaum begegnen würden, und könne der Einsamkeit im Alter vorbeugen." },
+        { "cle": "d", "texte": "Genau hier setzt das Modell „Wohnen für Hilfe“ an, das inzwischen in zahlreichen Hochschulstädten angeboten wird." },
+        { "cle": "e", "texte": "Zweimal pro Woche kocht er für sie beide, und beim Essen erzählt sie ihm Geschichten aus dem alten Köln." },
+        { "cle": "f", "texte": "Für ihre Hilfe bekommen die Studierenden außerdem einen festen Stundenlohn." },
+        { "cle": "g", "texte": "Meist entsteht Streit, weil beide Seiten unter „Hilfe“ ganz Unterschiedliches verstehen." },
+        { "cle": "h", "texte": "Anschließend lernen sich die künftigen Wohnpartner bei einem ersten Treffen persönlich kennen, oft bei Kaffee und Kuchen." }
+      ],
+      "bonne": "c",
+      "explication": "« Fachleute sehen in dem Modell mehr als eine Notlösung » (les experts y voient plus qu'une solution de fortune) ; la phrase c rapporte leur avis au subjonctif I : « Es bringe Generationen zusammen … und könne der Einsamkeit im Alter vorbeugen » (il rapprocherait les générations et pourrait prévenir la solitude des personnes âgées). « Es » reprend « das Modell » ; la phrase suivante continue au subjonctif (« Zudem werde vorhandener Wohnraum besser genutzt » : en outre, le logement existant serait mieux utilisé), puis vient une réserve : « bezweifeln sie allerdings ».",
+      "explications": {
+        "a": "« Pflegeleistungen … gehören dagegen nicht dazu » limite la liste des aides du 2e paragraphe : lacune 2.",
+        "b": "« Viele von ihnen » renverrait aux « Fachleute », ce qui n'a pas de sens. Cette phrase ne va dans aucune lacune.",
+        "d": "Piège : « das Modell » apparaît juste avant, mais « Genau hier setzt das Modell … an » présente le modèle pour la première fois : lacune 1.",
+        "e": "« kocht er für sie beide » renvoie à Babacar et à Mme Lindner : lacune 4.",
+        "f": "Un salaire (« Stundenlohn ») n'est pas un avantage du modèle cité par les experts et contredit le principe (« helfen dafür im Alltag mit »). Cette phrase ne va dans aucune lacune.",
+        "g": "« Meist entsteht Streit » ne montre pas pourquoi le modèle est « mehr als eine Notlösung » ; elle va dans la lacune 5.",
+        "h": "La première rencontre (« bei einem ersten Treffen ») fait partie de la procédure décrite au 3e paragraphe : lacune 3."
+      }
+    },
+    {
+      "ordre": 16, "partie": 3, "niveau": "B2", "competence": "detail", "texte": 3,
+      "enonce": "Warum ist die Hitze in der Stadt auch nachts ein Problem?",
+      "choix": [
+        { "cle": "a", "texte": "Weil die warme Luft vom Land nachts in die Städte strömt." },
+        { "cle": "b", "texte": "Weil Baustoffe wie Asphalt und Beton die Wärme nur langsam wieder abgeben." },
+        { "cle": "c", "texte": "Weil die Klimaanlagen nachts besonders viel Strom verbrauchen." }
+      ],
+      "bonne": "b",
+      "explication": "Le texte dit : « Asphalt, Beton und Glas speichern die Wärme des Tages und geben sie nachts nur langsam wieder ab » (l'asphalte, le béton et le verre stockent la chaleur du jour et ne la rendent que lentement la nuit).",
+      "explications": {
+        "a": "C'est l'inverse : à la campagne, il fait plus frais le soir (« auf dem Land nach Sonnenuntergang spürbar abkühlt ») ; aucun air chaud ne vient de la campagne.",
+        "c": "La consommation des climatiseurs est citée au 2e paragraphe (« der Stromverbrauch steigt »), mais pas comme cause de la chaleur nocturne."
+      }
+    },
+    {
+      "ordre": 17, "partie": 3, "niveau": "B2", "competence": "intention", "texte": 3,
+      "enonce": "Was kritisiert Jonas Ehrlich an Klimaanlagen?",
+      "choix": [
+        { "cle": "a", "texte": "Sie kühlen nur einzelne Räume und heizen dabei die Straße zusätzlich auf." },
+        { "cle": "b", "texte": "Sie sind für die meisten Haushalte zu teuer." },
+        { "cle": "c", "texte": "Sie schaden vor allem älteren Menschen und Kleinkindern." }
+      ],
+      "bonne": "a",
+      "explication": "Jonas Ehrlich explique : « Jedes Klimagerät kühlt einen einzelnen Raum und bläst die warme Luft nach draußen … Die Straße wird dadurch noch heißer » (chaque climatiseur refroidit une seule pièce et souffle l'air chaud dehors ; la rue devient ainsi encore plus chaude).",
+      "explications": {
+        "b": "Le prix des appareils n'est jamais évoqué ; Ehrlich parle de la consommation d'électricité qui charge le réseau (« wenn das Netz ohnehin stark belastet ist »).",
+        "c": "Les personnes âgées et les petits enfants sont cités au 1er paragraphe comme victimes de la chaleur (« Besonders gefährlich ist das für ältere Menschen »), pas des climatiseurs."
+      }
+    },
+    {
+      "ordre": 18, "partie": 3, "niveau": "B2", "competence": "detail", "texte": 3,
+      "enonce": "Wie kühlt ein Baum seine Umgebung – abgesehen vom Schatten?",
+      "choix": [
+        { "cle": "a", "texte": "Indem er heißen Wind von den Straßen fernhält." },
+        { "cle": "b", "texte": "Indem er die Wärme des Tages in seinen Blättern speichert." },
+        { "cle": "c", "texte": "Indem er über seine Blätter Wasser abgibt, das verdunstet." }
+      ],
+      "bonne": "c",
+      "explication": "« Ein großer Baum verdunstet an einem heißen Tag mehrere hundert Liter Wasser über seine Blätter. Dabei entzieht er der Umgebung Wärme » : un grand arbre évapore plusieurs centaines de litres d'eau par ses feuilles et retire ainsi de la chaleur à son environnement, comme la sueur rafraîchit la peau.",
+      "explications": {
+        "a": "Le texte ne parle pas du vent ; il cite l'ombre et l'évaporation (« Das liegt nicht allein am Schatten »).",
+        "b": "Ce sont « Asphalt, Beton und Glas » qui stockent la chaleur ; l'arbre, lui, retire de la chaleur à l'air (« entzieht er der Umgebung Wärme »)."
+      }
+    },
+    {
+      "ordre": 19, "partie": 3, "niveau": "B2", "competence": "implicite", "texte": 3,
+      "enonce": "Was sagt der Text über das Alter der Bäume?",
+      "choix": [
+        { "cle": "a", "texte": "Erst ältere Bäume mit großer Krone kühlen ihre Umgebung deutlich." },
+        { "cle": "b", "texte": "Junge Bäume kühlen besser, weil sie mehr Wasser verdunsten." },
+        { "cle": "c", "texte": "Alte Bäume sollten nach und nach durch junge, robustere ersetzt werden." }
+      ],
+      "bonne": "a",
+      "explication": "« Entscheidend ist dabei das Alter: Ein frisch gepflanzter Baum braucht Jahrzehnte, bis seine Krone eine vergleichbare Wirkung entfaltet » : l'âge est décisif, un arbre jeune met des décennies à rafraîchir autant. La mesure de dix degrés concerne d'ailleurs « einer alten Linde » (un vieux tilleul).",
+      "explications": {
+        "b": "C'est l'inverse : un arbre fraîchement planté « braucht Jahrzehnte » (a besoin de décennies) pour avoir le même effet.",
+        "c": "Ehrlich veut au contraire que les arbres vieillissent : « Wir müssen dafür sorgen, dass sie alt werden können »."
+      }
+    },
+    {
+      "ordre": 20, "partie": 3, "niveau": "B2", "competence": "implicite", "texte": 3,
+      "enonce": "Was erfährt man über das Prinzip der Schwammstadt?",
+      "choix": [
+        { "cle": "a", "texte": "Es lässt sich schnell und kostengünstig umsetzen." },
+        { "cle": "b", "texte": "Es nützt nicht nur den Bäumen, sondern schützt auch vor Hochwasser." },
+        { "cle": "c", "texte": "Dabei fließt das Regenwasser schneller in die Kanalisation ab." }
+      ],
+      "bonne": "b",
+      "explication": "Ehrlich juge l'investissement utile parce qu'il « schütze zugleich vor Überschwemmungen nach Starkregen » (protégerait en même temps des inondations après de fortes pluies) : en plus d'alimenter les arbres en eau, la ville-éponge a un deuxième avantage.",
+      "explications": {
+        "a": "Le texte dit le contraire : « Der Umbau ist teuer und langwierig » (les travaux sont coûteux et longs).",
+        "c": "C'est l'inverse : l'eau de pluie n'est « nicht mehr möglichst schnell in die Kanalisation » envoyée ; elle est stockée sous les rues."
+      }
+    },
+    {
+      "ordre": 21, "partie": 3, "niveau": "B2", "competence": "intention", "texte": 3,
+      "enonce": "Wie steht Ehrlich zu den Baumpatenschaften in den Nachbarschaften?",
+      "choix": [
+        { "cle": "a", "texte": "Er meint, sie könnten die Arbeit der Stadtverwaltung ersetzen." },
+        { "cle": "b", "texte": "Er fordert, dass sich jeder Bewohner um einen Baum kümmert." },
+        { "cle": "c", "texte": "Er begrüßt sie, sieht die Verantwortung aber weiterhin bei der öffentlichen Hand." }
+      ],
+      "bonne": "c",
+      "explication": "Ehrlich « begrüßt dieses Engagement ausdrücklich » (salue expressément cet engagement), mais refuse de « die Verantwortung auf Freiwillige abzuwälzen » (rejeter la responsabilité sur des bénévoles) : l'entretien des arbres reste « eine öffentliche Aufgabe » (une mission publique).",
+      "explications": {
+        "a": "Il met justement en garde contre cette idée : « warnt aber davor, die Verantwortung auf Freiwillige abzuwälzen ».",
+        "b": "Le texte ne dit pas qu'il veut que chaque habitant s'occupe d'un arbre ; il parle d'initiatives de quartier qui existent déjà (« In mehreren Vierteln »)."
+      }
+    },
+    {
+      "ordre": 22, "partie": 4, "niveau": "B2", "competence": "idee_generale", "texte": 4,
+      "enonce": "Meinung 1 – Abena Owusu",
+      "choix": [
+        { "cle": "a", "texte": "Ein Selbstversuch mit eindeutigem Ergebnis" },
+        { "cle": "b", "texte": "Anonyme Verfahren beschleunigen die Auswahl" },
+        { "cle": "c", "texte": "Für kleine Betriebe kaum zu leisten" },
+        { "cle": "d", "texte": "Herkunft als Stärke, nicht als Makel" },
+        { "cle": "e", "texte": "Das vergessene Kriterium: das Alter" },
+        { "cle": "f", "texte": "Frauen werden öfter benachteiligt als Männer" },
+        { "cle": "g", "texte": "Bessere Auswahl durch geschulte Entscheider" },
+        { "cle": "h", "texte": "Die Ungleichbehandlung wird nur verschoben" }
+      ],
+      "bonne": "a",
+      "explication": "Abena a fait l'essai elle-même : sans photo et avec ses seules initiales (« das Foto weggelassen und nur meine Initialen angegeben »), elle a été invitée « zu fast jedem zweiten Gespräch » (à presque un entretien sur deux), contre trois invitations pour plus de trente candidatures avant. Elle invite les sceptiques à faire « diesen Versuch » (cet essai) eux-mêmes.",
+      "explications": {
+        "b": "Abena ne parle pas de la rapidité de la sélection, mais du nombre d'invitations obtenues (« ganze drei Einladungen »).",
+        "c": "Les petites entreprises sont le sujet de Sabine Roth (« Handwerksbetrieb mit acht Beschäftigten »), pas d'Abena.",
+        "d": "Abena ne dit pas qu'elle est fière de ses origines ; c'est Brice Tagne qui écrit « darauf bin ich stolz ».",
+        "e": "L'âge est le thème de Renate Kühn (« Menschen über fünfzig ») ; Abena n'en parle pas.",
+        "f": "Abena ne compare jamais les femmes et les hommes ; elle compare ses résultats avec et sans photo (« Plötzlich wurde ich … eingeladen »).",
+        "g": "La formation des recruteurs est la proposition d'Helene Brunner (« die Menschen zu schulen »).",
+        "h": "L'idée d'une discrimination déplacée à l'entretien est celle de Markus Feldner (« in eine spätere Runde »)."
+      }
+    },
+    {
+      "ordre": 23, "partie": 4, "niveau": "B2", "competence": "idee_generale", "texte": 4,
+      "enonce": "Meinung 2 – Markus Feldner",
+      "choix": [
+        { "cle": "a", "texte": "Ein Selbstversuch mit eindeutigem Ergebnis" },
+        { "cle": "b", "texte": "Anonyme Verfahren beschleunigen die Auswahl" },
+        { "cle": "c", "texte": "Für kleine Betriebe kaum zu leisten" },
+        { "cle": "d", "texte": "Herkunft als Stärke, nicht als Makel" },
+        { "cle": "e", "texte": "Das vergessene Kriterium: das Alter" },
+        { "cle": "f", "texte": "Frauen werden öfter benachteiligt als Männer" },
+        { "cle": "g", "texte": "Bessere Auswahl durch geschulte Entscheider" },
+        { "cle": "h", "texte": "Die Ungleichbehandlung wird nur verschoben" }
+      ],
+      "bonne": "h",
+      "explication": "Markus Feldner pense que les préjugés réapparaissent à l'entretien : « Spätestens im Vorstellungsgespräch sitzt man der Person dann aber doch gegenüber ». La candidature anonyme « verlegt die Benachteiligung aber nur in eine spätere Runde » : elle ne fait que déplacer la discrimination à une étape ultérieure.",
+      "explications": {
+        "a": "Markus ne raconte aucun essai personnel ; c'est Abena qui a fait l'essai sans photo (« diesen Versuch »).",
+        "b": "Markus ne dit pas que la procédure anonyme accélère la sélection ; il dit qu'elle ne règle pas le problème (« zu kurz gedacht »).",
+        "c": "Markus dirige des sélections depuis quinze ans ; la charge pour les petites entreprises est l'argument de Sabine Roth (« eine Last mehr »).",
+        "d": "La fierté de ses origines est le thème de Brice Tagne (« darauf bin ich stolz »), pas de Markus.",
+        "e": "Markus ne parle pas de l'âge ; c'est Renate Kühn qui évoque « das Geburtsdatum ».",
+        "f": "Markus ne parle à aucun moment des femmes ni d'une différence entre femmes et hommes ; il parle de « Vorurteile » en général.",
+        "g": "Markus constate les préjugés (« wer Vorurteile hat, legt sie nicht an der Tür ab ») mais ne propose pas de former les recruteurs ; c'est Helene Brunner (« in einem Training »)."
+      }
+    },
+    {
+      "ordre": 24, "partie": 4, "niveau": "B2", "competence": "idee_generale", "texte": 4,
+      "enonce": "Meinung 3 – Sabine Roth",
+      "choix": [
+        { "cle": "a", "texte": "Ein Selbstversuch mit eindeutigem Ergebnis" },
+        { "cle": "b", "texte": "Anonyme Verfahren beschleunigen die Auswahl" },
+        { "cle": "c", "texte": "Für kleine Betriebe kaum zu leisten" },
+        { "cle": "d", "texte": "Herkunft als Stärke, nicht als Makel" },
+        { "cle": "e", "texte": "Das vergessene Kriterium: das Alter" },
+        { "cle": "f", "texte": "Frauen werden öfter benachteiligt als Männer" },
+        { "cle": "g", "texte": "Bessere Auswahl durch geschulte Entscheider" },
+        { "cle": "h", "texte": "Die Ungleichbehandlung wird nur verschoben" }
+      ],
+      "bonne": "c",
+      "explication": "Sabine Roth dirige une menuiserie de huit salariés, sans service du personnel ; anonymiser chaque dossier « kostet mich das Zeit und Geld, die ich schlicht nicht habe » (me coûte du temps et de l'argent que je n'ai tout simplement pas) et serait pour elle « eine Last mehr » (une charge de plus).",
+      "explications": {
+        "a": "Sabine ne raconte aucun essai ni résultat ; elle parle de ce que l'obligation lui coûterait (« Wenn ich künftig … muss »).",
+        "b": "Piège : Sabine parle bien de temps, mais pour dire l'inverse : anonymiser lui en ferait perdre (« kostet mich das Zeit »).",
+        "d": "Sabine ne parle pas des origines des candidats ; c'est Brice Tagne qui s'en dit fier (« darauf bin ich stolz »).",
+        "e": "L'âge des candidats n'apparaît pas chez Sabine ; c'est le thème de Renate Kühn (« Menschen über fünfzig »).",
+        "f": "Sabine ne compare pas femmes et hommes ; elle parle de la taille de son entreprise (« Große Konzerne mögen das stemmen können »).",
+        "g": "Sabine lit elle-même les candidatures (« abends nach Feierabend selbst »), mais ne parle pas de former les recruteurs ; c'est Helene Brunner.",
+        "h": "Sabine ne dit pas que la discrimination se déplace à l'entretien ; c'est l'argument de Markus Feldner (« in eine spätere Runde »)."
+      }
+    },
+    {
+      "ordre": 25, "partie": 4, "niveau": "B2", "competence": "idee_generale", "texte": 4,
+      "enonce": "Meinung 4 – Dr. Helene Brunner",
+      "choix": [
+        { "cle": "a", "texte": "Ein Selbstversuch mit eindeutigem Ergebnis" },
+        { "cle": "b", "texte": "Anonyme Verfahren beschleunigen die Auswahl" },
+        { "cle": "c", "texte": "Für kleine Betriebe kaum zu leisten" },
+        { "cle": "d", "texte": "Herkunft als Stärke, nicht als Makel" },
+        { "cle": "e", "texte": "Das vergessene Kriterium: das Alter" },
+        { "cle": "f", "texte": "Frauen werden öfter benachteiligt als Männer" },
+        { "cle": "g", "texte": "Bessere Auswahl durch geschulte Entscheider" },
+        { "cle": "h", "texte": "Die Ungleichbehandlung wird nur verschoben" }
+      ],
+      "bonne": "g",
+      "explication": "Pour Helene Brunner, l'anonymat n'est « höchstens ein erster Schritt » (tout au plus un premier pas) : « Viel wirksamer ist es, die Menschen zu schulen, die über Einstellungen entscheiden » (il est bien plus efficace de former ceux qui décident des embauches).",
+      "explications": {
+        "a": "Piège : elle parle d'observer quelque chose « an sich selbst » pendant une formation, mais elle ne raconte aucun essai précis avec un résultat ; l'essai sans photo est celui d'Abena.",
+        "b": "Helene ne parle pas de la vitesse de la sélection, mais de la manière dont les recruteurs lisent les CV (« mit anderen Augen »).",
+        "c": "Helene ne parle pas des petites entreprises ; c'est Sabine Roth (« Handwerksbetrieb »).",
+        "d": "Helene veut des jurys « mit unterschiedlichen Hintergründen » (aux profils variés), mais elle ne parle pas de la fierté d'un candidat pour ses origines : c'est Brice Tagne.",
+        "e": "L'âge n'est pas évoqué par Helene ; c'est le thème de Renate Kühn (« das Geburtsdatum hat gereicht »).",
+        "f": "Helene ne compare pas femmes et hommes ; elle parle des candidats « die ihnen selbst ähnlich sind » (qui ressemblent aux recruteurs).",
+        "h": "Helene ne dit pas que le problème réapparaît à l'entretien ; c'est Markus Feldner (« in eine spätere Runde »)."
+      }
+    },
+    {
+      "ordre": 26, "partie": 4, "niveau": "B2", "competence": "idee_generale", "texte": 4,
+      "enonce": "Meinung 5 – Brice Tagne",
+      "choix": [
+        { "cle": "a", "texte": "Ein Selbstversuch mit eindeutigem Ergebnis" },
+        { "cle": "b", "texte": "Anonyme Verfahren beschleunigen die Auswahl" },
+        { "cle": "c", "texte": "Für kleine Betriebe kaum zu leisten" },
+        { "cle": "d", "texte": "Herkunft als Stärke, nicht als Makel" },
+        { "cle": "e", "texte": "Das vergessene Kriterium: das Alter" },
+        { "cle": "f", "texte": "Frauen werden öfter benachteiligt als Männer" },
+        { "cle": "g", "texte": "Bessere Auswahl durch geschulte Entscheider" },
+        { "cle": "h", "texte": "Die Ungleichbehandlung wird nur verschoben" }
+      ],
+      "bonne": "d",
+      "explication": "Brice ne veut pas cacher son nom : « Mein Name zeigt, dass ich aus Kamerun komme, und darauf bin ich stolz » (mon nom montre que je viens du Cameroun, et j'en suis fier). Ses quatre langues et ses deux cultures sont pour lui « ein Gewinn » (un atout) aux yeux des entreprises internationales.",
+      "explications": {
+        "a": "Brice ne raconte aucun essai : il dit seulement qu'il ne veut pas postuler anonymement (« möchte mich nicht anonym bewerben »).",
+        "b": "Brice ne parle pas de la vitesse de la sélection ; il parle de ce que son nom révèle.",
+        "c": "Brice est étudiant et ne parle pas des petites entreprises ; c'est Sabine Roth (« eine Last mehr »).",
+        "e": "L'âge n'est pas son sujet ; c'est celui de Renate Kühn (« Menschen über fünfzig »).",
+        "f": "Brice ne parle pas des femmes ; il parle de son nom et de ses origines (« aus Kamerun »).",
+        "g": "Brice ne propose pas de former les recruteurs ; c'est Helene Brunner (« die Menschen zu schulen »).",
+        "h": "Brice ne parle pas de l'entretien d'embauche ; c'est Markus Feldner (« im Vorstellungsgespräch »)."
+      }
+    },
+    {
+      "ordre": 27, "partie": 4, "niveau": "B2", "competence": "idee_generale", "texte": 4,
+      "enonce": "Meinung 6 – Renate Kühn",
+      "choix": [
+        { "cle": "a", "texte": "Ein Selbstversuch mit eindeutigem Ergebnis" },
+        { "cle": "b", "texte": "Anonyme Verfahren beschleunigen die Auswahl" },
+        { "cle": "c", "texte": "Für kleine Betriebe kaum zu leisten" },
+        { "cle": "d", "texte": "Herkunft als Stärke, nicht als Makel" },
+        { "cle": "e", "texte": "Das vergessene Kriterium: das Alter" },
+        { "cle": "f", "texte": "Frauen werden öfter benachteiligt als Männer" },
+        { "cle": "g", "texte": "Bessere Auswahl durch geschulte Entscheider" },
+        { "cle": "h", "texte": "Die Ungleichbehandlung wird nur verschoben" }
+      ],
+      "bonne": "e",
+      "explication": "Renate Kühn regrette que le débat porte « fast nur um Herkunft und Geschlecht » (presque seulement sur l'origine et le sexe), alors que « Menschen über fünfzig » (les plus de cinquante ans) sont écartés aussi souvent ; elle demande d'anonymiser aussi « ohne Geburtsjahr » (sans l'année de naissance).",
+      "explications": {
+        "a": "Renate ne fait aucun essai ; elle constate des refus reçus « wenige Stunden nach dem Absenden » (quelques heures après l'envoi).",
+        "b": "Piège : ses refus arrivent vite, mais pas grâce à une procédure anonyme ; au contraire, « das Geburtsdatum hat gereicht » (la date de naissance a suffi).",
+        "c": "Renate est comptable et candidate ; elle ne parle pas de la charge pour les petites entreprises (Sabine Roth).",
+        "d": "Renate ne parle pas de fierté ; elle trouve même que le débat parle trop de « Herkunft » (l'origine).",
+        "f": "Renate cite le « Geschlecht » (le sexe) seulement pour dire que le débat en parle déjà ; elle ne dit pas que les femmes sont plus discriminées que les hommes.",
+        "g": "Renate ne parle pas de former les recruteurs ; c'est Helene Brunner (« in einem Training »).",
+        "h": "Renate est écartée avant tout entretien (« Gelesen hat meine Unterlagen offenbar niemand ») ; la discrimination déplacée à l'entretien est l'idée de Markus Feldner."
+      }
+    },
+    {
+      "ordre": 28, "partie": 5, "niveau": "B2", "competence": "idee_generale", "texte": 5,
+      "enonce": "§ 1",
+      "choix": [
+        { "cle": "a", "texte": "Ausleihe und Verlängerung von Medien" },
+        { "cle": "b", "texte": "Verlust und Beschädigung von Medien" },
+        { "cle": "c", "texte": "Öffnungszeiten in den Semesterferien" },
+        { "cle": "d", "texte": "Belegen und Freigeben von Arbeitsplätzen" },
+        { "cle": "e", "texte": "Telefonieren, Essen und Trinken" },
+        { "cle": "f", "texte": "Gebühren bei verspäteter Rückgabe" }
+      ],
+      "bonne": "d",
+      "explication": "Le § 1 explique quand une place de travail est occupée ou libre : la « Pausenscheibe » (disque de pause) permet de garder sa place « höchstens 60 Minuten » (60 minutes au plus) ; sinon, les places « gelten als frei » (sont considérées comme libres).",
+      "explications": {
+        "a": "Le § 1 ne parle ni d'emprunt ni de prolongation ; les « 60 Minuten » sont la durée d'une pause, pas une durée de prêt.",
+        "b": "La perte et la dégradation de documents sont le sujet du § 3 (« Der Verlust oder die Beschädigung »).",
+        "c": "Le § 1 ne donne aucun horaire d'ouverture ; la « Rückkehrzeit » est l'heure à laquelle on revient à sa place.",
+        "e": "Le téléphone, la nourriture et les boissons sont réglés au § 2 (« Mobiltelefone », « Speisen »).",
+        "f": "Aucun frais n'est prévu au § 1 ; le personnel peut seulement retirer les affaires laissées (« Gegenstände zu entfernen »)."
+      }
+    },
+    {
+      "ordre": 29, "partie": 5, "niveau": "B2", "competence": "idee_generale", "texte": 5,
+      "enonce": "§ 2",
+      "choix": [
+        { "cle": "a", "texte": "Ausleihe und Verlängerung von Medien" },
+        { "cle": "b", "texte": "Verlust und Beschädigung von Medien" },
+        { "cle": "c", "texte": "Öffnungszeiten in den Semesterferien" },
+        { "cle": "d", "texte": "Belegen und Freigeben von Arbeitsplätzen" },
+        { "cle": "e", "texte": "Telefonieren, Essen und Trinken" },
+        { "cle": "f", "texte": "Gebühren bei verspäteter Rückgabe" }
+      ],
+      "bonne": "e",
+      "explication": "Le § 2 dit que les conversations, « auch am Telefon » (même au téléphone), ne sont permises « nur im Foyer und in den Gruppenräumen » (que dans le hall et les salles de groupe), que seule l'eau est autorisée (« Wasser in durchsichtigen, verschließbaren Flaschen ») et que les « Speisen » (aliments) se consomment uniquement à la cafétéria.",
+      "explications": {
+        "a": "Le § 2 ne parle pas d'emprunt ; l'exclusion « von der Benutzung der Lesesäle » concerne l'accès aux salles de lecture, pas le prêt.",
+        "b": "La perte et la dégradation de documents relèvent du § 3 (« Verlust oder die Beschädigung »).",
+        "c": "« bis zu vier Wochen » est une durée d'exclusion, pas une période d'ouverture.",
+        "d": "Occuper et libérer une place, c'est le § 1 (« Pausenscheibe », « gelten als frei »).",
+        "f": "Le § 2 prévoit une exclusion (« ausschließen »), pas des frais, et ne parle d'aucun retard."
+      }
+    },
+    {
+      "ordre": 30, "partie": 5, "niveau": "B2", "competence": "idee_generale", "texte": 5,
+      "enonce": "§ 3",
+      "choix": [
+        { "cle": "a", "texte": "Ausleihe und Verlängerung von Medien" },
+        { "cle": "b", "texte": "Verlust und Beschädigung von Medien" },
+        { "cle": "c", "texte": "Öffnungszeiten in den Semesterferien" },
+        { "cle": "d", "texte": "Belegen und Freigeben von Arbeitsplätzen" },
+        { "cle": "e", "texte": "Telefonieren, Essen und Trinken" },
+        { "cle": "f", "texte": "Gebühren bei verspäteter Rückgabe" }
+      ],
+      "bonne": "b",
+      "explication": "Le § 3 commence par « Der Verlust oder die Beschädigung eines entliehenen Mediums ist der Bibliothek unverzüglich zu melden » (la perte ou la dégradation d'un document emprunté doit être signalée immédiatement à la bibliothèque), puis règle son remplacement (« ein gleichwertiges Ersatzexemplar »).",
+      "explications": {
+        "a": "Piège : le § 3 mentionne l'emprunt (« keine weiteren Medien entliehen »), mais seulement comme conséquence d'un dommage ; il ne dit rien des durées de prêt ni des prolongations.",
+        "c": "Le § 3 ne donne aucun horaire ; il parle de documents perdus ou abîmés.",
+        "d": "Occuper et libérer une place de travail relève du § 1 (« Pausenscheibe »).",
+        "e": "Le téléphone, la nourriture et les boissons relèvent du § 2 (« Speisen », « Mobiltelefone »).",
+        "f": "Piège : le § 3 parle bien de frais, mais de frais de remplacement (« Kosten für die Wiederbeschaffung »), pas de frais de retard : aucune date de retour n'est mentionnée."
+      }
+    }
+  ]
+}

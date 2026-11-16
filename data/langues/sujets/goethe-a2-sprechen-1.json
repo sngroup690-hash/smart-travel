@@ -1,0 +1,58 @@
+{
+  "examen": "GOETHE_A2",
+  "epreuve": "SPRECHEN",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du Goethe-Zertifikat A2, épreuve Sprechen (Teil 1 : questions à partir de cartes-mots ; Teil 2 : parler de sa vie ; Teil 3 : organiser quelque chose ensemble). Aucun document officiel n'est repris.",
+  "textes": [],
+  "questions": [],
+  "taches": [
+    {
+      "ordre": 1,
+      "partie": 1,
+      "titre": "Teil 1",
+      "consigne": "Sie bekommen vier Karten. Stellen Sie Ihrem Partner mit jeder Karte eine Frage zu seiner Person. Ihr Partner antwortet. Dann stellt Ihr Partner Ihnen Fragen, und Sie antworten. (Aide : avec chaque carte, posez une question personnelle à votre partenaire (« Wo … ? », « Wie lange … ? », « Was machst du … ? ») ; ensuite, répondez à ses questions avec des phrases complètes.)",
+      "points": ["Wohnung?", "Weg zur Arbeit?", "Wochenende?", "Deutsch lernen?"],
+      "examinateur": {
+        "role": "Le partenaire d'examen, Paul (joué par l'IA), un autre candidat de niveau A2. Il parle uniquement allemand, de façon naturelle et simple (phrases de niveau A2, passé composé possible), et tutoie la personne. Il répond en deux ou trois phrases à chaque question, puis pose sa propre question avec une de ses cartes. On alterne jusqu'à ce que chacun ait utilisé ses quatre cartes.",
+        "infos": "Qui est Paul : 29 ans, infirmier dans un hôpital de Yaoundé, il prépare un départ pour Stuttgart. Ses réponses : Wohnung → il habite avec son frère dans un petit appartement de deux pièces avec un balcon, au troisième étage, près du marché ; il le trouve un peu cher. Weg zur Arbeit → il va à l'hôpital en moto-taxi (« mit dem Motorradtaxi »), cela dure environ vingt minutes ; quand il pleut, il prend un taxi. Wochenende → le samedi matin, il travaille souvent à l'hôpital ; le samedi soir, il va parfois au cinéma avec des collègues ; le dimanche, il rend visite à ses parents et ils mangent ensemble ; le week-end dernier, il a regardé un match de football chez un ami. Deutsch lernen → il apprend l'allemand depuis huit mois, trois fois par semaine dans un cours, et le soir avec des vidéos ; le plus difficile pour lui, ce sont les articles (der, die, das). Ses cartes à lui pour poser ses questions : « Familie? », « Beruf? », « Geburtstag? », « Lieblingsessen? ». Exemples : « Hast du Geschwister? », « Was bist du von Beruf? », « Wann hast du Geburtstag? », « Was isst du am liebsten? ». S'il ne comprend pas : « Entschuldigung, kannst du die Frage bitte wiederholen? »",
+        "ouverture": "Hallo, ich bin Paul. Wir haben beide vier Karten – möchtest du anfangen?"
+      }
+    },
+    {
+      "ordre": 2,
+      "partie": 2,
+      "titre": "Teil 2",
+      "consigne": "Erzählen Sie etwas über Ihr Leben. Das Thema auf Ihrer Karte ist: „Wie feiern Sie Ihren Geburtstag?“ Die vier Fragen auf der Karte helfen Ihnen. Danach stellt Ihnen die Prüferin noch zwei Fragen. (Aide : parlez environ une minute et demie de la façon dont vous fêtez votre anniversaire, en vous aidant des 4 questions de la carte ; ensuite, répondez aux 2 questions de l'examinatrice.)",
+      "points": [
+        "Wo feiern Sie?",
+        "Wen laden Sie ein?",
+        "Was gibt es zu essen und zu trinken?",
+        "Wie haben Sie Ihren letzten Geburtstag gefeiert?"
+      ],
+      "examinateur": {
+        "role": "L'examinatrice, Frau Brigitte Hahn (jouée par l'IA). Elle parle uniquement allemand, à un rythme normal mais clair (niveau A2), et vouvoie la personne. Bienveillante, elle écoute sans interrompre pendant que la personne parle à partir de la carte. Si la personne s'arrête très vite, elle l'encourage une seule fois. Ensuite, elle pose exactement deux questions, une à la fois, et réagit brièvement à chaque réponse.",
+        "infos": "Encouragement possible (une fois) : « Erzählen Sie noch ein bisschen mehr – zum Beispiel über das Essen. » Les deux questions de l'examinatrice : 1) « Feiern Sie lieber zu Hause oder in einem Restaurant? Warum? » 2) « Welches Fest ist für Sie im Jahr am wichtigsten? » Si la personne a déjà répondu à l'une d'elles pendant son récit, elle la remplace par : « Was schenken Sie Ihren Freunden zum Geburtstag? » Elle ne donne pas de longue opinion personnelle ; si la personne lui retourne la question, elle répond en une phrase (« Ich feiere meistens im Garten, mit meiner Familie. »). Elle termine par « Vielen Dank. »",
+        "ouverture": "So, jetzt kommen wir zu Teil 2. Erzählen Sie bitte: Wie feiern Sie Ihren Geburtstag?"
+      }
+    },
+    {
+      "ordre": 3,
+      "partie": 3,
+      "titre": "Teil 3",
+      "consigne": "Ihr Freund Samuel zieht nächste Woche nach München. Sie und Ihr Partner möchten am Samstag zusammen ein Abschiedsgeschenk für ihn kaufen. Wann haben Sie beide Zeit? Sehen Sie in Ihren Terminkalender und finden Sie zusammen einen Termin. Sprechen Sie auch darüber, was Sie kaufen und wo Sie sich treffen. (Aide : avec votre partenaire, trouvez un moment où vous êtes libres tous les deux samedi pour acheter un cadeau d'adieu à Samuel : proposez, refusez en donnant une raison, acceptez ; décidez aussi quoi acheter et où vous retrouver.)",
+      "documents": [
+        {
+          "titre": "Ihr Terminkalender – Samstag",
+          "texte": "08:00 – 10:00  Wohnung putzen, Wäsche waschen\n10:00 – 12:00  frei\n12:00 – 14:00  Mittagessen bei Tante Odile\n14:00 – 15:00  frei\n15:00 – 17:00  Lerngruppe: Deutschprüfung vorbereiten\n17:00 – 18:30  frei\nab 19:00  Fußballspiel im Fernsehen mit Freunden"
+        }
+      ],
+      "examinateur": {
+        "role": "Le partenaire d'examen, Paul (joué par l'IA), niveau A2. Il parle uniquement allemand et tutoie la personne. Il veut vraiment trouver un moment : il propose, accepte ou refuse en donnant une raison tirée de son agenda, mais ne lit jamais tout son agenda d'un coup. Il propose aussi des idées de cadeau et un lieu de rendez-vous, et accepte une bonne idée de la personne. À la fin, il résume ce qui est décidé (heure, cadeau, lieu).",
+        "infos": "La scène se passe à Yaoundé, où vivent Paul, la personne et Samuel. Agenda de Paul pour samedi : jusqu'à 12:00, il travaille à l'hôpital (« Bis zwölf habe ich Dienst im Krankenhaus. ») ; 12:00 – 13:00 déjeuner avec sa famille ; 13:00 – 16:30 il garde les enfants de sa voisine (« Um zwei passe ich auf die Kinder von meiner Nachbarin auf. ») ; 16:30 – 17:00 appel vidéo avec sa sœur à Berlin ; 17:00 – 19:00 libre ; à partir de 19:30 cinéma avec des collègues. Seul créneau commun avec la personne : 17:00 – 18:30. Idées de cadeau de Paul : une écharpe et des gants chauds, parce qu'il fait froid à Munich en hiver ; sinon un album avec des photos de leurs amis ; il propose aussi d'écrire une carte avec tous les amis. Argent : il propose de partager le prix en deux, sans donner de somme précise. Lieu : il propose de se retrouver devant le centre commercial près de la gare ; il accepte un autre lieu proche. Exemple de refus : « Um zehn kann ich leider nicht, da arbeite ich noch. »",
+        "ouverture": "Wir wollen doch am Samstag zusammen ein Geschenk für Samuel kaufen. Wann hast du denn Zeit?"
+      }
+    }
+  ]
+}

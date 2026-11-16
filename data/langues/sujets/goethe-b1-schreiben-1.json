@@ -1,0 +1,51 @@
+{
+  "examen": "GOETHE_B1",
+  "epreuve": "SCHREIBEN",
+  "numero": 1,
+  "titre": "Sujet 1",
+  "publie": true,
+  "origine": "Sujet original Smart TRAVEL, écrit le 16/11/2026 au format du Goethe-Zertifikat B1, épreuve Schreiben (Aufgabe 1 : courriel personnel d'environ 80 mots ; Aufgabe 2 : avis dans un forum d'environ 80 mots ; Aufgabe 3 : courriel formel d'environ 40 mots). Aucun document officiel n'est repris.",
+  "textes": [],
+  "questions": [],
+  "taches": [
+    {
+      "ordre": 1,
+      "partie": 1,
+      "titre": "Aufgabe 1",
+      "consigne": "Sie haben vor zwei Wochen in einem Krankenhaus in Freiburg Ihre Ausbildung zur Pflegefachkraft begonnen. Ihr Freund Kevin aus Ihrem Deutschkurs in Yaoundé möchte nächstes Jahr auch nach Deutschland kommen und hat Ihnen eine E-Mail geschrieben. Antworten Sie Kevin: Beschreiben Sie, wie ein normaler Arbeitstag bei Ihnen aussieht. Erklären Sie, was für Sie am Anfang schwierig ist und warum. Machen Sie Kevin einen Vorschlag, wie er sich gut vorbereiten kann. Schreiben Sie eine E-Mail (circa 80 Wörter) und schreiben Sie etwas zu allen drei Punkten. Denken Sie an die Anrede, eine Einleitung, eine sinnvolle Reihenfolge der Punkte und einen Schluss. (Aide : répondez en environ 80 mots à votre ami Kevin, qui veut lui aussi venir en Allemagne : décrivez une journée de travail normale, expliquez ce qui est difficile pour vous au début et pourquoi, et donnez-lui un conseil pour bien se préparer. Ton amical, avec « du ».)",
+      "documents": [
+        {
+          "titre": "E-Mail von Kevin",
+          "texte": "Hallo!\nWie geht es dir in Freiburg? Du bist jetzt schon zwei Wochen im Krankenhaus – erzähl mal, wie ist die Arbeit dort? Ich möchte ja nächstes Jahr auch eine Ausbildung in Deutschland anfangen, aber ehrlich gesagt habe ich ein bisschen Angst. Hast du ein paar Tipps für mich?\nViele Grüße aus Yaoundé\nKevin"
+        }
+      ],
+      "points": [
+        "Beschreiben Sie: Wie sieht ein normaler Arbeitstag bei Ihnen aus?",
+        "Begründen Sie: Was ist für Sie am Anfang schwierig, und warum?",
+        "Machen Sie einen Vorschlag: Wie kann Kevin sich gut vorbereiten?"
+      ]
+    },
+    {
+      "ordre": 2,
+      "partie": 2,
+      "titre": "Aufgabe 2",
+      "consigne": "In einem Internetforum für Menschen, die nach Deutschland, nach Österreich oder in die Schweiz ziehen möchten, wird über die Frage diskutiert: „Deutsch lernen – lieber im Heimatland oder erst vor Ort?“ Sie lesen dort den folgenden Beitrag. Schreiben Sie nun Ihre Meinung (circa 80 Wörter). (Aide : un forum discute de la question « Apprendre l'allemand : plutôt dans son pays ou une fois sur place ? ». Lisez l'avis de Moussa, puis donnez votre propre avis en environ 80 mots, avec des arguments et un exemple.)",
+      "documents": [
+        {
+          "titre": "Beitrag von Moussa, 31 Jahre",
+          "texte": "Ich finde, man verliert zu viel Zeit, wenn man im Heimatland monatelang Deutschkurse besucht. Vor Ort lernt man die Sprache viel schneller, weil man sie jeden Tag hört: im Supermarkt, im Bus, bei der Arbeit. Mein Cousin ist mit sehr wenig Deutsch nach Hannover gegangen, und nach einem Jahr spricht er fast fließend. Außerdem sind die Kurse zu Hause teuer und oft langweilig. Mein Rat: Lernt die Grundlagen und fahrt dann los – den Rest lernt ihr in Deutschland!"
+        }
+      ]
+    },
+    {
+      "ordre": 3,
+      "partie": 3,
+      "titre": "Aufgabe 3",
+      "consigne": "Sie wohnen noch in Douala. Frau Wendt aus der Personalabteilung eines Pflegeheims in Bielefeld hat Sie für Montag um 10 Uhr zu einem Vorstellungsgespräch per Video eingeladen. Genau an diesem Tag haben Sie aber Ihren Termin für das Visum bei der Botschaft. Schreiben Sie Frau Wendt eine E-Mail (circa 40 Wörter): Entschuldigen Sie sich höflich und bitten Sie um einen neuen Termin. Vergessen Sie die Anrede und den Gruß am Schluss nicht. (Aide : e-mail formel d'environ 40 mots à la responsable du personnel : excusez-vous poliment, expliquez pourquoi vous ne pouvez pas lundi et demandez un autre rendez-vous. Commencez par « Sehr geehrte Frau Wendt, » et terminez par « Mit freundlichen Grüßen ».)",
+      "points": [
+        "Entschuldigen Sie sich höflich und nennen Sie den Grund.",
+        "Bitten Sie um einen neuen Termin."
+      ]
+    }
+  ]
+}
