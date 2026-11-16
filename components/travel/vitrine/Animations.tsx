@@ -88,7 +88,9 @@ export function Compteur({ valeur, duree = 1400 }: { valeur: number; duree?: num
     const lancer = () => {
       const debut = performance.now();
       const pas = (t: number) => {
-        const p = Math.min(1, (t - debut) / duree);
+        // Jamais en dessous de zéro : l'heure de l'image peut précéder `debut` de quelques millisecondes,
+        // ce qui affichait un chiffre négatif (« -83 offres ») au premier passage (vu le 16/11).
+        const p = Math.max(0, Math.min(1, (t - debut) / duree));
         setAffiche(Math.round(valeur * (1 - Math.pow(1 - p, 3))));
         if (p < 1) image = requestAnimationFrame(pas);
       };
