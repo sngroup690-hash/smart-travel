@@ -1,0 +1,52 @@
+{
+  "code": "IE",
+  "nom": "Irlande",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Dublin",
+  "accroche": "Un pays anglophone de l'Union européenne qui manque d'infirmiers et d'ingénieurs, et laisse ses diplômés chercher un emploi.",
+  "atouts": [
+    { "titre": "Un salaire minimum horaire élevé", "texte": "14,15 EUR de l'heure depuis le 1er janvier 2026 ; le budget 2027 annonce 14,94 EUR au 1er janvier 2027, sous réserve d'une loi.", "source": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/pay-and-employment/minimum-wage/" },
+    { "titre": "Travailler pendant ses études", "texte": "Le Stamp 2 permet un travail occasionnel de 20 heures par semaine pendant les cours et de 40 heures pendant les vacances.", "source": "https://www.irishimmigration.ie/registering-your-immigration-permission/information-on-registering/immigration-permission-stamps/" },
+    { "titre": "Du temps après le diplôme", "texte": "Après une licence honours ou un master irlandais, le Stamp 1G donne 12 à 24 mois pour chercher un emploi qualifié et un permis de travail.", "source": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/" },
+    { "titre": "Une voie rapide pour les métiers en pénurie", "texte": "Le Critical Skills Employment Permit ne demande pas de test du marché du travail ; après 2 ans, on peut obtenir le droit de vivre et travailler sans permis.", "source": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/" },
+    { "titre": "Des permis traités en quelques semaines", "texte": "Au 13 novembre 2026, le ministère traitait les demandes Critical Skills reçues le 23 octobre 2026.", "source": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/" }
+  ],
+  "opportunites": [
+    { "type": "travail", "titre": "Critical Skills Employment Permit", "texte": "Pour les diplômés dans un métier de la liste officielle (infirmier, médecin, ingénieur, informaticien…) avec une offre d'emploi de 2 ans. Pas de test du marché du travail, et un chemin vers le séjour sans permis après 2 ans.", "chiffre": { "valeur": 68911, "devise": "EUR", "unite": "an", "libelle": "Salaire qui ouvre ce permis à tout métier non exclu (seuil plus bas pour les métiers de la liste)" }, "source": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/" },
+    { "type": "travail", "titre": "Permis pour aide-soignant ou aide à domicile", "texte": "Le General Employment Permit des aides-soignants (Health Care Assistants) et aides à domicile a un seuil de salaire plus bas que les autres métiers. L'employeur doit d'abord publier l'offre en Irlande et en Europe.", "chiffre": { "valeur": 32691, "devise": "EUR", "unite": "an", "libelle": "Salaire annuel minimum exigé pour ce permis en 2026" }, "source": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/" },
+    { "type": "etudes", "titre": "Visa d'études pour un diplôme irlandais", "texte": "Pour un étudiant admis à plein temps dans un programme de la liste officielle ILEP, avec un niveau d'anglais minimal et les frais en grande partie payés d'avance.", "chiffre": { "valeur": 10000, "devise": "EUR", "unite": "an", "libelle": "Fonds à prouver par année d'études, en plus des frais" }, "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-fee-paying-private-primary-or-secondary-school/information-on-student-finances/" },
+    { "type": "apres_etudes", "titre": "Stamp 1G après un master", "texte": "Après un diplôme de niveau 9 (master) d'un établissement irlandais reconnu, 12 mois renouvelables une fois pour chercher un emploi qualifié et demander un permis de travail.", "chiffre": { "valeur": 24, "devise": "", "unite": "mois_duree", "libelle": "Durée maximale du Stamp 1G après un master" }, "source": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/" },
+    { "type": "bourse", "titre": "Bourse du gouvernement irlandais (GOI-IES)", "texte": "Pour les étudiants dont le domicile d'origine est hors de l'Union européenne, admis en master, diplôme de troisième cycle ou doctorat dans un établissement irlandais éligible.", "chiffre": { "valeur": 10000, "devise": "EUR", "unite": "total", "libelle": "Allocation pour un an, frais d'études offerts par l'établissement" }, "source": "https://hea.ie/policy/internationalisation/goi-ies/" },
+    { "type": "langue", "titre": "Cours d'anglais de 25 semaines", "texte": "Un cours d'anglais de la liste ILEP d'au moins 25 semaines ouvre un visa long séjour et le Stamp 2, avec le droit de travailler 20 heures par semaine pendant les cours.", "chiffre": { "valeur": 833, "devise": "EUR", "unite": "mois", "libelle": "Fonds à prouver par mois de séjour (6 665 EUR au plus)" }, "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-third-level-course-or-a-language-course/" },
+    { "type": "voyage", "titre": "Visa court séjour", "texte": "Pour le tourisme, une visite à la famille ou un voyage d'affaires de moins de 90 jours. Demande en ligne, dossier envoyé par courrier.", "chiffre": { "valeur": 60, "devise": "EUR", "unite": "total", "libelle": "Frais d'un visa à entrée unique" }, "source": "https://www.irishimmigration.ie/preclearance-and-entry-visas-fees/" }
+  ],
+  "metiers_recherches": [
+    { "nom": "Infirmier diplômé", "source": "https://enterprise.gov.ie/en/publications/publication-files/critical-skills-occupations-list.docx" },
+    { "nom": "Sage-femme diplômée", "source": "https://enterprise.gov.ie/en/publications/publication-files/critical-skills-occupations-list.docx" },
+    { "nom": "Médecin", "source": "https://enterprise.gov.ie/en/publications/publication-files/critical-skills-occupations-list.docx" },
+    { "nom": "Pharmacien", "source": "https://enterprise.gov.ie/en/publications/publication-files/critical-skills-occupations-list.docx" },
+    { "nom": "Kinésithérapeute", "source": "https://enterprise.gov.ie/en/publications/publication-files/critical-skills-occupations-list.docx" },
+    { "nom": "Manipulateur en radiologie", "source": "https://enterprise.gov.ie/en/publications/publication-files/critical-skills-occupations-list.docx" },
+    { "nom": "Développeur et programmeur informatique", "source": "https://enterprise.gov.ie/en/publications/publication-files/critical-skills-occupations-list.docx" },
+    { "nom": "Analyste, architecte et concepteur de systèmes informatiques", "source": "https://enterprise.gov.ie/en/publications/publication-files/critical-skills-occupations-list.docx" },
+    { "nom": "Ingénieur civil, de structure ou de chantier", "source": "https://enterprise.gov.ie/en/publications/publication-files/critical-skills-occupations-list.docx" },
+    { "nom": "Expert-comptable spécialisé en fiscalité ou en conformité", "source": "https://enterprise.gov.ie/en/publications/publication-files/critical-skills-occupations-list.docx" }
+  ],
+  "bourses": [
+    { "nom": "Government of Ireland International Education Scholarship (GOI-IES)", "organisme": "Higher Education Authority (HEA), pour le gouvernement irlandais", "niveaux": ["master", "doctorat"], "couvre": "Allocation de 10 000 EUR pour une année d'études à plein temps (niveau 9 ou 10 : master, diplôme de troisième cycle ou doctorat) et frais d'études de cette année offerts par l'établissement d'accueil. Ouverte aux étudiants dont le domicile d'origine est hors de l'Union européenne, de l'Espace économique européen, de la Suisse et du Royaume-Uni, avec une offre d'admission.", "periode": "Appel 2026 : dépôt jusqu'au 12 mars 2026 à 17 h (heure irlandaise), résultats début juin 2026. Appel 2027 pas encore publié au 16/11/2026.", "url": "https://hea.ie/policy/internationalisation/goi-ies/" }
+  ],
+  "prudence": [
+    "Pas d'ambassade d'Irlande au Cameroun, et le Cameroun n'est rattaché à aucun bureau des visas à l'étranger : le dossier et le passeport partent par courrier, en général à Dublin, ce qui demande du temps et un envoi sûr.",
+    "Délai d'environ 8 semaines pour un visa long séjour, souvent plus en période de rentrée : des étudiants signalent des retards pour septembre 2026.",
+    "Fonds élevés pour les études : 10 000 EUR par an en plus des frais d'études, dont au moins 6 000 EUR payés avant la demande.",
+    "Faux permis de travail et faux « e-visas » vendus par des agents : l'Irlande ne délivre pas de visa électronique, et l'ambassade d'Irlande en Inde signale une hausse de ces faux.",
+    "Le General Employment Permit demande souvent un test du marché du travail par l'employeur, et l'entreprise doit compter au moins 50 % de salariés européens : vérifier ces deux points avec l'employeur avant tout.",
+    "Un faux document ou un refus antérieur caché peut entraîner un refus sans appel et une interdiction de demande pendant 5 ans.",
+    "L'Irlande n'est pas dans l'espace Schengen : un visa Schengen ne permet pas d'y entrer."
+  ],
+  "photos": [
+    { "fichier": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Samuel_Beckett_Bridge_and_Sir_Rogerson%27s_Quay%2C_Dublin_20150807_1.jpg", "page": "https://commons.wikimedia.org/wiki/File:Samuel_Beckett_Bridge_and_Sir_Rogerson%27s_Quay,_Dublin_20150807_1.jpg", "auteur": "DXR", "licence": "CC BY-SA 4.0", "description": "Dublin, le pont Samuel Beckett et les quais de la Liffey" },
+    { "fichier": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Long_Room_Interior%2C_Trinity_College_Dublin%2C_Ireland_-_Diliff.jpg", "page": "https://commons.wikimedia.org/wiki/File:Long_Room_Interior,_Trinity_College_Dublin,_Ireland_-_Diliff.jpg", "auteur": "Diliff", "licence": "CC BY-SA 4.0", "description": "Dublin, la Long Room de la vieille bibliothèque du Trinity College" },
+    { "fichier": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Ireland_Cliffs_of_Moher_BW_2025-09-11_14-27-07.jpg", "page": "https://commons.wikimedia.org/wiki/File:Ireland_Cliffs_of_Moher_BW_2025-09-11_14-27-07.jpg", "auteur": "Berthold Werner", "licence": "CC BY-SA 4.0", "description": "Les falaises de Moher et la tour O'Brien, sur la côte ouest" }
+  ]
+}

@@ -1,0 +1,643 @@
+{
+  "code": "RU",
+  "nom": "Russie",
+  "verifie_le": "2026-11-16",
+  "devise": "RUB",
+  "vol_depuis_douala": {
+    "depuis": "Douala",
+    "vers": "Moscou",
+    "prix_aller_simple_min": 579,
+    "prix_aller_simple_max": null,
+    "devise": "EUR",
+    "compagnies": ["EgyptAir", "Turkish Airlines", "Ethiopian Airlines"],
+    "note": "Relevé Google Flights du 16/11/2026 : aucun vol direct entre Douala et Moscou. Aller simple le moins cher affiché : 579 € avec EgyptAir, pour un départ le vendredi 15 janvier 2027. Turkish Airlines propose 30 vols avec escale par semaine, EgyptAir 22, Ethiopian 10. Trajet le plus rapide : 13 h 40 avec escale. Pas de prix maximum publié. Attention : une carte bancaire camerounaise ne pourra pas servir en Russie pour payer le retour, il faut acheter l'aller-retour avant de partir.",
+    "source": "https://www.google.com/travel/flights/flights-from-douala-to-moscow.html"
+  },
+  "parcours": [
+    {
+      "projet": "ETUDES",
+      "nom_visa": "Visa d'études (une seule entrée, 3 mois au plus), puis visa à entrées multiples prolongé en Russie par l'université",
+      "resume": "Pour un Camerounais, la voie principale est la bourse du gouvernement russe (le « quota ») : candidature en ligne sur le site officiel education-in-russia.com, puis sélection en deux étapes, d'abord au Cameroun (ambassade de Russie à Yaoundé), ensuite par les universités. Le quota paie les études et, si besoin, l'année préparatoire de russe ; on peut aussi payer soi-même ses études. Le visa d'études se demande en personne à l'ambassade de Russie à Yaoundé, avec une invitation officielle et un certificat de séronégativité au VIH. La difficulté réelle : les cours sont surtout en russe, les cartes bancaires étrangères ne marchent pas en Russie, et la presse internationale signale des étudiants africains poussés vers l'armée russe : rester très prudent.",
+      "conditions": [
+        "Passeport camerounais obligatoire pour la bourse : un dossier avec la carte nationale d'identité au lieu du passeport n'est pas examiné. Pour la sélection 2026/2027, le passeport devait être valable au moins jusqu'au 1er mars 2028.",
+        "Pour le visa d'études, le passeport doit rester valable au moins un an et demi après la date de début du visa, et avoir au moins deux pages vierges.",
+        "Licence ou « spécialité » : relevé de notes du BAC ou du GCE A Level. Master : diplôme de licence et relevés de tous les semestres. Doctorat : diplôme de master, relevés de tous les semestres, et un mémoire d'au moins une page en russe (ou traduit en russe) sur le projet de recherche ou la liste des publications.",
+        "Choisir jusqu'à 6 universités par ordre de préférence : 2 au plus à Moscou, 2 au plus à Saint-Pétersbourg et 3 au plus dans un même district fédéral.",
+        "Documents d'études traduits en russe et certifiés (notaire ou consul). Vérifier s'ils doivent être légalisés au consulat de Russie ou apostillés.",
+        "Invitation officielle à entrer en Russie, préparée par l'université (délivrée par le ministère russe de l'Intérieur ; pour les boursiers du quota, la page officielle indique qu'elle passe par le ministère russe des Affaires étrangères).",
+        "Certificat de séronégativité au VIH valable 3 mois. L'ambassade recommande le Laboratoire PRIMA à Yaoundé et le Centre PASTOR à Douala.",
+        "Formulaire de visa rempli en ligne sur visa.kdmid.ru, imprimé, signé à la main, avec une photo 35 x 45 mm de moins de 6 mois collée en bas à gauche.",
+        "Assurance maladie obligatoire en Russie dès le premier jour du séjour."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "RUB",
+        "detail": "Aucun montant fixe : la liste de l'ambassade de Russie à Yaoundé pour le visa d'études ne demande ni relevé bancaire ni somme bloquée. Prévoir quand même de l'argent liquide en euros ou en dollars : les cartes Visa et Mastercard émises hors de Russie ne fonctionnent pas en Russie.",
+        "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/cat_gories_de_visas/"
+      },
+      "frais_visa": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "L'ambassade publie ses droits consulaires dans un fichier PDF « Frais consulaire » qui n'a pas pu être lu automatiquement (page protégée). Demander le montant à la section consulaire avant le dépôt. En cas de refus, le droit payé n'est pas remboursé.",
+        "source": "https://cameroun.mid.ru/upload/iblock/f35/ajgddekt080qw6rrpm5iwdy5cppu4c5x.PDF"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Certificat de séronégativité au VIH (prix non publié)",
+          "montant": null,
+          "devise": "XAF",
+          "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/exigences_relatives_aux_documents/"
+        },
+        {
+          "libelle": "Traduction en russe et certification des diplômes (prix non publié)",
+          "montant": null,
+          "devise": "XAF",
+          "source": "https://education-in-russia.com/how-to-proceed/admission-process"
+        },
+        {
+          "libelle": "Assurance maladie en Russie (obligatoire, prix selon l'assureur et la ville)",
+          "montant": null,
+          "devise": "RUB",
+          "source": "https://education-in-russia.com/life-in-russia/health-insurance"
+        },
+        {
+          "libelle": "Vol Douala - Moscou, aller simple le moins cher relevé sur Google Flights le 16/11/2026 (avec escale)",
+          "montant": 579,
+          "devise": "EUR",
+          "source": "https://www.google.com/travel/flights/flights-from-douala-to-moscow.html"
+        }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Aucun délai de visa n'est publié par l'ambassade de Yaoundé. Pour la bourse 2026/2027, le dépôt en ligne était ouvert du 15 septembre 2025 au 15 janvier 2026, puis venaient la sélection au Cameroun et la décision des universités. Le site officiel conseille de commencer le visa 45 jours avant le départ (page mise à jour en 2020).",
+        "source": "https://cameroun.mid.ru/fr/etudes_en_russie/"
+      },
+      "test_langue": "Aucun test de langue n'est exigé pour le visa. Les études se font surtout en russe : sans niveau intermédiaire, il faut d'abord une année préparatoire de russe (de septembre à juin), à indiquer dans le formulaire de bourse (champ n° 28). Ceux qui parlent déjà russe joignent un certificat. À la fin de l'année préparatoire, des examens sont passés ; un boursier qui les échoue perd sa bourse.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir sa voie : bourse du quota ou études payantes",
+          "description": "Le quota du gouvernement russe paie les études dans une université publique. Sans bourse, on peut postuler sur le même site en payant ses études (contrat). Lire les programmes et les villes sur le site officiel, et vérifier si le programme existe en anglais ou seulement en russe.",
+          "documents": ["Aucun"],
+          "ou": "https://education-in-russia.com",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://education-in-russia.com/how-to-proceed/admission-process" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Préparer le passeport et les documents d'études",
+          "description": "Demander ou renouveler le passeport (la carte d'identité ne suffit pas). Réunir les diplômes et relevés demandés selon le niveau. Pour le doctorat, rédiger le mémoire d'au moins une page en russe. L'ambassade conseille d'ajouter les certificats de concours ou d'activités obtenus depuis 2023.",
+          "documents": ["Passeport", "BAC ou GCE A Level et relevés, ou diplôme de licence ou de master et relevés", "Certificats de réalisations personnelles (facultatif)"],
+          "ou": "Au Cameroun",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://cameroun.mid.ru/fr/etudes_en_russie/" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Déposer la candidature en ligne",
+          "description": "Créer un compte, aller dans « Mes demandes », choisir le niveau, la spécialité et jusqu'à 6 universités, puis télécharger en PDF : le consentement au traitement des données (3 pages, en anglais ou en russe), le formulaire de 5 pages signé au champ n° 35 (pas au champ n° 36), en indiquant le besoin d'un cours préparatoire et le besoin d'un visa. Cliquer sur « Envoyer la demande pour vérification » : une demande laissée en « Brouillon » ne participe pas.",
+          "documents": ["Consentement (3 pages)", "Formulaire (5 pages)", "Scan du passeport", "Scans des diplômes et relevés"],
+          "ou": "https://education-in-russia.com",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://education-in-russia.com/news/kak-podat-zayavku-na-kvotu-pravitelstva-rossii-na-obuchenie-v-2026-27-uchebnom-godu" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Passer la première sélection au Cameroun",
+          "description": "Selon le pays, un entretien ou des épreuves peuvent être organisés par l'ambassade ou par Rossotrudnichestvo. Les informations arrivent dans l'espace personnel du site. Pour 2026/2027, la première étape s'est déroulée du 15 septembre 2025 au 15 janvier 2026. Questions : section de l'ambassade indiquée sur la page « Études en Russie ».",
+          "documents": ["Convocation reçue dans l'espace personnel"],
+          "ou": "Ambassade de Russie, Boulevard de l'URSS, Bastos, Yaoundé (contact indiqué par l'ambassade : vyalekseev@mid.ru)",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://cameroun.mid.ru/fr/etudes_en_russie/" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Attendre la décision des universités",
+          "description": "Les universités étudient les candidats retenus. Certaines font passer une épreuve à distance. Le nom de l'université d'accueil, et celui de l'université de l'année préparatoire si besoin, s'affichent dans l'espace personnel.",
+          "documents": ["Résultat affiché dans l'espace personnel"],
+          "ou": "https://education-in-russia.com",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://education-in-russia.com/how-to-proceed/admission-process" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Faire traduire les documents et faire le test VIH",
+          "description": "Faire traduire en russe et certifier le passeport et les diplômes, et vérifier s'il faut une légalisation au consulat de Russie ou une apostille. Faire le certificat VIH moins de 3 mois avant le dépôt du visa.",
+          "documents": ["Traductions certifiées", "Certificat de séronégativité au VIH"],
+          "ou": "Traducteur, notaire ; Laboratoire PRIMA (Yaoundé) ou Centre PASTOR (Douala)",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/exigences_relatives_aux_documents/" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Recevoir l'invitation et remplir le formulaire de visa",
+          "description": "L'université fait établir l'invitation officielle. Remplir ensuite le formulaire de visa en ligne, l'imprimer, le signer à la main et coller la photo 35 x 45 mm.",
+          "documents": ["Invitation officielle (original ou impression de l'invitation électronique)", "Formulaire visa.kdmid.ru signé", "Photo 35 x 45 mm"],
+          "ou": "https://visa.kdmid.ru",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/exigences_relatives_aux_documents/" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Déposer la demande de visa d'études à Yaoundé",
+          "description": "Dépôt en personne à la section consulaire, avec le dossier complet et les droits consulaires. Un reçu indique la date à laquelle le visa sera prêt. Le visa d'études est délivré pour une seule entrée et 3 mois au plus. À la remise, vérifier le nom, les dates et le numéro de passeport.",
+          "documents": ["Passeport", "Formulaire signé avec photo", "Invitation", "Certificat VIH", "Droits consulaires"],
+          "ou": "Section consulaire de l'ambassade de Russie, Boulevard de l'URSS, quartier Bastos, Yaoundé. Tél. +237 222 20 73 00, consrussecam@mid.ru",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/cat_gories_de_visas/" }
+        },
+        {
+          "ordre": 9,
+          "titre": "Arriver et se faire enregistrer dans la semaine",
+          "description": "Remplir sans rature la carte de migration à la frontière et garder sa partie détachable. Dans les 7 jours, l'université fait l'enregistrement migratoire : apporter passeport, carte de migration et visa au service des étudiants étrangers. Prendre l'assurance maladie obligatoire. Une photo du visage et les empreintes digitales peuvent être prises à l'entrée.",
+          "documents": ["Passeport avec visa", "Carte de migration", "Assurance maladie"],
+          "ou": "Frontière, puis service des étudiants étrangers de l'université",
+          "cout": { "montant": null, "devise": "RUB", "source": "https://education-in-russia.com/life-in-russia/visa" }
+        },
+        {
+          "ordre": 10,
+          "titre": "Faire prolonger le visa par l'université",
+          "description": "Le premier visa ne dure que 3 mois. Au moins 30 jours avant sa fin, demander la prolongation au service des étudiants étrangers : le visa suivant dure un an et permet de sortir de Russie. Il faut recommencer chaque année. Un séjour avec un visa périmé entraîne une amende et peut conduire à l'expulsion.",
+          "documents": ["Passeport", "Formulaire avec photo", "Contrat d'études", "Carte de migration", "Avis d'enregistrement"],
+          "ou": "Université d'accueil, en Russie",
+          "cout": { "montant": null, "devise": "RUB", "source": "https://education-in-russia.com/life-in-russia/visa" }
+        }
+      ],
+      "motifs_refus": [
+        "Dossier incomplet : le visa n'est étudié qu'avec toutes les pièces.",
+        "Passeport valable moins d'un an et demi après le début du visa, ou passeport abîmé ou avec des pages arrachées.",
+        "Certificat VIH de plus de 3 mois.",
+        "Doute sur l'authenticité d'un document.",
+        "Infraction passée à la loi russe ou interdiction d'entrer en Russie.",
+        "Pour la bourse : dossier avec la carte d'identité au lieu du passeport, documents différents de ceux demandés, ou demande restée en « Brouillon »."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Un étudiant étranger qui préparait son départ en juin 2026 a demandé comment payer en Russie. Réponse d'un habitant : « votre carte bancaire est inutile ici », il faut passer par des services russes. Partir avec de l'argent liquide et ouvrir un compte dans une banque russe sur place.",
+          "source": "https://www.reddit.com/r/AskARussian/comments/1u19cjo/international_payment_options_in_russia/"
+        },
+        {
+          "texte": "L'ambassade recommande d'ajouter à la candidature la liste de ses réalisations (concours, activités culturelles, sportives, sociales ou professionnelles) avec des certificats datés de 2023 ou après.",
+          "source": "https://cameroun.mid.ru/fr/etudes_en_russie/"
+        },
+        {
+          "texte": "L'enquête du collectif All Eyes On Wagner, reprise par RFI, cite un étudiant sénégalais parti étudier à Nijni Novgorod qui s'est retrouvé au front puis prisonnier en Ukraine. Ne signer aucun contrat avec le ministère russe de la Défense, ni aucun document en russe que l'on ne comprend pas.",
+          "source": "https://fr.allafrica.com/stories/202602110322.html"
+        },
+        {
+          "texte": "Un étudiant étranger inscrit à temps plein dans un programme accrédité peut travailler sans permis de travail en dehors des cours, sur simple attestation de l'université. Il doit arrêter ce travail s'il arrête ses études.",
+          "source": "https://education-in-russia.com/life-in-russia/work"
+        }
+      ],
+      "arnaques": [
+        "Intermédiaires qui vendent une « bourse russe garantie » : la candidature au quota se dépose soi-même en ligne sur education-in-russia.com, puis la sélection passe par l'ambassade.",
+        "Offres « études et travail » ou « Alabuga Start » pour des jeunes femmes de 18 à 22 ans : selon RFI et l'Ifri, ce programme du Tatarstan mène à une zone qui fabrique des drones pour l'armée russe.",
+        "Recruteurs sur Facebook, Instagram, Telegram, TikTok ou WhatsApp qui promettent un emploi bien payé, une prime ou la nationalité : des Camerounais sont partis ainsi et se sont retrouvés au front.",
+        "Agences de voyage qui promettent des « procédures accélérées » vers la Russie contre de l'argent.",
+        "Sites qui vendent un « e-visa Russie » à des Camerounais : le visa électronique russe n'est pas ouvert au Cameroun."
+      ],
+      "sources_officielles": [
+        "https://cameroun.mid.ru/fr/etudes_en_russie/",
+        "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/exigences_relatives_aux_documents/",
+        "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/cat_gories_de_visas/",
+        "https://www.kdmid.ru/cons/visas/",
+        "https://education-in-russia.com/how-to-proceed/admission-process",
+        "https://education-in-russia.com/life-in-russia/visa",
+        "https://education-in-russia.com/news/kak-podat-zayavku-na-kvotu-pravitelstva-rossii-na-obuchenie-v-2026-27-uchebnom-godu"
+      ]
+    },
+    {
+      "projet": "TRAVAIL",
+      "nom_visa": "Visa de travail (une seule entrée, 3 mois au plus), avec invitation du ministère russe de l'Intérieur obtenue par l'employeur",
+      "resume": "Smart TRAVEL ne présente pas le travail en Russie comme une opportunité pour les Camerounais en ce moment. En avril 2026, le ministère camerounais des Relations extérieures a annoncé que la Russie avait confirmé la mort de 16 Camerounais engagés dans sa guerre contre l'Ukraine (Reuters), et l'enquête d'All Eyes On Wagner (RFI) recense 335 combattants camerounais, dont 94 morts, souvent partis avec de fausses promesses d'emploi. La voie légale existe : un employeur russe fait établir par le ministère de l'Intérieur (MVD) une invitation de travail, puis le salarié demande un visa de travail à l'ambassade de Russie à Yaoundé. Autre voie : travailler à temps partiel pendant des études, sans permis. Toute offre doit être vérifiée avant de payer, de signer ou de partir.",
+      "conditions": [
+        "Invitation à entrer en Russie délivrée par une direction territoriale du ministère russe de l'Intérieur (MVD), à la demande de l'employeur.",
+        "Certificat de séronégativité au VIH valable 3 mois.",
+        "Passeport valable au moins un an et demi après la date de début du visa.",
+        "Formulaire visa.kdmid.ru imprimé et signé, photo 35 x 45 mm de moins de 6 mois, droits consulaires.",
+        "Le visa de travail est délivré pour une seule entrée et 3 mois au plus ; la suite du séjour se règle en Russie avec l'employeur.",
+        "Salaire minimum fédéral en Russie depuis le 1er janvier 2026 : 27 093 RUB par mois (loi fédérale n° 429-FZ du 28 novembre 2025)."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "RUB",
+        "detail": "Pas de somme à bloquer : la liste de l'ambassade pour le visa de travail ne demande pas de relevé bancaire. C'est l'invitation du ministère russe de l'Intérieur, obtenue par l'employeur, qui compte.",
+        "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/cat_gories_de_visas/"
+      },
+      "frais_visa": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Montant publié par l'ambassade dans un fichier PDF « Frais consulaire » qui n'a pas pu être lu automatiquement. Le demander à la section consulaire. Non remboursé en cas de refus.",
+        "source": "https://cameroun.mid.ru/upload/iblock/f35/ajgddekt080qw6rrpm5iwdy5cppu4c5x.PDF"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Certificat de séronégativité au VIH (prix non publié)",
+          "montant": null,
+          "devise": "XAF",
+          "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/exigences_relatives_aux_documents/"
+        },
+        {
+          "libelle": "Vol Douala - Moscou, aller simple le moins cher relevé sur Google Flights le 16/11/2026",
+          "montant": 579,
+          "devise": "EUR",
+          "source": "https://www.google.com/travel/flights/flights-from-douala-to-moscow.html"
+        }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Aucun délai officiel n'est publié ni pour l'invitation de travail ni pour le visa à Yaoundé.",
+        "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/cat_gories_de_visas/"
+      },
+      "test_langue": "L'ambassade n'exige aucun test de langue pour le visa de travail. Mais le contrat, les papiers et le travail sont en russe : sans russe, il est impossible de vérifier ce que l'on signe. Des recrues africaines ont signé des contrats en russe sans les comprendre.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Se méfier de toute offre reçue par les réseaux sociaux",
+          "description": "Les recruteurs vers l'armée russe passent surtout par Facebook, Instagram, Telegram, TikTok et WhatsApp, avec des photos de gratte-ciel et de grosses voitures. Ils promettent 2 000 à 2 500 dollars par mois, une prime et la nationalité. Une offre de « gardiennage », de « chantier » ou de « reconstruction » payée d'avance par le recruteur est un signal d'alarme.",
+          "documents": ["Capture de l'offre et coordonnées du recruteur"],
+          "ou": "Au Cameroun, avant tout contact",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://fr.allafrica.com/stories/202602110322.html" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Vérifier que l'employeur existe vraiment",
+          "description": "Demander le nom exact de l'entreprise, son numéro d'immatriculation et son adresse, puis vérifier qu'elle figure au registre officiel des entreprises russes tenu par le service fédéral des impôts. Refuser toute « agence » qui ne donne pas ces informations.",
+          "documents": ["Nom et numéro d'immatriculation de l'entreprise"],
+          "ou": "https://egrul.nalog.ru",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://egrul.nalog.ru" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Exiger le contrat avant le départ",
+          "description": "Recevoir le contrat de travail avant de partir, dans une langue que l'on comprend, avec le poste, le salaire, l'adresse du travail et le nom de l'employeur civil. Refuser tout contrat avec le ministère russe de la Défense ou une société militaire. Laisser une copie à sa famille.",
+          "documents": ["Contrat de travail traduit"],
+          "ou": "Avec l'employeur",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://fr.allafrica.com/stories/202602110322.html" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Laisser l'employeur demander l'invitation de travail",
+          "description": "C'est l'employeur qui fait établir l'invitation par le ministère russe de l'Intérieur. Ne rien payer à un intermédiaire qui prétend obtenir le visa sans employeur.",
+          "documents": ["Copie du passeport envoyée à l'employeur"],
+          "ou": "En Russie, par l'employeur",
+          "cout": { "montant": null, "devise": "RUB", "source": "https://www.kdmid.ru/cons/visas/" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Faire le certificat VIH et remplir le formulaire",
+          "description": "Faire le test moins de 3 mois avant le dépôt. Remplir le formulaire en ligne, l'imprimer, le signer et coller la photo.",
+          "documents": ["Certificat VIH", "Formulaire visa.kdmid.ru", "Photo 35 x 45 mm"],
+          "ou": "Laboratoire PRIMA (Yaoundé) ou Centre PASTOR (Douala) ; https://visa.kdmid.ru",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/exigences_relatives_aux_documents/" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Déposer la demande de visa de travail à Yaoundé",
+          "description": "Dépôt en personne avec l'invitation originale (ou son impression électronique), le passeport, le formulaire, le certificat VIH et les droits consulaires.",
+          "documents": ["Passeport", "Invitation du MVD", "Certificat VIH", "Formulaire signé", "Droits consulaires"],
+          "ou": "Section consulaire de l'ambassade de Russie, Boulevard de l'URSS, Bastos, Yaoundé. Tél. +237 222 20 73 00",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/cat_gories_de_visas/" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Donner à sa famille de quoi vous retrouver",
+          "description": "Laisser à sa famille une copie du passeport, du visa, du contrat, l'adresse de l'employeur et ses contacts. Des familles camerounaises n'ont plus de nouvelles depuis des mois de proches partis travailler en Russie.",
+          "documents": ["Copies du passeport, du visa et du contrat"],
+          "ou": "Au Cameroun",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://afrique.le360.ma/societe/cameroun-jai-appris-quil-est-mort-au-front-je-nai-plus-de-ses-nouvelles-la-detresse-des-familles-de_3EAUBL3BMBDYVP5JWB5I4KIY6Q/" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Arriver et se faire enregistrer dans la semaine",
+          "description": "Remplir la carte de migration à la frontière et la garder. L'enregistrement migratoire se fait dans les 7 jours. Une photo du visage et les empreintes digitales peuvent être prises à l'entrée.",
+          "documents": ["Passeport avec visa", "Carte de migration"],
+          "ou": "Frontière, puis adresse de séjour en Russie",
+          "cout": { "montant": null, "devise": "RUB", "source": "https://education-in-russia.com/life-in-russia/visa" }
+        }
+      ],
+      "motifs_refus": [
+        "Pas d'invitation du ministère russe de l'Intérieur, ou invitation non valable.",
+        "Certificat VIH de plus de 3 mois.",
+        "Passeport valable moins d'un an et demi après le début du visa.",
+        "Dossier incomplet ou doute sur un document.",
+        "Infraction passée à la loi russe ou interdiction d'entrée."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Un Camerounais a raconté sur RFI être parti pour un emploi de gardiennage d'environ 2 000 dollars par mois ; après une courte formation, il s'est retrouvé au front et a été blessé.",
+          "source": "https://fr.allafrica.com/stories/202602110322.html"
+        },
+        {
+          "texte": "Une Camerounaise raconte que son conjoint, maçon, est parti « reconstruire le pays après la guerre » avec un réseau qui a tout payé. Sur place, il a signé au ministère russe de la Défense et n'a plus donné de nouvelles depuis plus d'un an (témoignage recueilli à Yaoundé, novembre 2026).",
+          "source": "https://afrique.le360.ma/societe/cameroun-jai-appris-quil-est-mort-au-front-je-nai-plus-de-ses-nouvelles-la-detresse-des-familles-de_3EAUBL3BMBDYVP5JWB5I4KIY6Q/"
+        },
+        {
+          "texte": "Le Cameroun dit ne pas envoyer de troupes à l'étranger hors mandat international et a mis en garde ses citoyens contre la participation à des conflits étrangers. Un rapport présenté au Parlement du Kenya parle de 1 000 Kényans recrutés par de fausses promesses d'emploi.",
+          "source": "https://www.myjoyonline.com/russia-confirms-16-cameroonian-soldiers-killed-in-ukraine-war/"
+        }
+      ],
+      "arnaques": [
+        "Emploi « bien payé » en Russie proposé par un inconnu qui paie le billet et le visa : des recrues africaines se retrouvent à signer un contrat militaire en russe.",
+        "Programme « Alabuga Start » proposé aux jeunes femmes de 18 à 22 ans : il mène à une zone industrielle qui produit des drones pour l'armée russe, selon RFI et l'Ifri.",
+        "Agences qui promettent un visa de travail sans employeur ou des « procédures accélérées » contre paiement.",
+        "Offres de « reconstruction » ou de « chantier » qui demandent de partir vite, sans contrat lisible."
+      ],
+      "sources_officielles": [
+        "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/cat_gories_de_visas/",
+        "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/exigences_relatives_aux_documents/",
+        "https://www.kdmid.ru/cons/visas/",
+        "http://publication.pravo.gov.ru/document/0001202511280091",
+        "https://egrul.nalog.ru"
+      ]
+    },
+    {
+      "projet": "LANGUE",
+      "nom_visa": "Visa d'études pour apprendre le russe (invitation de l'université)",
+      "resume": "Apprendre le russe en Russie passe surtout par l'année préparatoire d'une université : un an, de septembre à juin, avec du russe et des matières liées à la future spécialité. Elle est payante, sauf pour les boursiers du quota du gouvernement russe pour qui elle est prise en charge. Les universités proposent aussi des cours de russe et des écoles d'été ou d'hiver. Le visa est un visa d'études, avec invitation officielle et certificat VIH. Les mêmes risques que pour les études s'appliquent : argent liquide indispensable et recrutements trompeurs.",
+      "conditions": [
+        "Inscription dans une université russe (année préparatoire ou cours de russe) qui fait établir l'invitation officielle.",
+        "Passeport valable au moins un an et demi après le début du visa.",
+        "Certificat de séronégativité au VIH valable 3 mois.",
+        "Formulaire visa.kdmid.ru signé, photo 35 x 45 mm, droits consulaires.",
+        "Assurance maladie obligatoire en Russie."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "RUB",
+        "detail": "Aucun montant fixe : la liste de l'ambassade pour le visa d'études ne demande pas de relevé bancaire. Prévoir de l'argent liquide, les cartes étrangères ne marchant pas en Russie.",
+        "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/cat_gories_de_visas/"
+      },
+      "frais_visa": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Montant dans le PDF « Frais consulaire » de l'ambassade, non lisible automatiquement. À demander à la section consulaire.",
+        "source": "https://cameroun.mid.ru/upload/iblock/f35/ajgddekt080qw6rrpm5iwdy5cppu4c5x.PDF"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Frais de l'année préparatoire pour un non-boursier (variables selon l'université et la ville ; le seul chiffre officiel trouvé date de 2020 et n'est pas retenu)",
+          "montant": null,
+          "devise": "RUB",
+          "source": "https://education-in-russia.com/education-in-russia/russian/preparatory-faculties"
+        },
+        {
+          "libelle": "Vol Douala - Moscou, aller simple le moins cher relevé sur Google Flights le 16/11/2026",
+          "montant": 579,
+          "devise": "EUR",
+          "source": "https://www.google.com/travel/flights/flights-from-douala-to-moscow.html"
+        }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "L'année préparatoire commence en général en septembre. Aucun délai de visa n'est publié par l'ambassade de Yaoundé.",
+        "source": "https://education-in-russia.com/education-in-russia/russian/preparatory-faculties"
+      },
+      "test_langue": "Aucun niveau demandé au départ. À la fin de l'année préparatoire, on reçoit un certificat officiel du niveau de russe ; le niveau peut aussi être certifié par le test officiel de russe pour étrangers (TORFL).",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir l'université et la formule",
+          "description": "Comparer les années préparatoires et les cours de russe sur le site officiel. On peut faire l'année préparatoire dans une université et la licence ou le master dans une autre.",
+          "documents": ["Aucun"],
+          "ou": "https://education-in-russia.com/education-in-russia/russian/preparatory-faculties",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://education-in-russia.com/education-in-russia/russian/preparatory-faculties" }
+        },
+        {
+          "ordre": 2,
+          "titre": "S'inscrire et recevoir l'invitation",
+          "description": "S'inscrire auprès de l'université, payer selon ses conditions, puis attendre l'invitation officielle qu'elle fait établir.",
+          "documents": ["Passeport", "Diplômes", "Contrat avec l'université"],
+          "ou": "Université choisie",
+          "cout": { "montant": null, "devise": "RUB", "source": "https://education-in-russia.com/life-in-russia/visa" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Préparer le dossier de visa",
+          "description": "Faire le certificat VIH moins de 3 mois avant le dépôt, remplir et signer le formulaire en ligne, coller la photo.",
+          "documents": ["Certificat VIH", "Formulaire signé", "Photo 35 x 45 mm"],
+          "ou": "Laboratoire PRIMA (Yaoundé) ou Centre PASTOR (Douala) ; https://visa.kdmid.ru",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/exigences_relatives_aux_documents/" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Déposer le visa d'études à Yaoundé",
+          "description": "Dépôt en personne avec l'invitation, le passeport, le formulaire, le certificat VIH et les droits consulaires. Visa d'une seule entrée, 3 mois au plus.",
+          "documents": ["Passeport", "Invitation", "Certificat VIH", "Formulaire"],
+          "ou": "Section consulaire de l'ambassade de Russie, Boulevard de l'URSS, Bastos, Yaoundé",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/cat_gories_de_visas/" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Arriver, s'enregistrer et prolonger le visa",
+          "description": "Enregistrement migratoire par l'université dans les 7 jours, assurance maladie, puis prolongation du visa au moins 30 jours avant la fin des 3 premiers mois.",
+          "documents": ["Passeport", "Carte de migration", "Assurance maladie"],
+          "ou": "Université d'accueil",
+          "cout": { "montant": null, "devise": "RUB", "source": "https://education-in-russia.com/life-in-russia/visa" }
+        }
+      ],
+      "motifs_refus": [
+        "Pas d'invitation officielle.",
+        "Certificat VIH de plus de 3 mois.",
+        "Passeport valable moins d'un an et demi après le début du visa.",
+        "Dossier incomplet."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Les boursiers qui échouent aux examens de fin d'année préparatoire perdent leur bourse : prendre le russe très au sérieux dès le premier mois.",
+          "source": "https://education-in-russia.com/education-in-russia/russian/preparatory-faculties"
+        },
+        {
+          "texte": "Prévoir de l'argent liquide en arrivant : une carte bancaire émise hors de Russie ne fonctionne pas dans le pays.",
+          "source": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.18871.html"
+        }
+      ],
+      "arnaques": [
+        "Écoles ou agents qui proposent « cours de russe + travail payé » : c'est un schéma utilisé pour attirer des jeunes Africains vers des usines militaires ou l'armée.",
+        "Paiement demandé à un intermédiaire au lieu de l'université elle-même."
+      ],
+      "sources_officielles": [
+        "https://education-in-russia.com/education-in-russia/russian/preparatory-faculties",
+        "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/cat_gories_de_visas/",
+        "https://education-in-russia.com/life-in-russia/visa"
+      ]
+    },
+    {
+      "projet": "TOURISME",
+      "nom_visa": "Visa touristique ordinaire (une entrée, un mois au plus) ou visa d'affaires sur invitation. Pas de visa électronique pour le passeport camerounais.",
+      "resume": "Un Camerounais avec un passeport ordinaire doit obtenir un visa avant de partir ; seuls les passeports diplomatiques et de service sont dispensés, pour 90 jours. Le visa électronique russe est ouvert à 64 pays, dont le Kenya et le Zimbabwe, mais pas au Cameroun. Le visa touristique délivré à Yaoundé demande une confirmation d'accueil d'un voyagiste inscrit au registre fédéral russe ; il vaut pour une seule entrée et un mois au plus. Le visa d'affaires demande une invitation officielle. Sur place, les cartes bancaires étrangères ne marchent pas : prévoir du liquide.",
+      "conditions": [
+        "Passeport valable en règle générale au moins 6 mois après la fin du visa, avec au moins deux pages vierges.",
+        "Formulaire visa.kdmid.ru imprimé et signé, photo 35 x 45 mm de moins de 6 mois.",
+        "Tourisme : confirmation d'accueil d'un touriste étranger délivrée par un voyagiste inscrit au registre fédéral unifié des voyagistes russes.",
+        "Affaires : invitation délivrée par le ministère russe de l'Intérieur ou par le ministère russe des Affaires étrangères. Visa d'une ou deux entrées jusqu'à 3 mois, ou à entrées multiples jusqu'à un an.",
+        "Assurance médicale demandée pour le visa.",
+        "Avec un visa touristique ou d'affaires, le séjour total ne peut pas dépasser 90 jours sur chaque période de 180 jours."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "RUB",
+        "detail": "Aucun montant fixe n'est demandé dans la liste de l'ambassade. Prévoir assez de liquide pour tout le séjour, les cartes étrangères ne fonctionnant pas en Russie.",
+        "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/cat_gories_de_visas/"
+      },
+      "frais_visa": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Montant dans le PDF « Frais consulaire » de l'ambassade, non lisible automatiquement. Non remboursé en cas de refus.",
+        "source": "https://cameroun.mid.ru/upload/iblock/f35/ajgddekt080qw6rrpm5iwdy5cppu4c5x.PDF"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Assurance médicale de voyage (prix non publié)",
+          "montant": null,
+          "devise": "XAF",
+          "source": "https://www.kdmid.ru/cons/visas/health-insurance/"
+        },
+        {
+          "libelle": "Vol Douala - Moscou, aller simple le moins cher relevé sur Google Flights le 16/11/2026",
+          "montant": 579,
+          "devise": "EUR",
+          "source": "https://www.google.com/travel/flights/flights-from-douala-to-moscow.html"
+        }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Aucun délai publié par l'ambassade de Yaoundé. Le reçu remis au dépôt indique la date à laquelle le visa est prêt.",
+        "source": "https://www.kdmid.ru/cons/visas/"
+      },
+      "test_langue": "Aucun.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Vérifier qu'il faut un visa",
+          "description": "Passeport ordinaire camerounais : visa obligatoire. Le visa électronique russe n'est pas ouvert au Cameroun.",
+          "documents": ["Passeport"],
+          "ou": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://electronic-visa.kdmid.ru/country.html" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Obtenir la confirmation d'accueil ou l'invitation",
+          "description": "Tourisme : demander à un voyagiste russe inscrit au registre fédéral la confirmation d'accueil. Affaires : demander au partenaire russe de faire établir l'invitation officielle.",
+          "documents": ["Confirmation d'accueil touristique ou invitation officielle"],
+          "ou": "Voyagiste ou partenaire en Russie",
+          "cout": { "montant": null, "devise": "RUB", "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/cat_gories_de_visas/" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Remplir le formulaire et prendre l'assurance",
+          "description": "Remplir le formulaire en ligne, l'imprimer, le signer et coller la photo. Prendre une assurance médicale pour tout le séjour.",
+          "documents": ["Formulaire signé", "Photo 35 x 45 mm", "Assurance médicale"],
+          "ou": "https://visa.kdmid.ru",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://www.kdmid.ru/cons/visas/" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Déposer la demande à Yaoundé",
+          "description": "Dépôt en personne à la section consulaire, avec les droits consulaires. Le visa touristique vaut pour une seule entrée et un mois au plus.",
+          "documents": ["Passeport", "Formulaire", "Confirmation ou invitation", "Droits consulaires"],
+          "ou": "Section consulaire de l'ambassade de Russie, Boulevard de l'URSS, Bastos, Yaoundé. Tél. +237 222 20 73 00",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/cat_gories_de_visas/" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Partir avec du liquide et un billet retour",
+          "description": "Acheter l'aller-retour avant le départ, emporter des euros ou des dollars en espèces, remplir la carte de migration à l'arrivée et la garder jusqu'à la sortie.",
+          "documents": ["Billet aller-retour", "Carte de migration"],
+          "ou": "Aéroport de Douala, puis frontière russe",
+          "cout": { "montant": 579, "devise": "EUR", "source": "https://www.google.com/travel/flights/flights-from-douala-to-moscow.html" }
+        }
+      ],
+      "motifs_refus": [
+        "Pas de confirmation d'accueil d'un voyagiste inscrit au registre, ou invitation absente pour un voyage d'affaires.",
+        "Passeport trop court ou abîmé.",
+        "Dossier incomplet.",
+        "Infraction passée à la loi russe ou interdiction d'entrée."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Une carte Visa émise hors de Russie ne fonctionne pas en Russie depuis mars 2022 : prévoir tout le budget en espèces.",
+          "source": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.18871.html"
+        }
+      ],
+      "arnaques": [
+        "Sites qui vendent un « e-visa Russie » aux Camerounais : le Cameroun ne figure pas dans la liste officielle des pays admis.",
+        "Faux voyagistes : vérifier que le voyagiste est bien inscrit au registre fédéral russe avant de payer la confirmation d'accueil."
+      ],
+      "sources_officielles": [
+        "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+        "https://electronic-visa.kdmid.ru/country.html",
+        "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/cat_gories_de_visas/",
+        "https://www.kdmid.ru/cons/visas/"
+      ]
+    }
+  ],
+  "cv": {
+    "format": "CV en russe (« резюме »), souvent rempli directement sur les sites d'emploi russes",
+    "regles": [
+      "Écrire en russe : les offres et les échanges avec les employeurs se font en russe.",
+      "Indiquer clairement sa nationalité et sa situation de séjour (visa d'études, besoin d'une invitation de travail).",
+      "Ne jamais envoyer l'original de son passeport ni de ses diplômes à un recruteur."
+    ],
+    "source": null
+  },
+  "portails_emploi": [
+    {
+      "nom": "Работа России (Rabota Rossii)",
+      "url": "https://trudvsem.ru",
+      "note": "Portail public russe de l'emploi, en russe. Pas de filtre pour les étrangers ou le parrainage de visa. À utiliser seulement pour vérifier qu'un employeur publie de vraies offres."
+    },
+    {
+      "nom": "hh.ru (HeadHunter)",
+      "url": "https://hh.ru",
+      "note": "Grand site privé d'offres d'emploi, en russe. Pas de filtre « parrainage de visa ». Aucune offre ne doit être acceptée sans contrat lisible et vérification de l'entreprise."
+    },
+    {
+      "nom": "Registre officiel des entreprises russes (EGRUL)",
+      "url": "https://egrul.nalog.ru",
+      "note": "Pas un site d'offres : il sert à vérifier qu'une entreprise qui vous recrute existe vraiment."
+    }
+  ],
+  "installation": [
+    {
+      "titre": "Enregistrement migratoire",
+      "texte": "Dans les 7 jours qui suivent l'arrivée, il faut être enregistré à son adresse de séjour. Pour les étudiants, l'université s'en charge avec le passeport, la carte de migration et le visa. L'avis d'enregistrement est à refaire à chaque prolongation de visa et à chaque voyage.",
+      "source": "https://education-in-russia.com/life-in-russia/visa"
+    },
+    {
+      "titre": "Argent et banque",
+      "texte": "Les cartes Visa émises hors de Russie ne fonctionnent pas en Russie depuis mars 2022. Partir avec des euros ou des dollars en espèces et ouvrir un compte dans une banque russe sur place. Faire venir de l'argent du Cameroun vers la Russie est difficile : vérifier avant le départ quelle solution marche vraiment.",
+      "source": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.18871.html"
+    },
+    {
+      "titre": "Assurance maladie",
+      "texte": "L'assurance maladie est obligatoire pour tous les étrangers dès le premier jour en Russie. Les étudiants prennent une assurance maladie privée (DMS) à leur arrivée.",
+      "source": "https://education-in-russia.com/life-in-russia/health-insurance"
+    },
+    {
+      "titre": "Logement",
+      "texte": "Les universités russes proposent une place en résidence universitaire aux étudiants à temps plein, avec un petit loyer variable selon l'université. Les boursiers de l'olympiade Open Doors sont logés gratuitement.",
+      "source": "https://cameroun.mid.ru/fr/press-centre/news/187_aides_aux_citoyens_trangers_talentueux/"
+    },
+    {
+      "titre": "Photo et empreintes à l'entrée",
+      "texte": "L'ambassade annonce une expérimentation (du 1er décembre 2024 au 30 juin 2026) où la photo du visage et les empreintes digitales des étrangers sont relevées à l'entrée. Le visa reste demandé de la même façon.",
+      "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/exp_rimentation/"
+    },
+    {
+      "titre": "Prolonger son visa",
+      "texte": "Aucun visa ne couvre toute la durée des études : l'université fait prolonger le visa chaque année. S'y prendre au moins 30 jours avant la fin.",
+      "source": "https://education-in-russia.com/life-in-russia/visa"
+    }
+  ],
+  "points_incertains": [
+    "Prix du visa russe pour un Camerounais : l'ambassade publie un PDF « Frais consulaire » (https://cameroun.mid.ru/upload/iblock/f35/ajgddekt080qw6rrpm5iwdy5cppu4c5x.PDF) qui n'a pas pu être lu (page protégée contre la lecture automatique). Valeur laissée à null.",
+    "Délai de traitement du visa à Yaoundé et jours de réception : non publiés sur les pages lisibles de l'ambassade.",
+    "Bourse 2027/2028 : le calendrier 2026/2027 (15 septembre 2025 - 15 janvier 2026) est confirmé par l'ambassade et par education-in-russia.com, mais aucune annonce du calendrier 2027/2028 n'a été trouvée au 16/11/2026. À vérifier sur le site officiel avant de promettre une date.",
+    "Nombre de bourses russes réservées au Cameroun : inconnu. Le MINESUP annonçait 45 bourses pour 2018-2019. Un article de Kamerpower annonce « 16 bourses pour 2025/2026 », mais c'est un article de 2017 republié avec une nouvelle date : chiffre non retenu.",
+    "Montant de la bourse mensuelle du quota : non trouvé sur une page officielle.",
+    "Les pages d'education-in-russia.com sur le visa, le travail des étudiants et l'année préparatoire datent de 2020. Les démarches y sont reprises, mais leurs montants (frais d'année préparatoire, amendes, prix de l'assurance) ne sont pas retenus.",
+    "Salaire minimum 2026 (27 093 RUB) : la loi n° 429-FZ est bien publiée sur le portail officiel, mais son PDF est une image ; le montant a été lu dans la presse économique russe (Kontur, buh.ru) qui cite cette loi.",
+    "L'expérimentation sur la photo et les empreintes à l'entrée court jusqu'au 30 juin 2026 selon l'ambassade ; sa prolongation n'a pas été vérifiée.",
+    "Présence d'une Maison russe (Rossotrudnichestvo) au Cameroun : non confirmée. L'ambassade gère elle-même la première étape de la sélection.",
+    "Chiffres sur les Camerounais recrutés par l'armée russe : ils varient selon la source (16 morts confirmés par la Russie selon Yaoundé en avril 2026 ; 335 combattants et 94 morts recensés par All Eyes On Wagner jusqu'à mi-2025). Les autorités russes nient tout recrutement illégal d'Africains.",
+    "Voie « spécialiste hautement qualifié » (salaire minimum élevé, procédure simplifiée) : non étudiée faute de page officielle lisible du ministère russe de l'Intérieur.",
+    "Les règles du CV russe n'ont pas de source officielle : elles sont données comme conseils de prudence."
+  ]
+}

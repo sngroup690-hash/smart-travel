@@ -1,0 +1,115 @@
+{
+  "code": "MA",
+  "nom": "Maroc",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Rabat",
+  "accroche": "Des universités publiques ouvertes aux étudiants africains par la coopération, à un vol direct de Douala.",
+  "atouts": [
+    {
+      "titre": "Des milliers d'étudiants africains",
+      "texte": "En 2019/2020, environ 14 500 étudiants étrangers suivaient des études dans les établissements publics marocains, dont 12 500 venus de 47 pays africains.",
+      "source": "https://www.amci.ma/cooperation-academique"
+    },
+    {
+      "titre": "Bourses du Royaume du Maroc",
+      "texte": "L'Agence marocaine de coopération internationale (AMCI) accorde chaque année des bourses aux étudiants étrangers : plus de 12 000 en ont bénéficié en 2019/2020.",
+      "source": "https://www.amci.ma/cooperation-academique"
+    },
+    {
+      "titre": "Une cité universitaire internationale",
+      "texte": "À Rabat, la Cité universitaire internationale loge des étudiants retenus par l'AMCI, avec infirmerie, cabinet médical et clinique dentaire ; le loyer d'un étudiant est de 50 MAD par mois.",
+      "source": "https://www.amci.ma/sites/default/files/2024-07/Reglement%20interieur%20de%20la%20CUI%202024-2025.pdf"
+    },
+    {
+      "titre": "Un accompagnement en langues",
+      "texte": "Le Centre international de langues de l'AMCI donne une année de mise à niveau en français aux étudiants non francophones et des cours de darija à tous ses étudiants.",
+      "source": "https://www.amci.ma/cooperation-academique"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "bourse",
+      "titre": "Bourse du Royaume du Maroc (AMCI)",
+      "texte": "Pour les bacheliers camerounais, et pour les titulaires d'une licence ou d'un master obtenus au Maroc. La candidature se dépose au MINESUP à Yaoundé, qui la transmet à la partie marocaine. Condition principale : respecter l'âge, la mention et la date limite du communiqué de l'année.",
+      "chiffre": null,
+      "source": "https://www.amci.ma/cooperation-academique"
+    },
+    {
+      "type": "etudes",
+      "titre": "Université publique par la voie AMCI",
+      "texte": "Pour étudier dans une université publique marocaine, avec ou sans bourse. Le dossier doit être transmis par l'AMCI, et l'inscription se fait avec l'autorisation du ministère marocain de l'Enseignement supérieur.",
+      "chiffre": null,
+      "source": "https://www.uca.ma/fr/page/agence-marocaine-de-la-cooperation-internationale-amci"
+    },
+    {
+      "type": "etudes",
+      "titre": "Établissement privé ou grande école agréée",
+      "texte": "Pour ceux qui financent leurs études. Avec une attestation d'inscription et la preuve de moyens suffisants, on demande le visa ; pour un établissement privé non classé grande école agréée, il faut l'avis préalable du ministère marocain des Affaires étrangères.",
+      "chiffre": null,
+      "source": "https://www.consulat.ma/fr/visas-ordinaires"
+    },
+    {
+      "type": "langue",
+      "titre": "Apprendre la darija avec l'AMCI",
+      "texte": "Pour les étudiants retenus par l'AMCI : cours de darija pour la vie quotidienne, et mise à niveau en français pour ceux qui ne sont pas francophones.",
+      "chiffre": null,
+      "source": "https://www.amci.ma/cooperation-academique"
+    },
+    {
+      "type": "travail",
+      "titre": "Contrat de travail visé (très limité)",
+      "texte": "Pour un profil aux compétences rares au Maroc. L'employeur doit obtenir une attestation de l'ANAPEC montrant qu'aucun Marocain ne convient, puis faire viser le contrat par le ministère de l'Emploi. C'est lui qui paie l'attestation.",
+      "chiffre": { "valeur": 5000, "devise": "MAD", "unite": "total", "libelle": "Coût de l'attestation ANAPEC payé par l'employeur, hors taxes" },
+      "source": "https://rabat.eregulations.org/procedure/181/137?l=fr"
+    },
+    {
+      "type": "voyage",
+      "titre": "Visa de court séjour",
+      "texte": "Pour le tourisme, une visite familiale ou un voyage d'affaires. Le dossier se dépose à l'ambassade du Maroc à Yaoundé ; l'hôtel et le billet aller-retour se montrent à la remise du visa.",
+      "chiffre": { "valeur": 3, "devise": null, "unite": "mois_duree", "libelle": "Durée maximale de chaque séjour avec un visa court" },
+      "source": "https://www.consulat.ma/fr/types-de-visas-octroyes"
+    }
+  ],
+  "metiers_recherches": [],
+  "bourses": [
+    {
+      "nom": "Bourse du Royaume du Maroc",
+      "organisme": "Agence marocaine de coopération internationale (AMCI), candidature par le MINESUP au Cameroun",
+      "niveaux": ["licence", "master", "doctorat"],
+      "couvre": "Une allocation pour les études dans un établissement public marocain, et une place possible à la Cité universitaire internationale de Rabat (loyer prélevé sur la bourse). Le montant mensuel n'est pas publié sur une page officielle. Le niveau post-universitaire est réservé aux titulaires d'une licence ou d'un master obtenus au Maroc.",
+      "periode": "Communiqué annuel du MINESUP ; pour 2026/2027, dépôt au plus tard le 5 juin 2026.",
+      "url": "https://www.amci.ma/cooperation-academique"
+    }
+  ],
+  "prudence": [
+    "Le Cameroun ne fait pas partie des pays dispensés de visa : un visa est obligatoire. Le visa électronique (acces-maroc.ma) n'est ouvert qu'à certains profils, par exemple ceux qui ont déjà un visa à entrées multiples valable de l'espace Schengen, des États-Unis ou du Royaume-Uni ; l'éligibilité des Camerounais n'a pas pu être confirmée sur le portail.",
+    "Le travail est très difficile à obtenir : le Code du travail applique la préférence nationale, et l'employeur doit prouver qu'aucun Marocain ne peut occuper le poste.",
+    "On ne peut pas changer de type de visa une fois au Maroc : entrer comme touriste pour chercher du travail ne mène à rien de légal.",
+    "Pour les boursiers, le communiqué 2026/2027 prévient que les parents doivent prendre l'étudiant en charge la première année, le complément de bourse camerounais n'arrivant qu'en deuxième année.",
+    "Au-delà de 3 mois, une carte d'immatriculation est obligatoire ; sans elle, le séjour devient irrégulier.",
+    "Des étudiants subsahariens témoignent de comportements racistes au quotidien, tout en décrivant une communauté étudiante africaine forte et solidaire."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Walls_of_Kasbah_of_Udayas_and_new_Mohammed_VI_Tower_%282024%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Walls_of_Kasbah_of_Udayas_and_new_Mohammed_VI_Tower_(2024).jpg",
+      "auteur": "Petar Milošević",
+      "licence": "CC BY-SA 4.0",
+      "description": "Rabat, les remparts de la kasbah des Oudayas et la nouvelle tour Mohammed VI"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Sunrise_in_Casablanca_with_Hassan_II_Mosque.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sunrise_in_Casablanca_with_Hassan_II_Mosque.jpg",
+      "auteur": "SpreeTom",
+      "licence": "CC BY-SA 4.0",
+      "description": "Casablanca au lever du soleil, avec la mosquée Hassan II au loin"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/c/c2/2026_%28365_Challenge%29_-_Day_187_-_Jemaa_el-fnaa_square_with_evening_market%2C_Marrakech%2C_Morocco_2010_-_Flickr_-_ambabheg.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2026_(365_Challenge)_-_Day_187_-_Jemaa_el-fnaa_square_with_evening_market,_Marrakech,_Morocco_2010_-_Flickr_-_ambabheg.jpg",
+      "auteur": "Forbes Johnston from Winchester, UK",
+      "licence": "CC BY 4.0",
+      "description": "Marrakech, la place Jemaa el-Fna et son marché du soir"
+    }
+  ]
+}

@@ -1,0 +1,896 @@
+{
+  "code": "NL",
+  "nom": "Pays-Bas",
+  "verifie_le": "2026-11-16",
+  "devise": "EUR",
+  "parcours": [
+    {
+      "projet": "ETUDES",
+      "nom_visa": "Visa d'entrée MVV et titre de séjour « études », demandés ensemble par l'établissement (procédure « entrée et séjour », TEV)",
+      "resume": "Pour les bacheliers et diplômés camerounais admis dans une université ou une haute école professionnelle (hbo) reconnue comme « sponsor » par le service de l'immigration (IND). L'étudiant ne dépose rien lui-même : c'est l'établissement qui fait la demande. Il faut avoir 12 fois 1 130,77 EUR (13 569,24 EUR pour 2026) et payer 254 EUR de frais. La grande difficulté pratique : il n'y a pas d'ambassade des Pays-Bas au Cameroun ; le visa MVV se colle le plus souvent à l'ambassade des Pays-Bas à Cotonou, au Bénin, où il faut se rendre en personne.",
+      "conditions": [
+        "Être inscrit dans un établissement reconnu comme sponsor par l'IND (registre public des sponsors reconnus), pour une formation à temps plein et en journée.",
+        "Avoir assez d'argent pour vivre au moins un an : 12 fois la norme d'études (1 130,77 EUR par mois en 2026 pour l'université et le hbo), sans compter les frais de scolarité.",
+        "Passeport valable.",
+        "Ne pas avoir été condamné pour un crime ni être impliqué dans des crimes de guerre, du terrorisme ou des crimes contre l'humanité.",
+        "Être assuré pour les frais de santé aux Pays-Bas.",
+        "Passer un test de tuberculose auprès du service municipal de santé dans les trois mois après la délivrance du titre, sauf pour les nationalités de la liste d'exemption de l'IND.",
+        "Réussir chaque année au moins la moitié des crédits prévus, sinon le titre peut être retiré.",
+        "Pour l'inscription à la mairie : acte de naissance légalisé par le ministère des Relations extérieures du Cameroun."
+      ],
+      "preuve_fonds": {
+        "montant": 13569.24,
+        "devise": "EUR",
+        "detail": "12 fois la norme d'études de 2026 (1 130,77 EUR par mois pour l'université ou le hbo), sans les frais de scolarité. Trois façons : l'argent sur un compte à son nom, libre de retrait ; ou versé sur le compte de l'établissement ; ou un garant (personne ou entreprise) qui a cette somme et signe une déclaration. Les relevés doivent dater de moins de trois mois ; pour une banque étrangère, il faut aussi un relevé original. La norme change chaque 1er janvier : le montant 2027 n'est pas encore publié.",
+        "source": "https://ind.nl/en/required-amounts-income-requirements"
+      },
+      "frais_visa": {
+        "montant": 254,
+        "devise": "EUR",
+        "detail": "Frais de l'IND pour la première demande (MVV et titre de séjour études, tarif 2026). L'étudiant les paie à l'établissement, qui les reverse à l'IND. Non remboursés en cas de refus. Les tarifs changent chaque 1er janvier. Aucun frais de vignette MVV n'a été trouvé sur la page des tarifs de l'ambassade à Cotonou.",
+        "source": "https://ind.nl/en/fees-costs-of-an-application"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Frais de scolarité hors Union européenne, par an : en moyenne entre 9 000 et 20 000 EUR en licence, entre 12 000 et 30 000 EUR en master",
+          "montant": null,
+          "devise": "EUR",
+          "source": "https://www.studyinnl.org/finances/tuition-fees"
+        },
+        {
+          "libelle": "Frais de dossier de candidature dans certains établissements : de 75 à 100 EUR",
+          "montant": null,
+          "devise": "EUR",
+          "source": "https://www.studyinnl.org/finances/tuition-fees"
+        },
+        {
+          "libelle": "Vie étudiante : en moyenne de 1 000 à 1 500 EUR par mois (chambre entre 450 et 1 000 EUR)",
+          "montant": null,
+          "devise": "EUR",
+          "source": "https://www.studyinnl.org/finances/daily-student-expenses-and-cost-of-living-in-the-netherlands"
+        },
+        {
+          "libelle": "Voyage à Cotonou (Bénin) pour la vignette MVV, et envoi du passeport par DHL si l'on rentre avant qu'elle soit prête : coût non publié",
+          "montant": null,
+          "devise": "",
+          "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-benin"
+        },
+        {
+          "libelle": "Légalisation de l'acte de naissance au ministère des Relations extérieures du Cameroun : coût non publié",
+          "montant": null,
+          "devise": "XAF",
+          "source": "https://www.netherlandsworldwide.nl/legalisation/foreign-documents/cameroon"
+        }
+      ],
+      "delai_jours": {
+        "officiel": 60,
+        "terrain": null,
+        "detail": "Délai légal de l'IND : 60 jours pour une demande d'études. Si la demande est complète et faite par un sponsor reconnu, l'IND vise 2 semaines. Ensuite : prendre rendez-vous à Cotonou dans les 3 mois après la lettre de l'IND (l'ambassade conseille au moins 3 semaines avant le départ, les créneaux partent vite), puis jusqu'à 10 jours ouvrables pour la vignette. Terrain : un étudiant admis à Maastricht, accord du 5 mai 2026, n'a obtenu son rendez-vous MVV (ambassade non précisée) que le 13 août 2026.",
+        "source": "https://ind.nl/en/after-your-application/decision-periods"
+      },
+      "test_langue": "Fixé par chaque établissement selon la langue de la formation. L'IND ne demande pas de test de langue pour le titre de séjour études.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir un établissement reconnu",
+          "description": "Choisir une formation à temps plein dans une université ou un hbo inscrit au registre public des sponsors reconnus de l'IND. Sans cette reconnaissance, l'établissement ne peut pas demander le titre de séjour.",
+          "documents": [
+            "Liste des formations visées"
+          ],
+          "ou": "En ligne : ind.nl (registre des sponsors) et studyinnl.org",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://ind.nl/en/public-register-recognised-sponsors/public-register-study"
+          }
+        },
+        {
+          "ordre": 2,
+          "titre": "Postuler et obtenir l'admission",
+          "description": "Postuler en ligne en respectant la date limite de la formation. Certains établissements demandent des frais de dossier de 75 à 100 EUR aux candidats hors Union européenne.",
+          "documents": [
+            "Diplômes et relevés de notes",
+            "Test de langue demandé par la formation",
+            "CV et lettre de motivation"
+          ],
+          "ou": "Site de l'établissement",
+          "cout": {
+            "montant": null,
+            "devise": "EUR",
+            "source": "https://www.studyinnl.org/finances/tuition-fees"
+          }
+        },
+        {
+          "ordre": 3,
+          "titre": "Faire légaliser les documents camerounais",
+          "description": "Faire légaliser l'acte de naissance (copie intégrale récente, avec l'original à présenter) et les autres actes officiels au ministère des Relations extérieures du Cameroun. Les documents en français ou en anglais n'ont pas à être traduits.",
+          "documents": [
+            "Copie intégrale récente de l'acte de naissance",
+            "Original de l'acte de naissance",
+            "Diplômes si l'établissement les demande légalisés"
+          ],
+          "ou": "Ministère des Relations extérieures, Yaoundé",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://www.netherlandsworldwide.nl/legalisation/foreign-documents/cameroon"
+          }
+        },
+        {
+          "ordre": 4,
+          "titre": "Réunir l'argent de la première année",
+          "description": "Avoir 13 569,24 EUR (12 fois 1 130,77 EUR) sur un compte à son nom, ou les verser sur le compte de l'établissement, ou trouver un garant qui a cette somme. Les relevés doivent dater de moins de trois mois.",
+          "documents": [
+            "Relevé bancaire original",
+            "Ou preuve de versement à l'établissement",
+            "Ou déclaration de soutien du garant et ses relevés"
+          ],
+          "ou": "Banque ; compte de l'établissement",
+          "cout": {
+            "montant": 13569.24,
+            "devise": "EUR",
+            "source": "https://ind.nl/en/income-requirements-study"
+          }
+        },
+        {
+          "ordre": 5,
+          "titre": "Payer les frais et laisser l'établissement déposer la demande",
+          "description": "Payer 254 EUR à l'établissement. Il dépose en une seule fois la demande de MVV et de titre de séjour auprès de l'IND (procédure TEV).",
+          "documents": [
+            "Copie du passeport",
+            "Preuve des moyens",
+            "Documents demandés par l'établissement"
+          ],
+          "ou": "Établissement d'études (qui transmet à l'IND)",
+          "cout": {
+            "montant": 254,
+            "devise": "EUR",
+            "source": "https://ind.nl/en/fees-costs-of-an-application"
+          }
+        },
+        {
+          "ordre": 6,
+          "titre": "Attendre la décision de l'IND",
+          "description": "Délai légal de 60 jours ; l'IND vise 2 semaines pour un dossier complet d'un sponsor reconnu. La lettre de décision positive indique où retirer la vignette MVV, le plus souvent à Cotonou pour les résidents du Cameroun.",
+          "documents": [
+            "Lettre de décision positive de l'IND avec le numéro d'étranger (V-nummer)"
+          ],
+          "ou": "IND, aux Pays-Bas",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://ind.nl/en/after-your-application/decision-periods"
+          }
+        },
+        {
+          "ordre": 7,
+          "titre": "Retirer la vignette MVV à Cotonou",
+          "description": "Prendre rendez-vous en ligne à l'ambassade des Pays-Bas à Cotonou dans les 3 mois après la lettre de l'IND, au moins 3 semaines avant le départ. Apporter le passeport (valable au moins 6 mois, 2 pages vides) et sa copie, une photo aux normes néerlandaises et la copie de la lettre de l'IND. La vignette prend jusqu'à 10 jours ouvrables : on peut repartir avec son passeport, puis l'envoyer par DHL à l'ambassade et le recevoir en retour par DHL.",
+          "documents": [
+            "Passeport et copie de la page photo",
+            "Photo aux normes néerlandaises",
+            "Copie de la lettre de l'IND",
+            "Autres pièces citées dans la lettre"
+          ],
+          "ou": "Ambassade des Pays-Bas, Cotonou (Bénin)",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-benin"
+          }
+        },
+        {
+          "ordre": 8,
+          "titre": "Voyager et retirer le titre de séjour",
+          "description": "Entrer aux Pays-Bas dans les 90 jours de validité du MVV, retirer le titre de séjour dans les deux semaines (l'établissement dit où et quand), s'inscrire à la mairie avec l'acte de naissance légalisé pour obtenir le numéro de citoyen (BSN), et passer le test de tuberculose si demandé.",
+          "documents": [
+            "Passeport avec MVV",
+            "Acte de naissance légalisé",
+            "Contrat de logement"
+          ],
+          "ou": "Guichet de l'IND, mairie, service municipal de santé (GGD)",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://ind.nl/en/forms/3087.pdf"
+          }
+        },
+        {
+          "ordre": 9,
+          "titre": "Respecter les règles pendant les études",
+          "description": "Valider au moins la moitié des crédits chaque année. Travail salarié permis 16 heures par semaine au plus, ou à temps plein seulement en juin, juillet et août, avec un permis de travail demandé par l'employeur. Un stage lié aux études ne demande pas de permis de travail. En cas de travail, l'assurance santé néerlandaise devient obligatoire.",
+          "documents": [
+            "Titre de séjour"
+          ],
+          "ou": "Aux Pays-Bas",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://ind.nl/en/forms/3087.pdf"
+          }
+        }
+      ],
+      "motifs_refus": [
+        "Établissement qui n'est pas un sponsor reconnu : la demande ne peut pas être faite.",
+        "Moyens insuffisants, relevés de plus de trois mois ou argent pas librement disponible.",
+        "Antécédents judiciaires graves.",
+        "Faux documents ou fausses déclarations.",
+        "Après l'arrivée : progression insuffisante (moins de la moitié des crédits), le titre peut être retiré."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Réserver le rendez-vous de Cotonou dès réception de la lettre de l'IND : l'ambassade prévient que les créneaux se remplissent vite, et la lettre n'est valable que 3 mois.",
+          "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-benin"
+        },
+        {
+          "texte": "Un étudiant admis à Maastricht, accord du 5 mai 2026, n'a obtenu son rendez-vous MVV que le 13 août 2026 et a vu son accord arriver à expiration : ne pas attendre le dernier moment.",
+          "source": "https://www.reddit.com/r/UniversityMaastricht/comments/1vot2j4/mvv_approved_embassy_appointment_delay_caused/"
+        },
+        {
+          "texte": "Vérifier avant de partir les conditions d'entrée au Bénin pour un Camerounais (visa, carnet de vaccination) et prévoir le séjour à Cotonou ou l'envoi du passeport par DHL.",
+          "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-benin"
+        },
+        {
+          "texte": "Chercher un logement très tôt : en 2026, le marché locatif néerlandais est décrit comme extrêmement tendu.",
+          "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-netherlands_en"
+        }
+      ],
+      "arnaques": [
+        "Fausses admissions ou écoles non reconnues : vérifier l'établissement dans le registre public des sponsors de l'IND.",
+        "Agents qui vendent des rendez-vous à l'ambassade de Cotonou : le rendez-vous se prend gratuitement en ligne.",
+        "Faux relevés bancaires ou « garants » payants : l'établissement et l'IND contrôlent les relevés et les déclarations de soutien.",
+        "Promesse de « visa étudiant » déposé par l'étudiant lui-même : aux Pays-Bas, seul l'établissement peut demander le titre de séjour."
+      ],
+      "sources_officielles": [
+        "https://ind.nl/en/required-amounts-income-requirements",
+        "https://ind.nl/en/income-requirements-study",
+        "https://ind.nl/en/fees-costs-of-an-application",
+        "https://ind.nl/en/after-your-application/decision-periods",
+        "https://ind.nl/en/forms/3087.pdf",
+        "https://ind.nl/en/public-register-recognised-sponsors/public-register-study",
+        "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-cameroon",
+        "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-benin",
+        "https://www.netherlandsworldwide.nl/legalisation/foreign-documents/cameroon",
+        "https://www.studyinnl.org/finances/tuition-fees"
+      ]
+    },
+    {
+      "projet": "TRAVAIL",
+      "nom_visa": "Visa d'entrée MVV et titre de séjour « migrant hautement qualifié » (kennismigrant), demandés par un employeur reconnu comme sponsor",
+      "resume": "Voie la plus réaliste pour un Camerounais qualifié : trouver un employeur reconnu comme sponsor par l'IND qui paie au moins le salaire exigé (en 2026 : 5 942 EUR brut par mois à partir de 30 ans, 4 357 EUR avant 30 ans, 3 122 EUR pour un jeune diplômé qui a droit au critère réduit). L'employeur fait toute la demande ; le salaire est le critère central. Autres voies : la carte bleue européenne (5 942 EUR, ou 4 754 EUR pour un jeune diplômé), l'année d'orientation après un diplôme néerlandais, et l'emploi « ordinaire » avec permis de travail, où l'employeur doit prouver qu'il n'a trouvé personne aux Pays-Bas ni en Europe. La difficulté réelle : ces salaires sont élevés, et la vignette MVV se retire en général à Cotonou.",
+      "conditions": [
+        "Employeur reconnu comme sponsor par l'IND (inscrit au registre public « travail »).",
+        "Salaire brut mensuel au moins égal au seuil de l'année de la demande (2026) : 5 942 EUR à 30 ans et plus ; 4 357 EUR avant 30 ans ; 3 122 EUR en critère réduit (demande faite pendant ou dans les 3 ans après une année d'orientation, ou par une personne qui y aurait droit).",
+        "Le pécule de vacances, les avantages en nature et les primes irrégulières ne comptent pas dans le salaire exigé ; un 13e mois compte s'il est versé chaque mois.",
+        "Contrat de travail signé avec l'employeur.",
+        "Pas d'antécédents judiciaires graves.",
+        "Test de tuberculose à l'arrivée sauf nationalité exemptée.",
+        "Acte de naissance légalisé par le ministère des Relations extérieures du Cameroun pour l'inscription à la mairie."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "EUR",
+        "detail": "Pas de somme à bloquer : c'est le salaire qui compte. Seuils 2026 du migrant hautement qualifié, salaire brut mensuel sans pécule de vacances : 5 942 EUR (30 ans et plus), 4 357 EUR (moins de 30 ans), 3 122 EUR (critère réduit après des études). Les seuils changent chaque 1er janvier ; ceux de 2027 ne sont pas encore publiés.",
+        "source": "https://ind.nl/en/required-amounts-income-requirements"
+      },
+      "frais_visa": {
+        "montant": 423,
+        "devise": "EUR",
+        "detail": "Frais de l'IND pour une première demande de migrant hautement qualifié (MVV et titre de séjour, tarif 2026), payés lors de la demande déposée par l'employeur. Non remboursés en cas de refus. Les tarifs changent chaque 1er janvier.",
+        "source": "https://ind.nl/en/fees-costs-of-an-application"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Voyage à Cotonou (Bénin) pour la vignette MVV : coût non publié",
+          "montant": null,
+          "devise": "",
+          "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-benin"
+        },
+        {
+          "libelle": "Légalisation de l'acte de naissance au ministère des Relations extérieures du Cameroun : coût non publié",
+          "montant": null,
+          "devise": "XAF",
+          "source": "https://www.netherlandsworldwide.nl/legalisation/foreign-documents/cameroon"
+        },
+        {
+          "libelle": "Année d'orientation après un diplôme néerlandais : frais de l'IND (tarif 2026)",
+          "montant": 254,
+          "devise": "EUR",
+          "source": "https://ind.nl/en/fees-costs-of-an-application"
+        }
+      ],
+      "delai_jours": {
+        "officiel": 90,
+        "terrain": null,
+        "detail": "Délai légal de 90 jours pour une demande de migrant hautement qualifié ; si la demande est complète et faite par un sponsor reconnu, l'IND vise 2 semaines. S'ajoutent le rendez-vous à Cotonou (dans les 3 mois après la décision, créneaux rares) et jusqu'à 10 jours ouvrables pour la vignette. Aucun témoignage daté de Camerounais n'a été trouvé.",
+        "source": "https://ind.nl/en/after-your-application/decision-periods"
+      },
+      "test_langue": "Aucun test exigé par l'IND pour ce titre. Les candidatures se font souvent en néerlandais ; beaucoup d'emplois qualifiés demandent l'anglais, mais l'employeur décide.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Préparer son CV et sa lettre",
+          "description": "CV de deux pages A4 au plus, précis, adapté au poste : identité, formation (dates exactes, la plus récente d'abord), expérience (dates, employeur, tâches), loisirs. Lettre d'une page A4, en néerlandais sauf indication contraire, qui insiste sur la motivation. Les références et copies de diplômes s'apportent à l'entretien.",
+          "documents": [
+            "CV",
+            "Lettre de candidature"
+          ],
+          "ou": "Chez soi",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-netherlands_en"
+          }
+        },
+        {
+          "ordre": 2,
+          "titre": "Chercher un employeur reconnu",
+          "description": "Chercher sur werk.nl (UWV), EURES et les sites des entreprises, et vérifier que l'employeur figure dans le registre public des sponsors reconnus « travail » de l'IND. Plus de 60 % des postes sont pourvus de façon informelle : le réseau compte beaucoup.",
+          "documents": [
+            "CV en ligne"
+          ],
+          "ou": "En ligne : werk.nl, eures.europa.eu, ind.nl (registre)",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://ind.nl/en/public-register-recognised-sponsors/public-register-work"
+          }
+        },
+        {
+          "ordre": 3,
+          "titre": "Signer un contrat au bon salaire",
+          "description": "Vérifier que le salaire brut mensuel, sans pécule de vacances, atteint le seuil 2026 qui correspond à son âge (5 942 EUR ou 4 357 EUR, 3 122 EUR en critère réduit).",
+          "documents": [
+            "Contrat de travail signé"
+          ],
+          "ou": "À distance avec l'employeur",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://ind.nl/en/required-amounts-income-requirements"
+          }
+        },
+        {
+          "ordre": 4,
+          "titre": "Faire légaliser les documents camerounais",
+          "description": "Faire légaliser l'acte de naissance au ministère des Relations extérieures du Cameroun ; il servira à l'inscription à la mairie. Les documents en français ou en anglais n'ont pas à être traduits.",
+          "documents": [
+            "Copie intégrale récente de l'acte de naissance",
+            "Original de l'acte de naissance"
+          ],
+          "ou": "Ministère des Relations extérieures, Yaoundé",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://www.netherlandsworldwide.nl/legalisation/foreign-documents/cameroon"
+          }
+        },
+        {
+          "ordre": 5,
+          "titre": "Laisser l'employeur déposer la demande",
+          "description": "L'employeur reconnu demande en une fois le MVV et le titre de séjour auprès de l'IND et paie les frais de 423 EUR. Délai légal de 90 jours ; 2 semaines visées pour un dossier complet.",
+          "documents": [
+            "Copie du passeport",
+            "Contrat de travail"
+          ],
+          "ou": "IND (par l'employeur)",
+          "cout": {
+            "montant": 423,
+            "devise": "EUR",
+            "source": "https://ind.nl/en/fees-costs-of-an-application"
+          }
+        },
+        {
+          "ordre": 6,
+          "titre": "Retirer la vignette MVV à Cotonou",
+          "description": "Prendre rendez-vous en ligne à l'ambassade des Pays-Bas à Cotonou dans les 3 mois après la lettre de l'IND, au moins 3 semaines avant le départ. Apporter le passeport, sa copie, une photo aux normes néerlandaises et la copie de la lettre de l'IND. Jusqu'à 10 jours ouvrables ; envoi possible par DHL.",
+          "documents": [
+            "Passeport et copie",
+            "Photo",
+            "Copie de la lettre de l'IND"
+          ],
+          "ou": "Ambassade des Pays-Bas, Cotonou (Bénin)",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-benin"
+          }
+        },
+        {
+          "ordre": 7,
+          "titre": "Arriver et s'inscrire",
+          "description": "Entrer dans les 90 jours de validité du MVV, retirer le titre de séjour, s'inscrire à la mairie (registre des personnes) pour obtenir le BSN, passer le test de tuberculose si demandé, et prendre l'assurance santé néerlandaise.",
+          "documents": [
+            "Passeport avec MVV",
+            "Acte de naissance légalisé",
+            "Contrat de logement"
+          ],
+          "ou": "Guichet de l'IND, mairie, service municipal de santé",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://ind.nl/en/forms/3086.pdf"
+          }
+        },
+        {
+          "ordre": 8,
+          "titre": "Changer d'employeur dans les règles",
+          "description": "Le nouvel employeur doit lui aussi être un sponsor reconnu et payer le salaire exigé ; il dépose une nouvelle demande auprès de l'IND (délai légal de 45 jours pendant que le titre reste valable).",
+          "documents": [
+            "Nouveau contrat"
+          ],
+          "ou": "IND (par le nouvel employeur)",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://ind.nl/en/after-your-application/decision-periods"
+          }
+        }
+      ],
+      "autres_voies": [
+        {
+          "nom": "Carte bleue européenne",
+          "resume": "Pour un emploi hautement qualifié avec un diplôme d'études supérieures. L'employeur n'a pas besoin d'être sponsor reconnu, mais la procédure est plus rapide s'il l'est.",
+          "conditions": [
+            "Salaire brut mensuel d'au moins 5 942 EUR en 2026.",
+            "Critère réduit de 4 754 EUR pour un diplômé de l'enseignement supérieur, si la demande est faite dans les 3 ans après le diplôme.",
+            "Qualifications professionnelles supérieures."
+          ],
+          "delai": "Délai légal de 90 jours pour une première demande.",
+          "cout": "423 EUR de frais de l'IND (tarif 2026).",
+          "sources": [
+            "https://ind.nl/en/required-amounts-income-requirements",
+            "https://ind.nl/en/forms/3086.pdf"
+          ]
+        },
+        {
+          "nom": "Année d'orientation (zoekjaar) après un diplôme néerlandais",
+          "resume": "Après des études ou une recherche terminées aux Pays-Bas dans les 3 dernières années, un titre d'un an pour chercher un emploi qualifié ou créer son entreprise. Pendant cette année, on peut accepter tout emploi ou stage, sans permis de travail.",
+          "conditions": [
+            "Dans les 3 ans avant la demande : licence, master ou postdoctorat accrédité terminé aux Pays-Bas ; ou master, postdoctorat ou doctorat obtenu dans un établissement étranger classé dans le top 200 d'au moins deux classements (Times Higher Education, QS, Shanghai) ; ou master Erasmus Mundus.",
+            "Aucun permis de travail exigé pendant l'année d'orientation."
+          ],
+          "delai": "Titre valable 1 an.",
+          "cout": "254 EUR de frais de l'IND (tarif 2026).",
+          "sources": [
+            "https://www.studyinnl.org/after-your-studies/working-after-your-studies",
+            "https://ind.nl/en/forms/3086.pdf",
+            "https://ind.nl/en/fees-costs-of-an-application"
+          ]
+        },
+        {
+          "nom": "Emploi ordinaire avec permis de travail (TWV ou permis unique)",
+          "resume": "Pour un emploi qui n'atteint pas les seuils de salaire. L'employeur doit montrer qu'il n'a pas trouvé de personnel convenable aux Pays-Bas ni ailleurs en Europe ; c'est l'UWV qui donne son avis.",
+          "conditions": [
+            "Test de l'intérêt essentiel des Pays-Bas : pas de candidat disponible aux Pays-Bas ni en Europe.",
+            "Demande par l'employeur (UWV ou IND)."
+          ],
+          "delai": "Non relevé.",
+          "cout": "Non relevé.",
+          "sources": [
+            "https://ind.nl/en/forms/3086.pdf"
+          ]
+        }
+      ],
+      "motifs_refus": [
+        "Employeur qui n'est pas sponsor reconnu (obligatoire pour le migrant hautement qualifié).",
+        "Salaire inférieur au seuil de l'année, ou calculé avec le pécule de vacances ou des primes irrégulières.",
+        "Primes comptées dans le salaire alors qu'elles ne sont pas prévues au contrat ni versées chaque mois sur un compte au nom du travailleur.",
+        "Antécédents judiciaires graves.",
+        "Faux documents."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Viser d'abord les grands employeurs inscrits au registre public des sponsors reconnus « travail » : sans cette reconnaissance, la voie du migrant hautement qualifié est fermée.",
+          "source": "https://ind.nl/en/public-register-recognised-sponsors/public-register-work"
+        },
+        {
+          "texte": "Faire d'abord un master aux Pays-Bas ouvre deux portes : l'année d'orientation pour chercher sur place, puis le seuil réduit de 3 122 EUR au lieu de 4 357 ou 5 942 EUR.",
+          "source": "https://ind.nl/en/required-amounts-income-requirements"
+        },
+        {
+          "texte": "Plus de 60 % des postes néerlandais sont pourvus de façon informelle : le réseau compte autant que les annonces.",
+          "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-netherlands_en"
+        }
+      ],
+      "arnaques": [
+        "Offres d'emploi qui demandent de payer le visa, le « permis de travail » ou le rendez-vous à Cotonou : c'est l'employeur qui demande et paie la procédure de l'IND.",
+        "Employeurs absents du registre public des sponsors reconnus qui promettent un titre de migrant hautement qualifié.",
+        "Faux contrats avec un salaire gonflé pour atteindre le seuil : c'est une fraude ; les primes ne comptent que si elles sont au contrat et versées chaque mois sur un compte au nom du travailleur."
+      ],
+      "sources_officielles": [
+        "https://ind.nl/en/required-amounts-income-requirements",
+        "https://ind.nl/en/fees-costs-of-an-application",
+        "https://ind.nl/en/after-your-application/decision-periods",
+        "https://ind.nl/en/forms/3086.pdf",
+        "https://ind.nl/en/public-register-recognised-sponsors/public-register-work",
+        "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+        "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-benin",
+        "https://www.netherlandsworldwide.nl/legalisation/foreign-documents/cameroon"
+      ]
+    },
+    {
+      "projet": "LANGUE",
+      "nom_visa": "Visa Schengen de court séjour (type C) pour un cours de néerlandais de moins de 90 jours, demandé au centre TLScontact de la Belgique à Yaoundé",
+      "resume": "Aucun titre de séjour propre à un cours de langue seul n'a été trouvé sur les pages de l'IND. Pour un cours court, on demande un visa Schengen au centre TLScontact de la Belgique à Yaoundé, qui traite les visas de court séjour pour les Pays-Bas. Une année préparatoire (foundation year) avant des études peut être incluse dans le titre de séjour études si l'établissement l'organise.",
+      "conditions": [
+        "Cours de moins de 90 jours, avec inscription prouvée.",
+        "Au moins 55 EUR par jour de séjour.",
+        "Assurance maladie de voyage d'au moins 30 000 EUR, rapatriement compris.",
+        "Résider au Cameroun pour déposer chez TLScontact à Yaoundé.",
+        "Pour une année préparatoire : passer par l'établissement d'études, qui l'inclut dans la demande de titre de séjour études."
+      ],
+      "preuve_fonds": {
+        "montant": 55,
+        "devise": "EUR",
+        "detail": "Au moins 55 EUR par jour de séjour aux Pays-Bas, même pour un mineur.",
+        "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/step-by-step-schengen-visa"
+      },
+      "frais_visa": {
+        "montant": 90,
+        "devise": "EUR",
+        "detail": "Payé seulement en francs CFA chez TLScontact : 59 400 XAF pour un adulte (45 EUR, soit 29 700 XAF, de 6 à 12 ans ; gratuit avant 6 ans). Non remboursé en cas de refus. Les frais de service TLScontact s'ajoutent.",
+        "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Frais de service TLScontact, obligatoires, payés en ligne à la prise de rendez-vous (28 500 XAF)",
+          "montant": 43.1,
+          "devise": "EUR",
+          "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees"
+        },
+        {
+          "libelle": "Assurance maladie de voyage (couverture d'au moins 30 000 EUR) : prix selon l'assureur",
+          "montant": null,
+          "devise": "",
+          "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/step-by-step-schengen-visa"
+        }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Le guide officiel compte 2 à 4 semaines de préparation, 1 à 8 semaines pour le rendez-vous et le dépôt, puis 2 à 6 semaines d'attente de la décision. La demande peut se faire jusqu'à 6 mois avant le voyage.",
+        "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/step-by-step-schengen-visa"
+      },
+      "test_langue": "Aucun pour le visa.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "S'inscrire au cours de néerlandais",
+          "description": "Choisir un cours de moins de 90 jours (centre de langue d'une université ou école privée), s'inscrire et garder l'attestation avec les dates.",
+          "documents": [
+            "Attestation d'inscription",
+            "Preuve de paiement"
+          ],
+          "ou": "En ligne, auprès de l'école",
+          "cout": {
+            "montant": null,
+            "devise": "EUR",
+            "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/step-by-step-schengen-visa"
+          }
+        },
+        {
+          "ordre": 2,
+          "titre": "Réunir le dossier Schengen",
+          "description": "Préparer les preuves de moyens (55 EUR par jour), l'hébergement, l'assurance de voyage (30 000 EUR au moins) et la réservation du vol.",
+          "documents": [
+            "Passeport",
+            "Photo",
+            "Inscription au cours",
+            "Relevés bancaires",
+            "Hébergement",
+            "Assurance de voyage",
+            "Réservation de vol"
+          ],
+          "ou": "Chez soi",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/step-by-step-schengen-visa"
+          }
+        },
+        {
+          "ordre": 3,
+          "titre": "Prendre rendez-vous chez TLScontact",
+          "description": "Créer un compte sur le site TLScontact de la Belgique au Cameroun, choisir Yaoundé et payer en ligne les frais de service de 28 500 XAF.",
+          "documents": [
+            "Adresse e-mail",
+            "Passeport"
+          ],
+          "ou": "En ligne : visas-be.tlscontact.com",
+          "cout": {
+            "montant": 28500,
+            "devise": "XAF",
+            "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees"
+          }
+        },
+        {
+          "ordre": 4,
+          "titre": "Déposer la demande et attendre",
+          "description": "Se présenter au centre avec le dossier, donner ses empreintes et payer 59 400 XAF de frais de visa. Suivre la demande auprès de TLScontact, qui répond aussi aux questions et reçoit les recours.",
+          "documents": [
+            "Dossier complet",
+            "Confirmation de rendez-vous"
+          ],
+          "ou": "Centre TLScontact de la Belgique, Yaoundé",
+          "cout": {
+            "montant": 59400,
+            "devise": "XAF",
+            "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees"
+          }
+        }
+      ],
+      "motifs_refus": [
+        "But du séjour peu crédible (cours très léger, sans projet).",
+        "Moyens insuffisants (moins de 55 EUR par jour).",
+        "Doute sur le retour au Cameroun.",
+        "Assurance non conforme."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Pour un projet d'études en néerlandais, demander à l'université si elle propose une année préparatoire : elle peut être incluse dans le titre de séjour études, ce qu'un cours court ne permet pas.",
+          "source": "https://ind.nl/en/forms/3087.pdf"
+        }
+      ],
+      "arnaques": [
+        "Écoles qui promettent un titre de séjour pour un simple cours de langue : rien de tel n'a été trouvé sur les pages de l'IND.",
+        "Vente de rendez-vous TLScontact : le rendez-vous se prend seulement sur le site officiel."
+      ],
+      "sources_officielles": [
+        "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-cameroon",
+        "https://www.netherlandsworldwide.nl/visa-the-netherlands/step-by-step-schengen-visa",
+        "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees",
+        "https://ind.nl/en/forms/3087.pdf"
+      ]
+    },
+    {
+      "projet": "TOURISME",
+      "nom_visa": "Visa Schengen de court séjour (type C) pour les Pays-Bas, demandé au centre TLScontact de la Belgique à Yaoundé",
+      "resume": "Pour un séjour de 90 jours au plus sur 180 jours (tourisme, visite familiale, voyage d'affaires). Il n'y a pas d'ambassade des Pays-Bas au Cameroun : les résidents du Cameroun déposent au centre TLScontact de la Belgique à Yaoundé. Il faut prouver au moins 55 EUR par jour et une assurance de 30 000 EUR. Compter plusieurs semaines entre la préparation, le rendez-vous et la décision.",
+      "conditions": [
+        "Résider au Cameroun (sinon, déposer dans son pays de résidence).",
+        "Passeport valable, photo, formulaire de demande.",
+        "Au moins 55 EUR par jour, ou preuves qu'un hôte prend le séjour en charge.",
+        "Assurance maladie de voyage d'au moins 30 000 EUR (hospitalisation, urgences, médicaments, rapatriement), valable dans tout l'espace Schengen.",
+        "Preuves du but du voyage : hôtel ou invitation, programme ; pour les affaires, invitation de l'entreprise.",
+        "Preuves de retour au Cameroun : emploi, famille, biens."
+      ],
+      "preuve_fonds": {
+        "montant": 55,
+        "devise": "EUR",
+        "detail": "Au moins 55 EUR par jour de séjour aux Pays-Bas, aussi pour les moins de 18 ans.",
+        "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/step-by-step-schengen-visa"
+      },
+      "frais_visa": {
+        "montant": 90,
+        "devise": "EUR",
+        "detail": "Payé seulement en francs CFA chez TLScontact : 59 400 XAF pour un adulte, 29 700 XAF de 6 à 12 ans, gratuit avant 6 ans. Montant qui peut changer avec le taux de change. Non remboursé en cas de refus. Frais de service TLScontact en plus (28 500 XAF).",
+        "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Frais de service TLScontact, obligatoires (28 500 XAF)",
+          "montant": 43.1,
+          "devise": "EUR",
+          "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees"
+        },
+        {
+          "libelle": "Assurance maladie de voyage (couverture d'au moins 30 000 EUR) : prix selon l'assureur et la durée",
+          "montant": null,
+          "devise": "",
+          "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/step-by-step-schengen-visa"
+        }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Le guide officiel compte 2 à 4 semaines de préparation, 1 à 8 semaines pour obtenir le rendez-vous et déposer, puis 2 à 6 semaines d'attente de la décision. On peut déposer jusqu'à 6 mois avant le voyage. Aucun témoignage daté de Camerounais n'a été trouvé.",
+        "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/step-by-step-schengen-visa"
+      },
+      "test_langue": "Aucun.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Préparer le dossier",
+          "description": "Réunir l'hébergement, le programme, la réservation de vol, les relevés bancaires (55 EUR par jour au moins) et les preuves d'attaches au Cameroun. Les documents ne doivent pas avoir plus de 6 mois.",
+          "documents": [
+            "Passeport",
+            "Photo",
+            "Hôtel ou invitation",
+            "Réservation de vol",
+            "Relevés bancaires",
+            "Attestation de travail ou d'activité"
+          ],
+          "ou": "Chez soi",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/step-by-step-schengen-visa"
+          }
+        },
+        {
+          "ordre": 2,
+          "titre": "Souscrire l'assurance de voyage",
+          "description": "Prendre une assurance qui couvre au moins 30 000 EUR de frais médicaux, hospitalisation, urgences, médicaments et rapatriement, pour toute la durée du séjour.",
+          "documents": [
+            "Attestation d'assurance"
+          ],
+          "ou": "Assureur au Cameroun ou en ligne",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/step-by-step-schengen-visa"
+          }
+        },
+        {
+          "ordre": 3,
+          "titre": "Prendre rendez-vous chez TLScontact",
+          "description": "Réserver en ligne au centre TLScontact de la Belgique à Yaoundé et payer les frais de service de 28 500 XAF.",
+          "documents": [
+            "Adresse e-mail",
+            "Passeport"
+          ],
+          "ou": "En ligne : visas-be.tlscontact.com",
+          "cout": {
+            "montant": 28500,
+            "devise": "XAF",
+            "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees"
+          }
+        },
+        {
+          "ordre": 4,
+          "titre": "Déposer la demande",
+          "description": "Se présenter en personne au centre, donner ses empreintes et payer 59 400 XAF de frais de visa.",
+          "documents": [
+            "Dossier complet",
+            "Confirmation de rendez-vous"
+          ],
+          "ou": "Centre TLScontact de la Belgique, Yaoundé",
+          "cout": {
+            "montant": 59400,
+            "devise": "XAF",
+            "source": "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees"
+          }
+        },
+        {
+          "ordre": 5,
+          "titre": "Suivre la demande et voyager",
+          "description": "Suivre le dossier auprès de TLScontact, qui reçoit aussi les questions, les plaintes et les recours. Une fois le visa obtenu, respecter les dates : il ne se transforme pas en titre de séjour.",
+          "documents": [
+            "Passeport avec visa",
+            "Assurance",
+            "Billet retour"
+          ],
+          "ou": "TLScontact Yaoundé, puis aéroport d'entrée",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-cameroon"
+          }
+        }
+      ],
+      "motifs_refus": [
+        "Doute sur le retour au Cameroun.",
+        "Moyens insuffisants (moins de 55 EUR par jour) ou relevés peu crédibles.",
+        "But du voyage mal prouvé.",
+        "Assurance non conforme.",
+        "Faux documents."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Commencer tôt : jusqu'à 8 semaines pour le rendez-vous et 6 semaines pour la décision selon le guide officiel. La demande peut se faire 6 mois avant le voyage.",
+          "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/step-by-step-schengen-visa"
+        },
+        {
+          "texte": "Les questions, plaintes et recours passent par TLScontact Yaoundé, pas par une ambassade des Pays-Bas au Cameroun (il n'y en a pas).",
+          "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-cameroon"
+        }
+      ],
+      "arnaques": [
+        "Vente de rendez-vous TLScontact : réserver seulement sur le site officiel.",
+        "Fausses invitations, fausses réservations ou faux relevés vendus par des agents.",
+        "Faux « bureaux de l'ambassade des Pays-Bas » au Cameroun : il n'existe pas d'ambassade des Pays-Bas au Cameroun."
+      ],
+      "sources_officielles": [
+        "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-cameroon",
+        "https://www.netherlandsworldwide.nl/visa-the-netherlands/step-by-step-schengen-visa",
+        "https://visas-be.tlscontact.com/en-us/country/cm/vac/cmYAO2be/application-fees",
+        "https://www.netherlandsworldwide.nl/contact/embassies-consulates-general/cameroon"
+      ]
+    }
+  ],
+  "cv": {
+    "format": "CV de deux pages A4 au plus et lettre de candidature d'une page, en néerlandais sauf indication contraire",
+    "regles": [
+      "Photo : pas mentionnée par EURES pour les Pays-Bas.",
+      "Longueur : deux pages A4 au plus pour le CV, une page pour la lettre.",
+      "Ordre : coordonnées, formation (dates exactes, la plus récente d'abord), expérience (dates, employeur, tâches), loisirs et bénévolat.",
+      "Adapter le CV à chaque poste et rester précis.",
+      "Lettre : pourquoi ce poste, pourquoi vous, et votre motivation (critère très important pour les employeurs néerlandais).",
+      "Ne pas joindre références ni copies de diplômes : les apporter à l'entretien.",
+      "Sans réponse après 14 jours, relancer l'entreprise par téléphone."
+    ],
+    "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-netherlands_en"
+  },
+  "portails_emploi": [
+    {
+      "nom": "werk.nl (UWV, service public de l'emploi)",
+      "url": "https://www.werk.nl/",
+      "note": "Offres et base de CV de l'agence publique UWV, surtout en néerlandais. Pas de filtre pour le parrainage de visa."
+    },
+    {
+      "nom": "EURES (portail européen de l'emploi)",
+      "url": "https://eures.europa.eu/index_fr",
+      "note": "Offres et base de CV utilisées par les employeurs néerlandais. Pensé d'abord pour les citoyens européens."
+    },
+    {
+      "nom": "Registre public des sponsors reconnus « travail » (IND)",
+      "url": "https://ind.nl/en/public-register-recognised-sponsors/public-register-work",
+      "note": "Pas un site d'offres : la liste des employeurs qui peuvent faire venir un migrant hautement qualifié. À croiser avec les offres."
+    },
+    {
+      "nom": "Welcome to NL",
+      "url": "https://www.welcome-to-nl.nl/",
+      "note": "Site cité par Study in NL pour l'année d'orientation, la culture du travail et les emplois en anglais, avec un tableau d'offres."
+    }
+  ],
+  "installation": [
+    {
+      "titre": "Retirer le titre de séjour",
+      "texte": "Entrer dans les 90 jours de validité du MVV, puis retirer le titre de séjour dans les deux semaines ; l'établissement ou l'employeur indique où et quand.",
+      "source": "https://ind.nl/en/forms/3087.pdf"
+    },
+    {
+      "titre": "Inscription à la mairie et numéro BSN",
+      "texte": "S'inscrire au registre des personnes de la commune avec un acte de naissance légalisé (au ministère des Relations extérieures du Cameroun). L'inscription donne le numéro de citoyen (BSN), nécessaire pour être payé.",
+      "source": "https://ind.nl/en/forms/3087.pdf"
+    },
+    {
+      "titre": "Test de tuberculose",
+      "texte": "Passer le test auprès du service municipal de santé (GGD) dans les trois mois après la délivrance du titre, sauf si la nationalité figure sur la liste d'exemption de l'IND.",
+      "source": "https://ind.nl/en/forms/3087.pdf"
+    },
+    {
+      "titre": "Logement",
+      "texte": "Début 2026, le marché locatif est décrit comme extrêmement tendu, avec une pénurie structurelle. Commencer à chercher dès l'admission ou la signature du contrat, en passant aussi par la commune et les services de logement des établissements.",
+      "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-netherlands_en"
+    },
+    {
+      "titre": "Salaire minimum",
+      "texte": "Salaire minimum brut à partir de 21 ans : 14,71 EUR de l'heure au 1er janvier 2026, 14,99 EUR au 1er juillet 2026, 15,29 EUR au 1er janvier 2027.",
+      "source": "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026"
+    },
+    {
+      "titre": "Assurance santé",
+      "texte": "Un étudiant qui travaille ou fait un stage payé au-dessus du salaire minimum doit prendre l'assurance santé publique néerlandaise ; sinon, son assurance étrangère suffit.",
+      "source": "https://ind.nl/en/forms/3087.pdf"
+    }
+  ],
+  "vol_depuis_douala": {
+    "depuis": "Douala",
+    "vers": "Amsterdam",
+    "prix_aller_simple_min": 500,
+    "prix_aller_simple_max": null,
+    "devise": "EUR",
+    "compagnies": [
+      "Royal Air Maroc",
+      "Air France",
+      "Turkish Airlines",
+      "Egyptair"
+    ],
+    "note": "Relevé GoVoyages du 16/11/2026 : aller simple le moins cher trouvé par les clients en 72 heures à 500 EUR ; prix moyen d'un aller simple sur 6 mois : 848 EUR. Pas de prix maximum publié. La page affiche des offres Royal Air Maroc marquées « direct » : vérifier les escales au moment de réserver. KAYAK n'a pas de page pour ce trajet.",
+    "source": "https://www.govoyages.com/vols/douala-amsterdam/DLA/AMS/"
+  },
+  "points_incertains": [
+    "Lieu de retrait du MVV : la page officielle dit « dans la plupart des cas » l'ambassade des Pays-Bas à Cotonou ; c'est la lettre de l'IND qui fixe le lieu. Les conditions d'entrée au Bénin pour un Camerounais n'ont pas été vérifiées.",
+    "Délai légal pour une demande d'études : 60 jours sur la page des délais de l'IND, mais 90 jours dans la brochure « Coming to study in the Netherlands » (date non visible). La page des délais, plus récente en apparence, est retenue.",
+    "Test de tuberculose : la liste des nationalités exemptées n'a pas été lue ; il n'est donc pas confirmé ici que les Camerounais doivent le passer, même si c'est probable.",
+    "Norme d'études 2027 (1er janvier 2027) et seuils de salaire 2027 du migrant hautement qualifié : pas encore publiés au 16/11/2026. Une admission pour la rentrée 2027 sera calculée sur la norme 2027.",
+    "Aucun titre de séjour pour un cours de langue seul n'a été trouvé sur le site de l'IND ; l'absence n'a pas pu être confirmée par une page qui le dit expressément.",
+    "Les frais de visa Schengen sont lus sur la page TLScontact de la Belgique au Cameroun, qui sert aussi aux demandes pour les Pays-Bas d'après NetherlandsWorldwide ; le montant en XAF peut changer avec le taux de change.",
+    "Politique des universités envers les étudiants hors Union européenne : des sources de presse se contredisent sur la loi « internationalisation équilibrée » et sur les limites de places dans les formations en anglais (numerus fixus). Vérifier les places et dates limites de chaque formation.",
+    "Aucune liste officielle néerlandaise de métiers en pénurie pour l'immigration n'a été trouvée : le critère principal est le salaire.",
+    "Aucun témoignage de Camerounais sur YouTube (limite de débit atteinte pendant ce travail) ; un seul témoignage Reddit, d'une autre nationalité, sur l'attente d'un rendez-vous MVV.",
+    "Le prix du vol vient d'un seul comparateur (GoVoyages), sans date de départ précisée."
+  ]
+}

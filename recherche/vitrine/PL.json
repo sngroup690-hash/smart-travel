@@ -1,0 +1,51 @@
+{
+  "code": "PL",
+  "nom": "Pologne",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Cracovie",
+  "accroche": "Étudier ou travailler dans l'espace Schengen, dans des villes chargées d'histoire où certains métiers manquent de bras.",
+  "atouts": [
+    { "titre": "Un salaire minimum qui monte", "texte": "Le salaire minimum brut est de 4 806 PLN par mois en 2026 et passera à 4 950 PLN le 1er janvier 2027.", "source": "https://api.sejm.gov.pl/eli/acts/DU/2026/1213/text.pdf" },
+    { "titre": "Travailler pendant ses études", "texte": "Avec le titre de séjour pour études, on peut travailler en Pologne sans demander de permis de travail.", "source": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies/" },
+    { "titre": "Neuf mois après le diplôme", "texte": "Un diplômé d'une université polonaise peut obtenir, une seule fois, un titre de séjour de 9 mois pour chercher un emploi ou préparer une entreprise.", "source": "https://api.sejm.gov.pl/eli/acts/DU/2025/1079/text.pdf" },
+    { "titre": "Une porte sur l'espace Schengen", "texte": "Le visa national polonais permet aussi de séjourner dans les autres pays Schengen 90 jours sur 180.", "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa" },
+    { "titre": "Des métiers en manque de bras", "texte": "Le Baromètre des métiers 2026 des services publics de l'emploi compte 17 métiers en déficit dans le pays, des chauffeurs poids lourds aux infirmiers.", "source": "https://barometrzawodow.pl//forecast-card-zip/2026/report_pl/raport_ogolnopolski_2026.pdf" }
+  ],
+  "opportunites": [
+    { "type": "travail", "titre": "Permis de travail demandé par l'employeur", "texte": "Pour un travailleur qui a trouvé un employeur établi en Pologne. L'employeur demande le permis en ligne et paie les frais ; le candidat demande ensuite son visa de travail. Le permis vaut pour un poste chez cet employeur, 3 ans au plus.", "chiffre": { "valeur": 4806, "devise": "PLN", "unite": "mois", "libelle": "Salaire minimum brut exigé pour le titre de séjour et de travail en 2026" }, "source": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/work/single-permit/" },
+    { "type": "etudes", "titre": "Visa d'études en polonais ou en anglais", "texte": "Pour un bachelier ou un licencié admis dans une université polonaise, avec un niveau B2 dans la langue des cours et un examen d'entrée réussi. Le titre de séjour donne le droit de travailler sans permis.", "chiffre": { "valeur": 1010, "devise": "PLN", "unite": "mois", "libelle": "Moyens à prouver par mois, une fois le logement payé" }, "source": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies/" },
+    { "type": "apres_etudes", "titre": "Titre de séjour pour chercher un emploi", "texte": "Pour les diplômés d'une université polonaise, juste après les études. Il permet de rester pour chercher un emploi ou préparer une entreprise.", "chiffre": { "valeur": 9, "devise": "", "unite": "mois_duree", "libelle": "Durée du titre de séjour, accordé une seule fois" }, "source": "https://api.sejm.gov.pl/eli/acts/DU/2025/1079/text.pdf" },
+    { "type": "bourse", "titre": "Bourse Banach NAWA pour un master", "texte": "Pour les licenciés de certains pays en développement, dont le Sénégal, le Rwanda, la Tunisie et le Nigeria, qui veulent faire un master en Pologne. Le Cameroun ne fait pas partie des pays admis en 2026.", "chiffre": { "valeur": 2500, "devise": "PLN", "unite": "mois", "libelle": "Allocation mensuelle de la bourse" }, "source": "https://nawa.gov.pl/images/Banach/2026/Banach-2026---Call-for-applications-EN.pdf" },
+    { "type": "langue", "titre": "Visa pour un cours de polonais", "texte": "La loi prévoit un visa national pour se former autrement que par des études, ce qui couvre un cours de langue, puis un titre de séjour d'un an au plus. Écrire d'abord à l'ambassade d'Abuja pour connaître la catégorie à choisir.", "chiffre": null, "source": "https://api.sejm.gov.pl/eli/acts/DU/2025/1079/text.pdf" },
+    { "type": "voyage", "titre": "Visa Schengen de court séjour", "texte": "Pour une visite, des affaires ou une conférence de moins de 90 jours. La demande se dépose en personne à l'ambassade de Pologne à Abuja.", "chiffre": { "valeur": 90, "devise": "EUR", "unite": "total", "libelle": "Frais de visa Schengen" }, "source": "https://www.gov.pl/web/nigeria-en/consular-fees" }
+  ],
+  "metiers_recherches": [
+    { "nom": "Chauffeur de poids lourd et de tracteur routier", "source": "https://barometrzawodow.pl//forecast-card-zip/2026/report_pl/raport_ogolnopolski_2026.pdf" },
+    { "nom": "Médecin", "source": "https://barometrzawodow.pl//forecast-card-zip/2026/report_pl/raport_ogolnopolski_2026.pdf" },
+    { "nom": "Psychologue et thérapeute", "source": "https://barometrzawodow.pl//forecast-card-zip/2026/report_pl/raport_ogolnopolski_2026.pdf" },
+    { "nom": "Infirmier et sage-femme", "source": "https://barometrzawodow.pl//forecast-card-zip/2026/report_pl/raport_ogolnopolski_2026.pdf" },
+    { "nom": "Soudeur", "source": "https://barometrzawodow.pl//forecast-card-zip/2026/report_pl/raport_ogolnopolski_2026.pdf" },
+    { "nom": "Électricien et énergéticien", "source": "https://barometrzawodow.pl//forecast-card-zip/2026/report_pl/raport_ogolnopolski_2026.pdf" },
+    { "nom": "Conducteur et mécanicien d'engins de terrassement", "source": "https://barometrzawodow.pl//forecast-card-zip/2026/report_pl/raport_ogolnopolski_2026.pdf" },
+    { "nom": "Chauffeur de bus", "source": "https://barometrzawodow.pl//forecast-card-zip/2026/report_pl/raport_ogolnopolski_2026.pdf" },
+    { "nom": "Comptable autonome", "source": "https://barometrzawodow.pl//forecast-card-zip/2026/report_pl/raport_ogolnopolski_2026.pdf" },
+    { "nom": "Aide aux personnes âgées ou handicapées", "source": "https://barometrzawodow.pl//forecast-card-zip/2026/report_pl/raport_ogolnopolski_2026.pdf" }
+  ],
+  "bourses": [
+    { "nom": "Programme Banach NAWA", "organisme": "Agence polonaise des échanges académiques (NAWA) et ministère polonais des Affaires étrangères", "niveaux": ["master"], "couvre": "2 500 PLN par mois (12 mois au plus par an), exonération des frais d'études dans les universités publiques et les cours préparatoires NAWA, forfait pour le voyage. Pays admis en 2026 : Albanie, Angola, Argentine, Arménie, Azerbaïdjan, Biélorussie, Bosnie-Herzégovine, Brésil, Géorgie, Inde, Indonésie, Irak, Iran, Jordanie, Kazakhstan, Kenya, Kosovo, Liban, Mexique, Moldavie, Mongolie, Monténégro, Nigeria, Macédoine du Nord, Palestine, Papouasie-Nouvelle-Guinée, Pérou, Philippines, Rwanda, Sénégal, Serbie, Tanzanie, Tunisie, Ukraine, Ouzbékistan, Vietnam. Le Cameroun n'y figure pas.", "periode": "Appel 2026 : dépôt en ligne jusqu'au 8 mai 2026 à 15 h (heure de Varsovie), résultats au plus tard le 31 juillet 2026. Appel 2027 pas encore publié au 16/11/2026.", "url": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme/call-for-proposals" }
+  ],
+  "prudence": [
+    "Pas d'ambassade de Pologne au Cameroun : le visa se dépose en personne à Abuja (Nigeria), avec un voyage, un séjour et des frais en euros en espèces ; la décision se retire aussi sur place ou par un mandataire.",
+    "Visa de travail : les rendez-vous à Abuja sont attribués par tirage au sort chaque semaine ; aucune durée d'attente n'est annoncée.",
+    "Fausses agences très nombreuses : le permis de travail est demandé et payé par l'employeur (400 PLN), jamais vendu au candidat ; une agence légale est inscrite au registre KRAZ et ne peut pas faire payer la recherche d'un employeur.",
+    "L'ambassade d'Abuja ne travaille avec aucun agent : personne ne peut vendre un rendez-vous.",
+    "Études : depuis 2025, la loi « pour éliminer les irrégularités du système de visas » impose un niveau B2 et un examen d'entrée aux candidats avec un diplôme étranger, et le consul peut vérifier lui-même le niveau de langue.",
+    "La bourse Banach NAWA 2026 n'est pas ouverte aux Camerounais.",
+    "Travailler sans permis ou hors de ses conditions : amende de 1 000 à 5 000 PLN pour le salarié et risque d'interdiction de retour en Pologne et dans l'espace Schengen."
+  ],
+  "photos": [
+    { "fichier": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Krakow_-_Wawel_from_Vistula_-_4.jpg", "page": "https://commons.wikimedia.org/wiki/File:Krakow_-_Wawel_from_Vistula_-_4.jpg", "auteur": "Ingo Mehling", "licence": "CC BY-SA 4.0", "description": "Cracovie, le château du Wawel vu depuis la Vistule" },
+    { "fichier": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Warsaw_07-13_img06_skyline.jpg", "page": "https://commons.wikimedia.org/wiki/File:Warsaw_07-13_img06_skyline.jpg", "auteur": "A.Savin", "licence": "CC BY-SA 3.0", "description": "Varsovie, les tours du centre vues depuis le pont Śląsko-Dąbrowski" },
+    { "fichier": "https://upload.wikimedia.org/wikipedia/commons/7/76/Krakow-Collegium_Novum.jpg", "page": "https://commons.wikimedia.org/wiki/File:Krakow-Collegium_Novum.jpg", "auteur": "Jar.ciurus", "licence": "CC BY-SA 3.0 pl", "description": "Cracovie, le Collegium Novum de l'université Jagellonne" }
+  ]
+}

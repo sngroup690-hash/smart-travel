@@ -1,0 +1,867 @@
+{
+  "code": "CH",
+  "nom": "Suisse",
+  "verifie_le": "2026-11-16",
+  "devise": "CHF",
+  "parcours": [
+    {
+      "projet": "ETUDES",
+      "nom_visa": "Visa national (type D) pour formation ou études, suivi d'une autorisation de séjour du canton (permis B, ou permis L si la formation dure moins d'un an)",
+      "resume": "Pour les bacheliers et diplômés camerounais admis dans une haute école suisse ou une école à temps complet (au moins 20 heures de cours par semaine). La demande se dépose en personne à l'ambassade de Suisse à Yaoundé, sur rendez-vous pris par e-mail ; c'est le canton du lieu d'études qui décide. Il faut prouver des moyens financiers fixés par chaque canton (21 000 CHF par an à Zurich, par exemple), avec une banque reconnue en Suisse ou un garant domicilié en Suisse. Même si toutes les conditions sont remplies, il n'existe aucun droit au permis : le canton peut refuser.",
+      "conditions": [
+        "Être admis dans une école qui donne une formation à temps complet d'au moins 20 heures de cours par semaine (haute école, gymnase, école professionnelle). Les cours du soir et les cours à distance ne donnent pas droit à un permis d'études.",
+        "Avoir le niveau de formation et les connaissances de langue nécessaires pour suivre la formation ; l'ambassade peut les vérifier pendant l'entretien.",
+        "Prouver des moyens financiers suffisants pour toute la formation : attestation d'une banque autorisée par l'autorité suisse de surveillance des marchés financiers (FINMA), ou déclaration de prise en charge d'une personne solvable domiciliée en Suisse, ou garantie ferme de bourse.",
+        "Disposer d'un logement approprié (bail, ou attestation du logeur pour une sous-location à Genève).",
+        "Joindre un CV, une lettre de motivation qui explique les intentions après les études et le plan d'études (heures de cours, programme, durée, diplôme visé).",
+        "Formation de huit ans au plus en principe ; une deuxième formation ou un changement d'orientation n'est accordé que dans des cas d'exception motivés.",
+        "Déposer la demande au plus tard trois mois avant le début des études (mémento de l'ambassade de Suisse à Yaoundé).",
+        "Un visa touristique ne permet ni d'étudier ni de demander ensuite un permis d'études en Suisse."
+      ],
+      "preuve_fonds": {
+        "montant": 21000,
+        "devise": "CHF",
+        "detail": "Somme pour une année d'études exigée par le canton de Zurich (page de l'ETH Zurich lue le 16/11/2026). Il n'existe pas de montant national : chaque canton fixe le sien. Autres montants publiés par les universités : Bâle 24 000 CHF ; Fribourg 21 900 CHF par année (10 950 CHF par semestre) ; Vaud (EPFL) 2 000 CHF par mois, en général pour toute l'année. Zurich et Bâle n'acceptent que les relevés de banques de la liste FINMA (banque suisse ou banque étrangère qui a une succursale en Suisse). À la place du relevé, un garant domicilié en Suisse peut signer une déclaration de prise en charge (jusqu'à 21 000 CHF à Zurich).",
+        "source": "https://ethz.ch/en/studies/international/after-admission/immigration/visa.html"
+      },
+      "frais_visa": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Montant du visa national non confirmé. L'ambassade de Suisse à Yaoundé encaisse les émoluments en espèces et en francs CFA. Ses mémentos, lus seulement par des extraits de recherche (le site de l'ambassade bloque la lecture automatique), indiquent 54 000 XAF (visa pour prise d'emploi) ou 57 000 XAF (visa de retour) pour un adulte selon les versions. Demander le montant à yaounde.visa@eda.admin.ch avant le rendez-vous. Non remboursé en cas de refus.",
+        "source": "https://www.eda.admin.ch/content/dam/countries/countries-content/cameroon/fr/visa/Memento-Visa-Etudes-FR.pdf"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Émolument du canton de Zurich pour l'autorisation de visa, facturé avec l'autorisation",
+          "montant": 95,
+          "devise": "CHF",
+          "source": "https://ethz.ch/en/studies/international/after-admission/immigration/visa.html"
+        },
+        {
+          "libelle": "Canton de Fribourg : émoluments administratifs du visa entre 95 et 130 CHF selon la durée du séjour (page pour étudiants en échange)",
+          "montant": null,
+          "devise": "CHF",
+          "source": "https://www.unifr.ch/studies/en/mobility/incoming/practical-information/preparer-sejour/visa.html"
+        },
+        {
+          "libelle": "Zurich : inscription au contrôle des habitants et titre de séjour à l'arrivée (40 CHF d'inscription et 142 CHF de document)",
+          "montant": 182,
+          "devise": "CHF",
+          "source": "https://ethz.ch/en/studies/international/after-admission/immigration/visa.html"
+        },
+        {
+          "libelle": "Frais de scolarité : fixés par chaque école. À l'ETH Zurich, deux groupes de frais existent depuis l'automne 2025 (les étudiants venus de l'étranger paient plus) ; montants à lire sur la page de l'école",
+          "montant": null,
+          "devise": "CHF",
+          "source": "https://ethz.ch/en/studies/financial/tuition-fees.html"
+        },
+        {
+          "libelle": "Assurance maladie suisse obligatoire, à prendre dans les trois mois après l'arrivée : prime selon l'assureur et le canton",
+          "montant": null,
+          "devise": "CHF",
+          "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-switzerland_en"
+        }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": 84,
+        "detail": "Aucun délai officiel de décision n'a été trouvé. L'ambassade de Yaoundé demande de déposer au plus tard trois mois avant la rentrée et annonce de 2 à 6 semaines d'attente pour obtenir un rendez-vous. L'Université de Fribourg compte au moins 12 semaines pour obtenir le visa (chiffre retenu ici). Terrain : un étudiant pakistanais inscrit à Genève a déposé le 15 juin 2026, a reçu l'accord du canton le 10 août, puis l'accord du SEM a été envoyé à l'ambassade le 21 août, et il attendait encore le 3 septembre. Un étudiant non européen admis à l'EPFL n'avait toujours pas son visa à la mi-septembre 2026.",
+        "source": "https://www.unifr.ch/studies/en/mobility/incoming/practical-information/preparer-sejour/visa.html"
+      },
+      "test_langue": "Le niveau et les examens acceptés sont fixés par chaque école (français à Genève, Lausanne, Neuchâtel ; allemand à Zurich et Bâle ; anglais pour certains masters). Pour le visa, l'ambassade peut évaluer les connaissances de langue pendant l'entretien. Un cours de langue en Suisse n'est accepté que s'il est nécessaire à la formation prévue (par exemple un cours préparatoire à l'université).",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir l'école et la langue d'études",
+          "description": "Chaque canton a sa langue d'enseignement : français en Suisse romande (Genève, Vaud, Neuchâtel, Jura, en partie Fribourg et Valais), allemand à Zurich, Bâle ou Berne. Vérifier que la formation est à temps complet (au moins 20 heures par semaine) et noter le montant de moyens financiers exigé par le canton de l'école.",
+          "documents": [
+            "Liste des formations visées",
+            "Montant exigé par le canton"
+          ],
+          "ou": "En ligne, sur le site de chaque école",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-switzerland_en"
+          }
+        },
+        {
+          "ordre": 2,
+          "titre": "Obtenir l'admission",
+          "description": "Postuler auprès de l'école et obtenir l'attestation d'admission. Une deuxième formation est rarement accordée : les jeunes en formation initiale sont prioritaires.",
+          "documents": [
+            "Diplômes et relevés de notes",
+            "Lettre d'admission"
+          ],
+          "ou": "Auprès de l'école, en ligne",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.sem.admin.ch/dam/fr/sd-web/ttbe59Oe39ie/weisungen-aig-f.pdf"
+          }
+        },
+        {
+          "ordre": 3,
+          "titre": "Réunir la preuve des moyens financiers",
+          "description": "Préparer une attestation d'une banque autorisée par la FINMA (banque suisse ou banque étrangère qui a une succursale en Suisse), ou une déclaration de prise en charge signée par une personne solvable vivant en Suisse, ou une garantie de bourse. Zurich et Bâle refusent les relevés de banques sans présence en Suisse.",
+          "documents": [
+            "Attestation bancaire",
+            "Ou déclaration de prise en charge et justificatifs du garant",
+            "Ou attestation de bourse"
+          ],
+          "ou": "Banque, garant en Suisse ou organisme de bourse",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.sem.admin.ch/dam/fr/sd-web/ttbe59Oe39ie/weisungen-aig-f.pdf"
+          }
+        },
+        {
+          "ordre": 4,
+          "titre": "Trouver un logement",
+          "description": "Le canton demande une preuve de logement : copie du bail, ou attestation du logeur avec copie du bail principal en cas de sous-location (exemple de Genève). Le logement est rare dans les villes : chercher tôt.",
+          "documents": [
+            "Bail ou attestation du logeur"
+          ],
+          "ou": "En ligne, services de logement des universités",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.ge.ch/demander-permis-sejour-etudiant/demande-permis-etudiant-etat-tiers"
+          }
+        },
+        {
+          "ordre": 5,
+          "titre": "Préparer le dossier de visa",
+          "description": "Réunir les pièces demandées par le mémento de l'ambassade : admission, preuve des moyens, attestation du paiement des frais d'études si l'école le permet, CV détaillé, copies des diplômes, plan d'études, lettre de motivation qui dit ce que l'on fera après les études et, si demandé, engagement écrit de quitter la Suisse à la fin des études (Genève ne l'exige plus des étudiants des hautes écoles).",
+          "documents": [
+            "Formulaire de visa national rempli et signé",
+            "Passeport",
+            "Photos",
+            "Lettre d'admission",
+            "Preuve des moyens financiers",
+            "CV et lettre de motivation",
+            "Plan d'études",
+            "Copies des diplômes",
+            "Preuve de logement"
+          ],
+          "ou": "Chez soi",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.eda.admin.ch/content/dam/countries/countries-content/cameroon/fr/visa/Memento-Visa-Etudes-FR.pdf"
+          }
+        },
+        {
+          "ordre": 6,
+          "titre": "Demander un rendez-vous par e-mail",
+          "description": "Écrire à yaounde.visa@eda.admin.ch en donnant le nom, la date de naissance, la nationalité, le numéro de passeport, les coordonnées et le motif du séjour. Une demande incomplète n'est pas acceptée. Compter 2 à 6 semaines pour obtenir un rendez-vous.",
+          "documents": [
+            "Numéro de passeport",
+            "Adresse e-mail"
+          ],
+          "ou": "Par e-mail : yaounde.visa@eda.admin.ch",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.dfae.admin.ch/content/dam/countries/countries-content/cameroon/fr/visa/Instructions_pour_rdv_visa_D.pdf"
+          }
+        },
+        {
+          "ordre": 7,
+          "titre": "Déposer le dossier et passer l'entretien",
+          "description": "Se présenter en personne au guichet consulaire le jour fixé. L'ambassade mène un entretien (qui êtes-vous, où vit votre famille, pourquoi cette formation, que ferez-vous après) et peut vérifier le niveau de langue. Payer les émoluments en espèces, en francs CFA.",
+          "documents": [
+            "Dossier complet en original et copies",
+            "Passeport"
+          ],
+          "ou": "Ambassade de Suisse, service consulaire, Yaoundé",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://www.eda.admin.ch/content/dam/countries/countries-content/cameroon/fr/visa/Memento-Visa-Etudes-FR.pdf"
+          }
+        },
+        {
+          "ordre": 8,
+          "titre": "Attendre la décision du canton",
+          "description": "L'ambassade transmet le dossier au service des migrations du canton, qui décide (des témoignages de 2026 montrent qu'un accord du SEM peut aussi être demandé). Si la réponse est positive, l'ambassade colle le visa D dans le passeport. Le visa d'études est en général valable à partir de 2 à 3 semaines avant le début du semestre.",
+          "documents": [
+            "Passeport"
+          ],
+          "ou": "Canton du lieu d'études, puis ambassade à Yaoundé",
+          "cout": {
+            "montant": 95,
+            "devise": "CHF",
+            "source": "https://ethz.ch/en/studies/international/after-admission/immigration/visa.html"
+          }
+        },
+        {
+          "ordre": 9,
+          "titre": "S'annoncer à la commune et s'assurer",
+          "description": "S'annoncer à la commune d'arrivée dans les 14 jours et en tout cas avant de travailler, prendre l'assurance maladie suisse dans les trois mois, puis recevoir le permis B (ou L). Chaque changement d'école ou de plan d'études doit être autorisé. Un petit emploi est possible au plus tôt six mois après le début des études, 15 heures par semaine au plus (40 heures pendant les vacances), avec une autorisation.",
+          "documents": [
+            "Passeport avec visa D",
+            "Bail",
+            "Attestation d'immatriculation"
+          ],
+          "ou": "Contrôle des habitants de la commune, puis office cantonal des migrations",
+          "cout": {
+            "montant": 182,
+            "devise": "CHF",
+            "source": "https://ethz.ch/en/studies/international/after-admission/immigration/visa.html"
+          }
+        }
+      ],
+      "motifs_refus": [
+        "Moyens financiers insuffisants, ou relevé d'une banque qui n'est pas reconnue en Suisse.",
+        "Départ de Suisse après les études jugé pas garanti.",
+        "Deuxième formation sans besoin urgent, ou formation qui dépasse huit ans au total.",
+        "Résultats insuffisants dans des études déjà faites (redoublements, interruptions, changements d'orientation).",
+        "École qui ne donne pas une formation à temps complet d'au moins 20 heures par semaine.",
+        "Politique d'admission restrictive : le canton peut refuser même si toutes les conditions sont remplies.",
+        "Dossier incomplet ou faux documents."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Déposer dès l'admission reçue : plusieurs étudiants hors Union européenne attendaient encore leur visa au début de la rentrée 2026 (Genève, EPFL) et suivaient les cours à distance.",
+          "source": "https://www.reddit.com/r/askswitzerland/comments/1w67o6w/student_visa_delay/"
+        },
+        {
+          "texte": "Vérifier avant tout que sa banque est sur la liste FINMA ; sinon, préparer un garant en Suisse ou une bourse. Zurich et Bâle n'acceptent pas un relevé d'une banque sans présence en Suisse.",
+          "source": "https://ethz.ch/en/studies/international/after-admission/immigration/visa.html"
+        },
+        {
+          "texte": "Préparer l'entretien à l'ambassade : expliquer pourquoi cette formation, pourquoi en Suisse et ce que l'on fera après, avec des réponses cohérentes avec la lettre de motivation.",
+          "source": "https://www.sem.admin.ch/dam/fr/sd-web/ttbe59Oe39ie/weisungen-aig-f.pdf"
+        },
+        {
+          "texte": "Ne jamais entrer avec un visa touristique pour s'inscrire ensuite : il ne permet ni d'étudier ni de demander un permis d'études sur place.",
+          "source": "https://www.unifr.ch/studies/en/mobility/incoming/practical-information/preparer-sejour/visa.html"
+        }
+      ],
+      "arnaques": [
+        "Fausses lettres d'admission ou fausses écoles : vérifier l'école sur son site officiel et l'admission directement auprès d'elle.",
+        "Faux relevés bancaires ou « garants » payants : la représentation suisse peut faire vérifier l'authenticité des garanties bancaires et des bourses.",
+        "Fausses offres de bourses suisses qui demandent de l'argent : la candidature à une bourse de la Confédération est gratuite et la commission fédérale demande de ne rien payer."
+      ],
+      "sources_officielles": [
+        "https://www.sem.admin.ch/dam/fr/sd-web/ttbe59Oe39ie/weisungen-aig-f.pdf",
+        "https://www.sem.admin.ch/fr/entree-avec-visa",
+        "https://www.ge.ch/demander-permis-sejour-etudiant/demande-permis-etudiant-etat-tiers",
+        "https://www.hesge.ch/vie-etudiante/vivre-geneve-formalites/visa-permis-sejour",
+        "https://ethz.ch/en/studies/international/after-admission/immigration/visa.html",
+        "https://www.epfl.ch/education/studies/en/epfl-studies/immigration-en/detail-visa-en/",
+        "https://www.unifr.ch/studies/en/mobility/incoming/practical-information/preparer-sejour/visa.html",
+        "https://www.eda.admin.ch/content/dam/countries/countries-content/cameroon/fr/visa/Memento-Visa-Etudes-FR.pdf",
+        "https://www.dfae.admin.ch/content/dam/countries/countries-content/cameroon/fr/visa/Instructions_pour_rdv_visa_D.pdf"
+      ]
+    },
+    {
+      "projet": "TRAVAIL",
+      "nom_visa": "Visa national (type D) pour activité lucrative, après la décision du canton et l'approbation du SEM (permis B ou L, comptés dans les contingents)",
+      "resume": "La voie est très étroite pour un Camerounais. La Suisse n'admet des travailleurs hors Union européenne que s'ils sont qualifiés (cadres, spécialistes, diplômés d'université ou de haute école spécialisée avec plusieurs années d'expérience) et si l'employeur prouve qu'il n'a trouvé personne en Suisse ni dans l'Union européenne. Les permis sont limités : 8 500 pour tous les travailleurs hors Union européenne en 2026 (4 500 permis B et 4 000 permis L). La voie la plus réaliste reste d'étudier d'abord dans une haute école suisse : le diplômé a ensuite six mois pour chercher un emploi qualifié, et l'employeur peut être dispensé de la recherche de candidats locaux si l'emploi a un intérêt scientifique ou économique important. Autres voies : chercheur, cadre muté dans une entreprise de son groupe.",
+      "conditions": [
+        "Être cadre, spécialiste ou travailleur qualifié : en premier lieu diplôme d'université ou de haute école spécialisée et plusieurs années d'expérience.",
+        "L'admission doit servir les intérêts économiques de l'ensemble de la Suisse.",
+        "Priorité aux travailleurs déjà en Suisse et aux citoyens de l'Union européenne et de l'AELE : l'employeur doit prouver ses recherches (annonces larges et à temps).",
+        "Salaire et conditions de travail conformes à ceux en usage dans la localité et la profession (contrôlés par le canton avant l'autorisation).",
+        "Un contingent doit être disponible (nombres maximums fixés chaque année par le Conseil fédéral).",
+        "Critères d'intégration : capacité d'adaptation, connaissances de langue et âge.",
+        "Diplômes, CV et certificats de travail en copie, traduits s'ils ne sont ni dans une langue nationale suisse ni en anglais.",
+        "Pour une profession réglementée (santé, enseignement…), reconnaissance du diplôme par l'organisme compétent."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "CHF",
+        "detail": "Pas de somme à bloquer : c'est le contrat de travail qui prouve les moyens. Il n'y a pas de salaire minimum national pour l'admission : le salaire doit correspondre à celui en usage dans la localité et la profession, ou à la convention collective de la branche.",
+        "source": "https://www.sem.admin.ch/fr/bases-regissant-l-admission-sur-le-marche-suisse-du-travail"
+      },
+      "frais_visa": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Montant non confirmé. Le mémento « prise d'emploi » de l'ambassade de Suisse à Yaoundé, lu seulement par extrait de recherche, indique 54 000 XAF pour un adulte, payés en espèces au guichet. L'autorisation du SEM est facturée à l'employeur selon le temps passé.",
+        "source": "https://www.bundesreisezentrale.admin.ch/content/dam/countries/countries-content/cameroon/fr/visa/Memento-Visa-prise-emploi-FR.pdf"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Exemple de Zurich : inscription au contrôle des habitants et titre de séjour (40 CHF + 142 CHF)",
+          "montant": 182,
+          "devise": "CHF",
+          "source": "https://ethz.ch/en/studies/international/after-admission/immigration/visa.html"
+        },
+        {
+          "libelle": "Assurance maladie suisse obligatoire dans les trois mois après l'arrivée : prime selon l'assureur et le canton",
+          "montant": null,
+          "devise": "CHF",
+          "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-switzerland_en"
+        },
+        {
+          "libelle": "Reconnaissance du diplôme pour une profession réglementée : coût selon l'organisme",
+          "montant": null,
+          "devise": "CHF",
+          "source": "https://www.sem.admin.ch/fr/j-ai-deja-un-diplome-et-je-voudrais-travailler-dans-ma-specialite"
+        }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Pas de délai total publié. Le canton rend d'abord une décision préalable ; ensuite, le SEM rend en règle générale sa décision dans les 10 jours (40 jours si le dossier demande plus d'examen). Il faut ajouter le rendez-vous à l'ambassade de Yaoundé (2 à 6 semaines d'attente annoncées) et la délivrance du visa. Aucun témoignage daté de Camerounais n'a été trouvé.",
+        "source": "https://www.sem.admin.ch/dam/fr/sd-web/cmA1JoMin1JJ/weisungen-aig-kap4-f.pdf"
+      },
+      "test_langue": "Aucun test fixé par la loi pour le permis de travail, mais les connaissances de langue font partie des critères d'intégration examinés. En pratique, la langue de travail de la région (français, allemand ou italien) est souvent demandée par l'employeur.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Préparer un CV à la suisse",
+          "description": "CV de deux pages A4 au plus, avec photo, de préférence sous forme de tableau : identité, date de naissance, nationalité, expérience, formation, langues, informatique. Joindre une lettre d'une page et les certificats de travail : en Suisse, les diplômes et certificats de travail comptent beaucoup. Éviter les trous dans le parcours.",
+          "documents": [
+            "CV avec photo",
+            "Lettre de motivation",
+            "Copies des diplômes",
+            "Certificats de travail"
+          ],
+          "ou": "Chez soi",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-switzerland_en"
+          }
+        },
+        {
+          "ordre": 2,
+          "titre": "Faire reconnaître son diplôme si le métier est réglementé",
+          "description": "Seules les professions réglementées exigent un diplôme reconnu. La reconnaissance peut prendre du temps et demander des compléments de formation ou un niveau de langue.",
+          "documents": [
+            "Diplômes",
+            "Relevés de notes",
+            "Plan d'études de l'école"
+          ],
+          "ou": "Organisme de reconnaissance compétent (indiqué par le SEM)",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.sem.admin.ch/fr/j-ai-deja-un-diplome-et-je-voudrais-travailler-dans-ma-specialite"
+          }
+        },
+        {
+          "ordre": 3,
+          "titre": "Chercher un employeur",
+          "description": "Viser des postes de spécialiste ou de cadre. Consulter Job-Room, la plateforme du service public de l'emploi, EURES et les sites d'offres par branche. La plupart des offres sont publiées sur Internet.",
+          "documents": [
+            "CV",
+            "Lettre"
+          ],
+          "ou": "En ligne : job-room.ch, eures.europa.eu",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-switzerland_en"
+          }
+        },
+        {
+          "ordre": 4,
+          "titre": "Laisser l'employeur prouver ses recherches",
+          "description": "C'est l'employeur qui agit. Il doit montrer qu'il a cherché à temps, largement et avec de bonnes annonces, en Suisse et dans l'Union européenne. Dans les métiers où le chômage dépasse le seuil, il doit aussi annoncer le poste au service public de l'emploi.",
+          "documents": [
+            "Annonces publiées",
+            "Preuves des recherches"
+          ],
+          "ou": "Chez l'employeur",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.sem.admin.ch/fr/bases-regissant-l-admission-sur-le-marche-suisse-du-travail"
+          }
+        },
+        {
+          "ordre": 5,
+          "titre": "Laisser l'employeur déposer la demande au canton",
+          "description": "L'employeur dépose la demande d'autorisation auprès de l'autorité cantonale du marché du travail, qui vérifie la qualification, le salaire et le contingent et rend une décision préalable.",
+          "documents": [
+            "Contrat de travail",
+            "CV",
+            "Diplômes et certificats traduits si besoin"
+          ],
+          "ou": "Autorité cantonale du marché du travail (par l'employeur)",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.sem.admin.ch/dam/fr/sd-web/cmA1JoMin1JJ/weisungen-aig-kap4-f.pdf"
+          }
+        },
+        {
+          "ordre": 6,
+          "titre": "Attendre l'approbation du SEM",
+          "description": "Le SEM confirme la décision du canton, en règle générale dans les 10 jours. Sans cette approbation, aucun visa n'est délivré.",
+          "documents": [
+            "Décision préalable du canton"
+          ],
+          "ou": "SEM, à Berne (par le canton)",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.sem.admin.ch/dam/fr/sd-web/cmA1JoMin1JJ/weisungen-aig-kap4-f.pdf"
+          }
+        },
+        {
+          "ordre": 7,
+          "titre": "Demander le visa D à l'ambassade de Suisse",
+          "description": "Prendre rendez-vous par e-mail à yaounde.visa@eda.admin.ch, puis déposer en personne le formulaire de visa national, le passeport et les pièces du mémento « prise d'emploi ». Payer les émoluments en espèces, en francs CFA.",
+          "documents": [
+            "Formulaire de visa national",
+            "Passeport",
+            "Photos",
+            "Contrat de travail",
+            "Pièces du mémento"
+          ],
+          "ou": "Ambassade de Suisse, service consulaire, Yaoundé",
+          "cout": {
+            "montant": null,
+            "devise": "XAF",
+            "source": "https://www.bundesreisezentrale.admin.ch/content/dam/countries/countries-content/cameroon/fr/visa/Memento-Visa-prise-emploi-FR.pdf"
+          }
+        },
+        {
+          "ordre": 8,
+          "titre": "S'annoncer à la commune avant de travailler",
+          "description": "S'annoncer à la commune dans les 14 jours après l'arrivée et en tout cas avant le premier jour de travail, prendre l'assurance maladie dans les trois mois, puis recevoir le permis B ou L. Sans permis d'établissement, l'impôt est prélevé à la source sur le salaire.",
+          "documents": [
+            "Passeport avec visa D",
+            "Contrat de travail",
+            "Bail"
+          ],
+          "ou": "Contrôle des habitants de la commune",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-switzerland_en"
+          }
+        }
+      ],
+      "autres_voies": [
+        {
+          "nom": "Diplômé d'une haute école suisse",
+          "resume": "Après un bachelor, un master ou un doctorat obtenu en Suisse, le diplômé hors Union européenne peut rester six mois pour chercher un emploi qualifié. Si l'emploi trouvé a un intérêt scientifique ou économique prépondérant, il peut être autorisé sans la règle de priorité aux candidats suisses et européens.",
+          "conditions": [
+            "Diplôme d'une haute école suisse (université, école polytechnique fédérale ou haute école spécialisée), même si l'on n'est venu que pour le master ou le doctorat.",
+            "Moyens financiers suffisants et logement pendant les six mois.",
+            "Petit emploi permis : 15 heures par semaine au plus."
+          ],
+          "delai": "Six mois au plus, comptés à partir de la réussite de l'examen final ; non renouvelable.",
+          "cout": "Émoluments cantonaux du permis de courte durée.",
+          "sources": [
+            "https://www.sem.admin.ch/dam/fr/sd-web/ttbe59Oe39ie/weisungen-aig-f.pdf",
+            "https://www.vd.ch/population/population-etrangere/entree-et-sejour/etats-tiers/sejour-6-mois-pour-la-recherche-dun-emploi-pour-les-etudiants-diplomes-dune-haute-ecole-suisse"
+          ]
+        }
+      ],
+      "motifs_refus": [
+        "Profil jugé pas assez qualifié (pas de diplôme supérieur ni d'expérience de plusieurs années).",
+        "L'employeur ne prouve pas qu'il a cherché en Suisse et dans l'Union européenne.",
+        "Salaire inférieur à celui en usage dans la localité et la profession.",
+        "Contingent du canton ou de la Confédération épuisé.",
+        "Admission jugée sans intérêt économique pour l'ensemble du pays.",
+        "Faux contrat ou faux diplômes."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Les permis ne sont pas tous utilisés : fin septembre 2025, les cantons n'avaient utilisé qu'environ 52 % des contingents pour les travailleurs hors Union européenne. Le vrai obstacle n'est pas le nombre de permis, mais la priorité donnée aux candidats suisses et européens.",
+          "source": "https://www.bj.admin.ch/fr/newnsb/7HwBjdg5HpBA"
+        },
+        {
+          "texte": "Passer par des études en Suisse : pour un diplômé d'une haute école suisse, la loi permet d'autoriser un emploi d'intérêt scientifique ou économique prépondérant sans la règle de priorité, et le diplômé a six mois sur place pour chercher.",
+          "source": "https://www.sem.admin.ch/dam/fr/sd-web/ttbe59Oe39ie/weisungen-aig-f.pdf"
+        },
+        {
+          "texte": "Le projet de loi qui devait sortir les diplômés des hautes écoles suisses des contingents a été renvoyé au Conseil fédéral fin 2023 : il n'est pas en vigueur.",
+          "source": "https://www.sem.admin.ch/fr/modification-de-la-loi-federale-sur-les-etrangers-et-limmigration-lei-admission-facilitee-pour-les-etrangers-titulaires-dun-diplome-dune-haute-ecole-suisse"
+        }
+      ],
+      "arnaques": [
+        "Offres d'emploi qui demandent de payer un « permis de travail suisse » ou une « place dans le contingent » : c'est l'employeur qui dépose la demande, rien ne s'achète.",
+        "Promesse d'un emploi peu qualifié (ménage, chantier, restauration) avec permis : la Suisse n'admet pas les travailleurs peu qualifiés venus de hors Union européenne.",
+        "Entrer en touriste pour trouver un travail sur place : toute activité, même non payée, demande une autorisation, et le travail au noir est sanctionné."
+      ],
+      "sources_officielles": [
+        "https://www.sem.admin.ch/fr/bases-regissant-l-admission-sur-le-marche-suisse-du-travail",
+        "https://www.sem.admin.ch/dam/fr/sd-web/cmA1JoMin1JJ/weisungen-aig-kap4-f.pdf",
+        "https://www.sem.admin.ch/dam/fr/sd-web/ttbe59Oe39ie/weisungen-aig-f.pdf",
+        "https://www.bj.admin.ch/fr/newnsb/7HwBjdg5HpBA",
+        "https://www.sem.admin.ch/fr/j-ai-deja-un-diplome-et-je-voudrais-travailler-dans-ma-specialite",
+        "https://www.bundesreisezentrale.admin.ch/content/dam/countries/countries-content/cameroon/fr/visa/Memento-Visa-prise-emploi-FR.pdf"
+      ]
+    },
+    {
+      "projet": "LANGUE",
+      "nom_visa": "Visa Schengen de court séjour (type C) pour un cours de moins de 90 jours ; au-delà, visa national D seulement si le cours prépare à une formation prévue en Suisse",
+      "resume": "La Suisse n'accorde pas de permis pour un simple cours de langue de longue durée. Un étranger peut suivre une école de langue seulement si la langue est nécessaire à la formation prévue (par exemple un cours préparatoire à l'université) et s'il a de bonnes raisons de l'apprendre en Suisse ; il suit alors la procédure du visa d'études (école à temps complet, au moins 20 heures par semaine). Pour un cours court, on demande un visa Schengen à l'ambassade de Suisse à Yaoundé.",
+      "conditions": [
+        "Cours de moins de 90 jours : visa Schengen de court séjour, avec inscription au cours, moyens financiers, assurance et billet retour.",
+        "Cours long : seulement s'il prépare à une formation précise en Suisse, dans une école à temps complet d'au moins 20 heures par semaine.",
+        "Moyens d'environ 100 CHF par jour (30 CHF pour le titulaire d'une carte d'étudiant valable).",
+        "Assurance maladie de voyage d'au moins 30 000 EUR pour tout l'espace Schengen.",
+        "Passeport délivré depuis moins de dix ans, valable au moins trois mois après la sortie de l'espace Schengen."
+      ],
+      "preuve_fonds": {
+        "montant": 100,
+        "devise": "CHF",
+        "detail": "Environ 100 CHF par jour au minimum pour une personne qui séjourne à ses frais (30 CHF par jour pour le titulaire d'une carte d'étudiant valable). Une déclaration de prise en charge d'une personne domiciliée en Suisse peut remplacer cette preuve (garantie de 30 000 francs).",
+        "source": "https://www.sem.admin.ch/fr/faq-entree"
+      },
+      "frais_visa": {
+        "montant": 90,
+        "devise": "EUR",
+        "detail": "Émolument du visa Schengen : 90 EUR pour un adulte, 45 EUR de 6 à 12 ans. À Yaoundé, il se paie en espèces et en francs CFA ; un mémento de l'ambassade indique 60 000 XAF pour un adulte (30 000 XAF de 6 à 12 ans, gratuit avant 6 ans). Non remboursé en cas de refus.",
+        "source": "https://www.sem.admin.ch/fr/faq-entree"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Assurance maladie de voyage (couverture d'au moins 30 000 EUR) : prix selon l'assureur",
+          "montant": null,
+          "devise": "",
+          "source": "https://www.sem.admin.ch/fr/faq-entree"
+        },
+        {
+          "libelle": "Frais du cours de langue : selon l'école",
+          "montant": null,
+          "devise": "CHF",
+          "source": "https://www.sem.admin.ch/dam/fr/sd-web/ttbe59Oe39ie/weisungen-aig-f.pdf"
+        }
+      ],
+      "delai_jours": {
+        "officiel": 15,
+        "terrain": null,
+        "detail": "Une fois la demande complète, la représentation suisse décide en général dans les 15 jours (30, voire 60 jours dans des cas particuliers). Il faut d'abord obtenir un rendez-vous : 2 à 6 semaines selon la période à Yaoundé.",
+        "source": "https://www.sem.admin.ch/fr/faq-entree"
+      },
+      "test_langue": "Aucun test pour le visa. L'école de langue fait souvent un test de niveau à l'arrivée.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "S'inscrire au cours de langue",
+          "description": "Choisir une école reconnue, s'inscrire et payer selon ses conditions. Garder l'attestation d'inscription avec les dates et les heures de cours.",
+          "documents": [
+            "Attestation d'inscription",
+            "Preuve de paiement"
+          ],
+          "ou": "En ligne, auprès de l'école",
+          "cout": {
+            "montant": null,
+            "devise": "CHF",
+            "source": "https://www.sem.admin.ch/dam/fr/sd-web/ttbe59Oe39ie/weisungen-aig-f.pdf"
+          }
+        },
+        {
+          "ordre": 2,
+          "titre": "Réunir le dossier Schengen",
+          "description": "Remplir le formulaire en ligne indiqué par l'ambassade, puis réunir les preuves de moyens (environ 100 CHF par jour), l'hébergement, l'assurance de voyage et la réservation du vol.",
+          "documents": [
+            "Formulaire de visa signé",
+            "Passeport",
+            "Photo",
+            "Inscription au cours",
+            "Preuves de moyens",
+            "Hébergement",
+            "Assurance de voyage",
+            "Réservation de vol"
+          ],
+          "ou": "Chez soi",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.sem.admin.ch/fr/entree-avec-visa"
+          }
+        },
+        {
+          "ordre": 3,
+          "titre": "Prendre rendez-vous et déposer la demande",
+          "description": "Demander un rendez-vous par e-mail à yaounde.visa@eda.admin.ch (2 à 6 semaines d'attente), puis déposer le dossier en personne et payer les émoluments en espèces, en francs CFA.",
+          "documents": [
+            "Dossier complet",
+            "Montant exact des émoluments"
+          ],
+          "ou": "Ambassade de Suisse, Yaoundé",
+          "cout": {
+            "montant": 60000,
+            "devise": "XAF",
+            "source": "https://www.fdfa.admin.ch/content/dam/countries/countries-content/cameroon/fr/visa/memento-visa-c-transit-aeroportuaire_FR.pdf"
+          }
+        },
+        {
+          "ordre": 4,
+          "titre": "Voyager et rentrer à temps",
+          "description": "Le visa permet 90 jours au plus sur 180 jours. Il ne se transforme pas sur place en permis d'études ou de travail.",
+          "documents": [
+            "Passeport avec visa",
+            "Inscription au cours",
+            "Billet retour"
+          ],
+          "ou": "Aéroport d'entrée dans l'espace Schengen",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.sem.admin.ch/fr/faq-entree"
+          }
+        }
+      ],
+      "motifs_refus": [
+        "But du séjour peu crédible (cours très léger, pas de lien avec un projet).",
+        "Moyens financiers insuffisants.",
+        "Doute sur le retour au Cameroun.",
+        "Cours long sans lien avec une formation prévue en Suisse."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Un séjour linguistique long n'est accepté que s'il prépare une formation précise en Suisse, par exemple un cours d'allemand préparatoire avant des études en Suisse alémanique : le dire clairement dans le dossier, avec l'admission ou la pré-admission de l'école visée.",
+          "source": "https://www.sem.admin.ch/dam/fr/sd-web/ttbe59Oe39ie/weisungen-aig-f.pdf"
+        }
+      ],
+      "arnaques": [
+        "Écoles de langue qui promettent un « permis d'études » pour un cours de langue seul : la loi ne le permet que si la langue prépare une formation prévue.",
+        "Agents qui vendent des rendez-vous à l'ambassade : le rendez-vous se demande gratuitement par e-mail."
+      ],
+      "sources_officielles": [
+        "https://www.sem.admin.ch/dam/fr/sd-web/ttbe59Oe39ie/weisungen-aig-f.pdf",
+        "https://www.sem.admin.ch/fr/faq-entree",
+        "https://www.sem.admin.ch/fr/entree-avec-visa",
+        "https://www.dfae.admin.ch/content/dam/countries/countries-content/cameroon/fr/visa/Instructions_pour_rdv_visa_C.pdf"
+      ]
+    },
+    {
+      "projet": "TOURISME",
+      "nom_visa": "Visa Schengen de court séjour (type C) : tourisme, visite familiale, voyage d'affaires",
+      "resume": "Pour un séjour de 90 jours au plus sur 180 jours. Au Cameroun, la demande se dépose en personne à l'ambassade de Suisse à Yaoundé, sur rendez-vous demandé par e-mail. La décision tombe en général dans les 15 jours, après 2 à 6 semaines d'attente pour le rendez-vous. Il faut prouver environ 100 CHF par jour ou une prise en charge par un hôte en Suisse.",
+      "conditions": [
+        "Passeport délivré depuis moins de dix ans, valable au moins trois mois après la date prévue de sortie de l'espace Schengen.",
+        "Justifier le but et les conditions du séjour (hôtel, invitation, programme).",
+        "Moyens d'environ 100 CHF par jour, ou déclaration de prise en charge d'une personne domiciliée en Suisse (garantie de 30 000 francs).",
+        "Assurance maladie de voyage couvrant au moins 30 000 EUR dans tout l'espace Schengen, rapatriement compris.",
+        "Ne pas être signalé dans le Système d'information Schengen et ne pas représenter une menace pour l'ordre public."
+      ],
+      "preuve_fonds": {
+        "montant": 100,
+        "devise": "CHF",
+        "detail": "Environ 100 CHF par jour au minimum pour une personne qui séjourne à ses frais (30 CHF par jour pour le titulaire d'une carte d'étudiant valable). Espèces, cartes de crédit ou garanties bancaires. Une déclaration de prise en charge d'une personne domiciliée en Suisse peut remplacer cette preuve.",
+        "source": "https://www.sem.admin.ch/fr/faq-entree"
+      },
+      "frais_visa": {
+        "montant": 90,
+        "devise": "EUR",
+        "detail": "90 EUR pour un adulte, 45 EUR de 6 à 12 ans. À l'ambassade de Yaoundé, paiement en espèces et en francs CFA, montant exact : un mémento de l'ambassade indique 60 000 XAF pour un adulte, 30 000 XAF de 6 à 12 ans, gratuit avant 6 ans. Non remboursé en cas de refus.",
+        "source": "https://www.sem.admin.ch/fr/faq-entree"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Assurance maladie de voyage (couverture d'au moins 30 000 EUR) : prix selon l'assureur et la durée",
+          "montant": null,
+          "devise": "",
+          "source": "https://www.sem.admin.ch/fr/faq-entree"
+        }
+      ],
+      "delai_jours": {
+        "officiel": 15,
+        "terrain": null,
+        "detail": "Officiel : décision en général dans les 15 jours après une demande complète, 30 jours voire 60 jours dans des cas particuliers. Avant cela, compter 2 à 6 semaines pour obtenir le rendez-vous à Yaoundé. Aucun témoignage daté de Camerounais n'a été trouvé.",
+        "source": "https://www.sem.admin.ch/fr/faq-entree"
+      },
+      "test_langue": "Aucun.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Préparer le voyage",
+          "description": "Réunir l'hébergement (hôtel ou invitation), le programme, la réservation de vol aller-retour et les preuves de moyens. Si un hôte en Suisse paie le séjour, lui demander une déclaration de prise en charge.",
+          "documents": [
+            "Réservation d'hôtel ou invitation",
+            "Réservation de vol",
+            "Relevés bancaires ou prise en charge"
+          ],
+          "ou": "Chez soi",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.sem.admin.ch/fr/faq-entree"
+          }
+        },
+        {
+          "ordre": 2,
+          "titre": "Souscrire l'assurance de voyage",
+          "description": "Prendre une assurance maladie de voyage valable dans tout l'espace Schengen pour toute la durée du séjour, avec au moins 30 000 EUR de couverture, rapatriement compris.",
+          "documents": [
+            "Attestation d'assurance"
+          ],
+          "ou": "Assureur au Cameroun ou en ligne",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.sem.admin.ch/fr/faq-entree"
+          }
+        },
+        {
+          "ordre": 3,
+          "titre": "Remplir le formulaire et demander un rendez-vous",
+          "description": "Remplir le formulaire de visa en ligne indiqué par l'ambassade, l'imprimer et le signer, puis demander un rendez-vous par e-mail à yaounde.visa@eda.admin.ch. Le délai pour obtenir un rendez-vous va de 2 à 6 semaines selon la période.",
+          "documents": [
+            "Formulaire de visa signé",
+            "Numéro de passeport"
+          ],
+          "ou": "En ligne puis par e-mail",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.dfae.admin.ch/content/dam/countries/countries-content/cameroon/fr/visa/Instructions_pour_rdv_visa_C.pdf"
+          }
+        },
+        {
+          "ordre": 4,
+          "titre": "Déposer la demande à l'ambassade",
+          "description": "Se présenter en personne avec le dossier complet, donner ses empreintes et payer l'émolument en espèces, en francs CFA, avec le montant exact. Les documents ne s'envoient ni par courrier ni par e-mail.",
+          "documents": [
+            "Dossier complet",
+            "Passeport",
+            "Photo"
+          ],
+          "ou": "Ambassade de Suisse, Yaoundé",
+          "cout": {
+            "montant": 60000,
+            "devise": "XAF",
+            "source": "https://www.fdfa.admin.ch/content/dam/countries/countries-content/cameroon/fr/visa/memento-visa-c-transit-aeroportuaire_FR.pdf"
+          }
+        },
+        {
+          "ordre": 5,
+          "titre": "Voyager et rentrer à temps",
+          "description": "À la frontière, garder les preuves du séjour (hébergement, moyens, assurance, billet retour) : l'entrée peut être refusée sans moyens suffisants. Le visa permet 90 jours au plus sur 180 jours ; il ne se prolonge pas et ne devient pas un permis de séjour.",
+          "documents": [
+            "Passeport avec visa",
+            "Assurance",
+            "Preuves d'hébergement et de moyens",
+            "Billet retour"
+          ],
+          "ou": "Aéroport d'entrée dans l'espace Schengen",
+          "cout": {
+            "montant": null,
+            "devise": "",
+            "source": "https://www.sem.admin.ch/fr/faq-entree"
+          }
+        }
+      ],
+      "motifs_refus": [
+        "Doute sur le retour au Cameroun (attaches professionnelles, familiales ou financières faibles).",
+        "Moyens financiers insuffisants ou peu crédibles.",
+        "But du voyage mal prouvé.",
+        "Assurance de voyage non conforme.",
+        "Signalement dans le Système d'information Schengen.",
+        "Faux documents."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Demander le rendez-vous au moins deux mois avant le départ : 2 à 6 semaines d'attente, puis jusqu'à 15 jours de décision.",
+          "source": "https://www.dfae.admin.ch/content/dam/countries/countries-content/cameroon/fr/visa/Instructions_pour_rdv_visa_C.pdf"
+        },
+        {
+          "texte": "Préparer l'appoint en francs CFA : les émoluments se paient en espèces au guichet.",
+          "source": "https://www.fdfa.admin.ch/content/dam/countries/countries-content/cameroon/fr/visa/memento-visa-c-transit-aeroportuaire_FR.pdf"
+        }
+      ],
+      "arnaques": [
+        "Vente de rendez-vous à l'ambassade : le rendez-vous se demande gratuitement par e-mail à l'adresse officielle.",
+        "Fausses invitations, fausses réservations ou faux relevés vendus par des agents : refus et signalement possible dans le système Schengen.",
+        "Faux agents qui disent déposer à votre place : la présence en personne est obligatoire."
+      ],
+      "sources_officielles": [
+        "https://www.sem.admin.ch/fr/faq-entree",
+        "https://www.sem.admin.ch/fr/entree-avec-visa",
+        "https://www.dfae.admin.ch/content/dam/countries/countries-content/cameroon/fr/visa/Instructions_pour_rdv_visa_C.pdf",
+        "https://www.fdfa.admin.ch/content/dam/countries/countries-content/cameroon/fr/visa/memento-visa-c-transit-aeroportuaire_FR.pdf"
+      ]
+    }
+  ],
+  "cv": {
+    "format": "Lettre d'une page et CV de deux pages A4 au plus, avec photo, de préférence sous forme de tableau, accompagnés des copies des diplômes et des certificats de travail",
+    "regles": [
+      "Photo : oui.",
+      "Longueur : deux pages A4 au plus ; lettre d'une page.",
+      "Contenu : nom, adresse, téléphone, date de naissance, nationalité, expérience, formation, langues, informatique, aptitudes et loisirs.",
+      "Les diplômes et certificats de travail comptent beaucoup : décrire son parcours sans trous si possible.",
+      "Candidature spontanée : seulement le CV et une lettre très ciblée ; les lettres types sont ignorées.",
+      "Langue : celle de la région et de l'annonce (français, allemand ou italien) ; documents traduits s'ils ne sont ni dans une langue nationale ni en anglais."
+    ],
+    "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-switzerland_en"
+  },
+  "portails_emploi": [
+    {
+      "nom": "Job-Room (service public de l'emploi)",
+      "url": "https://www.job-room.ch/",
+      "note": "Offres publiques, dont celles annoncées par obligation. Ouvert à la consultation depuis l'étranger. Pas de filtre pour le parrainage de visa : la plupart des employeurs cherchent d'abord en Suisse et dans l'Union européenne."
+    },
+    {
+      "nom": "EURES (portail européen de l'emploi)",
+      "url": "https://eures.europa.eu/index_fr",
+      "note": "La Suisse y diffuse des offres. Pensé d'abord pour les citoyens européens."
+    },
+    {
+      "nom": "Travail.Swiss (assurance-chômage et service public de l'emploi)",
+      "url": "https://www.arbeit.swiss/fr",
+      "note": "Pas un site d'offres pour l'étranger : informations sur le marché du travail et sur les offices régionaux de placement."
+    },
+    {
+      "nom": "SEM, rubrique Travail",
+      "url": "https://www.sem.admin.ch/fr/travail",
+      "note": "Pas un site d'offres : la référence officielle pour les conditions d'admission des travailleurs hors Union européenne."
+    }
+  ],
+  "installation": [
+    {
+      "titre": "Annonce à la commune",
+      "texte": "S'annoncer au contrôle des habitants de la commune d'arrivée dans les 14 jours, et en tout cas avant de commencer à travailler. Le canton délivre ensuite le permis B (plus d'un an) ou L (moins d'un an).",
+      "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-switzerland_en"
+    },
+    {
+      "titre": "Assurance maladie obligatoire",
+      "texte": "Prendre une assurance maladie de base suisse dans les trois mois après l'arrivée. La prime dépend de l'assureur et du canton.",
+      "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-switzerland_en"
+    },
+    {
+      "titre": "Logement",
+      "texte": "Le logement est rare, surtout en ville : commencer à chercher le plus tôt possible. Le canton demande une preuve de logement pour le permis.",
+      "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-switzerland_en"
+    },
+    {
+      "titre": "Travail pendant les études",
+      "texte": "Les étudiants d'une haute école suisse peuvent travailler au plus tôt six mois après le début de la formation, 15 heures par semaine au plus et 40 heures pendant les vacances, avec une autorisation demandée à l'office cantonal et une lettre d'accord de l'école (règle de Genève).",
+      "source": "https://www.ge.ch/demander-permis-sejour-etudiant/demande-permis-etudiant-etat-tiers"
+    },
+    {
+      "titre": "Impôts",
+      "texte": "Les travailleurs étrangers sans permis d'établissement (permis C) sont imposés à la source : l'impôt est retenu directement sur le salaire.",
+      "source": "https://www.sem.admin.ch/fr/bases-regissant-l-admission-sur-le-marche-suisse-du-travail"
+    }
+  ],
+  "vol_depuis_douala": {
+    "depuis": "Douala",
+    "vers": "Genève",
+    "prix_aller_simple_min": 496,
+    "prix_aller_simple_max": 651,
+    "devise": "EUR",
+    "compagnies": [
+      "Royal Air Maroc",
+      "Egyptair",
+      "Qatar Airways"
+    ],
+    "note": "Relevé KAYAK du 16/11/2026 : aller simple le moins cher trouvé en 72 heures à 496 EUR (départ le 17 janvier), prix habituels de l'aller simple entre 502 et 651 EUR. Aucun vol direct : au moins une escale. Compagnies citées pour les allers-retours les moins chers (de 832 à 1 042 EUR). Zurich n'a pas été relevé.",
+    "source": "https://www.kayak.fr/vols/Douala-DLA/Geneve-Aeroport-de-Geneve-Cointrin-GVA"
+  },
+  "points_incertains": [
+    "Le site de l'ambassade de Suisse au Cameroun (eda.admin.ch) et ses mémentos PDF refusent la lecture automatique. Les règles de l'ambassade (rendez-vous par e-mail, délai de 2 à 6 semaines, paiement en francs CFA, dépôt au plus tard trois mois avant les études) viennent d'extraits de ces documents donnés par le moteur de recherche, pas d'une lecture complète. À vérifier sur https://www.eda.admin.ch/yaounde.",
+    "Émoluments du visa national D à Yaoundé : non confirmés (54 000 XAF et 57 000 XAF cités dans deux mémentos différents). Le montant de 60 000 XAF pour le visa Schengen vient d'une version plus ancienne d'un mémento ; le SEM confirme 90 EUR.",
+    "Le SEM indique que, dans la plupart des pays, les visas se déposent chez un prestataire externe. Aucun prestataire (VFS Global, TLScontact) n'a été trouvé pour la Suisse au Cameroun : les documents de l'ambassade parlent de dépôt direct au guichet.",
+    "Moyens financiers des étudiants : pas de montant national. Les chiffres viennent des pages des universités (Zurich 21 000 CHF, Bâle 24 000 CHF, Fribourg 21 900 CHF par an, Vaud 2 000 CHF par mois) ; Genève ne publie pas de chiffre sur sa page. Le montant exact se demande au service des migrations du canton visé.",
+    "Une attestation d'une banque camerounaise est-elle acceptée ? Les directives demandent une banque reconnue en Suisse (liste FINMA) ; Zurich et Bâle refusent les banques sans présence en Suisse. La pratique des autres cantons pour les banques africaines n'a pas été vérifiée.",
+    "Contingents 2027 : pas encore publiés au 16/11/2026. Le Conseil fédéral décide d'habitude fin novembre (19/11/2025 pour 2026).",
+    "Frais de scolarité : non relevés (montants de l'ETH Zurich dans un tableau non lisible ; chaque école a ses tarifs). Les frais pour étudiants venus de l'étranger ont augmenté dans les écoles polytechniques fédérales depuis l'automne 2025.",
+    "Délai réel de traitement d'un visa d'études déposé à Yaoundé : aucun témoignage de Camerounais trouvé (YouTube bloqué par une limite de débit pendant ce travail). Les délais cités viennent d'une université et de témoignages d'autres nationalités.",
+    "Bourses d'excellence de la Confédération : le Cameroun est dans la liste des pays (research.swiss), mais la date limite de candidature pour 2027-2028 au Cameroun n'a pas été trouvée (publiée par l'ambassade).",
+    "Pas de prix relevé pour Douala-Zurich ; le prix Douala-Genève est un relevé ponctuel de comparateur."
+  ]
+}

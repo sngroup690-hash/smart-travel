@@ -70,7 +70,7 @@ export function CartePays({ d, priorite = false, large = false }: { d: ResumeDes
         </p>
         {d.accroche ? <p className="line-clamp-2 text-petit text-[rgba(255,255,255,0.80)]">{d.accroche}</p> : d.villePhare ? <p className="text-petit text-[rgba(255,255,255,0.80)]">{d.villePhare}</p> : null}
         <div className="flex flex-wrap gap-1.5">
-          {d.alerte ? <span className="inline-flex items-center rounded-full bg-[#ffd43b] px-2.5 py-1 text-mention font-semibold text-[#1a1500]">Porte fermée en ce moment</span> : null}
+          {d.alerte ? <span className="inline-flex items-center rounded-full bg-[#ffd43b] px-2.5 py-1 text-mention font-semibold text-[#1a1500]">À lire avant de partir</span> : null}
           {d.offres > 0 ? (
             <span className="inline-flex items-center gap-1 rounded-full bg-[rgba(0,0,0,0.45)] px-2.5 py-1 text-mention font-semibold text-[#ffffff] backdrop-blur">
               <Briefcase aria-hidden size={13} className="text-[#3fe08e]" /> <span className="montant">{d.offres.toLocaleString("fr-FR").replace(/[  ]/g, " ")}</span> offres d&apos;emploi

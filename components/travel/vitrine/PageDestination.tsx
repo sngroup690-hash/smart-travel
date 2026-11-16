@@ -89,7 +89,7 @@ export function PageDestination({ d, autres }: { d: DestinationPublique; autres:
           <Reveler comme="section" className="mt-4 flex items-start gap-3 rounded-carte border-2 border-yellow-500 bg-yellow-100 p-5">
             <ShieldAlert aria-hidden size={24} className="mt-0.5 shrink-0 text-yellow-500" />
             <div>
-              <h2 className="text-[18px] text-ink">À savoir d&apos;abord : une porte est fermée en ce moment</h2>
+              <h2 className="text-[18px] text-ink">À savoir d&apos;abord</h2>
               <p className="mt-1 text-petit leading-relaxed text-ink">{v.alerte}</p>
             </div>
           </Reveler>

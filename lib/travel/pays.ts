@@ -40,6 +40,16 @@ export const DESTINATIONS: Destination[] = [
   { code: "AU", nom: "Australie", devise: "AUD", ville: "Sydney", langue: "Anglais" },
   { code: "TR", nom: "Turquie", devise: "TRY", ville: "Istanbul", langue: "Turc" },
   { code: "CN", nom: "Chine", devise: "CNY", ville: "Guangzhou", langue: "Mandarin" },
+  { code: "PT", nom: "Portugal", devise: "EUR", ville: "Lisbonne", langue: "Portugais" },
+  { code: "ES", nom: "Espagne", devise: "EUR", ville: "Madrid", langue: "Espagnol" },
+  { code: "CH", nom: "Suisse", devise: "CHF", ville: "Genève", langue: "Français, allemand ou italien" },
+  { code: "NL", nom: "Pays-Bas", devise: "EUR", ville: "Amsterdam", langue: "Néerlandais ou anglais" },
+  { code: "PL", nom: "Pologne", devise: "PLN", ville: "Varsovie", langue: "Polonais ou anglais" },
+  { code: "IE", nom: "Irlande", devise: "EUR", ville: "Dublin", langue: "Anglais" },
+  { code: "RU", nom: "Russie", devise: "RUB", ville: "Moscou", langue: "Russe" },
+  { code: "MA", nom: "Maroc", devise: "MAD", ville: "Casablanca", langue: "Français ou arabe" },
+  { code: "AE", nom: "Émirats arabes unis", devise: "AED", ville: "Dubaï", langue: "Anglais ou arabe" },
+  { code: "JP", nom: "Japon", devise: "JPY", ville: "Tokyo", langue: "Japonais" },
 ];
 
 export const PROJETS: { code: Projet; nom: string; detail: string }[] = [
@@ -65,7 +75,7 @@ export const SITUATIONS: { code: Situation; nom: string }[] = [
   { code: "AUTRE", nom: "Autre" },
 ];
 
-export const LANGUES = ["Français", "Anglais", "Allemand", "Italien", "Espagnol", "Turc", "Mandarin", "Arabe", "Portugais"];
+export const LANGUES = ["Français", "Anglais", "Allemand", "Italien", "Espagnol", "Portugais", "Néerlandais", "Polonais", "Russe", "Japonais", "Turc", "Mandarin", "Arabe"];
 
 export const DOMAINES = [
   "Santé",

@@ -1,0 +1,148 @@
+{
+  "code": "RU",
+  "nom": "Russie",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Moscou",
+  "accroche": "Des bourses d'État dans de grandes universités publiques, à demander soi-même, sans intermédiaire et les yeux ouverts.",
+  "alerte": "Danger réel : des Camerounais partis en Russie avec de fausses promesses d'emploi ont été envoyés à la guerre en Ukraine, et plusieurs y sont morts (annonce du ministère camerounais des Relations extérieures, avril 2026). N'acceptez aucune offre de travail venue des réseaux sociaux. Cette page ne présente que les études, par la bourse officielle.",
+  "atouts": [
+    {
+      "titre": "Bourses d'État chaque année",
+      "texte": "Le gouvernement russe ouvre chaque année un quota de places gratuites dans ses universités publiques pour les étrangers. Pour 2026/2027, les Camerounais pouvaient postuler du 15 septembre 2025 au 15 janvier 2026.",
+      "source": "https://cameroun.mid.ru/fr/etudes_en_russie/"
+    },
+    {
+      "titre": "Candidature en ligne, sans agent",
+      "texte": "Tout se dépose sur le site officiel education-in-russia.com : on choisit jusqu'à 6 universités et on suit son dossier dans son espace personnel.",
+      "source": "https://education-in-russia.com/news/kak-podat-zayavku-na-kvotu-pravitelstva-rossii-na-obuchenie-v-2026-27-uchebnom-godu"
+    },
+    {
+      "titre": "Russe appris sur place",
+      "texte": "Une année préparatoire d'un an, de septembre à juin, apprend le russe avant la licence ou le master. Pour les boursiers du quota, elle est prise en charge.",
+      "source": "https://education-in-russia.com/education-in-russia/russian/preparatory-faculties"
+    },
+    {
+      "titre": "Sélection et visa à Yaoundé",
+      "texte": "L'ambassade de Russie à Yaoundé gère la première étape de la sélection et délivre les visas d'études ; inutile de voyager pour postuler.",
+      "source": "https://cameroun.mid.ru/fr/etudes_en_russie/"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "bourse",
+      "titre": "Bourse du quota du gouvernement russe",
+      "texte": "Pour les bacheliers, licenciés et titulaires d'un master qui veulent étudier dans une université publique russe. Le quota paie les études et l'année préparatoire de russe. Condition principale : un passeport valide et un dossier complet déposé en ligne pendant la période d'ouverture.",
+      "chiffre": {
+        "valeur": 6,
+        "devise": null,
+        "unite": "total",
+        "libelle": "Universités au plus à choisir dans la candidature"
+      },
+      "source": "https://education-in-russia.com/how-to-proceed/admission-process"
+    },
+    {
+      "type": "langue",
+      "titre": "Année préparatoire de russe",
+      "texte": "Pour ceux qui ne parlent pas russe : un an de cours de russe et de matières liées à la future spécialité, avec un certificat officiel à la fin. On peut ensuite étudier dans une autre université.",
+      "chiffre": {
+        "valeur": 1,
+        "devise": null,
+        "unite": "annees",
+        "libelle": "Durée de l'année préparatoire"
+      },
+      "source": "https://education-in-russia.com/education-in-russia/russian/preparatory-faculties"
+    },
+    {
+      "type": "bourse",
+      "titre": "Olympiade internationale Open Doors",
+      "texte": "Pour les étudiants qui réussissent toutes les étapes de cette olympiade en ligne. L'aide prévue couvre le voyage aller-retour une fois, le logement gratuit en résidence, l'assurance maladie et une bourse mensuelle majorée.",
+      "chiffre": null,
+      "source": "https://cameroun.mid.ru/fr/press-centre/news/187_aides_aux_citoyens_trangers_talentueux/"
+    },
+    {
+      "type": "etudes",
+      "titre": "Études payantes dans une université publique",
+      "texte": "Pour ceux qui n'ont pas de bourse : on postule sur le même site officiel en finançant ses études. L'université fait établir l'invitation qui permet de demander le visa d'études à Yaoundé.",
+      "chiffre": null,
+      "source": "https://education-in-russia.com/how-to-proceed/admission-process"
+    },
+    {
+      "type": "travail",
+      "titre": "Petit emploi pendant les études",
+      "texte": "Un étudiant étranger à temps plein, dans un programme accrédité, peut travailler en dehors des cours sans permis de travail, sur attestation de l'université. Ce droit s'arrête avec les études.",
+      "chiffre": null,
+      "source": "https://education-in-russia.com/life-in-russia/work"
+    },
+    {
+      "type": "voyage",
+      "titre": "Visa touristique demandé à Yaoundé",
+      "texte": "Pour visiter la Russie avec une confirmation d'accueil d'un voyagiste inscrit au registre russe. Le visa électronique n'est pas ouvert aux Camerounais : tout passe par l'ambassade.",
+      "chiffre": {
+        "valeur": 1,
+        "devise": null,
+        "unite": "mois_duree",
+        "libelle": "Validité maximale du visa touristique délivré à Yaoundé"
+      },
+      "source": "https://cameroun.mid.ru/fr/consular-services/citoyens_trangers/cat_gories_de_visas/"
+    }
+  ],
+  "metiers_recherches": [],
+  "bourses": [
+    {
+      "nom": "Bourse du gouvernement de la Fédération de Russie (quota)",
+      "organisme": "Gouvernement russe, sélection par l'ambassade de Russie à Yaoundé puis par les universités",
+      "niveaux": [
+        "licence",
+        "master",
+        "doctorat"
+      ],
+      "couvre": "Les études dans une université publique russe, et l'année préparatoire de russe si besoin. Le montant de l'allocation mensuelle n'a pas été trouvé sur une page officielle.",
+      "periode": "Pour 2026/2027 : du 15 septembre 2025 au 15 janvier 2026. Le calendrier 2027/2028 n'était pas encore publié sur les pages lues au 16/11/2026.",
+      "url": "https://cameroun.mid.ru/fr/etudes_en_russie/"
+    },
+    {
+      "nom": "Aides de l'olympiade internationale Open Doors",
+      "organisme": "Association « Universités globales », annoncée par l'ambassade de Russie à Yaoundé",
+      "niveaux": [
+        "licence",
+        "master",
+        "doctorat"
+      ],
+      "couvre": "Voyage aller-retour vers le lieu d'études (une fois), logement gratuit en résidence universitaire, assurance maladie pour toute la durée des études et bourse mensuelle majorée.",
+      "periode": "Selon le calendrier de l'olympiade, publié sur son site officiel.",
+      "url": "https://od.globaluni.ru/"
+    }
+  ],
+  "prudence": [
+    "Des Camerounais partis en Russie avec des promesses d'emploi ont été envoyés au front en Ukraine. En avril 2026, Yaoundé a annoncé que la Russie avait confirmé la mort de 16 Camerounais (Reuters). L'enquête d'All Eyes On Wagner reprise par RFI recense 335 combattants camerounais, dont 94 morts, entre 2023 et mi-2025. Smart TRAVEL ne présente donc pas le travail en Russie comme une opportunité.",
+    "Les recruteurs passent par Facebook, Instagram, Telegram, TikTok et WhatsApp et promettent 2 000 à 2 500 dollars par mois, une prime et la nationalité. Un emploi de « gardiennage », de « chantier » ou de « reconstruction » payé d'avance par un inconnu est un piège connu.",
+    "Le programme « Alabuga Start » vise les jeunes femmes de 18 à 22 ans : selon RFI et l'Ifri, il mène à une zone du Tatarstan qui fabrique des drones pour l'armée russe.",
+    "Les étudiants ne sont pas à l'abri : un étudiant sénégalais parti à Nijni Novgorod s'est retrouvé au front puis prisonnier. Ne jamais signer de contrat avec le ministère russe de la Défense ni de document en russe que l'on ne comprend pas.",
+    "Argent : les cartes Visa et Mastercard émises hors de Russie ne fonctionnent pas en Russie depuis mars 2022, et les envois d'argent depuis l'étranger sont compliqués. Il faut partir avec du liquide et ouvrir un compte russe sur place.",
+    "Le visa électronique russe n'est pas ouvert aux Camerounais : tout site qui en vend un est une arnaque. Le visa se demande à l'ambassade de Russie à Yaoundé, avec un certificat VIH pour les études et le travail.",
+    "Les cours se font surtout en russe : il faut en général une année préparatoire, et un boursier qui échoue aux examens de cette année perd sa bourse."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Moscow_State_University.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Moscow_State_University.jpg",
+      "auteur": "Dmitry A. Mottl",
+      "licence": "CC BY-SA 3.0",
+      "description": "Moscou, le bâtiment principal de l'université d'État Lomonossov"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/f/ff/St._Basil_Cathedral.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:St._Basil_Cathedral.jpg",
+      "auteur": "Anton Zelenov",
+      "licence": "CC BY-SA 3.0",
+      "description": "Moscou, la cathédrale Saint-Basile vue depuis la descente Vassilievski"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/e/ed/RUS-2016-Aerial-SPB-Winter_Palace.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:RUS-2016-Aerial-SPB-Winter_Palace.jpg",
+      "auteur": "Godot13",
+      "licence": "CC BY-SA 4.0",
+      "description": "Saint-Pétersbourg, le palais d'Hiver et la place du Palais vus du ciel"
+    }
+  ]
+}

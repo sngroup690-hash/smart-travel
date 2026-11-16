@@ -1,0 +1,148 @@
+{
+  "code": "NL",
+  "nom": "Pays-Bas",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Amsterdam",
+  "accroche": "Des villes à vélo, des universités ouvertes sur le monde et du temps pour trouver son premier emploi.",
+  "atouts": [
+    {
+      "titre": "Une année pour chercher un emploi",
+      "texte": "Après des études terminées aux Pays-Bas, le diplômé hors Union européenne peut demander un titre d'un an pour chercher un emploi qualifié ou créer son entreprise, sans permis de travail.",
+      "source": "https://www.studyinnl.org/after-your-studies/working-after-your-studies"
+    },
+    {
+      "titre": "Travailler pendant les études",
+      "texte": "Un étudiant peut travailler 16 heures par semaine, ou à temps plein en juin, juillet et août, avec un permis demandé par l'employeur. Un stage lié aux études n'en demande pas.",
+      "source": "https://ind.nl/en/forms/3087.pdf"
+    },
+    {
+      "titre": "Le salaire ouvre la porte",
+      "texte": "Pour un migrant hautement qualifié, l'IND regarde surtout le salaire offert par un employeur reconnu, avec un seuil plus bas pour les jeunes diplômés.",
+      "source": "https://ind.nl/en/required-amounts-income-requirements"
+    },
+    {
+      "titre": "Un salaire minimum élevé",
+      "texte": "Depuis le 1er juillet 2026, le salaire minimum brut est de 14,99 EUR de l'heure à partir de 21 ans ; il passera à 15,29 EUR le 1er janvier 2027.",
+      "source": "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "etudes",
+      "titre": "Titre de séjour études",
+      "texte": "Pour les étudiants admis dans une université ou une haute école professionnelle reconnue comme sponsor. L'établissement fait la demande ; il faut avoir l'argent d'une année.",
+      "chiffre": {
+        "valeur": 16,
+        "devise": null,
+        "unite": "semaine",
+        "libelle": "Heures de travail permises par semaine pendant les études"
+      },
+      "source": "https://ind.nl/en/forms/3087.pdf"
+    },
+    {
+      "type": "apres_etudes",
+      "titre": "Année d'orientation (zoekjaar)",
+      "texte": "Pour les diplômés d'un établissement néerlandais dans les 3 dernières années, ou d'un master ou doctorat dans une université étrangère du top 200. Un an pour chercher un emploi qualifié, en travaillant librement.",
+      "chiffre": {
+        "valeur": 1,
+        "devise": null,
+        "unite": "annees",
+        "libelle": "Durée du titre pour chercher un emploi"
+      },
+      "source": "https://www.studyinnl.org/after-your-studies/working-after-your-studies"
+    },
+    {
+      "type": "travail",
+      "titre": "Migrant hautement qualifié (kennismigrant)",
+      "texte": "Pour un emploi chez un employeur reconnu comme sponsor par l'IND. L'employeur fait la demande ; le salaire brut doit atteindre le seuil de l'année.",
+      "chiffre": {
+        "valeur": 5942,
+        "devise": "EUR",
+        "unite": "mois",
+        "libelle": "Salaire brut minimum à 30 ans et plus (2026)"
+      },
+      "source": "https://ind.nl/en/required-amounts-income-requirements"
+    },
+    {
+      "type": "travail",
+      "titre": "Seuil réduit pour les jeunes diplômés",
+      "texte": "Après une année d'orientation, ou pour un diplômé qui y a droit, le seuil de salaire du migrant hautement qualifié est beaucoup plus bas.",
+      "chiffre": {
+        "valeur": 3122,
+        "devise": "EUR",
+        "unite": "mois",
+        "libelle": "Salaire brut minimum en critère réduit (2026)"
+      },
+      "source": "https://ind.nl/en/required-amounts-income-requirements"
+    },
+    {
+      "type": "bourse",
+      "titre": "NL Scholarship",
+      "texte": "Pour les étudiants hors Espace économique européen qui commencent une licence ou un master à temps plein dans un établissement participant. Les candidatures pour 2027-2028 sont ouvertes.",
+      "chiffre": {
+        "valeur": 5000,
+        "devise": "EUR",
+        "unite": "total",
+        "libelle": "Bourse versée la première année"
+      },
+      "source": "https://www.studyinnl.org/finances/nl-scholarship"
+    },
+    {
+      "type": "voyage",
+      "titre": "Visa Schengen pour visiter les Pays-Bas",
+      "texte": "Pour le tourisme, une visite familiale ou un voyage d'affaires de 90 jours au plus, demandé au centre TLScontact de la Belgique à Yaoundé.",
+      "chiffre": {
+        "valeur": 55,
+        "devise": "EUR",
+        "unite": "jour",
+        "libelle": "Moyens à prouver par jour de séjour"
+      },
+      "source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/step-by-step-schengen-visa"
+    }
+  ],
+  "metiers_recherches": [],
+  "bourses": [
+    {
+      "nom": "NL Scholarship",
+      "organisme": "Ministère néerlandais de l'Éducation, de la Culture et des Sciences, avec les universités et hautes écoles participantes (programme présenté par Nuffic, Study in NL)",
+      "niveaux": [
+        "licence",
+        "master"
+      ],
+      "couvre": "5 000 EUR versés la première année d'études. Ce n'est pas une bourse qui couvre tous les frais de scolarité.",
+      "periode": "Candidatures ouvertes pour l'année 2027-2028 ; chaque établissement fixe sa date limite et les domaines concernés.",
+      "url": "https://www.studyinnl.org/finances/nl-scholarship"
+    }
+  ],
+  "prudence": [
+    "Il n'y a pas d'ambassade des Pays-Bas au Cameroun. Pour les études et le travail, la vignette MVV se retire le plus souvent à l'ambassade de Cotonou (Bénin), sur rendez-vous, avec des créneaux qui partent vite : prévoir le voyage et le temps.",
+    "Sans « sponsor reconnu » (école ou employeur inscrit au registre de l'IND), pas de titre d'études ni de migrant hautement qualifié.",
+    "Les frais de scolarité hors Union européenne sont élevés : en moyenne 9 000 à 20 000 EUR par an en licence et 12 000 à 30 000 EUR en master, en plus de 13 569,24 EUR de moyens à prouver pour 2026.",
+    "Logement : début 2026, le marché locatif est décrit comme extrêmement tendu. Chercher dès l'admission.",
+    "Un étudiant qui valide moins de la moitié de ses crédits dans l'année peut perdre son titre de séjour.",
+    "Les seuils de salaire du migrant hautement qualifié sont élevés pour un premier emploi ; le chemin le plus sûr passe souvent par un diplôme néerlandais puis l'année d'orientation."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Amsterdam_%28NL%29%2C_Singel_--_2015_--_7171.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Singel_--_2015_--_7171.jpg",
+      "auteur": "Dietmar Rabich",
+      "licence": "CC BY-SA 4.0",
+      "description": "Amsterdam, le canal Singel et ses maisons au soleil d'été"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Utrecht%2C_de_Domtoren_%28RM36075%29_vanaf_de_Oudegracht_230_ongeveer_foto5_2015-11-01_08.56.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Utrecht,_de_Domtoren_(RM36075)_vanaf_de_Oudegracht_230_ongeveer_foto5_2015-11-01_08.56.jpg",
+      "auteur": "Michielverbeek",
+      "licence": "CC BY-SA 4.0",
+      "description": "Utrecht, ville universitaire : la tour de la cathédrale vue depuis le canal Oudegracht"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Sunset_at_Kinderdijk.jpeg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sunset_at_Kinderdijk.jpeg",
+      "auteur": "Porcelaingirl",
+      "licence": "CC BY 2.0",
+      "description": "Les moulins de Kinderdijk au coucher du soleil"
+    }
+  ]
+}

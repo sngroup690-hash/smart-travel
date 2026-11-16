@@ -262,9 +262,9 @@ export function codeDepuisAdresse(adresse: string): string | null {
 }
 
 /** « de l'Allemagne », « du Canada »… */
-export const DU_PAYS: Record<string, string> = { CA: "du Canada", DE: "de l'Allemagne", FR: "de la France", BE: "de la Belgique", LU: "du Luxembourg", IT: "de l'Italie", GB: "du Royaume-Uni", AU: "de l'Australie", TR: "de la Turquie", CN: "de la Chine" };
+export const DU_PAYS: Record<string, string> = { CA: "du Canada", DE: "de l'Allemagne", FR: "de la France", BE: "de la Belgique", LU: "du Luxembourg", IT: "de l'Italie", GB: "du Royaume-Uni", AU: "de l'Australie", TR: "de la Turquie", CN: "de la Chine", PT: "du Portugal", ES: "de l'Espagne", CH: "de la Suisse", NL: "des Pays-Bas", PL: "de la Pologne", IE: "de l'Irlande", RU: "de la Russie", MA: "du Maroc", AE: "des Émirats arabes unis", JP: "du Japon" };
 /** « en Allemagne », « au Canada »… */
-export const AU_PAYS: Record<string, string> = { CA: "au Canada", DE: "en Allemagne", FR: "en France", BE: "en Belgique", LU: "au Luxembourg", IT: "en Italie", GB: "au Royaume-Uni", AU: "en Australie", TR: "en Turquie", CN: "en Chine" };
+export const AU_PAYS: Record<string, string> = { CA: "au Canada", DE: "en Allemagne", FR: "en France", BE: "en Belgique", LU: "au Luxembourg", IT: "en Italie", GB: "au Royaume-Uni", AU: "en Australie", TR: "en Turquie", CN: "en Chine", PT: "au Portugal", ES: "en Espagne", CH: "en Suisse", NL: "aux Pays-Bas", PL: "en Pologne", IE: "en Irlande", RU: "en Russie", MA: "au Maroc", AE: "aux Émirats arabes unis", JP: "au Japon" };
 
 export function duPays(code: string, nom: string): string {
   return DU_PAYS[code] ?? `de ${nom}`;

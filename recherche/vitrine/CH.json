@@ -1,0 +1,147 @@
+{
+  "code": "CH",
+  "nom": "Suisse",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Lausanne",
+  "accroche": "Étudier en français au bord du Léman, dans des écoles reconnues, avec les Alpes pour horizon.",
+  "atouts": [
+    {
+      "titre": "Des études en français",
+      "texte": "Chaque canton enseigne dans sa langue : en Suisse romande (Genève, Vaud, Neuchâtel, Jura), les cours sont en français.",
+      "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-switzerland_en"
+    },
+    {
+      "titre": "Six mois pour chercher un emploi",
+      "texte": "Après un diplôme d'une haute école suisse, l'étudiant hors Union européenne peut rester six mois pour chercher un emploi qualifié, avec un petit emploi de 15 heures par semaine au plus.",
+      "source": "https://www.vd.ch/population/population-etrangere/entree-et-sejour/etats-tiers/sejour-6-mois-pour-la-recherche-dun-emploi-pour-les-etudiants-diplomes-dune-haute-ecole-suisse"
+    },
+    {
+      "titre": "Travailler un peu pendant les études",
+      "texte": "Après six mois d'études dans une haute école, un étudiant peut être autorisé à travailler 15 heures par semaine, et jusqu'à 40 heures pendant les vacances universitaires.",
+      "source": "https://www.ge.ch/demander-permis-sejour-etudiant/demande-permis-etudiant-etat-tiers"
+    },
+    {
+      "titre": "Des bourses pour les chercheurs",
+      "texte": "La Confédération finance des doctorants et des chercheurs étrangers de nombreux pays, dont le Cameroun, avec une bourse mensuelle de 2 450 CHF depuis le 1er janvier 2026.",
+      "source": "https://www.sbfi.admin.ch/fr/bourses-dexcellence-de-la-confederation-suisse"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "etudes",
+      "titre": "Visa d'études dans une haute école",
+      "texte": "Pour les bacheliers et diplômés admis dans une université, une école polytechnique fédérale ou une haute école spécialisée. Il faut prouver des moyens fixés par le canton et un logement ; le canton décide.",
+      "chiffre": {
+        "valeur": 8,
+        "devise": null,
+        "unite": "annees",
+        "libelle": "Durée maximale d'une formation, en principe"
+      },
+      "source": "https://www.sem.admin.ch/dam/fr/sd-web/ttbe59Oe39ie/weisungen-aig-f.pdf"
+    },
+    {
+      "type": "etudes",
+      "titre": "Petit emploi pendant les études",
+      "texte": "Pour les étudiants d'une haute école suisse, au plus tôt six mois après le début de la formation, avec une autorisation du canton et l'accord de l'école.",
+      "chiffre": {
+        "valeur": 15,
+        "devise": null,
+        "unite": "semaine",
+        "libelle": "Heures de travail par semaine au plus (40 pendant les vacances)"
+      },
+      "source": "https://www.ge.ch/demander-permis-sejour-etudiant/demande-permis-etudiant-etat-tiers"
+    },
+    {
+      "type": "apres_etudes",
+      "titre": "Séjour de recherche d'emploi après le diplôme",
+      "texte": "Le diplômé d'une haute école suisse reste six mois pour trouver un emploi qualifié. Un emploi d'intérêt scientifique ou économique prépondérant peut ensuite être autorisé sans la règle de priorité aux candidats suisses et européens.",
+      "chiffre": {
+        "valeur": 6,
+        "devise": null,
+        "unite": "mois_duree",
+        "libelle": "Durée pour chercher un emploi après le diplôme"
+      },
+      "source": "https://www.sem.admin.ch/dam/fr/sd-web/ttbe59Oe39ie/weisungen-aig-f.pdf"
+    },
+    {
+      "type": "travail",
+      "titre": "Permis pour spécialistes hors Union européenne",
+      "texte": "Pour les cadres, spécialistes et diplômés expérimentés dont l'employeur n'a trouvé personne en Suisse ni en Europe. Le salaire doit être celui en usage dans la région et la profession.",
+      "chiffre": {
+        "valeur": 8500,
+        "devise": null,
+        "unite": "total",
+        "libelle": "Permis disponibles en 2026 pour tous les travailleurs hors Union européenne"
+      },
+      "source": "https://www.bj.admin.ch/fr/newnsb/7HwBjdg5HpBA"
+    },
+    {
+      "type": "bourse",
+      "titre": "Bourse d'excellence de la Confédération",
+      "texte": "Pour les titulaires d'un master qui préparent un doctorat ou un projet de recherche, avec un professeur en Suisse qui accepte de les encadrer. Candidature gratuite.",
+      "chiffre": {
+        "valeur": 2450,
+        "devise": "CHF",
+        "unite": "mois",
+        "libelle": "Montant mensuel de la bourse"
+      },
+      "source": "https://www.sbfi.admin.ch/fr/bourses-dexcellence-de-la-confederation-suisse-en-un-coup-doeil"
+    },
+    {
+      "type": "voyage",
+      "titre": "Visa Schengen pour visiter la Suisse",
+      "texte": "Pour le tourisme, une visite familiale ou un voyage d'affaires de 90 jours au plus sur 180 jours, demandé à l'ambassade de Suisse à Yaoundé.",
+      "chiffre": {
+        "valeur": 100,
+        "devise": "CHF",
+        "unite": "jour",
+        "libelle": "Moyens à prouver par jour de séjour, environ"
+      },
+      "source": "https://www.sem.admin.ch/fr/faq-entree"
+    }
+  ],
+  "metiers_recherches": [],
+  "bourses": [
+    {
+      "nom": "Bourses d'excellence de la Confédération suisse (bourses de recherche)",
+      "organisme": "Commission fédérale des bourses pour étudiants étrangers (CFBE), Secrétariat d'État à la formation, à la recherche et à l'innovation (SEFRI)",
+      "niveaux": [
+        "doctorat"
+      ],
+      "couvre": "2 450 CHF par mois pour les frais de vie d'une personne, pour un doctorat ou un stage de recherche à temps plein dans une haute école suisse ; il faut un superviseur en Suisse qui soutient le projet.",
+      "periode": "Année 2027-2028 : début de la bourse le 1er septembre 2027 ; les dates limites varient selon le pays et sont publiées depuis août 2026 ; la date pour le Cameroun n'a pas été trouvée. Le SEFRI cite aussi un critère d'âge (être né après le 31 décembre 1991).",
+      "url": "https://www.sbfi.admin.ch/fr/bourses-dexcellence-de-la-confederation-suisse"
+    }
+  ],
+  "prudence": [
+    "Travail : voie très étroite. Seuls les travailleurs qualifiés sont admis, l'employeur doit prouver qu'il n'a trouvé personne en Suisse ni dans l'Union européenne, et les permis sont limités (8 500 en 2026 pour tous les pays hors Union européenne). Les métiers peu qualifiés sont fermés.",
+    "Moyens financiers : il faut en général une attestation d'une banque reconnue en Suisse (liste FINMA) ou un garant domicilié en Suisse. Zurich et Bâle refusent les relevés de banques sans présence en Suisse.",
+    "Aucun droit au permis d'études : le canton peut refuser même si toutes les conditions sont remplies, par exemple pour une deuxième formation ou si le départ après les études paraît incertain.",
+    "Pas de travail pendant les six premiers mois d'études, puis 15 heures par semaine au plus : les études doivent être financées d'avance.",
+    "Le projet de loi qui devait sortir les diplômés des hautes écoles suisses des contingents a été renvoyé au Conseil fédéral fin 2023 : il n'est pas en vigueur.",
+    "Les visas d'études arrivent parfois tard : des étudiants hors Union européenne attendaient encore leur visa à la rentrée 2026. Déposer dès l'admission reçue."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/5/53/Lac_L%C3%A9man_%40_Ouchy_%40_Lausanne_%2836079973364%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lac_L%C3%A9man_@_Ouchy_@_Lausanne_(36079973364).jpg",
+      "auteur": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "description": "Lausanne, le lac Léman vu depuis le quartier d'Ouchy"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/1/18/Z%C3%BCrich_%28Schweiz%29%2C_Ufer_der_Limmat_--_2011_--_1409.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_(Schweiz),_Ufer_der_Limmat_--_2011_--_1409.jpg",
+      "auteur": "Dietmar Rabich",
+      "licence": "CC BY-SA 4.0",
+      "description": "Zurich, les quais de la Limmat en été"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Matterhorn_reflection_in_the_Riffelsee_at_sunrise.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Matterhorn_reflection_in_the_Riffelsee_at_sunrise.jpg",
+      "auteur": "Deralpinbergsteiger",
+      "licence": "CC BY-SA 4.0",
+      "description": "Le Cervin se reflète dans le lac Riffelsee au lever du soleil, au-dessus de Zermatt"
+    }
+  ]
+}

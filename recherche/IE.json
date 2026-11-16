@@ -1,0 +1,352 @@
+{
+  "code": "IE",
+  "nom": "Irlande",
+  "verifie_le": "2026-11-16",
+  "devise": "EUR",
+  "ou_deposer_depuis_le_cameroun": {
+    "texte": "L'Irlande n'a ni ambassade ni consulat au Cameroun. Le Cameroun ne figure dans la liste d'aucun bureau des visas irlandais à l'étranger (le bureau d'Abuja ne traite que le Nigeria, la Côte d'Ivoire, le Ghana et le Sénégal). La règle officielle : si votre pays n'est pas listé, contacter l'ambassade irlandaise la plus proche (Abuja) ou le siège de Dublin. En pratique, on remplit la demande en ligne (AVATS) et le résumé imprimé indique où envoyer le passeport et les pièces, en général par courrier au bureau des visas de Dublin. Les pages officielles ne citent aucun centre VFS pour l'Irlande au Cameroun.",
+    "adresse": "Visa Division, Immigration Service Delivery, 13-14 Burgh Quay, Dublin 2, D02 XK70, Irlande (adresse à confirmer sur le résumé AVATS)",
+    "sources": [
+      "https://www.irishimmigration.ie/visa-offices/",
+      "https://www.ireland.ie/en/dfa/overseas-travel/advice/cameroon/",
+      "https://www.ireland.ie/en/nigeria/abuja/services/visas/visas-for-ireland/"
+    ]
+  },
+  "parcours": [
+    {
+      "projet": "ETUDES",
+      "nom_visa": "Visa long séjour (D) pour études, puis autorisation « Stamp 2 »",
+      "resume": "Pour un étudiant admis à plein temps dans un programme de la liste officielle ILEP (licence, master, doctorat…). Il faut payer une grande partie des frais avant la demande, prouver un accès immédiat à 10 000 EUR par an et un niveau d'anglais minimal. Le dossier papier part par courrier, en général vers Dublin, avec le passeport original. Sur place, l'étudiant peut travailler 20 heures par semaine pendant les cours, puis rester 12 à 24 mois après un diplôme de niveau licence (honours) ou master.",
+      "conditions": [
+        "Lettre d'acceptation d'un établissement pour un cours à plein temps de la liste ILEP (ou TrustEd Ireland), avec au moins 15 heures de cours par semaine en journée.",
+        "Frais d'études : payés en entier s'ils sont inférieurs à 6 000 EUR, au moins 6 000 EUR payés sinon, avant la demande de visa.",
+        "Accès immédiat à au moins 10 000 EUR pour la première année, et 10 000 EUR pour chaque année suivante en plus des frais d'études.",
+        "Niveau d'anglais prouvé par un test récent (moins de 2 ans) : par exemple IELTS Academic 5.0, TOEFL iBT 61, Duolingo 75, PTE Academic 30 pour un cours de niveau supérieur.",
+        "Assurance maladie privée, prise par l'établissement ou par l'étudiant.",
+        "Passeport valable au moins 12 mois après la date d'arrivée prévue.",
+        "Explication de toute interruption dans les études depuis la fin de la dernière formation.",
+        "Déclaration de tout refus de visa antérieur, dans n'importe quel pays, avec la lettre originale."
+      ],
+      "preuve_fonds": {
+        "montant": 10000,
+        "devise": "EUR",
+        "detail": "10 000 EUR par année d'études, en accès immédiat, en plus des frais d'études, pour tout cours qui commence après le 1er juillet 2023. Relevé bancaire sur papier à en-tête des 6 derniers mois, avec nom, adresse et numéro de compte ; gros dépôts à expliquer ; cartes de crédit refusées. Sponsor possible (famille ou ami) avec ses propres justificatifs. Pour les programmes de diplôme, une caution éducative (education bond) de 10 000 EUR peut remplacer le relevé.",
+        "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-fee-paying-private-primary-or-secondary-school/information-on-student-finances/"
+      },
+      "frais_visa": {
+        "montant": 60,
+        "devise": "EUR",
+        "detail": "Visa à entrée unique : 60 EUR ; à entrées multiples : 100 EUR. Non remboursé en cas de refus ou de retrait. Le mode de paiement est indiqué sur le résumé AVATS.",
+        "source": "https://www.irishimmigration.ie/preclearance-and-entry-visas-fees/"
+      },
+      "autres_frais": [
+        { "libelle": "Enregistrement de l'autorisation de séjour à l'arrivée (carte IRP)", "montant": 300, "devise": "EUR", "source": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/" },
+        { "libelle": "Envoi du dossier et du passeport par courrier vers l'Irlande (tarif du transporteur)", "montant": null, "devise": "EUR", "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-visa-options/how-to-apply-for-long-term-study-visa/" }
+      ],
+      "delai_jours": {
+        "officiel": 56,
+        "terrain": null,
+        "detail": "Décision en environ 8 semaines après réception du dossier par le bureau des visas, plus longtemps si des pièces manquent ou doivent être vérifiées (passeport authentifié, police irlandaise, Interpol). Sur Reddit, des étudiants signalent des retards pour la rentrée de septembre 2026. Ne pas acheter le billet avant la décision.",
+        "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-visa-options/how-to-apply-for-long-term-study-visa/"
+      },
+      "test_langue": "Test d'anglais de moins de 2 ans. Minimums pour le visa (cours supérieurs) : IELTS Academic 5.0, TOEFL iBT 61, Duolingo 75, PTE Academic 30, Cambridge First Certificate, ou B2 pour les tests exprimés en niveaux européens. L'établissement peut exiger davantage. Un cours d'anglais préparatoire de 6 mois au plus est possible avant le diplôme, si les frais des deux cours sont payés.",
+      "etapes": [
+        { "ordre": 1, "titre": "Choisir un programme de la liste ILEP", "description": "Vérifier que le programme figure sur la liste officielle ILEP ou sur la liste TrustEd Ireland : sans cela, pas de visa d'études de plus de 90 jours.", "documents": ["Relevés de notes", "Diplômes"], "ou": "En ligne : site d'immigration irlandais et sites des établissements", "cout": { "montant": null, "devise": "", "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-third-level-course-or-a-language-course/" } },
+        { "ordre": 2, "titre": "Passer un test d'anglais", "description": "IELTS Academic, TOEFL iBT, Duolingo, PTE ou un autre test de la liste, passé il y a moins de 2 ans, au niveau demandé par l'immigration et par l'établissement.", "documents": ["Certificat du test"], "ou": "Centre d'examen agréé", "cout": { "montant": null, "devise": "", "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/english-language-requirements-for-study-visas/" } },
+        { "ordre": 3, "titre": "Obtenir la lettre d'acceptation", "description": "La lettre doit confirmer l'inscription à plein temps (15 heures par semaine au moins), décrire le cours, indiquer les frais dus et déjà payés, et l'assurance maladie si l'établissement l'a prise.", "documents": ["Lettre d'acceptation"], "ou": "Établissement irlandais", "cout": { "montant": null, "devise": "", "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-visa-options/how-to-apply-for-long-term-study-visa/" } },
+        { "ordre": 4, "titre": "Payer les frais d'études", "description": "Payer le tout si les frais sont inférieurs à 6 000 EUR, au moins 6 000 EUR sinon, par virement vers le compte irlandais de l'établissement ou par un service agréé (Pay to Study / Transfermate). Garder la preuve du virement.", "documents": ["Preuve de virement"], "ou": "Banque", "cout": { "montant": null, "devise": "", "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-visa-options/how-to-apply-for-long-term-study-visa/" } },
+        { "ordre": 5, "titre": "Préparer la preuve des 10 000 EUR", "description": "Relevé bancaire des 6 derniers mois montrant l'accès immédiat à 10 000 EUR, ou caution éducative de 10 000 EUR pour un programme de diplôme. Remplir le formulaire « Summary of Finances ». Si un parent paie : lien de parenté prouvé, ses relevés, son attestation d'emploi et 3 bulletins de salaire.", "documents": ["Relevé bancaire de 6 mois", "Formulaire Summary of Finances", "Documents du sponsor"], "ou": "Banque", "cout": { "montant": 10000, "devise": "EUR", "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-fee-paying-private-primary-or-secondary-school/information-on-student-finances/" } },
+        { "ordre": 6, "titre": "Remplir la demande AVATS", "description": "Remplir le formulaire en ligne depuis le Cameroun, l'imprimer, le dater et le signer. Le résumé indique où envoyer le dossier et comment payer. Écrire le numéro de demande au dos des 2 photos.", "documents": ["Résumé AVATS signé", "2 photos de moins de 6 mois"], "ou": "En ligne : site d'immigration irlandais (AVATS)", "cout": { "montant": 60, "devise": "EUR", "source": "https://www.irishimmigration.ie/preclearance-and-entry-visas-fees/" } },
+        { "ordre": 7, "titre": "Écrire la lettre de demande", "description": "Nom et adresse, raison du choix de l'Irlande et du cours, lien avec le parcours, dates d'arrivée et de départ, famille en Irlande ou en Europe, engagement à respecter le visa, à ne pas dépendre des services publics et à partir à la fin de l'autorisation.", "documents": ["Lettre signée et datée"], "ou": "Chez soi", "cout": { "montant": null, "devise": "", "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-visa-options/how-to-apply-for-long-term-study-visa/" } },
+        { "ordre": 8, "titre": "Envoyer le dossier dans les 30 jours", "description": "Mettre tous les originaux, le passeport et les copies de tous les anciens passeports dans une enveloppe rembourrée et l'envoyer à l'adresse du résumé AVATS dans les 30 jours. Rien n'est traité avant réception de tout le dossier. Traduction certifiée pour tout document qui n'est pas en anglais.", "documents": ["Passeport original", "Toutes les pièces", "Traductions certifiées"], "ou": "Bureau des visas indiqué sur le résumé AVATS (en général Dublin)", "cout": { "montant": null, "devise": "", "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-visa-options/how-to-apply-for-long-term-study-visa/" } },
+        { "ordre": 9, "titre": "S'enregistrer à l'arrivée", "description": "Après l'arrivée, enregistrer son autorisation et obtenir la carte de résident (IRP) avec le Stamp 2 : 300 EUR. Le Stamp 2 permet de travailler 20 heures par semaine pendant les cours et 40 heures pendant les vacances.", "documents": ["Passeport", "Attestation d'inscription", "Assurance maladie", "Preuve de fonds"], "ou": "Service d'immigration (bureau d'enregistrement)", "cout": { "montant": 300, "devise": "EUR", "source": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/" } },
+        { "ordre": 10, "titre": "Demander le Stamp 1G après le diplôme", "description": "Dans les 6 mois après les résultats : 12 mois pour un diplôme de niveau 8 (licence honours), 12 mois renouvelables une fois pour un niveau 9 ou plus (master), pour chercher un emploi qualifié et un permis de travail.", "documents": ["Diplôme ou lettre officielle", "Passeport", "Assurance maladie"], "ou": "Service d'immigration", "cout": { "montant": 300, "devise": "EUR", "source": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/" } }
+      ],
+      "motifs_refus": [
+        "Dossier incomplet ou pièces non traduites en anglais.",
+        "Fonds non prouvés, relevé sans historique de 6 mois ou gros dépôts non expliqués.",
+        "Cours sans lien avec le parcours, sans explication solide.",
+        "Interruption d'études non justifiée.",
+        "Refus de visa antérieur non déclaré : refus automatique.",
+        "Informations impossibles à vérifier, ou faux document : refus sans appel possible et interdiction de demande pendant 5 ans."
+      ],
+      "conseils_terrain": [
+        { "texte": "Les décisions de visa sont publiées chaque semaine sur le site d'immigration irlandais : chercher son numéro de demande.", "source": "https://www.irishimmigration.ie/visa-decisions/" },
+        { "texte": "Sur Reddit (r/UCD, r/legaladviceireland), des étudiants signalent des retards pour la rentrée de septembre 2026 : déposer le plus tôt possible.", "source": "https://www.reddit.com/r/UCD/comments/1urk6u2/anyone_else_having_a_delay_in_ireland_student/" },
+        { "texte": "L'Irlande ne fait pas partie de l'espace Schengen : un visa ou un titre de séjour Schengen ne permet pas d'y entrer.", "source": "https://www.ireland.ie/en/nigeria/abuja/services/visas/visas-for-ireland/" }
+      ],
+      "arnaques": [
+        "Agents qui vendent un « visa garanti » à prix élevé : seul le frais officiel (60 ou 100 EUR) est dû, aucun agent n'est obligatoire.",
+        "« E-visa » irlandais envoyé par un agent : l'Irlande ne délivre pas de visa électronique, c'est forcément un faux.",
+        "Faux relevés bancaires ou fausses lettres d'acceptation : interdiction de demande pendant 5 ans."
+      ],
+      "sources_officielles": [
+        "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-visa-options/how-to-apply-for-long-term-study-visa/",
+        "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-fee-paying-private-primary-or-secondary-school/information-on-student-finances/",
+        "https://www.irishimmigration.ie/coming-to-study-in-ireland/english-language-requirements-for-study-visas/",
+        "https://www.irishimmigration.ie/preclearance-and-entry-visas-fees/",
+        "https://www.irishimmigration.ie/visa-offices/",
+        "https://www.irishimmigration.ie/registering-your-immigration-permission/information-on-registering/immigration-permission-stamps/",
+        "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/"
+      ]
+    },
+    {
+      "projet": "TRAVAIL",
+      "nom_visa": "Permis de travail (Critical Skills Employment Permit ou General Employment Permit), puis visa long séjour (D) d'emploi",
+      "resume": "Voie la plus réaliste pour un diplômé : un métier de la liste officielle des compétences critiques (infirmier, médecin, ingénieur, informaticien, comptable…) et une offre d'emploi de 2 ans, pour un Critical Skills Employment Permit, sans test du marché du travail. Pour les autres métiers, le General Employment Permit exige un salaire plus élevé que le minimum et, souvent, que l'employeur publie d'abord l'offre en Irlande et en Europe. Le permis coûte 1 000 EUR. Ensuite on demande le visa d'emploi, dossier envoyé par courrier. Autres voies : permis de transfert intra-groupe, chercheur, Stamp 1G après des études en Irlande.",
+      "conditions": [
+        "Offre d'un employeur réel établi en Irlande, enregistré auprès des impôts (Revenue) et, s'il y a lieu, du registre des sociétés.",
+        "Critical Skills : métier de la liste officielle avec un diplôme en rapport et un salaire annuel d'au moins 40 904 EUR (36 848 EUR si le diplôme a moins de 12 mois), ou tout métier non exclu payé au moins 68 911 EUR ; offre d'emploi de 2 ans.",
+        "General Employment Permit : salaire annuel d'au moins 36 605 EUR en général ; 32 691 EUR pour aide-soignant (HCA), aide à domicile, ouvrier horticole ou de la viande (16,12 EUR de l'heure au moins) ; 34 009 EUR pour un diplômé d'une université irlandaise de moins de 12 mois. Métier absent de la liste des métiers exclus.",
+        "Test du marché du travail pour le General Employment Permit (offre publiée par l'employeur), sauf salaire d'au moins 68 911 EUR.",
+        "L'entreprise doit compter au moins 50 % de salariés de l'Espace économique européen (sauf jeune pousse soutenue par Enterprise Ireland ou IDA).",
+        "Infirmier ou sage-femme : diplôme accepté par le Nursing and Midwifery Board of Ireland pour l'inscription.",
+        "Demande de permis reçue au moins 12 semaines avant la date de début du travail."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "EUR",
+        "detail": "Pas de somme à bloquer : le permis de travail et le salaire prouvent les moyens. Le visa d'emploi demande un relevé bancaire des 6 derniers mois montrant des fonds suffisants pour couvrir les frais du départ, sans montant fixe publié.",
+        "source": "https://www.irishimmigration.ie/coming-to-work-in-ireland/what-are-my-work-visa-options/applying-for-a-long-stay-employment-visa/employment-visa/"
+      },
+      "frais_visa": {
+        "montant": 60,
+        "devise": "EUR",
+        "detail": "Visa d'emploi à entrée unique : 60 EUR (100 EUR à entrées multiples), non remboursé.",
+        "source": "https://www.irishimmigration.ie/preclearance-and-entry-visas-fees/"
+      },
+      "autres_frais": [
+        { "libelle": "Critical Skills Employment Permit (90 % remboursés en cas de refus)", "montant": 1000, "devise": "EUR", "source": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/" },
+        { "libelle": "General Employment Permit de 6 à 24 mois (500 EUR pour 6 mois ou moins ; 90 % remboursés en cas de refus)", "montant": 1000, "devise": "EUR", "source": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/" },
+        { "libelle": "Enregistrement à l'arrivée (carte IRP)", "montant": 300, "devise": "EUR", "source": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/" }
+      ],
+      "delai_jours": {
+        "officiel": 56,
+        "terrain": null,
+        "detail": "Visa d'emploi : environ 8 semaines après réception du dossier. Avant cela, le permis : au 13 novembre 2026, le ministère traitait les demandes Critical Skills reçues le 23 octobre 2026 et les General Employment Permit reçus le 14 octobre 2026, soit environ 3 à 4 semaines d'attente.",
+        "source": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/"
+      },
+      "test_langue": "Aucun test d'anglais exigé par l'immigration pour le permis ou le visa. L'employeur et, pour les soignants, l'ordre professionnel (NMBI pour les infirmiers) fixent leurs propres exigences.",
+      "etapes": [
+        { "ordre": 1, "titre": "Vérifier son métier sur les listes officielles", "description": "Chercher son métier dans la liste des compétences critiques (Critical Skills Occupations List) et vérifier qu'il n'est pas dans la liste des métiers exclus. Comparer avec les seuils de salaire 2026.", "documents": ["Diplômes", "Attestations d'emploi"], "ou": "En ligne : enterprise.gov.ie", "cout": { "montant": null, "devise": "", "source": "https://enterprise.gov.ie/en/publications/publication-files/critical-skills-occupations-list.docx" } },
+        { "ordre": 2, "titre": "Préparer son CV", "description": "CV d'une à deux pages : coordonnées, formation, expérience (la plus récente d'abord, bénévolat compris), langues, centres d'intérêt. Photo seulement si elle est demandée.", "documents": ["CV", "Lettre de candidature"], "ou": "Chez soi", "cout": { "montant": null, "devise": "", "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-ireland_en" } },
+        { "ordre": 3, "titre": "Chercher un employeur", "description": "JobsIreland (service public), HSE pour les soignants, irishjobs.ie, EURES. Pour un infirmier : faire reconnaître son diplôme par le NMBI. Obtenir une offre écrite (2 ans pour un Critical Skills).", "documents": ["CV", "Diplômes"], "ou": "En ligne : jobsireland.ie, hse.ie, irishjobs.ie", "cout": { "montant": null, "devise": "", "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-ireland_en" } },
+        { "ordre": 4, "titre": "Faire la demande de permis de travail", "description": "L'employeur ou le salarié dépose la demande en ligne (Employment Permits Online) au moins 12 semaines avant le début. Frais : 1 000 EUR. Si l'employeur dépose, il n'a pas le droit de retenir ces frais sur le salaire. Le permis est délivré au salarié, avec une copie à l'employeur.", "documents": ["Contrat ou offre", "Passeport", "Diplômes", "Preuve du test du marché du travail (GEP)"], "ou": "En ligne, ministère irlandais de l'Entreprise (DETE)", "cout": { "montant": 1000, "devise": "EUR", "source": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/" } },
+        { "ordre": 5, "titre": "Remplir la demande de visa d'emploi sur AVATS", "description": "Une fois le permis reçu, remplir la demande de visa long séjour d'emploi en ligne, l'imprimer et la signer. Le résumé indique où envoyer le dossier et comment payer.", "documents": ["Résumé AVATS signé", "Photos"], "ou": "En ligne : AVATS", "cout": { "montant": 60, "devise": "EUR", "source": "https://www.irishimmigration.ie/preclearance-and-entry-visas-fees/" } },
+        { "ordre": 6, "titre": "Envoyer le dossier du visa", "description": "Lettre de demande signée, copie du permis de travail, contrat ou lettre de l'employeur (poste, salaire, logement s'il est fourni), preuves des qualifications et de l'expérience (attestations, virements de salaire), relevé bancaire de 6 mois, passeport et copies des anciens passeports. Envoi dans les 30 jours.", "documents": ["Permis de travail", "Lettre de l'employeur", "Diplômes", "Relevé bancaire", "Passeport"], "ou": "Bureau des visas indiqué sur le résumé AVATS (en général Dublin)", "cout": { "montant": null, "devise": "", "source": "https://www.irishimmigration.ie/coming-to-work-in-ireland/what-are-my-work-visa-options/applying-for-a-long-stay-employment-visa/employment-visa/" } },
+        { "ordre": 7, "titre": "Attendre la décision", "description": "Environ 8 semaines. L'immigration peut faire authentifier le passeport et consulter la police. Ne pas acheter le billet avant la décision. Avoir une assurance maladie ou voyage à l'arrivée.", "documents": ["Numéro de demande"], "ou": "Suivi en ligne", "cout": { "montant": null, "devise": "", "source": "https://www.irishimmigration.ie/coming-to-work-in-ireland/what-are-my-work-visa-options/applying-for-a-long-stay-employment-visa/employment-visa/" } },
+        { "ordre": 8, "titre": "S'enregistrer et obtenir le numéro PPS", "description": "Enregistrer son autorisation de séjour (carte IRP, 300 EUR), demander le numéro PPS pour travailler, ouvrir un compte bancaire et s'inscrire auprès des impôts (Revenue) pour éviter l'impôt d'urgence.", "documents": ["Passeport", "Permis de travail", "Contrat", "Justificatif d'adresse"], "ou": "Service d'immigration, ministère de la Protection sociale, banque, myAccount (Revenue)", "cout": { "montant": 300, "devise": "EUR", "source": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/" } },
+        { "ordre": 9, "titre": "Rester 9 mois chez le premier employeur", "description": "Un nouveau permis pour un autre employeur n'est pas possible avant 9 mois. Après un Critical Skills de 2 ans, on peut demander directement à l'immigration une autorisation de vivre et travailler sans permis (Stamp 4). En cas de licenciement, prévenir le ministère dans les 4 semaines.", "documents": ["Permis", "Carte IRP"], "ou": "DETE et service d'immigration", "cout": { "montant": null, "devise": "", "source": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/" } }
+      ],
+      "autres_voies": [
+        {
+          "nom": "General Employment Permit pour aide-soignant ou aide à domicile",
+          "resume": "Les métiers d'aide-soignant (Health Care Assistant) et d'aide à domicile ont un seuil de salaire plus bas que les autres métiers.",
+          "conditions": [
+            "Salaire annuel d'au moins 32 691 EUR et 16,12 EUR de l'heure au moins.",
+            "Test du marché du travail par l'employeur (offre publiée en Irlande et en Europe).",
+            "Entreprise avec au moins 50 % de salariés de l'Espace économique européen."
+          ],
+          "delai": "Au 13 novembre 2026, demandes reçues le 14 octobre 2026 en cours de traitement.",
+          "cout": "Permis : 1 000 EUR (6 à 24 mois) ; visa : 60 EUR ; carte IRP : 300 EUR.",
+          "sources": [
+            "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/",
+            "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/economic-migration-policy/minimum-annual-remuneration/"
+          ]
+        }
+      ],
+      "motifs_refus": [
+        "Métier exclu ou salaire sous le seuil.",
+        "Employeur non enregistré auprès des impôts irlandais ou avec moins de 50 % de salariés européens.",
+        "Test du marché du travail non fait pour un General Employment Permit.",
+        "Demande de permis reçue moins de 12 semaines avant le début.",
+        "Qualifications ou expérience non prouvées pour le visa.",
+        "Faux permis ou faux contrat : refus et interdiction possible de 5 ans."
+      ],
+      "conseils_terrain": [
+        { "texte": "Le ministère publie chaque semaine la date des demandes de permis en cours de traitement : la consulter avant de fixer une date de début avec l'employeur.", "source": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/" },
+        { "texte": "Un permis de travail est d'abord demandé au ministère de l'Entreprise ; ce n'est qu'après l'avoir reçu qu'on peut demander le visa d'emploi.", "source": "https://www.irishimmigration.ie/coming-to-work-in-ireland/what-are-my-work-visa-options/applying-for-a-long-stay-employment-visa/employment-visa/" }
+      ],
+      "arnaques": [
+        "Faux permis de travail irlandais et faux « e-visas » vendus par des agents : l'ambassade d'Irlande en Inde signale leur hausse, et l'Irlande ne délivre pas de visa électronique.",
+        "Offres d'emploi en Irlande sur les réseaux sociaux qui demandent de payer d'avance : un vrai permis se demande en ligne au ministère, et l'employeur ne peut pas récupérer ses frais sur le salarié.",
+        "Appels ou courriels qui demandent un paiement au nom du service des permis ou de l'immigration : vérifier par les contacts officiels.",
+        "Promesse d'un permis pour n'importe quel métier : beaucoup de métiers sont exclus et chaque permis exige un salaire minimum annuel."
+      ],
+      "sources_officielles": [
+        "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+        "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/",
+        "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/economic-migration-policy/minimum-annual-remuneration/",
+        "https://enterprise.gov.ie/en/publications/publication-files/critical-skills-occupations-list.docx",
+        "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/",
+        "https://www.irishimmigration.ie/coming-to-work-in-ireland/what-are-my-work-visa-options/applying-for-a-long-stay-employment-visa/employment-visa/",
+        "https://www.ireland.ie/en/india/newdelhi/services/visas/visas-for-ireland/"
+      ]
+    },
+    {
+      "projet": "LANGUE",
+      "nom_visa": "Visa long séjour (D) pour un cours d'anglais de la liste ILEP (25 semaines au moins), autorisation « Stamp 2 » ; visa court séjour (C) pour un cours de moins de 90 jours",
+      "resume": "Pour apprendre l'anglais plus de 90 jours, le cours doit figurer sur la liste officielle ILEP et durer au moins 25 semaines, avec au moins 15 heures de cours par semaine. Les frais doivent être payés avant la demande. Le Stamp 2 permet de travailler 20 heures par semaine pendant les cours. Un cours de moins de 90 jours se fait avec un visa court séjour d'études.",
+      "conditions": [
+        "Cours d'anglais de la liste ILEP, 25 semaines au moins, 15 heures de cours par semaine au moins.",
+        "Frais payés en entier s'ils sont inférieurs à 6 000 EUR.",
+        "Moyens : 833 EUR par mois de séjour, ou 6 665 EUR au total si c'est moins, pour un séjour de 8 mois ou moins.",
+        "Niveau d'anglais de base : pas de test exigé avec le dossier, mais l'agent des visas peut en demander la preuve.",
+        "Assurance maladie privée.",
+        "Passeport valable au moins 12 mois après l'arrivée."
+      ],
+      "preuve_fonds": {
+        "montant": 833,
+        "devise": "EUR",
+        "detail": "par mois de séjour, 833 EUR, ou 6 665 EUR au total si ce montant est plus bas, pour un cours qui donne un séjour de 8 mois ou moins. Relevé bancaire des 6 derniers mois, sur papier à en-tête.",
+        "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-fee-paying-private-primary-or-secondary-school/information-on-student-finances/"
+      },
+      "frais_visa": {
+        "montant": 60,
+        "devise": "EUR",
+        "detail": "Entrée unique : 60 EUR ; entrées multiples : 100 EUR. Non remboursé.",
+        "source": "https://www.irishimmigration.ie/preclearance-and-entry-visas-fees/"
+      },
+      "autres_frais": [
+        { "libelle": "Enregistrement à l'arrivée (carte IRP)", "montant": 300, "devise": "EUR", "source": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/" }
+      ],
+      "delai_jours": {
+        "officiel": 56,
+        "terrain": null,
+        "detail": "Environ 8 semaines après réception du dossier par le bureau des visas.",
+        "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-visa-options/how-to-apply-for-long-term-study-visa/"
+      },
+      "test_langue": "Aucun certificat exigé avec le dossier pour un cours d'anglais, mais un niveau de base doit pouvoir être prouvé si l'agent des visas le demande.",
+      "etapes": [
+        { "ordre": 1, "titre": "Choisir une école de la liste ILEP", "description": "Vérifier que le cours d'anglais figure sur la liste ILEP et dure au moins 25 semaines.", "documents": ["Choix du cours"], "ou": "En ligne : liste ILEP", "cout": { "montant": null, "devise": "", "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-third-level-course-or-a-language-course/" } },
+        { "ordre": 2, "titre": "S'inscrire et payer le cours", "description": "Obtenir la lettre d'acceptation et payer les frais avant la demande de visa, par virement vers le compte irlandais de l'école.", "documents": ["Lettre d'acceptation", "Preuve de virement"], "ou": "École de langue", "cout": { "montant": null, "devise": "", "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-visa-options/how-to-apply-for-long-term-study-visa/" } },
+        { "ordre": 3, "titre": "Préparer les fonds et l'assurance", "description": "833 EUR par mois de séjour (6 665 EUR au plus) sur un relevé de 6 mois, et assurance maladie privée.", "documents": ["Relevé bancaire", "Assurance"], "ou": "Banque, assureur", "cout": { "montant": null, "devise": "", "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-fee-paying-private-primary-or-secondary-school/information-on-student-finances/" } },
+        { "ordre": 4, "titre": "Faire la demande AVATS et envoyer le dossier", "description": "Remplir la demande en ligne, puis envoyer le dossier et le passeport à l'adresse du résumé dans les 30 jours.", "documents": ["Résumé AVATS signé", "Passeport", "Pièces"], "ou": "Bureau des visas indiqué sur le résumé (en général Dublin)", "cout": { "montant": 60, "devise": "EUR", "source": "https://www.irishimmigration.ie/preclearance-and-entry-visas-fees/" } },
+        { "ordre": 5, "titre": "S'enregistrer à l'arrivée", "description": "Carte IRP avec le Stamp 2 (300 EUR) : 20 heures de travail par semaine pendant les cours, 40 heures pendant les vacances.", "documents": ["Passeport", "Attestation de l'école"], "ou": "Service d'immigration", "cout": { "montant": 300, "devise": "EUR", "source": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/" } }
+      ],
+      "motifs_refus": [
+        "Cours absent de la liste ILEP ou trop court.",
+        "Frais non payés avant la demande.",
+        "Fonds insuffisants ou mal prouvés.",
+        "Refus antérieur non déclaré."
+      ],
+      "conseils_terrain": [
+        { "texte": "Le Stamp 2 autorise un travail occasionnel de 20 heures par semaine pendant les cours : ne pas compter dessus pour payer le séjour, l'immigration demande des fonds sans recours au travail occasionnel.", "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-fee-paying-private-primary-or-secondary-school/information-on-student-finances/" }
+      ],
+      "arnaques": [
+        "Écoles hors liste ILEP présentées comme « donnant droit au visa » : sans inscription sur la liste, pas de visa de plus de 90 jours."
+      ],
+      "sources_officielles": [
+        "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-third-level-course-or-a-language-course/",
+        "https://www.irishimmigration.ie/coming-to-study-in-ireland/english-language-requirements-for-study-visas/",
+        "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-fee-paying-private-primary-or-secondary-school/information-on-student-finances/",
+        "https://www.irishimmigration.ie/registering-your-immigration-permission/information-on-registering/immigration-permission-stamps/"
+      ]
+    },
+    {
+      "projet": "TOURISME",
+      "nom_visa": "Visa court séjour (C) de visite, d'affaires ou de tourisme, 90 jours au plus",
+      "resume": "Pour un voyage de tourisme, une visite à la famille ou un voyage d'affaires de moins de 90 jours. La demande se fait en ligne depuis le Cameroun, puis le dossier part par courrier à l'adresse du résumé. L'Irlande n'est pas dans l'espace Schengen : il faut un visa irlandais, même avec un visa Schengen.",
+      "conditions": [
+        "Demande depuis le pays de résidence, au mieux 3 mois avant le voyage ; un visa par personne, pas de visa familial ni électronique.",
+        "Passeport valable au moins 6 mois après la date de départ d'Irlande, avec les copies de tous les anciens passeports.",
+        "Lettre de demande signée, programme du voyage et réservations d'hébergement.",
+        "Lettre d'invitation de chaque proche visité, avec les copies de ses papiers.",
+        "Preuves des moyens et des attaches au Cameroun (emploi, famille, biens).",
+        "Déclaration de tous les refus de visa antérieurs."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "EUR",
+        "detail": "Aucun montant fixe : l'agent des visas décide selon votre situation. Joindre un relevé bancaire récent ; si un proche paie, sa lettre doit chiffrer les dépenses prises en charge et prouver qu'il peut les payer.",
+        "source": "https://www.irishimmigration.ie/coming-to-visit-ireland/how-to-apply-for-a-short-stay-c-visit-tourist-visa/"
+      },
+      "frais_visa": {
+        "montant": 60,
+        "devise": "EUR",
+        "detail": "Entrée unique : 60 EUR ; entrées multiples : 100 EUR ; transit : 25 EUR. Non remboursé.",
+        "source": "https://www.irishimmigration.ie/preclearance-and-entry-visas-fees/"
+      },
+      "autres_frais": [
+        { "libelle": "Envoi du dossier et du passeport par courrier (tarif du transporteur)", "montant": null, "devise": "EUR", "source": "https://www.irishimmigration.ie/coming-to-visit-ireland/how-to-apply-for-a-short-stay-c-visit-tourist-visa/" }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "La page du visa de tourisme ne donne pas de délai ; elle conseille de déposer 3 mois avant le voyage. Les pages des visas d'études et d'emploi parlent d'environ 8 semaines.",
+        "source": "https://www.irishimmigration.ie/coming-to-visit-ireland/how-to-apply-for-a-short-stay-c-visit-tourist-visa/"
+      },
+      "test_langue": "Aucun.",
+      "etapes": [
+        { "ordre": 1, "titre": "Remplir la demande AVATS", "description": "Remplir le formulaire en ligne, imprimer et signer le résumé, qui dit où envoyer le dossier et comment payer.", "documents": ["Passeport", "Résumé AVATS"], "ou": "En ligne : AVATS", "cout": { "montant": 60, "devise": "EUR", "source": "https://www.irishimmigration.ie/preclearance-and-entry-visas-fees/" } },
+        { "ordre": 2, "titre": "Réunir les pièces", "description": "Lettre de demande, programme du voyage avec réservations, lettre d'invitation si l'on visite un proche, relevé bancaire, preuves d'emploi et d'attaches au Cameroun, refus antérieurs.", "documents": ["Lettre", "Réservations", "Invitation", "Relevé bancaire", "Attestation d'emploi"], "ou": "Chez soi", "cout": { "montant": null, "devise": "", "source": "https://www.irishimmigration.ie/coming-to-visit-ireland/how-to-apply-for-a-short-stay-c-visit-tourist-visa/" } },
+        { "ordre": 3, "titre": "Envoyer le dossier dans les 30 jours", "description": "Originaux et passeport dans une enveloppe solide, à l'adresse du résumé, dans les 30 jours après la demande en ligne.", "documents": ["Dossier complet", "Passeport"], "ou": "Bureau des visas indiqué sur le résumé (en général Dublin)", "cout": { "montant": null, "devise": "", "source": "https://www.irishimmigration.ie/coming-to-visit-ireland/how-to-apply-for-a-short-stay-c-visit-tourist-visa/" } },
+        { "ordre": 4, "titre": "Attendre la décision avant d'acheter le billet", "description": "Suivre la décision sur le portail ou dans la liste hebdomadaire des décisions. À l'arrivée, l'agent de l'immigration peut encore refuser l'entrée.", "documents": ["Numéro de demande"], "ou": "En ligne", "cout": { "montant": null, "devise": "", "source": "https://www.irishimmigration.ie/visa-decisions/" } }
+      ],
+      "motifs_refus": [
+        "But du voyage non prouvé ou programme flou.",
+        "Attaches au Cameroun jugées faibles.",
+        "Fonds insuffisants ou mouvements bancaires inexpliqués.",
+        "Refus antérieur non déclaré.",
+        "Passeport sans les visas attendus pour les autres pays du voyage."
+      ],
+      "conseils_terrain": [
+        { "texte": "Un visa Schengen ne permet pas d'entrer en Irlande. La dispense liée à un visa britannique de court séjour ne vaut que pour une liste de pays approuvés : vérifier si le Cameroun en fait partie avant de compter dessus.", "source": "https://www.irishimmigration.ie/coming-to-visit-ireland/how-to-apply-for-a-short-stay-c-visit-tourist-visa/" }
+      ],
+      "arnaques": [
+        "Visa « électronique » irlandais vendu en ligne : l'Irlande n'en délivre pas.",
+        "Agents qui garantissent le visa contre un prix élevé : le frais officiel est de 60 ou 100 EUR."
+      ],
+      "sources_officielles": [
+        "https://www.irishimmigration.ie/coming-to-visit-ireland/how-to-apply-for-a-short-stay-c-visit-tourist-visa/",
+        "https://www.irishimmigration.ie/preclearance-and-entry-visas-fees/",
+        "https://www.irishimmigration.ie/visa-offices/"
+      ]
+    }
+  ],
+  "cv": {
+    "format": "CV d'une à deux pages, sans format imposé, avec lettre de candidature tapée",
+    "regles": [
+      "Longueur : une à deux pages.",
+      "Contenu : coordonnées, formation (écoles, dates, lieux), expérience la plus récente d'abord (bénévolat compris), langues, centres d'intérêt.",
+      "Photo : seulement si le formulaire la demande.",
+      "Lettre de candidature tapée sur papier blanc A4, avec copies des diplômes et références.",
+      "Beaucoup d'employeurs utilisent un formulaire de candidature : le rendre avant la date limite, sinon il peut être écarté.",
+      "Sans réponse après environ 4 semaines, on peut appeler l'entreprise."
+    ],
+    "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-ireland_en"
+  },
+  "portails_emploi": [
+    { "nom": "JobsIreland (service public de l'emploi)", "url": "https://www.jobsireland.ie", "note": "Offres publiées par le service public ; c'est aussi là que l'employeur publie l'offre pour le test du marché du travail. Pas de filtre permis vérifié." },
+    { "nom": "HSE, emplois du service public de santé", "url": "http://www.hse.ie/eng/staff/jobs", "note": "Pour infirmiers, sages-femmes, médecins et autres soignants." },
+    { "nom": "IrishJobs.ie", "url": "https://www.irishjobs.ie", "note": "Site privé cité par EURES. Pas de filtre permis vérifié." },
+    { "nom": "EURES (portail européen de l'emploi)", "url": "https://eures.europa.eu/index_fr", "note": "Offres irlandaises diffusées en Europe." },
+    { "nom": "Liste des compétences critiques (CSOL)", "url": "https://enterprise.gov.ie/en/publications/publication-files/critical-skills-occupations-list.docx", "note": "Pas un site d'offres : liste officielle des métiers qui ouvrent le Critical Skills Employment Permit." }
+  ],
+  "installation": [
+    { "titre": "Enregistrement de l'autorisation de séjour", "texte": "Tout ressortissant non européen doit enregistrer son autorisation et obtenir la carte de résident (IRP). Le tampon inscrit (Stamp 1, 1G, 2, 4…) fixe ce que l'on a le droit de faire et combien de temps on peut rester.", "source": "https://www.irishimmigration.ie/registering-your-immigration-permission/information-on-registering/immigration-permission-stamps/" },
+    { "titre": "Numéro PPS", "texte": "Toute personne qui commence à travailler doit demander un numéro PPS, qui sert pour les impôts et les services publics.", "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-ireland_en" },
+    { "titre": "Banque et impôts", "texte": "Ouvrir un compte bancaire pour recevoir le salaire, puis s'inscrire en ligne auprès de Revenue (myAccount) pour éviter l'impôt d'urgence.", "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-ireland_en" },
+    { "titre": "Salaire minimum", "texte": "14,15 EUR de l'heure depuis le 1er janvier 2026 pour les 20 ans et plus ; le budget 2027 annonce 14,94 EUR au 1er janvier 2027, sous réserve d'une loi.", "source": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/pay-and-employment/minimum-wage/" }
+  ],
+  "vol_depuis_douala": {
+    "depuis": "Douala",
+    "vers": "Dublin",
+    "prix_aller_simple_min": 692,
+    "prix_aller_simple_max": null,
+    "devise": "EUR",
+    "compagnies": ["Ethiopian Airlines"],
+    "note": "Relevé le 16/11/2026 : Opodo affiche 692 EUR comme aller simple le moins cher payé par ses clients ces 72 dernières heures (prix moyen sur 6 mois : 904 EUR) ; GoVoyages affiche 694 EUR (moyenne 919 EUR). Pas de vol direct : au moins une escale. Ethiopian Airlines vend la liaison ; les autres compagnies n'ont pas été vérifiées.",
+    "source": "https://www.opodo.fr/billets-avion/douala-dublin/DLA/DUB/"
+  },
+  "points_incertains": [
+    "Lieu de dépôt pour un Camerounais : aucune page officielle ne nomme le Cameroun. Le bureau d'Abuja ne liste que le Nigeria, la Côte d'Ivoire, le Ghana et le Sénégal ; la règle est « contacter l'ambassade la plus proche ou le siège de Dublin ». L'adresse exacte apparaît seulement sur le résumé AVATS : Dublin est le cas le plus probable, pas confirmé.",
+    "Seuils du Critical Skills 2026 : la page du permis indique 40 904 EUR et 36 848 EUR, la page des seuils indique 40 909 EUR et 36 849 EUR. Les valeurs de la page du permis sont reprises ; la date d'entrée en vigueur des seuils 2026 n'est pas affichée.",
+    "Salaire minimum 2027 (14,94 EUR de l'heure) : annoncé au budget 2027, la loi n'était pas encore votée selon la page du 9 octobre 2026.",
+    "Délai du visa de tourisme : non publié ; les 8 semaines viennent des pages études et emploi.",
+    "Mode de paiement du frais de visa pour un dossier envoyé à Dublin : renvoi vers une page non lue ; suivre le résumé AVATS.",
+    "Le site irishimmigration.ie refuse les lectures directes depuis ce poste : ses pages ont été lues par un service de lecture (r.jina.ai) le 16/11/2026.",
+    "Bourse GOI-IES 2027 : dates de l'appel pas encore publiées au 16/11/2026 (appel 2026 clos le 12 mars 2026).",
+    "Terrain : YouTube bloqué (limite de débit) et contenu Reddit inaccessible ; seuls des titres de fils récents ont été lus (retards de visas d'études pour septembre 2026). Aucun témoignage de Camerounais trouvé."
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "code": "PL",
+  "nom": "Pologne",
+  "verifie_le": "2026-11-16",
+  "devise": "PLN",
+  "ou_deposer_depuis_le_cameroun": {
+    "texte": "La Pologne n'a pas d'ambassade au Cameroun. L'ambassade de Pologne à Abuja (Nigeria) est compétente pour le Cameroun : c'est là qu'un Camerounais dépose en personne sa demande de visa national (D) ou de visa Schengen (C), sur rendez-vous pris dans le système e-Konsulat. Il existe un consulat honoraire à Yaoundé (Mme Mirosława Etoga, Rue 1381 Nouvelle Route Bastos), mais les pages officielles lues ne lui donnent aucun rôle dans les demandes de visa. Frais payés sur place, en espèces et en euros seulement.",
+    "adresse": "Section consulaire, ambassade de Pologne, 10 River Niger St., off Danube St., Maitama, Abuja, Nigeria. Courriel : abuja.consulate@msz.gov.pl",
+    "sources": [
+      "https://www.gov.pl/web/nigeria/ambasada",
+      "https://www.gov.pl/web/nigeria/konsulaty-honorowe",
+      "https://www.gov.pl/web/nigeria-en/d-type-national-visa"
+    ]
+  },
+  "parcours": [
+    {
+      "projet": "ETUDES",
+      "nom_visa": "Visa national (D) pour études, avec la mention « student », puis titre de séjour temporaire pour études",
+      "resume": "Pour un bachelier ou un licencié admis dans une université polonaise reconnue, en polonais ou en anglais. Depuis 2025, l'université doit vérifier un niveau B2 au moins dans la langue des cours et faire passer un examen d'entrée aux candidats qui ont un diplôme étranger. Le visa se demande en personne à Abuja (Nigeria), avec des originaux seulement. Arrivé en Pologne, l'étudiant demande un titre de séjour qui lui permet aussi de travailler sans permis de travail.",
+      "conditions": [
+        "Lettre d'admission originale d'une université qui forme des étudiants étrangers ; si l'université doit être agréée, elle doit l'être par le ministre de l'Intérieur.",
+        "Niveau B2 au moins dans la langue des cours (polonais ou anglais), prouvé par un certificat reconnu, et examen d'entrée réussi pour un diplôme obtenu à l'étranger.",
+        "Diplômes qui donnent accès aux études, superlégalisés, en anglais ou en polonais.",
+        "Preuve du paiement des frais d'études, si les études sont payantes.",
+        "Moyens financiers : 2 500 PLN pour le retour, le coût du logement prouvé, et au moins 1 010 PLN par mois pour vivre.",
+        "Assurance maladie de voyage d'au moins 30 000 EUR pour tout le séjour.",
+        "Passeport délivré il y a moins de 10 ans, valable au moins 3 mois après la fin du visa, avec 2 pages vierges.",
+        "Document qui prouve que l'on réside légalement dans la circonscription de l'ambassade d'Abuja (le Cameroun en fait partie)."
+      ],
+      "preuve_fonds": {
+        "montant": 1010,
+        "devise": "PLN",
+        "detail": "par mois, au moins 1 010 PLN une fois le logement payé (seuil de l'aide sociale pour une personne seule), plus 2 500 PLN pour le billet de retour et le coût du logement prouvé par un bail ou une réservation. La page de l'ambassade à Abuja indique encore 776 PLN par mois, l'ancien seuil : prévoir au moins 1 010 PLN. Preuves acceptées : relevé bancaire original des 6 derniers mois avec le contact du banquier, attestation d'une banque en Pologne, lettre d'un parent sponsor (seulement un membre de la famille), ou attribution d'une bourse.",
+        "source": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies/"
+      },
+      "frais_visa": {
+        "montant": 200,
+        "devise": "EUR",
+        "detail": "Visa national (D) : 200 EUR depuis le 1er janvier 2026 (nouveau tarif consulaire). Payé au guichet de l'ambassade à Abuja, en espèces et en euros seulement. Jamais remboursé, même en cas de refus.",
+        "source": "https://www.gov.pl/web/nigeria-en/consular-fees"
+      },
+      "autres_frais": [
+        { "libelle": "Vidéo-vérification de l'identité lors de l'inscription e-Konsulat (facultative, donne la priorité pour le rendez-vous) : 7 EUR plus TVA", "montant": 7, "devise": "EUR", "source": "https://www.gov.pl/web/nigeria/nowe-narzedzie-teleinformatyczne-w-systemie-zapisow-na-wizyte-w-celu-zlozenia-wniosku-o-wydanie-wizy-krajowej-d" },
+        { "libelle": "Titre de séjour temporaire pour études (droit de timbre, en Pologne)", "montant": 340, "devise": "PLN", "source": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies/" },
+        { "libelle": "Demande de réexamen après un refus de visa D", "montant": 200, "devise": "EUR", "source": "https://www.gov.pl/web/nigeria-en/consular-fees" }
+      ],
+      "delai_jours": {
+        "officiel": 21,
+        "terrain": null,
+        "detail": "Les visas d'études sont examinés en 15 à 21 jours, jusqu'à 30 jours si les documents doivent être vérifiés de près. Il faut y ajouter l'attente du rendez-vous à Abuja et le voyage. Déposer au plus tôt 6 mois et au plus tard 15 jours avant le départ. Aucun témoignage daté de Camerounais n'a pu être lu.",
+        "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa"
+      },
+      "test_langue": "Niveau B2 au moins dans la langue des cours (polonais ou anglais) pour une licence, un master ou un master intégré ; C1 en polonais pour un master de philologie polonaise. L'université le vérifie sur la base d'un certificat figurant dans la liste fixée par le ministre de l'Enseignement supérieur. Le consul peut aussi vérifier le niveau au moment du visa.",
+      "etapes": [
+        { "ordre": 1, "titre": "Choisir une université et un programme", "description": "Choisir un programme en polonais ou en anglais dans une université qui accueille des étudiants étrangers. Vérifier sur le site de l'université le certificat de langue accepté (B2 au moins) et l'examen d'entrée prévu pour un diplôme étranger.", "documents": ["Relevés de notes", "Baccalauréat ou licence", "Certificat de langue B2"], "ou": "En ligne, sur le site de recrutement de chaque université", "cout": { "montant": null, "devise": "", "source": "https://api.sejm.gov.pl/eli/acts/DU/2025/622/text.pdf" } },
+        { "ordre": 2, "titre": "Passer le test de langue et l'examen d'entrée", "description": "Obtenir un certificat de niveau B2 reconnu dans la langue des cours, puis réussir l'examen d'entrée de l'université. Sans ces deux preuves, l'admission n'est pas possible pour un diplôme étranger.", "documents": ["Certificat de langue", "Résultat de l'examen d'entrée"], "ou": "Centre d'examen agréé ; examen organisé par l'université", "cout": { "montant": null, "devise": "", "source": "https://api.sejm.gov.pl/eli/acts/DU/2025/622/text.pdf" } },
+        { "ordre": 3, "titre": "Recevoir la lettre d'admission et payer les frais d'études", "description": "Garder la lettre d'admission originale et la preuve du paiement. Lire le contrat de l'université : en cas de refus de visa, le remboursement se règle entre l'étudiant et l'université, l'ambassade n'intervient pas.", "documents": ["Lettre d'admission originale", "Preuve de paiement", "Contrat avec l'université"], "ou": "Université", "cout": { "montant": null, "devise": "", "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa" } },
+        { "ordre": 4, "titre": "Faire superlégaliser les diplômes", "description": "L'ambassade demande des diplômes superlégalisés, en anglais ou en polonais. Demander à l'ambassade d'Abuja comment faire superlégaliser un diplôme camerounais avant de prendre rendez-vous.", "documents": ["Diplômes originaux", "Traductions"], "ou": "Procédure à confirmer auprès de l'ambassade : abuja.consulate@msz.gov.pl", "cout": { "montant": null, "devise": "", "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa" } },
+        { "ordre": 5, "titre": "Réunir les preuves de moyens, le logement et l'assurance", "description": "Relevé bancaire original des 6 derniers mois avec le contact du banquier, ou lettre d'un parent sponsor visée par le consul, ou attestation de bourse. Preuve écrite du logement pour toute la durée du visa avec le montant du loyer. Assurance maladie de voyage d'au moins 30 000 EUR.", "documents": ["Relevé bancaire de 6 mois", "Bail ou réservation", "Assurance 30 000 EUR", "Réservation de vol aller-retour"], "ou": "Banque, assureur, logeur", "cout": { "montant": null, "devise": "", "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa" } },
+        { "ordre": 6, "titre": "S'inscrire sur e-Konsulat", "description": "Choisir « Visa national – formulaire d'inscription » puis « Visa national – études » pour l'ambassade d'Abuja. Saisir des données identiques à celles des documents, à l'orthographe près : une erreur ou un mauvais motif entraîne le rejet. Depuis le 27 avril 2026, une vidéo-vérification payante (7 EUR plus TVA) donne la priorité pour le rendez-vous.", "documents": ["Passeport", "Adresse complète", "Courriel et téléphone"], "ou": "En ligne : secure2.e-konsulat.gov.pl", "cout": { "montant": 7, "devise": "EUR", "source": "https://www.gov.pl/web/nigeria/nowe-narzedzie-teleinformatyczne-w-systemie-zapisow-na-wizyte-w-celu-zlozenia-wniosku-o-wydanie-wizy-krajowej-d" } },
+        { "ordre": 7, "titre": "Déposer le dossier à Abuja", "description": "Se présenter à l'heure exacte avec le formulaire imprimé et signé, une photo couleur 3,5 x 4,5 cm de moins de 6 mois et tous les originaux (scans et photos refusés). Payer 200 EUR en espèces. La date du rendez-vous ne peut pas être changée.", "documents": ["Formulaire signé", "Photo", "Passeport et copie", "Lettre d'admission", "Diplômes superlégalisés", "Preuves de moyens", "Assurance", "Logement", "Preuve de résidence au Cameroun"], "ou": "Ambassade de Pologne, 10 River Niger St., Maitama, Abuja", "cout": { "montant": 200, "devise": "EUR", "source": "https://www.gov.pl/web/nigeria-en/consular-fees" } },
+        { "ordre": 8, "titre": "Retirer la décision", "description": "La décision se retire en personne, ou par une personne munie d'une procuration manuscrite, entre 13 h 30 et 14 h 30 à la date indiquée sur le reçu. L'ambassade n'envoie rien par coursier. En cas de refus, une demande de réexamen est possible dans les 14 jours (200 EUR).", "documents": ["Reçu de dépôt", "Procuration si besoin"], "ou": "Ambassade de Pologne à Abuja", "cout": { "montant": null, "devise": "", "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa" } },
+        { "ordre": 9, "titre": "Demander le titre de séjour pour études", "description": "Le visa D dure un an au plus. Avant sa fin, déposer la demande de titre de séjour temporaire en ligne sur le module MOS, puis se rendre à la convocation de la voïvodie pour les empreintes. Droit de timbre : 340 PLN. Le titre dure 15 mois la première année, puis la durée des études plus 3 mois (3 ans au plus).", "documents": ["Passeport", "Attestation de l'université", "Preuves de moyens", "Assurance maladie", "Preuve de paiement"], "ou": "En ligne (mos.cudzoziemcy.gov.pl) puis voïvodie du lieu de résidence", "cout": { "montant": 340, "devise": "PLN", "source": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies/" } },
+        { "ordre": 10, "titre": "Respecter les règles pendant les études", "description": "Avec ce titre de séjour, on peut travailler sans permis de travail. Prévenir la voïvodie par écrit dans les 15 jours ouvrables si l'on arrête les études. Après le diplôme, un titre de séjour de 9 mois, accordé une seule fois, permet de chercher un emploi.", "documents": ["Titre de séjour", "Carte de séjour"], "ou": "Voïvodie", "cout": { "montant": null, "devise": "", "source": "https://api.sejm.gov.pl/eli/acts/DU/2025/1079/text.pdf" } }
+      ],
+      "motifs_refus": [
+        "Données de l'inscription e-Konsulat différentes de celles du passeport ou des documents, ou mauvais motif de visa choisi.",
+        "Documents en copie ou en photo : seuls les originaux sont acceptés.",
+        "Moyens insuffisants ou relevé bancaire sans historique de 6 mois.",
+        "Niveau de langue non prouvé ou jugé insuffisant par le consul.",
+        "Diplômes non superlégalisés.",
+        "Université non agréée ou établissement soupçonné de servir à faire entrer des étrangers sans vraies études.",
+        "Pas de preuve de résidence légale dans la circonscription de l'ambassade."
+      ],
+      "conseils_terrain": [
+        { "texte": "L'ambassade d'Abuja ne travaille avec aucun agent : les agences ne peuvent pas obtenir de rendez-vous, et le seul coût est le frais de visa payé au consulat.", "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa" },
+        { "texte": "Prévoir le voyage et le séjour à Abuja : le dépôt se fait en personne, la décision se retire en personne ou par un mandataire, sans envoi par coursier.", "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa" },
+        { "texte": "Avant de payer les frais d'études, lire les règles de remboursement de l'université en cas de refus de visa : l'ambassade ne s'en mêle pas.", "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa" },
+        { "texte": "Avoir des euros en espèces pour le jour du dépôt : c'est le seul moyen de paiement accepté à Abuja.", "source": "https://www.gov.pl/web/nigeria-en/consular-fees" }
+      ],
+      "arnaques": [
+        "Agents qui vendent un « rendez-vous garanti » à l'ambassade d'Abuja : l'ambassade dit qu'aucun agent ne peut en obtenir.",
+        "Écoles ou « universités » qui promettent une admission sans test de langue ni examen : depuis 2025, la loi impose B2 et un examen d'entrée pour un diplôme étranger.",
+        "Faux comptes ou relevés bancaires fabriqués : le relevé doit porter le contact d'un employé de la banque chargé de le confirmer."
+      ],
+      "sources_officielles": [
+        "https://www.gov.pl/web/nigeria-en/d-type-national-visa",
+        "https://www.gov.pl/web/nigeria-en/consular-fees",
+        "https://www.gov.pl/web/nigeria/ambasada",
+        "https://www.gov.pl/web/nigeria/nowe-narzedzie-teleinformatyczne-w-systemie-zapisow-na-wizyte-w-celu-zlozenia-wniosku-o-wydanie-wizy-krajowej-d",
+        "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies/",
+        "https://api.sejm.gov.pl/eli/acts/DU/2025/622/text.pdf",
+        "https://api.sejm.gov.pl/eli/acts/DU/2022/78/text.pdf",
+        "https://api.sejm.gov.pl/eli/acts/DU/2025/1079/text.pdf"
+      ]
+    },
+    {
+      "projet": "TRAVAIL",
+      "nom_visa": "Visa national (D) pour le travail, après un permis de travail demandé par l'employeur, puis titre de séjour et de travail (permis unique)",
+      "resume": "Voie la plus réaliste : trouver un employeur établi en Pologne qui demande pour vous un permis de travail à la voïvodie, en ligne sur praca.gov.pl, et paie les frais. Avec l'original du permis, on demande le visa D « travail » à Abuja, où les rendez-vous sont attribués par tirage au sort chaque semaine. Autres voies : la carte bleue européenne pour les emplois très qualifiés, le permis de travail saisonnier (9 mois au plus par an), le séjour de chercheur. La difficulté réelle : il faut un vrai employeur, le permis n'est valable que pour lui et pour ce poste, et de très nombreux intermédiaires vendent de faux permis.",
+      "conditions": [
+        "Employeur établi en Pologne (siège, succursale ou établissement) qui dépose lui-même la demande de permis de travail.",
+        "Permis de travail délivré par la voïvodie pour cet employeur et ce poste ; l'original est exigé au dépôt du visa.",
+        "Le métier ne doit pas figurer sur la liste du starost (chef du district) des métiers pour lesquels aucun permis n'est délivré à cause du chômage local.",
+        "Pour le titre de séjour et de travail : salaire brut d'au moins 4 806 PLN par mois en 2026 (salaire minimum, 4 950 PLN à partir du 1er janvier 2027).",
+        "Assurance maladie de voyage d'au moins 30 000 EUR, réservation de logement, réservation de vol aller-retour.",
+        "Preuves des qualifications : diplômes, certificats, attestations d'emploi, licences exigées pour le métier.",
+        "Passeport délivré il y a moins de 10 ans, valable au moins 3 mois après le retour prévu, avec 2 pages vierges."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "PLN",
+        "detail": "Pas de somme à bloquer : le permis de travail et les conditions d'emploi écrites par l'employeur prouvent les moyens. Le titre de séjour et de travail exige ensuite un salaire brut d'au moins 4 806 PLN par mois en 2026 (4 950 PLN à partir du 1er janvier 2027).",
+        "source": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/work/single-permit/"
+      },
+      "frais_visa": {
+        "montant": 200,
+        "devise": "EUR",
+        "detail": "Visa national (D) : 200 EUR depuis le 1er janvier 2026, payé en espèces et en euros à l'ambassade d'Abuja, non remboursé.",
+        "source": "https://www.gov.pl/web/nigeria-en/consular-fees"
+      },
+      "autres_frais": [
+        { "libelle": "Permis de travail (plus de 3 mois), payé par l'employeur", "montant": 400, "devise": "PLN", "source": "https://api.sejm.gov.pl/eli/acts/DU/2025/1622/text.pdf" },
+        { "libelle": "Titre de séjour et de travail (droit de timbre, en Pologne)", "montant": 440, "devise": "PLN", "source": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/work/single-permit/" },
+        { "libelle": "Vidéo-vérification e-Konsulat (facultative, priorité pour le rendez-vous) : 7 EUR plus TVA", "montant": 7, "devise": "EUR", "source": "https://www.gov.pl/web/nigeria/nowe-narzedzie-teleinformatyczne-w-systemie-zapisow-na-wizyte-w-celu-zlozenia-wniosku-o-wydanie-wizy-krajowej-d" }
+      ],
+      "delai_jours": {
+        "officiel": 15,
+        "terrain": null,
+        "detail": "Le consul décide en 15 jours, jusqu'à 30 jours si les documents doivent être examinés de près. Avant cela : le délai de délivrance du permis de travail par la voïvodie (non publié sur les pages lues) et l'attente du tirage au sort hebdomadaire des rendez-vous à Abuja, sans durée annoncée.",
+        "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa"
+      },
+      "test_langue": "Aucun test de langue exigé pour le visa de travail. L'employeur peut exiger le polonais ou l'anglais selon le poste.",
+      "etapes": [
+        { "ordre": 1, "titre": "Préparer son CV", "description": "CV d'une page, deux au plus, en polonais ou en anglais selon l'offre, avec sous le CV la mention signée de consentement au traitement des données personnelles pour le recrutement. Lettre de motivation d'une page, signée.", "documents": ["CV", "Lettre de motivation", "Diplômes et attestations d'emploi"], "ou": "Chez soi", "cout": { "montant": null, "devise": "", "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-poland_en" } },
+        { "ordre": 2, "titre": "Chercher un employeur", "description": "Consulter ePraca, la base publique des offres (oferty.praca.gov.pl), EURES et les sites privés. Viser les métiers en manque de main-d'œuvre listés par le Baromètre des métiers 2026 (chauffeurs poids lourds, soudeurs, électriciens, infirmiers, aides aux personnes âgées…). Si une agence intervient, vérifier qu'elle est inscrite au registre public KRAZ.", "documents": ["CV", "Profil en ligne"], "ou": "En ligne : oferty.praca.gov.pl, eures.europa.eu, kraz.praca.gov.pl", "cout": { "montant": null, "devise": "", "source": "https://barometrzawodow.pl//forecast-card-zip/2026/report_pl/raport_ogolnopolski_2026.pdf" } },
+        { "ordre": 3, "titre": "Laisser l'employeur demander le permis de travail", "description": "C'est l'employeur qui agit. Il dépose la demande en ligne sur praca.gov.pl auprès du voïvode et paie 400 PLN. Le permis vaut pour cet employeur, ce poste et ces conditions, pour 3 ans au plus. Les demandes des métiers en pénurie sont traitées en priorité après celles des entreprises d'importance nationale.", "documents": ["Demande de l'employeur", "Copie du passeport", "Diplômes"], "ou": "praca.gov.pl, voïvodie du siège de l'employeur", "cout": { "montant": 400, "devise": "PLN", "source": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/doing-the-job/work-permit/" } },
+        { "ordre": 4, "titre": "Recevoir l'original du permis et les conditions d'emploi", "description": "L'ambassade exige l'original du permis de travail, une lettre de l'employeur sur les conditions d'emploi et les preuves des échanges avec lui (entretien, vérification des compétences).", "documents": ["Permis de travail original", "Lettre de l'employeur", "Échanges avec l'employeur"], "ou": "Envoi par l'employeur", "cout": { "montant": null, "devise": "", "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa" } },
+        { "ordre": 5, "titre": "S'inscrire au tirage au sort e-Konsulat", "description": "Sur e-Konsulat, choisir Nigeria, Abuja, « Visa national – travail », saisir ses données et celles du permis. Le lien reçu par courriel doit être utilisé dans les 48 heures pour remplir le formulaire complet. Les rendez-vous sont tirés au sort une fois par semaine ; une inscription non tirée reste dans les tirages suivants.", "documents": ["Passeport", "Permis de travail", "Courriel valide"], "ou": "En ligne : secure2.e-konsulat.gov.pl", "cout": { "montant": 7, "devise": "EUR", "source": "https://www.gov.pl/web/nigeria/nowe-narzedzie-teleinformatyczne-w-systemie-zapisow-na-wizyte-w-celu-zlozenia-wniosku-o-wydanie-wizy-krajowej-d" } },
+        { "ordre": 6, "titre": "Réunir les pièces du visa", "description": "Formulaire imprimé et signé, photo 3,5 x 4,5 cm de moins de 6 mois, passeport et copie, réservation de vol aller-retour, assurance maladie de voyage d'au moins 30 000 EUR, preuve du logement, preuves des qualifications, actes de mariage ou de naissance si besoin, preuve de résidence au Cameroun.", "documents": ["Formulaire", "Photo", "Passeport", "Assurance", "Logement", "Diplômes"], "ou": "Chez soi", "cout": { "montant": null, "devise": "", "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa" } },
+        { "ordre": 7, "titre": "Déposer le dossier à Abuja et attendre la décision", "description": "Venir à l'heure exacte avec les originaux, payer 200 EUR en espèces. Décision en 15 jours (30 au plus), à retirer en personne ou par mandataire entre 13 h 30 et 14 h 30.", "documents": ["Dossier complet", "Permis de travail original"], "ou": "Ambassade de Pologne à Abuja", "cout": { "montant": 200, "devise": "EUR", "source": "https://www.gov.pl/web/nigeria-en/consular-fees" } },
+        { "ordre": 8, "titre": "Demander le titre de séjour et de travail", "description": "Avant la fin du visa, déposer en ligne sur MOS la demande de permis unique (séjour et travail), puis se rendre à la voïvodie pour les empreintes. Droit de timbre : 440 PLN. Salaire brut d'au moins 4 806 PLN par mois en 2026.", "documents": ["Passeport", "Contrat", "Annexe 1 remplie par l'employeur", "Assurance maladie", "Preuve de paiement"], "ou": "En ligne (mos.cudzoziemcy.gov.pl) puis voïvodie", "cout": { "montant": 440, "devise": "PLN", "source": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/work/single-permit/" } },
+        { "ordre": 9, "titre": "Travailler seulement dans le cadre du permis", "description": "Ne faire que le travail prévu, chez l'employeur prévu. Travailler sans permis ou hors de ses conditions coûte au salarié une amende de 1 000 à 5 000 PLN et peut entraîner une décision de retour avec interdiction de revenir en Pologne et dans l'espace Schengen.", "documents": ["Permis", "Titre de séjour"], "ou": "Pologne", "cout": { "montant": null, "devise": "", "source": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/doing-the-job/work-permit/" } }
+      ],
+      "motifs_refus": [
+        "Pas d'original du permis de travail au rendez-vous.",
+        "Permis ou contrat faux, ou employeur qui n'existe pas.",
+        "Inscription e-Konsulat avec un mauvais motif ou des données différentes du passeport.",
+        "Qualifications non prouvées pour le poste.",
+        "Assurance ou logement manquants.",
+        "Demande de permis rejetée parce que l'employeur a déjà été sanctionné ou a fourni de fausses informations."
+      ],
+      "conseils_terrain": [
+        { "texte": "L'ambassade d'Abuja rappelle qu'aucun agent ne peut obtenir de rendez-vous et que le seul coût est le frais de visa.", "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa" },
+        { "texte": "Une agence de placement légale est inscrite au registre public KRAZ. Elle ne peut faire payer au candidat que des frais réels (visa, examens médicaux, traductions) écrits dans le contrat, jamais la recherche d'un employeur.", "source": "https://zielonalinia.gov.pl/wpis-do-rejestru-agencji-zatrudnienia-co-warto-wiedziec/" },
+        { "texte": "Sur Reddit (r/poland), de nombreux fils récents demandent si des agences qui exigent un paiement d'avance pour « visa et emploi » sont fiables, et où signaler une fausse agence : ce schéma est courant.", "source": "https://www.reddit.com/r/poland/comments/1mx1ycu/is_this_visa_agency_real/" }
+      ],
+      "arnaques": [
+        "Vente de « permis de travail polonais » contre de grosses sommes : le permis est demandé et payé par l'employeur (400 PLN), pas acheté par le candidat.",
+        "Agence qui exige un paiement d'avance pour trouver un employeur : interdit par la loi polonaise ; vérifier l'agence dans le registre KRAZ (kraz.praca.gov.pl).",
+        "Promesse de rendez-vous rapide à l'ambassade d'Abuja contre paiement : les rendez-vous de travail sont attribués par tirage au sort, aucun intermédiaire n'y a accès.",
+        "Permis envoyé seulement en photo ou en PDF « à imprimer » : l'ambassade exige l'original, délivré par une voïvodie.",
+        "Visa Schengen de tourisme présenté comme un moyen de travailler en Pologne : travailler sans permis expose à une amende et à une interdiction de retour."
+      ],
+      "sources_officielles": [
+        "https://www.gov.pl/web/nigeria-en/d-type-national-visa",
+        "https://www.gov.pl/web/nigeria-en/consular-fees",
+        "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/doing-the-job/work-permit/",
+        "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/work/single-permit/",
+        "https://api.sejm.gov.pl/eli/acts/DU/2025/621/text.pdf",
+        "https://api.sejm.gov.pl/eli/acts/DU/2025/1622/text.pdf",
+        "https://api.sejm.gov.pl/eli/acts/DU/2025/1242/text.pdf",
+        "https://api.sejm.gov.pl/eli/acts/DU/2026/1213/text.pdf",
+        "https://zielonalinia.gov.pl/wpis-do-rejestru-agencji-zatrudnienia-co-warto-wiedziec/"
+      ]
+    },
+    {
+      "projet": "LANGUE",
+      "nom_visa": "Visa national (D) « formation sous une autre forme » pour un cours de polonais de plus de 90 jours ; visa Schengen (C) pour un cours de moins de 90 jours",
+      "resume": "La loi polonaise prévoit un visa pour « se former sous une autre forme » que les études, ce qui couvre un cours de langue, puis un titre de séjour pour la formation d'un an au plus. Le cours préparatoire aux études organisé par une université peut, dans les cas prévus par la loi, relever du titre de séjour pour études. Les pages de l'ambassade d'Abuja ne détaillent pas cette catégorie : il faut lui écrire avant de s'inscrire.",
+      "conditions": [
+        "Inscription à un cours, avec les dates et la preuve du paiement.",
+        "Moyens pour le séjour et 2 500 PLN pour le retour.",
+        "Assurance maladie de voyage d'au moins 30 000 EUR.",
+        "Logement prouvé pour toute la durée du visa.",
+        "Moins de 90 jours : visa Schengen (C) demandé à Abuja ; plus de 90 jours : visa national (D)."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "PLN",
+        "detail": "Aucun montant fixe publié pour un cours de langue sur les pages de l'ambassade. Pour le titre de séjour de formation, la loi demande 2 500 PLN pour le retour et des moyens pour vivre ; prévoir au moins le niveau exigé des étudiants (1 010 PLN par mois hors logement).",
+        "source": "https://api.sejm.gov.pl/eli/acts/DU/2019/773/text.pdf"
+      },
+      "frais_visa": {
+        "montant": 200,
+        "devise": "EUR",
+        "detail": "Visa national (D) : 200 EUR. Pour un cours de moins de 90 jours, visa Schengen (C) : 90 EUR. Espèces, en euros, à Abuja.",
+        "source": "https://www.gov.pl/web/nigeria-en/consular-fees"
+      },
+      "autres_frais": [
+        { "libelle": "Frais du cours : fixés par l'école ou l'université", "montant": null, "devise": "PLN", "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa" }
+      ],
+      "delai_jours": {
+        "officiel": 15,
+        "terrain": null,
+        "detail": "Décision du consul en 15 jours, jusqu'à 30 jours. Attente du rendez-vous à Abuja non publiée.",
+        "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa"
+      },
+      "test_langue": "Aucun test exigé par l'ambassade pour un cours de langue. À titre d'exemple, le programme de bourse Banach NAWA exige le niveau B1 en polonais pour son cours préparatoire d'un an.",
+      "etapes": [
+        { "ordre": 1, "titre": "Choisir un cours de polonais", "description": "De préférence un cours préparatoire d'un an dans une université, qui mène aux études. Obtenir une attestation d'inscription avec les dates et le montant payé.", "documents": ["Attestation d'inscription", "Preuve de paiement"], "ou": "Université ou école de langue", "cout": { "montant": null, "devise": "", "source": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies/" } },
+        { "ordre": 2, "titre": "Écrire à l'ambassade d'Abuja", "description": "Demander quelle catégorie e-Konsulat choisir pour un cours de langue et quelles pièces fournir : la page publique ne détaille que les études et le travail.", "documents": ["Attestation d'inscription"], "ou": "abuja.consulate@msz.gov.pl", "cout": { "montant": null, "devise": "", "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa" } },
+        { "ordre": 3, "titre": "Réunir moyens, logement et assurance", "description": "Relevé bancaire des 6 derniers mois, 2 500 PLN pour le retour, logement pour toute la durée du visa, assurance d'au moins 30 000 EUR, réservation de vol aller-retour.", "documents": ["Relevé bancaire", "Logement", "Assurance", "Vol"], "ou": "Chez soi", "cout": { "montant": null, "devise": "", "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa" } },
+        { "ordre": 4, "titre": "S'inscrire sur e-Konsulat et déposer à Abuja", "description": "Prendre rendez-vous, venir avec les originaux et payer en euros en espèces. Retirer la décision en personne ou par mandataire.", "documents": ["Formulaire signé", "Photo", "Passeport", "Pièces ci-dessus"], "ou": "Ambassade de Pologne à Abuja", "cout": { "montant": 200, "devise": "EUR", "source": "https://www.gov.pl/web/nigeria-en/consular-fees" } },
+        { "ordre": 5, "titre": "Demander le titre de séjour de formation", "description": "Pour rester après la fin du visa, demander en ligne sur MOS un titre de séjour temporaire pour formation, accordé pour un an au plus.", "documents": ["Passeport", "Attestation du cours", "Moyens", "Assurance"], "ou": "mos.cudzoziemcy.gov.pl puis voïvodie", "cout": { "montant": null, "devise": "", "source": "https://api.sejm.gov.pl/eli/acts/DU/2025/1079/text.pdf" } }
+      ],
+      "motifs_refus": [
+        "Cours jugé sans rapport avec le parcours ou sans sérieux.",
+        "Moyens ou logement non prouvés.",
+        "Mauvaise catégorie choisie lors de l'inscription e-Konsulat."
+      ],
+      "conseils_terrain": [
+        { "texte": "Le visa D permet aussi de séjourner dans les autres pays Schengen 90 jours sur 180.", "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa" }
+      ],
+      "arnaques": [
+        "Écoles de langue qui vendent une inscription « avec visa garanti » : c'est le consul qui décide, et la loi de 2025 vise justement à mettre fin aux abus du système de visas."
+      ],
+      "sources_officielles": [
+        "https://www.gov.pl/web/nigeria-en/d-type-national-visa",
+        "https://www.gov.pl/web/nigeria-en/consular-fees",
+        "https://api.sejm.gov.pl/eli/acts/DU/2025/1079/text.pdf",
+        "https://api.sejm.gov.pl/eli/acts/DU/2019/773/text.pdf"
+      ]
+    },
+    {
+      "projet": "TOURISME",
+      "nom_visa": "Visa Schengen de court séjour (C), 90 jours au plus sur 180 jours",
+      "resume": "Pour une visite, un voyage d'affaires, une conférence ou une visite de famille de moins de 90 jours. La demande se dépose en personne à l'ambassade de Pologne à Abuja, compétente pour le Cameroun. Les rendez-vous sont ouverts une fois par mois sur e-Konsulat.",
+      "conditions": [
+        "Pologne comme seule destination ou destination principale de l'espace Schengen.",
+        "Passeport délivré il y a moins de 10 ans, valable au moins 3 mois après le départ de l'espace Schengen, avec 2 pages vierges.",
+        "Assurance maladie de voyage d'au moins 30 000 EUR valable dans tout l'espace Schengen.",
+        "Réservation d'hôtel, ou invitation enregistrée à la voïvodie si l'on est logé par un proche.",
+        "Preuves de la situation financière et des attaches au pays (attestation d'employeur, bulletins de salaire, relevés bancaires, biens).",
+        "Voyage d'affaires : invitation de l'entreprise polonaise et documents de l'entreprise camerounaise."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "PLN",
+        "detail": "Aucun montant fixe n'apparaît sur la page de l'ambassade : montrer des moyens suffisants pour le séjour et le retour (relevés bancaires, attestation d'employeur, bulletins de salaire, preuves de biens).",
+        "source": "https://www.gov.pl/web/nigeria/wiza-typu-c"
+      },
+      "frais_visa": {
+        "montant": 90,
+        "devise": "EUR",
+        "detail": "Visa Schengen : 90 EUR, 45 EUR de 6 à 12 ans. Espèces, en euros, à Abuja ; non remboursé.",
+        "source": "https://www.gov.pl/web/nigeria-en/consular-fees"
+      },
+      "autres_frais": [
+        { "libelle": "Demande de réexamen après un refus de visa Schengen", "montant": 90, "devise": "EUR", "source": "https://www.gov.pl/web/nigeria-en/consular-fees" }
+      ],
+      "delai_jours": {
+        "officiel": 15,
+        "terrain": null,
+        "detail": "Décision en 15 jours calendaires, jusqu'à 30 ou 60 jours dans des cas exceptionnels. Les créneaux de rendez-vous sont ouverts le dernier lundi du mois à 9 h 30 (heure locale), selon la page de juin 2025.",
+        "source": "https://www.gov.pl/web/nigeria/wiza-typu-c"
+      },
+      "test_langue": "Aucun.",
+      "etapes": [
+        { "ordre": 1, "titre": "Réunir les justificatifs du voyage", "description": "Réservation d'hôtel ou invitation enregistrée à la voïvodie, réservation de vol aller-retour, assurance de 30 000 EUR, attestation d'employeur avec les jours de congé, relevés bancaires, actes d'état civil.", "documents": ["Passeport", "Hôtel ou invitation", "Vol", "Assurance", "Attestation d'employeur", "Relevés bancaires"], "ou": "Chez soi", "cout": { "montant": null, "devise": "", "source": "https://www.gov.pl/web/nigeria/wiza-typu-c" } },
+        { "ordre": 2, "titre": "Prendre rendez-vous sur e-Konsulat", "description": "Choisir « Visa Schengen – inscrire le formulaire » pour Abuja. Les créneaux sont ouverts le dernier lundi du mois à 9 h 30.", "documents": ["Passeport", "Courriel"], "ou": "En ligne : secure2.e-konsulat.gov.pl", "cout": { "montant": null, "devise": "", "source": "https://www.gov.pl/web/nigeria/wiza-typu-c" } },
+        { "ordre": 3, "titre": "Déposer le dossier à Abuja", "description": "Venir en personne avec le formulaire signé, la photo et les originaux. Payer 90 EUR en espèces. Prise des empreintes si besoin.", "documents": ["Formulaire signé", "Photo 3,5 x 4,5 cm", "Dossier complet"], "ou": "Ambassade de Pologne à Abuja", "cout": { "montant": 90, "devise": "EUR", "source": "https://www.gov.pl/web/nigeria-en/consular-fees" } },
+        { "ordre": 4, "titre": "Retirer la décision", "description": "Retrait entre 13 h 30 et 14 h 30 à la date indiquée, en personne ou par mandataire. En cas de refus, réexamen possible dans les 14 jours.", "documents": ["Reçu"], "ou": "Ambassade de Pologne à Abuja", "cout": { "montant": null, "devise": "", "source": "https://www.gov.pl/web/nigeria/wiza-typu-c" } }
+      ],
+      "motifs_refus": [
+        "But du voyage peu clair ou non prouvé.",
+        "Moyens insuffisants ou attaches au pays faibles.",
+        "Invitation privée non enregistrée à la voïvodie.",
+        "Pas de preuve de résidence dans la circonscription de l'ambassade."
+      ],
+      "conseils_terrain": [
+        { "texte": "Le visa ne garantit pas l'entrée : la décision finale revient aux gardes-frontières polonais.", "source": "https://www.gov.pl/web/nigeria-en/d-type-national-visa" }
+      ],
+      "arnaques": [
+        "Vente de créneaux de rendez-vous : l'ambassade dit qu'aucun agent ne peut en obtenir."
+      ],
+      "sources_officielles": [
+        "https://www.gov.pl/web/nigeria/wiza-typu-c",
+        "https://www.gov.pl/web/nigeria-en/consular-fees"
+      ]
+    }
+  ],
+  "cv": {
+    "format": "CV d'une page, deux au plus, avec lettre de motivation d'une page, dans la langue de l'offre",
+    "regles": [
+      "Longueur : une page A4, deux au plus.",
+      "Contenu : données personnelles, expérience professionnelle, formation, compétences.",
+      "Sous le CV : mention signée de consentement au traitement des données personnelles pour le recrutement (loi du 10 mai 2018 et RGPD).",
+      "Lettre de motivation d'une page, signée à la main, qui explique le choix de l'offre.",
+      "Photo : la page EURES n'en parle pas ; suivre la demande de l'employeur.",
+      "Modèles : plateforme des services publics de l'emploi et Europass."
+    ],
+    "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-poland_en"
+  },
+  "portails_emploi": [
+    { "nom": "ePraca, base publique des offres d'emploi", "url": "https://oferty.praca.gov.pl/portal/strona-glowna", "note": "Offres publiées par les services publics de l'emploi. Pas de filtre pour les candidats étrangers vérifié." },
+    { "nom": "EURES (portail européen de l'emploi)", "url": "https://eures.europa.eu/index_fr", "note": "Offres polonaises diffusées en Europe ; pensé d'abord pour les citoyens européens." },
+    { "nom": "Pracuj.pl", "url": "https://www.pracuj.pl", "note": "Site privé cité par EURES. Pas de filtre permis de travail vérifié." },
+    { "nom": "Registre KRAZ des agences de placement", "url": "https://kraz.praca.gov.pl", "note": "Pas un site d'offres : sert à vérifier qu'une agence est légale avant tout contact." },
+    { "nom": "praca.gov.pl (démarches de l'employeur)", "url": "https://www.praca.gov.pl", "note": "Pas un site d'offres : c'est là que l'employeur dépose la demande de permis de travail." }
+  ],
+  "installation": [
+    { "titre": "Titre de séjour avant la fin du visa", "texte": "Le visa D dure un an au plus. Déposer la demande de titre de séjour en ligne sur le module MOS pendant le séjour légal, puis se présenter à la voïvodie (empreintes) au moins 7 jours après la convocation.", "source": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies/" },
+    { "titre": "Numéro PESEL", "texte": "Obtenir le numéro d'identification PESEL en déclarant son domicile ou en le demandant à la mairie : il sert dans toutes les démarches.", "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-poland_en" },
+    { "titre": "Compte bancaire", "texte": "Un étranger qui travaille pour un employeur en Pologne ou qui reçoit une bourse peut ouvrir un compte, avec une pièce d'identité et une attestation de l'employeur ou de l'université.", "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-poland_en" },
+    { "titre": "Numéro fiscal", "texte": "Demander un numéro d'identification fiscale (NIP) au centre des impôts du lieu de résidence si l'employeur le demande.", "source": "https://eures.europa.eu/living-and-working/living-and-working-conditions/living-and-working-conditions-poland_en" },
+    { "titre": "Assurance maladie", "texte": "L'assurance de voyage d'au moins 30 000 EUR est exigée pour le visa ; la demande de titre de séjour pour études doit ensuite être accompagnée d'une preuve d'assurance maladie.", "source": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies/" }
+  ],
+  "vol_depuis_douala": {
+    "depuis": "Douala",
+    "vers": "Varsovie",
+    "prix_aller_simple_min": 768,
+    "prix_aller_simple_max": null,
+    "devise": "EUR",
+    "compagnies": ["Ethiopian Airlines"],
+    "note": "Relevé le 16/11/2026 : Opodo affiche 768 EUR comme aller simple le moins cher payé par ses clients ces 72 dernières heures (prix moyen d'un aller simple sur 6 mois : 907 EUR) ; GoVoyages affiche 770 EUR (moyenne 895 EUR). Pas de vol direct : au moins une escale. Ethiopian Airlines vend la liaison avec escale à Addis-Abeba ; les autres compagnies n'ont pas été vérifiées.",
+    "source": "https://www.opodo.fr/billets-avion/douala-varsovie/DLA/WAW/"
+  },
+  "points_incertains": [
+    "Le site gov.pl (ambassade d'Abuja) ne répond pas depuis ce poste : ses pages ont été lues dans les archives web.archive.org (visa D en anglais : copie du 08/10/2026 ; tableau des frais : copie du 05/03/2026 ; visa C en polonais : copie du 04/06/2025 ; vidéo-vérification : copie du 21/04/2026). Les pages en ligne aujourd'hui peuvent avoir changé.",
+    "Moyens des étudiants : la page de l'ambassade (copie d'octobre 2026) indique encore 776 PLN par mois, alors que le portail officiel des étrangers (MOS) indique 1 010 PLN par mois, montant du seuil de l'aide sociale depuis 2025 auquel renvoie la loi. Le montant de 1 010 PLN est retenu ; demander confirmation à l'ambassade.",
+    "Aucune page officielle lue ne dit si un autre pays Schengen accepte au Cameroun les demandes de visa C pour la Pologne (la page d'Abuja cite seulement les Pays-Bas pour le Ghana). Dépôt retenu : Abuja.",
+    "Voyage à Abuja : la nécessité d'un visa nigérian pour un Camerounais n'a pas été vérifiée.",
+    "Superlégalisation des diplômes camerounais : la procédure exacte (qui appose la dernière signature) n'est pas décrite sur les pages lues.",
+    "Visa pour un cours de langue (motif « formation sous une autre forme », art. 60 de la loi sur les étrangers) : la catégorie à choisir sur e-Konsulat Abuja n'est pas publiée.",
+    "Délai de délivrance du permis de travail par la voïvodie et durée d'attente du tirage au sort à Abuja : non publiés.",
+    "Frais de fabrication de la carte de séjour : non vérifiés.",
+    "Carte bleue européenne et permis saisonnier : seuils de salaire et pays admis non vérifiés.",
+    "Baromètre des métiers 2026 : prévision des services publics de l'emploi (17 métiers en déficit), pas une liste légale ouvrant un droit au visa.",
+    "Terrain : YouTube bloqué (limite de débit) et contenu Reddit inaccessible depuis ce poste ; seuls les titres de fils Reddit ont pu être lus. Aucun délai réel de Camerounais n'a été trouvé."
+  ]
+}

@@ -453,7 +453,9 @@
     {
       "categorie": "AMBASSADE",
       "nom": "Ambassade d'Allemagne (chancellerie)",
-      "pays_concernes": ["DE"],
+      "pays_concernes": [
+        "DE"
+      ],
       "ville": "Yaoundé",
       "adresse": "Nouvelle Route Bastos, Bastos-Usine, B.P. 1160",
       "latitude": null,
@@ -467,7 +469,9 @@
     {
       "categorie": "AMBASSADE",
       "nom": "Ambassade d'Allemagne, section consulaire et des visas",
-      "pays_concernes": ["DE"],
+      "pays_concernes": [
+        "DE"
+      ],
       "ville": "Yaoundé",
       "adresse": "N° 22, Rue 1069, avenue Charles de Gaulle, en face de la CNPS, Yaoundé 1er",
       "latitude": null,
@@ -481,7 +485,9 @@
     {
       "categorie": "AMBASSADE",
       "nom": "Consul honoraire d'Allemagne à Douala",
-      "pays_concernes": ["DE"],
+      "pays_concernes": [
+        "DE"
+      ],
       "ville": "Douala",
       "adresse": "N° 824, rue Tokoto, Bonapriso",
       "latitude": null,
@@ -495,7 +501,9 @@
     {
       "categorie": "CENTRE_VISA",
       "nom": "VFS Global, centre de visas pour l'Allemagne",
-      "pays_concernes": ["DE"],
+      "pays_concernes": [
+        "DE"
+      ],
       "ville": "Yaoundé",
       "adresse": "4e étage, immeuble Ekang, en face du Palais polyvalent des sports (Warda), rue 4.076",
       "latitude": null,
@@ -509,7 +517,15 @@
     {
       "categorie": "AMBASSADE",
       "nom": "Ambassade de France, section consulaire",
-      "pays_concernes": ["FR", "GR", "LV", "LT", "MT", "DK", "CZ"],
+      "pays_concernes": [
+        "FR",
+        "GR",
+        "LV",
+        "LT",
+        "MT",
+        "DK",
+        "CZ"
+      ],
       "ville": "Yaoundé",
       "adresse": "Plateau Atémengué, B.P. 309",
       "latitude": null,
@@ -523,7 +539,12 @@
     {
       "categorie": "AMBASSADE",
       "nom": "Consulat général de France à Douala",
-      "pays_concernes": ["FR", "SI", "DK", "CZ"],
+      "pays_concernes": [
+        "FR",
+        "SI",
+        "DK",
+        "CZ"
+      ],
       "ville": "Douala",
       "adresse": "Avenue des Cocotiers, Bonanjo, B.P. 869",
       "latitude": null,
@@ -537,7 +558,9 @@
     {
       "categorie": "CENTRE_VISA",
       "nom": "TLScontact France, Yaoundé",
-      "pays_concernes": ["FR"],
+      "pays_concernes": [
+        "FR"
+      ],
       "ville": "Yaoundé",
       "adresse": "Immeuble Icon Platinium, 1er étage, face à l'hôtel Le Diplomate, rue de l'École publique de Bastos",
       "latitude": null,
@@ -551,7 +574,9 @@
     {
       "categorie": "CENTRE_VISA",
       "nom": "TLScontact France, Douala",
-      "pays_concernes": ["FR"],
+      "pays_concernes": [
+        "FR"
+      ],
       "ville": "Douala",
       "adresse": "Douala Grand Mall, rez-de-chaussée, Bonadiwoto, près de l'aéroport international",
       "latitude": null,
@@ -565,7 +590,9 @@
     {
       "categorie": "CENTRE_VISA",
       "nom": "TLScontact France, Garoua (centre temporaire)",
-      "pays_concernes": ["FR"],
+      "pays_concernes": [
+        "FR"
+      ],
       "ville": "Garoua",
       "adresse": "Hôtel Le Ribadou (code plus 899F+28)",
       "latitude": null,
@@ -579,7 +606,9 @@
     {
       "categorie": "CENTRE_VISA",
       "nom": "Campus France Cameroun, espace de Yaoundé",
-      "pays_concernes": ["FR"],
+      "pays_concernes": [
+        "FR"
+      ],
       "ville": "Yaoundé",
       "adresse": "Institut français du Cameroun, 140 avenue du Président Ahmadou Ahidjo",
       "latitude": null,
@@ -593,7 +622,9 @@
     {
       "categorie": "CENTRE_VISA",
       "nom": "Campus France Cameroun, espace de Douala",
-      "pays_concernes": ["FR"],
+      "pays_concernes": [
+        "FR"
+      ],
       "ville": "Douala",
       "adresse": "Institut français du Cameroun, boulevard de la Liberté, Akwa",
       "latitude": null,
@@ -607,7 +638,12 @@
     {
       "categorie": "AMBASSADE",
       "nom": "Ambassade de Belgique",
-      "pays_concernes": ["BE", "LU", "NL", "AT"],
+      "pays_concernes": [
+        "BE",
+        "LU",
+        "NL",
+        "AT"
+      ],
       "ville": "Yaoundé",
       "adresse": "Quartier Nouveau Bastos, Rue 1792, B.P. 816",
       "latitude": 3.8997096,
@@ -621,7 +657,12 @@
     {
       "categorie": "CENTRE_VISA",
       "nom": "TLScontact Belgique, Yaoundé",
-      "pays_concernes": ["BE", "LU", "NL", "AT"],
+      "pays_concernes": [
+        "BE",
+        "LU",
+        "NL",
+        "AT"
+      ],
       "ville": "Yaoundé",
       "adresse": "Immeuble Icon Platinium, 1er étage, face à l'hôtel Le Diplomate, rue de l'École publique de Bastos",
       "latitude": null,
@@ -635,7 +676,10 @@
     {
       "categorie": "CENTRE_VISA",
       "nom": "TLScontact Belgique, Douala",
-      "pays_concernes": ["BE", "LU"],
+      "pays_concernes": [
+        "BE",
+        "LU"
+      ],
       "ville": "Douala",
       "adresse": "Douala Grand Mall, rez-de-chaussée, Bonadiwoto, près de l'aéroport international",
       "latitude": null,
@@ -649,7 +693,10 @@
     {
       "categorie": "LEGALISATION",
       "nom": "TLScontact, légalisation de documents pour la Belgique et le Luxembourg",
-      "pays_concernes": ["BE", "LU"],
+      "pays_concernes": [
+        "BE",
+        "LU"
+      ],
       "ville": "Yaoundé",
       "adresse": "Africa Business Center, 2e étage, bloc B, rue 5, Mvog Fouda Ada, en face de l'état-major des armées",
       "latitude": null,
@@ -663,7 +710,9 @@
     {
       "categorie": "AMBASSADE",
       "nom": "Ambassade d'Italie",
-      "pays_concernes": ["IT"],
+      "pays_concernes": [
+        "IT"
+      ],
       "ville": "Yaoundé",
       "adresse": "Quartier Golf, avenue Rosa Parks",
       "latitude": null,
@@ -677,7 +726,9 @@
     {
       "categorie": "CENTRE_VISA",
       "nom": "BLS International, centre de visas pour l'Italie, Yaoundé",
-      "pays_concernes": ["IT"],
+      "pays_concernes": [
+        "IT"
+      ],
       "ville": "Yaoundé",
       "adresse": "Rez-de-chaussée, Y-Building, Rue 1775, Nouvelle Route Bastos, B.P. 5241",
       "latitude": null,
@@ -691,7 +742,9 @@
     {
       "categorie": "CENTRE_VISA",
       "nom": "BLS International, centre de visas pour l'Italie, Douala",
-      "pays_concernes": ["IT"],
+      "pays_concernes": [
+        "IT"
+      ],
       "ville": "Douala",
       "adresse": "L'Atrium Mall, immeuble Spar, 1er étage, derrière le showroom Delsy, bureaux BT 10-11",
       "latitude": null,
@@ -705,7 +758,9 @@
     {
       "categorie": "AMBASSADE",
       "nom": "Haut-commissariat du Royaume-Uni",
-      "pays_concernes": ["GB"],
+      "pays_concernes": [
+        "GB"
+      ],
       "ville": "Yaoundé",
       "adresse": "Avenue Winston Churchill, B.P. 547",
       "latitude": null,
@@ -719,7 +774,9 @@
     {
       "categorie": "CENTRE_VISA",
       "nom": "VFS Global, centre de visas du Royaume-Uni (empreintes et dépôt)",
-      "pays_concernes": ["GB"],
+      "pays_concernes": [
+        "GB"
+      ],
       "ville": "Yaoundé",
       "adresse": "4e étage, immeuble Ekang, en face du Palais polyvalent des sports (Warda), rue 4.076",
       "latitude": null,
@@ -733,7 +790,9 @@
     {
       "categorie": "AMBASSADE",
       "nom": "Haut-commissariat du Canada",
-      "pays_concernes": ["CA"],
+      "pays_concernes": [
+        "CA"
+      ],
       "ville": "Yaoundé",
       "adresse": "607, rue 1792, immeuble Les Colonnades, Nouveau Bastos, C.P. 572",
       "latitude": null,
@@ -747,7 +806,9 @@
     {
       "categorie": "CENTRE_VISA",
       "nom": "Centre de réception des demandes de visa du Canada (VFS Global avec l'OIM), empreintes",
-      "pays_concernes": ["CA"],
+      "pays_concernes": [
+        "CA"
+      ],
       "ville": "Yaoundé",
       "adresse": "Immeuble Jimmy (locaux de l'OIM), rue Ceper, en face de l'hôtel Yaahot",
       "latitude": null,
@@ -761,7 +822,9 @@
     {
       "categorie": "AMBASSADE",
       "nom": "Ambassade de Turquie",
-      "pays_concernes": ["TR"],
+      "pays_concernes": [
+        "TR"
+      ],
       "ville": "Yaoundé",
       "adresse": "Boulevard de l'URSS 1782, Bastos, B.P. 35155",
       "latitude": 3.89167,
@@ -775,7 +838,9 @@
     {
       "categorie": "AMBASSADE",
       "nom": "Ambassade de Chine, service consulaire",
-      "pays_concernes": ["CN"],
+      "pays_concernes": [
+        "CN"
+      ],
       "ville": "Yaoundé",
       "adresse": "",
       "latitude": null,
@@ -789,7 +854,9 @@
     {
       "categorie": "CENTRE_VISA",
       "nom": "Centre de visas pour la Chine",
-      "pays_concernes": ["CN"],
+      "pays_concernes": [
+        "CN"
+      ],
       "ville": "Yaoundé",
       "adresse": "C102, ICON Residences & Offices, Bastos",
       "latitude": null,
@@ -803,7 +870,9 @@
     {
       "categorie": "AMBASSADE",
       "nom": "Consulat honoraire d'Australie",
-      "pays_concernes": ["AU"],
+      "pays_concernes": [
+        "AU"
+      ],
       "ville": "Yaoundé",
       "adresse": "Les Manguiers, BAT Compound, Bastos, B.P. 7063",
       "latitude": null,
@@ -817,7 +886,12 @@
     {
       "categorie": "MEDECIN",
       "nom": "OIM, centre d'évaluation de santé pour la migration (MHAC) de Yaoundé",
-      "pays_concernes": ["CA", "AU", "NZ", "GB"],
+      "pays_concernes": [
+        "CA",
+        "AU",
+        "NZ",
+        "GB"
+      ],
       "ville": "Yaoundé",
       "adresse": "Carrefour Golf, avenue Rosa Parks, bâtiment rose en face de l'ambassade des États-Unis, B.P. 13891",
       "latitude": null,
@@ -831,7 +905,11 @@
     {
       "categorie": "MEDECIN",
       "nom": "OIM, centre d'évaluation de santé pour la migration (MHAC) de Douala",
-      "pays_concernes": ["CA", "AU", "NZ"],
+      "pays_concernes": [
+        "CA",
+        "AU",
+        "NZ"
+      ],
       "ville": "Douala",
       "adresse": "Bonapriso, rue Koloko, immeuble 291, à gauche de la clinique du Dr Titalom, avant l'entrée du lycée Mongo",
       "latitude": null,
@@ -1055,7 +1133,9 @@
     {
       "categorie": "LEGALISATION",
       "nom": "Direction de la police judiciaire (certificat de police pour le Canada)",
-      "pays_concernes": ["CA"],
+      "pays_concernes": [
+        "CA"
+      ],
       "ville": "Yaoundé",
       "adresse": "Elig-Essono",
       "latitude": null,
@@ -1069,7 +1149,9 @@
     {
       "categorie": "TEST_LANGUE",
       "nom": "Goethe-Institut Kamerun",
-      "pays_concernes": ["DE"],
+      "pays_concernes": [
+        "DE"
+      ],
       "ville": "Yaoundé",
       "adresse": "Bastos, rue Joseph Mballa Eloumden, B.P. 1067",
       "latitude": null,
@@ -1083,7 +1165,11 @@
     {
       "categorie": "TEST_LANGUE",
       "nom": "British Council, IELTS (centre de Yaoundé)",
-      "pays_concernes": ["GB", "CA", "AU"],
+      "pays_concernes": [
+        "GB",
+        "CA",
+        "AU"
+      ],
       "ville": "Yaoundé",
       "adresse": "",
       "latitude": null,
@@ -1097,7 +1183,11 @@
     {
       "categorie": "TEST_LANGUE",
       "nom": "British Council, IELTS (centre de Douala)",
-      "pays_concernes": ["GB", "CA", "AU"],
+      "pays_concernes": [
+        "GB",
+        "CA",
+        "AU"
+      ],
       "ville": "Douala",
       "adresse": "",
       "latitude": null,
@@ -1111,7 +1201,10 @@
     {
       "categorie": "TEST_LANGUE",
       "nom": "Institut français du Cameroun, Yaoundé (TCF, TEF)",
-      "pays_concernes": ["FR", "CA"],
+      "pays_concernes": [
+        "FR",
+        "CA"
+      ],
       "ville": "Yaoundé",
       "adresse": "140 avenue du Président Ahmadou Ahidjo",
       "latitude": null,
@@ -1125,7 +1218,10 @@
     {
       "categorie": "TEST_LANGUE",
       "nom": "Institut français du Cameroun, Douala (TCF, TEF)",
-      "pays_concernes": ["FR", "CA"],
+      "pays_concernes": [
+        "FR",
+        "CA"
+      ],
       "ville": "Douala",
       "adresse": "Boulevard de la Liberté, Akwa",
       "latitude": null,
@@ -1139,7 +1235,9 @@
     {
       "categorie": "TEST_LANGUE",
       "nom": "Institut Confucius (Université de Yaoundé II)",
-      "pays_concernes": ["CN"],
+      "pays_concernes": [
+        "CN"
+      ],
       "ville": "Yaoundé",
       "adresse": "",
       "latitude": null,
@@ -1153,7 +1251,9 @@
     {
       "categorie": "TRADUCTEUR",
       "nom": "DONGHOU Louis Bosco (italien, liste de l'ambassade d'Italie)",
-      "pays_concernes": ["IT"],
+      "pays_concernes": [
+        "IT"
+      ],
       "ville": "Yaoundé",
       "adresse": "",
       "latitude": null,
@@ -1167,7 +1267,9 @@
     {
       "categorie": "TRADUCTEUR",
       "nom": "GATTOBIGIO Giada (italien, liste de l'ambassade d'Italie)",
-      "pays_concernes": ["IT"],
+      "pays_concernes": [
+        "IT"
+      ],
       "ville": "Yaoundé",
       "adresse": "",
       "latitude": null,
@@ -1181,7 +1283,9 @@
     {
       "categorie": "TRADUCTEUR",
       "nom": "KOUAM NGOCKA Valérie Joelle (italien, liste de l'ambassade d'Italie)",
-      "pays_concernes": ["IT"],
+      "pays_concernes": [
+        "IT"
+      ],
       "ville": "Yaoundé",
       "adresse": "",
       "latitude": null,
@@ -1195,7 +1299,9 @@
     {
       "categorie": "TRADUCTEUR",
       "nom": "KUITCHE TALE Gilles (italien, liste de l'ambassade d'Italie)",
-      "pays_concernes": ["IT"],
+      "pays_concernes": [
+        "IT"
+      ],
       "ville": "Yaoundé",
       "adresse": "",
       "latitude": null,
@@ -1209,7 +1315,9 @@
     {
       "categorie": "TRADUCTEUR",
       "nom": "MAZOUA MEGNI TCHIO Vicky (italien, liste de l'ambassade d'Italie)",
-      "pays_concernes": ["IT"],
+      "pays_concernes": [
+        "IT"
+      ],
       "ville": "Douala",
       "adresse": "",
       "latitude": null,
@@ -1223,7 +1331,9 @@
     {
       "categorie": "TRADUCTEUR",
       "nom": "VECCHIONE Marisa (liste de l'ambassade d'Italie, français seulement)",
-      "pays_concernes": ["IT"],
+      "pays_concernes": [
+        "IT"
+      ],
       "ville": "Douala",
       "adresse": "",
       "latitude": null,
@@ -1242,7 +1352,12 @@
       "prix_aller_simple_min": 416,
       "prix_aller_simple_max": null,
       "devise": "EUR",
-      "compagnies": ["Air France", "Brussels Airlines", "Royal Air Maroc", "Turkish Airlines"],
+      "compagnies": [
+        "Air France",
+        "Brussels Airlines",
+        "Royal Air Maroc",
+        "Turkish Airlines"
+      ],
       "source": "https://www.momondo.fr/vols/douala/aeroport-de-paris-charles-de-gaulle-cdg",
       "note": "Estimation. Douala vers Paris-Charles-de-Gaulle : prix d'appel « dès 416 euros » affiché par le comparateur le 15 novembre 2026 (431 euros vers Orly), dates de vol non précisées. Les billets avec escale (Bruxelles, Casablanca, Istanbul) sont souvent moins chers que le vol direct."
     },
@@ -1252,7 +1367,9 @@
       "prix_aller_simple_min": 412,
       "prix_aller_simple_max": 422,
       "devise": "EUR",
-      "compagnies": ["Brussels Airlines"],
+      "compagnies": [
+        "Brussels Airlines"
+      ],
       "source": "https://www.skyscanner.ie/routes/dla/bru/douala-to-brussels-international.html",
       "note": "Estimation. Douala vers Bruxelles : prix les plus bas d'un aller simple relevés par le comparateur sur deux pages (412 et 422 euros), novembre 2026. Les titres des pages affichent 591 à 593 euros."
     },
@@ -1282,7 +1399,11 @@
       "prix_aller_simple_min": 569,
       "prix_aller_simple_max": 582.62,
       "devise": "EUR",
-      "compagnies": ["EgyptAir", "Ethiopian Airlines", "Royal Air Maroc"],
+      "compagnies": [
+        "EgyptAir",
+        "Ethiopian Airlines",
+        "Royal Air Maroc"
+      ],
       "source": "https://www.skyscanner.ie/routes/dla/rome/douala-to-rome.html",
       "note": "Estimation. Douala vers Rome : deux relevés du prix le plus bas (569 euros pour le 26 décembre 2026 sur Skyscanner ; 582,62 euros avec EgyptAir sur Obilet en avril 2026). Expedia affiche dès 424 dollars. Vers Milan : 671,85 euros (Obilet, juillet 2026). Pas de vol direct."
     },
@@ -1292,7 +1413,12 @@
       "prix_aller_simple_min": 279,
       "prix_aller_simple_max": 368,
       "devise": "GBP",
-      "compagnies": ["Royal Air Maroc", "Brussels Airlines", "Turkish Airlines", "Kenya Airways"],
+      "compagnies": [
+        "Royal Air Maroc",
+        "Brussels Airlines",
+        "Turkish Airlines",
+        "Kenya Airways"
+      ],
       "source": "https://www.cheapflights.co.uk/flights/Heathrow/Douala",
       "note": "Estimation. Douala vers Londres : de 279 livres (Royal Air Maroc, Cheapflights) à 368 livres (Kenya Airways avec 2 escales, Kayak), relevés de novembre 2026. Entre les deux : 303 livres (Momondo), 310 livres (Brussels Airlines), 349 livres (Turkish Airlines). Pas de vol direct."
     },
@@ -1302,7 +1428,11 @@
       "prix_aller_simple_min": 666,
       "prix_aller_simple_max": 1038,
       "devise": "EUR",
-      "compagnies": ["Air Transat", "Turkish Airlines", "Royal Air Maroc"],
+      "compagnies": [
+        "Air Transat",
+        "Turkish Airlines",
+        "Royal Air Maroc"
+      ],
       "source": "https://www.skyscanner.ie/routes/dla/yyz/douala-to-toronto-pearson-international.html",
       "note": "Estimation. Douala vers Toronto : aller simple le plus bas à 666 euros (Skyscanner). Douala vers Montréal : la page du même comparateur affiche 1 038 euros en titre, sans préciser le type de billet ; Kiwi affiche dès 637 livres. Pas de vol direct : escale à Istanbul, Paris ou Casablanca."
     },
@@ -1312,7 +1442,10 @@
       "prix_aller_simple_min": 1467,
       "prix_aller_simple_max": 2227,
       "devise": "EUR",
-      "compagnies": ["Turkish Airlines", "Ethiopian Airlines"],
+      "compagnies": [
+        "Turkish Airlines",
+        "Ethiopian Airlines"
+      ],
       "source": "https://www.skyscanner.ie/routes/dla/syd/douala-to-sydney.html",
       "note": "Estimation fragile. Titres des pages du comparateur : 1 467 euros vers Sydney, 2 227 euros vers Melbourne (une escale ou plus), sans préciser toujours aller simple. Expedia affiche 873 dollars vers Sydney mais se contredit sur la même page."
     },
@@ -1322,7 +1455,11 @@
       "prix_aller_simple_min": 436,
       "prix_aller_simple_max": 720,
       "devise": "EUR",
-      "compagnies": ["Turkish Airlines", "Ethiopian Airlines", "EgyptAir"],
+      "compagnies": [
+        "Turkish Airlines",
+        "Ethiopian Airlines",
+        "EgyptAir"
+      ],
       "source": "https://www.skyscanner.ie/routes/dla/ista/douala-to-istanbul.html",
       "note": "Estimation. Douala vers Istanbul : aller simple dès 436 euros ; les titres des pages vont de 562 à 720 euros selon l'aéroport. Farecompare donne une moyenne de 690 dollars. Turkish Airlines relie Douala à Istanbul en vol direct."
     },
@@ -1332,9 +1469,147 @@
       "prix_aller_simple_min": 585,
       "prix_aller_simple_max": 1643,
       "devise": "USD",
-      "compagnies": ["EgyptAir", "Ethiopian Airlines", "Qatar Airways"],
+      "compagnies": [
+        "EgyptAir",
+        "Ethiopian Airlines",
+        "Qatar Airways"
+      ],
       "source": "https://expedia.com/lp/flights/dla/can/douala-to-guangzhou",
       "note": "Estimation fragile. Douala vers Guangzhou : dès 585 dollars l'aller simple sur Expedia (recherches des 7 derniers jours), mais dès 1 643 dollars sur Jetcost. Aucun prix fiable trouvé vers Pékin. Pas de vol direct."
+    },
+    {
+      "destination": "PT",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 466,
+      "prix_aller_simple_max": null,
+      "devise": "EUR",
+      "compagnies": [
+        "Royal Air Maroc",
+        "Air Europa"
+      ],
+      "source": "https://www.govoyages.com/vols/douala-lisbonne/DLA/LIS",
+      "note": "Vers Lisbonne. Estimation relevée le 16/11/2026 sur GO Voyages : aller simple dès 466 EUR (semaine du 28 décembre). Royal Air Maroc à l'aller, Air Europa au retour ; les escales ne sont pas détaillées, à vérifier à la réservation."
+    },
+    {
+      "destination": "ES",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 364,
+      "prix_aller_simple_max": null,
+      "devise": "EUR",
+      "compagnies": [
+        "Royal Air Maroc",
+        "Ethiopian Airlines"
+      ],
+      "source": "https://www.govoyages.com/vols/douala-madrid/DLA/MAD",
+      "note": "Vers Madrid. Estimation relevée le 16/11/2026 sur GO Voyages : aller simple dès 364 EUR (semaine du 23 au 29 novembre), avec Royal Air Maroc ou Ethiopian Airlines. Certains prix sont réservés aux membres « Prime ». Vérifier les escales à la réservation."
+    },
+    {
+      "destination": "CH",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 496,
+      "prix_aller_simple_max": 651,
+      "devise": "EUR",
+      "compagnies": [
+        "Royal Air Maroc",
+        "Egyptair",
+        "Qatar Airways"
+      ],
+      "source": "https://www.kayak.fr/vols/Douala-DLA/Geneve-Aeroport-de-Geneve-Cointrin-GVA",
+      "note": "Vers Genève. Relevé KAYAK du 16/11/2026 : aller simple le moins cher à 496 EUR (départ le 17 janvier), prix habituels entre 502 et 651 EUR. Aucun vol direct : au moins une escale."
+    },
+    {
+      "destination": "NL",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 500,
+      "prix_aller_simple_max": null,
+      "devise": "EUR",
+      "compagnies": [
+        "Royal Air Maroc",
+        "Air France",
+        "Turkish Airlines",
+        "Egyptair"
+      ],
+      "source": "https://www.govoyages.com/vols/douala-amsterdam/DLA/AMS/",
+      "note": "Vers Amsterdam. Relevé GoVoyages du 16/11/2026 : aller simple le moins cher à 500 EUR ; prix moyen d'un aller simple sur 6 mois : 848 EUR. Vérifier les escales au moment de réserver."
+    },
+    {
+      "destination": "PL",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 768,
+      "prix_aller_simple_max": null,
+      "devise": "EUR",
+      "compagnies": [
+        "Ethiopian Airlines"
+      ],
+      "source": "https://www.opodo.fr/billets-avion/douala-varsovie/DLA/WAW/",
+      "note": "Vers Varsovie. Relevé Opodo du 16/11/2026 : aller simple le moins cher à 768 EUR (prix moyen sur 6 mois : 907 EUR). Pas de vol direct : Ethiopian Airlines passe par Addis-Abeba."
+    },
+    {
+      "destination": "IE",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 692,
+      "prix_aller_simple_max": null,
+      "devise": "EUR",
+      "compagnies": [
+        "Ethiopian Airlines"
+      ],
+      "source": "https://www.opodo.fr/billets-avion/douala-dublin/DLA/DUB/",
+      "note": "Vers Dublin. Relevé Opodo du 16/11/2026 : aller simple le moins cher à 692 EUR (prix moyen sur 6 mois : 904 EUR). Pas de vol direct : au moins une escale (Ethiopian Airlines)."
+    },
+    {
+      "destination": "RU",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 579,
+      "prix_aller_simple_max": null,
+      "devise": "EUR",
+      "compagnies": [
+        "EgyptAir",
+        "Turkish Airlines",
+        "Ethiopian Airlines"
+      ],
+      "source": "https://www.google.com/travel/flights/flights-from-douala-to-moscow.html",
+      "note": "Vers Moscou. Relevé Google Flights du 16/11/2026 : aller simple dès 579 EUR avec EgyptAir (départ le 15 janvier 2027), sans vol direct. Une carte bancaire camerounaise ne marche pas en Russie : acheter l'aller-retour avant de partir."
+    },
+    {
+      "destination": "MA",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 532,
+      "prix_aller_simple_max": null,
+      "devise": "EUR",
+      "compagnies": [
+        "Royal Air Maroc",
+        "EgyptAir",
+        "Turkish Airlines"
+      ],
+      "source": "https://www.kayak.fr/flight-routes/Douala-DLA/Casablanca-CMN",
+      "note": "Vers Casablanca. Relevé KAYAK du 16/11/2026 : aller simple dès 532 EUR avec EgyptAir (départ le 24/11). Royal Air Maroc est la seule compagnie en vol direct (7 vols par semaine, environ 5 h 30)."
+    },
+    {
+      "destination": "AE",
+      "depuis": "Douala",
+      "prix_aller_simple_min": 517,
+      "prix_aller_simple_max": 530,
+      "devise": "EUR",
+      "compagnies": [
+        "Royal Air Maroc",
+        "EgyptAir",
+        "Turkish Airlines",
+        "Ethiopian Airlines"
+      ],
+      "source": "https://www.momondo.fr/vols/douala/dubai",
+      "note": "Vers Dubaï. Relevé du 16/11/2026 : aller simple dès 517 EUR avec Royal Air Maroc (escale à Casablanca) et 530 EUR avec EgyptAir (escale au Caire). Pas de vol direct."
+    },
+    {
+      "destination": "JP",
+      "depuis": "Douala",
+      "prix_aller_simple_min": null,
+      "prix_aller_simple_max": null,
+      "devise": "JPY",
+      "compagnies": [
+        "Turkish Airlines"
+      ],
+      "source": "https://www.kayak.co.jp/フライト/ドゥアラ-Douala-DLA/東京-成田国際空港-NRT",
+      "note": "Vers Tokyo. Aucun prix d'aller simple publié le 16/11/2026. Seul relevé KAYAK : aller-retour dès 239 671 yens (Turkish Airlines, deux escales, environ 24 heures de trajet). Pas de vol direct."
     }
   ],
   "points_incertains": [

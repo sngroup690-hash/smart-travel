@@ -70,9 +70,9 @@ function propre(code, d, alertes) {
     .map((b) => ({ nom: texte(b?.nom, 120), organisme: texte(b?.organisme, 120), niveaux: liste(b?.niveaux).map((n) => texte(n, 20)).filter(Boolean), couvre: texte(b?.couvre, 400), periode: texte(b?.periode, 200), url: lien(b?.url) }))
     .filter((b) => b.nom && b.url);
   const prudence = liste(d.prudence).map((p) => texte(p, 500)).filter(Boolean);
-  // Une porte fermée en ce moment s'annonce en haut de la page : texte « alerte » du fichier, sinon la mise en garde qui le dit.
+  // Une porte fermée ou un danger réel s'annonce en haut de la page : texte « alerte » du fichier, sinon la mise en garde qui le dit.
   const alerte = texte(d.alerte, 400) || prudence.find((p) => /^(porte ferm[ée]e|visas? (longs? )?ferm[ée]s|ferm[ée]|suspendu)/i.test(p)) || "";
-  if (alerte) alertes.push(`(info) bandeau « porte fermée » : ${alerte.slice(0, 90)}`);
+  if (alerte) alertes.push(`(info) bandeau d'avertissement : ${alerte.slice(0, 90)}`);
   return {
     ville_phare: texte(d.ville_phare, 60),
     alerte,

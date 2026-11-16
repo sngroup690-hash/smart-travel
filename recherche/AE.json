@@ -1,0 +1,538 @@
+{
+  "code": "AE",
+  "nom": "Émirats arabes unis",
+  "verifie_le": "2026-11-16",
+  "devise": "AED",
+  "vol_depuis_douala": {
+    "depuis": "Douala",
+    "vers": "Dubaï",
+    "prix_aller_simple_min": 517,
+    "prix_aller_simple_max": 530,
+    "devise": "EUR",
+    "compagnies": ["Royal Air Maroc", "EgyptAir", "Turkish Airlines", "Ethiopian Airlines"],
+    "note": "Estimation. Douala vers Dubaï : aller simple le moins cher vu par un utilisateur du comparateur dans les 72 dernières heures, relevé le 16 novembre 2026 : 517 euros avec Royal Air Maroc (escale à Casablanca, départ le 30 novembre) et 530 euros avec EgyptAir (escale au Caire). Kayak affiche le même jour un aller simple dès 580 dollars (EgyptAir, une escale), prix habituels 539 à 650 dollars. Pas de vol direct : au moins une escale (Casablanca, Le Caire, Istanbul ou Addis-Abeba).",
+    "source": "https://www.momondo.fr/vols/douala/dubai"
+  },
+  "parcours": [
+    {
+      "projet": "ETUDES",
+      "nom_visa": "Visa de résidence pour études, demandé par l'université aux Émirats",
+      "resume": "Pour un étudiant admis dans une université ou un établissement agréé aux Émirats. Il n'y a pas de visa à demander dans une ambassade : c'est l'université qui dépose la demande auprès des autorités d'immigration (ICP, ou GDRFA à Dubaï), puis l'étudiant entre avec un permis d'entrée électronique et termine sa résidence sur place. Les études sont chères sans bourse (exemple officiel : 45 000 dollars par an de frais de scolarité en licence à l'université MBZUAI), mais des bourses publiques existent (Khalifa University, Université des Émirats, MBZUAI). Après le diplôme, l'étudiant peut rester 180 jours. Attention : depuis septembre 2025, des articles annoncent une suspension des nouveaux visas pour les Camerounais, sans texte officiel publié (voir points incertains).",
+      "conditions": [
+        "Être admis dans une université, un institut ou un centre de recherche agréé aux Émirats qui accepte de parrainer le visa.",
+        "Certificat de l'université indiquant l'inscription et la durée des études.",
+        "Passeport valable au moins 6 mois.",
+        "Assurance maladie valable aux Émirats.",
+        "Diplômes et relevés de notes traduits en anglais quand l'université le demande (c'est le cas à MBZUAI : original et traduction officielle).",
+        "Documents camerounais légalisés par la mission des Émirats compétente pour le Cameroun quand l'université ou l'administration l'exige (l'ambassade des Émirats pour le Cameroun est installée à Abuja)."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "AED",
+        "detail": "Aucun montant fixe n'est publié par les autorités pour le visa étudiant. C'est l'université qui parraine l'étudiant et qui fixe ce qu'elle exige (paiement des frais de scolarité, garantie, preuve de bourse).",
+        "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/residence-visa-for-studying-in-the-uae"
+      },
+      "frais_visa": {
+        "montant": null,
+        "devise": "AED",
+        "detail": "Pas de tarif unique publié pour l'étudiant. La page officielle du permis de résidence (ICP) affiche 100 AED de frais de demande, 100 AED par année de résidence et 100 AED de frais de services en ligne, mais sans dire clairement quelle ligne s'applique aux étudiants. Les universités facturent souvent leurs propres frais de dossier. À Khalifa University, les frais de visa sont pris en charge pour les étudiants étrangers à plein temps.",
+        "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64"
+      },
+      "autres_frais": [
+        { "libelle": "Frais de candidature à MBZUAI (payés après l'examen de sélection)", "montant": 200, "devise": "AED", "source": "https://mbzuai.ac.ae/admissions/" },
+        { "libelle": "Frais de scolarité en licence à MBZUAI, par an (couverts par la bourse pour la rentrée d'automne 2027)", "montant": 45000, "devise": "USD", "source": "https://mbzuai.ac.ae/admissions/" },
+        { "libelle": "Amende par jour de dépassement du séjour autorisé", "montant": 50, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64" }
+      ],
+      "delai_jours": {
+        "officiel": 2,
+        "terrain": null,
+        "detail": "L'ICP annonce 2 jours pour délivrer le permis d'entrée et 2 jours pour le permis de résidence, une fois le dossier complet déposé par l'université. Il faut entrer aux Émirats dans les 60 jours qui suivent la délivrance du permis d'entrée, puis terminer la résidence dans les 60 jours après l'arrivée. Le délai d'admission dépend de chaque université.",
+        "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60"
+      },
+      "test_langue": "Aucun test n'est imposé par la loi pour le visa. Chaque université fixe ses exigences ; la plupart des programmes cités ici sont en anglais et demandent une preuve du niveau d'anglais (voir la page du programme). MBZUAI fait passer un examen de sélection en ligne avant la candidature.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir l'université et le financement",
+          "description": "Viser d'abord les établissements publics qui offrent des bourses aux étrangers : Khalifa University (master et doctorat), Université des Émirats (doctorat), MBZUAI (licence en intelligence artificielle, frais couverts pour la rentrée 2027). Vérifier sur la page du programme la langue des cours, les dates limites et ce que la bourse couvre.",
+          "documents": ["Relevés de notes", "Diplômes"],
+          "ou": "En ligne, depuis le Cameroun",
+          "cout": { "montant": 0, "devise": "AED", "source": "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Faire traduire et légaliser ses diplômes",
+          "description": "Faire traduire en anglais les relevés et diplômes, puis les faire légaliser si l'université le demande. Pour un document délivré hors des Émirats, la légalisation passe par la mission des Émirats compétente (pour le Cameroun : l'ambassade à Abuja, accréditée sans résidence) ; s'il n'y a pas de mission dans le pays, le ministère des Affaires étrangères demande de le contacter.",
+          "documents": ["Diplômes originaux", "Relevés de notes", "Traductions en anglais"],
+          "ou": "Cameroun, puis ambassade des Émirats à Abuja ou en ligne sur le site du ministère des Affaires étrangères des Émirats",
+          "cout": { "montant": null, "devise": "AED", "source": "https://www.mofa.gov.ae/en/Services/Attestation" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Déposer sa candidature en ligne",
+          "description": "Remplir la candidature sur le site de l'université. À MBZUAI, il faut d'abord réussir un examen de sélection en ligne, puis payer 200 AED de frais de candidature. Les candidats présélectionnés passent un entretien en ligne.",
+          "documents": ["Passeport", "Relevés traduits", "Lettres de recommandation si demandées"],
+          "ou": "En ligne",
+          "cout": { "montant": 200, "devise": "AED", "source": "https://mbzuai.ac.ae/admissions/" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Recevoir l'admission et la bourse",
+          "description": "À Khalifa University, la bourse est étudiée en même temps que l'admission, sans dossier séparé : chaque admis est classé dans un niveau de bourse (Tier). Les places sont limitées et remplir les conditions ne garantit pas la bourse.",
+          "documents": ["Lettre d'admission", "Lettre d'attribution de bourse"],
+          "ou": "En ligne",
+          "cout": { "montant": 0, "devise": "AED", "source": "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Laisser l'université demander le permis d'entrée",
+          "description": "L'université dépose la demande de visa d'études auprès de l'ICP (ou de la GDRFA à Dubaï). L'étudiant envoie son passeport, sa photo et son assurance maladie. Le permis d'entrée est électronique.",
+          "documents": ["Copie du passeport valable au moins 6 mois", "Photo", "Certificat d'inscription de l'université", "Assurance maladie valable aux Émirats"],
+          "ou": "Démarche faite par l'université aux Émirats",
+          "cout": { "montant": null, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Voyager avec le permis d'entrée",
+          "description": "Entrer aux Émirats dans les 60 jours qui suivent la délivrance du permis d'entrée, sinon il est annulé ou doit être prolongé.",
+          "documents": ["Permis d'entrée imprimé", "Passeport", "Billet d'avion"],
+          "ou": "Aéroport de Douala ou de Yaoundé",
+          "cout": { "montant": null, "devise": "EUR", "source": "https://www.momondo.fr/vols/douala/dubai" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Terminer la résidence dans les 60 jours",
+          "description": "Après l'arrivée, l'université fait faire la visite médicale, la prise d'empreintes et la carte d'identité émiratie, puis le permis de résidence. Le séjour ne doit pas dépasser 60 jours avant la fin de ces démarches, sinon des amendes s'appliquent.",
+          "documents": ["Passeport", "Photo", "Certificat d'inscription"],
+          "ou": "Centres de l'ICP ou de la GDRFA, avec l'université",
+          "cout": { "montant": null, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Garder son statut en règle jusqu'au diplôme",
+          "description": "La durée de résidence suit celle du programme. Après la fin des études, l'étudiant peut rester 180 jours. Chaque jour de dépassement coûte 50 AED d'amende.",
+          "documents": ["Carte d'identité émiratie", "Permis de résidence"],
+          "ou": "Émirats arabes unis",
+          "cout": { "montant": 0, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64" }
+        }
+      ],
+      "motifs_refus": [
+        "Passeport valable moins de 6 mois.",
+        "Pas d'assurance maladie valable aux Émirats.",
+        "Diplômes non traduits ou non légalisés quand l'université les exige.",
+        "Établissement non agréé, qui ne peut pas parrainer de visa.",
+        "Nationalité concernée par les restrictions signalées depuis septembre 2025 (non confirmées officiellement : vérifier avant de payer)."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Selon une note interne d'une zone franche de Sharjah partagée en avril 2026, l'ICP exige désormais un certificat de bonne conduite (casier judiciaire du pays d'origine) pour tout nouveau permis d'entrée demandé pour un Camerounais dans les émirats du Nord. Prévoir le casier judiciaire récent dans tous les cas.",
+          "source": "https://www.reddit.com/r/SmallBusinessUAE/comments/1saic88/uae_icp_police_clearance_mandatory_for_entry/"
+        },
+        {
+          "texte": "À Khalifa University, la bourse couvre aussi le billet d'avion d'arrivée et de départ et les frais de visa pour les étudiants étrangers à plein temps : le demander par écrit avant d'accepter l'offre.",
+          "source": "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students"
+        }
+      ],
+      "arnaques": [
+        "Agent qui vend « admission + visa étudiant » contre paiement : c'est l'université elle-même qui demande le visa, sans intermédiaire payant.",
+        "Faux visa touristique présenté comme un visa d'études ou de travail : entrer avec un visa de visite ne permet ni d'étudier ni de travailler.",
+        "Le portail officiel des Émirats conseille de ne rien payer et de n'envoyer aucun document officiel tant qu'on n'est pas sûr que l'agence est réelle, et de faire vérifier par l'ambassade des Émirats."
+      ],
+      "sources_officielles": [
+        "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/residence-visa-for-studying-in-the-uae",
+        "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60",
+        "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64",
+        "https://www.mofa.gov.ae/en/Services/Attestation",
+        "https://mbzuai.ac.ae/admissions/",
+        "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students",
+        "https://www.uaeu.ac.ae/en/cgs/phd_scholarship_all.shtml"
+      ]
+    },
+    {
+      "projet": "TRAVAIL",
+      "nom_visa": "Permis de travail du ministère des Ressources humaines (MOHRE), puis permis d'entrée et visa de résidence pour travail de 2 ans, tous demandés par l'employeur",
+      "resume": "Il faut un employeur établi aux Émirats. C'est lui qui demande le permis de travail au MOHRE, puis le permis d'entrée et la résidence de 2 ans (renouvelable). La loi met à sa charge les frais de recrutement, de voyage et de résidence : le travailleur ne doit rien payer. Autre voie : le visa de visite pour chercher un emploi (60, 90 ou 120 jours, sans parrain), réservé aux titulaires d'une licence classés dans les niveaux 1 à 3 du MOHRE ou diplômés depuis moins de 2 ans d'une des 500 meilleures universités du monde, ce qui est difficile à prouver pour la plupart des diplômés camerounais. Il existe aussi un visa vert pour travailleurs qualifiés et indépendants. Aucun salaire minimum général n'est publié sur les pages officielles lues : seul le seuil de 4 000 AED par mois sert à classer un emploi comme qualifié. Prudence : des articles annoncent depuis septembre 2025 une suspension des nouveaux visas de travail pour les Camerounais, démentie par le consulat du Cameroun à Dubaï et jamais publiée officiellement.",
+      "conditions": [
+        "Offre d'emploi d'un établissement aux Émirats dont la licence commerciale est valide ; le métier doit correspondre à l'activité de l'entreprise.",
+        "Avoir au moins 18 ans.",
+        "Pour un métier réglementé, remplir les conditions de la licence d'exercice prévue par la loi.",
+        "Pour être classé travailleur qualifié : niveau professionnel 1 à 5 du MOHRE, diplôme supérieur au baccalauréat légalisé par les autorités compétentes et salaire mensuel d'au moins 4 000 AED (hors commissions).",
+        "Offre d'emploi signée au pays ; le contrat signé à l'arrivée doit lui correspondre.",
+        "Passeport valable au moins 6 mois et assurance maladie valable aux Émirats.",
+        "Visa de recherche d'emploi : licence au moins, attestation du MOHRE du niveau professionnel 1, 2 ou 3, ou diplôme d'une des 500 meilleures universités obtenu depuis moins de 2 ans, et garantie financière."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "AED",
+        "detail": "Pas de somme à bloquer pour le visa de travail : c'est l'employeur qui parraine. Seul le visa de recherche d'emploi demande une garantie financière de 1 000 AED, remboursable après la sortie du pays si aucune règle de séjour n'a été violée.",
+        "source": "https://icp.gov.ae/en/services-details/?serviceid=68e350ab5ae59b00117383ed"
+      },
+      "frais_visa": {
+        "montant": 0,
+        "devise": "AED",
+        "detail": "Rien à payer pour le travailleur : la loi interdit de lui faire payer les frais de recrutement, et les frais de voyage et de résidence sont à la charge de l'employeur. Le permis de travail coûte à l'employeur de 250 à 3 450 AED selon la catégorie de l'entreprise (A, B ou C). Le visa de recherche d'emploi de 90 jours, lui, coûte 300 AED au demandeur (voir autres frais).",
+        "source": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-rights"
+      },
+      "autres_frais": [
+        { "libelle": "Permis de travail, tarif le plus bas, payé par l'employeur (entreprise de catégorie A)", "montant": 250, "devise": "AED", "source": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits" },
+        { "libelle": "Permis de travail, tarif le plus haut, payé par l'employeur (entreprise de catégorie C)", "montant": 3450, "devise": "AED", "source": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits" },
+        { "libelle": "Visa de recherche d'emploi de 90 jours, une entrée : 100 AED de demande + 100 AED de délivrance + 100 AED de services en ligne", "montant": 300, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=68e350ab5ae59b00117383ed" },
+        { "libelle": "Garantie financière du visa de recherche d'emploi, remboursable sur demande après la sortie", "montant": 1000, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=68e350ab5ae59b00117383ed" },
+        { "libelle": "Amende par jour de dépassement du séjour autorisé", "montant": 50, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=68e350ab5ae59b00117383ed" }
+      ],
+      "delai_jours": {
+        "officiel": 5,
+        "terrain": null,
+        "detail": "Avec le guichet unique « Work Bundle », le gouvernement annonce 5 jours ouvrables pour l'ensemble des démarches de l'employeur (permis de travail, résidence, visite médicale, empreintes), au lieu de 30 auparavant. Le permis d'entrée et le visa de recherche d'emploi sont délivrés en 2 jours selon l'ICP. Ce délai ne compte pas la recherche d'employeur ni la légalisation des diplômes au Cameroun.",
+        "source": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits"
+      },
+      "test_langue": "Aucun test de langue n'est exigé par la loi pour le permis de travail. Chaque employeur fixe ses propres exigences de langue dans l'offre.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Vérifier que les visas sont ouverts aux Camerounais",
+          "description": "Depuis septembre 2025, des articles parlent d'une suspension des nouveaux visas de visite et de travail pour les Camerounais. Le consulat du Cameroun à Dubaï a démenti et aucun texte officiel n'a été publié. Avant de payer quoi que ce soit, demander à l'employeur une confirmation écrite que le permis d'entrée peut être obtenu.",
+          "documents": [],
+          "ou": "Employeur, consulat général du Cameroun à Dubaï",
+          "cout": { "montant": 0, "devise": "AED", "source": "https://blog.wego.com/uae-visa-ban-on-select-nationalities/" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Préparer et faire légaliser ses diplômes",
+          "description": "Pour être classé travailleur qualifié, le diplôme doit être légalisé par les autorités compétentes. Pour un document camerounais, la légalisation passe par la mission des Émirats compétente pour le Cameroun (ambassade à Abuja) puis le ministère des Affaires étrangères des Émirats. Prévoir aussi un casier judiciaire récent.",
+          "documents": ["Diplômes", "Relevés de notes", "Extrait de casier judiciaire", "Attestations de travail"],
+          "ou": "Cameroun, puis ambassade des Émirats à Abuja ou service en ligne du ministère",
+          "cout": { "montant": null, "devise": "AED", "source": "https://www.mofa.gov.ae/en/Services/Attestation" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Chercher un employeur sans rien payer",
+          "description": "Répondre aux offres d'entreprises établies aux Émirats. Toute personne qui demande de l'argent pour un visa, un billet ou un « placement » enfreint la loi : les frais de recrutement sont à la charge de l'employeur.",
+          "documents": ["CV en anglais", "Diplômes"],
+          "ou": "En ligne, depuis le Cameroun",
+          "cout": { "montant": 0, "devise": "AED", "source": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-rights" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Ou demander un visa de recherche d'emploi",
+          "description": "Seulement si l'on remplit les conditions : licence au moins, attestation du MOHRE du niveau professionnel 1, 2 ou 3, ou diplôme récent (moins de 2 ans) d'une des 500 meilleures universités du monde. Le visa est valable 60, 90 ou 120 jours, sans parrain, pour un seul voyage. La demande se fait en ligne sur le site de l'ICP, avec une connexion UAE Pass.",
+          "documents": ["Photo couleur", "Copie du passeport valable au moins 6 mois", "Diplôme légalisé", "Attestation du MOHRE ou du ministère de l'Éducation", "Assurance maladie valable aux Émirats"],
+          "ou": "En ligne : site et application de l'ICP, ou GDRFA à Dubaï",
+          "cout": { "montant": 300, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=68e350ab5ae59b00117383ed" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Signer l'offre d'emploi et en garder une copie",
+          "description": "L'offre signée au pays fixe le poste et le salaire. Le contrat signé à l'arrivée doit lui correspondre. Garder une copie de l'offre : en cas de différence, le ministère reçoit les plaintes.",
+          "documents": ["Offre d'emploi signée", "Passeport"],
+          "ou": "Depuis le Cameroun, par courriel",
+          "cout": { "montant": 0, "devise": "AED", "source": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-rights" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Laisser l'employeur obtenir le permis de travail et le permis d'entrée",
+          "description": "L'employeur demande le permis de travail au MOHRE (valable 2 ans pour un recrutement depuis l'étranger), puis le permis d'entrée auprès de l'ICP ou de la GDRFA. L'accord du MOHRE est obligatoire pour les employeurs soumis au droit du travail et pour les employés de maison.",
+          "documents": ["Copie du passeport", "Photo", "Diplôme légalisé", "Offre signée"],
+          "ou": "Démarche faite par l'employeur aux Émirats",
+          "cout": { "montant": 0, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Voyager dans les 60 jours",
+          "description": "Le permis d'entrée doit être utilisé dans les 60 jours qui suivent sa délivrance. Le billet est à la charge de l'employeur.",
+          "documents": ["Permis d'entrée", "Passeport", "Billet fourni par l'employeur"],
+          "ou": "Aéroport de Douala ou de Yaoundé",
+          "cout": { "montant": 0, "devise": "AED", "source": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-rights" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Signer le contrat et faire la visite médicale",
+          "description": "À l'arrivée : signature du contrat, visite médicale et prise d'empreintes pour la carte d'identité émiratie. Toute la résidence doit être terminée dans les 60 jours après l'entrée.",
+          "documents": ["Passeport", "Contrat de travail", "Photo"],
+          "ou": "Centres médicaux et centres de l'ICP ou de la GDRFA",
+          "cout": { "montant": 0, "devise": "AED", "source": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits" }
+        },
+        {
+          "ordre": 9,
+          "titre": "Recevoir la résidence et garder son passeport",
+          "description": "La résidence pour travail est valable 2 ans et renouvelable. Le passeport reste au travailleur : sa confiscation est interdite, et il n'a pas besoin de l'accord de l'employeur pour quitter le pays.",
+          "documents": ["Carte d'identité émiratie", "Permis de résidence"],
+          "ou": "Émirats arabes unis",
+          "cout": { "montant": 0, "devise": "AED", "source": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-rights" }
+        }
+      ],
+      "motifs_refus": [
+        "Entreprise fictive, sans activité réelle ou en infraction : le MOHRE peut refuser ou annuler les permis.",
+        "Métier sans lien avec l'activité inscrite sur la licence de l'entreprise.",
+        "Documents faux ou incorrects fournis par l'employeur ou le candidat.",
+        "Diplôme non légalisé, ou licence d'exercice manquante pour un métier réglementé.",
+        "Visa de recherche d'emploi : pas d'attestation du niveau professionnel 1 à 3 du MOHRE, diplôme de plus de 2 ans hors des 500 meilleures universités.",
+        "Nationalité visée par les restrictions signalées depuis septembre 2025 (non confirmées officiellement)."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Le guide officiel « Know Your Rights » résume sept règles : contrat signé après l'arrivée, frais de recrutement et de voyage payés par l'employeur, contrat conforme à l'offre, copie de l'offre à garder, plainte au ministère si le poste ou le salaire ne sont pas respectés, papiers d'identité à garder en lieu sûr, droit de quitter son emploi.",
+          "source": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-rights"
+        },
+        {
+          "texte": "Le centre d'appel du MOHRE pour les litiges du travail est gratuit : 80084. Les travailleurs ne paient pas de frais de justice pour une demande de moins de 100 000 AED.",
+          "source": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-rights"
+        },
+        {
+          "texte": "Note interne d'une zone franche de Sharjah, avril 2026 : certificat de bonne conduite du pays d'origine désormais exigé pour un nouveau permis d'entrée de Camerounais dans les émirats du Nord.",
+          "source": "https://www.reddit.com/r/SmallBusinessUAE/comments/1saic88/uae_icp_police_clearance_mandatory_for_entry/"
+        },
+        {
+          "texte": "Le visa de recherche d'emploi se demande en ligne avec une connexion UAE Pass : vérifier qu'on peut créer ce compte depuis l'étranger avant de compter sur cette voie.",
+          "source": "https://icp.gov.ae/en/services-details/?serviceid=68e350ab5ae59b00117383ed"
+        }
+      ],
+      "arnaques": [
+        "Recruteur qui fait payer le visa, le billet d'avion ou des « frais de placement » : c'est illégal aux Émirats, ces frais sont à la charge de l'employeur.",
+        "Employeur ou agence qui garde le passeport : la confiscation des passeports est interdite.",
+        "Offres d'« agent de sécurité », de « femme de ménage » ou d'« aide à domicile » publiées sur Facebook ou WhatsApp : le MOHRE met en garde contre les pages de réseaux sociaux qui recrutent des employés de maison hors des bureaux agréés ; vérifier l'agence au 600590000.",
+        "Départ avec un simple visa de visite « en attendant le visa de travail » : on ne peut pas travailler avec un visa de visite, et chaque jour de dépassement coûte 50 AED d'amende.",
+        "Contrat différent à l'arrivée (autre poste, salaire plus bas) : refuser, garder l'offre signée au pays et appeler le 80084."
+      ],
+      "sources_officielles": [
+        "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
+        "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-rights",
+        "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/skill-levels-of-jobs-in-the-uae",
+        "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/residence-visa-for-working-in-the-uae",
+        "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Visit-visa/jobseeker-visit-visa",
+        "https://icp.gov.ae/en/services-details/?serviceid=68e350ab5ae59b00117383ed",
+        "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60",
+        "https://uaelegislation.gov.ae/en/legislations/1541/download",
+        "https://mohre.gov.ae/en/media-center/news/14/3/2023/mohre-warns-against-dealing-with-unreliable-social-media-pages-promoting-hiring-of-domestic-workers"
+      ]
+    },
+    {
+      "projet": "LANGUE",
+      "nom_visa": "Visa d'études ou de formation parrainé par un établissement agréé (cours d'arabe ou d'anglais)",
+      "resume": "Pour suivre un cours de langue (arabe ou anglais) de longue durée. Comme pour les études, il n'y a pas de visa à l'ambassade : c'est l'établissement agréé (université, institut ou centre de formation) qui demande le visa d'études, de formation ou de qualification auprès de l'ICP. Peu d'informations officielles existent sur les écoles de langue qui parrainent des visas : demander par écrit à l'école si elle est autorisée à parrainer un visa avant de payer.",
+      "conditions": [
+        "Inscription dans une université, un institut ou un centre de formation autorisé à parrainer des visas d'études ou de formation.",
+        "Certificat de l'établissement indiquant l'inscription et la durée.",
+        "Passeport valable au moins 6 mois.",
+        "Assurance maladie valable aux Émirats."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "AED",
+        "detail": "Aucun montant fixe publié : c'est l'établissement qui parraine et qui fixe ses conditions de paiement.",
+        "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60"
+      },
+      "frais_visa": {
+        "montant": null,
+        "devise": "AED",
+        "detail": "La page de l'ICP liste les établissements d'enseignement parmi les parrains possibles, mais n'indique pas clairement le tarif qui leur correspond. Les frais de l'école de langue ne sont pas publiés par l'État.",
+        "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60"
+      },
+      "autres_frais": [
+        { "libelle": "Amende par jour de dépassement du séjour autorisé", "montant": 50, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64" }
+      ],
+      "delai_jours": {
+        "officiel": 2,
+        "terrain": null,
+        "detail": "2 jours pour le permis d'entrée selon l'ICP, une fois la demande déposée par l'établissement. Entrer dans les 60 jours, puis terminer la résidence dans les 60 jours après l'arrivée.",
+        "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60"
+      },
+      "test_langue": "Aucun test n'est demandé pour entrer : l'école fait souvent un test de niveau à l'inscription.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir un établissement qui parraine les visas",
+          "description": "Demander par écrit si l'école ou l'université est autorisée à demander un visa d'études ou de formation pour un étudiant étranger, et pour quelle durée de cours.",
+          "documents": ["Passeport"],
+          "ou": "En ligne, depuis le Cameroun",
+          "cout": { "montant": null, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60" }
+        },
+        {
+          "ordre": 2,
+          "titre": "S'inscrire et recevoir le certificat d'inscription",
+          "description": "Payer l'inscription seulement après avoir vérifié que l'établissement est réel et agréé. Le certificat doit indiquer la durée du cours.",
+          "documents": ["Formulaire d'inscription", "Copie du passeport", "Photo"],
+          "ou": "En ligne",
+          "cout": { "montant": null, "devise": "AED", "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/residence-visa-for-studying-in-the-uae" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Laisser l'établissement demander le permis d'entrée",
+          "description": "L'établissement dépose la demande à l'ICP ou à la GDRFA. Fournir l'assurance maladie valable aux Émirats.",
+          "documents": ["Copie du passeport valable au moins 6 mois", "Photo", "Assurance maladie"],
+          "ou": "Démarche faite par l'établissement",
+          "cout": { "montant": null, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Voyager et terminer la résidence",
+          "description": "Entrer dans les 60 jours, puis faire la visite médicale et les empreintes dans les 60 jours après l'arrivée.",
+          "documents": ["Permis d'entrée", "Passeport"],
+          "ou": "Émirats arabes unis",
+          "cout": { "montant": null, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64" }
+        }
+      ],
+      "motifs_refus": [
+        "Établissement non autorisé à parrainer des visas.",
+        "Passeport valable moins de 6 mois ou pas d'assurance maladie.",
+        "Nationalité visée par les restrictions signalées depuis septembre 2025 (non confirmées officiellement)."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Vérifier l'authenticité de l'école avant de payer ou d'envoyer des documents ; l'ambassade des Émirats peut aider à vérifier.",
+          "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/tourist-visa"
+        }
+      ],
+      "arnaques": [
+        "Cours de langue vendus avec un « visa étudiant » qui est en fait un visa de visite : impossible de rester au-delà de la durée du visa.",
+        "École qui encaisse l'inscription sans pouvoir parrainer de visa."
+      ],
+      "sources_officielles": [
+        "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60",
+        "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/residence-visa-for-studying-in-the-uae"
+      ]
+    },
+    {
+      "projet": "TOURISME",
+      "nom_visa": "Visa de visite touristique (demandé par une agence, un hôtel, une compagnie aérienne ou un proche résident), ou visa de tourisme de 5 ans à entrées multiples",
+      "resume": "Les ambassades des Émirats ne délivrent pas de visa de tourisme. Il faut passer par une compagnie aérienne des Émirats (en volant avec elle), une agence de voyage agréée ou un hôtel aux Émirats, ou un parent ou ami résident, qui dépose la demande en ligne. Le visa permet un séjour de 30, 60 ou 90 jours selon la durée choisie. Le visa de tourisme de 5 ans (90 jours par visite) demande 4 000 dollars sur le compte pendant les 6 derniers mois. Pour un voyage d'affaires, l'entreprise aux Émirats peut demander un permis d'entrée pour mission. Prudence : nouveaux visas de visite pour les Camerounais signalés comme suspendus depuis fin 2025, sans texte officiel.",
+      "conditions": [
+        "Un parrain aux Émirats : compagnie aérienne émiratie (si l'on voyage avec elle), agence de voyage ou hôtel agréé, ou parent ou ami résident.",
+        "Passeport valable au moins 6 mois.",
+        "Assurance maladie valable aux Émirats.",
+        "Billet de retour.",
+        "Visite chez un proche : le résident doit gagner au moins 4 000 AED par mois pour un parent au premier degré, 8 000 AED pour un parent au deuxième ou troisième degré, 15 000 AED pour un ami.",
+        "Visa de 5 ans : 4 000 dollars (ou l'équivalent) sur le compte pendant les 6 derniers mois, assurance de 180 jours, billet de continuation ou de retour."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "AED",
+        "detail": "Aucun montant fixe publié pour un visa de 30 ou 60 jours demandé par une agence ou un hôtel. Pour le visa de tourisme de 5 ans à entrées multiples : solde de 4 000 dollars (ou l'équivalent en devises) pendant les 6 derniers mois.",
+        "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/tourist-visa"
+      },
+      "frais_visa": {
+        "montant": 300,
+        "devise": "AED",
+        "detail": "Tarifs officiels de l'ICP pour un visa de visite d'un mois à une entrée : 100 AED de demande, 100 AED de délivrance par mois (200 AED par mois en entrées multiples) et 100 AED de services en ligne. Une garantie remboursable de 1 000 AED (2 000 AED en entrées multiples) s'ajoute quand un parent ou ami résident parraine. Les agences, hôtels et compagnies aériennes ajoutent leurs propres frais de service, non publiés par l'État.",
+        "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60"
+      },
+      "autres_frais": [
+        { "libelle": "Garantie remboursable, visa à une entrée parrainé par un parent ou ami résident", "montant": 1000, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60" },
+        { "libelle": "Garantie remboursable, visa à entrées multiples", "montant": 2000, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60" },
+        { "libelle": "Frais de dépôt de la garantie", "montant": 20, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60" },
+        { "libelle": "Amende par jour de dépassement du séjour", "montant": 50, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=68e350ab5ae59b00117383ed" }
+      ],
+      "delai_jours": {
+        "officiel": 2,
+        "terrain": null,
+        "detail": "L'ICP annonce 2 jours pour délivrer le visa une fois la demande déposée par le parrain. Le visa doit être utilisé dans les 60 jours. Le séjour peut être prolongé une ou plusieurs fois, sans dépasser 120 jours au total.",
+        "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60"
+      },
+      "test_langue": "Aucun.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir qui demande le visa",
+          "description": "Agence de voyage ou hôtel agréé aux Émirats (souvent avec un forfait billet et hôtel), compagnie aérienne émiratie si l'on voyage avec elle, ou parent ou ami résident qui gagne assez. L'ambassade ne délivre pas ce visa.",
+          "documents": [],
+          "ou": "En ligne, depuis le Cameroun",
+          "cout": { "montant": 0, "devise": "AED", "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/tourist-visa" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Vérifier que l'agence est réelle",
+          "description": "Ne rien payer et n'envoyer aucun document officiel tant que l'agence n'est pas vérifiée. L'ambassade des Émirats peut aider à vérifier.",
+          "documents": [],
+          "ou": "Ambassade des Émirats pour le Cameroun (Abuja) ou agence agréée",
+          "cout": { "montant": 0, "devise": "AED", "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/tourist-visa" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Envoyer les documents au parrain",
+          "description": "Le parrain dépose la demande auprès de l'ICP ou de la GDRFA à Dubaï et paie les frais officiels.",
+          "documents": ["Copie du passeport valable au moins 6 mois", "Photo", "Réservation d'hôtel ou programme du voyage", "Billet de retour", "Assurance maladie", "Extrait de casier judiciaire si demandé"],
+          "ou": "Par l'agence, l'hôtel, la compagnie ou le proche",
+          "cout": { "montant": 300, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Recevoir le visa électronique et voyager",
+          "description": "Le visa arrive par voie électronique. Entrer aux Émirats dans les 60 jours.",
+          "documents": ["Visa imprimé", "Passeport", "Billet de retour"],
+          "ou": "Aéroport de Douala ou de Yaoundé",
+          "cout": { "montant": 517, "devise": "EUR", "source": "https://www.momondo.fr/vols/douala/dubai" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Repartir à temps",
+          "description": "Respecter la durée de 30, 60 ou 90 jours. Une prolongation est possible auprès des autorités, sans dépasser 120 jours au total. Chaque jour de dépassement coûte 50 AED.",
+          "documents": ["Passeport", "Visa"],
+          "ou": "Émirats arabes unis",
+          "cout": { "montant": 0, "devise": "AED", "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60" }
+        }
+      ],
+      "motifs_refus": [
+        "Pas d'assurance maladie valable aux Émirats ou pas de billet de retour.",
+        "Proche résident qui ne gagne pas le salaire minimum exigé pour parrainer.",
+        "Passeport valable moins de 6 mois.",
+        "Nationalité visée par les restrictions signalées depuis septembre 2025 (non confirmées officiellement)."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Les compagnies aériennes émiraties ne font le visa que pour leurs propres passagers. Depuis Douala, les vols les moins chers passent par Casablanca, Le Caire, Istanbul ou Addis-Abeba : il faut alors passer par une agence ou un hôtel agréé.",
+          "source": "https://www.kayak.com/flight-routes/Douala-DLA/Dubai-DXB"
+        },
+        {
+          "texte": "Note interne d'avril 2026 : certificat de bonne conduite exigé pour tout nouveau permis d'entrée de Camerounais dans les émirats du Nord.",
+          "source": "https://www.reddit.com/r/SmallBusinessUAE/comments/1saic88/uae_icp_police_clearance_mandatory_for_entry/"
+        }
+      ],
+      "arnaques": [
+        "« Visa touristique pour aller travailler à Dubaï » : on ne peut pas travailler avec un visa de visite.",
+        "Fausse agence qui demande le passeport original ou des frais élevés avant toute preuve : le visa de visite est électronique, l'original du passeport n'est pas à envoyer."
+      ],
+      "sources_officielles": [
+        "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/tourist-visa",
+        "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60",
+        "https://www.mofa.gov.ae/en/Missions/Yaounde"
+      ]
+    }
+  ],
+  "cv": {
+    "format": "CV en anglais, une page pour un débutant, deux pages au plus pour un profil expérimenté, envoyé en PDF",
+    "regles": [
+      "Photo professionnelle : souvent attendue, sur fond neutre, en haut du CV.",
+      "Indiquer la nationalité, le pays où l'on vit et la situation de visa (par exemple « Seeking visa sponsorship »).",
+      "Date de naissance : souvent indiquée aux Émirats.",
+      "Mise en page simple sur une seule colonne : beaucoup d'entreprises utilisent des logiciels de tri qui lisent mal les CV en colonnes ou en images.",
+      "Ordre du plus récent au plus ancien, avec les diplômes et leur légalisation."
+    ],
+    "source": "https://www.visualcv.com/international/uae-resume/"
+  },
+  "portails_emploi": [
+    { "nom": "Bayt", "url": "https://www.bayt.com", "note": "Site privé d'offres du Golfe, ouvert aux candidats étrangers. Pas de filtre officiel « parrainage de visa » : aux Émirats, tout salarié étranger est parrainé par son employeur." },
+    { "nom": "GulfTalent", "url": "https://www.gulftalent.com", "note": "Site privé d'offres pour cadres et profils qualifiés dans le Golfe." },
+    { "nom": "LinkedIn Emplois", "url": "https://www.linkedin.com/jobs", "note": "Beaucoup d'entreprises des Émirats y publient. Vérifier l'entreprise et ne jamais payer de frais de recrutement." },
+    { "nom": "Portail du gouvernement des Émirats, rubrique emploi", "url": "https://u.ae/en/information-and-services/jobs", "note": "Pas un site d'offres : règles officielles du permis de travail, des droits des travailleurs et des niveaux professionnels." }
+  ],
+  "installation": [
+    { "titre": "Résidence à terminer dans les 60 jours", "texte": "Après l'entrée avec un permis d'entrée pour travail ou études, la résidence doit être terminée dans les 60 jours, sinon des amendes de séjour s'appliquent.", "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60" },
+    { "titre": "Visite médicale, empreintes et carte d'identité", "texte": "La visite médicale et la prise d'empreintes pour la carte d'identité émiratie font partie du guichet unique « Work Bundle » géré par l'employeur.", "source": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits" },
+    { "titre": "Assurance maladie", "texte": "Une assurance maladie valable aux Émirats est une condition des visas d'entrée, de visite et de recherche d'emploi.", "source": "https://icp.gov.ae/en/services-details/?serviceid=68e350ab5ae59b00117383ed" },
+    { "titre": "Garder ses papiers et connaître ses droits", "texte": "Le passeport reste au travailleur. En cas de salaire non payé ou de contrat non conforme à l'offre, appeler le centre du MOHRE au 80084.", "source": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-rights" },
+    { "titre": "Après les études", "texte": "La résidence d'étudiant suit la durée du programme ; l'étudiant peut rester 180 jours après la fin de ses études pour chercher un emploi ou préparer son départ.", "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64" }
+  ],
+  "points_incertains": [
+    "Suspension des visas pour les Camerounais : depuis le 19 septembre 2025, plusieurs médias (Afrique Sur 7, sites ougandais et indiens) parlent d'une circulaire interne suspendant les nouveaux visas de visite et de travail pour 9 pays dont le Cameroun, « à partir de janvier 2026 » selon certains. Le consulat du Cameroun à Dubaï a démenti en septembre 2025 (article cité dans les résultats de recherche, page aujourd'hui introuvable). Aucun texte officiel de l'ICP ou de la GDRFA n'a été trouvé et aucune levée n'a été annoncée au 16 novembre 2026. Les pages officielles lues (u.ae, ICP) ne mentionnent aucune restriction par nationalité. À vérifier au cas par cas avant de payer.",
+    "Certificat de bonne conduite pour les Camerounais (émirats du Nord) : vient d'une note interne d'une zone franche partagée sur Reddit le 2 avril 2026, pas d'une page officielle.",
+    "Pas d'ambassade des Émirats au Cameroun : le site du ministère des Affaires étrangères présente une « ambassade des Émirats auprès de la République du Cameroun » dont l'adresse et l'ambassadeur sont ceux d'Abuja (Nigeria). Le coût et la marche exacte de la légalisation des diplômes camerounais n'ont pas été trouvés.",
+    "Sites du MOHRE (mohre.gov.ae) et de la GDRFA de Dubaï impossibles à ouvrir depuis ce poste (connexion refusée). Les règles sur les employés de maison (loi n° 9 de 2022, mise en garde contre les pages de réseaux sociaux, numéro 600590000) viennent d'extraits de recherche de pages du MOHRE, pas d'une lecture directe. Les tarifs du visa de recherche d'emploi à Dubaï (GDRFA : 200, 300 ou 400 AED selon la durée, plus 5 % de TVA) viennent aussi d'un extrait de recherche.",
+    "Visa de recherche d'emploi : seuls les frais de la version de 90 jours ont été lus sur le site de l'ICP (100 + 100 + 100 AED et 1 000 AED de garantie). Les tarifs des versions de 60 et 120 jours à l'ICP n'ont pas été relus. La possibilité de créer un compte UAE Pass depuis le Cameroun n'a pas été vérifiée.",
+    "Frais du visa d'études et du visa de visite : la page de l'ICP mélange plusieurs catégories de demandeurs dans une même liste de frais ; le tarif exact pour un étudiant ou pour un touriste parrainé par une agence n'est pas indiqué ligne par ligne. Les frais de service des agences, hôtels et compagnies aériennes ne sont pas publiés.",
+    "Salaire minimum : aucune page officielle lue ne publie de salaire minimum général pour les travailleurs étrangers ; seul le seuil de 4 000 AED sert à classer un emploi comme qualifié. Aucune liste officielle de métiers en pénurie n'a été trouvée.",
+    "Bourses : la page de Khalifa University date du 13 juin 2023 (montants à reconfirmer pour 2027). La bourse de doctorat de l'Université des Émirats donne une allocation mensuelle sans montant publié. MBZUAI : bourse complète annoncée pour la licence à la rentrée d'automne 2027 ; pour le master et le doctorat, le financement dépend désormais des projets des professeurs.",
+    "Cours de langue : aucune page officielle ne liste les écoles de langue autorisées à parrainer un visa d'études ; on ne sait pas si un cours court peut se suivre avec un visa de visite.",
+    "Format du CV : vient de guides privés (VisualCV et autres), pas d'une source officielle.",
+    "Vol : prix relevés le 16 novembre 2026 sur des comparateurs, pour des départs fin novembre et début décembre 2026."
+  ]
+}

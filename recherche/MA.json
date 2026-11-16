@@ -1,0 +1,570 @@
+{
+  "code": "MA",
+  "nom": "Maroc",
+  "verifie_le": "2026-11-16",
+  "devise": "MAD",
+  "vol_depuis_douala": {
+    "depuis": "Douala",
+    "vers": "Casablanca",
+    "prix_aller_simple_min": 532,
+    "prix_aller_simple_max": null,
+    "devise": "EUR",
+    "compagnies": ["Royal Air Maroc", "EgyptAir", "Turkish Airlines"],
+    "note": "Relevé KAYAK du 16/11/2026 : aller simple le moins cher trouvé par un utilisateur dans les 72 dernières heures, 532 € avec EgyptAir (départ le 24/11). Prix moyen d'un aller simple au moment du relevé : environ 989 €, plus cher que d'habitude selon KAYAK. Royal Air Maroc est la seule compagnie en vol direct (7 vols par semaine, environ 5 h 30). Avec escale, les vols via Istanbul sont les moins chers en aller-retour (866 € en moyenne). Pas de prix maximum publié.",
+    "source": "https://www.kayak.fr/flight-routes/Douala-DLA/Casablanca-CMN"
+  },
+  "parcours": [
+    {
+      "projet": "ETUDES",
+      "nom_visa": "Visa pour étudiant, puis carte d'immatriculation « étudiant » délivrée au Maroc par la Sûreté nationale (DGSN)",
+      "resume": "Le Cameroun ne figure pas sur la liste des pays dispensés de visa : un étudiant camerounais doit obtenir un visa à l'ambassade du Maroc à Yaoundé. Pour une université publique, le dossier doit passer par l'Agence marocaine de coopération internationale (AMCI) : le MINESUP collecte les candidatures au Cameroun, l'AMCI les transmet et l'inscription se fait avec une autorisation du ministère marocain de l'Enseignement supérieur. Pour 2026/2027, le Maroc a offert 50 bourses au Cameroun selon un communiqué du MINESUP relayé par la presse (dépôt jusqu'au 5 juin 2026). Autre voie : un établissement privé, avec avis préalable du ministère marocain des Affaires étrangères (sauf grande école agréée) et preuve de moyens suffisants. Après 3 mois sur place, il faut une carte d'immatriculation.",
+      "conditions": [
+        "Formulaire de demande de visa rempli en lettres latines majuscules, deux photos d'identité couleur récentes sur fond blanc (4 x 3 cm), carte d'identité.",
+        "Passeport valable plus longtemps que le séjour prévu, et photocopie des pages d'identité et de validité.",
+        "Université publique : attestation d'inscription et/ou de bourse de l'AMCI (ou d'un autre organisme officiel), et nom inscrit sur la liste des étudiants retenus que l'AMCI envoie à l'ambassade.",
+        "Établissement privé : attestation d'inscription ; la demande de visa passe d'abord par l'avis du ministère marocain des Affaires étrangères, sauf pour une grande école agréée. Il faut prouver des moyens de subsistance suffisants pour toute la durée des études.",
+        "Selon le cas, une prise en charge signée et légalisée par un parent ou un garant résidant au Maroc, qui s'engage à loger l'étudiant, à régulariser son séjour et à payer un éventuel rapatriement.",
+        "Bourse du Royaume du Maroc 2026/2027 (communiqué du MINESUP relayé par la presse) : 17 à 20 ans pour le niveau universitaire (BAC ou GCE A/L), 20 à 27 ans pour le niveau post-universitaire, réservé aux titulaires d'une licence ou d'un master obtenus au Maroc avec au moins la mention assez bien.",
+        "Université publique : tout dossier non transmis par l'AMCI n'est pas pris en compte ; l'inscription se fait sur présentation de l'autorisation du ministère marocain de l'Enseignement supérieur."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "MAD",
+        "detail": "Aucun montant fixe n'est publié. Pour un établissement privé, il faut justifier de « moyens de subsistance suffisants » pour toute la durée du cursus. Pour les boursiers, le communiqué 2026/2027 prévient que les parents doivent prendre l'étudiant en charge pendant la première année, car le complément de bourse camerounais n'arrive qu'en deuxième année.",
+        "source": "https://www.consulat.ma/fr/visas-ordinaires"
+      },
+      "frais_visa": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Le prix du visa marocain pour un Camerounais n'est pas publié sur le site consulaire du ministère marocain. Le demander à l'ambassade du Maroc à Yaoundé avant le dépôt.",
+        "source": "https://www.consulat.ma/fr/visas-ordinaires"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Loyer mensuel à la Cité universitaire internationale de Rabat pour un étudiant (prélevé sur la bourse AMCI ; une caution annuelle s'ajoute)",
+          "montant": 50,
+          "devise": "MAD",
+          "source": "https://www.amci.ma/sites/default/files/2024-07/Reglement%20interieur%20de%20la%20CUI%202024-2025.pdf"
+        },
+        {
+          "libelle": "Carte d'immatriculation (prix non publié sur une page officielle lisible)",
+          "montant": null,
+          "devise": "MAD",
+          "source": "https://www.consulat.ma/fr/types-de-visas-octroyes"
+        },
+        {
+          "libelle": "Vol Douala - Casablanca, aller simple le moins cher relevé sur KAYAK le 16/11/2026",
+          "montant": 532,
+          "devise": "EUR",
+          "source": "https://www.kayak.fr/flight-routes/Douala-DLA/Casablanca-CMN"
+        }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Aucun délai de visa n'est publié. Pour la bourse du Royaume du Maroc 2026/2027, les dossiers étaient à déposer au MINESUP au plus tard le vendredi 5 juin 2026 à 15 h 30. Le visa d'un établissement privé est plus long car il attend l'avis du ministère marocain des Affaires étrangères.",
+        "source": "https://yop.l-frii.com/bourses/opportunite-detudes-au-maroc-50-bourses-detudes-superieures-disponibles-pour-les-jeunes-camerounais/"
+      },
+      "test_langue": "Aucun test de langue n'apparaît dans les textes officiels lus. L'AMCI fait suivre une année de mise à niveau en français, à son Centre international de langues, aux étudiants non francophones, et propose à tous ses étudiants des cours de darija (arabe marocain) pour la vie quotidienne.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir entre université publique et établissement privé",
+          "description": "Université publique : passage obligatoire par l'AMCI, avec ou sans bourse, à partir de la candidature déposée au MINESUP. Établissement privé : inscription directe, mais visa soumis à l'avis du ministère marocain des Affaires étrangères (sauf grande école agréée) et preuve de moyens suffisants.",
+          "documents": ["Aucun"],
+          "ou": "https://www.amci.ma/cooperation-academique",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://www.uca.ma/fr/page/agence-marocaine-de-la-cooperation-internationale-amci" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Suivre le communiqué du MINESUP sur les bourses du Maroc",
+          "description": "Le MINESUP publie l'offre de bourses du Royaume du Maroc. Pour 2026/2027 : 50 bourses (niveau universitaire et post-universitaire), dépôt jusqu'au 5 juin 2026. Les domaines d'études et la liste des pièces changent chaque année : lire le communiqué de l'année.",
+          "documents": ["Communiqué du MINESUP de l'année"],
+          "ou": "https://www.minesup.gov.cm",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://yop.l-frii.com/bourses/opportunite-detudes-au-maroc-50-bourses-detudes-superieures-disponibles-pour-les-jeunes-camerounais/" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Constituer le dossier en deux exemplaires",
+          "description": "Un original et une photocopie avec pièces certifiées, plus une clé USB. Une enveloppe A4 indique le sexe, l'âge, la région d'origine, la filière choisie, le téléphone et l'adresse électronique. Joindre les diplômes et relevés certifiés et, pour le niveau universitaire, l'autorisation d'un parent ou tuteur.",
+          "documents": ["Enveloppe A4 renseignée", "Diplômes et relevés certifiés", "Autorisation parentale (niveau universitaire)", "Clé USB avec le dossier"],
+          "ou": "Au Cameroun",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://yop.l-frii.com/bourses/opportunite-detudes-au-maroc-50-bourses-detudes-superieures-disponibles-pour-les-jeunes-camerounais/" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Déposer le dossier au MINESUP",
+          "description": "Déposer avant la date limite à la Direction de l'Assistance et des Œuvres Universitaires. Le dossier est ensuite transmis à la partie marocaine.",
+          "documents": ["Dossier complet en deux exemplaires"],
+          "ou": "MINESUP, Direction de l'Assistance et des Œuvres Universitaires, Immeuble ministériel n° 2, porte 1504, Yaoundé",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://yop.l-frii.com/bourses/opportunite-detudes-au-maroc-50-bourses-detudes-superieures-disponibles-pour-les-jeunes-camerounais/" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Attendre la sélection de l'AMCI",
+          "description": "L'AMCI transmet les dossiers au ministère marocain de l'Enseignement supérieur, qui délivre l'autorisation d'inscription. L'AMCI envoie à l'ambassade du Maroc la liste des étudiants retenus.",
+          "documents": ["Attestation d'inscription et/ou de bourse de l'AMCI"],
+          "ou": "AMCI, Rabat (par la voie diplomatique)",
+          "cout": { "montant": null, "devise": "MAD", "source": "https://www.uca.ma/fr/page/agence-marocaine-de-la-cooperation-internationale-amci" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Demander le visa pour étudiant à Yaoundé",
+          "description": "Déposer le formulaire, les deux photos, la carte d'identité, le passeport et sa photocopie, et l'attestation de l'AMCI (ou l'attestation d'inscription et la preuve de moyens pour le privé). Le type de visa ne pourra pas être changé une fois au Maroc.",
+          "documents": ["Formulaire de demande de visa", "2 photos 4 x 3 cm fond blanc", "Carte d'identité", "Passeport et photocopie", "Attestation AMCI ou d'inscription"],
+          "ou": "Ambassade du Royaume du Maroc à Yaoundé (adresse à confirmer par téléphone avant de se déplacer)",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://www.consulat.ma/fr/visas-ordinaires" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Voyager et s'installer",
+          "description": "Royal Air Maroc assure des vols directs Douala - Casablanca. Les étudiants retenus par l'AMCI peuvent être logés à la Cité universitaire internationale de Rabat, avec un loyer de 50 MAD par mois prélevé sur la bourse.",
+          "documents": ["Passeport avec visa", "Attestation AMCI"],
+          "ou": "Aéroport de Douala, puis université d'accueil",
+          "cout": { "montant": 532, "devise": "EUR", "source": "https://www.kayak.fr/flight-routes/Douala-DLA/Casablanca-CMN" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Demander la carte d'immatriculation",
+          "description": "Au-delà de 3 mois au Maroc, l'étranger doit demander une carte d'immatriculation aux services de la Direction générale de la Sûreté nationale (DGSN). Pour un étudiant, elle repose sur l'inscription et les moyens de subsistance. La renouveler à temps chaque année.",
+          "documents": ["Passeport et copies (page d'identité et tampon d'entrée)", "Attestation d'inscription", "Preuve de logement", "Preuve de moyens"],
+          "ou": "Service des étrangers de la DGSN de la ville d'études",
+          "cout": { "montant": null, "devise": "MAD", "source": "https://www.consulat.ma/fr/types-de-visas-octroyes" }
+        }
+      ],
+      "motifs_refus": [
+        "Nom absent de la liste des étudiants retenus que l'AMCI envoie à l'ambassade.",
+        "Établissement privé sans avis favorable du ministère marocain des Affaires étrangères.",
+        "Moyens de subsistance insuffisants pour la durée des études (privé).",
+        "Âge ou diplôme hors des conditions du communiqué de bourse.",
+        "Dossier incomplet ou déposé après la date limite."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Le communiqué 2026/2027 prévient que les parents doivent prendre en charge l'étudiant la première année, parce que le complément de bourse camerounais n'aboutit qu'en deuxième année : prévoir ce budget avant de partir.",
+          "source": "https://yop.l-frii.com/bourses/opportunite-detudes-au-maroc-50-bourses-detudes-superieures-disponibles-pour-les-jeunes-camerounais/"
+        },
+        {
+          "texte": "Des étudiants et des Marocains reconnaissent sur un forum qu'il existe du racisme envers les Africains subsahariens, mais aussi une communauté étudiante africaine forte et solidaire.",
+          "source": "https://www.reddit.com/r/Morocco/comments/yueqlr/international_student_of_colour/"
+        },
+        {
+          "texte": "Pour la carte de séjour, un étranger installé décrit en 2025 les pièces demandées au commissariat : acte de naissance, extrait de casier judiciaire, copies du passeport (page photo et tampon d'entrée), relevé bancaire, contrat de bail et facture à son adresse. Demander d'abord la liste et les formulaires sur place.",
+          "source": "https://www.reddit.com/r/Morocco/comments/1k2celj/any_foreigners_applied_for_the_1_year_visa_here/"
+        }
+      ],
+      "arnaques": [
+        "Agents qui vendent une « bourse AMCI garantie » ou une inscription en université publique contre paiement : seuls les dossiers transmis par l'AMCI, à partir du MINESUP, sont pris en compte.",
+        "Écoles privées non agréées : sans avis du ministère marocain des Affaires étrangères ni agrément, le visa peut être refusé.",
+        "Faux sites de visa électronique : le seul portail officiel est acces-maroc.ma."
+      ],
+      "sources_officielles": [
+        "https://www.consulat.ma/fr/visas-ordinaires",
+        "https://www.consulat.ma/fr/types-de-visas-octroyes",
+        "https://www.consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+        "https://www.amci.ma/cooperation-academique",
+        "https://www.uca.ma/fr/page/agence-marocaine-de-la-cooperation-internationale-amci",
+        "https://www.amci.ma/sites/default/files/2024-07/Reglement%20interieur%20de%20la%20CUI%202024-2025.pdf"
+      ]
+    },
+    {
+      "projet": "TRAVAIL",
+      "nom_visa": "Visa de travail : contrat de travail visé par le ministère marocain de l'Emploi, puis carte d'immatriculation « travail »",
+      "resume": "Les possibilités sont très limitées. Le Code du travail marocain applique la préférence nationale : l'employeur doit prouver que le poste demande des compétences rares et qu'aucun profil marocain équivalent n'existe. En pratique, il publie l'offre, obtient de l'ANAPEC une « attestation d'activité » (5 000 MAD hors taxes à sa charge), puis fait viser le contrat de travail par le ministère de l'Emploi. Le Camerounais demande ensuite le visa à l'ambassade du Maroc à Yaoundé avec ce contrat visé, puis la carte d'immatriculation au Maroc. On ne peut pas entrer comme touriste ou étudiant et changer de visa sur place. Autre voie : étudier au Maroc puis trouver un employeur prêt à faire ces démarches.",
+      "conditions": [
+        "Contrat de travail dûment visé par le ministère marocain de l'Emploi.",
+        "Attestation d'activité de l'ANAPEC demandée par l'employeur, après publication de l'offre, qui montre qu'aucun candidat marocain ne convient (préférence nationale).",
+        "Formulaire de visa, deux photos couleur 4 x 3 cm fond blanc, carte d'identité, passeport valable plus longtemps que le séjour et photocopie.",
+        "Salaire minimum (SMIG) dans l'industrie, le commerce et les services depuis le 1er janvier 2026 : 17,92 MAD brut par heure (décret n° 2.25.983).",
+        "Au-delà de 3 mois de séjour, carte d'immatriculation à demander à la DGSN."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "MAD",
+        "detail": "Pas de somme à bloquer : pour le visa de travail, c'est le contrat visé par le ministère de l'Emploi qui compte.",
+        "source": "https://www.consulat.ma/fr/visas-ordinaires"
+      },
+      "frais_visa": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Prix du visa non publié sur le site consulaire marocain. À demander à l'ambassade du Maroc à Yaoundé.",
+        "source": "https://www.consulat.ma/fr/visas-ordinaires"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Attestation d'activité de l'ANAPEC pour un salarié étranger, par dossier soumis à publication de l'offre, hors taxes (payée par l'employeur)",
+          "montant": 5000,
+          "devise": "MAD",
+          "source": "https://rabat.eregulations.org/procedure/181/137?l=fr"
+        },
+        {
+          "libelle": "Vol Douala - Casablanca, aller simple le moins cher relevé sur KAYAK le 16/11/2026",
+          "montant": 532,
+          "devise": "EUR",
+          "source": "https://www.kayak.fr/flight-routes/Douala-DLA/Casablanca-CMN"
+        }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "L'attestation de l'ANAPEC prend de 0 à 20 jours selon le portail officiel des procédures. Les délais du visa du contrat par le ministère et du visa consulaire ne sont pas publiés.",
+        "source": "https://rabat.eregulations.org/procedure/181/137?l=fr"
+      },
+      "test_langue": "Aucun test de langue n'est exigé par les textes lus. Le niveau de langue attendu dépend de l'employeur.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Trouver un employeur prêt à faire les démarches",
+          "description": "Chercher sur les portails d'emploi et demander dès le premier échange si l'entreprise accepte de payer l'attestation ANAPEC et de faire viser le contrat. Sans cela, il n'y a pas de visa de travail.",
+          "documents": ["CV", "Diplômes"],
+          "ou": "En ligne, depuis le Cameroun",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://rabat.eregulations.org/menu/163?l=fr" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Laisser l'employeur publier l'offre et demander l'attestation ANAPEC",
+          "description": "L'employeur dépose la demande d'attestation d'activité avec le CV, le diplôme, la fiche du poste et l'annonce, publie l'offre dans la presse, puis reçoit l'attestation. Coût : 5 000 MAD hors taxes, à sa charge.",
+          "documents": ["CV du salarié", "Attestation ou diplôme", "Fiche descriptive du poste", "Fiche annonce"],
+          "ou": "ANAPEC (Agence nationale de promotion de l'emploi et des compétences), Maroc",
+          "cout": { "montant": 5000, "devise": "MAD", "source": "https://rabat.eregulations.org/procedure/181/137?l=fr" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Faire viser le contrat par le ministère de l'Emploi",
+          "description": "Avec l'attestation ANAPEC, l'employeur demande au ministère marocain de l'Emploi de viser le contrat de travail. Sans ce visa, le contrat ne permet pas d'obtenir le visa consulaire.",
+          "documents": ["Contrat de travail", "Attestation ANAPEC"],
+          "ou": "Ministère marocain de l'Emploi, par l'employeur",
+          "cout": { "montant": null, "devise": "MAD", "source": "https://www.consulat.ma/fr/visas-ordinaires" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Recevoir le contrat visé",
+          "description": "Se faire envoyer le contrat visé (et le garder en lieu sûr). Vérifier le nom de l'employeur, le poste et le salaire.",
+          "documents": ["Contrat de travail visé"],
+          "ou": "Par courrier depuis le Maroc",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://www.consulat.ma/fr/visas-ordinaires" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Déposer la demande de visa à Yaoundé",
+          "description": "Déposer le formulaire, deux photos, la carte d'identité, le passeport et sa photocopie, et le contrat visé.",
+          "documents": ["Formulaire de demande de visa", "2 photos 4 x 3 cm fond blanc", "Carte d'identité", "Passeport et photocopie", "Contrat de travail visé"],
+          "ou": "Ambassade du Royaume du Maroc à Yaoundé",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://www.consulat.ma/fr/visas-ordinaires" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Entrer au Maroc et commencer le travail",
+          "description": "À la frontière, le contrôle peut porter sur les moyens d'existence et le motif du voyage : garder le contrat visé sur soi.",
+          "documents": ["Passeport avec visa", "Contrat visé"],
+          "ou": "Aéroport Mohammed V de Casablanca",
+          "cout": { "montant": 532, "devise": "EUR", "source": "https://www.kayak.fr/flight-routes/Douala-DLA/Casablanca-CMN" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Demander la carte d'immatriculation « travail »",
+          "description": "Au-delà de 3 mois, demander la carte d'immatriculation au service des étrangers de la DGSN, avec le contrat visé.",
+          "documents": ["Passeport", "Contrat visé", "Preuve de logement", "Casier judiciaire"],
+          "ou": "Service des étrangers de la DGSN",
+          "cout": { "montant": null, "devise": "MAD", "source": "https://www.consulat.ma/fr/types-de-visas-octroyes" }
+        }
+      ],
+      "motifs_refus": [
+        "Contrat de travail non visé par le ministère de l'Emploi.",
+        "Un profil marocain équivalent existe pour le poste (préférence nationale).",
+        "Entrée avec un visa de tourisme ou d'études : le changement de type de visa n'est pas autorisé sur place.",
+        "Dossier incomplet."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Pour la carte de séjour liée au travail, un étranger installé indique en 2025 qu'il faut le contrat de travail approuvé par le ministère de l'Emploi, en plus du passeport, du casier judiciaire, du bail et d'une facture à son adresse.",
+          "source": "https://www.reddit.com/r/Morocco/comments/1k2celj/any_foreigners_applied_for_the_1_year_visa_here/"
+        }
+      ],
+      "arnaques": [
+        "Offres d'emploi au Maroc qui demandent de payer pour le visa ou le contrat : c'est l'employeur qui paie l'attestation ANAPEC et fait viser le contrat.",
+        "« Viens avec un visa touriste, on régularisera sur place » : le changement de type de visa est interdit au Maroc, il faut redemander un visa depuis le Cameroun.",
+        "Promesse de passage vers l'Europe depuis le Maroc contre de l'argent : voie irrégulière et dangereuse."
+      ],
+      "sources_officielles": [
+        "https://www.consulat.ma/fr/visas-ordinaires",
+        "https://www.consulat.ma/fr/types-de-visas-octroyes",
+        "https://rabat.eregulations.org/procedure/181/137?l=fr",
+        "https://rabat.eregulations.org/menu/163?l=fr"
+      ]
+    },
+    {
+      "projet": "LANGUE",
+      "nom_visa": "Visa de court séjour pour un cours de moins de 3 mois (aucun visa « cours de langue » n'existe dans les textes lus)",
+      "resume": "Le Maroc permet d'apprendre l'arabe et la darija (arabe marocain). Le Centre international de langues de l'AMCI est réservé aux étudiants retenus par l'AMCI : année de français pour les non-francophones et cours de darija pour tous. Pour les autres, il faut passer par une école de langue privée. La liste officielle des visas ne prévoit pas de catégorie « école de langue » : pour un cours de moins de 3 mois, un visa de court séjour ; pour un séjour plus long, demander à l'ambassade quel visa accepter avant de payer l'école.",
+      "conditions": [
+        "Formulaire de demande de visa, deux photos couleur 4 x 3 cm fond blanc, carte d'identité, passeport valable plus longtemps que le séjour et photocopie.",
+        "Inscription à l'école de langue et preuve d'hébergement.",
+        "Billet aller-retour réservé.",
+        "Chaque séjour avec un visa de courte validité dure de 1 à 90 jours."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "MAD",
+        "detail": "Aucun montant fixe publié. À la frontière, le contrôle peut porter sur les moyens d'existence et les garanties de retour.",
+        "source": "https://www.consulat.ma/fr/types-de-visas-octroyes"
+      },
+      "frais_visa": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Prix non publié sur le site consulaire marocain.",
+        "source": "https://www.consulat.ma/fr/visas-ordinaires"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Frais de l'école de langue (variables, non publiés par une source officielle)",
+          "montant": null,
+          "devise": "MAD",
+          "source": "https://www.amci.ma/cooperation-academique"
+        },
+        {
+          "libelle": "Vol Douala - Casablanca, aller simple le moins cher relevé sur KAYAK le 16/11/2026",
+          "montant": 532,
+          "devise": "EUR",
+          "source": "https://www.kayak.fr/flight-routes/Douala-DLA/Casablanca-CMN"
+        }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Aucun délai publié.",
+        "source": "https://www.consulat.ma/fr/visas-ordinaires"
+      },
+      "test_langue": "Aucun niveau demandé.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir le cours",
+          "description": "Boursier AMCI : le Centre international de langues de l'AMCI donne des cours de darija à ses étudiants. Autres : choisir une école de langue privée et vérifier qu'elle est déclarée.",
+          "documents": ["Aucun"],
+          "ou": "https://www.amci.ma/cooperation-academique",
+          "cout": { "montant": null, "devise": "MAD", "source": "https://www.amci.ma/cooperation-academique" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Demander à l'ambassade quel visa convient",
+          "description": "Avant de payer l'école, demander à l'ambassade du Maroc à Yaoundé si un visa de court séjour suffit (cours de moins de 3 mois) ou s'il faut un autre visa.",
+          "documents": ["Programme et durée du cours"],
+          "ou": "Ambassade du Royaume du Maroc à Yaoundé",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://www.consulat.ma/fr/types-de-visas-octroyes" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Déposer la demande de visa",
+          "description": "Déposer le formulaire, les photos, la carte d'identité, le passeport et sa copie, l'inscription au cours, la réservation d'hébergement et le billet aller-retour.",
+          "documents": ["Formulaire", "2 photos 4 x 3 cm", "Passeport et copie", "Inscription au cours", "Hébergement", "Billet aller-retour"],
+          "ou": "Ambassade du Royaume du Maroc à Yaoundé",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://www.consulat.ma/fr/visas-ordinaires" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Voyager et respecter la durée du visa",
+          "description": "Ne pas dépasser la durée inscrite sur le visa. Le type de visa ne peut pas être changé une fois au Maroc.",
+          "documents": ["Passeport avec visa"],
+          "ou": "Aéroport de Douala, puis Casablanca",
+          "cout": { "montant": 532, "devise": "EUR", "source": "https://www.kayak.fr/flight-routes/Douala-DLA/Casablanca-CMN" }
+        }
+      ],
+      "motifs_refus": [
+        "Motif du séjour peu clair ou durée du cours plus longue que celle du visa demandé.",
+        "Pas de réservation d'hébergement ni de billet retour.",
+        "Dossier incomplet."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "La darija, l'arabe parlé au Maroc, aide beaucoup dans la vie de tous les jours : l'AMCI la fait apprendre à tous ses étudiants étrangers pour faciliter leur adaptation.",
+          "source": "https://www.amci.ma/cooperation-academique"
+        }
+      ],
+      "arnaques": [
+        "Écoles qui promettent un « visa étudiant garanti » pour un simple cours de langue : la liste officielle des visas ne prévoit pas ce cas.",
+        "Paiement complet de l'école avant d'avoir la réponse de l'ambassade sur le visa."
+      ],
+      "sources_officielles": [
+        "https://www.consulat.ma/fr/types-de-visas-octroyes",
+        "https://www.consulat.ma/fr/visas-ordinaires",
+        "https://www.amci.ma/cooperation-academique"
+      ]
+    },
+    {
+      "projet": "TOURISME",
+      "nom_visa": "Visa de court séjour (tourisme ou affaires) demandé à l'ambassade du Maroc à Yaoundé ; visa électronique possible seulement dans certains cas",
+      "resume": "Le Cameroun ne figure pas sur la liste des pays dont les ressortissants sont dispensés de visa : il faut un visa. Le dossier se dépose à l'ambassade du Maroc à Yaoundé ; la réservation d'hôtel et le billet aller-retour se présentent au moment de la remise du visa. Chaque séjour dure de 1 à 90 jours. Le portail officiel acces-maroc.ma délivre aussi un visa électronique : selon un site d'information sur les visas, il est ouvert aux personnes soumises au visa qui ont déjà un visa à entrées multiples valable (Schengen, États-Unis, Royaume-Uni, Canada, Australie…), mais l'éligibilité des Camerounais n'a pas pu être vérifiée sur le portail.",
+      "conditions": [
+        "Au dépôt : formulaire de demande de visa, deux photos couleur 4 x 3 cm fond blanc, carte d'identité, passeport valable plus longtemps que le séjour et photocopie.",
+        "Visite familiale : attestation de prise en charge légalisée, avec garantie des frais médicaux et du rapatriement. Voyage organisé : demande d'une agence de voyages agréée.",
+        "À la remise du visa : réservation d'hôtel (ou « voucher ») et billet aller-retour avec réservation ferme.",
+        "Affaires : invitation écrite d'un opérateur marocain, recommandation d'une chambre professionnelle ou d'un ministère, ou invitation à une foire.",
+        "Le visa ne donne pas un droit d'entrée absolu : à la frontière, la police peut vérifier les moyens d'existence, le motif du voyage et les garanties de retour."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "MAD",
+        "detail": "Aucun montant fixe n'est publié par le ministère marocain. Pour le visa électronique, un site d'information sur les visas parle de plus de 70 € par jour de séjour (carte bancaire internationale ou espèces), chiffre non confirmé officiellement.",
+        "source": "https://www.consulat.ma/fr/types-de-visas-octroyes"
+      },
+      "frais_visa": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Prix du visa vignette non publié sur le site consulaire marocain. Pour le visa électronique, un site d'information indique 770 MAD en délai normal et 1 100 MAD en express (non confirmé sur le portail officiel).",
+        "source": "https://www.consulat.ma/fr/visas-ordinaires"
+      },
+      "autres_frais": [
+        {
+          "libelle": "Visa électronique, délai normal (chiffre d'un site d'information, non confirmé sur acces-maroc.ma)",
+          "montant": 770,
+          "devise": "MAD",
+          "source": "https://visasnews.com/comment-demander-le-visa-electronique-pour-le-maroc/"
+        },
+        {
+          "libelle": "Visa électronique, délai express (même réserve)",
+          "montant": 1100,
+          "devise": "MAD",
+          "source": "https://visasnews.com/comment-demander-le-visa-electronique-pour-le-maroc/"
+        },
+        {
+          "libelle": "Vol Douala - Casablanca, aller simple le moins cher relevé sur KAYAK le 16/11/2026",
+          "montant": 532,
+          "devise": "EUR",
+          "source": "https://www.kayak.fr/flight-routes/Douala-DLA/Casablanca-CMN"
+        }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Aucun délai publié pour le visa vignette. Pour le visa électronique, la demande se fait en ligne avant le départ ; aucun délai officiel n'a pu être lu.",
+        "source": "https://www.consulat.ma/fr/visas-ordinaires"
+      },
+      "test_langue": "Aucun.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Vérifier qu'il faut un visa et si le visa électronique est possible",
+          "description": "Le Cameroun n'est pas dans la liste des pays dispensés : visa obligatoire. Si vous avez déjà un visa à entrées multiples valable d'un pays comme ceux de l'espace Schengen, les États-Unis ou le Royaume-Uni, tester votre éligibilité sur le portail officiel acces-maroc.ma.",
+          "documents": ["Passeport", "Éventuel visa Schengen, américain ou britannique valable"],
+          "ou": "https://www.acces-maroc.ma",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://www.consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Préparer le dossier",
+          "description": "Remplir le formulaire en lettres latines majuscules, réunir les photos, la carte d'identité, le passeport et sa copie, et selon le cas la prise en charge légalisée ou la demande d'agence, ou l'invitation d'affaires.",
+          "documents": ["Formulaire", "2 photos 4 x 3 cm fond blanc", "Carte d'identité", "Passeport et copie", "Prise en charge ou invitation"],
+          "ou": "Au Cameroun",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://www.consulat.ma/fr/visas-ordinaires" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Déposer la demande à Yaoundé",
+          "description": "Déposer le dossier à l'ambassade du Maroc. Appeler avant pour confirmer l'adresse, les horaires et le prix.",
+          "documents": ["Dossier complet"],
+          "ou": "Ambassade du Royaume du Maroc à Yaoundé",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://www.consulat.ma/fr/visas-ordinaires" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Présenter l'hôtel et le billet pour retirer le visa",
+          "description": "Au moment de la remise du visa, montrer la réservation d'hôtel (ou le voucher) et le billet aller-retour avec réservation ferme.",
+          "documents": ["Réservation d'hôtel", "Billet aller-retour"],
+          "ou": "Ambassade du Royaume du Maroc à Yaoundé",
+          "cout": { "montant": 532, "devise": "EUR", "source": "https://www.kayak.fr/flight-routes/Douala-DLA/Casablanca-CMN" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Voyager avec ses justificatifs",
+          "description": "Garder sur soi la réservation, le billet retour et de quoi prouver ses moyens : la police des frontières peut les demander. Ne pas dépasser la durée du visa.",
+          "documents": ["Passeport avec visa", "Réservation", "Billet retour"],
+          "ou": "Aéroport Mohammed V de Casablanca",
+          "cout": { "montant": null, "devise": "MAD", "source": "https://www.consulat.ma/fr/types-de-visas-octroyes" }
+        }
+      ],
+      "motifs_refus": [
+        "Pas de réservation d'hôtel ou de billet retour ferme à la remise du visa.",
+        "Prise en charge non légalisée pour une visite familiale.",
+        "Doute sur les moyens d'existence ou sur le retour.",
+        "Dossier incomplet."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Pendant la Coupe d'Afrique des nations 2025, le Maroc a imposé une autorisation électronique de voyage (AEVM) à huit pays africains d'habitude dispensés, du 25 septembre 2025 au 25 janvier 2026, à demander au moins 96 heures avant le départ : les règles peuvent changer vite, revérifier avant chaque voyage.",
+          "source": "https://visasnews.com/maroc-une-autorisation-electronique-de-voyage-temporairement-introduite-pour-huit-pays-africains-durant-la-can-2025/"
+        }
+      ],
+      "arnaques": [
+        "Sites privés qui imitent le portail du visa électronique et revendent la demande plus cher : le seul portail officiel est acces-maroc.ma.",
+        "Vente de « visa garanti » ou de rendez-vous par des intermédiaires."
+      ],
+      "sources_officielles": [
+        "https://www.consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+        "https://www.consulat.ma/fr/visas-ordinaires",
+        "https://www.consulat.ma/fr/types-de-visas-octroyes",
+        "https://www.acces-maroc.ma"
+      ]
+    }
+  ],
+  "cv": {
+    "format": "CV en français, une à deux pages (anglais pour les entreprises internationales)",
+    "regles": [
+      "Indiquer sa nationalité et sa situation de séjour (carte d'immatriculation, ou besoin d'un contrat visé par le ministère de l'Emploi).",
+      "Mettre en avant les compétences rares : c'est ce qui permet à l'employeur de justifier l'embauche d'un étranger face à la préférence nationale.",
+      "Ne jamais payer un recruteur pour un emploi."
+    ],
+    "source": null
+  },
+  "portails_emploi": [
+    {
+      "nom": "ANAPEC",
+      "url": "https://www.anapec.org",
+      "note": "Agence publique marocaine pour l'emploi. Elle délivre aussi à l'employeur l'attestation nécessaire pour embaucher un étranger. Pas de filtre « parrainage de visa »."
+    },
+    {
+      "nom": "ReKrute",
+      "url": "https://www.rekrute.com",
+      "note": "Site privé d'offres d'emploi au Maroc, en français. Demander à l'employeur s'il accepte de faire viser le contrat d'un étranger."
+    },
+    {
+      "nom": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs",
+      "note": "Utile pour les entreprises internationales à Casablanca et Rabat. Même question à poser dès le premier contact."
+    }
+  ],
+  "installation": [
+    {
+      "titre": "Carte d'immatriculation",
+      "texte": "Tout étranger qui veut rester plus de 3 mois au Maroc doit demander une carte d'immatriculation aux services de la Direction générale de la Sûreté nationale. Elle existe pour les étudiants, les travailleurs et les visiteurs.",
+      "source": "https://www.consulat.ma/fr/types-de-visas-octroyes"
+    },
+    {
+      "titre": "Pas de changement de visa sur place",
+      "texte": "Une fois au Maroc, on ne peut pas changer de type de visa : il faut repartir et en demander un nouveau depuis le Cameroun.",
+      "source": "https://www.consulat.ma/fr/types-de-visas-octroyes"
+    },
+    {
+      "titre": "Logement des étudiants AMCI",
+      "texte": "La Cité universitaire internationale de Rabat loge des étudiants retenus par l'AMCI, avec infirmerie, cabinet médical et activités. Loyer : 50 MAD par mois pour un étudiant, prélevé sur la bourse, plus une caution fixée chaque année.",
+      "source": "https://www.amci.ma/sites/default/files/2024-07/Reglement%20interieur%20de%20la%20CUI%202024-2025.pdf"
+    },
+    {
+      "titre": "Langue du quotidien",
+      "texte": "L'AMCI propose à tous ses étudiants des cours de darija, l'arabe parlé au Maroc, pour faciliter la vie de tous les jours.",
+      "source": "https://www.amci.ma/cooperation-academique"
+    }
+  ],
+  "points_incertains": [
+    "Visa électronique pour les Camerounais : le portail officiel acces-maroc.ma ne s'est pas laissé lire automatiquement. Les conditions (visa à entrées multiples valable de l'espace Schengen, des États-Unis, du Royaume-Uni, etc.) et les prix (770 MAD, 1 100 MAD) viennent de visasnews.com. À vérifier sur le portail avant de conseiller quelqu'un.",
+    "Prix du visa vignette à l'ambassade du Maroc à Yaoundé : non publié en ligne.",
+    "Adresse de l'ambassade du Maroc à Yaoundé : un annuaire non officiel donne « 32, rue 1793, Bastos » et une adresse électronique signalée comme ne fonctionnant plus en novembre 2025. Non retenue ; à confirmer par téléphone.",
+    "Communiqué des bourses du Royaume du Maroc 2026/2027 (50 bourses, âges, date limite du 5 juin 2026) : lu sur le site YOP L-FRII qui le reproduit, pas sur minesup.gov.cm (site très lent, page non trouvée).",
+    "Montant de l'allocation mensuelle AMCI : plusieurs sites non officiels parlent de 750 MAD par mois, un autre de 1 750 MAD. Aucune page officielle ne le confirme : non retenu.",
+    "Prix et délai de la carte d'immatriculation : un site pratique parle de 100 DH et d'environ 35 jours, non confirmé officiellement (site de la DGSN inaccessible).",
+    "Certains pays seraient dispensés de l'attestation ANAPEC selon des cabinets de conseil ; aucune liste officielle n'a été trouvée, et rien n'indique que le Cameroun en fasse partie.",
+    "SMIG 2026 (17,92 MAD de l'heure) : lu dans la presse (bladi.net) qui cite le décret n° 2.25.983 publié au Bulletin officiel ; le Bulletin officiel lui-même n'a pas pu être téléchargé.",
+    "Visa pour un cours de langue de plus de 3 mois : aucune règle officielle trouvée ; à demander à l'ambassade.",
+    "Règles du CV marocain : pas de source officielle, données comme conseils."
+  ]
+}

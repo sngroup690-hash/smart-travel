@@ -1,0 +1,154 @@
+{
+  "code": "JP",
+  "nom": "Japon",
+  "verifie_le": "2026-11-16",
+  "ville_phare": "Tokyo",
+  "accroche": "Étudier avec une bourse du gouvernement japonais ou travailler dans un pays qui recrute ceux qui apprennent sa langue.",
+  "atouts": [
+    {
+      "titre": "Une bourse publique très complète",
+      "texte": "La bourse du gouvernement japonais (MEXT) paie les frais de scolarité, une allocation chaque mois et le billet d'avion aller-retour.",
+      "source": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
+    },
+    {
+      "titre": "Le visa se demande à Yaoundé",
+      "texte": "L'ambassade du Japon au Cameroun reçoit les dossiers de visa et ne fait payer les frais qu'une fois le visa accordé.",
+      "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html"
+    },
+    {
+      "titre": "Travailler pendant ses études",
+      "texte": "Avec une autorisation, un étudiant peut travailler jusqu'à 28 heures par semaine, et 8 heures par jour pendant les longues vacances.",
+      "source": "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00003.html"
+    },
+    {
+      "titre": "Même salaire que les Japonais",
+      "texte": "Le statut de Travailleur qualifié désigné garantit le même salaire qu'un travailleur japonais, des cours de japonais et un accompagnement par l'entreprise.",
+      "source": "https://www.ssw.go.jp/en/about/visa/"
+    },
+    {
+      "titre": "Un certificat d'éligibilité gratuit",
+      "texte": "Le certificat d'éligibilité demandé par l'école ou l'employeur au Japon ne coûte rien.",
+      "source": "https://www.moj.go.jp/isa/applications/procedures/16-1.html"
+    }
+  ],
+  "opportunites": [
+    {
+      "type": "bourse",
+      "titre": "Bourse MEXT de licence",
+      "texte": "Pour les moins de 25 ans qui ont terminé 12 années de scolarité. Dossier, examens écrits (japonais, anglais, mathématiques, sciences) et entretien à l'ambassade du Japon à Yaoundé. Études de 5 ans avec la formation en japonais.",
+      "chiffre": { "valeur": 117000, "devise": "JPY", "unite": "mois", "libelle": "Allocation mensuelle de la bourse MEXT (licence)" },
+      "source": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
+    },
+    {
+      "type": "bourse",
+      "titre": "Bourse MEXT de recherche (master, doctorat)",
+      "texte": "Pour les moins de 35 ans qui peuvent être admis en master ou en doctorat. Examens de japonais et d'anglais et entretien à l'ambassade. Frais de scolarité payés et billet aller-retour.",
+      "chiffre": { "valeur": 143000, "devise": "JPY", "unite": "mois", "libelle": "Allocation mensuelle de la bourse MEXT (recherche), de 143 000 à 145 000 yens" },
+      "source": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
+    },
+    {
+      "type": "etudes",
+      "titre": "Études financées par soi-même",
+      "texte": "Admission dans une université ou une école professionnelle, qui demande le certificat d'éligibilité. Avec une autorisation, l'étudiant peut travailler à temps partiel.",
+      "chiffre": { "valeur": 28, "devise": null, "unite": "semaine", "libelle": "Heures de travail autorisées par semaine pendant les cours" },
+      "source": "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00003.html"
+    },
+    {
+      "type": "travail",
+      "titre": "Travailleur qualifié désigné (niveau 1)",
+      "texte": "Dans 19 secteurs (soins aux personnes âgées, construction, hôtellerie, agriculture, transformation alimentaire…), après un test de japonais et un test de compétences. Sans la famille au niveau 1 ; le niveau 2 permet de rester sans limite avec sa famille.",
+      "chiffre": { "valeur": 5, "devise": null, "unite": "annees", "libelle": "Durée totale de travail possible au niveau 1" },
+      "source": "https://www.ssw.go.jp/en/about/visa/"
+    },
+    {
+      "type": "travail",
+      "titre": "Ingénieur ou spécialiste diplômé",
+      "texte": "Pour un poste en lien avec son diplôme universitaire (informatique, ingénierie, commerce, traduction…). L'employeur demande le certificat d'éligibilité ; le japonais est presque toujours demandé.",
+      "chiffre": null,
+      "source": "https://www.moj.go.jp/isa/applications/status/gijinkoku.html"
+    },
+    {
+      "type": "langue",
+      "titre": "École de langue japonaise",
+      "texte": "Un à deux ans de japonais dans une école reconnue par l'État, avec le même visa étudiant. Les écoles demandent souvent la preuve d'heures de japonais déjà suivies et un garant solide.",
+      "chiffre": null,
+      "source": "https://www.moj.go.jp/isa/applications/status/student.html"
+    },
+    {
+      "type": "voyage",
+      "titre": "Visa de court séjour",
+      "texte": "Tourisme, affaires ou visite, à demander à l'ambassade à Yaoundé avec réservations, justificatifs de travail et relevés des 3 derniers mois. 120 000 F CFA pour les entrées multiples.",
+      "chiffre": { "valeur": 60000, "devise": "XAF", "unite": "total", "libelle": "Visa à une entrée, payé à la délivrance" },
+      "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html"
+    }
+  ],
+  "metiers_recherches": [
+    { "nom": "Aide-soignant pour personnes âgées", "source": "https://www.ssw.go.jp/en/about/visa/" },
+    { "nom": "Agent de nettoyage de bâtiments", "source": "https://www.ssw.go.jp/en/about/visa/" },
+    { "nom": "Ouvrier du bâtiment", "source": "https://www.ssw.go.jp/en/about/visa/" },
+    { "nom": "Ouvrier de fabrication de produits industriels", "source": "https://www.ssw.go.jp/en/about/visa/" },
+    { "nom": "Mécanicien automobile", "source": "https://www.ssw.go.jp/en/about/visa/" },
+    { "nom": "Agent de l'aviation (bagages, entretien des avions)", "source": "https://www.ssw.go.jp/en/about/visa/" },
+    { "nom": "Réceptionniste d'hôtel", "source": "https://www.ssw.go.jp/en/about/visa/" },
+    { "nom": "Chauffeur de camion ou de taxi", "source": "https://www.ssw.go.jp/en/about/visa/" },
+    { "nom": "Ouvrier agricole ou d'élevage", "source": "https://www.ssw.go.jp/en/about/visa/" },
+    { "nom": "Ouvrier de la transformation alimentaire", "source": "https://www.ssw.go.jp/en/about/visa/" }
+  ],
+  "bourses": [
+    {
+      "nom": "Bourse du gouvernement japonais (MEXT), étudiants chercheurs",
+      "organisme": "Ministère japonais de l'Éducation (MEXT), par recommandation de l'ambassade du Japon au Cameroun",
+      "niveaux": ["master", "doctorat"],
+      "couvre": "Frais de scolarité, allocation de 143 000 à 145 000 yens par mois, billet d'avion aller-retour.",
+      "periode": "Dépôt au printemps à l'ambassade de Yaoundé (13 mai en 2024, 26 mai en 2025) ; arrivée au Japon en avril ou en septembre-octobre de l'année suivante.",
+      "url": "https://www.studyinjapan.go.jp/fr/planning/scholarships/mext-scholarships/"
+    },
+    {
+      "nom": "Bourse du gouvernement japonais (MEXT), licence, collège de technologie, école professionnelle",
+      "organisme": "Ministère japonais de l'Éducation (MEXT), par recommandation de l'ambassade du Japon au Cameroun",
+      "niveaux": ["licence"],
+      "couvre": "Frais de scolarité, allocation de 117 000 yens par mois, billet d'avion aller-retour, formation en japonais au début.",
+      "periode": "Même calendrier que la bourse de recherche ; voir l'avis annuel de l'ambassade.",
+      "url": "https://www.studyinjapan.go.jp/fr/planning/scholarships/mext-scholarships/"
+    },
+    {
+      "nom": "Bourse MEXT par recommandation d'une université",
+      "organisme": "Universités japonaises liées par un accord d'échange avec un établissement étranger",
+      "niveaux": ["licence", "master", "doctorat"],
+      "couvre": "Mêmes avantages que la bourse MEXT ; réservée aux étudiants d'universités partenaires.",
+      "periode": "Arrivée en général en septembre ou octobre, parfois en avril ; calendrier fixé par chaque université.",
+      "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
+    }
+  ],
+  "prudence": [
+    "Le japonais est indispensable pour la plupart des études et presque tous les emplois. Le test JLPT n'est pas organisé au Cameroun : les centres les plus proches sont à Abidjan, Kinshasa, Cotonou, Accra et Dakar.",
+    "L'ambassade du Japon signale de fausses informations sur les visas japonais sur les réseaux sociaux : les frais sont de 60 000 à 120 000 F CFA, payés à la délivrance, et ses agents ne demandent jamais d'autres frais.",
+    "Pour les études sans bourse, le financement est examiné de près par l'immigration et par l'école : un garant sans revenus réguliers entraîne souvent un refus.",
+    "Le secteur de la restauration du Travailleur qualifié désigné n'accepte plus de nouvelles demandes en ce moment.",
+    "Le renouvellement du titre de séjour coûte beaucoup plus cher depuis le 1er octobre 2026 (33 000 yens pour un an, contre 6 000 yens avant).",
+    "Un visa étudiant ne permet pas de travailler à plein temps : 28 heures par semaine au plus."
+  ],
+  "photos": [
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Tokyo_Tower%2C_Minato_City.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg",
+      "auteur": "David Kernan",
+      "licence": "CC BY 4.0",
+      "description": "Tokyo, la tour de Tokyo dans le quartier de Minato"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/5/53/Chureito_Pagoda_and_Mount_Fuji_2023-03-07.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chureito_Pagoda_and_Mount_Fuji_2023-03-07.jpg",
+      "auteur": "Stjepko Krehula",
+      "licence": "CC BY 4.0",
+      "description": "La pagode Chureito et le mont Fuji"
+    },
+    {
+      "fichier": "https://upload.wikimedia.org/wikipedia/commons/1/18/Yasuda_Auditorium_-_Tokyo_University.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Yasuda_Auditorium_-_Tokyo_University.jpg",
+      "auteur": "Kakidai",
+      "licence": "CC BY-SA 4.0",
+      "description": "Université de Tokyo, l'auditorium Yasuda"
+    }
+  ]
+}

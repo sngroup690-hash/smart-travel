@@ -1,0 +1,528 @@
+{
+  "code": "JP",
+  "nom": "Japon",
+  "verifie_le": "2026-11-16",
+  "devise": "JPY",
+  "vol_depuis_douala": {
+    "depuis": "Douala",
+    "vers": "Tokyo (Narita)",
+    "prix_aller_simple_min": null,
+    "prix_aller_simple_max": null,
+    "devise": "JPY",
+    "compagnies": ["Turkish Airlines"],
+    "note": "Aucun prix d'aller simple publié pour Douala vers Tokyo sur les comparateurs consultés le 16 novembre 2026. Seul relevé : aller-retour le moins cher vu par un utilisateur de Kayak dans les 72 dernières heures, 239 671 yens (Turkish Airlines, départ le 14 décembre 2026, deux escales à Yaoundé et Istanbul, environ 24 heures de trajet) ; prix habituels d'un aller-retour 255 479 à 338 334 yens. Un autre aller-retour à 304 020 yens passe par Casablanca et Doha (plusieurs compagnies). Pas de vol direct.",
+    "source": "https://www.kayak.co.jp/フライト/ドゥアラ-Douala-DLA/東京-成田国際空港-NRT"
+  },
+  "parcours": [
+    {
+      "projet": "ETUDES",
+      "nom_visa": "Visa d'études (statut de résidence « Étudiant », ryūgaku), délivré après le certificat d'éligibilité (COE)",
+      "resume": "Deux voies au départ du Cameroun. La bourse du gouvernement japonais (MEXT) par recommandation de l'ambassade du Japon à Yaoundé : frais de scolarité payés, allocation mensuelle et billet aller-retour. Ou une admission financée par soi-même dans une université, une école professionnelle ou une école de langue japonaise. Dans les deux cas, l'établissement demande d'abord le certificat d'éligibilité (COE) à l'immigration japonaise (gratuit, 1 à 3 mois), puis l'étudiant demande le visa à l'ambassade du Japon à Yaoundé (plus de deux semaines, 60 000 F CFA payés seulement si le visa est accordé). Points durs : la preuve de financement est examinée de près, le japonais est indispensable pour la plupart des formations, et le test JLPT n'est pas organisé au Cameroun. Sur place, l'étudiant peut travailler jusqu'à 28 heures par semaine avec une autorisation.",
+      "conditions": [
+        "Admission dans un établissement japonais : université, école professionnelle, ou école de langue japonaise figurant sur la liste officielle des établissements reconnus.",
+        "Certificat d'éligibilité (COE) délivré par l'immigration japonaise, demandé par l'établissement ou un représentant autorisé.",
+        "Formulaire de prise en charge des dépenses (経費支弁書) et pièces qui prouvent que les études et la vie au Japon seront payées, ou attestation de bourse.",
+        "Bourse MEXT, licence : avoir moins de 25 ans et 12 années de scolarité (ou être en dernière année).",
+        "Bourse MEXT, recherche (master ou doctorat) : avoir moins de 35 ans et pouvoir être admis en master ou en doctorat au Japon.",
+        "Dossier de visa à l'ambassade : formulaire rempli et signé, photo couleur 4 x 4 sur fond blanc, passeport valable au moins 3 mois, acte de naissance original, extrait de casier judiciaire de moins de 3 mois, originaux et photocopies, en plus du COE."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "JPY",
+        "detail": "Aucun montant fixe publié par l'immigration japonaise. Le dossier du COE contient un formulaire de prise en charge des dépenses et des justificatifs (relevés, attestation de revenus du garant, ou attestation de bourse). Chaque école fixe le montant qu'elle juge suffisant. Les boursiers MEXT sont pris en charge par la bourse.",
+        "source": "https://www.moj.go.jp/isa/applications/status/student.html"
+      },
+      "frais_visa": {
+        "montant": 60000,
+        "devise": "XAF",
+        "detail": "Visa à une entrée : 60 000 F CFA ; entrées multiples : 120 000 F CFA. Les frais ne se paient pas au dépôt, seulement quand le visa est délivré. L'ambassade précise que ses agents ne facturent jamais d'autres frais.",
+        "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html"
+      },
+      "autres_frais": [
+        { "libelle": "Certificat d'éligibilité (COE) : gratuit", "montant": 0, "devise": "JPY", "source": "https://www.moj.go.jp/isa/applications/procedures/16-1.html" },
+        { "libelle": "Renouvellement du titre de séjour pour 1 an au Japon (tarif depuis le 1er octobre 2026 ; 10 000 yens pour 3 mois au plus, 48 000 yens pour plus d'un an et moins de 3 ans)", "montant": 33000, "devise": "JPY", "source": "https://www.moj.go.jp/isa/applications/procedures/16-3.html" }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "Deux délais s'additionnent : 1 à 3 mois pour le COE (délai standard de l'immigration japonaise), puis l'examen du visa à l'ambassade, qui « peut prendre plus de deux semaines ». L'ambassade n'accepte pas les demandes urgentes, sauf évacuation sanitaire ou raison humanitaire. Le passeport ne peut pas être retiré pendant l'examen.",
+        "source": "https://www.moj.go.jp/isa/applications/procedures/16-1.html"
+      },
+      "test_langue": "Aucun test n'est exigé par la loi pour le visa ; c'est l'établissement qui fixe le niveau. Pour une formation en japonais, il faut presque toujours le JLPT ou un autre justificatif ; selon des témoignages de 2026, les écoles de langue demandent la preuve d'au moins 150 heures de cours de japonais. Le JLPT n'est pas organisé au Cameroun : centres les plus proches à Abidjan, Kinshasa, Cotonou, Accra ou Dakar (session de décembre). Bourse MEXT : examens écrits de japonais et d'anglais (recherche), plus mathématiques et sciences pour la licence.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Choisir entre la bourse MEXT et le financement personnel",
+          "description": "La bourse MEXT par recommandation de l'ambassade couvre les frais de scolarité, une allocation mensuelle (117 000 yens en licence, 143 000 à 145 000 yens en recherche) et le billet aller-retour. Sinon, il faut financer soi-même les études et la vie au Japon.",
+          "documents": [],
+          "ou": "Depuis le Cameroun",
+          "cout": { "montant": 0, "devise": "JPY", "source": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Déposer le dossier MEXT à l'ambassade",
+          "description": "Pour la bourse, toutes les pièces et les entretiens passent par l'ambassade du Japon au Cameroun. Le dépôt a lieu au printemps (le 13 mai en 2024 et le 26 mai en 2025, avant 16 h, selon les avis de l'ambassade) ; surveiller l'avis de l'année sur le site de l'ambassade. Suivent les examens écrits et l'entretien, puis la décision du ministère japonais ; l'arrivée au Japon se fait en avril ou en septembre-octobre.",
+          "documents": ["Formulaire de candidature MEXT", "Pièces listées dans l'avis annuel de l'ambassade (relevés, diplômes…)"],
+          "ou": "Ambassade du Japon, Rue 1828, Bastos-Ekoudou, Yaoundé (BP 6868), tél. +237 222 20 62 02",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://www.cmr.emb-japan.go.jp/itpr_ja/11_000001_00859.html" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Apprendre le japonais et prouver ses heures de cours",
+          "description": "Commencer le japonais dès que possible : cours en ligne gratuits de la Fondation du Japon et de la NHK, recommandés par l'ambassade. Garder les attestations d'heures de cours. Le JLPT se passe hors du Cameroun.",
+          "documents": ["Attestations de cours de japonais", "Résultat du JLPT si disponible"],
+          "ou": "En ligne ; JLPT à Abidjan, Kinshasa, Cotonou, Accra ou Dakar",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://www.jlpt.jp/e/application/overseas_list.html" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Déposer sa candidature auprès de l'établissement",
+          "description": "Candidater directement à l'université, à l'école professionnelle ou à l'école de langue. Pour une école de langue, vérifier qu'elle figure sur la liste officielle des établissements reconnus par l'État japonais.",
+          "documents": ["Diplômes et relevés traduits", "Passeport", "Photos"],
+          "ou": "En ligne ou par courrier",
+          "cout": { "montant": null, "devise": "JPY", "source": "https://www.moj.go.jp/isa/applications/status/student.html" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Préparer le dossier de financement",
+          "description": "Remplir le formulaire de prise en charge des dépenses avec le garant, et rassembler les relevés bancaires et les attestations de revenus. L'école prépare de son côté les formulaires de confirmation qu'elle doit signer.",
+          "documents": ["Formulaire de prise en charge (経費支弁書)", "Relevés bancaires du garant", "Attestation de revenus ou de travail du garant", "Attestation de bourse le cas échéant"],
+          "ou": "Envoi à l'établissement",
+          "cout": { "montant": null, "devise": "JPY", "source": "https://www.moj.go.jp/isa/applications/status/student.html" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Laisser l'établissement demander le COE",
+          "description": "L'établissement dépose la demande de certificat d'éligibilité au bureau d'immigration au Japon. C'est gratuit ; le délai standard est de 1 à 3 mois. Le COE est ensuite envoyé à l'étudiant.",
+          "documents": ["Formulaire de demande du COE", "Photo aux normes", "Dossier de financement"],
+          "ou": "Bureau régional de l'immigration au Japon (démarche faite par l'établissement)",
+          "cout": { "montant": 0, "devise": "JPY", "source": "https://www.moj.go.jp/isa/applications/procedures/16-1.html" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Demander le visa à l'ambassade du Japon",
+          "description": "Déposer le dossier du lundi au vendredi entre 8 h 30 et 11 h 30, avec les originaux et les photocopies. L'examen peut prendre plus de deux semaines ; déposer bien avant la rentrée.",
+          "documents": ["COE", "Formulaire de visa rempli et signé", "Photo couleur 4 x 4", "Passeport", "Acte de naissance original", "Extrait de casier judiciaire de moins de 3 mois"],
+          "ou": "Ambassade du Japon à Yaoundé, Bastos-Ekoudou",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Retirer le visa et payer les frais",
+          "description": "Retrait entre 8 h 30 et 12 h et entre 13 h 30 et 15 h 30. Les frais ne sont payés qu'à la délivrance du visa.",
+          "documents": ["Reçu de dépôt"],
+          "ou": "Ambassade du Japon à Yaoundé",
+          "cout": { "montant": 60000, "devise": "XAF", "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html" }
+        },
+        {
+          "ordre": 9,
+          "titre": "Déclarer son adresse et s'affilier à l'assurance maladie",
+          "description": "La carte de résident est remise pour un séjour de plus de 3 mois. Déclarer son adresse à la mairie dans les 14 jours après l'installation, puis s'inscrire à l'assurance maladie nationale à la mairie.",
+          "documents": ["Carte de résident", "Passeport"],
+          "ou": "Mairie du lieu de résidence au Japon",
+          "cout": { "montant": null, "devise": "JPY", "source": "https://www.moj.go.jp/isa/content/001450901.pdf" }
+        },
+        {
+          "ordre": 10,
+          "titre": "Demander l'autorisation de travailler à temps partiel",
+          "description": "Un étudiant ne peut travailler qu'avec l'autorisation d'activité hors statut : 28 heures par semaine au plus, 8 heures par jour pendant les longues vacances de l'établissement.",
+          "documents": ["Formulaire de demande", "Carte de résident"],
+          "ou": "Bureau régional de l'immigration",
+          "cout": { "montant": 0, "devise": "JPY", "source": "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00003.html" }
+        }
+      ],
+      "motifs_refus": [
+        "COE refusé parce que le financement n'est pas prouvé ou que le garant n'a pas de revenus suffisants et réguliers.",
+        "Niveau de japonais insuffisant ou heures de cours non prouvées pour une école de langue.",
+        "Dossier de visa incomplet ou sans originaux : l'ambassade peut le rejeter dès le dépôt.",
+        "Documents complémentaires demandés et non fournis ; l'ambassade rappelle que fournir toutes les pièces ne garantit pas le visa."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Des candidats de 2026 rapportent que les écoles de langue demandent la preuve de 150 heures de cours de japonais et examinent de près la situation financière du garant avant même de déposer le COE.",
+          "source": "https://www.reddit.com/r/movingtojapan/comments/1s4xu2t/potential_coe_rejection_due_to_proof_of_japanese/"
+        },
+        {
+          "texte": "Un candidat africain rapportait que plusieurs écoles de langue refusaient certaines nationalités africaines : contacter plusieurs écoles et demander tout de suite si elles acceptent les Camerounais (témoignage ancien, 2016).",
+          "source": "https://www.reddit.com/r/japanlife/comments/4tqbhs/language_schools_and_african_nationals/"
+        },
+        {
+          "texte": "L'ambassade met en garde contre les fausses informations sur les visas japonais qui circulent sur les réseaux sociaux : seuls comptent les frais affichés (60 000 à 120 000 F CFA).",
+          "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html"
+        }
+      ],
+      "arnaques": [
+        "Agents qui réclament des frais en plus pour « accélérer » ou « garantir » le visa : l'ambassade dit que ses agents ne facturent jamais d'autres frais et que l'examen est fait par plusieurs agents.",
+        "Fausses écoles ou intermédiaires qui promettent « études + travail à plein temps » : le visa étudiant limite le travail à 28 heures par semaine.",
+        "Faux comptes de bourse « MEXT » qui demandent des frais de dossier : la candidature se dépose à l'ambassade, sans frais."
+      ],
+      "sources_officielles": [
+        "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html",
+        "https://www.cmr.emb-japan.go.jp/itpr_ja/11_000001_00859.html",
+        "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+        "https://www.moj.go.jp/isa/applications/status/student.html",
+        "https://www.moj.go.jp/isa/applications/procedures/16-1.html",
+        "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00003.html",
+        "https://www.moj.go.jp/isa/content/001450901.pdf"
+      ]
+    },
+    {
+      "projet": "TRAVAIL",
+      "nom_visa": "Visa de travail après certificat d'éligibilité (COE) : statut « Ingénieur / Spécialiste en sciences humaines / Services internationaux », ou « Travailleur qualifié désigné » (Specified Skilled Worker, 19 secteurs)",
+      "resume": "Il faut un employeur au Japon, qui demande le certificat d'éligibilité (COE) à l'immigration ; le visa se demande ensuite à l'ambassade du Japon à Yaoundé. Pour un Camerounais diplômé, la voie la plus réaliste est le statut « Ingénieur / Spécialiste en sciences humaines / Services internationaux » : un poste en lien avec un diplôme universitaire, ou avec une expérience prouvée (3 ans au moins pour les métiers de services internationaux comme la traduction). Autre voie : le « Travailleur qualifié désigné » de niveau 1 (jusqu'à 5 ans au total, sans la famille, même salaire que les Japonais) dans 19 secteurs, qui exige de réussir un test de japonais et un test de compétences du secteur ; ces tests ne sont pas organisés au Cameroun, et beaucoup d'étrangers les passent au Japon après être venus comme étudiants. Le niveau 2 permet de rester sans limite avec sa famille. Dans presque tous les cas, il faut parler japonais.",
+      "conditions": [
+        "Offre d'emploi d'une entreprise au Japon qui accepte de demander le COE.",
+        "Statut « Ingénieur / Spécialiste » : diplôme universitaire (ou d'une école professionnelle japonaise) en lien avec le poste, ou expérience professionnelle prouvée ; 3 ans au moins pour les services internationaux (traduction, interprétation, enseignement de langue), sauf pour un diplômé universitaire.",
+        "Travailleur qualifié désigné (niveau 1) : avoir réussi un test de japonais et le test de compétences du secteur visé, ou avoir terminé le stage technique de niveau 2.",
+        "Travailleur qualifié désigné : réussir l'entretien d'embauche et signer un contrat ; salaire égal à celui des travailleurs japonais.",
+        "Dossier de visa à l'ambassade : COE, formulaire, photo 4 x 4, passeport, acte de naissance original, casier judiciaire de moins de 3 mois."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "JPY",
+        "detail": "Pas de somme à bloquer : c'est le contrat de travail qui prouve les moyens de vivre.",
+        "source": "https://www.ssw.go.jp/en/about/visa/"
+      },
+      "frais_visa": {
+        "montant": 60000,
+        "devise": "XAF",
+        "detail": "Visa à une entrée : 60 000 F CFA ; entrées multiples : 120 000 F CFA. Payés seulement à la délivrance du visa.",
+        "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html"
+      },
+      "autres_frais": [
+        { "libelle": "Certificat d'éligibilité (COE) : gratuit", "montant": 0, "devise": "JPY", "source": "https://www.moj.go.jp/isa/applications/procedures/16-1.html" },
+        { "libelle": "Tests de japonais et de compétences du Travailleur qualifié désigné : payants, prix variables selon le test", "montant": null, "devise": "JPY", "source": "https://www.ssw.go.jp/en/about/sswv/" },
+        { "libelle": "Renouvellement du titre de séjour pour 1 an (tarif depuis le 1er octobre 2026 ; 64 000 yens de 3 à moins de 5 ans, 75 000 yens pour 5 ans ou plus)", "montant": 33000, "devise": "JPY", "source": "https://www.moj.go.jp/isa/applications/procedures/16-3.html" }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "1 à 3 mois pour le COE (délai standard), puis l'examen du visa à l'ambassade, qui peut prendre plus de deux semaines. La recherche d'employeur et la préparation des tests ne sont pas comptées.",
+        "source": "https://www.moj.go.jp/isa/applications/procedures/16-1.html"
+      },
+      "test_langue": "Statut « Ingénieur / Spécialiste » : pas de test imposé par la loi, mais la plupart des employeurs exigent un bon niveau de japonais (JLPT). Travailleur qualifié désigné : test de japonais obligatoire (le site officiel recommande le JFT-Basic à ceux qui pensaient au JLPT de niveau N4 ou N5). Le JLPT n'est pas organisé au Cameroun.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Apprendre le japonais et passer un test",
+          "description": "Viser au moins le niveau demandé par le secteur ou l'employeur. Le JLPT se passe dans un centre hors du Cameroun (Abidjan, Kinshasa, Cotonou, Accra, Dakar) ; vérifier sur le site du JFT-Basic si une session existe dans un pays proche.",
+          "documents": ["Passeport"],
+          "ou": "Cours en ligne ; examen hors du Cameroun",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://www.jlpt.jp/e/application/overseas_list.html" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Préparer un CV japonais et traduire ses diplômes",
+          "description": "Préparer le rirekisho (CV japonais normalisé) et faire traduire diplômes et attestations de travail, qui servent aussi au dossier du COE.",
+          "documents": ["Diplômes", "Attestations de travail", "Photo récente"],
+          "ou": "Depuis le Cameroun",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://jsite.mhlw.go.jp/aichi-foreigner/library/aichi-foreigner/gaikokujin/en/pdf/rirekisyo-en1.pdf" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Chercher un employeur",
+          "description": "Depuis l'étranger, l'entretien se fait directement avec l'entreprise ou par une agence de placement. Une fois au Japon, le service public de l'emploi (Hello Work) aide aussi les étrangers.",
+          "documents": ["Rirekisho", "Résultat du test de japonais"],
+          "ou": "En ligne, depuis le Cameroun",
+          "cout": { "montant": 0, "devise": "JPY", "source": "https://www.ssw.go.jp/en/about/sswv/" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Passer les tests du Travailleur qualifié désigné si c'est la voie choisie",
+          "description": "Réussir le test de compétences du secteur et le test de japonais. Le secteur de la restauration n'accepte pas de nouvelles demandes en ce moment.",
+          "documents": ["Passeport", "Inscription au test"],
+          "ou": "Centres d'examen indiqués sur le site officiel (au Japon ou dans les pays où le test est organisé)",
+          "cout": { "montant": null, "devise": "JPY", "source": "https://www.ssw.go.jp/en/about/visa/" }
+        },
+        {
+          "ordre": 5,
+          "titre": "Signer le contrat de travail",
+          "description": "Le contrat fixe le poste et le salaire. Pour le Travailleur qualifié désigné, le salaire doit être le même que celui d'un Japonais et l'entreprise doit fournir un accompagnement.",
+          "documents": ["Contrat de travail"],
+          "ou": "À distance",
+          "cout": { "montant": 0, "devise": "JPY", "source": "https://www.ssw.go.jp/en/about/visa/" }
+        },
+        {
+          "ordre": 6,
+          "titre": "Laisser l'employeur demander le COE",
+          "description": "L'entreprise dépose la demande de certificat d'éligibilité au bureau d'immigration. Gratuit, délai standard de 1 à 3 mois.",
+          "documents": ["Diplômes", "Attestations d'expérience", "Contrat", "Photo"],
+          "ou": "Bureau régional de l'immigration au Japon (démarche faite par l'employeur)",
+          "cout": { "montant": 0, "devise": "JPY", "source": "https://www.moj.go.jp/isa/applications/procedures/16-1.html" }
+        },
+        {
+          "ordre": 7,
+          "titre": "Demander le visa à l'ambassade du Japon",
+          "description": "Dépôt du lundi au vendredi entre 8 h 30 et 11 h 30, avec originaux et photocopies. Frais payés à la délivrance.",
+          "documents": ["COE", "Formulaire de visa", "Photo 4 x 4", "Passeport", "Acte de naissance original", "Casier judiciaire de moins de 3 mois"],
+          "ou": "Ambassade du Japon, Rue 1828, Bastos-Ekoudou, Yaoundé",
+          "cout": { "montant": 60000, "devise": "XAF", "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html" }
+        },
+        {
+          "ordre": 8,
+          "titre": "Déclarer son adresse dans les 14 jours",
+          "description": "Avec la carte de résident reçue à l'arrivée, déclarer son adresse à la mairie dans les 14 jours, puis s'affilier à l'assurance maladie (des salariés ou nationale).",
+          "documents": ["Carte de résident", "Passeport"],
+          "ou": "Mairie du lieu de résidence",
+          "cout": { "montant": null, "devise": "JPY", "source": "https://www.moj.go.jp/isa/content/001450901.pdf" }
+        },
+        {
+          "ordre": 9,
+          "titre": "Renouveler son titre de séjour à temps",
+          "description": "Depuis le 1er octobre 2026, le renouvellement coûte de 10 000 à 75 000 yens selon la durée accordée (6 000 yens avant).",
+          "documents": ["Carte de résident", "Passeport", "Attestation de l'employeur"],
+          "ou": "Bureau régional de l'immigration",
+          "cout": { "montant": 33000, "devise": "JPY", "source": "https://www.moj.go.jp/isa/applications/procedures/16-3.html" }
+        }
+      ],
+      "motifs_refus": [
+        "Poste sans lien avec le diplôme ou l'expérience (statut « Ingénieur / Spécialiste »).",
+        "Expérience non prouvée par des attestations quand il n'y a pas de diplôme universitaire.",
+        "Tests de japonais ou de compétences non réussis (Travailleur qualifié désigné).",
+        "Secteur fermé aux nouvelles demandes (restauration, en novembre 2026).",
+        "Dossier de visa incomplet ou sans originaux."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Le site officiel du Travailleur qualifié désigné conseille à ceux qui pensaient passer le JLPT de niveau N4 ou N5 d'utiliser plutôt le JFT-Basic.",
+          "source": "https://www.moj.go.jp/isa/applications/ssw/index.html"
+        },
+        {
+          "texte": "Un étudiant déjà au Japon peut changer de statut pour devenir Travailleur qualifié désigné après avoir réussi les tests : c'est souvent plus simple que de passer les tests depuis l'Afrique.",
+          "source": "https://www.ssw.go.jp/en/about/sswv/"
+        }
+      ],
+      "arnaques": [
+        "Agences qui vendent un « contrat au Japon » ou un « visa de travail » contre des frais : sans COE demandé par un employeur, il n'y a pas de visa de travail, et l'ambassade ne facture que 60 000 à 120 000 F CFA.",
+        "Départ avec un visa de court séjour « pour trouver du travail sur place » : le visa de visiteur temporaire ne permet pas de travailler.",
+        "Fausses informations sur les visas japonais diffusées sur les réseaux sociaux, signalées par l'ambassade en 2026."
+      ],
+      "sources_officielles": [
+        "https://www.ssw.go.jp/en/about/visa/",
+        "https://www.ssw.go.jp/en/about/sswv/",
+        "https://www.moj.go.jp/isa/applications/ssw/index.html",
+        "https://www.moj.go.jp/isa/applications/status/gijinkoku.html",
+        "https://www.moj.go.jp/isa/applications/procedures/16-1.html",
+        "https://www.moj.go.jp/isa/applications/procedures/16-3.html",
+        "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html"
+      ]
+    },
+    {
+      "projet": "LANGUE",
+      "nom_visa": "Visa d'études (statut « Étudiant ») pour une école de langue japonaise, après certificat d'éligibilité (COE)",
+      "resume": "Pour apprendre le japonais au Japon, en général un à deux ans dans une école de langue. Le parcours est celui des études : l'école demande le COE, puis le visa se demande à l'ambassade à Yaoundé. L'école doit figurer sur la liste officielle des établissements de langue japonaise reconnus. Le financement est examiné de près, et les écoles demandent souvent la preuve d'heures de japonais déjà suivies. Sur place, travail possible jusqu'à 28 heures par semaine avec autorisation.",
+      "conditions": [
+        "Admission dans une école de langue japonaise figurant sur la liste officielle des établissements reconnus.",
+        "Certificat d'éligibilité (COE) demandé par l'école.",
+        "Formulaire de prise en charge des dépenses et justificatifs du garant.",
+        "Dossier de visa à l'ambassade (formulaire, photo, passeport, acte de naissance, casier judiciaire)."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "JPY",
+        "detail": "Aucun montant fixe publié par l'immigration japonaise : l'école fixe le montant qu'elle juge suffisant et vérifie les justificatifs du garant.",
+        "source": "https://www.moj.go.jp/isa/applications/status/student.html"
+      },
+      "frais_visa": {
+        "montant": 60000,
+        "devise": "XAF",
+        "detail": "Visa à une entrée, payé à la délivrance.",
+        "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html"
+      },
+      "autres_frais": [
+        { "libelle": "Certificat d'éligibilité (COE) : gratuit", "montant": 0, "devise": "JPY", "source": "https://www.moj.go.jp/isa/applications/procedures/16-1.html" }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "1 à 3 mois pour le COE, puis plus de deux semaines possibles pour le visa à l'ambassade.",
+        "source": "https://www.moj.go.jp/isa/applications/procedures/16-1.html"
+      },
+      "test_langue": "Pas de test obligatoire par la loi, mais les écoles demandent souvent la preuve d'heures de cours de japonais (150 heures selon des témoignages de 2026) ou un résultat de JLPT ou de JFT-Basic.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Commencer le japonais au Cameroun",
+          "description": "Suivre des cours et garder les attestations d'heures. Les cours en ligne de la Fondation du Japon et de la NHK sont recommandés par l'ambassade.",
+          "documents": ["Attestations de cours"],
+          "ou": "En ligne ou dans un cours au Cameroun",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://www.cmr.emb-japan.go.jp/itpr_ja/11_000001_00859.html" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Choisir une école reconnue et s'inscrire",
+          "description": "Vérifier que l'école figure sur la liste officielle et demander tout de suite si elle accepte les candidats camerounais.",
+          "documents": ["Passeport", "Diplômes", "Photos"],
+          "ou": "En ligne",
+          "cout": { "montant": null, "devise": "JPY", "source": "https://www.moj.go.jp/isa/applications/status/student.html" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Envoyer le dossier financier pour le COE",
+          "description": "L'école dépose la demande de COE avec le formulaire de prise en charge et les relevés du garant.",
+          "documents": ["Formulaire de prise en charge", "Relevés bancaires", "Attestation de revenus du garant"],
+          "ou": "Envoi à l'école",
+          "cout": { "montant": 0, "devise": "JPY", "source": "https://www.moj.go.jp/isa/applications/procedures/16-1.html" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Demander le visa à Yaoundé",
+          "description": "Déposer le COE et le dossier à l'ambassade, puis payer 60 000 F CFA au retrait du visa.",
+          "documents": ["COE", "Formulaire de visa", "Photo 4 x 4", "Passeport", "Acte de naissance", "Casier judiciaire"],
+          "ou": "Ambassade du Japon à Yaoundé",
+          "cout": { "montant": 60000, "devise": "XAF", "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html" }
+        },
+        {
+          "ordre": 5,
+          "titre": "S'installer et demander l'autorisation de travail",
+          "description": "Déclarer son adresse en mairie dans les 14 jours, s'inscrire à l'assurance maladie nationale, puis demander l'autorisation de travailler 28 heures par semaine au plus.",
+          "documents": ["Carte de résident"],
+          "ou": "Mairie, puis bureau de l'immigration",
+          "cout": { "montant": 0, "devise": "JPY", "source": "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00003.html" }
+        }
+      ],
+      "motifs_refus": [
+        "Financement insuffisant ou garant sans revenus réguliers.",
+        "Heures de japonais non prouvées.",
+        "École non reconnue."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Des candidats de 2026 expliquent que l'école vérifie elle-même la preuve des 150 heures de japonais et les ressources du garant avant de déposer le COE.",
+          "source": "https://www.reddit.com/r/movingtojapan/comments/1s4xu2t/potential_coe_rejection_due_to_proof_of_japanese/"
+        }
+      ],
+      "arnaques": [
+        "Intermédiaires qui promettent « école de langue + travail à plein temps » : le travail est limité à 28 heures par semaine.",
+        "Frais de « dossier visa » réclamés par des tiers : l'ambassade ne demande que les frais de visa, à la délivrance."
+      ],
+      "sources_officielles": [
+        "https://www.moj.go.jp/isa/applications/status/student.html",
+        "https://www.moj.go.jp/isa/applications/procedures/16-1.html",
+        "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html"
+      ]
+    },
+    {
+      "projet": "TOURISME",
+      "nom_visa": "Visa de court séjour (visiteur temporaire) pour tourisme, affaires ou visite, demandé à l'ambassade du Japon à Yaoundé",
+      "resume": "Le Camerounais demande son visa à l'ambassade du Japon à Yaoundé, en personne, avec les originaux et les photocopies. Pour le tourisme : réservation d'hôtel et de vol aller-retour, justificatifs de situation (travail, entreprise) et relevés bancaires des 3 derniers mois. Pour les affaires ou une visite : lettre d'invitation et lettre de garantie de la personne au Japon. Les frais (60 000 F CFA, ou 120 000 F CFA pour les entrées multiples) ne se paient qu'à la délivrance. L'examen peut prendre plus de deux semaines.",
+      "conditions": [
+        "Formulaire de demande rempli et signé, photo couleur 4 x 4 de préférence sur fond blanc.",
+        "Passeport valable au moins 3 mois, acte de naissance original, extrait de casier judiciaire de moins de 3 mois.",
+        "Réservation d'hôtel (tourisme et affaires) et réservation de vol aller-retour.",
+        "Justificatifs de situation : pour un salarié, attestation de travail, 3 derniers bulletins de salaire, autorisation de congé ou lettre de mission ; pour un commerçant, certificat de non-redevance, registre de commerce, carte de contribuable, licence d'importation, attestation de localisation.",
+        "Relevés bancaires des 3 derniers mois et attestation de compte.",
+        "Affaires ou visite : lettre d'invitation du partenaire au Japon (avec le dossier fiscal de sa société, ou la copie de sa carte de résident) et lettre de garantie de séjour et d'hébergement."
+      ],
+      "preuve_fonds": {
+        "montant": null,
+        "devise": "XAF",
+        "detail": "Aucun montant fixe publié : l'ambassade demande les relevés de compte des 3 derniers mois et une attestation de compte.",
+        "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html"
+      },
+      "frais_visa": {
+        "montant": 60000,
+        "devise": "XAF",
+        "detail": "Visa à une entrée : 60 000 F CFA ; entrées multiples : 120 000 F CFA. Payés seulement à la délivrance du visa, jamais au dépôt.",
+        "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html"
+      },
+      "autres_frais": [
+        { "libelle": "Visa à entrées multiples", "montant": 120000, "devise": "XAF", "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html" }
+      ],
+      "delai_jours": {
+        "officiel": null,
+        "terrain": null,
+        "detail": "L'ambassade ne donne pas de délai fixe : la vérification « peut prendre plus de deux semaines ». Pas de procédure urgente, sauf évacuation sanitaire ou raison humanitaire. Le passeport reste à l'ambassade pendant l'examen.",
+        "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html"
+      },
+      "test_langue": "Aucun.",
+      "etapes": [
+        {
+          "ordre": 1,
+          "titre": "Réserver l'hôtel et le vol aller-retour",
+          "description": "Faire des réservations, sans payer le billet définitif avant la décision si possible.",
+          "documents": ["Réservation d'hôtel", "Réservation de vol aller-retour"],
+          "ou": "En ligne",
+          "cout": { "montant": null, "devise": "JPY", "source": "https://www.kayak.co.jp/フライト/ドゥアラ-Douala-DLA/東京-成田国際空港-NRT" }
+        },
+        {
+          "ordre": 2,
+          "titre": "Rassembler les justificatifs",
+          "description": "Préparer les preuves de situation (travail ou entreprise), les relevés des 3 derniers mois, l'acte de naissance et le casier judiciaire récent. Pour les affaires, demander la lettre d'invitation et la lettre de garantie au partenaire japonais.",
+          "documents": ["Attestation de travail ou registre de commerce", "Bulletins de salaire", "Relevés bancaires", "Acte de naissance original", "Casier judiciaire de moins de 3 mois", "Lettre d'invitation si affaires"],
+          "ou": "Cameroun",
+          "cout": { "montant": null, "devise": "XAF", "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html" }
+        },
+        {
+          "ordre": 3,
+          "titre": "Déposer la demande à l'ambassade",
+          "description": "Du lundi au vendredi, entre 8 h 30 et 11 h 30, avec les originaux et les photocopies. Vérifier le dossier avant pour éviter un rejet au dépôt.",
+          "documents": ["Formulaire signé", "Photo 4 x 4", "Passeport", "Toutes les pièces ci-dessus"],
+          "ou": "Ambassade du Japon, Rue 1828, Bastos-Ekoudou, Yaoundé, tél. +237 222 20 62 02",
+          "cout": { "montant": 0, "devise": "XAF", "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html" }
+        },
+        {
+          "ordre": 4,
+          "titre": "Retirer le visa et payer",
+          "description": "Retrait entre 8 h 30 et 12 h et entre 13 h 30 et 15 h 30. Payer à ce moment-là.",
+          "documents": ["Reçu de dépôt"],
+          "ou": "Ambassade du Japon à Yaoundé",
+          "cout": { "montant": 60000, "devise": "XAF", "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html" }
+        }
+      ],
+      "motifs_refus": [
+        "Dossier incomplet ou sans originaux.",
+        "Situation professionnelle ou ressources mal prouvées.",
+        "Pièces complémentaires demandées et non fournies ; l'ambassade rappelle qu'un dossier complet ne garantit pas le visa."
+      ],
+      "conseils_terrain": [
+        {
+          "texte": "Déposer au moins un mois avant le départ : la vérification peut dépasser deux semaines et l'ambassade ne traite pas les demandes urgentes.",
+          "source": "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html"
+        }
+      ],
+      "arnaques": [
+        "Faux intermédiaires qui annoncent d'autres tarifs ou des « frais d'accélération » : l'ambassade affiche seulement 60 000 à 120 000 F CFA, payés à la délivrance."
+      ],
+      "sources_officielles": [
+        "https://www.cmr.emb-japan.go.jp/itpr_fr/consul-services-fr.html",
+        "https://www.cmr.emb-japan.go.jp/itpr_fr/about-fr.html"
+      ]
+    }
+  ],
+  "cv": {
+    "format": "Rirekisho (履歴書), formulaire de CV japonais normalisé (format JIS), souvent accompagné d'un résumé de carrière (shokumu keirekisho)",
+    "regles": [
+      "Photo obligatoire : prise il y a moins de 3 mois, en buste, de face, bien alignée sur le formulaire.",
+      "Écriture à la main recommandée au stylo à bille noir, de façon soignée ; en cas d'erreur, ne pas masquer au correcteur.",
+      "Parcours scolaire complet, depuis l'école primaire, sans abréger les noms d'établissements, avec la faculté et la spécialité.",
+      "Indiquer toutes les qualifications et licences obtenues, et la date de l'entretien comme date du document.",
+      "Adresse complète en commençant par la préfecture."
+    ],
+    "source": "https://jsite.mhlw.go.jp/aichi-foreigner/library/aichi-foreigner/gaikokujin/en/pdf/rirekisyo-en1.pdf"
+  },
+  "portails_emploi": [
+    { "nom": "Hello Work (service public de l'emploi)", "url": "https://www.hellowork.mhlw.go.jp/", "note": "Service public japonais, avec des centres pour étrangers et des agences avec interprètes. Surtout utile une fois au Japon." },
+    { "nom": "Site officiel du Travailleur qualifié désigné", "url": "https://www.ssw.go.jp/en/", "note": "Pas un site d'offres : secteurs ouverts, tests, documents et démarches, en anglais." },
+    { "nom": "GaijinPot Jobs", "url": "https://jobs.gaijinpot.com", "note": "Site privé d'offres pour étrangers, en anglais. Beaucoup d'offres exigent d'être déjà au Japon : vérifier si l'employeur demande le COE." },
+    { "nom": "Daijob", "url": "https://www.daijob.com", "note": "Site privé d'offres pour profils bilingues ou internationaux." }
+  ],
+  "installation": [
+    { "titre": "Carte de résident", "texte": "La carte de résident est délivrée à toute personne qui séjourne plus de 3 mois au Japon. Une carte perdue doit être refaite dans les 14 jours.", "source": "https://www.moj.go.jp/isa/content/001450901.pdf" },
+    { "titre": "Déclarer son adresse à la mairie", "texte": "Déposer la déclaration d'emménagement à la mairie dans les 14 jours qui suivent l'installation, et à chaque déménagement.", "source": "https://www.moj.go.jp/isa/content/001450901.pdf" },
+    { "titre": "Assurance maladie nationale", "texte": "Tout résident enregistré de moins de 75 ans qui n'a pas l'assurance maladie des salariés doit s'inscrire à l'assurance maladie nationale à la mairie (sauf séjour de moins de 3 mois ou visiteur temporaire).", "source": "https://www.moj.go.jp/isa/content/001450901.pdf" },
+    { "titre": "Travail des étudiants", "texte": "28 heures par semaine au plus avec l'autorisation d'activité hors statut, 8 heures par jour pendant les longues vacances.", "source": "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00003.html" },
+    { "titre": "Renouvellement du titre de séjour", "texte": "Depuis le 1er octobre 2026 : 10 000 yens pour 3 mois au plus, 18 000 yens jusqu'à 6 mois, 25 000 yens jusqu'à moins d'un an, 33 000 yens pour 1 an, 48 000 yens jusqu'à moins de 3 ans, 64 000 yens jusqu'à moins de 5 ans, 75 000 yens pour 5 ans ou plus (6 000 yens avant).", "source": "https://www.moj.go.jp/isa/applications/procedures/16-3.html" }
+  ],
+  "points_incertains": [
+    "Site de l'ambassade du Japon au Cameroun : il refuse la lecture automatique (accès refusé). Quatre pages (accueil, informations consulaires datées du 6 juillet 2026, l'ambassade, culture et éducation) ont été lues le 16 novembre 2026 par un service de lecture en ligne, puis ce moyen a été arrêté. Les avis MEXT en PDF de l'ambassade n'ont pas pu être ouverts.",
+    "Calendrier MEXT au Cameroun : les dates de dépôt du 13 mai 2024 et du 26 mai 2025 (avant 16 h) viennent d'extraits de recherche des avis de l'ambassade, pas d'une lecture directe. L'avis pour une arrivée en 2028 (dépôt prévu au printemps 2027) n'est pas encore publié. Le nombre de bourses pour le Cameroun et la liste des pièces du dossier MEXT ne sont pas confirmés.",
+    "Liste des pièces du visa d'études et du visa de travail : la page de l'ambassade ne donne qu'une liste générale ; les pièces spécifiques (COE, etc.) viennent des règles japonaises générales. À confirmer avec l'ambassade.",
+    "Durée de séjour du visa de court séjour (15, 30 ou 90 jours selon les cas) et possibilité du visa électronique pour les Camerounais : non vérifiées, la page du ministère japonais des Affaires étrangères refuse la lecture automatique.",
+    "Tests du Travailleur qualifié désigné : la liste des pays où le JFT-Basic et les tests de compétences sont organisés n'a pas pu être lue (page refusée). Le JLPT n'est pas organisé au Cameroun (liste officielle des centres lue le 16 novembre 2026). Le niveau de japonais exact exigé par secteur n'a pas été relu.",
+    "Statut « Ingénieur / Spécialiste » : la condition d'expérience de 3 ans pour les services internationaux a été lue sur la page de l'immigration ; la règle des 10 ans d'expérience pour les autres métiers sans diplôme n'a pas été relue.",
+    "Nouveau système « Ikusei shūrō » (formation et emploi), qui doit remplacer le stage technique : présent dans le menu du site de l'immigration, détails non lus.",
+    "Montant minimum demandé par les écoles de langue et frais de scolarité : non publiés par l'État, propres à chaque école.",
+    "Vol : seul un prix aller-retour a été trouvé (Kayak Japon, 16 novembre 2026)."
+  ]
+}

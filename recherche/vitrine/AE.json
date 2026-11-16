@@ -4,6 +4,7 @@
   "verifie_le": "2026-11-16",
   "ville_phare": "Dubaï",
   "accroche": "Un carrefour mondial où l'employeur paie le visa et où les diplômés peuvent venir chercher un emploi.",
+  "alerte": "Incertain en ce moment : depuis septembre 2025, des médias annoncent que les Émirats ne donnent plus de nouveaux visas aux Camerounais. Le consulat du Cameroun à Dubaï a démenti et aucun texte officiel n'a été publié. Faites-vous confirmer par écrit que le visa est possible avant de payer quoi que ce soit.",
   "atouts": [
     {
       "titre": "Un visa pour chercher un emploi",
@@ -36,28 +37,48 @@
       "type": "travail",
       "titre": "Visa de recherche d'emploi",
       "texte": "Pour les titulaires d'une licence classés dans les niveaux professionnels 1 à 3 du ministère des Ressources humaines, ou diplômés depuis moins de 2 ans d'une des 500 meilleures universités du monde. Un seul voyage, sans parrain, avec une garantie remboursable de 1 000 AED.",
-      "chiffre": { "valeur": 120, "devise": null, "unite": "jour", "libelle": "Jours au plus pour chercher un emploi (60, 90 ou 120 au choix)" },
+      "chiffre": {
+        "valeur": 120,
+        "devise": null,
+        "unite": "jour",
+        "libelle": "Jours au plus pour chercher un emploi (60, 90 ou 120 au choix)"
+      },
       "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Visit-visa/jobseeker-visit-visa"
     },
     {
       "type": "travail",
       "titre": "Visa de travail standard",
       "texte": "Pour un salarié recruté par une entreprise des Émirats. L'employeur demande le permis de travail et la résidence et en paie les frais.",
-      "chiffre": { "valeur": 2, "devise": null, "unite": "annees", "libelle": "Durée du visa de travail, renouvelable" },
+      "chiffre": {
+        "valeur": 2,
+        "devise": null,
+        "unite": "annees",
+        "libelle": "Durée du visa de travail, renouvelable"
+      },
       "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/residence-visa-for-working-in-the-uae"
     },
     {
       "type": "bourse",
       "titre": "Doctorat financé à Khalifa University",
       "texte": "Pour les doctorants étrangers à plein temps, classés selon leur dossier. Les meilleurs niveaux couvrent les frais de scolarité, le billet d'avion, l'assurance et les frais de visa, avec un engagement de travailler ensuite pour l'université ou une entité désignée.",
-      "chiffre": { "valeur": 20000, "devise": "AED", "unite": "mois", "libelle": "Allocation mensuelle de base des doctorants boursiers (page de 2023)" },
+      "chiffre": {
+        "valeur": 20000,
+        "devise": "AED",
+        "unite": "mois",
+        "libelle": "Allocation mensuelle de base des doctorants boursiers (page de 2023)"
+      },
       "source": "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students"
     },
     {
       "type": "bourse",
       "titre": "Licence en intelligence artificielle à MBZUAI",
       "texte": "Université d'Abou Dabi ouverte à toutes les nationalités. Pour la rentrée d'automne 2027, les frais de scolarité et le « cost of attendance » (frais liés aux études, selon l'université) sont entièrement couverts par la bourse.",
-      "chiffre": { "valeur": 45000, "devise": "USD", "unite": "an", "libelle": "Frais de scolarité annuels couverts par la bourse" },
+      "chiffre": {
+        "valeur": 45000,
+        "devise": "USD",
+        "unite": "an",
+        "libelle": "Frais de scolarité annuels couverts par la bourse"
+      },
       "source": "https://mbzuai.ac.ae/admissions/"
     },
     {
@@ -71,14 +92,24 @@
       "type": "apres_etudes",
       "titre": "Rester après le diplôme",
       "texte": "La résidence d'étudiant suit la durée du programme, puis l'ancien étudiant peut rester sur place pour chercher un emploi.",
-      "chiffre": { "valeur": 180, "devise": null, "unite": "jour", "libelle": "Jours de séjour autorisés après la fin des études" },
+      "chiffre": {
+        "valeur": 180,
+        "devise": null,
+        "unite": "jour",
+        "libelle": "Jours de séjour autorisés après la fin des études"
+      },
       "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64"
     },
     {
       "type": "voyage",
       "titre": "Visa de tourisme de 5 ans",
       "texte": "Entrées multiples, 90 jours par visite, sans parrain, pour toutes les nationalités, avec une assurance de 180 jours et un billet de retour.",
-      "chiffre": { "valeur": 4000, "devise": "USD", "unite": "total", "libelle": "Solde bancaire exigé pendant les 6 derniers mois" },
+      "chiffre": {
+        "valeur": 4000,
+        "devise": "USD",
+        "unite": "total",
+        "libelle": "Solde bancaire exigé pendant les 6 derniers mois"
+      },
       "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/tourist-visa"
     }
   ],
@@ -87,7 +118,10 @@
     {
       "nom": "Graduate Scholarship for International Students",
       "organisme": "Khalifa University of Science and Technology (Abou Dabi)",
-      "niveaux": ["master", "doctorat"],
+      "niveaux": [
+        "master",
+        "doctorat"
+      ],
       "couvre": "Selon le niveau attribué : frais de scolarité (en totalité, 75 % ou 50 %), allocation mensuelle pour les doctorants, livres, logement universitaire pour certains, assurance maladie, billets d'avion, frais de visa.",
       "periode": "Étudiée avec la candidature d'admission, sans dossier séparé ; dates fixées par l'université.",
       "url": "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students"
@@ -95,7 +129,9 @@
     {
       "nom": "PhD Scholarship (All Nationalities)",
       "organisme": "United Arab Emirates University",
-      "niveaux": ["doctorat"],
+      "niveaux": [
+        "doctorat"
+      ],
       "couvre": "Frais de scolarité, allocation mensuelle, assurance maladie si besoin, pendant 4 ans.",
       "periode": "Même date limite que la candidature au doctorat.",
       "url": "https://www.uaeu.ac.ae/en/cgs/phd_scholarship_all.shtml"
@@ -103,7 +139,9 @@
     {
       "nom": "Bourse de licence MBZUAI",
       "organisme": "Mohamed bin Zayed University of Artificial Intelligence",
-      "niveaux": ["licence"],
+      "niveaux": [
+        "licence"
+      ],
       "couvre": "Frais de scolarité et « cost of attendance » entièrement couverts pour la rentrée d'automne 2027 ; certaines bourses ajoutent une allocation pour la vie courante.",
       "periode": "Rentrée à la mi-août 2027 ; examen de sélection puis candidature en ligne.",
       "url": "https://mbzuai.ac.ae/admissions/"
