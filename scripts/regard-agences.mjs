@@ -321,6 +321,7 @@ try {
     }
     await capturer("02-billet-vide");
     await largeurTenue("demande de billet");
+    await remplir("Ville de départ", "");
     await toucher("Envoyer ma demande de billet");
     noter(await voir("Écrivez la ville d'où vous partez.", 4000), "billet : une ville de départ manquante est signalée en français");
     await remplir("Ville de départ", "Douala");
