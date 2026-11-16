@@ -175,7 +175,7 @@ export function ListeParcours({ contenu }: { contenu: Contenu }) {
                       </span>
                       <span className="block text-petit text-ink-muted">{p.nom_visa}</span>
                       <span className="mt-1 block text-mention text-ink-muted">
-                        Départ : {nomDepart(p.depart)} · {p.etapes} étapes · {p.sources} sources · vérifié le {dateCourte(p.verifie_le) || "non daté"} · {entier(p.personnes)} inscrit{p.personnes > 1 ? "s" : ""}
+                        Départ : {nomDepart(p.depart)} · {p.etapes} étapes · {p.sources} sources · {p.verifie_le ? `vérifié le ${dateCourte(p.verifie_le)}` : "vérification non datée"} · {entier(p.personnes)} inscrit{p.personnes > 1 ? "s" : ""}
                       </span>
                     </span>
                     <span className="flex shrink-0 items-center gap-2">
