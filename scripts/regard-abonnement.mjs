@@ -234,6 +234,8 @@ try {
   await toucher("Continuer");
   await voir("Indiquez votre numéro WhatsApp.");
   await ecrire("#fc-numero", "690 11 87");
+  // Le message d'erreur s'efface dès que la personne corrige la case.
+  await absent("Indiquez votre numéro WhatsApp.");
   await toucher("Continuer");
   await voir("compte 9 chiffres");
   noter(etat.ecritures.length === 0, "rien n'est envoyé à la base tant que la fiche est incomplète");
