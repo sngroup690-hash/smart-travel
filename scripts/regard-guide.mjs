@@ -24,7 +24,9 @@ const ADRESSES = { DE: "allemagne", CA: "canada", FR: "france", BE: "belgique", 
 // ---------------------------------------------------------------- Copie locale de tv_guide
 const SAVOIR = lire("recherche/SAVOIR.json").savoir;
 const VOLS = lire("recherche/LOCAL-CM.json").vols;
-const etat = { ouvert: true, acces: "ESSAI" };
+const etat = { ouvert: true, acces: "ESSAI", paye: false };
+const LIEN_GROUPE = "https://chat.whatsapp.com/EssaiFictif1234567890";
+const rattachements = [];
 const FORMULE = { code: "complet", nom: "Complet", prix: 1500, jours: 30 };
 
 function guide(code) {
@@ -44,6 +46,9 @@ function guide(code) {
   }));
   return {
     ouvert,
+    telechargement: etat.paye,
+    groupe: { ouvert: etat.paye, existe: true, lien: etat.paye ? LIEN_GROUPE : null, reglage: null },
+    parrainageSeuil: 50,
     acces: etat.acces,
     formule: FORMULE,
     destination: { code, nom: r.nom, devise: r.devise, verifieLe: r.verifie_le },
@@ -84,6 +89,11 @@ const regles = {
       return { code: c, nom: g.destination.nom, verifieLe: g.destination.verifieLe, parcours: g.sommaire.parcours, etapes: g.sommaire.etapes, conseils: SAVOIR.filter((s) => s.destination === c).length };
     }),
   }),
+  tv_parrainage: () => ({ code: "57MP5SP", valides: 12, seuil: 50, jours: 30, paliers: 0, prochain: 50, completPaye: etat.paye, completFin: null, recompenses: [] }),
+  tv_parrainage_lier: (p) => {
+    rattachements.push(p.p_code);
+    return { lie: true, raison: "", paliersOfferts: 0 };
+  },
   tv_feuille: () => ({ profil: true, acces: etat.acces, essaiFin: new Date(Date.now() + 5 * 86400000).toISOString(), abonnementFin: null, etapesGratuites: 2, procedure: null, etapes: [] }),
 };
 
@@ -253,7 +263,38 @@ try {
     await largeurTenue("liste des guides", 390);
   }
 
-  // 3. Le guide ouvert : sommaire, chapitres, parcours de la personne, étapes, sources, PDF.
+  // 3. Pendant l'essai : le guide se lit en entier, mais en lecture seule (ni PDF, ni copie, ni impression ; filigrane).
+  await ouvrir(`/guide/${adresse}`);
+  if (await voir("Sommaire")) {
+    await voir("Toutes les sources");
+    const t = await texte();
+    const attendus = ["L'essentiel", "Avant le départ : votre visa", "À l'arrivée : s'installer", "Trouver du travail", "Erreurs et arnaques à éviter", "À vérifier avant de partir"];
+    noter(attendus.every((a) => t.includes(a)), `essai : les chapitres sont tous lisibles (${attendus.length} vérifiés)`);
+    noter(t.includes("Lecture seule pendant votre essai") && t.includes("PDF réservé à la formule Complet") && !t.includes("Enregistrer en PDF"), "essai : lecture seule annoncée, pas de bouton PDF");
+    const protege = await evaluer(`(() => { const a = document.querySelector("main article"); const s = getComputedStyle(a); return { filigrane: Boolean(a.querySelector("[data-filigrane]")), selection: s.userSelect || s.webkitUserSelect }; })()`);
+    noter(protege.filigrane && protege.selection === "none", `essai : filigrane posé, sélection du texte retirée (${protege.selection})`);
+    const copie = await evaluer(`(() => { const e = new Event("copy", { bubbles: true, cancelable: true }); document.querySelector("main article p").dispatchEvent(e); return e.defaultPrevented; })()`);
+    noter(copie === true, "essai : la copie est refusée");
+    noter(t.includes("Réservé aux abonnés Complet (1 500 FCFA)") && t.includes("Ou invitez 50 personnes") && !t.includes("Rejoindre le groupe"), "essai : groupe WhatsApp réservé aux abonnés, parrainage proposé");
+    await capturer("02-guide-essai-lecture-seule");
+    await largeurTenue("guide en lecture seule", 390);
+    // L'impression n'imprime qu'un message.
+    await envoyer("Emulation.setEmulatedMedia", { media: "print" });
+    const imprime = await evaluer(`({ cache: [...document.body.children].every((e) => getComputedStyle(e).display === "none"), message: getComputedStyle(document.body, "::after").content })`);
+    noter(imprime.cache && /réservés à la formule Complet/.test(imprime.message), "essai : l'impression (PDF) ne montre qu'un message");
+    await envoyer("Emulation.setEmulatedMedia", { media: "" });
+    // Page en arrière-plan : le guide se masque, puis revient.
+    await evaluer(`window.dispatchEvent(new Event("blur"))`);
+    await attendre(300);
+    const masque = (await texte()).includes("Guide masqué");
+    await evaluer(`window.dispatchEvent(new Event("focus"))`);
+    await attendre(300);
+    noter(masque && !(await texte()).includes("Guide masqué"), "essai : le guide se masque quand la page passe en arrière-plan, et revient");
+  }
+
+  // 4. Après paiement (formule Complet) : tout, plus le PDF et le groupe WhatsApp.
+  etat.acces = "ACTIF";
+  etat.paye = true;
   await ouvrir(`/guide/${adresse}`);
   if (await voir("Sommaire")) {
     await voir("Toutes les sources");
@@ -273,7 +314,7 @@ try {
     const convertis = await evaluer(compterConvertis);
     noter(montants > 3 && convertis > 0, `montants affichés (${montants}), dont ${convertis} avec leur conversion`);
     if (!convertis) console.log(`      taux vus par la page : ${await evaluer(`fetch("/api/taux").then((r) => r.json()).then((j) => Object.keys(j.taux ?? {}).join(",")).catch((e) => String(e))`)} | exemple : ${await evaluer(`document.querySelector("main .montant")?.innerText`)}`);
-    await capturer("02-guide-ouvert");
+    await capturer("03-guide-paye");
     await largeurTenue("guide ouvert", 390);
     // Changer de projet : le chapitre « Avant le départ » suit.
     await toucher("Études");
@@ -292,13 +333,49 @@ try {
     await envoyer("Emulation.setEmulatedMedia", { media: "print" });
     const cache = await evaluer(`[...document.querySelectorAll("nav")].every((n) => getComputedStyle(n).display === "none") && [...document.querySelectorAll("[data-sans-impression]")].every((n) => getComputedStyle(n).display === "none")`);
     noter(cache === true, "impression (PDF) : barre d'onglets et boutons cachés");
-    await capturer("03-guide-impression");
+    await capturer("03b-guide-impression");
     await envoyer("Emulation.setEmulatedMedia", { media: "" });
   }
 
-  // 4. Essai terminé, sans la formule Complet : l'essentiel, le sommaire chiffré et l'offre.
+  if (await voir("Rejoindre le groupe")) {
+    const lien = await evaluer(`[...document.querySelectorAll("main a")].find((a) => a.innerText.includes("Rejoindre le groupe"))?.href`);
+    const filigrane = await evaluer(`Boolean(document.querySelector("main [data-filigrane]"))`);
+    noter(lien === LIEN_GROUPE && !filigrane, "payé : bouton « Rejoindre le groupe » vers le lien WhatsApp, plus de filigrane");
+  }
+
+  // 5. Inviter : le lien, le partage sur WhatsApp, l'avancement.
+  await ouvrir("/parrainage");
+  if (await voir("Invitez, et la formule Complet vous est offerte")) {
+    await voir("12 sur 50");
+    const t = await texte();
+    const wa = await evaluer(`[...document.querySelectorAll("main a")].find((a) => a.innerText.includes("Partager sur WhatsApp"))?.href ?? ""`);
+    noter(t.includes("/invitation/57MP5SP") && t.includes("Encore 38 inscriptions") && wa.startsWith("https://wa.me/?text=") && decodeURIComponent(wa).includes("/invitation/57MP5SP"), "inviter : le lien, 12 sur 50, « Encore 38 », partage WhatsApp prêt");
+    await capturer("07-inviter");
+    await largeurTenue("page Inviter", 390);
+  }
+
+  // 6. Arrivée par un lien d'invitation, puis rattachement dès que la personne est dans son espace.
+  await ouvrir("/invitation/57mp5sp");
+  if (await voir("Un proche vous invite à préparer votre départ")) {
+    // Le texte arrive avant que la page soit prête : on laisse au code le temps d'être gardé.
+    await attendreQue(`String(localStorage.getItem("tv-parrain")).includes("57MP5SP")`, "code gardé dans le téléphone", 8000);
+    const garde = await evaluer(`localStorage.getItem("tv-parrain")`);
+    noter(String(garde).includes("57MP5SP"), "invitation : le code est gardé dans le téléphone");
+    const apercu = await evaluer(`({ titre: document.querySelector('meta[property="og:title"]')?.content, image: document.querySelector('meta[property="og:image"]')?.content })`);
+    noter(apercu.titre === "Votre invitation Smart TRAVEL" && /apercu\.jpg/.test(apercu.image ?? ""), "invitation : aperçu du lien partagé (titre et image)");
+    await capturer("08-invitation");
+    await ouvrir("/accueil");
+    await voir("Invitez vos proches");
+    const debutAttente = Date.now();
+    while (Date.now() - debutAttente < 8000 && !rattachements.length) await attendre(250);
+    await attendre(500);
+    noter(rattachements[0] === "57MP5SP" && (await evaluer(`localStorage.getItem("tv-parrain")`)) === null, "rattachement : le nouvel inscrit est rattaché à son parrain, puis le code est oublié");
+  }
+
+  // 7. Essai terminé, sans la formule Complet : l'essentiel, le sommaire chiffré et l'offre.
   etat.ouvert = false;
   etat.acces = "EXPIRE";
+  etat.paye = false;
   await ouvrir(`/guide/${adresse}`);
   if (await voir("Sommaire")) {
     await voir("est réservé à la formule Complet");
@@ -307,6 +384,7 @@ try {
     noter(t.includes("1 500 FCFA") && t.includes("pour 30 jours") && t.includes("Voir la formule Complet"), "guide fermé : l'offre à 1 500 FCFA pour 30 jours, avec le lien vers l'abonnement");
     noter(!t.includes("Les étapes, dans l'ordre") && !t.includes("Toutes les sources") && !t.includes(g0.installation[0].texte.slice(0, 40)), "guide fermé : rien du contenu réservé n'est affiché");
     noter(new RegExp(`${g0.sommaire.etapes} étapes détaillées`).test(t), `guide fermé : le sommaire dit ce que contient le guide (${g0.sommaire.etapes} étapes détaillées)`);
+    noter(t.includes("Ou invitez 50 personnes : la formule vous est offerte") && !t.includes("Rejoindre le groupe"), "guide fermé : parrainage proposé, groupe fermé");
     await capturer("04-guide-ferme");
     await largeurTenue("guide fermé", 390);
   }
@@ -320,6 +398,7 @@ try {
   // 5. Petit téléphone (360 points) : rien ne dépasse, guide ouvert.
   etat.ouvert = true;
   etat.acces = "ACTIF";
+  etat.paye = true;
   await envoyer("Emulation.setDeviceMetricsOverride", { width: 360, height: 740, deviceScaleFactor: 2, mobile: true });
   for (const c of [codeVoulu, "GB", "CN"]) {
     await ouvrir(`/guide/${ADRESSES[c]}`);

@@ -1,6 +1,6 @@
 // Le parrainage : chaque personne a un lien ; quand assez de nouveaux inscrits arrivent par ce lien (50 par défaut,
 // réglage parrainage_seuil), la formule Complet lui est offerte automatiquement. Décision de Frank du 16/11/2026.
-// La règle est tenue par la base (supabase/migrations/012_tv_guides_partage.sql) ; ici, l'affichage et le lien.
+// La règle est tenue par la base (supabase/migrations/013_tv_guides_partage.sql) ; ici, l'affichage et le lien.
 
 type Ligne = Record<string, unknown>;
 

@@ -3,7 +3,7 @@
 // Petites briques du guide : montant avec sa conversion, lien de source, liste à puces, carte de verrou.
 
 import Link from "next/link";
-import { ExternalLink, Lock } from "lucide-react";
+import { ExternalLink, Gift, Lock } from "lucide-react";
 import { Carte } from "@/components/ui/base";
 import { convertir, ecrire } from "@/lib/travel/devises";
 import { nomDeSite, type FormuleComplete } from "@/lib/travel/guide";
@@ -70,7 +70,7 @@ export function Puces({ elements, ton = "neutre" }: { elements: string[]; ton?: 
 }
 
 /** Ce que voit la personne sans la formule Complet. Le prix vient de la base (table tv_formules). */
-export function CarteVerrou({ formule, nomGuide }: { formule: FormuleComplete | null; nomGuide: string }) {
+export function CarteVerrou({ formule, nomGuide, seuil }: { formule: FormuleComplete | null; nomGuide: string; seuil?: number }) {
   const prix = formule?.prix ? `${new Intl.NumberFormat("fr-FR").format(formule.prix).replace(/[  ]/g, " ")} FCFA` : null;
   return (
     <Carte phare className="flex flex-col gap-3">
@@ -89,6 +89,9 @@ export function CarteVerrou({ formule, nomGuide }: { formule: FormuleComplete | 
       </p>
       <Link href="/abonnement" className="bouton-or inline-flex min-h-[48px] items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
         Voir la formule {formule?.nom ?? "Complet"}
+      </Link>
+      <Link href="/parrainage" className="inline-flex min-h-[44px] items-center justify-center gap-2 text-center text-petit font-semibold text-green-700">
+        <Gift aria-hidden size={16} /> {seuil ? `Ou invitez ${seuil} personnes : la formule vous est offerte` : "Ou invitez vos proches : la formule peut vous être offerte"}
       </Link>
     </Carte>
   );

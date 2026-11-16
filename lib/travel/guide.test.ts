@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { adresseGuide, AU_PAYS, chapitres, codeDepuisAdresse, conseilsParLivre, DU_PAYS, dureeEnClair, parcoursParDefaut, toutesLesArnaques, toutesLesSources, versGuide, versListe } from "./guide";
+import { adresseGuide, AU_PAYS, chapitres, codeDepuisAdresse, conseilsParLivre, DU_PAYS, dureeEnClair, estLienWhatsApp, numeroMasque, parcoursParDefaut, toutesLesArnaques, toutesLesSources, versGuide, versListe } from "./guide";
 import { DESTINATIONS } from "./pays";
 
 const RECHERCHE = join(process.cwd(), "recherche");
@@ -38,6 +38,9 @@ function guideDepuisRecherche(code: string, ouvert: boolean) {
   }));
   return {
     ouvert,
+    telechargement: ouvert,
+    groupe: { ouvert, existe: true, lien: ouvert ? "https://chat.whatsapp.com/AbCdEf123456GhIjKl7890" : null, reglage: null },
+    parrainageSeuil: 50,
     acces: ouvert ? "ACTIF" : "EXPIRE",
     formule: { code: "complet", nom: "Complet", prix: 1500, jours: 30 },
     destination: { code, nom: r.nom, devise: r.devise, verifieLe: r.verifie_le },
@@ -171,5 +174,35 @@ describe("durées en clair", () => {
     expect(dureeEnClair(400)).toBe("environ 13 mois");
     expect(dureeEnClair(720)).toBe("environ 2 ans");
     expect(dureeEnClair(null)).toBe("non publié");
+  });
+});
+
+describe("lecture seule et groupe WhatsApp", () => {
+  it("lit le téléchargement et le groupe tels que la base les donne", () => {
+    const essai = versGuide({ ...guideDepuisRecherche("DE", true), telechargement: false, groupe: { ouvert: false, existe: true, lien: null } });
+    expect(essai?.ouvert).toBe(true);
+    expect(essai?.telechargement).toBe(false);
+    expect(essai?.groupe).toEqual({ ouvert: false, existe: true, lien: null, reglage: null });
+    expect(essai?.parrainageSeuil).toBe(50);
+    const paye = versGuide(guideDepuisRecherche("DE", true));
+    expect(paye?.telechargement).toBe(true);
+    expect(paye?.groupe.lien).toBe("https://chat.whatsapp.com/AbCdEf123456GhIjKl7890");
+  });
+
+  it("n'ouvre jamais autre chose qu'un lien d'invitation WhatsApp", () => {
+    expect(estLienWhatsApp("https://chat.whatsapp.com/AbCdEf123456GhIjKl7890")).toBe(true);
+    expect(estLienWhatsApp("https://chat.whatsapp.com/AbCdEf123456GhIjKl7890?mode=ac_t")).toBe(true);
+    expect(estLienWhatsApp("http://chat.whatsapp.com/AbCdEf123456")).toBe(false);
+    expect(estLienWhatsApp("https://exemple.com/AbCdEf123456")).toBe(false);
+    expect(estLienWhatsApp("javascript:alert(1)")).toBe(false);
+    const piege = versGuide({ ...guideDepuisRecherche("DE", true), groupe: { ouvert: true, existe: true, lien: "https://exemple.com/faux" } });
+    expect(piege?.groupe.lien).toBeNull();
+    const ferme = versGuide({ ...guideDepuisRecherche("DE", true), groupe: { ouvert: false, existe: true, lien: "https://chat.whatsapp.com/AbCdEf123456GhIjKl7890" } });
+    expect(ferme?.groupe.lien).toBeNull();
+  });
+
+  it("cache à moitié le numéro du filigrane", () => {
+    expect(numeroMasque("+237677123456")).toBe("+237 6•• ••• •56");
+    expect(numeroMasque("")).toBe("");
   });
 });

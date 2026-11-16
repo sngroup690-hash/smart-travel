@@ -47,8 +47,23 @@ export type Savoir = { type: "conseil" | "erreur" | "arnaque"; texte: string; li
 
 export type Sommaire = { parcours: number; etapes: number; installation: number; portails: number; incertains: number; conseils: number; erreurs: number };
 
+export type GroupeWhatsApp = {
+  /** Vrai quand la personne a payé la formule Complet (ou l'a reçue par le parrainage) : le lien lui est donné. */
+  ouvert: boolean;
+  /** Vrai quand Frank a déjà collé le lien du groupe dans les réglages. */
+  existe: boolean;
+  /** Seulement après paiement, et seulement un vrai lien d'invitation WhatsApp. */
+  lien: string | null;
+  /** Pour l'administrateur : le nom du réglage où coller le lien. */
+  reglage: string | null;
+};
+
 export type Guide = {
   ouvert: boolean;
+  /** Télécharger (PDF), copier, imprimer : seulement après paiement. Pendant l'essai, le guide se lit sur l'écran. */
+  telechargement: boolean;
+  groupe: GroupeWhatsApp;
+  parrainageSeuil: number;
   acces: "ESSAI" | "ACTIF" | "EXPIRE";
   formule: FormuleComplete | null;
   destination: { code: string; nom: string; devise: string; verifieLe: string | null };
@@ -140,8 +155,18 @@ export function versGuide(v: unknown): Guide | null {
   const s = objet(g.sommaire) ?? {};
   const vol = objet(g.vol);
   const cv = objet(g.cv);
+  const groupe = objet(g.groupe) ?? {};
+  const lien = texte(groupe.lien);
   return {
     ouvert,
+    telechargement: g.telechargement === true,
+    groupe: {
+      ouvert: groupe.ouvert === true,
+      existe: groupe.existe === true,
+      lien: groupe.ouvert === true && estLienWhatsApp(lien) ? lien : null,
+      reglage: texte(groupe.reglage) || null,
+    },
+    parrainageSeuil: nombre(g.parrainageSeuil) ?? 50,
     acces: acces(g.acces),
     formule: versFormule(g.formule),
     destination: { code: texte(d.code), nom: texte(d.nom), devise: texte(d.devise), verifieLe: texte(d.verifieLe) || null },
@@ -202,6 +227,18 @@ export async function lireGuide(code: string): Promise<Guide | null> {
   const { data, error } = await base.rpc("tv_guide", { p_destination: code });
   if (error) throw error;
   return versGuide(data);
+}
+
+/** Seul un lien d'invitation de groupe WhatsApp est accepté (rien d'autre ne s'ouvre depuis le guide). */
+export function estLienWhatsApp(url: string): boolean {
+  return /^https:\/\/chat\.whatsapp\.com\/[A-Za-z0-9]{8,40}(\?[A-Za-z0-9_=&-]{0,60})?$/.test(url.trim());
+}
+
+/** Le numéro en filigrane, à moitié caché : « +237 6•• ••• •56 ». */
+export function numeroMasque(telephone: string): string {
+  const chiffres = telephone.replace(/[^0-9+]/g, "");
+  if (chiffres.length < 8) return "";
+  return `${chiffres.slice(0, 4)} ${chiffres.slice(4, 5)}•• ••• •${chiffres.slice(-2)}`;
 }
 
 // ---------------------------------------------------------------- Adresses et mots

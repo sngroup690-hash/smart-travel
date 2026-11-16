@@ -11,11 +11,13 @@ import { ecrire } from "@/lib/travel/devises";
 import {
   chapitres,
   conseilsParLivre,
+  auPays,
   dureeEnClair,
   duPays,
   lireGuide,
   nomDeSite,
   nomProjet,
+  numeroMasque,
   parcoursParDefaut,
   toutesLesArnaques,
   toutesLesSources,
@@ -27,6 +29,8 @@ import type { Projet } from "@/lib/travel/types";
 import { Drapeau } from "../Drapeau";
 import { useSession } from "../Session";
 import { CarteVerrou, LigneMontant, Puces, Source } from "./elements";
+import { CarteGroupe } from "./Groupe";
+import { Filigrane, PROTEGER, STYLE_IMPRESSION_BLOQUEE, useLectureSeule } from "./Protection";
 
 function dateEnClair(jour: string | null): string {
   if (!jour) return "";
@@ -257,6 +261,9 @@ export function Guide({ code }: { code: string }) {
   }, [code, s.userId, s.profilEnLigne, tour]);
 
   const liste = useMemo(() => (g ? chapitres(g) : []), [g]);
+  // Lecture seule : le guide est ouvert (essai) mais pas encore payé.
+  const lectureSeule = Boolean(g && g.ouvert && !g.telechargement);
+  const masque = useLectureSeule(lectureSeule);
   const pays = trouverDestination(code);
   const nomPays = g?.destination.nom ?? pays?.nom ?? code;
   const nomGuide = `Le guide ${duPays(code, nomPays)}`;
@@ -290,8 +297,14 @@ export function Guide({ code }: { code: string }) {
   const numero = (id: string) => liste.findIndex((c) => c.id === id) + 1;
 
   return (
-    <article className="flex flex-col gap-6">
-      <style>{STYLE_IMPRESSION}</style>
+    <article className={cx("relative flex flex-col gap-6", lectureSeule && "select-none")} {...(lectureSeule ? PROTEGER : {})}>
+      <style>{g.telechargement ? STYLE_IMPRESSION : STYLE_IMPRESSION_BLOQUEE}</style>
+      {lectureSeule ? <Filigrane texte={`${s.nom || s.email || "Smart TRAVEL"} · ${numeroMasque(s.telephone)} · lecture seule`} /> : null}
+      {masque ? (
+        <div role="status" className="fixed inset-0 z-50 flex items-center justify-center bg-bg p-8 text-center">
+          <p className="max-w-[280px] text-petit leading-relaxed text-ink">Guide masqué. Revenez sur la page pour reprendre la lecture.</p>
+        </div>
+      ) : null}
       <div className="flex flex-col gap-2">
         <Link href="/guide" className="inline-flex min-h-[44px] items-center gap-2 self-start text-petit font-semibold text-green-700" data-sans-impression>
           <ArrowLeft aria-hidden size={16} /> Tous les guides
@@ -306,9 +319,9 @@ export function Guide({ code }: { code: string }) {
           Tout ce qu&apos;il faut savoir pour partir, de la première démarche aux premières semaines sur place, avec la source officielle de chaque chiffre.
           {g.destination.verifieLe ? ` Informations vérifiées le ${dateEnClair(g.destination.verifieLe)}.` : ""}
         </p>
-        {g.ouvert && g.acces === "ESSAI" ? (
+        {lectureSeule ? (
           <p className="rounded-champ border border-line bg-white p-3 text-mention leading-relaxed text-ink-muted" data-sans-impression>
-            Pendant votre essai gratuit, le guide est ouvert en entier. Ensuite, il est réservé à la formule {g.formule?.nom ?? "Complet"}.
+            <strong className="text-ink">Lecture seule pendant votre essai.</strong> Le téléchargement en PDF, la copie et les captures d&apos;écran sont réservés à la formule {g.formule?.nom ?? "Complet"}. Votre nom et votre numéro sont inscrits en filigrane sur le guide.
           </p>
         ) : null}
       </div>
@@ -338,8 +351,9 @@ export function Guide({ code }: { code: string }) {
       </section>
 
       {!g.ouvert ? (
-        <div id="verrou" className="scroll-mt-24">
-          <CarteVerrou formule={g.formule} nomGuide={nomGuide} />
+        <div id="verrou" className="flex scroll-mt-24 flex-col gap-4">
+          <CarteVerrou formule={g.formule} nomGuide={nomGuide} seuil={g.parrainageSeuil} />
+          <CarteGroupe g={g} ouPays={auPays(g.destination.code, g.destination.nom)} />
         </div>
       ) : (
         <>
@@ -471,10 +485,18 @@ export function Guide({ code }: { code: string }) {
             ) : null}
           </section>
 
+          <CarteGroupe g={g} ouPays={auPays(g.destination.code, g.destination.nom)} />
+
           <div className="grid grid-cols-1 gap-2 sm:grid-cols-2" data-sans-impression>
-            <Bouton variante="secondaire" onClick={() => window.print()}>
-              <FileDown aria-hidden size={18} /> Enregistrer en PDF
-            </Bouton>
+            {g.telechargement ? (
+              <Bouton variante="secondaire" onClick={() => window.print()}>
+                <FileDown aria-hidden size={18} /> Enregistrer en PDF
+              </Bouton>
+            ) : (
+              <Link href="/abonnement" className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-champ border border-line bg-white px-4 text-[15px] font-semibold text-ink-muted">
+                <Lock aria-hidden size={16} /> PDF réservé à la formule {g.formule?.nom ?? "Complet"}
+              </Link>
+            )}
             <Link href="/conseiller" className="bouton-vert inline-flex min-h-[48px] items-center justify-center gap-2 rounded-champ px-4 text-[15px] font-semibold">
               <Bot aria-hidden size={18} /> Poser une question
             </Link>
