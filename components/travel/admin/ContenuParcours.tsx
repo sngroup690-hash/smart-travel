@@ -174,7 +174,7 @@ export function ListeParcours({ contenu }: { contenu: Contenu }) {
                         {nomDestination(p.destination)} · {nomProjetAdmin(p.projet)}
                       </span>
                       <span className="block text-petit text-ink-muted">{p.nom_visa}</span>
-                      <span className="montant mt-1 block text-mention text-ink-muted">
+                      <span className="mt-1 block text-mention text-ink-muted">
                         Départ : {nomDepart(p.depart)} · {p.etapes} étapes · {p.sources} sources · vérifié le {dateCourte(p.verifie_le) || "non daté"} · {entier(p.personnes)} inscrit{p.personnes > 1 ? "s" : ""}
                       </span>
                     </span>

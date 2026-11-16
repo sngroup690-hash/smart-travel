@@ -205,7 +205,7 @@ export function ListeSavoir({ contenu }: { contenu: Contenu | null }) {
             ]}
           />
         </div>
-        <p className="montant text-petit text-ink-muted" aria-live="polite">
+        <p className="text-petit text-ink-muted" aria-live="polite">
           {donnees ? `${entier(donnees.total)} phrase${donnees.total > 1 ? "s" : ""} affichée${donnees.total > 1 ? "s" : ""} par ces filtres` : "Lecture"}
         </p>
       </Carte>

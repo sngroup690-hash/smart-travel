@@ -299,7 +299,8 @@ export function FicheClient({ id }: { id: string }) {
           </Carte>
         </div>
 
-        <div className="flex flex-col gap-4">
+        {/* Sur téléphone, la relance passe en premier : c'est le geste principal de la fiche. */}
+        <div className="order-first flex flex-col gap-4 lg:order-none">
           <Relance fiche={f} recharger={recharger} />
 
           <Carte>

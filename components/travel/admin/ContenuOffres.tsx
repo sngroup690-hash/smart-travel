@@ -96,7 +96,7 @@ export function ListeOffres({ contenu }: { contenu: Contenu | null }) {
                     <p className="mt-1 break-words text-[15px] font-semibold text-ink">{titre}</p>
                     <p className="text-petit text-ink-muted">{[texte(o.employeur), texte(o.lieu), nomDestination(texte(o.destination))].filter(Boolean).join(" · ")}</p>
                     {texte(o.resume) ? <p className="mt-1 line-clamp-2 text-mention text-ink-muted">{texte(o.resume)}</p> : null}
-                    <p className="montant mt-1 text-mention text-ink-muted">
+                    <p className="mt-1 text-mention text-ink-muted">
                       Source : {texte(o.source)} · collectée le {dateCourte(texte(o.cree_le))}
                       {texte(o.vue_le) ? ` · revue le ${dateCourte(texte(o.vue_le))}` : ""}
                     </p>
