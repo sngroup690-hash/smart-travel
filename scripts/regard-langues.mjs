@@ -24,15 +24,42 @@ const lire = (chemin) => JSON.parse(readFileSync(new URL(chemin, RACINE), "utf8"
 
 // ---------------------------------------------------------------- Copie locale des règles de la base
 const fiches = lire("data/langues/fiches.json");
+const ficheDe = (examen, epreuve) => fiches.examens.find((e) => e.code === examen)?.epreuves.find((p) => p.code === epreuve);
+const transcription = (t) => {
+  if (!t.audio) return t.contenu ?? "";
+  const lignes = t.audio.repliques.map((r) => r.texte.trim());
+  return new Set(t.audio.repliques.map((r) => r.voix)).size > 1 ? lignes.map((l) => `— ${l}`).join("\n") : lignes.join("\n");
+};
 const sujets = readdirSync(new URL("data/langues/sujets/", RACINE))
   .filter((f) => f.endsWith(".json"))
   .sort()
   .map((f) => {
     const s = lire(`data/langues/sujets/${f}`);
-    const textes = s.textes.map((t) => ({ ...t, id: randomUUID() }));
-    return { ...s, id: randomUUID(), textes, questions: s.questions.map((q) => ({ ...q, id: randomUUID(), texteId: q.texte ? textes.find((t) => t.ordre === q.texte).id : null })) };
+    const fiche = ficheDe(s.examen, s.epreuve);
+    const textes = s.textes.map((t) => {
+      const premiere = s.questions.find((q) => q.texte === t.ordre);
+      const partie = fiche?.parties.find((p) => p.numero === (premiere?.partie ?? 1));
+      return { ...t, id: randomUUID(), contenu: transcription(t), ecoutes: t.audio ? (partie?.ecoutes ?? fiche?.ecoutes ?? 1) : null };
+    });
+    return {
+      ...s,
+      id: randomUUID(),
+      textes,
+      questions: s.questions.map((q) => ({ ...q, id: randomUUID(), texteId: q.texte ? textes.find((t) => t.ordre === q.texte).id : null })),
+      taches: (s.taches ?? []).map((k) => ({ ...k, id: randomUUID(), partie: k.partie ?? k.ordre })),
+    };
   });
 const toutes = new Map(sujets.flatMap((s) => s.questions.map((q) => [q.id, { ...q, sujet: s }])));
+const toutesTaches = new Map(sujets.flatMap((s) => s.taches.map((k) => [k.id, k])));
+// Un enregistrement court et valide (1,5 s de son très faible en mp3, fabriqué par ffmpeg) : l'écoute d'essai.
+const SILENCE_MP3 = (() => {
+  const fichier = join(mkdtempSync(join(existsSync("E:/") ? "E:/" : tmpdir(), "regard-son-")), "essai.mp3");
+  const r = spawnSync("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "sine=frequency=440:duration=1.5", "-af", "volume=0.05", "-ac", "1", "-ar", "22050", "-b:a", "32k", fichier]);
+  if (r.status !== 0) throw new Error("ffmpeg est nécessaire pour fabriquer l'écoute d'essai.");
+  const donnees = readFileSync(fichier).toString("base64");
+  rmSync(join(fichier, ".."), { recursive: true, force: true });
+  return `data:audio/mpeg;base64,${donnees}`;
+})();
 const UTILISATEUR = randomUUID();
 const passages = new Map();
 const reglages = { acces: "ESSAI", secondesExamen: null };
@@ -84,7 +111,22 @@ function etatDe(p) {
     maintenant: new Date().toISOString(),
     termine: fini,
     bilan: p.bilan,
-    textes: sujets.flatMap((s) => s.textes).filter((t) => idsTextes.has(t.id)).map((t) => ({ id: t.id, genre: t.genre ?? "", titre: t.titre ?? "", contenu: t.contenu })),
+    textes: sujets
+      .flatMap((s) => s.textes)
+      .filter((t) => idsTextes.has(t.id))
+      .map((t) => {
+        const repondue = lignes.some((q) => q.texteId === t.id && p.reponses.has(q.id));
+        return { id: t.id, genre: t.genre ?? "", titre: t.titre ?? "", ecoute: Boolean(t.audio), ecoutes: t.ecoutes, audioUrl: null, contenu: !t.audio || fini || (p.mode !== "EXAMEN" && repondue) ? t.contenu : null };
+      }),
+    taches: (p.taches ?? []).map((id, i) => {
+      const k = toutesTaches.get(id);
+      const d = p.productions?.get(id);
+      return {
+        id, numero: i + 1, partie: k.partie, titre: k.titre ?? "", consigne: k.consigne, documents: k.documents ?? [], points: k.points ?? [],
+        formulaire: k.formulaire ? k.formulaire.map((c) => c.champ) : null, dialogue: Boolean(k.examinateur),
+        production: d ? { texte: d.texte ?? "", formulaire: d.formulaire ?? null, transcription: d.transcription ?? "", tours: d.tours ?? [], secondes: d.secondes ?? null, etat: d.etat ?? "brouillon", correction: d.correction ?? null } : null,
+      };
+    }),
     questions: lignes.map((q, i) => {
       const r = p.reponses.get(q.id);
       return {
@@ -119,6 +161,8 @@ const regles = {
     return {
       profil: true,
       acces: reglages.acces,
+      complet: reglages.acces !== "EXPIRE",
+      correctionsJour: reglages.acces !== "EXPIRE" ? 30 : 1,
       destination: DESTINATION,
       projet: "TRAVAIL",
       testLangue: "Français : TEF Canada ou TCF Canada, les quatre épreuves (texte de démonstration de l'essai à l'écran).",
@@ -136,7 +180,7 @@ const regles = {
               sujets: sujets.filter((s) => s.examen === e.code && s.epreuve === ep.code && s.publie).length,
               erreurs: erreursDe(e.code, ep.code).length,
               enCours: miens.filter((p) => !p.termineLe).map((p) => ({ id: p.id, mode: p.mode, partie: p.partie, commenceLe: p.commenceLe, limiteLe: p.limiteLe, total: p.questions.length, repondues: p.reponses.size })),
-              resultats: miens.filter((p) => p.termineLe && p.mode === "EXAMEN").reverse().slice(0, 5).map((p) => ({ id: p.id, termineLe: p.termineLe, bilan: p.bilan })),
+              resultats: miens.filter((p) => p.termineLe && (p.mode === "EXAMEN" || p.taches?.length)).reverse().slice(0, 5).map((p) => ({ id: p.id, termineLe: p.termineLe, bilan: p.bilan, mode: p.mode })),
             };
           }),
       ),
@@ -149,9 +193,18 @@ const regles = {
     const ouvert = [...passages.values()].find((p) => p.examen === p_examen && p.epreuve === p_epreuve && p.mode === p_mode && !p.termineLe && p.partie === partie);
     if (ouvert && p_mode !== "REVISION") return etatDe(ouvert);
     if (ouvert) clore(ouvert);
-    if (reglages.acces === "EXPIRE" && p_mode === "EXAMEN") return refus("L'examen blanc est réservé aux abonnés.");
+    if (reglages.acces === "EXPIRE" && p_mode === "EXAMEN") return refus("L'examen blanc est réservé à la formule Complet.");
     let ids;
     let sujet = null;
+    if (epreuve.production) {
+      sujet = sujets.find((s) => s.examen === p_examen && s.epreuve === p_epreuve && s.publie);
+      if (!sujet) return refus("Aucun sujet n'est encore ouvert pour cette épreuve.", "P0002");
+      const taches = sujet.taches.filter((k) => p_mode === "EXAMEN" || partie === null || k.partie === partie).map((k) => k.id);
+      const duree = reglages.secondesExamen ?? epreuve.duree * 60;
+      const p = { id: randomUUID(), mode: p_mode, examen: p_examen, epreuve: p_epreuve, partie, sujet, questions: [], taches, productions: new Map(), reponses: new Map(), commenceLe: new Date().toISOString(), limiteLe: p_mode === "EXAMEN" ? new Date(Date.now() + duree * 1000).toISOString() : null, termineLe: null, bilan: null };
+      passages.set(p.id, p);
+      return etatDe(p);
+    }
     if (p_mode === "REVISION") {
       ids = erreursDe(p_examen, p_epreuve).slice(0, 20);
       if (!ids.length) return refus("Aucune erreur à revoir pour cette épreuve.", "P0002");
@@ -181,7 +234,18 @@ const regles = {
     }
     if (!p.reponses.has(q.id)) p.reponses.set(q.id, { choix: p_choix, juste: p_choix === q.bonne, le: Date.now() });
     const r = p.reponses.get(q.id);
-    return { termine: false, question: q.id, reponse: r.choix, correction: { bonne: q.bonne, juste: r.juste, explication: q.explication, explications: q.explications } };
+    const t = q.texteId ? q.sujet.textes.find((x) => x.id === q.texteId) : null;
+    return { termine: false, question: q.id, reponse: r.choix, correction: { bonne: q.bonne, juste: r.juste, explication: q.explication, explications: q.explications }, transcription: t?.audio ? t.contenu : null };
+  },
+  tv_lg_ecrire({ p_passage, p_tache, p_texte, p_formulaire = null }) {
+    const p = passages.get(p_passage);
+    if (!p) return refus("Passage introuvable.", "P0002");
+    if (p.termineLe) return { termine: true };
+    const avant = p.productions.get(p_tache) ?? {};
+    if (["envoye", "corrige"].includes(avant.etat)) return refus("Cette tâche est déjà partie à la correction.");
+    p.productions.set(p_tache, { ...avant, texte: String(p_texte ?? ""), formulaire: p_formulaire ?? avant.formulaire ?? null, etat: "brouillon" });
+    appelsEcrire.push(String(p_texte ?? "").length);
+    return { termine: false, enregistre: new Date().toISOString() };
   },
   tv_lg_terminer({ p_passage, p_reponses = null }) {
     const p = passages.get(p_passage);
@@ -211,10 +275,56 @@ const PROFIL = {
   essai_fin: new Date(Date.now() + 5 * 86400000).toISOString(), cree_le: new Date().toISOString(), maj_le: new Date().toISOString(),
 };
 
+// Le faux relais (/api/langues/…) : écoutes, correction, voix mise en texte, examinateur. Les réponses suivent la forme du vrai.
+const appelsEcrire = [];
+const appelsRelais = [];
+function correctionEssai(k, ep) {
+  const n = ep.notation;
+  if (n.type === "goethe") {
+    const criteres = n.taches.find((t) => t.numero === k.partie)?.criteres ?? [];
+    return { niveau: n.niveau, criteres: criteres.map((c) => ({ nom: c.nom, note: "B", commentaire: "Commentaire d'essai : tâche bien traitée dans l'ensemble." })), consigne: { respectee: true, commentaire: "La consigne est respectée." },
+      erreurs: [{ extrait: "ich habe gegeht", correction: "ich bin gegangen", explication: "Le verbe gehen se conjugue avec sein." }], pointsForts: ["Message clair."], aAmeliorer: ["Varier les liens entre les phrases."], versionAmelioree: "Liebe Anna, …", mots: 42, par: "Groq (IA gratuite)" };
+  }
+  return { ...(n.type === "sur20" ? { note: 11 } : {}), niveau: "B2", criteres: (ep.criteres ?? []).map((c) => ({ nom: c.nom, niveau: "B2", commentaire: "Commentaire d'essai : bonne maîtrise, quelques erreurs." })),
+    consigne: { respectee: true, commentaire: "La tâche est faite." }, erreurs: [{ extrait: "je suis aller", correction: "je suis allé", explication: "Participe passé du verbe aller." }],
+    pointsForts: ["Texte bien organisé."], aAmeliorer: ["Relire les accords."], versionAmelioree: "Chers voisins, …", mots: 74, par: "Groq (IA gratuite)" };
+}
+function repondreAuRelais(url, corps) {
+  const action = new URL(url).pathname.split("/").pop();
+  const c = corps ? JSON.parse(corps) : {};
+  appelsRelais.push(action);
+  if (action === "audio") return { code: 200, corps: JSON.stringify({ url: SILENCE_MP3, secondes: 0.6 }) };
+  const p = passages.get(c.passage);
+  const k = toutesTaches.get(c.tache);
+  if (!p || !k) return { code: 404, corps: JSON.stringify({ erreur: "Tâche introuvable." }) };
+  const ep = ficheDe(p.examen, p.epreuve);
+  const d = p.productions.get(k.id) ?? { texte: "", transcription: "", tours: [], etat: "brouillon" };
+  if (action === "corriger") {
+    if (d.correction) return { code: 200, corps: JSON.stringify({ correction: d.correction }) };
+    const correction = k.formulaire
+      ? { niveau: "A1", criteres: [{ nom: "Informations du formulaire", note: "B", commentaire: "4 informations justes sur 5." }], formulaire: k.formulaire.map((f, i) => ({ champ: f.champ, reponse: d.formulaire?.[f.champ] ?? "", attendu: f.attendu[0], juste: i !== 4 })), erreurs: [], mots: 0, par: "correction automatique" }
+      : correctionEssai(k, ep);
+    p.productions.set(k.id, { ...d, etat: "corrige", correction });
+    return { code: 200, corps: JSON.stringify({ correction }) };
+  }
+  if (action === "oral") {
+    const transcription = [d.transcription, "Je pense que le téléphone doit rester à la maison pendant les cours."].filter(Boolean).join("\n");
+    p.productions.set(k.id, { ...d, transcription, secondes: (d.secondes ?? 0) + (c.secondes ?? 0) });
+    return { code: 200, corps: JSON.stringify({ transcription, phrase: "Je pense que le téléphone doit rester à la maison pendant les cours." }) };
+  }
+  const tours = [...(d.tours ?? [])];
+  if (!tours.length) tours.push({ qui: "examinateur", texte: k.examinateur.ouverture });
+  if (c.audio) tours.push({ qui: "candidat", texte: "Bonjour, je voudrais connaître les horaires, s'il vous plaît.", secondes: c.secondes ?? 0 });
+  if (c.audio || c.fin) tours.push({ qui: "examinateur", texte: c.fin ? "Merci de votre appel, au revoir." : "Bien sûr : nous sommes ouverts du lundi au samedi, de huit heures à vingt et une heures." });
+  p.productions.set(k.id, { ...d, tours, secondes: (d.secondes ?? 0) + (c.secondes ?? 0) });
+  return { code: 200, corps: JSON.stringify({ phrase: c.audio ? tours.at(-2).texte : "", reponse: tours.at(-1).texte, audio: SILENCE_MP3, tours }) };
+}
+
 /** Ce que la « base » d'essai répond à une requête interceptée. */
 function repondreALaBase(url, methode, corps) {
   const chemin = new URL(url).pathname;
   if (methode === "OPTIONS") return { code: 204, corps: "" };
+  if (chemin.startsWith("/api/langues/")) return repondreAuRelais(url, corps);
   const rpc = chemin.match(/\/rest\/v1\/rpc\/(\w+)$/);
   if (rpc && regles[rpc[1]]) {
     const r = regles[rpc[1]](corps ? JSON.parse(corps) : {});
@@ -249,7 +359,9 @@ const SOBRE = ["--disable-component-update", "--disable-background-networking", 
 let edge;
 for (const chemin of EDGE) {
   try {
-    edge = spawn(chemin, ["--headless=new", "--disable-gpu", "--no-first-run", ...SOBRE, `--remote-debugging-port=${port}`, `--user-data-dir=${profil}`, "--window-size=390,844", "about:blank"], { stdio: "ignore" });
+    // Micro simulé (un son d'essai, sans demande d'autorisation) et lecture du son permise : pour jouer l'oral.
+    const MICRO = ["--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream", "--autoplay-policy=no-user-gesture-required"];
+    edge = spawn(chemin, ["--headless=new", "--disable-gpu", "--no-first-run", ...SOBRE, ...MICRO, `--remote-debugging-port=${port}`, `--user-data-dir=${profil}`, "--window-size=390,844", "about:blank"], { stdio: "ignore" });
     break;
   } catch {
     edge = undefined;
@@ -359,6 +471,26 @@ try {
     await envoyer("Page.navigate", { url: `${site}${chemin}` });
     await attendre(1200);
   };
+  /** Écrit dans la zone choisie (la n-ième qui correspond au sélecteur) comme au clavier. */
+  const ecrireTexte = async (selecteur, valeur, rang = 0) => {
+    const ok = await evaluer(`(() => { const e = document.querySelectorAll(${JSON.stringify(selecteur)})[${rang}]; if (!e) return false; e.focus(); return true; })()`);
+    if (!ok) noter(false, `zone d'écriture introuvable : ${selecteur} n° ${rang + 1}`);
+    await envoyer("Input.insertText", { text: valeur });
+    await attendre(300);
+  };
+  /** Dans la carte d'une épreuve (titre exact), touche le bouton dont le texte contient « morceau », puis attend le passage. */
+  const dansCarte = async (epreuve, morceau) => {
+    const ok = await evaluer(`(() => {
+      const h = [...document.querySelectorAll("h2")].find((x) => x.innerText.trim() === ${JSON.stringify(epreuve)});
+      for (let e = h, n = 0; e && n < 6; e = e.parentElement, n++) {
+        const b = [...e.querySelectorAll("button")].find((x) => !x.disabled && x.innerText.includes(${JSON.stringify(morceau)}));
+        if (b) { b.click(); return true; }
+      }
+      return false;
+    })()`);
+    noter(ok === true, `${epreuve} : bouton « ${morceau} » trouvé`);
+    await attendreQue(`location.pathname.startsWith("/langues/passage/")`, `ouverture de « ${epreuve} · ${morceau} »`);
+  };
 
   await envoyer("Page.enable");
   await envoyer("Runtime.enable");
@@ -366,7 +498,7 @@ try {
   await envoyer("Network.enable");
   // Le navigateur d'essai ne passe pas par le cache de l'application installable : chaque appel est vu.
   await envoyer("Network.setBypassServiceWorker", { bypass: true });
-  await envoyer("Fetch.enable", { patterns: [{ urlPattern: "*supabase.co/*" }] });
+  await envoyer("Fetch.enable", { patterns: [{ urlPattern: "*supabase.co/*" }, { urlPattern: "*/api/langues/*" }] });
   await envoyer("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 2, mobile: true });
 
   // Session de démonstration : posée avant le premier affichage, dans ce navigateur d'essai seulement.
@@ -380,7 +512,7 @@ try {
   await voir("Ouvert");
   let t = await texte();
   noter(t.indexOf("Français pour le Canada") !== -1 && t.indexOf("Français pour le Canada") < t.indexOf("Allemand"), "accueil : le module du Canada passe avant les autres");
-  noter(/TCF Canada\s*Ouvert/.test(t) && /TEF Canada\s*À venir/.test(t), "accueil : TCF Canada « Ouvert », TEF Canada « À venir »");
+  noter(/TCF Canada\s*Ouvert/.test(t) && /TEF Canada\s*Ouvert/.test(t) && !/à venir|À venir/.test(t), "accueil : toutes les épreuves ouvertes, plus aucune « à venir »");
   noter(t.includes("Langues") && t.includes("Profil") && t.includes("Démarches"), "barre d'onglets : six onglets, dont « Langues »");
   await capturer("01-academie");
   await capturerEcran("02-academie-ecran");
@@ -391,19 +523,18 @@ try {
   await voir("Commencer l'examen blanc");
   t = await texte();
   noter(t.includes("39 questions") && t.includes("60 minutes"), "TCF Canada, compréhension écrite : 39 questions, 60 minutes");
-  noter(t.includes("Les enregistrements audio sont en préparation") && t.includes("La correction de vos textes sur la grille officielle est en préparation"), "épreuves orales et écrites annoncées « à venir », sans fausse fonction");
+  noter(["Compréhension orale", "Compréhension écrite", "Expression écrite", "Expression orale"].every((e) => t.includes(e)) && !t.includes("À venir") && !t.includes("en préparation"), "les quatre épreuves du TCF Canada sont ouvertes, plus rien « à venir »");
   noter(t.includes("Exemples officiels d'épreuves du TCF") && t.includes("453 à 498"), "liens officiels et table NCLC affichés");
   await capturer("03-tcf-canada");
 
-  // 3. Examen blanc complet : 39 questions.
-  await toucher("Commencer l'examen blanc");
-  await attendreQue(`location.pathname.startsWith("/langues/passage/")`, "ouverture du passage");
+  // 3. Examen blanc complet de compréhension écrite : 39 questions.
+  await dansCarte("Compréhension écrite", "Commencer l'examen blanc");
   await voir("Question 1 sur 39");
   t = await texte();
   noter(/59:\d\d|1:00:00/.test(t), "minuteur lancé sur 60 minutes");
   noter(!t.includes("La bonne réponse"), "aucune correction visible pendant l'examen");
   await capturer("04-examen-question-1");
-  const sujetTcf = sujets.find((s) => s.examen === "TCF_CANADA");
+  const sujetTcf = sujets.find((s) => s.examen === "TCF_CANADA" && s.epreuve === "CE");
   // Profil joué : tout juste jusqu'à la question 18, puis des erreurs, et deux questions laissées sans réponse.
   const fausses = new Set([19, 27, 28, 29, 32, 33, 34, 35, 36, 37]);
   const sansReponse = new Set([38, 39]);
@@ -463,17 +594,16 @@ try {
   await toucher("Arrêter ici et voir mon bilan");
   await voir("Votre résultat");
   noter(/1\s*\/ 12 bonnes réponses/.test(await texte()), "bilan de révision : 1 bonne réponse sur 12, sans score d'examen");
-  noter(regles.tv_lg_catalogue().epreuves.find((e) => e.examen === "TCF_CANADA").erreurs === 11, "après la révision : il reste 11 erreurs à revoir");
+  noter(regles.tv_lg_catalogue().epreuves.find((e) => e.examen === "TCF_CANADA" && e.epreuve === "CE").erreurs === 11, "après la révision : il reste 11 erreurs à revoir");
 
   // 5. Allemand : entraînement corrigé, Teil 1.
   await ouvrir("/langues/goethe-a1");
   await voir("Goethe-Zertifikat A1 : Start Deutsch 1");
   await voir("Teil 1");
   await capturer("11-goethe-a1");
-  await toucher("Teil 1");
-  await attendreQue(`location.pathname.startsWith("/langues/passage/")`, "ouverture de l'entraînement");
+  await dansCarte("Lesen (compréhension écrite)", "Teil 1");
   await voir("1 sur 5");
-  const sujetGoethe = sujets.find((s) => s.examen === "GOETHE_A1");
+  const sujetGoethe = sujets.find((s) => s.examen === "GOETHE_A1" && s.epreuve === "LESEN");
   await choisir("R");
   await toucher("Valider ma réponse");
   await voir("Ce n'est pas la bonne réponse");
@@ -497,7 +627,7 @@ try {
   reglages.secondesExamen = 12;
   await ouvrir("/langues/goethe-a1");
   await voir("Commencer l'examen blanc");
-  await toucher("Commencer l'examen blanc");
+  await dansCarte("Lesen (compréhension écrite)", "Commencer l'examen blanc");
   await voir("Question 1 sur 15");
   for (const q of sujetGoethe.questions.slice(0, 3)) {
     await choisir(q.bonne);
@@ -510,16 +640,110 @@ try {
   await capturer("14-temps-ecoule");
   reglages.secondesExamen = null;
 
+  // 6 bis. Écoute (TCF Canada, compréhension orale) : une seule écoute, puis la transcription après la réponse.
+  await ouvrir("/langues/tcf-canada");
+  await voir("Compréhension orale");
+  await voir("Commencer l'examen blanc");
+  await dansCarte("Compréhension orale", "Questions 1 à 10");
+  await voir("Écouter (une seule écoute)");
+  t = await texte();
+  noter(!t.includes("Lire la transcription"), "écoute : pas de transcription avant la réponse");
+  await toucher("Écouter (une seule écoute)");
+  await voir("Écoute terminée", 20000);
+  noter(appelsRelais.includes("audio"), "écoute : l'enregistrement est demandé au relais");
+  await capturer("18-ecoute");
+  const sujetCo = sujets.find((s) => s.examen === "TCF_CANADA" && s.epreuve === "CO");
+  await choisir(sujetCo.questions[0].bonne);
+  await toucher("Valider ma réponse");
+  await voir("Bonne réponse");
+  await voir("Lire la transcription");
+  await toucher("Lire la transcription");
+  t = await texte();
+  noter(t.includes(sujetCo.textes[0].audio.repliques[0].texte.slice(0, 30)) && t.includes("Réécouter"), "écoute : après la réponse, la transcription s'ouvre et on peut réécouter");
+  await capturer("19-ecoute-corrigee");
+
+  // 6 ter. Écrit (TCF Canada, tâche 1) : compte des mots, texte gardé, correction sur la grille officielle.
+  const ficheEE = ficheDe("TCF_CANADA", "EE");
+  await ouvrir("/langues/tcf-canada");
+  await voir("Expression écrite");
+  await dansCarte("Expression écrite", "Tâche 1");
+  await voir("demandé : 60 à 120");
+  const copie = "Chers collègues, je suis arrivé à Montréal il y a un an et je voudrais fêter cela avec vous. Je vous invite vendredi prochain à midi, dans la salle de pause, pour un repas camerounais. Je préparerai du ndolé et des beignets. Dites-moi avant mercredi si vous venez, et si vous avez des allergies. Merci pour votre accueil pendant cette année, et à vendredi !";
+  await ecrireTexte("textarea", copie);
+  t = await texte();
+  noter(/\b6\d mots|\b7\d mots/.test(t), "écrit : le nombre de mots est compté pendant l'écriture");
+  await voir("Texte gardé", 10000);
+  noter(appelsEcrire.length > 0, "écrit : le texte est gardé dans la base au fil de l'écriture");
+  await toucher("Envoyer à la correction");
+  await voir("Corrigé par", 20000);
+  t = await texte();
+  noter(t.includes("11 sur 20") && t.includes(ficheEE.criteres[0].nom) && t.includes("je suis allé") && t.includes("version améliorée"), "écrit : correction affichée (note sur 20, grille officielle, erreurs corrigées, version améliorée)");
+  await capturer("20-ecrit-corrige");
+
+  // 6 quater. Oral en échange (TCF Canada, tâche 2) : préparation, première phrase de l'examinateur, réponse, fin, correction.
+  await ouvrir("/langues/tcf-canada");
+  await voir("Expression orale");
+  await dansCarte("Expression orale", "Tâche 2");
+  await toucher("Commencer la préparation");
+  await voir("Préparation :");
+  await toucher("Je suis prêt, commencer l'échange");
+  const ouverture = sujets.find((s) => s.examen === "TCF_CANADA" && s.epreuve === "EO").taches.find((k) => k.partie === 2).examinateur.ouverture;
+  await voir(ouverture.slice(0, 25), 15000);
+  await toucher("Parler");
+  await voir("J'ai fini ma phrase", 8000);
+  await attendre(2500);
+  await toucher("J'ai fini ma phrase");
+  await voir("nous sommes ouverts du lundi au samedi", 15000);
+  t = await texte();
+  noter(t.includes("je voudrais connaître les horaires"), "oral : la phrase de la personne (micro) puis la réponse de l'examinateur s'affichent");
+  await capturer("21-oral-echange");
+  await toucher("Terminer l'échange");
+  await voir("Merci de votre appel", 15000);
+  await toucher("Envoyer à la correction");
+  await voir("Corrigé par", 20000);
+  await capturer("22-oral-corrige");
+  noter(appelsRelais.filter((a) => a === "examinateur").length >= 3 && appelsRelais.includes("corriger"), "oral : échange (ouverture, réponse, conclusion) puis correction par le relais");
+
+  // 6 quinquies. Formulaire du Goethe A1 (Schreiben, Teil 1).
+  await ouvrir("/langues/goethe-a1");
+  await voir("Schreiben (expression écrite)");
+  await dansCarte("Schreiben (expression écrite)", "Teil 1");
+  const champs = sujets.find((s) => s.examen === "GOETHE_A1" && s.epreuve === "SCHREIBEN").taches[0].formulaire;
+  await voir(champs[0].champ);
+  for (const [i, c] of champs.entries()) await ecrireTexte("label input.champ", c.attendu[0], i);
+  await toucher("Envoyer à la correction");
+  await voir("Informations du formulaire", 20000);
+  t = await texte();
+  noter(champs.every((c) => t.includes(c.champ)), "écrit A1 : le formulaire est corrigé case par case");
+  await capturer("23-formulaire");
+
+  // 6 sexies. Examen blanc d'expression écrite (TCF Canada) : 3 tâches, fin, corrections automatiques, note estimée.
+  await ouvrir("/langues/tcf-canada");
+  await voir("Expression écrite");
+  await dansCarte("Expression écrite", "Commencer l'examen blanc");
+  for (let i = 0; i < 3; i++) {
+    await voir(`Tâche ${i + 1}`);
+    await ecrireTexte("textarea", `${copie} ${"Merci beaucoup. ".repeat(i * 20)}`);
+    if (i < 2) await toucher("Tâche suivante");
+  }
+  await toucher("Terminer l'épreuve");
+  await toucher("Terminer et corriger");
+  await voir("Estimation de votre résultat", 40000);
+  t = await texte();
+  noter(t.includes("environ 11 sur 20") && t.includes("Niveau B2") && t.includes("NCLC 7"), "examen blanc d'écrit : 3 tâches corrigées, note estimée 11 sur 20, B2, NCLC 7 (table officielle)");
+  noter(appelsRelais.filter((a) => a === "corriger").length >= 6, "examen blanc d'écrit : les 3 tâches partent à la correction");
+  await capturer("24-examen-ecrit");
+
   // 7. Essai terminé : entraînement limité, examen blanc réservé aux abonnés.
   reglages.acces = "EXPIRE";
   await ouvrir("/langues");
   await voir("Votre essai est terminé");
   await voir("questions par jour");
   t = await texte();
-  noter(t.includes("10 questions par jour") && t.includes("Les examens blancs minutés sont réservés aux abonnés"), "essai terminé : 10 questions par jour, examens blancs réservés aux abonnés");
+  noter(t.includes("10 questions par jour") && t.includes("Les examens blancs minutés sont réservés à la formule Complet"), "essai terminé : 10 questions par jour, examens blancs réservés à la formule Complet");
   await capturer("15-essai-termine");
   await ouvrir("/langues/tcf-canada");
-  await voir("Réservé aux abonnés : s'abonner");
+  await voir("Réservé à la formule Complet");
   await capturer("16-tcf-essai-termine");
   reglages.acces = "ESSAI";
 

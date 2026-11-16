@@ -390,7 +390,8 @@ export function PassageLangues({ id }: { id: string }) {
       </Carte>
     );
   }
-  if (passage.taches.length) return <PassageProduction passage={passage} surChange={setPassage} />;
+  // Une modification peut s'appliquer à la dernière version du passage (corrections de plusieurs tâches arrivées en même temps).
+  if (passage.taches.length) return <PassageProduction passage={passage} surChange={(c) => setPassage((avant) => (typeof c === "function" ? (avant ? c(avant) : avant) : c))} />;
   if (passage.termine) return <BilanPassage passage={passage} />;
   if (passage.mode === "EXAMEN") return <ExamenBlanc passage={passage} surTermine={setPassage} />;
   return <Entrainement passage={passage} surChange={setPassage} />;

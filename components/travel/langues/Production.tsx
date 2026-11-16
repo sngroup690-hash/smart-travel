@@ -281,7 +281,7 @@ function TacheEcrite({
 
 // ---------------------------------------------------------------- Oral : parole seule
 
-function TacheOrale({ passage, tache, partie, langue, surChange }: { passage: Passage; tache: TachePassage; partie: FichePartie | null; langue: string; surChange: (p: Passage) => void }) {
+function TacheOrale({ passage, tache, partie, langue, surChange }: { passage: Passage; tache: TachePassage; partie: FichePartie | null; langue: string; surChange: Changer }) {
   const micro = useMicro();
   const [envoi, setEnvoi] = useState(false);
   const [message, setMessage] = useState("");
@@ -308,7 +308,7 @@ function TacheOrale({ passage, tache, partie, langue, surChange }: { passage: Pa
     try {
       const { envoyerParole } = await import("@/lib/travel/langues/base");
       const r = await envoyerParole(passage.id, tache.id, e.audio, e.secondes);
-      surChange(avecProduction(passage, tache.id, { transcription: r.transcription, secondes: dejaParle + e.secondes }));
+      surChange((avant) => avecProduction(avant, tache.id, { transcription: r.transcription, secondes: dejaParle + e.secondes }));
     } catch (err) {
       const { messageLangues } = await import("@/lib/travel/langues/base");
       setMessage(messageLangues(err));
@@ -387,7 +387,7 @@ function Bulles({ tours, langue }: { tours: TourOral[]; langue: string }) {
   );
 }
 
-function TacheDialogue({ passage, tache, partie, langue, surChange }: { passage: Passage; tache: TachePassage; partie: FichePartie | null; langue: string; surChange: (p: Passage) => void }) {
+function TacheDialogue({ passage, tache, partie, langue, surChange }: { passage: Passage; tache: TachePassage; partie: FichePartie | null; langue: string; surChange: Changer }) {
   const micro = useMicro();
   const [envoi, setEnvoi] = useState(false);
   const [message, setMessage] = useState("");
@@ -422,7 +422,7 @@ function TacheDialogue({ passage, tache, partie, langue, surChange }: { passage:
     try {
       const { echanger } = await import("@/lib/travel/langues/base");
       const r = await echanger(passage.id, tache.id, audio?.audio ?? null, audio?.secondes ?? 0, fin);
-      surChange(avecProduction(passage, tache.id, { tours: r.tours, secondes: (prod.secondes ?? 0) + (audio?.secondes ?? 0) }));
+      surChange((avant) => avecProduction(avant, tache.id, { tours: r.tours, secondes: (prod.secondes ?? 0) + (audio?.secondes ?? 0) }));
       if (fin) setConclu(true);
       setDerniere(r.audio);
       if (!(await jouer(r.audio)) && r.audio) setMessage("Touchez « Réécouter l'examinateur » : le téléphone a bloqué la lecture.");
@@ -669,9 +669,12 @@ function CarteEstimation({ estimation, examen }: { estimation: EstimationProduct
   );
 }
 
+/** Change le passage : une valeur, ou une fonction appliquée à sa dernière version (plusieurs corrections en même temps). */
+type Changer = (c: Passage | ((avant: Passage) => Passage)) => void;
+
 // ---------------------------------------------------------------- Le passage
 
-function TacheCorrigee({ passage, tache, epreuve, langue, surChange, auto }: { passage: Passage; tache: TachePassage; epreuve: FicheEpreuve | null; langue: string; surChange: (p: Passage) => void; auto: boolean }) {
+function TacheCorrigee({ passage, tache, epreuve, langue, surChange, auto }: { passage: Passage; tache: TachePassage; epreuve: FicheEpreuve | null; langue: string; surChange: Changer; auto: boolean }) {
   const [ouverte, setOuverte] = useState(true);
   const [envoi, setEnvoi] = useState(false);
   const [erreur, setErreur] = useState<{ texte: string; abonnement: boolean } | null>(null);
@@ -685,7 +688,7 @@ function TacheCorrigee({ passage, tache, epreuve, langue, surChange, auto }: { p
     try {
       const { corriger: demander } = await import("@/lib/travel/langues/base");
       const correction = await demander(passage.id, tache.id);
-      surChange(avecProduction(passage, tache.id, { etat: "corrige", correction }));
+      surChange((avant) => avecProduction(avant, tache.id, { etat: "corrige", correction }));
     } catch (e) {
       const { messageLangues, estLimiteAcces } = await import("@/lib/travel/langues/base");
       setErreur({ texte: messageLangues(e), abonnement: estLimiteAcces(e) });
@@ -748,7 +751,7 @@ function TacheCorrigee({ passage, tache, epreuve, langue, surChange, auto }: { p
   );
 }
 
-function BilanProduction({ passage, surChange, auto }: { passage: Passage; surChange: (p: Passage) => void; auto: boolean }) {
+function BilanProduction({ passage, surChange, auto }: { passage: Passage; surChange: Changer; auto: boolean }) {
   const examen = ficheExamen(passage.examen);
   const epreuve = ficheEpreuve(passage.examen, passage.epreuve);
   const langue = examen?.langue ?? "fr";
@@ -785,7 +788,7 @@ function BilanProduction({ passage, surChange, auto }: { passage: Passage; surCh
   );
 }
 
-export function PassageProduction({ passage, surChange }: { passage: Passage; surChange: (p: Passage) => void }) {
+export function PassageProduction({ passage, surChange }: { passage: Passage; surChange: Changer }) {
   const examen = ficheExamen(passage.examen);
   const epreuve = ficheEpreuve(passage.examen, passage.epreuve);
   const langue = examen?.langue ?? "fr";
