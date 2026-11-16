@@ -10,6 +10,7 @@ import { ArrowRight, Loader2 } from "lucide-react";
 import { Bouton } from "@/components/ui/base";
 import { entrerAvecNomEtEmail, envoyerCode, verifierCode, EMAIL_VALIDE, nomAccepte } from "@/lib/travel/entree";
 import { FormulaireConnexion } from "./FormulaireConnexion";
+import { inscriptionPixel } from "@/lib/travel/pixel";
 
 const CHAMP =
   "min-h-[52px] w-full rounded-champ border border-line bg-white px-4 text-[16px] text-ink placeholder:text-ink-muted focus:border-green-600 focus:outline-none focus:ring-2 focus:ring-green-100";
@@ -20,12 +21,15 @@ export function EntreeRapide({
   surEntree,
   bouton = "Accéder à la plateforme",
   sombre = false,
+  suiviPub = true,
 }: {
   /** Appelé quand la session est ouverte ; « nouveau » est vrai si le compte vient d'être créé. */
   surEntree: (nouveau: boolean) => void;
   bouton?: string;
   /** Texte clair sur fond sombre (page du tunnel). */
   sombre?: boolean;
+  /** Compter l'inscription pour les campagnes Meta (faux pour les agences : ce ne sont pas des voyageurs). */
+  suiviPub?: boolean;
 }) {
   const id = useId();
   const [etape, setEtape] = useState<Etape>("saisie");
@@ -47,7 +51,10 @@ export function EntreeRapide({
     setEnCours(true);
     const r = await entrerAvecNomEtEmail(nom, email);
     setEnCours(false);
-    if (r.etat === "entre") return surEntree(true);
+    if (r.etat === "entre") {
+      if (suiviPub) inscriptionPixel();
+      return surEntree(true);
+    }
     if (r.etat === "existe") return setEtape("existe");
     setErreur(r.message);
   }

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Poppins } from "next/font/google";
 import "./globals.css";
 import { FournisseurSession } from "@/components/travel/Session";
+import { PixelMeta } from "@/components/travel/PixelMeta";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -75,6 +76,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body className={`${inter.variable} ${poppins.variable} antialiased`}>
         <FournisseurSession>{children}</FournisseurSession>
+        <PixelMeta />
       </body>
     </html>
   );

@@ -193,7 +193,7 @@ function Inscription({ conditions }: { conditions: Conditions | null }) {
           <strong>Étape 1 sur 2 : le compte de votre agence.</strong> Le nom du responsable et l&apos;adresse e-mail de l&apos;agence : c&apos;est avec cette adresse que vous
           ouvrirez votre espace agence.
         </p>
-        <EntreeRapide bouton="Continuer" surEntree={() => undefined} />
+        <EntreeRapide bouton="Continuer" surEntree={() => undefined} suiviPub={false} />
       </div>
     );
   }
