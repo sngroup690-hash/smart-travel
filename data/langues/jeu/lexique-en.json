@@ -1,0 +1,545 @@
+{
+  "langue": "en",
+  "themes": {
+    "sport": {
+      "mots": [
+        ["A1", "the ball", "le ballon", "The ball is in the net.", "Le ballon est dans le filet."],
+        ["A1", "the team", "l'équipe", "My team plays on Sunday.", "Mon équipe joue dimanche."],
+        ["A1", "to play", "jouer", "I want to play football.", "Je veux jouer au football."],
+        ["A1", "the goal", "le but", "That goal was amazing!", "Ce but était incroyable !"],
+        ["A1", "the player", "le joueur", "The player runs very fast.", "Le joueur court très vite."],
+        ["A2", "to win", "gagner", "We need to win this match.", "Nous devons gagner ce match."],
+        ["A2", "the match", "le match", "The match starts at eight.", "Le match commence à huit heures."],
+        ["A2", "the coach", "l'entraîneur", "The coach is very strict.", "L'entraîneur est très sévère."],
+        ["B1", "the referee", "l'arbitre", "The referee showed a red card.", "L'arbitre a montré un carton rouge."],
+        ["B1", "the draw", "le match nul", "The game ended in a draw.", "Le match s'est terminé sur un nul."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Tu fais du sport ?",
+          "lignes": [["A", "Do you play any sport?", "Tu fais du sport ?"], ["B", "", ""], ["A", "Nice! Which position do you play?", "Super ! Tu joues à quel poste ?"]],
+          "bonne": ["Yes, I play football every Saturday.", "Oui, je joue au football tous les samedis."],
+          "pieges": [["I am from Cameroon.", "Je viens du Cameroun."], ["The ball is under the table.", "Le ballon est sous la table."]],
+          "aide": "À une question qui commence par « Do you … ? », on répond « Yes, I … » ou « No, I don't »."
+        },
+        {
+          "n": "A2",
+          "titre": "Le match d'hier",
+          "lignes": [["A", "Did you watch the match last night?", "Tu as regardé le match hier soir ?"], ["B", "", ""], ["A", "I know, what a goal!", "Je sais, quel but !"]],
+          "bonne": ["Yes! We won two-one in the last minute.", "Oui ! On a gagné deux à un à la dernière minute."],
+          "pieges": [["I will buy the tickets tomorrow.", "J'achèterai les billets demain."], ["My brother is a good coach.", "Mon frère est un bon entraîneur."]],
+          "aide": "« Did you … ? » parle du passé. Le score se dit « two-one » (deux à un). « to win » devient « won » au passé."
+        }
+      ],
+      "affirmations": [
+        ["A1", "Au Royaume-Uni, « football » désigne le sport qu'on joue au pied avec un ballon rond.", "V", "Aux États-Unis, ce sport s'appelle « soccer » ; « football » y désigne le football américain."],
+        ["B1", "« a draw » veut dire une victoire.", "F", "« a draw » est un match nul : aucune équipe ne gagne."]
+      ]
+    },
+    "musique": {
+      "mots": [
+        ["A1", "the song", "la chanson", "I love this song.", "J'adore cette chanson."],
+        ["A1", "to sing", "chanter", "She can sing very well.", "Elle sait très bien chanter."],
+        ["A1", "to listen", "écouter", "I like to listen to music.", "J'aime écouter de la musique."],
+        ["A1", "the voice", "la voix", "He has a great voice.", "Il a une très belle voix."],
+        ["A1", "to dance", "danser", "Let's dance tonight!", "Dansons ce soir !"],
+        ["A2", "the concert", "le concert", "The concert starts at nine.", "Le concert commence à neuf heures."],
+        ["A2", "the singer", "le chanteur, la chanteuse", "The singer is from Nigeria.", "Le chanteur vient du Nigeria."],
+        ["A2", "loud", "fort, bruyant", "The music is too loud.", "La musique est trop forte."],
+        ["B1", "the lyrics", "les paroles (d'une chanson)", "I know the lyrics by heart.", "Je connais les paroles par cœur."],
+        ["B1", "catchy", "entraînant, qui reste en tête", "This tune is really catchy.", "Cet air reste vraiment en tête."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Quelle musique ?",
+          "lignes": [["A", "What kind of music do you like?", "Quel genre de musique aimes-tu ?"], ["B", "", ""], ["A", "Me too! Who is your favourite artist?", "Moi aussi ! Qui est ton artiste préféré ?"]],
+          "bonne": ["I like Afrobeats and gospel.", "J'aime l'afrobeats et le gospel."],
+          "pieges": [["The concert is on Friday.", "Le concert est vendredi."], ["Yes, I can dance.", "Oui, je sais danser."]],
+          "aide": "« What kind of … ? » = quel genre de … ? On répond avec « I like … »."
+        },
+        {
+          "n": "A2",
+          "titre": "Le concert de samedi",
+          "lignes": [["A", "Are you coming to the concert on Saturday?", "Tu viens au concert samedi ?"], ["B", "", ""], ["A", "Buy one online, it's cheaper.", "Achètes-en un en ligne, c'est moins cher."]],
+          "bonne": ["I'd love to, but I don't have a ticket yet.", "J'aimerais bien, mais je n'ai pas encore de billet."],
+          "pieges": [["She sings in three languages.", "Elle chante en trois langues."], ["I played the guitar for two years.", "J'ai joué de la guitare pendant deux ans."]],
+          "aide": "« I'd love to » = j'aimerais beaucoup. « not … yet » = pas encore."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« to listen to music » veut dire « écouter de la musique ».", "V", "Attention au petit mot « to » : I listen to music."],
+        ["B1", "« the lyrics » désigne la mélodie d'une chanson.", "F", "« the lyrics » sont les paroles. La mélodie se dit « the tune » ou « the melody »."]
+      ]
+    },
+    "mangas": {
+      "mots": [
+        ["A1", "the hero", "le héros", "The hero saves the city.", "Le héros sauve la ville."],
+        ["A1", "to draw", "dessiner", "I like to draw characters.", "J'aime dessiner des personnages."],
+        ["A1", "the story", "l'histoire", "The story is very exciting.", "L'histoire est très captivante."],
+        ["A1", "the picture", "l'image, le dessin", "This picture is beautiful.", "Ce dessin est magnifique."],
+        ["A1", "to read", "lire", "I want to read this manga.", "Je veux lire ce manga."],
+        ["A2", "the episode", "l'épisode", "The new episode comes out on Friday.", "Le nouvel épisode sort vendredi."],
+        ["A2", "the fight", "le combat", "The fight lasts three episodes.", "Le combat dure trois épisodes."],
+        ["A2", "strong", "fort, puissant", "My favourite hero is very strong.", "Mon héros préféré est très fort."],
+        ["B1", "the villain", "le méchant", "The villain wants to destroy the city.", "Le méchant veut détruire la ville."],
+        ["B1", "the power", "le pouvoir", "Each hero has a special power.", "Chaque héros a un pouvoir particulier."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "L'animé du moment",
+          "lignes": [["A", "Which anime are you watching now?", "Quel animé regardes-tu en ce moment ?"], ["B", "", ""], ["A", "Wow, that one is long! Which episode are you on?", "Oh, il est long ! Tu en es à quel épisode ?"]],
+          "bonne": ["I'm watching One Piece at the moment.", "Je regarde One Piece en ce moment."],
+          "pieges": [["The hero is very brave.", "Le héros est très courageux."], ["I draw every evening.", "Je dessine tous les soirs."]],
+          "aide": "« I'm watching » (verbe en -ing) : ce qu'on fait en ce moment."
+        },
+        {
+          "n": "A2",
+          "titre": "Le personnage préféré",
+          "lignes": [["A", "Who is your favourite character?", "Quel est ton personnage préféré ?"], ["B", "", ""], ["A", "True, he is brave and funny.", "C'est vrai, il est courageux et drôle."]],
+          "bonne": ["Luffy, because he never gives up.", "Luffy, parce qu'il n'abandonne jamais."],
+          "pieges": [["The episode is twenty minutes long.", "L'épisode dure vingt minutes."], ["I bought the manga yesterday.", "J'ai acheté le manga hier."]],
+          "aide": "« because » = parce que. « to give up » = abandonner : « he never gives up »."
+        }
+      ],
+      "affirmations": [
+        ["A2", "« Never give up! » veut dire « N'abandonne jamais ! ».", "V", "« to give up » = abandonner."],
+        ["A1", "En anglais britannique, « favourite » s'écrit avec « ou ».", "V", "En anglais américain, on écrit « favorite ». Les deux sont justes."]
+      ]
+    },
+    "series": {
+      "mots": [
+        ["A1", "the film", "le film", "The film starts at eight.", "Le film commence à huit heures."],
+        ["A1", "to watch", "regarder", "We want to watch a series.", "Nous voulons regarder une série."],
+        ["A1", "funny", "drôle", "This series is very funny.", "Cette série est très drôle."],
+        ["A1", "the cinema", "le cinéma", "We are going to the cinema.", "Nous allons au cinéma."],
+        ["A1", "the actor", "l'acteur", "The actor is very famous.", "L'acteur est très célèbre."],
+        ["A2", "the season", "la saison (d'une série)", "The second season is better.", "La deuxième saison est meilleure."],
+        ["A2", "the subtitles", "les sous-titres", "I watch films with subtitles.", "Je regarde les films avec des sous-titres."],
+        ["A2", "scary", "effrayant", "That scene was really scary.", "Cette scène faisait vraiment peur."],
+        ["B1", "the plot", "l'intrigue", "The plot is quite complicated.", "L'intrigue est assez compliquée."],
+        ["B1", "the ending", "la fin", "The ending surprised me.", "La fin m'a surpris."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Une soirée film",
+          "lignes": [["A", "Are you free tonight?", "Tu es libre ce soir ?"], ["B", "", ""], ["A", "Good idea! I'll bring popcorn.", "Bonne idée ! J'apporte du pop-corn."]],
+          "bonne": ["Yes. Shall we watch a film?", "Oui. On regarde un film ?"],
+          "pieges": [["The season has ten episodes.", "La saison a dix épisodes."], ["My name is Paul and I'm from Douala.", "Je m'appelle Paul et je viens de Douala."]],
+          "aide": "« Shall we … ? » sert à proposer : « On … ? ». « free » = libre."
+        },
+        {
+          "n": "A2",
+          "titre": "Ton avis sur la série",
+          "lignes": [["A", "What do you think of the new series?", "Que penses-tu de la nouvelle série ?"], ["B", "", ""], ["A", "Yes, the first season was better.", "Oui, la première saison était meilleure."]],
+          "bonne": ["I think it's exciting, but a bit long.", "Je la trouve captivante, mais un peu longue."],
+          "pieges": [["I'm going to the cinema on Saturday.", "Je vais au cinéma samedi."], ["The actress lives in London.", "L'actrice habite à Londres."]],
+          "aide": "Pour donner son avis : « I think it's … ». « a bit » = un peu."
+        }
+      ],
+      "affirmations": [
+        ["A1", "Au Royaume-Uni, on dit « film » ; aux États-Unis, on dit plutôt « movie ».", "V", "Les deux mots veulent dire la même chose."],
+        ["A2", "« a series » prend un « s » même au singulier.", "V", "On dit « a series » (une série) et « two series » (deux séries)."]
+      ]
+    },
+    "debats": {
+      "mots": [
+        ["A1", "the opinion", "l'avis", "That is my opinion.", "C'est mon avis."],
+        ["A1", "right", "juste, correct", "You are right.", "Tu as raison."],
+        ["A1", "wrong", "faux", "I think that is wrong.", "Je pense que c'est faux."],
+        ["A1", "the question", "la question", "I have a question.", "J'ai une question."],
+        ["A1", "the news", "les informations", "I watch the news every morning.", "Je regarde les informations chaque matin."],
+        ["A2", "to agree", "être d'accord", "I don't agree with you.", "Je ne suis pas d'accord avec toi."],
+        ["A2", "the reason", "la raison", "What is the reason for that?", "Quelle en est la raison ?"],
+        ["A2", "fair", "juste, équitable", "That is not fair!", "Ce n'est pas juste !"],
+        ["B1", "to convince", "convaincre", "You need to convince me first.", "Tu dois d'abord me convaincre."],
+        ["B1", "the issue", "le problème, le sujet de débat", "Housing is a big issue.", "Le logement est un grand sujet de débat."]
+      ],
+      "dialogues": [
+        {
+          "n": "A2",
+          "titre": "Pas d'accord",
+          "lignes": [["A", "I think social media is dangerous.", "Je pense que les réseaux sociaux sont dangereux."], ["B", "", ""], ["A", "Why? Tell me what you think.", "Pourquoi ? Dis-moi ce que tu penses."]],
+          "bonne": ["I'm not sure I agree.", "Je ne suis pas sûr d'être d'accord."],
+          "pieges": [["I don't have my phone with me.", "Je n'ai pas mon téléphone sur moi."], ["The news starts at eight.", "Les informations commencent à huit heures."]],
+          "aide": "« I'm not sure I agree » : manière polie de dire qu'on n'est pas d'accord. D'accord : « I agree »."
+        },
+        {
+          "n": "B1",
+          "titre": "Une année à l'étranger",
+          "lignes": [["A", "Should all students spend a year abroad?", "Tous les étudiants devraient-ils passer une année à l'étranger ?"], ["B", "", ""], ["A", "That's true, but it is also expensive.", "C'est vrai, mais c'est aussi cher."]],
+          "bonne": ["In my opinion, yes, because you learn a lot.", "À mon avis oui, parce qu'on apprend beaucoup."],
+          "pieges": [["I was ill last year.", "J'étais malade l'année dernière."], ["The difference is not big.", "La différence n'est pas grande."]],
+          "aide": "« In my opinion » = à mon avis. Une formule très utile à l'épreuve orale."
+        }
+      ],
+      "affirmations": [
+        ["A2", "Pour dire « je suis d'accord », on dit « I am agree ».", "F", "On dit « I agree » : le verbe « to agree » suffit, sans « am »."],
+        ["A1", "« the news » est un mot singulier : on dit « the news is good ».", "V", "Malgré son « s », « news » est singulier."]
+      ]
+    },
+    "cuisine": {
+      "mots": [
+        ["A1", "the bread", "le pain", "The bread is still warm.", "Le pain est encore chaud."],
+        ["A1", "to cook", "cuisiner", "I can cook very well.", "Je sais très bien cuisiner."],
+        ["A1", "tasty", "savoureux, bon", "This meal is really tasty.", "Ce repas est vraiment bon."],
+        ["A1", "the water", "l'eau", "Can I have some water?", "Puis-je avoir de l'eau ?"],
+        ["A1", "the rice", "le riz", "The rice is ready.", "Le riz est prêt."],
+        ["A2", "the recipe", "la recette", "This recipe is very easy.", "Cette recette est très facile."],
+        ["A2", "to cut", "couper", "You need to cut the onions.", "Tu dois couper les oignons."],
+        ["A2", "spicy", "épicé", "The sauce is very spicy.", "La sauce est très épicée."],
+        ["B1", "the ingredient", "l'ingrédient", "The secret ingredient is patience.", "L'ingrédient secret, c'est la patience."],
+        ["B1", "to taste", "goûter", "You have to taste this!", "Tu dois goûter ça !"]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Au restaurant",
+          "lignes": [["A", "Hello! What would you like to eat?", "Bonjour ! Que voulez-vous manger ?"], ["B", "", ""], ["A", "Of course. And to drink?", "Bien sûr. Et comme boisson ?"]],
+          "bonne": ["I'd like chicken with rice, please.", "Je voudrais du poulet avec du riz, s'il vous plaît."],
+          "pieges": [["I cook every Sunday.", "Je cuisine tous les dimanches."], ["The bread costs two pounds.", "Le pain coûte deux livres."]],
+          "aide": "« I'd like …, please » est la formule polie pour commander."
+        },
+        {
+          "n": "A2",
+          "titre": "Chez des amis",
+          "lignes": [["A", "Do you like the food?", "Tu aimes le repas ?"], ["B", "", ""], ["A", "It's ndolé, a dish from Cameroon.", "C'est du ndolé, un plat du Cameroun."]],
+          "bonne": ["Yes, it's delicious. What is it?", "Oui, c'est délicieux. Qu'est-ce que c'est ?"],
+          "pieges": [["I'm cutting the tomatoes.", "Je coupe les tomates."], ["No, I'm not thirsty.", "Non, je n'ai pas soif."]],
+          "aide": "« delicious » = délicieux. « a dish » = un plat."
+        }
+      ],
+      "affirmations": [
+        ["A2", "« spicy » veut dire que le plat est servi très chaud.", "F", "« spicy » = épicé. Chaud (température) se dit « hot », qui peut aussi vouloir dire épicé."],
+        ["A1", "Au restaurant, « I'd like » est plus poli que « I want ».", "V", "« I'd like » = « je voudrais »."]
+      ]
+    },
+    "jeux": {
+      "mots": [
+        ["A1", "the game", "le jeu", "This game is very hard.", "Ce jeu est très difficile."],
+        ["A1", "the level", "le niveau", "I'm on the last level.", "Je suis au dernier niveau."],
+        ["A1", "to lose", "perdre", "I don't want to lose.", "Je ne veux pas perdre."],
+        ["A1", "fast", "rapide, vite", "You have to be fast.", "Tu dois être rapide."],
+        ["A1", "the point", "le point", "You have one more point.", "Tu as un point de plus."],
+        ["A2", "the opponent", "l'adversaire", "My opponent plays very well.", "Mon adversaire joue très bien."],
+        ["A2", "the round", "la manche", "The next round starts soon.", "La prochaine manche commence bientôt."],
+        ["A2", "together", "ensemble", "We play together every evening.", "Nous jouons ensemble tous les soirs."],
+        ["B1", "the challenge", "le défi", "This is a real challenge.", "C'est un vrai défi."],
+        ["B1", "to give up", "abandonner", "You must not give up now.", "Tu ne dois pas abandonner maintenant."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Une partie ce soir",
+          "lignes": [["A", "Are you playing with us tonight?", "Tu joues avec nous ce soir ?"], ["B", "", ""], ["A", "At nine. I'll send you the link.", "À neuf heures. Je t'envoie le lien."]],
+          "bonne": ["Sure! What time?", "Bien sûr ! À quelle heure ?"],
+          "pieges": [["My phone is new.", "Mon téléphone est neuf."], ["I lost yesterday.", "J'ai perdu hier."]],
+          "aide": "« What time? » = à quelle heure ? On répond avec « at » : « at nine »."
+        },
+        {
+          "n": "A2",
+          "titre": "Encore perdu",
+          "lignes": [["A", "Oh no, we lost again!", "Oh non, on a encore perdu !"], ["B", "", ""], ["A", "Okay, but this time I go first.", "D'accord, mais cette fois je commence."]],
+          "bonne": ["Never mind, let's try one more time.", "Ce n'est pas grave, essayons encore une fois."],
+          "pieges": [["The game costs twenty pounds.", "Le jeu coûte vingt livres."], ["I have three brothers.", "J'ai trois frères."]],
+          "aide": "« Never mind » = ce n'est pas grave. « let's … » = « faisons… ». « one more time » = encore une fois."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« I won » veut dire « j'ai perdu ».", "F", "« I won » = j'ai gagné. « J'ai perdu » se dit « I lost »."],
+        ["A2", "« Let's play together » veut dire « jouons ensemble ».", "V", "« together » = ensemble."]
+      ]
+    },
+    "mode": {
+      "mots": [
+        ["A1", "the dress", "la robe", "This dress is very pretty.", "Cette robe est très jolie."],
+        ["A1", "the shoes", "les chaussures", "These shoes are too small.", "Ces chaussures sont trop petites."],
+        ["A1", "the colour", "la couleur", "I like this colour.", "J'aime cette couleur."],
+        ["A1", "to wear", "porter (un vêtement)", "I want to wear white today.", "Je veux porter du blanc aujourd'hui."],
+        ["A1", "expensive", "cher", "This jacket is too expensive.", "Cette veste est trop chère."],
+        ["A2", "the size", "la taille", "What size are you?", "Quelle taille faites-vous ?"],
+        ["A2", "to try on", "essayer (un vêtement)", "Can I try on this dress?", "Puis-je essayer cette robe ?"],
+        ["A2", "to fit", "aller, être à la bonne taille", "These trousers don't fit me.", "Ce pantalon ne me va pas."],
+        ["B1", "the hairdresser", "le coiffeur, la coiffeuse", "I'm going to the hairdresser tomorrow.", "Je vais chez le coiffeur demain."],
+        ["B1", "trendy", "à la mode", "That jacket is very trendy.", "Cette veste est très à la mode."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Au magasin",
+          "lignes": [["A", "Can I help you?", "Puis-je vous aider ?"], ["B", "", ""], ["A", "The jackets are over here.", "Les vestes sont par ici."]],
+          "bonne": ["Yes, I'm looking for a black jacket.", "Oui, je cherche une veste noire."],
+          "pieges": [["This colour is nice.", "Cette couleur est jolie."], ["My sister is a hairdresser.", "Ma sœur est coiffeuse."]],
+          "aide": "« I'm looking for … » = je cherche…"
+        },
+        {
+          "n": "A2",
+          "titre": "Dans la cabine",
+          "lignes": [["A", "How are the trousers?", "Comment va le pantalon ?"], ["B", "", ""], ["A", "One moment, I'll check.", "Un instant, je vérifie."]],
+          "bonne": ["They're too small. Do you have a bigger size?", "Il est trop petit. Avez-vous une taille au-dessus ?"],
+          "pieges": [["I'll pay by card.", "Je paie par carte."], ["The hairdresser is closed today.", "Le coiffeur est fermé aujourd'hui."]],
+          "aide": "« trousers » est toujours au pluriel : « they are too small ». « a bigger size » = une taille au-dessus."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« expensive » veut dire « bon marché ».", "F", "« expensive » = cher. Bon marché se dit « cheap »."],
+        ["A2", "En anglais, « trousers » (le pantalon) est toujours au pluriel.", "V", "On dit « these trousers are new ». Aux États-Unis, on dit « pants »."]
+      ]
+    },
+    "tech": {
+      "mots": [
+        ["A1", "the phone", "le téléphone", "My phone is broken.", "Mon téléphone est cassé."],
+        ["A1", "the password", "le mot de passe", "I forgot my password.", "J'ai oublié mon mot de passe."],
+        ["A1", "to send", "envoyer", "Can you send me the photo?", "Peux-tu m'envoyer la photo ?"],
+        ["A1", "the charger", "le chargeur", "Where is my charger?", "Où est mon chargeur ?"],
+        ["A1", "slow", "lent", "The internet is slow today.", "L'internet est lent aujourd'hui."],
+        ["A2", "the battery", "la batterie", "The battery is almost flat.", "La batterie est presque vide."],
+        ["A2", "to download", "télécharger", "You need to download the app.", "Tu dois télécharger l'application."],
+        ["A2", "the screen", "l'écran", "The screen is too dark.", "L'écran est trop sombre."],
+        ["B1", "the file", "le fichier", "I'll send you the file.", "Je t'envoie le fichier."],
+        ["B1", "to update", "mettre à jour", "You should update your phone.", "Tu devrais mettre ton téléphone à jour."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Le wifi à la maison",
+          "lignes": [["A", "Do you have wifi at home?", "Tu as le wifi à la maison ?"], ["B", "", ""], ["A", "Same here. It's terrible in the evening.", "Pareil chez moi. Le soir, c'est terrible."]],
+          "bonne": ["Yes, but it is quite slow.", "Oui, mais il est assez lent."],
+          "pieges": [["My phone is three years old.", "Mon téléphone a trois ans."], ["I'm downloading the app.", "Je télécharge l'application."]],
+          "aide": "« quite » = assez. « Same here » = pareil pour moi."
+        },
+        {
+          "n": "A2",
+          "titre": "Le mot de passe",
+          "lignes": [["A", "Excuse me, what is the wifi password?", "Excusez-moi, quel est le mot de passe du wifi ?"], ["B", "", ""], ["A", "Oh, I see. Thank you!", "Ah, je vois. Merci !"]],
+          "bonne": ["It's written on the notice by the door.", "Il est écrit sur l'affiche, près de la porte."],
+          "pieges": [["My battery is flat.", "Ma batterie est vide."], ["I'll send you a photo tomorrow.", "Je t'envoie une photo demain."]],
+          "aide": "« It's written on … » = c'est écrit sur… « I see » = je comprends."
+        }
+      ],
+      "affirmations": [
+        ["A1", "Au Royaume-Uni, un téléphone portable s'appelle « a mobile ».", "V", "Aux États-Unis, on dit « a cell phone »."],
+        ["A2", "« to download » veut dire « envoyer un fichier vers internet ».", "F", "« to download » = télécharger (recevoir). Envoyer en ligne se dit « to upload »."]
+      ]
+    },
+    "business": {
+      "mots": [
+        ["A1", "the money", "l'argent", "I have no money with me.", "Je n'ai pas d'argent sur moi."],
+        ["A1", "to buy", "acheter", "I want to buy a ticket.", "Je veux acheter un billet."],
+        ["A1", "the price", "le prix", "The price is too high.", "Le prix est trop élevé."],
+        ["A1", "cheap", "bon marché", "This ticket is very cheap.", "Ce billet est très bon marché."],
+        ["A1", "to pay", "payer", "Can I pay by card?", "Puis-je payer par carte ?"],
+        ["A2", "to save", "économiser", "I need to save every month.", "Je dois économiser chaque mois."],
+        ["A2", "the account", "le compte", "I need a bank account.", "J'ai besoin d'un compte en banque."],
+        ["A2", "the customer", "le client", "The customer is always right.", "Le client a toujours raison."],
+        ["B1", "the company", "l'entreprise", "The company is hiring new staff.", "L'entreprise recrute du personnel."],
+        ["B1", "the invoice", "la facture", "The invoice comes by email.", "La facture arrive par e-mail."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Au marché",
+          "lignes": [["A", "How much is this, please?", "Combien ça coûte, s'il vous plaît ?"], ["B", "", ""], ["A", "Good, I'll take two.", "Bien, j'en prends deux."]],
+          "bonne": ["It's five pounds.", "Ça coûte cinq livres."],
+          "pieges": [["I'm paying the rent tomorrow.", "Je paie le loyer demain."], ["The customer has already left.", "Le client est déjà parti."]],
+          "aide": "« How much is this? » = combien ça coûte ? Au Royaume-Uni, la monnaie est la livre (« pound »)."
+        },
+        {
+          "n": "A2",
+          "titre": "À la banque",
+          "lignes": [["A", "Hello, I'd like to open a bank account.", "Bonjour, je voudrais ouvrir un compte en banque."], ["B", "", ""], ["A", "Yes, here it is.", "Oui, le voici."]],
+          "bonne": ["Of course. Do you have your passport with you?", "Bien sûr. Avez-vous votre passeport sur vous ?"],
+          "pieges": [["The price is very low today.", "Le prix est très bas aujourd'hui."], ["I'm saving for a new car.", "J'économise pour une nouvelle voiture."]],
+          "aide": "« to open an account » = ouvrir un compte. « with you » = sur vous."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« cheap » veut dire « cher ».", "F", "« cheap » = bon marché. Cher se dit « expensive »."],
+        ["A2", "Au restaurant, au Royaume-Uni, on demande « the bill » pour payer.", "V", "Aux États-Unis, on demande « the check »."]
+      ]
+    },
+    "visa": {
+      "mots": [
+        ["A1", "the passport", "le passeport", "My passport is still valid.", "Mon passeport est encore valable."],
+        ["A1", "the appointment", "le rendez-vous", "I have an appointment tomorrow.", "J'ai un rendez-vous demain."],
+        ["A1", "the form", "le formulaire", "Please fill in this form.", "Veuillez remplir ce formulaire."],
+        ["A1", "the embassy", "l'ambassade", "The embassy is in Yaoundé.", "L'ambassade est à Yaoundé."],
+        ["A1", "to sign", "signer", "You need to sign here.", "Vous devez signer ici."],
+        ["A2", "the application", "la demande, le dossier", "I want to submit my application.", "Je veux déposer ma demande."],
+        ["A2", "the proof", "le justificatif, la preuve", "Do you have proof of address?", "Avez-vous un justificatif de domicile ?"],
+        ["A2", "the stay", "le séjour", "How long is your stay?", "Combien de temps dure votre séjour ?"],
+        ["B1", "the residence permit", "le titre de séjour", "I need a residence permit.", "J'ai besoin d'un titre de séjour."],
+        ["B1", "the deadline", "la date limite", "The deadline is next Friday.", "La date limite est vendredi prochain."]
+      ],
+      "dialogues": [
+        {
+          "n": "A2",
+          "titre": "L'entretien de visa",
+          "lignes": [["A", "Why do you want to study in the UK?", "Pourquoi voulez-vous étudier au Royaume-Uni ?"], ["B", "", ""], ["A", "And what do you want to study?", "Et que voulez-vous étudier ?"]],
+          "bonne": ["Because the universities there are excellent.", "Parce que les universités y sont excellentes."],
+          "pieges": [["I have two brothers and one sister.", "J'ai deux frères et une sœur."], ["My passport is in my suitcase.", "Mon passeport est dans ma valise."]],
+          "aide": "À « Why … ? » (pourquoi), on répond avec « Because … » (parce que)."
+        },
+        {
+          "n": "A2",
+          "titre": "Au guichet",
+          "lignes": [["A", "Good morning. Do you have an appointment?", "Bonjour. Avez-vous un rendez-vous ?"], ["B", "", ""], ["A", "Thank you. Please take a seat.", "Merci. Veuillez vous asseoir."]],
+          "bonne": ["Yes, at ten o'clock. My name is Kamga.", "Oui, à dix heures. Je m'appelle Kamga."],
+          "pieges": [["No thanks, I'm not hungry.", "Non merci, je n'ai pas faim."], ["The embassy is very big.", "L'ambassade est très grande."]],
+          "aide": "« to have an appointment » = avoir rendez-vous. « Take a seat » = asseyez-vous."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« to fill in a form » veut dire « remplir un formulaire ».", "V", "Aux États-Unis, on dit plutôt « to fill out a form »."],
+        ["B1", "« the deadline » est le premier jour où l'on peut déposer son dossier.", "F", "« the deadline » est la date limite : après, c'est trop tard."]
+      ]
+    },
+    "logement": {
+      "mots": [
+        ["A1", "the flat", "l'appartement", "The flat is small but bright.", "L'appartement est petit mais lumineux."],
+        ["A1", "the room", "la chambre, la pièce", "My room is on the second floor.", "Ma chambre est au deuxième étage."],
+        ["A1", "the rent", "le loyer", "The rent is very high.", "Le loyer est très élevé."],
+        ["A1", "the key", "la clé", "Where is my key?", "Où est ma clé ?"],
+        ["A1", "the kitchen", "la cuisine", "The kitchen is brand new.", "La cuisine est toute neuve."],
+        ["A2", "the landlord", "le propriétaire (qui loue)", "The landlord lives downstairs.", "Le propriétaire habite en bas."],
+        ["A2", "the bills", "les charges (eau, électricité)", "Are the bills included?", "Les charges sont-elles comprises ?"],
+        ["A2", "to move", "déménager", "I want to move next month.", "Je veux déménager le mois prochain."],
+        ["B1", "the deposit", "la caution", "I'll get the deposit back later.", "Je récupérerai la caution plus tard."],
+        ["B1", "the flatmate", "le colocataire", "My flatmate is very tidy.", "Mon colocataire est très ordonné."]
+      ],
+      "dialogues": [
+        {
+          "n": "A2",
+          "titre": "Visite d'une chambre",
+          "lignes": [["A", "Hello, I'm interested in the room.", "Bonjour, la chambre m'intéresse."], ["B", "", ""], ["A", "Yes, please. Is five o'clock okay?", "Oui, volontiers. Cinq heures, cela convient ?"]],
+          "bonne": ["Great! Would you like to see it today?", "Très bien ! Voulez-vous la voir aujourd'hui ?"],
+          "pieges": [["The key is on the table.", "La clé est sur la table."], ["I like cooking in the evening.", "J'aime cuisiner le soir."]],
+          "aide": "« I'm interested in … » = … m'intéresse. « Would you like to … ? » = voulez-vous … ?"
+        },
+        {
+          "n": "A2",
+          "titre": "Le loyer",
+          "lignes": [["A", "How much is the rent?", "À combien s'élève le loyer ?"], ["B", "", ""], ["A", "That's fine. When can I move in?", "Cela me convient. Quand puis-je emménager ?"]],
+          "bonne": ["Four hundred pounds a month, bills included.", "Quatre cents livres par mois, charges comprises."],
+          "pieges": [["The room has a big window.", "La chambre a une grande fenêtre."], ["I have lived here for a year.", "J'habite ici depuis un an."]],
+          "aide": "« a month » = par mois. « bills included » = charges comprises. Le montant de ce dialogue n'est qu'un exemple."
+        }
+      ],
+      "affirmations": [
+        ["A1", "Au Royaume-Uni, un appartement s'appelle « a flat ».", "V", "Aux États-Unis, on dit « an apartment »."],
+        ["A2", "« the landlord » est la personne qui paie le loyer.", "F", "« the landlord » est le propriétaire. Celui qui paie le loyer est « the tenant »."]
+      ]
+    },
+    "travail": {
+      "mots": [
+        ["A1", "the job", "le travail, l'emploi", "I'm looking for a job.", "Je cherche un emploi."],
+        ["A1", "the boss", "le chef", "My boss is very kind.", "Mon chef est très gentil."],
+        ["A1", "the break", "la pause", "We take a break at ten.", "Nous prenons une pause à dix heures."],
+        ["A1", "to work", "travailler", "I want to work in Canada.", "Je veux travailler au Canada."],
+        ["A1", "the office", "le bureau", "The office opens at nine.", "Le bureau ouvre à neuf heures."],
+        ["A2", "the salary", "le salaire", "The salary is quite good.", "Le salaire est assez bon."],
+        ["A2", "the interview", "l'entretien", "I have an interview tomorrow.", "J'ai un entretien demain."],
+        ["A2", "the skills", "les compétences", "What are your main skills?", "Quelles sont vos principales compétences ?"],
+        ["B1", "the shift", "le service (équipe du matin, de nuit)", "I work the night shift.", "Je travaille de nuit."],
+        ["B1", "to apply", "postuler", "I want to apply for this job.", "Je veux postuler à cet emploi."]
+      ],
+      "dialogues": [
+        {
+          "n": "A2",
+          "titre": "Premier jour de travail",
+          "lignes": [["A", "Welcome! I'm Mrs Baker, your manager.", "Bienvenue ! Je suis Mme Baker, votre responsable."], ["B", "", ""], ["A", "Come with me, I'll show you your desk.", "Venez, je vous montre votre bureau."]],
+          "bonne": ["Good morning, Mrs Baker. Nice to meet you.", "Bonjour, Madame Baker. Enchanté."],
+          "pieges": [["Bye, see you tomorrow!", "Salut, à demain !"], ["I'm taking a break now.", "Je prends une pause maintenant."]],
+          "aide": "« Nice to meet you » = enchanté. « your desk » = votre bureau (la table de travail)."
+        },
+        {
+          "n": "B1",
+          "titre": "Entretien d'embauche",
+          "lignes": [["A", "Tell me a little about yourself.", "Parlez-moi un peu de vous."], ["B", "", ""], ["A", "Very good. And why do you want to work with us?", "Très bien. Et pourquoi voulez-vous travailler avec nous ?"]],
+          "bonne": ["I'm a nurse and I have five years of experience.", "Je suis infirmier et j'ai cinq ans d'expérience."],
+          "pieges": [["I'd like a coffee, please.", "Je voudrais un café, s'il vous plaît."], ["The salary is too low for me.", "Le salaire est trop bas pour moi."]],
+          "aide": "« Tell me about yourself » : question classique d'entretien. On répond par son métier et son expérience."
+        }
+      ],
+      "affirmations": [
+        ["A2", "« a job interview » est un entretien d'embauche.", "V", "« an interview » peut aussi être une interview dans un journal."],
+        ["B1", "« to apply for a job » veut dire « quitter un emploi ».", "F", "« to apply for a job » = postuler à un emploi. Quitter : « to quit » ou « to resign »."]
+      ]
+    },
+    "universite": {
+      "mots": [
+        ["A1", "to learn", "apprendre", "I want to learn English.", "Je veux apprendre l'anglais."],
+        ["A1", "the exam", "l'examen", "The exam is on Monday.", "L'examen est lundi."],
+        ["A1", "the course", "le cours, la formation", "The course starts in October.", "Le cours commence en octobre."],
+        ["A1", "the library", "la bibliothèque", "The library is closed today.", "La bibliothèque est fermée aujourd'hui."],
+        ["A1", "the teacher", "l'enseignant", "The teacher explains things very well.", "L'enseignant explique très bien les choses."],
+        ["A2", "the lecture", "le cours magistral", "The lecture is in room five.", "Le cours magistral est en salle cinq."],
+        ["A2", "to pass", "réussir (un examen)", "I want to pass the exam.", "Je veux réussir l'examen."],
+        ["A2", "the fees", "les frais de scolarité", "The fees are very high.", "Les frais de scolarité sont très élevés."],
+        ["B1", "the scholarship", "la bourse d'études", "I'm applying for a scholarship.", "Je postule à une bourse."],
+        ["B1", "the degree", "le diplôme universitaire", "She has a degree in law.", "Elle a un diplôme de droit."]
+      ],
+      "dialogues": [
+        {
+          "n": "A2",
+          "titre": "Au secrétariat",
+          "lignes": [["A", "Good morning, I'd like to enrol.", "Bonjour, je voudrais m'inscrire."], ["B", "", ""], ["A", "Yes, here it is.", "Oui, la voici."]],
+          "bonne": ["Of course. Do you have your offer letter?", "Bien sûr. Avez-vous votre lettre d'admission ?"],
+          "pieges": [["The lecture was very interesting.", "Le cours était très intéressant."], ["I learn new words every day.", "J'apprends de nouveaux mots chaque jour."]],
+          "aide": "« to enrol » = s'inscrire. « the offer letter » = la lettre d'admission."
+        },
+        {
+          "n": "A2",
+          "titre": "Entre étudiants",
+          "lignes": [["A", "Hi, are you new here too?", "Salut, tu es nouveau ici aussi ?"], ["B", "", ""], ["A", "Me too! Shall we go to the canteen together?", "Moi aussi ! On va ensemble au restaurant universitaire ?"]],
+          "bonne": ["Yes, I'm a first-year computer science student.", "Oui, je suis étudiant en première année d'informatique."],
+          "pieges": [["No, the exam is not hard.", "Non, l'examen n'est pas difficile."], ["The library is over there on the left.", "La bibliothèque est là-bas à gauche."]],
+          "aide": "« first-year student » = étudiant de première année. « the canteen » = le restaurant universitaire."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« the library » est la librairie, l'endroit où l'on achète des livres.", "F", "« the library » est la bibliothèque. La librairie se dit « the bookshop »."],
+        ["A2", "« to pass an exam » veut dire « réussir un examen ».", "V", "Se présenter à un examen se dit « to take an exam »."]
+      ]
+    },
+    "quotidien": {
+      "mots": [
+        ["A1", "the station", "la gare", "The station is not far.", "La gare n'est pas loin."],
+        ["A1", "the ticket", "le billet", "I need a ticket to London.", "J'ai besoin d'un billet pour Londres."],
+        ["A1", "the shop", "le magasin", "The shop closes at eight.", "Le magasin ferme à huit heures."],
+        ["A1", "the doctor", "le médecin", "I need to see a doctor.", "Je dois voir un médecin."],
+        ["A1", "left", "à gauche", "The pharmacy is on the left.", "La pharmacie est à gauche."],
+        ["A2", "the bus stop", "l'arrêt de bus", "The bus stop is right here.", "L'arrêt de bus est juste ici."],
+        ["A2", "to change", "changer (de train, de bus)", "You need to change at Leeds.", "Vous devez changer à Leeds."],
+        ["A2", "the delay", "le retard", "There is a ten-minute delay.", "Il y a dix minutes de retard."],
+        ["B1", "the insurance", "l'assurance", "Every student needs health insurance.", "Chaque étudiant a besoin d'une assurance maladie."],
+        ["B1", "the prescription", "l'ordonnance", "You need a prescription for this medicine.", "Il faut une ordonnance pour ce médicament."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Dans la rue",
+          "lignes": [["A", "Excuse me, where is the station?", "Excusez-moi, où est la gare ?"], ["B", "", ""], ["A", "Thank you very much!", "Merci beaucoup !"]],
+          "bonne": ["Go straight on, then turn left.", "Allez tout droit, puis tournez à gauche."],
+          "pieges": [["The train leaves at nine.", "Le train part à neuf heures."], ["I go by bus.", "J'y vais en bus."]],
+          "aide": "« straight on » = tout droit, « left » = à gauche, « right » = à droite."
+        },
+        {
+          "n": "A2",
+          "titre": "Chez le médecin",
+          "lignes": [["A", "Hello. What seems to be the problem?", "Bonjour. Qu'est-ce qui ne va pas ?"], ["B", "", ""], ["A", "I see. Let me examine you.", "Je vois. Je vais vous examiner."]],
+          "bonne": ["I've had a fever and a headache since yesterday.", "J'ai de la fièvre et mal à la tête depuis hier."],
+          "pieges": [["I'll take the eight o'clock bus.", "Je prends le bus de huit heures."], ["The pharmacy is closed today.", "La pharmacie est fermée aujourd'hui."]],
+          "aide": "« a fever » = de la fièvre, « a headache » = un mal de tête. « since yesterday » = depuis hier."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« Good evening » se dit pour saluer le soir.", "V", "« Good night » se dit seulement au moment de se quitter ou d'aller dormir."],
+        ["A2", "« a delay » annonce que le train est en avance.", "F", "« a delay » = un retard. « The train is delayed » : le train est en retard."]
+      ]
+    }
+  }
+}

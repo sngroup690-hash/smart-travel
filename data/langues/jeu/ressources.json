@@ -1,0 +1,2417 @@
+{
+  "verifieLe": "2026-11-16",
+  "ressources": [
+    {
+      "id": "de-24h-deutsch",
+      "langue": "de",
+      "titre": "24h Deutsch",
+      "editeur": "Goethe-Institut (chaîne YouTube officielle, « Deutsch lernen mit Ida »)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@24Deutsch",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien",
+        "travail"
+      ],
+      "pourquoi": "Vocabulaire, grammaire et conseils pour vivre en Allemagne, plus la préparation aux examens du Goethe-Institut (épreuve orale B2 filmée).",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-deutsch-lernen-nicos-weg-der-film-zum-deutschlernen",
+      "langue": "de",
+      "titre": "Deutsch lernen | Nicos Weg - Der Film zum Deutschlernen",
+      "editeur": "Deutsche Welle (chaîne YouTube officielle « Deutsch lernen mit der DW »)",
+      "genre": "serie",
+      "url": "https://www.youtube.com/playlist?list=PLs7zUO7VPyJ7n29SeiN1tK4Z-Alh1WHyM",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1"
+      ],
+      "themes": [
+        "series",
+        "quotidien"
+      ],
+      "pourquoi": "Tout le feuilleton Nicos Weg monté comme de vrais films : parfait pour regarder d'une traite et s'habituer à l'oreille.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-deutsch-lernen-mit-der-dw",
+      "langue": "de",
+      "titre": "Deutsch lernen mit der DW",
+      "editeur": "Deutsche Welle (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@dwlearngerman",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien",
+        "travail",
+        "musique",
+        "debats",
+        "series"
+      ],
+      "pourquoi": "Tous les cours vidéo de la DW réunis sur YouTube, rangés en listes par série et par niveau.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-deutschtrainer",
+      "langue": "de",
+      "titre": "Deutschtrainer",
+      "editeur": "Deutsche Welle (DW)",
+      "genre": "cours_video",
+      "url": "https://learngerman.dw.com/fr/deutschtrainer/c-56952285",
+      "niveaux": [
+        "A1",
+        "A2"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "Les mots et phrases de 100 sujets du quotidien en petites vidéos bilingues : la meilleure porte d'entrée pour un francophone.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-easy-german",
+      "langue": "de",
+      "titre": "Easy German",
+      "editeur": "Easy German (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@EasyGerman",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien",
+        "logement",
+        "travail",
+        "universite",
+        "visa"
+      ],
+      "pourquoi": "De vrais Allemands interrogés dans la rue : on entend la langue telle qu'elle se parle. La série « Super Easy German » est faite pour les débutants.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-erste-wege-in-deutschland",
+      "langue": "de",
+      "titre": "Erste Wege in Deutschland",
+      "editeur": "Goethe-Institut",
+      "genre": "serie",
+      "url": "https://www.goethe.de/prj/mwd/fr/deu/ewd.html",
+      "niveaux": [
+        "A1"
+      ],
+      "themes": [
+        "quotidien",
+        "travail",
+        "logement"
+      ],
+      "pourquoi": "Huit petits films sur Nevin, qui vient d'arriver : prendre le bus, chercher un emploi, premier jour de travail, chercher un logement, le médecin, le forfait de téléphone.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-hallo-deutschschule",
+      "langue": "de",
+      "titre": "Hallo Deutschschule",
+      "editeur": "Hallo Deutschschule (chaîne YouTube officielle de l'école)",
+      "genre": "cours_video",
+      "url": "https://www.youtube.com/@hallodeutschschule",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "Une école qui publie une leçon chaque dimanche, tout en allemand, avec de vrais sous-titres français : rare et précieux pour un francophone.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-handbook-germany-francais",
+      "langue": "de",
+      "titre": "Handbook Germany Français",
+      "editeur": "Handbook Germany : Together (chaîne YouTube officielle en français)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@handbookgermany.french",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "visa",
+        "logement",
+        "travail",
+        "quotidien"
+      ],
+      "pourquoi": "La vie en Allemagne expliquée en français, en vidéos d'une à deux minutes : titres de séjour, logement, chauffage, travail. À regarder avant même de parler allemand.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-learn-german-with-anja",
+      "langue": "de",
+      "titre": "Learn German with Anja",
+      "editeur": "Learn German with Anja (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@LearnGermanwithAnja",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "Une professeure allemande qui explique les bases pas à pas, « d'une façon pas du tout allemande » ; idéale pour qui comprend un peu l'anglais.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-mein-weg-nach-deutschland",
+      "langue": "de",
+      "titre": "Mein Weg nach Deutschland",
+      "editeur": "Goethe-Institut",
+      "genre": "cours_video",
+      "url": "https://www.goethe.de/prj/mwd/fr/index.html",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1"
+      ],
+      "themes": [
+        "visa",
+        "logement",
+        "travail",
+        "universite",
+        "quotidien"
+      ],
+      "pourquoi": "Le portail du Goethe-Institut pour préparer son arrivée : fiches en français sur le passeport et le visa, le logement, les études, la recherche d'emploi, plus des vidéos et des exercices.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-nicos-weg-a1",
+      "langue": "de",
+      "titre": "Nicos Weg (A1)",
+      "editeur": "Deutsche Welle (DW)",
+      "genre": "cours_video",
+      "url": "https://learngerman.dw.com/fr/nicos-weg/c-47994036",
+      "niveaux": [
+        "A1"
+      ],
+      "themes": [
+        "series",
+        "quotidien"
+      ],
+      "pourquoi": "Un vrai feuilleton pour grands débutants : on suit Nico, qui arrive en Allemagne sans parler la langue, avec des exercices après chaque épisode.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-study-in-germany",
+      "langue": "de",
+      "titre": "Study in Germany",
+      "editeur": "DAAD (chaîne YouTube officielle « Study in Germany – Land of Ideas »)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@StudyinGermany_de",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "universite",
+        "visa",
+        "logement"
+      ],
+      "pourquoi": "Des étudiants étrangers racontent leurs démarches (« Sharbel: How to get a Visa in Germany », « Temiloluwa: How To Provide Proof Of Financing ») et un guide pas à pas explique le visa d'études.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-das-deutschlandlabor",
+      "langue": "de",
+      "titre": "Das Deutschlandlabor",
+      "editeur": "Deutsche Welle (DW)",
+      "genre": "serie",
+      "url": "https://learngerman.dw.com/de/das-deutschlandlabor/c-53074503",
+      "niveaux": [
+        "A2"
+      ],
+      "themes": [
+        "quotidien",
+        "sport",
+        "mode",
+        "musique",
+        "logement",
+        "business",
+        "cuisine"
+      ],
+      "pourquoi": "20 petits reportages qui testent les clichés sur les Allemands : football, mode, musique, logement, argent, saucisse et bière.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-dein-sprachcoach",
+      "langue": "de",
+      "titre": "Dein Sprachcoach",
+      "editeur": "Dein Sprachcoach (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@DeinSprachcoach",
+      "niveaux": [
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien",
+        "travail"
+      ],
+      "pourquoi": "Tout en allemand clair : les phrases et les règles simples qui font parler plus naturellement (« nicht » ou « kein », expressions du quotidien).",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-deine-band",
+      "langue": "de",
+      "titre": "Deine Band",
+      "editeur": "Deutsche Welle (DW)",
+      "genre": "serie",
+      "url": "https://learngerman.dw.com/fr/deine-band/s-64490559",
+      "niveaux": [
+        "A2",
+        "B1"
+      ],
+      "themes": [
+        "musique"
+      ],
+      "pourquoi": "Des chansons pop écrites pour les apprenants, avec clips sous-titrés et vocabulaire : apprendre en chantant dès le niveau A2.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-kurz-und-leicht-video-nachrichten-zum-deutschlernen",
+      "langue": "de",
+      "titre": "Kurz und leicht – Video-Nachrichten zum Deutschlernen",
+      "editeur": "Deutsche Welle (DW)",
+      "genre": "emission",
+      "url": "https://learngerman.dw.com/de/kurz-und-leicht/s-69137519",
+      "niveaux": [
+        "A2"
+      ],
+      "themes": [
+        "debats"
+      ],
+      "pourquoi": "L'actualité du jour en courtes vidéos faites pour les débutants : on suit le monde sans attendre le niveau B2.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-make-it-in-germany",
+      "langue": "de",
+      "titre": "Make it in Germany",
+      "editeur": "Gouvernement fédéral allemand (portail officiel pour les travailleurs qualifiés)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@MakeitinGermanycom",
+      "niveaux": [
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "visa",
+        "travail",
+        "universite",
+        "business"
+      ],
+      "pourquoi": "La source officielle sur le visa, la reconnaissance des diplômes, la carte des opportunités et la recherche d'emploi, en dessins animés explicatifs.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-nicos-weg-a2",
+      "langue": "de",
+      "titre": "Nicos Weg (A2)",
+      "editeur": "Deutsche Welle (DW)",
+      "genre": "cours_video",
+      "url": "https://learngerman.dw.com/de/nicos-weg/c-36519709",
+      "niveaux": [
+        "A2"
+      ],
+      "themes": [
+        "series",
+        "quotidien",
+        "logement",
+        "travail"
+      ],
+      "pourquoi": "La suite du feuilleton, avec des leçons très concrètes pour un départ : compte en banque, colocation, recherche d'appartement, déménagement, candidature.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-sallys-welt",
+      "langue": "de",
+      "titre": "Sallys Welt",
+      "editeur": "Sallys Welt (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@SallysWelt",
+      "niveaux": [
+        "A2",
+        "B1"
+      ],
+      "themes": [
+        "cuisine"
+      ],
+      "pourquoi": "Recettes montrées geste par geste : on comprend grâce à l'image, et on apprend les ingrédients, les quantités et les verbes de la cuisine.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-tagesschau-in-einfacher-sprache",
+      "langue": "de",
+      "titre": "tagesschau in Einfacher Sprache",
+      "editeur": "tagesschau / ARD (chaîne YouTube officielle)",
+      "genre": "emission",
+      "url": "https://www.youtube.com/playlist?list=PLkKDSXRppVa5AtZJ_QzQXG_fusxuC1dGw",
+      "niveaux": [
+        "A2",
+        "B1"
+      ],
+      "themes": [
+        "debats"
+      ],
+      "pourquoi": "Le grand journal télévisé allemand refait chaque soir en phrases courtes et simples, en dix minutes.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-crunchyroll-deutschland",
+      "langue": "de",
+      "titre": "Crunchyroll Deutschland",
+      "editeur": "Crunchyroll (chaîne YouTube officielle en allemand)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@crunchyrolldeutschland",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "mangas",
+        "series"
+      ],
+      "pourquoi": "Des premiers épisodes entiers doublés en allemand et des extraits d'animés connus : de l'écoute plaisir pour les fans.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-dfb",
+      "langue": "de",
+      "titre": "DFB",
+      "editeur": "Deutscher Fußball-Bund (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@DFB",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "sport"
+      ],
+      "pourquoi": "L'équipe nationale et la Coupe d'Allemagne en allemand : interviews de joueurs, jeux, résumés.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-fc-bayern-munchen",
+      "langue": "de",
+      "titre": "FC Bayern München",
+      "editeur": "FC Bayern München (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@fcbayern",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "sport"
+      ],
+      "pourquoi": "Conférences de presse, coulisses et interviews du plus grand club allemand : du vocabulaire de football qu'on a envie d'écouter.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-galileo",
+      "langue": "de",
+      "titre": "Galileo",
+      "editeur": "ProSieben (chaîne YouTube officielle de l'émission)",
+      "genre": "emission",
+      "url": "https://www.youtube.com/@GalileoOffiziell",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "tech",
+        "quotidien"
+      ],
+      "pourquoi": "Le magazine de la curiosité : sciences, technique, métiers étonnants et vie quotidienne en reportages courts et très imagés.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-jojo-sucht-das-gluck",
+      "langue": "de",
+      "titre": "Jojo sucht das Glück",
+      "editeur": "Deutsche Welle (DW)",
+      "genre": "serie",
+      "url": "https://learngerman.dw.com/de/jojo-sucht-das-glück/c-53437698",
+      "niveaux": [
+        "B1"
+      ],
+      "themes": [
+        "series",
+        "universite",
+        "logement",
+        "quotidien"
+      ],
+      "pourquoi": "Une telenovela tournée pour les apprenants : Jojo, étudiante brésilienne, arrive à Cologne (colocation, vie étudiante, examens, amour).",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-nicos-weg-b1",
+      "langue": "de",
+      "titre": "Nicos Weg (B1)",
+      "editeur": "Deutsche Welle (DW)",
+      "genre": "cours_video",
+      "url": "https://learngerman.dw.com/de/nicos-weg/c-36519718",
+      "niveaux": [
+        "B1"
+      ],
+      "themes": [
+        "series",
+        "travail",
+        "universite",
+        "quotidien"
+      ],
+      "pourquoi": "Le niveau intermédiaire du feuilleton : offres d'emploi, candidatures, salaire, stage, études et métier, assurances.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-profis-gesucht-deutsch-im-job",
+      "langue": "de",
+      "titre": "Profis gesucht – Deutsch im Job",
+      "editeur": "Deutsche Welle (DW)",
+      "genre": "cours_video",
+      "url": "https://learngerman.dw.com/de/profis-gesucht-deutsch-im-job/s-40003247",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "travail"
+      ],
+      "pourquoi": "L'allemand du travail métier par métier (restauration, soins infirmiers, vente, nettoyage, mécanique, petite enfance, hôtellerie) : réunion d'équipe, clients, caisse.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-ticket-nach-berlin",
+      "langue": "de",
+      "titre": "Ticket nach Berlin",
+      "editeur": "Deutsche Welle (DW), avec le Goethe-Institut",
+      "genre": "emission",
+      "url": "https://learngerman.dw.com/de/ticket-nach-berlin/c-55320903",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "series",
+        "quotidien"
+      ],
+      "pourquoi": "Un jeu d'aventure télévisé : six jeunes qui apprennent l'allemand traversent le pays en relevant des défis, de la Zugspitze à Berlin.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-top-thema-mit-vokabeln",
+      "langue": "de",
+      "titre": "Top-Thema mit Vokabeln",
+      "editeur": "Deutsche Welle (DW)",
+      "genre": "emission",
+      "url": "https://learngerman.dw.com/de/top-thema/s-55861562",
+      "niveaux": [
+        "B1"
+      ],
+      "themes": [
+        "debats",
+        "business",
+        "tech"
+      ],
+      "pourquoi": "Deux fois par semaine, un sujet d'actualité en allemand simple, avec le texte, l'audio et les mots expliqués.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-vlog-einen-schritt-voraus",
+      "langue": "de",
+      "titre": "Vlog „Einen Schritt voraus“",
+      "editeur": "Goethe-Institut",
+      "genre": "serie",
+      "url": "https://www.goethe.de/prj/mwd/fr/idl/vlo.html",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "travail",
+        "visa",
+        "universite",
+        "quotidien"
+      ],
+      "pourquoi": "Des personnes venues de Turquie, d'Afrique du Sud, d'Indonésie ou du Pérou racontent leurs premiers pas : reconnaissance du diplôme, formation, poste de travail, naturalisation.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-vogue-germany",
+      "langue": "de",
+      "titre": "VOGUE Germany",
+      "editeur": "VOGUE Germany / Condé Nast (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@VogueGermany",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "mode"
+      ],
+      "pourquoi": "Créateurs, mannequins, coulisses et conseils de style : le vocabulaire de la mode et de la beauté.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-das-bandtagebuch-mit-einshoch6",
+      "langue": "de",
+      "titre": "Das Bandtagebuch mit EINSHOCH6",
+      "editeur": "Deutsche Welle (DW)",
+      "genre": "serie",
+      "url": "https://learngerman.dw.com/de/das-bandtagebuch-mit-einshoch6/c-54554235",
+      "niveaux": [
+        "B2"
+      ],
+      "themes": [
+        "musique",
+        "quotidien",
+        "cuisine",
+        "sport"
+      ],
+      "pourquoi": "On voyage en Allemagne avec un groupe de hip-hop et on apprend avec ses chansons et son journal vidéo.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-finanzfluss",
+      "langue": "de",
+      "titre": "Finanzfluss",
+      "editeur": "Finanzfluss (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@Finanzfluss",
+      "niveaux": [
+        "B2"
+      ],
+      "themes": [
+        "business"
+      ],
+      "pourquoi": "Les finances personnelles expliquées simplement chaque semaine : épargner, placer son argent, comprendre le monde de la finance.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-gamestar",
+      "langue": "de",
+      "titre": "GameStar",
+      "editeur": "GameStar (chaîne YouTube officielle du magazine)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@gamestar",
+      "niveaux": [
+        "B2"
+      ],
+      "themes": [
+        "jeux",
+        "tech"
+      ],
+      "pourquoi": "Tests, nouveautés et débats sur les jeux vidéo par le grand magazine allemand du jeu sur ordinateur.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-langsam-gesprochene-nachrichten",
+      "langue": "de",
+      "titre": "Langsam gesprochene Nachrichten",
+      "editeur": "Deutsche Welle (DW)",
+      "genre": "podcast_video",
+      "url": "https://learngerman.dw.com/de/langsam-gesprochene-nachrichten/s-60040332",
+      "niveaux": [
+        "B2"
+      ],
+      "themes": [
+        "debats"
+      ],
+      "pourquoi": "Le journal du jour lu lentement, avec le texte : l'entraînement classique avant un examen B2.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "de-mrwissen2go",
+      "langue": "de",
+      "titre": "MrWissen2go",
+      "editeur": "funk (ARD et ZDF), chaîne YouTube officielle",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@MrWissen2go",
+      "niveaux": [
+        "B2"
+      ],
+      "themes": [
+        "debats"
+      ],
+      "pourquoi": "La politique, l'histoire et l'actualité expliquées clairement, parfois avec un avis : parfait pour apprendre à suivre un débat.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-engvid",
+      "langue": "en",
+      "titre": "engVid",
+      "editeur": "engVid",
+      "genre": "cours_video",
+      "url": "https://www.engvid.com/",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien",
+        "travail",
+        "universite"
+      ],
+      "pourquoi": "Des centaines de leçons gratuites par des professeurs natifs, classées par niveau : grammaire, vocabulaire, IELTS, anglais du travail.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-let-s-learn-english-level-1",
+      "langue": "en",
+      "titre": "Let's Learn English – Level 1",
+      "editeur": "VOA Learning English (Voice of America)",
+      "genre": "cours_video",
+      "url": "https://learningenglish.voanews.com/p/5644.html",
+      "niveaux": [
+        "A1",
+        "A2"
+      ],
+      "themes": [
+        "quotidien",
+        "logement",
+        "travail"
+      ],
+      "pourquoi": "Un cours filmé de 52 semaines pour débutants qui suit la vie de jeunes Américains : se présenter, s'installer, les premiers jours au travail.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-let-s-learn-english-with-anna-in-french",
+      "langue": "en",
+      "titre": "Let's Learn English with Anna in French",
+      "editeur": "VOA Learning English (chaîne YouTube officielle)",
+      "genre": "cours_video",
+      "url": "https://www.youtube.com/playlist?list=PLd9hCvj34W5hNztEVkHyVk-WeIm3JLfeo",
+      "niveaux": [
+        "A1"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "Le même cours pour grands débutants, dans une version pensée pour les francophones : idéal pour démarrer de zéro.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-starting-out",
+      "langue": "en",
+      "titre": "Starting Out",
+      "editeur": "British Council – LearnEnglish",
+      "genre": "serie",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/general/video-series/starting-out",
+      "niveaux": [
+        "A1",
+        "A2"
+      ],
+      "themes": [
+        "quotidien",
+        "series"
+      ],
+      "pourquoi": "On suit l'histoire de Julia et Sammy depuis leur rencontre, avec les mots et phrases des situations de tous les jours.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-the-london-to-edinburgh-challenge-an-easy-english-series",
+      "langue": "en",
+      "titre": "The London to Edinburgh Challenge: An Easy English Series",
+      "editeur": "BBC Learning English (chaîne YouTube officielle)",
+      "genre": "serie",
+      "url": "https://www.youtube.com/playlist?list=PLcetZ6gSk96_4mawOk4wPaJf0MOthZjQW",
+      "niveaux": [
+        "A1",
+        "A2"
+      ],
+      "themes": [
+        "series",
+        "quotidien",
+        "travail"
+      ],
+      "pourquoi": "Une petite série en anglais facile : transports, vêtements, repas, travail, amis et famille, épisode par épisode.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-easy-english",
+      "langue": "en",
+      "titre": "Easy English",
+      "editeur": "Easy Languages (Mitch & Isi)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@EasyEnglishVideos",
+      "niveaux": [
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "Des interviews dans la rue en Angleterre : on entend l'anglais tel qu'il se parle vraiment, avec le texte à l'écran.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-english-in-a-minute",
+      "langue": "en",
+      "titre": "English in a Minute",
+      "editeur": "VOA Learning English (Voice of America)",
+      "genre": "emission",
+      "url": "https://learningenglish.voanews.com/z/3619",
+      "niveaux": [
+        "A2",
+        "B1"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "Une expression américaine expliquée en une minute, avec un petit dialogue : parfait sur téléphone, même avec peu de connexion.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-english-with-lucy",
+      "langue": "en",
+      "titre": "English with Lucy",
+      "editeur": "English with Lucy",
+      "genre": "cours_video",
+      "url": "https://www.youtube.com/@EnglishwithLucy",
+      "niveaux": [
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "Des leçons claires d'anglais britannique (grammaire, prononciation, vocabulaire) par une professeure très suivie.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-fifa",
+      "langue": "en",
+      "titre": "FIFA",
+      "editeur": "FIFA (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@fifa",
+      "niveaux": [
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "sport"
+      ],
+      "pourquoi": "Résumés officiels des Coupes du monde et documentaires : des images connues de tous, donc plus faciles à comprendre.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-real-easy-english",
+      "langue": "en",
+      "titre": "Real Easy English",
+      "editeur": "BBC Learning English",
+      "genre": "podcast_video",
+      "url": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english",
+      "niveaux": [
+        "A2",
+        "B1"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "De vraies conversations en anglais facile, un sujet de la vie courante par semaine, avec les mots expliqués.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-settlement-org",
+      "langue": "en",
+      "titre": "Settlement.Org",
+      "editeur": "Settlement.Org (OCASI, Ontario)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@settlementorg",
+      "niveaux": [
+        "A2",
+        "B1"
+      ],
+      "themes": [
+        "quotidien",
+        "logement",
+        "travail"
+      ],
+      "pourquoi": "Des vidéos simples pour les nouveaux arrivants en Ontario : la vie de tous les jours, les services, les métiers accessibles.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-6-minute-english",
+      "langue": "en",
+      "titre": "6 Minute English",
+      "editeur": "BBC Learning English",
+      "genre": "podcast_video",
+      "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "tech",
+        "debats",
+        "quotidien"
+      ],
+      "pourquoi": "Six minutes sur un sujet de société ou de sciences, avec le vocabulaire clé expliqué : un rendez-vous hebdomadaire facile à tenir.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-cnbc-make-it",
+      "langue": "en",
+      "titre": "CNBC Make It",
+      "editeur": "CNBC (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@CNBCMakeIt",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "business",
+        "travail"
+      ],
+      "pourquoi": "Des gens racontent combien ils gagnent, comment ils dépensent et comment ils ont lancé leur activité.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-crunchyroll",
+      "langue": "en",
+      "titre": "Crunchyroll",
+      "editeur": "Crunchyroll (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@crunchyroll",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "mangas"
+      ],
+      "pourquoi": "Des scènes d'animés connus en version anglaise : courtes, motivantes, avec des dialogues de tous les jours.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-dramas-from-bbc-learning-english",
+      "langue": "en",
+      "titre": "Dramas from BBC Learning English",
+      "editeur": "BBC Learning English",
+      "genre": "serie",
+      "url": "https://www.bbc.co.uk/learningenglish/english/features/drama",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "series"
+      ],
+      "pourquoi": "Des feuilletons écrits pour les apprenants : « The White Elephant », « The Race », « Alice in Wonderland », « Gulliver's Travels »…",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-english-at-university",
+      "langue": "en",
+      "titre": "English at University",
+      "editeur": "BBC Learning English",
+      "genre": "serie",
+      "url": "https://www.bbc.co.uk/learningenglish/english/features/english-at-university",
+      "niveaux": [
+        "B1"
+      ],
+      "themes": [
+        "universite",
+        "series"
+      ],
+      "pourquoi": "Une série animée qui donne les mots et les phrases utiles pour réussir sa première année d'études à l'étranger.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-english-at-work",
+      "langue": "en",
+      "titre": "English at Work",
+      "editeur": "BBC Learning English",
+      "genre": "serie",
+      "url": "https://www.bbc.co.uk/learningenglish/english/features/english-at-work",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "travail",
+        "series"
+      ],
+      "pourquoi": "Un feuilleton qui suit Anna dans son nouvel emploi chez Tip Top Trading : les phrases du bureau, épisode après épisode.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-evisas",
+      "langue": "en",
+      "titre": "eVisas",
+      "editeur": "UK Home Office (chaîne YouTube officielle)",
+      "genre": "cours_video",
+      "url": "https://www.youtube.com/playlist?list=PLOEg6TE9fgwX56gFgxVrAt6qSV7Rhb0Op",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "visa"
+      ],
+      "pourquoi": "Les tutoriels officiels du visa numérique britannique : créer son compte UKVI, voyager et prouver son statut.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-gordon-ramsay",
+      "langue": "en",
+      "titre": "Gordon Ramsay",
+      "editeur": "Gordon Ramsay (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@gordonramsay",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "cuisine"
+      ],
+      "pourquoi": "Recettes et extraits d'émissions : les verbes de la cuisine et un anglais britannique très vivant.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-ielts-official",
+      "langue": "en",
+      "titre": "IELTS Official",
+      "editeur": "IELTS (British Council, IDP, Cambridge) – chaîne YouTube officielle",
+      "genre": "cours_video",
+      "url": "https://www.youtube.com/@IELTSOfficial",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "universite",
+        "visa"
+      ],
+      "pourquoi": "Les vrais exemples d'oral notés et les tutoriels de l'examen demandé pour étudier ou immigrer au Royaume-Uni, au Canada et en Australie.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-ign",
+      "langue": "en",
+      "titre": "IGN",
+      "editeur": "IGN (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@IGN",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "jeux",
+        "series"
+      ],
+      "pourquoi": "Tests, bandes-annonces et actualité des jeux vidéo et des films : un anglais rapide mais très illustré.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-immigrating-and-settling-in-canada",
+      "langue": "en",
+      "titre": "Immigrating and Settling in Canada",
+      "editeur": "Immigration, Réfugiés et Citoyenneté Canada (chaîne « Citizenship and Immigration Canada »)",
+      "genre": "serie",
+      "url": "https://www.youtube.com/playlist?list=PLA40417703AAB47D8",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "visa",
+        "travail",
+        "quotidien",
+        "universite"
+      ],
+      "pourquoi": "Les vidéos officielles pour les nouveaux arrivants : avant le départ, les deux premières semaines, trouver un emploi, gérer son argent, le système de santé.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-marques-brownlee-mkbhd",
+      "langue": "en",
+      "titre": "Marques Brownlee (MKBHD)",
+      "editeur": "Marques Brownlee",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@mkbhd",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "tech"
+      ],
+      "pourquoi": "Les tests de téléphones et d'ordinateurs les plus regardés au monde, avec une diction américaine calme et précise.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-news-words",
+      "langue": "en",
+      "titre": "News Words",
+      "editeur": "VOA Learning English (Voice of America)",
+      "genre": "emission",
+      "url": "https://learningenglish.voanews.com/z/3620",
+      "niveaux": [
+        "B1"
+      ],
+      "themes": [
+        "debats"
+      ],
+      "pourquoi": "Un mot de l'actualité expliqué en une à deux minutes : la base pour suivre les informations en anglais.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-premier-league",
+      "langue": "en",
+      "titre": "Premier League",
+      "editeur": "Premier League (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@premierleague",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "sport"
+      ],
+      "pourquoi": "Résumés, plus beaux buts et analyses du championnat anglais : le vocabulaire du football avec de vrais commentateurs.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-rachel-s-english-job-interview-in-english",
+      "langue": "en",
+      "titre": "Rachel's English – Job Interview in English",
+      "editeur": "Rachel's English",
+      "genre": "cours_video",
+      "url": "https://www.youtube.com/playlist?list=PLrqHrGoMJdTQdbChS4itHS3887uJaXDt8",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "travail"
+      ],
+      "pourquoi": "La référence pour l'accent américain, avec une série complète sur les questions d'entretien d'embauche.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-study-australia",
+      "langue": "en",
+      "titre": "Study Australia",
+      "editeur": "Gouvernement australien (Austrade) – chaîne YouTube officielle",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@studyaustralia",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "universite",
+        "visa",
+        "quotidien"
+      ],
+      "pourquoi": "Témoignages d'étudiants étrangers et vidéos d'accueil du gouvernement australien : études, vie sur place, démarches.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-study-uk",
+      "langue": "en",
+      "titre": "Study UK",
+      "editeur": "British Council – Study UK (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@StudyInTheUK",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "universite",
+        "visa",
+        "quotidien"
+      ],
+      "pourquoi": "Comment candidater, les bourses, la vie sur place (budget, météo, humour britannique) racontés par des étudiants étrangers.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-ted-ed",
+      "langue": "en",
+      "titre": "TED-Ed",
+      "editeur": "TED",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@TEDEd",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "tech"
+      ],
+      "pourquoi": "Des dessins animés de cinq minutes qui expliquent une idée de sciences, d'histoire ou de société avec une voix lente et nette.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-the-english-we-speak",
+      "langue": "en",
+      "titre": "The English We Speak",
+      "editeur": "BBC Learning English",
+      "genre": "podcast_video",
+      "url": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "Une expression de l'anglais de tous les jours en trois minutes, celles qu'on entend vraiment au Royaume-Uni.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-tiny-desk-concerts",
+      "langue": "en",
+      "titre": "Tiny Desk Concerts",
+      "editeur": "NPR Music (chaîne YouTube officielle)",
+      "genre": "emission",
+      "url": "https://www.youtube.com/@nprmusic",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "musique"
+      ],
+      "pourquoi": "Des concerts intimes de 15 à 20 minutes, tous styles confondus, où les artistes parlent entre les chansons.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-vogue",
+      "langue": "en",
+      "titre": "Vogue",
+      "editeur": "Vogue (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@Vogue",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "mode"
+      ],
+      "pourquoi": "Routines beauté, préparatifs avant un défilé, « 73 Questions » : des célébrités qui parlent face caméra, phrase par phrase.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-word-on-the-street",
+      "langue": "en",
+      "titre": "Word on the Street",
+      "editeur": "British Council – LearnEnglish",
+      "genre": "serie",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/general/video-series/word-street",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien",
+        "logement",
+        "travail",
+        "series"
+      ],
+      "pourquoi": "Ashlie et Stephen parcourent le Royaume-Uni, puis le professeur Rob explique les phrases : chercher un appartement, les métiers, l'hôpital, les études.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-you-re-hired",
+      "langue": "en",
+      "titre": "You're Hired",
+      "editeur": "British Council – LearnEnglish",
+      "genre": "serie",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/business/youre-hired",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "travail"
+      ],
+      "pourquoi": "La recherche d'emploi en épisodes, jusqu'à l'entretien d'embauche, avec des conseils concrets pour répondre aux questions.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-bloomberg-originals",
+      "langue": "en",
+      "titre": "Bloomberg Originals",
+      "editeur": "Bloomberg (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@business",
+      "niveaux": [
+        "B2"
+      ],
+      "themes": [
+        "business",
+        "tech"
+      ],
+      "pourquoi": "Des mini-documentaires sur les entreprises, l'argent et les industries qui changent le monde.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "en-middle-ground",
+      "langue": "en",
+      "titre": "Middle Ground",
+      "editeur": "Jubilee (chaîne YouTube officielle)",
+      "genre": "emission",
+      "url": "https://www.youtube.com/playlist?list=PLBVNJo7nhINSjBZdNezW15PzOTCc-10m9",
+      "niveaux": [
+        "B2"
+      ],
+      "themes": [
+        "debats"
+      ],
+      "pourquoi": "Deux groupes aux avis opposés discutent face à face : idéal pour apprendre à donner son opinion et à nuancer.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-easy-french",
+      "langue": "fr",
+      "titre": "Easy French",
+      "editeur": "Easy Languages",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@EasyFrench",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "Des interviews dans les rues de France, classées par niveau du débutant à l'avancé, avec le texte à l'écran.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-ici-ensemble",
+      "langue": "fr",
+      "titre": "Ici, ensemble !",
+      "editeur": "TV5MONDE (avec Langues Plurielles) – Enseigner le français",
+      "genre": "cours_video",
+      "url": "https://enseigner.tv5monde.com/fiches-pedagogiques-fle/adultes-migrants",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1"
+      ],
+      "themes": [
+        "logement",
+        "quotidien"
+      ],
+      "pourquoi": "17 dossiers pour les adultes qui arrivent en France : consulter un médecin, chercher un logement, prendre les transports, les valeurs civiques.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-les-voisins-du-12-bis",
+      "langue": "fr",
+      "titre": "Les voisins du 12 bis",
+      "editeur": "RFI – Le français facile avec RFI",
+      "genre": "serie",
+      "url": "https://francaisfacile.rfi.fr/fr/podcasts/les-voisins-du-12-bis/",
+      "niveaux": [
+        "A1",
+        "A2"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "Un feuilleton audio entre voisins d'un même immeuble pour apprendre les bases du français, avec des explications dans sa langue.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-premiere-classe",
+      "langue": "fr",
+      "titre": "Première classe",
+      "editeur": "TV5MONDE – Apprendre le français",
+      "genre": "cours_video",
+      "url": "https://apprendre.tv5monde.com/fr/exercices/premiere-classe",
+      "niveaux": [
+        "A1"
+      ],
+      "themes": [
+        "quotidien",
+        "logement",
+        "travail",
+        "cuisine"
+      ],
+      "pourquoi": "Le parcours pour grands débutants : se présenter, les loisirs, le logement, les repas, le travail, la santé, les voyages.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-vie-quotidienne-exercices-avec-videos",
+      "langue": "fr",
+      "titre": "Vie quotidienne (exercices avec vidéos)",
+      "editeur": "TV5MONDE – Apprendre le français",
+      "genre": "cours_video",
+      "url": "https://apprendre.tv5monde.com/fr/exercices/vie-quotidienne",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien",
+        "series"
+      ],
+      "pourquoi": "Plus de 500 exercices autour de séries et de reportages, dont « 7 rue du rendez-vous » (A1) et « Des séries qui font parler » (A2-B1).",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-750g",
+      "langue": "fr",
+      "titre": "750g",
+      "editeur": "750g (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@750g_recette_de_cuisine",
+      "niveaux": [
+        "A2",
+        "B1"
+      ],
+      "themes": [
+        "cuisine"
+      ],
+      "pourquoi": "Des recettes montrées geste par geste : on comprend grâce à l'image, et on apprend les mots de la cuisine et des courses.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-exemples-d-epreuves-du-tcf",
+      "langue": "fr",
+      "titre": "Exemples d'épreuves du TCF",
+      "editeur": "France Éducation international",
+      "genre": "cours_video",
+      "url": "https://www.france-education-international.fr/test/exemples-epreuves-tcf?langue=fr",
+      "niveaux": [
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "themes": [
+        "visa",
+        "universite"
+      ],
+      "pourquoi": "Les exemples de questions publiés par l'organisme qui fabrique le TCF : la source la plus sûre pour connaître le vrai format.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-exercices-par-theme-sport-gastronomie-et-mode-sciences-ac",
+      "langue": "fr",
+      "titre": "Exercices par thème : sport, gastronomie et mode, sciences, actualité",
+      "editeur": "TV5MONDE – Apprendre le français",
+      "genre": "cours_video",
+      "url": "https://apprendre.tv5monde.com/fr/collection-all",
+      "niveaux": [
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "sport",
+        "cuisine",
+        "mode",
+        "tech",
+        "debats",
+        "business"
+      ],
+      "pourquoi": "Chacun choisit son goût et son niveau : de vrais reportages télé transformés en exercices courts.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-francais-authentique",
+      "langue": "fr",
+      "titre": "Français Authentique",
+      "editeur": "Français Authentique (Johan Tekfak)",
+      "genre": "cours_video",
+      "url": "https://www.youtube.com/@francaisauthentique",
+      "niveaux": [
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "Pour ceux qui comprennent le français mais n'osent pas parler : expressions, vocabulaire et conseils, dits lentement.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-francais-avec-pierre",
+      "langue": "fr",
+      "titre": "Français avec Pierre",
+      "editeur": "Français avec Pierre",
+      "genre": "cours_video",
+      "url": "https://www.youtube.com/@FrancaisavecPierre",
+      "niveaux": [
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "Des leçons vivantes sur le français parlé, les expressions et la prononciation, avec une liste dédiée aux examens (DELF, DALF, TCF).",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-s-entrainer-a-passer-le-tcf",
+      "langue": "fr",
+      "titre": "S'entraîner à passer le TCF",
+      "editeur": "TV5MONDE avec France Éducation international",
+      "genre": "cours_video",
+      "url": "https://apprendre.tv5monde.com/fr/tcf",
+      "niveaux": [
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "themes": [
+        "visa",
+        "universite"
+      ],
+      "pourquoi": "Des entraînements gratuits au TCF, le test demandé pour le Canada, le Québec et les études en France.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-adn-animation-digital-network",
+      "langue": "fr",
+      "titre": "ADN – Animation Digital Network",
+      "editeur": "ADN (chaîne YouTube officielle)",
+      "genre": "serie",
+      "url": "https://www.youtube.com/@AnimationDigitalNetwork",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "mangas",
+        "series"
+      ],
+      "pourquoi": "Des épisodes entiers d'animés offerts légalement en français : le plaisir de la série au service de l'écoute.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-campus-france",
+      "langue": "fr",
+      "titre": "Campus France",
+      "editeur": "Campus France (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@CampusFrance",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "universite",
+        "visa",
+        "quotidien"
+      ],
+      "pourquoi": "L'agence officielle des études en France : choisir sa formation, les démarches, la vie étudiante, des témoignages d'étudiants étrangers.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-canal-sport-afrique",
+      "langue": "fr",
+      "titre": "CANAL+ Sport Afrique",
+      "editeur": "CANAL+ (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@canalplussportafr",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "sport"
+      ],
+      "pourquoi": "Le football africain et européen commenté en français : résumés, interviews de joueurs, CAN, magazines.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-dr-nozman",
+      "langue": "fr",
+      "titre": "Dr Nozman",
+      "editeur": "Dr Nozman",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@DrNozman",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "tech"
+      ],
+      "pourquoi": "Des expériences de sciences spectaculaires expliquées simplement : on comprend par l'image et on retient le vocabulaire.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-immigration-et-etablissement-au-canada",
+      "langue": "fr",
+      "titre": "Immigration et établissement au Canada",
+      "editeur": "Immigration, Réfugiés et Citoyenneté Canada (chaîne « Citoyenneté et Immigration Canada »)",
+      "genre": "serie",
+      "url": "https://www.youtube.com/playlist?list=PLB248E4047F7F1AC1",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "visa",
+        "travail",
+        "quotidien",
+        "universite"
+      ],
+      "pourquoi": "Les vidéos officielles en français pour les nouveaux arrivants : avant le départ, les deux premières semaines, chercher un emploi, gérer son argent.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-immigration-quebec-ministere-de-l-immigration-et-de-l-int",
+      "langue": "fr",
+      "titre": "Immigration Québec (ministère de l'Immigration et de l'Intégration)",
+      "editeur": "Gouvernement du Québec (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@immigration_gouv_qc",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "visa",
+        "travail",
+        "quotidien"
+      ],
+      "pourquoi": "Les tutoriels officiels (Arrima, plateforme Apprendre le français) et les témoignages de personnes installées au Québec.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-innerfrench",
+      "langue": "fr",
+      "titre": "innerFrench",
+      "editeur": "innerFrench (Hugo Cotton)",
+      "genre": "podcast_video",
+      "url": "https://www.youtube.com/@innerFrench",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien",
+        "debats"
+      ],
+      "pourquoi": "Un français naturel mais ralenti, sur des sujets de société : le pont idéal entre les cours et les vraies émissions.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-journal-en-francais-facile",
+      "langue": "fr",
+      "titre": "Journal en français facile",
+      "editeur": "RFI – Le français facile avec RFI",
+      "genre": "podcast_video",
+      "url": "https://francaisfacile.rfi.fr/fr/podcasts/journal-en-fran%C3%A7ais-facile/",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "debats"
+      ],
+      "pourquoi": "Dix minutes d'actualité internationale chaque jour de semaine, dites clairement, avec le texte à suivre.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-les-tips-pour-l-emploi",
+      "langue": "fr",
+      "titre": "Les tips pour l'emploi",
+      "editeur": "France Travail (chaîne YouTube officielle)",
+      "genre": "serie",
+      "url": "https://www.youtube.com/playlist?list=PLqvVw037WdRXORqGNQm4kkSM3sXRgT5CP",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "travail"
+      ],
+      "pourquoi": "Des conseils courts du service public de l'emploi : lettre de motivation, relancer après un entretien, reconversion.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-maprofdefrancais",
+      "langue": "fr",
+      "titre": "maprofdefrançais",
+      "editeur": "maprofdefrançais",
+      "genre": "cours_video",
+      "url": "https://www.youtube.com/@maprofdefrancais",
+      "niveaux": [
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "themes": [
+        "quotidien",
+        "series"
+      ],
+      "pourquoi": "La chaîne pour comprendre les Québécois : prononciation, vocabulaire de la rue, différences France-Québec, analyses de séries et de chansons.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-taratata",
+      "langue": "fr",
+      "titre": "Taratata",
+      "editeur": "Taratata (chaîne YouTube officielle)",
+      "genre": "emission",
+      "url": "https://www.youtube.com/@taratata",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "musique"
+      ],
+      "pourquoi": "Les artistes francophones chantent en direct et répondent à de courtes interviews : chansons et français parlé.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-tef-ateliers-et-simulations",
+      "langue": "fr",
+      "titre": "TEF : ateliers et simulations",
+      "editeur": "Le français des affaires – CCI Paris Île-de-France (chaîne YouTube officielle)",
+      "genre": "cours_video",
+      "url": "https://www.youtube.com/playlist?list=PLUYxrrT6mLYQF8J0LYSrMx9_85i6YT_mV",
+      "niveaux": [
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "themes": [
+        "visa",
+        "universite",
+        "travail",
+        "business"
+      ],
+      "pourquoi": "L'organisme qui fabrique le TEF explique chaque épreuve et montre une simulation complète de l'oral.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-tv5mondeplus",
+      "langue": "fr",
+      "titre": "TV5MONDEplus",
+      "editeur": "TV5MONDE",
+      "genre": "serie",
+      "url": "https://www.tv5mondeplus.com/fr",
+      "niveaux": [
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "themes": [
+        "series",
+        "debats"
+      ],
+      "pourquoi": "La plateforme francophone mondiale et gratuite : séries africaines et francophones, films et documentaires.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-hugodecrypte-actus-du-jour",
+      "langue": "fr",
+      "titre": "HugoDécrypte – Actus du jour",
+      "editeur": "HugoDécrypte",
+      "genre": "emission",
+      "url": "https://www.youtube.com/@hugodecrypteactus",
+      "niveaux": [
+        "B2",
+        "C1"
+      ],
+      "themes": [
+        "debats"
+      ],
+      "pourquoi": "L'actualité du jour résumée en une dizaine de minutes, du lundi au vendredi, dans le français rapide des jeunes adultes.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-jv-jeux-video",
+      "langue": "fr",
+      "titre": "JV – Jeux Vidéo",
+      "editeur": "JV / jeuxvideo.com (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@Officialjvcom",
+      "niveaux": [
+        "B2"
+      ],
+      "themes": [
+        "jeux"
+      ],
+      "pourquoi": "Tests, actualités et dossiers sur les jeux vidéo, dans le français rapide et familier des joueurs.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-rtbf",
+      "langue": "fr",
+      "titre": "RTBF",
+      "editeur": "RTBF – Radio-télévision belge de la Communauté française (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@rtbf",
+      "niveaux": [
+        "B2",
+        "C1"
+      ],
+      "themes": [
+        "debats",
+        "quotidien"
+      ],
+      "pourquoi": "Pour s'habituer à l'accent et aux mots de Belgique (septante, nonante) avec des reportages et des extraits d'émissions.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-vogue-france",
+      "langue": "fr",
+      "titre": "Vogue France",
+      "editeur": "Vogue France (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@VogueFrance",
+      "niveaux": [
+        "B2"
+      ],
+      "themes": [
+        "mode"
+      ],
+      "pourquoi": "Mode et beauté racontées par des personnalités francophones : routines, coulisses de défilés, « dans le sac de… ».",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-bfm-business",
+      "langue": "fr",
+      "titre": "BFM Business",
+      "editeur": "BFM Business (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@BFMBusiness",
+      "niveaux": [
+        "C1"
+      ],
+      "themes": [
+        "business",
+        "debats"
+      ],
+      "pourquoi": "Économie, entreprises et emploi débattus par des dirigeants et des économistes : le français des affaires en situation réelle.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "fr-c-dans-l-air",
+      "langue": "fr",
+      "titre": "C dans l'air",
+      "editeur": "France Télévisions (chaîne YouTube officielle)",
+      "genre": "emission",
+      "url": "https://www.youtube.com/@Cdanslairofficiel",
+      "niveaux": [
+        "C1"
+      ],
+      "themes": [
+        "debats"
+      ],
+      "pourquoi": "Le grand débat quotidien de la télévision française : quatre experts, un sujet, un français soutenu et argumenté.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-alma-edizioni-lingua-e-cultura-italiana",
+      "langue": "it",
+      "titre": "ALMA Edizioni | Lingua e cultura italiana",
+      "editeur": "ALMA Edizioni (chaîne YouTube officielle de l'éditeur de manuels)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@AlmaTvWeb",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1"
+      ],
+      "themes": [
+        "series",
+        "quotidien"
+      ],
+      "pourquoi": "Les feuilletons vidéo des manuels d'un éditeur spécialisé dans l'italien pour étrangers, en épisodes de deux minutes.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-benvenuti-in-casa-ba-una-nuova-famiglia",
+      "langue": "it",
+      "titre": "Benvenuti in casa Ba - Una nuova famiglia",
+      "editeur": "Rai Scuola (Rai)",
+      "genre": "serie",
+      "url": "https://www.raiscuola.rai.it/italianoperstranieri/articoli/2021/06/Benvenuti-in-casa-Ba---Una-nuova-famiglia-b63ad6a1-86ea-4bf7-9b9c-e718820b6735.html",
+      "niveaux": [
+        "A1"
+      ],
+      "themes": [
+        "series",
+        "quotidien",
+        "travail",
+        "logement"
+      ],
+      "pourquoi": "La fiction du cours : Olga, croate, et Salif, sénégalais, cherchent en Italie la ville où s'installer et trouver un bon travail. Une famille venue d'ailleurs, comme l'apprenant.",
+      "activite": "PARI",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-easy-italian",
+      "langue": "it",
+      "titre": "Easy Italian",
+      "editeur": "Easy Italian (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@EasyItalian",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien",
+        "travail",
+        "logement"
+      ],
+      "pourquoi": "Des Italiens interrogés dans la rue : accents, vitesse réelle et sujets de la vraie vie. « Super Easy Italian » est fait pour les débutants.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-italiano-per-stranieri",
+      "langue": "it",
+      "titre": "Italiano per stranieri",
+      "editeur": "Rai Scuola (Rai)",
+      "genre": "cours_video",
+      "url": "https://www.raiscuola.rai.it/italianoperstranieri",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien",
+        "series"
+      ],
+      "pourquoi": "Le cours public de la télévision italienne, rangé par niveau : une fiction, puis des leçons « Le parole dell'italiano » et « Per usare l'italiano ».",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-learn-italian-with-lucrezia",
+      "langue": "it",
+      "titre": "Learn Italian with Lucrezia",
+      "editeur": "Lucrezia Oddone (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@lucreziaoddone",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "Leçons claires et journaux vidéo tournés à Rome par une enseignante diplômée : la vie de tous les jours en italien naturel.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-learnamo",
+      "langue": "it",
+      "titre": "LearnAmo",
+      "editeur": "LearnAmo (chaîne YouTube officielle de l'école en ligne)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@LearnAmo",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "travail",
+        "logement",
+        "visa",
+        "quotidien"
+      ],
+      "pourquoi": "Des dialogues de la vraie vie (entretien d'embauche, agence immobilière, papiers) avec de vrais sous-titres français.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-oneworlditaliano",
+      "langue": "it",
+      "titre": "Oneworlditaliano",
+      "editeur": "One World Italiano (chaîne YouTube officielle de l'école de langue)",
+      "genre": "cours_video",
+      "url": "https://www.youtube.com/@Oneworlditaliano",
+      "niveaux": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "Des leçons vidéo tout en italien, par une école de langue qui enseigne aux étrangers.",
+      "activite": "ACTEUR",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-giallozafferano",
+      "langue": "it",
+      "titre": "Giallozafferano",
+      "editeur": "GialloZafferano (chaîne YouTube officielle du site de recettes)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@GialloZafferanoTV",
+      "niveaux": [
+        "A2",
+        "B1"
+      ],
+      "themes": [
+        "cuisine"
+      ],
+      "pourquoi": "Le premier site de cuisine d'Italie : une recette simple par jour, montrée pas à pas, qu'on suit avec les yeux autant qu'avec les oreilles.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-impara-l-italiano-con-vaporetto-italiano",
+      "langue": "it",
+      "titre": "Impara l’italiano con Vaporetto Italiano",
+      "editeur": "Vaporetto Italiano (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@VaporettoItaliano",
+      "niveaux": [
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "Un professeur d'italien pour étrangers qui explique lentement, tout en italien, avec de vrais sous-titres italiens.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-cliomakeup",
+      "langue": "it",
+      "titre": "ClioMakeUp",
+      "editeur": "ClioMakeUp (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@ClioMakeUp-official",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "mode"
+      ],
+      "pourquoi": "Elle se présente comme la plus grande communauté beauté d'Italie : des tutoriels où le geste aide à comprendre les mots.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-crunchyroll-italia",
+      "langue": "it",
+      "titre": "Crunchyroll Italia",
+      "editeur": "Crunchyroll (chaîne YouTube officielle en italien)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@Crunchyroll_Italia",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "mangas",
+        "series"
+      ],
+      "pourquoi": "Des premiers épisodes entiers d'animés connus, doublés en italien et gratuits : Jujutsu Kaisen, Blue Lock, My Dress-Up Darling.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-film-clips-in-italiano",
+      "langue": "it",
+      "titre": "Film&Clips in Italiano",
+      "editeur": "Minerva Pictures (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@FilmgratisItaliani",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "series"
+      ],
+      "pourquoi": "Des films entiers en italien mis en ligne gratuitement par leur distributeur : la soirée cinéma qui fait progresser.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-fiore-sgrammaticando",
+      "langue": "it",
+      "titre": "Fiore Sgrammaticando",
+      "editeur": "Fiorella Atzori, « Sgrammaticando » (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@fioresgrammaticando",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "Les pièges de la grammaire italienne expliqués avec humour, tout en italien.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-impara-l-italiano-con-italiano-automatico",
+      "langue": "it",
+      "titre": "Impara l'Italiano con Italiano Automatico",
+      "editeur": "Italiano Automatico (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@italianoautomatico",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "quotidien"
+      ],
+      "pourquoi": "Tout en italien naturel, pour qui comprend déjà et veut débloquer sa parole.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-inter",
+      "langue": "it",
+      "titre": "Inter",
+      "editeur": "FC Internazionale Milano (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@inter",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "sport"
+      ],
+      "pourquoi": "Interviews, coulisses et résumés en italien d'un grand club de Serie A : la langue du football telle qu'on la parle au stade.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-podcast-italiano",
+      "langue": "it",
+      "titre": "Podcast Italiano",
+      "editeur": "Podcast Italiano (chaîne YouTube officielle)",
+      "genre": "podcast_video",
+      "url": "https://www.youtube.com/@PodcastItaliano",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "universite",
+        "debats",
+        "quotidien"
+      ],
+      "pourquoi": "Davide, de Turin, parle de langue, de culture et de société à un rythme posé : le pont vers les cours à l'université.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-rai",
+      "langue": "it",
+      "titre": "Rai",
+      "editeur": "Rai (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@rai",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "musique",
+        "series"
+      ],
+      "pourquoi": "Le meilleur de la télévision publique : les chansons du festival de Sanremo, des extraits de fictions et d'émissions.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-universitaly",
+      "langue": "it",
+      "titre": "universitaly",
+      "editeur": "Ministère italien de l'Université et de la Recherche (chaîne YouTube du portail Universitaly)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@universitaly",
+      "niveaux": [
+        "B1",
+        "B2"
+      ],
+      "themes": [
+        "universite",
+        "visa"
+      ],
+      "pourquoi": "La chaîne du portail par lequel passe la préinscription des étudiants étrangers, étape qui précède la demande de visa d'études.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-breaking-italy",
+      "langue": "it",
+      "titre": "Breaking Italy",
+      "editeur": "Breaking Italy, Alessandro Masala (chaîne YouTube officielle)",
+      "genre": "emission",
+      "url": "https://www.youtube.com/@breakingitaly",
+      "niveaux": [
+        "B2"
+      ],
+      "themes": [
+        "debats"
+      ],
+      "pourquoi": "Du lundi au jeudi, les nouvelles du jour présentées et commentées avec opinion : idéal pour apprendre à argumenter.",
+      "activite": "TROIS_MOTS",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-geopop",
+      "langue": "it",
+      "titre": "Geopop",
+      "editeur": "Geopop (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@geopop",
+      "niveaux": [
+        "B2"
+      ],
+      "themes": [
+        "tech"
+      ],
+      "pourquoi": "Les sciences, l'énergie, les ponts et les volcans expliqués avec des schémas : l'italien scientifique rendu facile par l'image.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-multiplayer-it",
+      "langue": "it",
+      "titre": "Multiplayer.it",
+      "editeur": "Multiplayer.it (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@Multiplayerit",
+      "niveaux": [
+        "B2"
+      ],
+      "themes": [
+        "jeux",
+        "tech"
+      ],
+      "pourquoi": "Tests, nouveautés et discussions sur les jeux vidéo par une grande rédaction italienne.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-starting-finance",
+      "langue": "it",
+      "titre": "Starting Finance",
+      "editeur": "Starting Finance (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@StartingFinance",
+      "niveaux": [
+        "B2"
+      ],
+      "themes": [
+        "business"
+      ],
+      "pourquoi": "Finance, entreprises et économie expliquées aux jeunes : le vocabulaire de l'argent et des affaires.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-universita-per-stranieri-di-perugia",
+      "langue": "it",
+      "titre": "Università per Stranieri di Perugia",
+      "editeur": "Università per Stranieri di Perugia (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@unistrapg",
+      "niveaux": [
+        "B2"
+      ],
+      "themes": [
+        "universite"
+      ],
+      "pourquoi": "Elle se présente comme la plus ancienne institution italienne consacrée à l'enseignement aux étrangers : on y entend l'italien de l'université.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    },
+    {
+      "id": "it-will-media",
+      "langue": "it",
+      "titre": "Will Media",
+      "editeur": "Will Media (chaîne YouTube officielle)",
+      "genre": "chaine",
+      "url": "https://www.youtube.com/@willmedia",
+      "niveaux": [
+        "B2"
+      ],
+      "themes": [
+        "debats",
+        "business"
+      ],
+      "pourquoi": "L'actualité, l'économie et le monde expliqués pour les jeunes adultes, en vidéos courtes et claires.",
+      "activite": "BINGO",
+      "verifieLe": "2026-11-16"
+    }
+  ]
+}

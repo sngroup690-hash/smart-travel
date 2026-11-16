@@ -1,0 +1,65 @@
+{
+  "gouts": [
+    { "code": "sport", "nom": "Sport", "detail": "Football, basket, athlétisme" },
+    { "code": "musique", "nom": "Musique", "detail": "Chansons, concerts, instruments" },
+    { "code": "mangas", "nom": "Mangas et animés", "detail": "Héros, dessins, aventures" },
+    { "code": "series", "nom": "Séries et films", "detail": "Intrigues, acteurs, cinéma" },
+    { "code": "debats", "nom": "Débats et actualité", "detail": "Opinions, société, informations" },
+    { "code": "cuisine", "nom": "Cuisine", "detail": "Recettes, marché, restaurant" },
+    { "code": "jeux", "nom": "Jeux vidéo", "detail": "Parties, équipes, consoles" },
+    { "code": "mode", "nom": "Mode et beauté", "detail": "Vêtements, coiffure, style" },
+    { "code": "tech", "nom": "Technologie", "detail": "Téléphone, internet, sciences" },
+    { "code": "business", "nom": "Argent et entreprise", "detail": "Vente, épargne, projets" }
+  ],
+  "situations": [
+    { "code": "visa", "nom": "Visa et administration", "detail": "Ambassade, entretien, documents" },
+    { "code": "logement", "nom": "Logement", "detail": "Chambre, loyer, voisins" },
+    { "code": "travail", "nom": "Travail", "detail": "Entretien, premier jour, collègues" },
+    { "code": "universite", "nom": "Université", "detail": "Inscription, cours, examens" },
+    { "code": "quotidien", "nom": "Vie de tous les jours", "detail": "Transports, courses, santé" }
+  ],
+  "projets": {
+    "ETUDES": ["universite", "visa", "logement", "quotidien"],
+    "TRAVAIL": ["travail", "visa", "logement", "quotidien"],
+    "LANGUE": ["universite", "logement", "quotidien", "visa"],
+    "TOURISME": ["quotidien", "visa", "logement"]
+  },
+  "langues": [
+    {
+      "code": "de",
+      "nom": "Allemand",
+      "pays": "DE",
+      "voix": "de-DE",
+      "destinations": ["DE"],
+      "niveaux": ["A1", "A2", "B1"],
+      "depart": { "DEBUTANT": "A1", "BASES": "A2", "MOYEN": "B1", "AVANCE": "B1" }
+    },
+    {
+      "code": "en",
+      "nom": "Anglais",
+      "pays": "GB",
+      "voix": "en-GB",
+      "destinations": ["GB", "AU", "CA", "TR", "CN"],
+      "niveaux": ["A1", "A2", "B1"],
+      "depart": { "DEBUTANT": "A1", "BASES": "A2", "MOYEN": "B1", "AVANCE": "B1" }
+    },
+    {
+      "code": "fr",
+      "nom": "Français",
+      "pays": "FR",
+      "voix": "fr-FR",
+      "destinations": ["FR", "BE", "LU", "CA"],
+      "niveaux": ["B1", "B2", "C1"],
+      "depart": { "DEBUTANT": "B1", "BASES": "B1", "MOYEN": "B2", "AVANCE": "C1" }
+    },
+    {
+      "code": "it",
+      "nom": "Italien",
+      "pays": "IT",
+      "voix": "it-IT",
+      "destinations": ["IT"],
+      "niveaux": ["A1", "A2", "B1"],
+      "depart": { "DEBUTANT": "A1", "BASES": "A2", "MOYEN": "B1", "AVANCE": "B1" }
+    }
+  ]
+}

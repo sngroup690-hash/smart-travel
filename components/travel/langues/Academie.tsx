@@ -3,7 +3,7 @@
 // L'accueil de l'académie de langues : le module de la destination en premier, les autres ensuite.
 
 import Link from "next/link";
-import { ChevronRight, GraduationCap, Lock, ShieldCheck } from "lucide-react";
+import { ChevronRight, Gamepad2, GraduationCap, Lock, ShieldCheck } from "lucide-react";
 import { Badge, Carte, TitreCarte } from "@/components/ui/base";
 import { adresseExamen, ficheExamen, modulesPour } from "@/lib/travel/langues/formats";
 import type { Catalogue, FicheExamen, FicheModule } from "@/lib/travel/langues/types";
@@ -68,6 +68,18 @@ export function Academie() {
         <h1 className="titre-lueur text-[24px]">Préparez votre test de langue</h1>
         <p className="mt-1 text-petit text-ink-muted">Entraînement corrigé, examen blanc minuté et révision de vos erreurs, au format exact de chaque examen.</p>
       </div>
+
+      {/* L'autre porte de l'académie : apprendre la langue en jouant, selon ses goûts (les tests, eux, ne changent pas). */}
+      <Link href="/langues/jeu" className="carte-phare flex items-center gap-3 rounded-carte p-4 transition-colors hover:border-green-600">
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
+          <Gamepad2 aria-hidden size={24} />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-titre text-[17px] font-semibold text-ink">Apprendre en jouant</span>
+          <span className="mt-0.5 block text-petit leading-snug text-ink-muted">Des missions de quelques minutes, sur ce que vous aimez et sur votre départ. Séries, vidéos, série de jours et récompenses.</span>
+        </span>
+        <ChevronRight aria-hidden size={20} className="shrink-0 text-ink-muted" />
+      </Link>
 
       {etat === "erreur" && !catalogue ? (
         <Carte>

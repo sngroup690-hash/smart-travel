@@ -1,0 +1,545 @@
+{
+  "langue": "fr",
+  "themes": {
+    "sport": {
+      "mots": [
+        ["B1", "le coup d'envoi", "le début du match", "Le coup d'envoi est à vingt heures.", "Le match commence à vingt heures."],
+        ["B1", "la prolongation", "le temps de jeu ajouté quand il y a égalité", "Le but arrive pendant la prolongation.", "Le but est marqué dans le temps ajouté."],
+        ["B1", "le supporter", "la personne qui encourage son équipe", "Chaque supporter chante dans le stade.", "Tous ceux qui soutiennent l'équipe chantent."],
+        ["B1", "s'entraîner", "se préparer en répétant des exercices", "Il faut s'entraîner chaque semaine.", "Il faut se préparer toutes les semaines."],
+        ["B1", "le classement", "la liste des équipes, de la première à la dernière", "Notre équipe monte au classement.", "Notre équipe gagne des places."],
+        ["B2", "mouiller le maillot", "faire beaucoup d'efforts", "Pour réussir, il faut mouiller le maillot.", "Pour réussir, il faut se donner à fond."],
+        ["B2", "le pronostic", "ce que l'on prévoit avant le résultat", "Quel est ton pronostic pour ce soir ?", "Qui va gagner ce soir, à ton avis ?"],
+        ["B2", "tenir la distance", "rester fort jusqu'au bout", "Ce coureur sait tenir la distance.", "Ce coureur reste fort jusqu'à l'arrivée."],
+        ["C1", "le revers", "une défaite, un échec", "L'équipe subit un nouveau revers.", "L'équipe perd encore une fois."],
+        ["C1", "fair-play", "respectueux des règles et de l'adversaire", "Ce joueur est toujours fair-play.", "Ce joueur respecte toujours les autres."]
+      ],
+      "dialogues": [
+        {
+          "n": "B1",
+          "titre": "Le match d'hier",
+          "lignes": [["A", "Tu as vu le match hier soir ?", ""], ["B", "", ""], ["A", "Oui, et quel but à la dernière minute !", ""]],
+          "bonne": ["Oui, quelle rencontre ! On a gagné de justesse.", ""],
+          "pieges": [["Je prends le bus tous les matins.", ""], ["La bibliothèque ferme à vingt heures.", ""]],
+          "aide": "« de justesse » = de très peu. « une rencontre » = un match."
+        },
+        {
+          "n": "B2",
+          "titre": "Débat de supporters",
+          "lignes": [["A", "Franchement, l'arbitre a faussé le match.", ""], ["B", "", ""], ["A", "Peut-être, mais le penalty n'y était pas.", ""]],
+          "bonne": ["Je ne suis pas de cet avis : il a bien arbitré.", ""],
+          "pieges": [["Le stade ouvre ses portes à dix-huit heures.", ""], ["J'ai acheté un maillot pour mon frère.", ""]],
+          "aide": "« fausser » = rendre injuste. « Je ne suis pas de cet avis » : formule soignée pour dire son désaccord."
+        }
+      ],
+      "affirmations": [
+        ["B2", "« Mouiller le maillot » veut dire prendre une douche après le match.", "F", "L'expression veut dire faire beaucoup d'efforts, se donner à fond."],
+        ["B1", "Au Québec, le football que l'on joue au pied s'appelle « le soccer ».", "V", "Au Québec, « le football » désigne le football américain ou canadien."]
+      ]
+    },
+    "musique": {
+      "mots": [
+        ["B1", "le refrain", "la partie d'une chanson qui revient plusieurs fois", "Tout le monde connaît le refrain.", "Tout le monde sait chanter cette partie."],
+        ["B1", "le tube", "une chanson qui a un très grand succès", "Cette chanson est le tube de l'été.", "C'est la chanson la plus écoutée de l'été."],
+        ["B1", "les paroles", "le texte d'une chanson", "Je connais les paroles par cœur.", "Je sais tout le texte de la chanson."],
+        ["B1", "la scène", "l'endroit où les artistes jouent devant le public", "Le chanteur monte sur la scène.", "Le chanteur arrive devant le public."],
+        ["B1", "fredonner", "chanter doucement, sans les paroles", "J'aime fredonner sous la douche.", "J'aime chanter tout bas sous la douche."],
+        ["B2", "connaître la musique", "savoir déjà comment les choses se passent", "Pas de souci, je commence à connaître la musique.", "Je sais maintenant comment cela se passe."],
+        ["B2", "le mélomane", "la personne qui aime beaucoup la musique", "Mon oncle est un vrai mélomane.", "Mon oncle adore la musique."],
+        ["B2", "en sourdine", "à faible volume, discrètement", "La radio joue en sourdine.", "La radio joue tout bas."],
+        ["C1", "donner le la", "montrer l'exemple que les autres suivent", "C'est elle qui va donner le la.", "C'est elle qui montrera l'exemple."],
+        ["C1", "un bémol", "une réserve, un petit point négatif", "Je mets un bémol à ce projet.", "J'ai une réserve sur ce projet."]
+      ],
+      "dialogues": [
+        {
+          "n": "B1",
+          "titre": "Après le concert",
+          "lignes": [["A", "Alors, ce concert, ça t'a plu ?", ""], ["B", "", ""], ["A", "Moi aussi, j'ai adoré le dernier morceau.", ""]],
+          "bonne": ["Énormément ! L'ambiance était incroyable.", ""],
+          "pieges": [["Le train a vingt minutes de retard.", ""], ["Je dois rendre ce livre à la bibliothèque.", ""]],
+          "aide": "« Ça t'a plu ? » = tu as aimé ? « un morceau » = une chanson ou une pièce de musique."
+        },
+        {
+          "n": "B2",
+          "titre": "Une réserve",
+          "lignes": [["A", "Le projet avance bien, non ?", ""], ["B", "", ""], ["A", "Tu as raison, il vaut mieux le dire maintenant.", ""]],
+          "bonne": ["Oui, mais je mettrais un bémol : le budget est serré.", ""],
+          "pieges": [["Oui, j'écoute la radio tous les matins.", ""], ["Non, le concert commence à vingt heures.", ""]],
+          "aide": "« mettre un bémol » = exprimer une réserve. « serré » = juste, limité."
+        }
+      ],
+      "affirmations": [
+        ["B1", "Un « tube » est une chanson qui a beaucoup de succès.", "V", "On dit aussi « un succès »."],
+        ["C1", "« Donner le la » veut dire chanter faux.", "F", "Cela veut dire donner le ton, montrer l'exemple que les autres suivent."]
+      ]
+    },
+    "mangas": {
+      "mots": [
+        ["B1", "le tome", "un des livres d'une série", "Le dernier tome sort demain.", "Le dernier livre de la série arrive demain."],
+        ["B1", "le héros", "le personnage principal", "Le héros protège son village.", "Le personnage principal défend son village."],
+        ["B1", "la planche", "une page de bande dessinée", "Cette planche est très bien dessinée.", "Cette page est très bien dessinée."],
+        ["B1", "le scénario", "l'histoire écrite d'un film ou d'une bande dessinée", "Le scénario est plein de surprises.", "L'histoire réserve beaucoup de surprises."],
+        ["B1", "l'intrigue", "ce qui se passe dans l'histoire", "L'intrigue devient vraiment passionnante.", "L'histoire devient passionnante."],
+        ["B2", "le rebondissement", "un changement soudain dans l'histoire", "Quel rebondissement à la fin !", "Quelle surprise à la fin !"],
+        ["B2", "dévorer", "lire très vite, avec passion", "Je vais dévorer ce tome ce soir.", "Je vais lire ce livre d'un seul coup."],
+        ["B2", "le dénouement", "la fin, où tout s'explique", "Le dénouement m'a vraiment surpris.", "La fin de l'histoire m'a surpris."],
+        ["C1", "l'antihéros", "un personnage principal sans les qualités d'un héros", "Ce personnage est un antihéros attachant.", "Il a des défauts, mais on l'aime."],
+        ["C1", "tenir en haleine", "garder quelqu'un dans l'attente de la suite", "Cette série sait tenir en haleine.", "On a toujours envie de connaître la suite."]
+      ],
+      "dialogues": [
+        {
+          "n": "B1",
+          "titre": "Où en es-tu ?",
+          "lignes": [["A", "Tu en es où dans la série ?", ""], ["B", "", ""], ["A", "Ne me raconte rien, je n'ai pas fini !", ""]],
+          "bonne": ["Au dernier tome. Le dénouement est incroyable.", ""],
+          "pieges": [["J'habite au troisième étage.", ""], ["Je dessine depuis que je suis petit.", ""]],
+          "aide": "« Tu en es où ? » = jusqu'où es-tu arrivé ? « le dénouement » = la fin de l'histoire."
+        },
+        {
+          "n": "B2",
+          "titre": "Le personnage préféré",
+          "lignes": [["A", "Pourquoi tu aimes autant ce personnage ?", ""], ["B", "", ""], ["A", "C'est vrai qu'il ne lâche jamais rien.", ""]],
+          "bonne": ["Parce qu'il doute, il tombe, mais il se relève toujours.", ""],
+          "pieges": [["Parce que la librairie ferme à dix-neuf heures.", ""], ["Parce que j'ai oublié mon parapluie.", ""]],
+          "aide": "« ne rien lâcher » (familier) = ne jamais abandonner."
+        }
+      ],
+      "affirmations": [
+        ["B1", "En français, on dit « une bande dessinée », et souvent « une BD ».", "V", "On lit « une BD », « un manga », « un roman graphique »."],
+        ["B2", "« Dévorer un livre » veut dire le déchirer.", "F", "Cela veut dire le lire très vite, avec passion."]
+      ]
+    },
+    "series": {
+      "mots": [
+        ["B1", "l'épisode", "une partie d'une série", "Le dernier épisode sort ce soir.", "La dernière partie de la série arrive ce soir."],
+        ["B1", "la saison", "un groupe d'épisodes d'une série", "La nouvelle saison commence bientôt.", "Les nouveaux épisodes arrivent bientôt."],
+        ["B1", "le comédien", "l'acteur", "Ce comédien joue très juste.", "Cet acteur joue très bien."],
+        ["B1", "le tournage", "le moment où l'on filme", "Le tournage dure trois mois.", "On filme pendant trois mois."],
+        ["B1", "la bande-annonce", "le court film qui présente un film", "La bande-annonce donne envie.", "Le court extrait donne envie de voir le film."],
+        ["B2", "divulgâcher", "raconter la fin et gâcher la surprise", "Je ne veux rien divulgâcher.", "Je ne veux pas raconter la fin."],
+        ["B2", "le navet", "un très mauvais film (familier)", "Ce film est un vrai navet.", "Ce film est vraiment mauvais."],
+        ["B2", "crever l'écran", "être remarquable dans un film", "Cette actrice va crever l'écran.", "Cette actrice va être remarquée."],
+        ["C1", "le huis clos", "une histoire qui se passe dans un seul lieu fermé", "Ce film est un huis clos.", "Tout le film se passe dans un seul lieu."],
+        ["C1", "le second rôle", "un personnage important, mais pas le principal", "Il a obtenu un second rôle.", "Il joue un personnage important, pas le principal."]
+      ],
+      "dialogues": [
+        {
+          "n": "B1",
+          "titre": "Le programme du soir",
+          "lignes": [["A", "On regarde quoi ce soir ?", ""], ["B", "", ""], ["A", "Bonne idée, j'ai entendu qu'elle était excellente.", ""]],
+          "bonne": ["On pourrait commencer la série dont tout le monde parle.", ""],
+          "pieges": [["Le cinéma se trouve en face de la gare.", ""], ["J'ai rendez-vous chez le médecin demain.", ""]],
+          "aide": "« On pourrait … » sert à proposer avec douceur. « dont » remplace « de laquelle »."
+        },
+        {
+          "n": "B2",
+          "titre": "Pas un mot",
+          "lignes": [["A", "Alors, tu as vu le dernier épisode ?", ""], ["B", "", ""], ["A", "Promis, je ne dis rien.", ""]],
+          "bonne": ["Pas encore, alors surtout ne me divulgâche rien !", ""],
+          "pieges": [["Oui, le tournage a duré trois mois.", ""], ["Non, je préfère prendre le métro.", ""]],
+          "aide": "« divulgâcher » vient du Québec : c'est le mot français pour « spoiler »."
+        }
+      ],
+      "affirmations": [
+        ["B2", "« Divulgâcher » est un mot né au Québec pour dire « révéler la fin ».", "V", "Il réunit « divulguer » et « gâcher »."],
+        ["B2", "Un « navet » est un film excellent.", "F", "Un « navet » est un très mauvais film. Un film excellent est « un chef-d'œuvre »."]
+      ]
+    },
+    "debats": {
+      "mots": [
+        ["B1", "l'argument", "une raison donnée pour convaincre", "Ton argument est très solide.", "Ta raison est très convaincante."],
+        ["B1", "nuancer", "exprimer avec précision, sans exagérer", "Il faut nuancer cette idée.", "Il faut préciser cette idée, sans exagérer."],
+        ["B1", "convaincre", "amener quelqu'un à être d'accord", "Je vais essayer de te convaincre.", "Je vais essayer de te faire changer d'avis."],
+        ["B1", "le point de vue", "la manière de voir les choses", "Je comprends ton point de vue.", "Je comprends ta manière de voir."],
+        ["B1", "en revanche", "au contraire, par contre", "Lui, en revanche, n'est pas d'accord.", "Lui, au contraire, n'est pas d'accord."],
+        ["B2", "certes", "c'est vrai (avant d'ajouter « mais »)", "C'est cher, certes, mais utile.", "C'est cher, c'est vrai, mais utile."],
+        ["B2", "remettre en cause", "mettre en doute, contester", "Personne n'ose remettre en cause cette règle.", "Personne n'ose contester cette règle."],
+        ["B2", "un enjeu", "ce que l'on peut gagner ou perdre", "L'emploi est un enjeu majeur.", "L'emploi est une question très importante."],
+        ["C1", "tergiverser", "hésiter, retarder sa décision", "Il faut décider sans tergiverser.", "Il faut décider sans attendre."],
+        ["C1", "un amalgame", "le fait de mélanger des choses différentes", "C'est un amalgame dangereux.", "On mélange des choses qui n'ont rien à voir."]
+      ],
+      "dialogues": [
+        {
+          "n": "B1",
+          "titre": "Nuancer",
+          "lignes": [["A", "Pour moi, les réseaux sociaux sont dangereux.", ""], ["B", "", ""], ["A", "D'accord, donne-moi un exemple.", ""]],
+          "bonne": ["Je comprends, mais je nuancerais : tout dépend de l'usage.", ""],
+          "pieges": [["Mon téléphone n'a plus de batterie.", ""], ["Le journal commence à vingt heures.", ""]],
+          "aide": "« Je nuancerais » : manière polie de ne pas être tout à fait d'accord. Très utile à l'épreuve orale."
+        },
+        {
+          "n": "B2",
+          "titre": "Une année à l'étranger",
+          "lignes": [["A", "Faut-il rendre obligatoire une année à l'étranger ?", ""], ["B", "", ""], ["A", "L'argument du coût est sérieux, en effet.", ""]],
+          "bonne": ["Certes, on y apprend beaucoup, mais tout le monde n'en a pas les moyens.", ""],
+          "pieges": [["Certes, il pleut souvent en novembre.", ""], ["En revanche, mon frère adore le football.", ""]],
+          "aide": "« Certes …, mais … » : on reconnaît un point, puis on apporte sa réserve. C'est le cœur d'une réponse argumentée."
+        }
+      ],
+      "affirmations": [
+        ["B1", "« En revanche » exprime une opposition, comme « par contre ».", "V", "« En revanche » est la forme la plus soignée, à préférer à l'écrit."],
+        ["B2", "« Certes » sert à dire qu'on refuse totalement une idée.", "F", "« Certes » reconnaît qu'une idée est vraie, avant d'ajouter une réserve avec « mais »."]
+      ]
+    },
+    "cuisine": {
+      "mots": [
+        ["B1", "la recette", "la liste des étapes pour préparer un plat", "Cette recette vient de ma grand-mère.", "Ma grand-mère préparait ce plat ainsi."],
+        ["B1", "mijoter", "cuire longtemps, à feu doux", "La sauce doit mijoter une heure.", "La sauce doit cuire doucement une heure."],
+        ["B1", "l'addition", "la note à payer au restaurant", "L'addition, s'il vous plaît !", "Je voudrais payer, s'il vous plaît."],
+        ["B1", "la boulangerie", "le magasin où l'on achète le pain", "La boulangerie ouvre à sept heures.", "On peut acheter du pain dès sept heures."],
+        ["B1", "le dépanneur", "au Québec : la petite épicerie de quartier", "Je passe au dépanneur acheter du lait.", "Je vais à la petite épicerie acheter du lait."],
+        ["B2", "mettre la main à la pâte", "participer au travail", "Chacun doit mettre la main à la pâte.", "Chacun doit aider."],
+        ["B2", "le pourboire", "l'argent laissé en plus au serveur", "Au Canada, on laisse un pourboire.", "Au Canada, on donne un peu plus au serveur."],
+        ["B2", "avoir du pain sur la planche", "avoir beaucoup de travail à faire", "Nous allons avoir du pain sur la planche.", "Nous allons avoir beaucoup de travail."],
+        ["C1", "raconter des salades", "dire des mensonges (familier)", "Arrête de raconter des salades !", "Arrête de mentir !"],
+        ["C1", "mettre les pieds dans le plat", "parler d'un sujet gênant sans délicatesse", "Il vient de mettre les pieds dans le plat.", "Il vient de parler d'un sujet gênant."]
+      ],
+      "dialogues": [
+        {
+          "n": "B1",
+          "titre": "Au restaurant",
+          "lignes": [["A", "Vous avez choisi ?", ""], ["B", "", ""], ["A", "Très bien. Et comme boisson ?", ""]],
+          "bonne": ["Oui, je vais prendre le plat du jour, s'il vous plaît.", ""],
+          "pieges": [["Oui, j'habite dans ce quartier depuis un an.", ""], ["Non, je travaille le samedi matin.", ""]],
+          "aide": "Au restaurant : « Je vais prendre … » ou « Je voudrais … ». « le plat du jour » = le plat proposé ce jour-là."
+        },
+        {
+          "n": "B2",
+          "titre": "Un coup de main",
+          "lignes": [["A", "Il reste tout le repas à préparer pour demain.", ""], ["B", "", ""], ["A", "Merci, à deux on ira plus vite.", ""]],
+          "bonne": ["On a du pain sur la planche ! Je mets la main à la pâte.", ""],
+          "pieges": [["Je raconte toujours des salades.", ""], ["La boulangerie est fermée le lundi.", ""]],
+          "aide": "« avoir du pain sur la planche » = avoir beaucoup à faire. « mettre la main à la pâte » = aider, participer."
+        }
+      ],
+      "affirmations": [
+        ["B1", "En Belgique, en Suisse et au Québec, « le dîner » est le repas de midi.", "V", "En France, on dit « le déjeuner » à midi et « le dîner » le soir."],
+        ["C1", "« Raconter des salades » veut dire donner une recette.", "F", "Cela veut dire raconter des mensonges."]
+      ]
+    },
+    "jeux": {
+      "mots": [
+        ["B1", "la partie", "un jeu, du début à la fin", "On refait une partie ?", "On joue encore une fois ?"],
+        ["B1", "la manette", "l'objet que l'on tient pour jouer à la console", "La manette ne marche plus.", "La commande de la console est en panne."],
+        ["B1", "l'adversaire", "la personne contre qui l'on joue", "Mon adversaire est très fort.", "Celui contre qui je joue est très fort."],
+        ["B1", "tricher", "ne pas respecter les règles pour gagner", "Ce n'est pas bien de tricher.", "Il faut respecter les règles."],
+        ["B1", "le niveau", "une étape du jeu ; le degré de difficulté", "Ce niveau est vraiment difficile.", "Cette étape du jeu est difficile."],
+        ["B2", "relever un défi", "accepter une épreuve difficile", "Elle adore relever un défi difficile.", "Elle aime les épreuves difficiles."],
+        ["B2", "le coéquipier", "un membre de la même équipe", "Mon coéquipier joue très bien.", "Celui qui joue avec moi est très bon."],
+        ["B2", "prendre sa revanche", "gagner après avoir perdu", "Il rêve de prendre sa revanche.", "Il veut gagner après sa défaite."],
+        ["C1", "jouer cartes sur table", "agir franchement, sans rien cacher", "Je préfère jouer cartes sur table.", "Je préfère tout dire franchement."],
+        ["C1", "tirer son épingle du jeu", "bien s'en sortir dans une situation difficile", "Elle sait tirer son épingle du jeu.", "Elle s'en sort bien, même quand c'est difficile."]
+      ],
+      "dialogues": [
+        {
+          "n": "B1",
+          "titre": "Une partie ce soir",
+          "lignes": [["A", "Tu joues avec nous ce soir ?", ""], ["B", "", ""], ["A", "Vers vingt et une heures. Je t'envoie le lien.", ""]],
+          "bonne": ["Avec plaisir ! Vous commencez à quelle heure ?", ""],
+          "pieges": [["Le niveau trois est trop long.", ""], ["J'ai perdu mes clés ce matin.", ""]],
+          "aide": "« Avec plaisir » = volontiers. « Vers vingt et une heures » = autour de 21 h."
+        },
+        {
+          "n": "B2",
+          "titre": "La revanche",
+          "lignes": [["A", "On a encore perdu… Je crois qu'ils trichent.", ""], ["B", "", ""], ["A", "D'accord, une dernière partie alors.", ""]],
+          "bonne": ["Ou alors ils sont meilleurs. Prenons notre revanche !", ""],
+          "pieges": [["Ou alors la boulangerie est fermée.", ""], ["Je préfère lire le journal le matin.", ""]],
+          "aide": "« prendre sa revanche » = gagner après avoir perdu."
+        }
+      ],
+      "affirmations": [
+        ["C1", "« Jouer cartes sur table » veut dire agir franchement, sans rien cacher.", "V", "On le dit dans une négociation ou une discussion sérieuse."],
+        ["B1", "« Tricher » veut dire jouer très bien.", "F", "« Tricher », c'est ne pas respecter les règles pour gagner."]
+      ]
+    },
+    "mode": {
+      "mots": [
+        ["B1", "la taille", "la mesure d'un vêtement", "Vous faites quelle taille ?", "Quelle mesure de vêtement portez-vous ?"],
+        ["B1", "la pointure", "la mesure d'une chaussure", "Quelle est votre pointure ?", "Quelle mesure de chaussure portez-vous ?"],
+        ["B1", "essayer", "mettre un vêtement pour voir s'il va", "Je peux essayer cette veste ?", "Puis-je mettre cette veste pour voir ?"],
+        ["B1", "les soldes", "la période où les magasins baissent les prix", "Les soldes commencent en janvier.", "Les prix baissent en janvier."],
+        ["B1", "la cabine", "la petite pièce où l'on essaie les vêtements", "La cabine est au fond.", "On essaie les vêtements au fond du magasin."],
+        ["B2", "être tiré à quatre épingles", "être habillé avec beaucoup de soin", "Pour l'entretien, il veut être tiré à quatre épingles.", "Pour l'entretien, il veut être très bien habillé."],
+        ["B2", "le prêt-à-porter", "les vêtements vendus tout faits, en magasin", "Elle travaille dans le prêt-à-porter.", "Elle travaille dans la vente de vêtements."],
+        ["B2", "chic", "élégant", "Cette tenue est simple et chic.", "Ces vêtements sont simples et élégants."],
+        ["C1", "coûter les yeux de la tête", "coûter très cher", "Ce manteau doit coûter les yeux de la tête.", "Ce manteau doit être très cher."],
+        ["C1", "sur mesure", "fait exactement pour une personne", "Il porte un costume sur mesure.", "Son costume a été fait pour lui."]
+      ],
+      "dialogues": [
+        {
+          "n": "B1",
+          "titre": "Au magasin",
+          "lignes": [["A", "Bonjour, je peux vous renseigner ?", ""], ["B", "", ""], ["A", "Bien sûr, les cabines sont au fond à droite.", ""]],
+          "bonne": ["Oui, j'aimerais essayer cette veste en taille M.", ""],
+          "pieges": [["Oui, je prends le métro tous les jours.", ""], ["Non merci, j'ai déjà mangé.", ""]],
+          "aide": "« Je peux vous renseigner ? » = puis-je vous aider ? « J'aimerais … » est plus poli que « je veux »."
+        },
+        {
+          "n": "B2",
+          "titre": "Le prix du manteau",
+          "lignes": [["A", "Tu as vu le prix de ce manteau ?", ""], ["B", "", ""], ["A", "Tu as raison, attendons janvier.", ""]],
+          "bonne": ["Il coûte les yeux de la tête ! Attendons les soldes.", ""],
+          "pieges": [["Il est tiré à quatre épingles.", ""], ["La cabine est occupée.", ""]],
+          "aide": "« coûter les yeux de la tête » = coûter très cher. « les soldes » = la période des prix réduits."
+        }
+      ],
+      "affirmations": [
+        ["B1", "« La pointure » se dit pour les chaussures, « la taille » pour les vêtements.", "V", "On demande : « Quelle est votre pointure ? » et « Vous faites quelle taille ? »."],
+        ["B2", "« Être tiré à quatre épingles » veut dire être mal habillé.", "F", "Cela veut dire être habillé avec beaucoup de soin."]
+      ]
+    },
+    "tech": {
+      "mots": [
+        ["B1", "le courriel", "le message envoyé par internet", "Je vous envoie un courriel demain.", "Je vous écris par internet demain."],
+        ["B1", "télécharger", "copier un fichier d'internet vers son appareil", "Il faut télécharger le formulaire.", "Il faut récupérer le formulaire sur internet."],
+        ["B1", "le mot de passe", "le code secret d'un compte", "J'ai oublié mon mot de passe.", "Je ne me souviens plus de mon code secret."],
+        ["B1", "la pièce jointe", "le fichier envoyé avec un message", "Le document est en pièce jointe.", "Le document est envoyé avec le message."],
+        ["B1", "se connecter", "entrer dans son compte", "Je n'arrive pas à me connecter.", "Je n'arrive pas à entrer dans mon compte."],
+        ["B2", "le clavardage", "au Québec : la discussion écrite en direct", "Le clavardage est ouvert le soir.", "On peut discuter par écrit le soir."],
+        ["B2", "mettre à jour", "installer la dernière version", "Pense à mettre à jour ton téléphone.", "Pense à installer la dernière version."],
+        ["B2", "le numérique", "tout ce qui touche à l'informatique et à internet", "Le numérique change nos métiers.", "L'informatique et internet changent nos métiers."],
+        ["C1", "dématérialisé", "fait entièrement en ligne, sans papier", "Le dossier est entièrement dématérialisé.", "Tout le dossier se fait en ligne."],
+        ["C1", "la fracture numérique", "l'inégalité d'accès à internet", "La fracture numérique existe partout.", "Partout, certains n'ont pas accès à internet."]
+      ],
+      "dialogues": [
+        {
+          "n": "B1",
+          "titre": "La pièce jointe",
+          "lignes": [["A", "Vous avez bien reçu mon courriel ?", ""], ["B", "", ""], ["A", "Ah, je vous le renvoie tout de suite.", ""]],
+          "bonne": ["Oui, mais je n'arrive pas à ouvrir la pièce jointe.", ""],
+          "pieges": [["Oui, le facteur passe vers midi.", ""], ["Non, mon téléphone est tout neuf.", ""]],
+          "aide": "« un courriel » = un e-mail. « la pièce jointe » = le fichier envoyé avec le message."
+        },
+        {
+          "n": "B2",
+          "titre": "Tout en ligne",
+          "lignes": [["A", "La préfecture demande tout en ligne maintenant.", ""], ["B", "", ""], ["A", "Dans ce cas, la bibliothèque peut vous aider.", ""]],
+          "bonne": ["Oui, tout est dématérialisé, mais je n'ai pas d'ordinateur.", ""],
+          "pieges": [["Oui, je télécharge souvent de la musique.", ""], ["Non, le clavardage est fermé.", ""]],
+          "aide": "« dématérialisé » = entièrement en ligne, sans papier. Un mot fréquent dans les démarches."
+        }
+      ],
+      "affirmations": [
+        ["B1", "Au Québec, on dit couramment « courriel » pour un e-mail.", "V", "Le mot est aussi recommandé en France, où l'on entend surtout « mail »."],
+        ["B2", "« Clavarder » veut dire nettoyer son clavier.", "F", "Au Québec, « clavarder » veut dire discuter par écrit en direct (clavier + bavarder)."]
+      ]
+    },
+    "business": {
+      "mots": [
+        ["B1", "le devis", "le document qui annonce le prix avant le travail", "Je vous envoie le devis demain.", "Je vous envoie le prix écrit demain."],
+        ["B1", "la facture", "le document qui demande le paiement", "La facture est à régler ce mois-ci.", "Il faut payer ce mois-ci."],
+        ["B1", "rembourser", "rendre l'argent", "Je vais vous rembourser demain.", "Je vous rends l'argent demain."],
+        ["B1", "les économies", "l'argent mis de côté", "J'ai fait des économies cette année.", "J'ai mis de l'argent de côté cette année."],
+        ["B1", "le compte", "l'endroit où la banque garde votre argent", "Je voudrais ouvrir un compte.", "Je voudrais déposer mon argent à la banque."],
+        ["B2", "joindre les deux bouts", "arriver à payer toutes ses dépenses", "Il est difficile de joindre les deux bouts.", "Il est difficile de tout payer."],
+        ["B2", "le chiffre d'affaires", "le total des ventes d'une entreprise", "Le chiffre d'affaires augmente chaque année.", "L'entreprise vend plus chaque année."],
+        ["B2", "un acompte", "une partie du prix payée d'avance", "Il faut verser un acompte.", "Il faut payer une partie d'avance."],
+        ["C1", "mettre de l'eau dans son vin", "devenir moins exigeant", "Chacun doit mettre de l'eau dans son vin.", "Chacun doit accepter de céder un peu."],
+        ["C1", "rentable", "qui rapporte plus qu'il ne coûte", "Ce projet n'est pas encore rentable.", "Ce projet coûte encore plus qu'il ne rapporte."]
+      ],
+      "dialogues": [
+        {
+          "n": "B1",
+          "titre": "À la banque",
+          "lignes": [["A", "Bonjour, que puis-je faire pour vous ?", ""], ["B", "", ""], ["A", "Très bien. Avez-vous une pièce d'identité ?", ""]],
+          "bonne": ["Bonjour, je souhaiterais ouvrir un compte.", ""],
+          "pieges": [["Bonjour, je cherche le rayon des chaussures.", ""], ["Bonjour, un café et l'addition, s'il vous plaît.", ""]],
+          "aide": "« Je souhaiterais … » est très poli, parfait dans une banque ou une administration."
+        },
+        {
+          "n": "B2",
+          "titre": "Avec un artisan",
+          "lignes": [["A", "Je peux commencer les travaux dès lundi.", ""], ["B", "", ""], ["A", "Bien sûr, je vous l'envoie par courriel ce soir.", ""]],
+          "bonne": ["Pouvez-vous me faire un devis écrit avant de commencer ?", ""],
+          "pieges": [["Pouvez-vous me dire où se trouve la gare ?", ""], ["Pouvez-vous baisser la musique, s'il vous plaît ?", ""]],
+          "aide": "« un devis » : le prix écrit, donné avant le travail. Demandez-le toujours par écrit."
+        }
+      ],
+      "affirmations": [
+        ["B2", "« Joindre les deux bouts » veut dire arriver à payer ses dépenses jusqu'à la fin du mois.", "V", "On l'entend souvent ainsi : « avoir du mal à joindre les deux bouts »."],
+        ["B1", "Un « devis » se donne après le travail, pour demander le paiement.", "F", "Le devis annonce le prix avant le travail. Le document qui demande le paiement est la facture."]
+      ]
+    },
+    "visa": {
+      "mots": [
+        ["B1", "le titre de séjour", "le document qui autorise à rester dans le pays", "Mon titre de séjour expire bientôt.", "Mon autorisation de rester se termine bientôt."],
+        ["B1", "la démarche", "ce qu'il faut faire pour obtenir un document", "Cette démarche se fait en ligne.", "On fait cette demande sur internet."],
+        ["B1", "le rendez-vous", "le moment fixé pour une rencontre", "J'ai un rendez-vous à la préfecture.", "Je suis attendu à la préfecture."],
+        ["B1", "le guichet", "le comptoir où l'on est reçu", "Présentez-vous au guichet numéro trois.", "Allez au comptoir numéro trois."],
+        ["B1", "le récépissé", "le papier qui prouve qu'un dossier est déposé", "Gardez bien ce récépissé.", "Gardez bien ce papier, il prouve votre dépôt."],
+        ["B2", "la préfecture", "en France : le bureau de l'État dans un département", "La préfecture traite les titres de séjour.", "Ce bureau de l'État s'occupe des titres de séjour."],
+        ["B2", "la pièce justificative", "un document demandé pour un dossier", "Il manque une pièce justificative.", "Il manque un document dans le dossier."],
+        ["B2", "en règle", "conforme à la loi, avec tous ses papiers", "Tous mes papiers sont en règle.", "Tous mes papiers sont valables et complets."],
+        ["C1", "le délai d'instruction", "le temps que prend l'étude d'un dossier", "Le délai d'instruction est assez long.", "L'étude du dossier prend du temps."],
+        ["C1", "sous réserve de", "à condition de", "Accord donné sous réserve de vérification.", "L'accord tient si la vérification est bonne."]
+      ],
+      "dialogues": [
+        {
+          "n": "B1",
+          "titre": "À l'accueil",
+          "lignes": [["A", "Bonjour, vous avez rendez-vous ?", ""], ["B", "", ""], ["A", "Parfait. Installez-vous, on va vous appeler.", ""]],
+          "bonne": ["Oui, à dix heures, au nom de Kamga.", ""],
+          "pieges": [["Non merci, je n'ai pas faim.", ""], ["Oui, j'aime beaucoup cette ville.", ""]],
+          "aide": "« au nom de … » : on donne son nom de famille. « Installez-vous » = asseyez-vous."
+        },
+        {
+          "n": "B2",
+          "titre": "L'entretien de visa",
+          "lignes": [["A", "Pourquoi avez-vous choisi la France pour vos études ?", ""], ["B", "", ""], ["A", "Et que comptez-vous faire après votre diplôme ?", ""]],
+          "bonne": ["Parce que la formation que je vise y est reconnue.", ""],
+          "pieges": [["Parce que mon cousin aime le football.", ""], ["Parce qu'il fait froid en hiver.", ""]],
+          "aide": "Une réponse d'entretien : courte, précise, liée à votre projet. « viser une formation » = vouloir la suivre."
+        }
+      ],
+      "affirmations": [
+        ["B1", "Un « récépissé » est un papier qui prouve qu'on a déposé son dossier.", "V", "Il faut le garder précieusement jusqu'à la réponse."],
+        ["B2", "Dans une administration française, on tutoie l'agent pour être aimable.", "F", "On vouvoie toujours : « Bonjour Madame », « Bonjour Monsieur », « s'il vous plaît »."]
+      ]
+    },
+    "logement": {
+      "mots": [
+        ["B1", "le loyer", "l'argent payé chaque mois pour un logement", "Le loyer se paie en début de mois.", "On paie le logement au début du mois."],
+        ["B1", "le bail", "le contrat de location", "Nous signons le bail demain.", "Nous signons le contrat du logement demain."],
+        ["B1", "le dépôt de garantie", "la somme versée à l'entrée et rendue à la sortie", "Le dépôt de garantie est rendu à la sortie.", "On récupère cette somme en quittant le logement."],
+        ["B1", "le locataire", "la personne qui loue un logement", "Le locataire paie le loyer.", "Celui qui habite le logement paie chaque mois."],
+        ["B1", "les charges", "les frais en plus du loyer (eau, entretien…)", "Les charges sont comprises.", "L'eau et l'entretien sont dans le prix."],
+        ["B2", "le garant", "la personne qui s'engage à payer si le locataire ne paie pas", "Le propriétaire demande un garant.", "Le propriétaire veut quelqu'un qui s'engage pour vous."],
+        ["B2", "l'état des lieux", "le document qui décrit le logement à l'entrée et à la sortie", "On fait l'état des lieux samedi.", "On vérifie le logement ensemble samedi."],
+        ["B2", "la colocation", "le fait de partager un logement à plusieurs", "La colocation coûte moins cher.", "Partager un logement coûte moins cher."],
+        ["C1", "le préavis", "le délai à respecter avant de quitter le logement", "Je dois donner mon préavis.", "Je dois prévenir à l'avance de mon départ."],
+        ["C1", "un quatre et demie", "au Québec : un logement de deux chambres, salon et cuisine", "Nous louons un quatre et demie.", "Nous louons un logement de deux chambres."]
+      ],
+      "dialogues": [
+        {
+          "n": "B1",
+          "titre": "L'annonce du studio",
+          "lignes": [["A", "Bonjour, j'appelle pour l'annonce du studio.", ""], ["B", "", ""], ["A", "Demain à dix-sept heures, cela me convient.", ""]],
+          "bonne": ["Bonjour ! Il est toujours libre. Voulez-vous le visiter ?", ""],
+          "pieges": [["Bonjour ! Le train part dans dix minutes.", ""], ["Bonjour ! Je vous conseille le plat du jour.", ""]],
+          "aide": "« l'annonce » = le texte qui propose le logement. « Cela me convient » = c'est bon pour moi."
+        },
+        {
+          "n": "B2",
+          "titre": "Le dossier",
+          "lignes": [["A", "Le studio me plaît. Que faut-il pour le dossier ?", ""], ["B", "", ""], ["A", "Très bien, je vous envoie tout cela demain.", ""]],
+          "bonne": ["Vos justificatifs de revenus et un garant.", ""],
+          "pieges": [["Vos chaussures et un parapluie.", ""], ["Un billet de train et une valise.", ""]],
+          "aide": "« un garant » : la personne qui s'engage à payer si vous ne pouvez pas. « les revenus » = l'argent que l'on gagne."
+        }
+      ],
+      "affirmations": [
+        ["B2", "« Le garant » est la personne qui paie si le locataire ne peut pas payer.", "V", "On dit aussi qu'elle « se porte caution »."],
+        ["C1", "Au Québec, « un trois et demie » est un logement de trois chambres et demie.", "F", "C'est un logement d'une chambre, avec salon et cuisine ; la « demie » est la salle de bain."]
+      ]
+    },
+    "travail": {
+      "mots": [
+        ["B1", "l'entretien", "la rencontre avec un employeur", "J'ai un entretien lundi matin.", "Je rencontre un employeur lundi matin."],
+        ["B1", "le CV", "le document qui résume le parcours", "Mon CV tient sur une page.", "Mon parcours est résumé sur une page."],
+        ["B1", "postuler", "proposer sa candidature", "Je vais postuler à cette offre.", "Je vais demander cet emploi."],
+        ["B1", "l'embauche", "le fait d'engager quelqu'un", "L'embauche se fait en septembre.", "L'entreprise engage en septembre."],
+        ["B1", "le collègue", "la personne avec qui l'on travaille", "Mon collègue m'explique tout.", "Celui qui travaille avec moi m'explique tout."],
+        ["B2", "la période d'essai", "le temps où l'on peut encore se séparer facilement", "La période d'essai dure quelques mois.", "Les premiers mois servent à se tester."],
+        ["B2", "la lettre de motivation", "la lettre qui explique pourquoi on veut le poste", "Ma lettre de motivation est prête.", "J'ai écrit pourquoi je veux ce poste."],
+        ["B2", "le salaire brut", "le salaire avant les retenues", "Le salaire brut figure sur le contrat.", "Le contrat indique le salaire avant retenues."],
+        ["C1", "les atouts", "les qualités qui donnent un avantage", "Parlez de vos atouts avec assurance.", "Parlez de vos points forts avec confiance."],
+        ["C1", "polyvalent", "capable de faire plusieurs tâches différentes", "Nous cherchons un profil polyvalent.", "Nous cherchons quelqu'un qui sait tout faire."]
+      ],
+      "dialogues": [
+        {
+          "n": "B1",
+          "titre": "Premier jour de travail",
+          "lignes": [["A", "Bienvenue ! Je suis Mme Morel, votre responsable.", ""], ["B", "", ""], ["A", "Suivez-moi, je vous présente l'équipe.", ""]],
+          "bonne": ["Bonjour Madame Morel, enchanté de vous rencontrer.", ""],
+          "pieges": [["Salut, à demain !", ""], ["Bonjour, je voudrais une baguette.", ""]],
+          "aide": "Au travail, on vouvoie d'abord. « Enchanté » (ou « enchantée ») se dit à la première rencontre."
+        },
+        {
+          "n": "B2",
+          "titre": "Entretien d'embauche",
+          "lignes": [["A", "Quels sont vos principaux atouts pour ce poste ?", ""], ["B", "", ""], ["A", "Pouvez-vous me donner un exemple précis ?", ""]],
+          "bonne": ["Je suis rigoureux, polyvalent, et j'apprends vite.", ""],
+          "pieges": [["Je suis né un mardi, à Douala.", ""], ["J'aimerais un café sans sucre.", ""]],
+          "aide": "« vos atouts » = vos points forts. Donnez trois qualités, puis un exemple vécu."
+        }
+      ],
+      "affirmations": [
+        ["B2", "Le salaire « brut » est celui que l'on reçoit vraiment sur son compte.", "F", "On reçoit le salaire « net », plus bas que le brut, car des cotisations sont retenues."],
+        ["B1", "On dit « postuler à une offre » pour proposer sa candidature.", "V", "On dit aussi « candidater »."]
+      ]
+    },
+    "universite": {
+      "mots": [
+        ["B1", "l'inscription", "le fait de s'enregistrer dans une école", "L'inscription se fait en ligne.", "On s'enregistre sur internet."],
+        ["B1", "le partiel", "l'examen de milieu ou de fin de semestre", "J'ai un partiel vendredi.", "J'ai un examen vendredi."],
+        ["B1", "l'amphi", "la grande salle de cours (amphithéâtre)", "Le cours a lieu en amphi.", "Le cours se passe dans la grande salle."],
+        ["B1", "la bourse", "l'aide en argent pour étudier", "J'ai obtenu une bourse d'études.", "Je reçois une aide pour étudier."],
+        ["B1", "réviser", "revoir ses cours avant un examen", "Je dois réviser ce week-end.", "Je dois revoir mes cours ce week-end."],
+        ["B2", "le relevé de notes", "le document qui liste les notes", "Il me faut mon relevé de notes.", "J'ai besoin du document de mes résultats."],
+        ["B2", "valider", "réussir une matière ou une année", "Elle veut valider son semestre.", "Elle veut réussir son semestre."],
+        ["B2", "le mémoire", "le long travail écrit de fin d'études", "Je rédige mon mémoire de master.", "J'écris mon grand travail de fin d'études."],
+        ["C1", "le cursus", "le parcours d'études", "Ce cursus dure trois ans.", "Ce parcours d'études dure trois ans."],
+        ["C1", "l'équivalence", "la reconnaissance d'un diplôme étranger", "J'ai demandé une équivalence de diplôme.", "J'ai demandé que mon diplôme soit reconnu."]
+      ],
+      "dialogues": [
+        {
+          "n": "B1",
+          "titre": "Au secrétariat",
+          "lignes": [["A", "Bonjour, je viens pour mon inscription.", ""], ["B", "", ""], ["A", "Oui, le voici, avec mon passeport.", ""]],
+          "bonne": ["Bonjour. Avez-vous votre relevé de notes ?", ""],
+          "pieges": [["Bonjour. Le restaurant ouvre à midi.", ""], ["Bonjour. Vous préférez le thé ou le café ?", ""]],
+          "aide": "« le relevé de notes » : le document officiel de vos résultats. On le demande à chaque inscription."
+        },
+        {
+          "n": "B1",
+          "titre": "Entre étudiants",
+          "lignes": [["A", "Salut, tu es en première année aussi ?", ""], ["B", "", ""], ["A", "Pareil ! On révise ensemble pour les partiels ?", ""]],
+          "bonne": ["Oui, en informatique. Et toi ?", ""],
+          "pieges": [["Non, la bibliothèque ferme à vingt heures.", ""], ["Oui, j'ai acheté ce sac hier.", ""]],
+          "aide": "Entre étudiants, on se tutoie tout de suite. « les partiels » = les examens du semestre."
+        }
+      ],
+      "affirmations": [
+        ["B1", "Entre étudiants, en France, on se tutoie dès la première rencontre.", "V", "On vouvoie les professeurs et le personnel de l'université."],
+        ["C1", "Une « équivalence » est une réduction sur les frais d'inscription.", "F", "C'est la reconnaissance d'un diplôme obtenu dans un autre pays."]
+      ]
+    },
+    "quotidien": {
+      "mots": [
+        ["B1", "la correspondance", "le changement de train ou de métro", "J'ai une correspondance à Lyon.", "Je change de train à Lyon."],
+        ["B1", "composter", "valider son billet avant de monter", "N'oubliez pas de composter votre billet.", "Validez votre billet avant de monter."],
+        ["B1", "l'ordonnance", "le papier du médecin pour obtenir des médicaments", "Il faut une ordonnance du médecin.", "Il faut le papier du médecin."],
+        ["B1", "la mutuelle", "l'assurance qui complète le remboursement des soins", "Ma mutuelle rembourse les lunettes.", "Mon assurance paie une partie des lunettes."],
+        ["B1", "faire la queue", "attendre son tour, en file", "Il faut faire la queue dehors.", "Il faut attendre son tour dehors."],
+        ["B2", "magasiner", "au Québec : faire les magasins", "On va magasiner samedi matin.", "On va faire les magasins samedi matin."],
+        ["B2", "septante", "en Belgique et en Suisse : soixante-dix", "Mon grand-père a septante ans.", "Mon grand-père a soixante-dix ans."],
+        ["B2", "la fin de semaine", "au Québec : le samedi et le dimanche", "Bonne fin de semaine à tous !", "Bon samedi et bon dimanche à tous !"],
+        ["C1", "poser un lapin", "ne pas venir à un rendez-vous, sans prévenir", "Il vient de me poser un lapin.", "Il n'est pas venu et ne m'a pas prévenu."],
+        ["C1", "tomber des cordes", "pleuvoir très fort", "Prends un parapluie, il va tomber des cordes.", "Prends un parapluie, il va pleuvoir très fort."]
+      ],
+      "dialogues": [
+        {
+          "n": "B1",
+          "titre": "À la gare",
+          "lignes": [["A", "Excusez-moi, ce train va bien à Lyon ?", ""], ["B", "", ""], ["A", "Merci beaucoup, bonne journée !", ""]],
+          "bonne": ["Non, pour Lyon, c'est le quai numéro deux.", ""],
+          "pieges": [["Non, je préfère le poulet au poisson.", ""], ["Oui, ma sœur habite à Douala.", ""]],
+          "aide": "« le quai » : l'endroit où l'on attend le train. « va bien à » = va effectivement à."
+        },
+        {
+          "n": "B2",
+          "titre": "Chez le médecin",
+          "lignes": [["A", "Bonjour. Qu'est-ce qui vous amène ?", ""], ["B", "", ""], ["A", "Je vais vous examiner. Vous avez votre carte Vitale ?", ""]],
+          "bonne": ["J'ai de la fièvre et mal à la gorge depuis deux jours.", ""],
+          "pieges": [["Je suis venu en bus, ligne douze.", ""], ["J'aimerais magasiner cet après-midi.", ""]],
+          "aide": "« Qu'est-ce qui vous amène ? » = pourquoi venez-vous ? « la carte Vitale » est la carte de l'assurance maladie en France."
+        }
+      ],
+      "affirmations": [
+        ["B2", "En Belgique, quatre-vingt-dix se dit « nonante ».", "V", "Et soixante-dix se dit « septante »."],
+        ["C1", "« Poser un lapin » veut dire offrir un cadeau.", "F", "Cela veut dire ne pas venir à un rendez-vous, sans prévenir."]
+      ]
+    }
+  }
+}

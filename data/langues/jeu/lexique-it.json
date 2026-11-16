@@ -1,0 +1,545 @@
+{
+  "langue": "it",
+  "themes": {
+    "sport": {
+      "mots": [
+        ["A1", "il pallone", "le ballon", "Il pallone è nuovo.", "Le ballon est neuf."],
+        ["A1", "la squadra", "l'équipe", "La mia squadra gioca oggi.", "Mon équipe joue aujourd'hui."],
+        ["A1", "giocare", "jouer", "Voglio giocare a calcio.", "Je veux jouer au football."],
+        ["A1", "il gol", "le but", "Che bel gol!", "Quel beau but !"],
+        ["A1", "il giocatore", "le joueur", "Il giocatore corre molto veloce.", "Le joueur court très vite."],
+        ["A2", "vincere", "gagner", "Vogliamo vincere la partita.", "Nous voulons gagner le match."],
+        ["A2", "la partita", "le match", "La partita comincia alle otto.", "Le match commence à huit heures."],
+        ["A2", "l'allenatore", "l'entraîneur", "L'allenatore è molto severo.", "L'entraîneur est très sévère."],
+        ["B1", "l'arbitro", "l'arbitre", "L'arbitro mostra il cartellino rosso.", "L'arbitre montre le carton rouge."],
+        ["B1", "il pareggio", "le match nul", "La partita è finita in pareggio.", "Le match s'est terminé sur un nul."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Tu aimes le football ?",
+          "lignes": [["A", "Ciao! Ti piace il calcio?", "Salut ! Tu aimes le football ?"], ["B", "", ""], ["A", "Bravo! Vieni all'allenamento con noi.", "Bravo ! Viens à l'entraînement avec nous."]],
+          "bonne": ["Sì, gioco ogni sabato.", "Oui, je joue tous les samedis."],
+          "pieges": [["Vengo dal Camerun.", "Je viens du Cameroun."], ["Il pallone è sotto il tavolo.", "Le ballon est sous la table."]],
+          "aide": "« Ti piace … ? » = tu aimes … ? On peut répondre « Sì, mi piace », ou dire ce qu'on fait, comme ici."
+        },
+        {
+          "n": "A2",
+          "titre": "Le match d'hier",
+          "lignes": [["A", "Hai visto la partita ieri sera?", "Tu as vu le match hier soir ?"], ["B", "", ""], ["A", "Lo so, che gol all'ultimo minuto!", "Je sais, quel but à la dernière minute !"]],
+          "bonne": ["Sì! Abbiamo vinto due a uno.", "Oui ! On a gagné deux à un."],
+          "pieges": [["Domani compro i biglietti.", "Demain, j'achète les billets."], ["Mio fratello è un bravo allenatore.", "Mon frère est un bon entraîneur."]],
+          "aide": "Le score se dit « due a uno » (deux à un). « Abbiamo vinto » = nous avons gagné."
+        }
+      ],
+      "affirmations": [
+        ["A1", "En italien, le football s'appelle « il calcio ».", "V", "« calcio » veut dire aussi « coup de pied »."],
+        ["B1", "« un pareggio » est une victoire.", "F", "« un pareggio » est un match nul : aucune équipe ne gagne."]
+      ]
+    },
+    "musique": {
+      "mots": [
+        ["A1", "la canzone", "la chanson", "Questa canzone è bellissima.", "Cette chanson est magnifique."],
+        ["A1", "cantare", "chanter", "Mi piace cantare.", "J'aime chanter."],
+        ["A1", "ascoltare", "écouter", "Voglio ascoltare la musica.", "Je veux écouter de la musique."],
+        ["A1", "la voce", "la voix", "Mia sorella ha una bella voce.", "Ma sœur a une belle voix."],
+        ["A1", "ballare", "danser", "Stasera voglio ballare.", "Ce soir, je veux danser."],
+        ["A2", "il concerto", "le concert", "Il concerto comincia alle nove.", "Le concert commence à neuf heures."],
+        ["A2", "il cantante", "le chanteur", "Il cantante viene da Roma.", "Le chanteur vient de Rome."],
+        ["A2", "forte", "fort", "La musica è troppo forte.", "La musique est trop forte."],
+        ["B1", "il testo", "les paroles (d'une chanson)", "Conosco il testo a memoria.", "Je connais les paroles par cœur."],
+        ["B1", "il ritornello", "le refrain", "Il ritornello resta in testa.", "Le refrain reste dans la tête."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Quelle musique ?",
+          "lignes": [["A", "Che musica ti piace?", "Quelle musique aimes-tu ?"], ["B", "", ""], ["A", "Anche a me! Conosci qualche canzone italiana?", "Moi aussi ! Tu connais quelques chansons italiennes ?"]],
+          "bonne": ["Mi piace l'afrobeat.", "J'aime l'afrobeat."],
+          "pieges": [["Il concerto è venerdì.", "Le concert est vendredi."], ["Sì, ballo ogni giorno.", "Oui, je danse tous les jours."]],
+          "aide": "« Mi piace … » = j'aime … « Anche a me » = moi aussi."
+        },
+        {
+          "n": "A2",
+          "titre": "Le concert de samedi",
+          "lignes": [["A", "Vieni al concerto sabato?", "Tu viens au concert samedi ?"], ["B", "", ""], ["A", "Compralo online, costa meno.", "Achète-le en ligne, il coûte moins cher."]],
+          "bonne": ["Mi piacerebbe, ma non ho ancora il biglietto.", "J'aimerais bien, mais je n'ai pas encore le billet."],
+          "pieges": [["Mia sorella canta in tre lingue.", "Ma sœur chante en trois langues."], ["Suono la chitarra da due anni.", "Je joue de la guitare depuis deux ans."]],
+          "aide": "« Mi piacerebbe » = j'aimerais bien. « non … ancora » = pas encore."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« Mi piace la musica » veut dire « j'aime la musique ».", "V", "Mot à mot : « la musique me plaît »."],
+        ["A2", "En italien, « suonare » se dit pour jouer d'un instrument.", "V", "« Suono la chitarra » = je joue de la guitare. Pour un sport ou un jeu, on dit « giocare »."]
+      ]
+    },
+    "mangas": {
+      "mots": [
+        ["A1", "l'eroe", "le héros", "L'eroe salva la città.", "Le héros sauve la ville."],
+        ["A1", "disegnare", "dessiner", "Mi piace disegnare.", "J'aime dessiner."],
+        ["A1", "la storia", "l'histoire", "La storia è molto bella.", "L'histoire est très belle."],
+        ["A1", "il disegno", "le dessin", "Questo disegno è bellissimo.", "Ce dessin est magnifique."],
+        ["A1", "leggere", "lire", "Voglio leggere questo manga.", "Je veux lire ce manga."],
+        ["A2", "l'episodio", "l'épisode", "Il nuovo episodio esce venerdì.", "Le nouvel épisode sort vendredi."],
+        ["A2", "il combattimento", "le combat", "Il combattimento dura tre episodi.", "Le combat dure trois épisodes."],
+        ["A2", "coraggioso", "courageux", "Il mio eroe è molto coraggioso.", "Mon héros est très courageux."],
+        ["B1", "il cattivo", "le méchant", "Il cattivo vuole distruggere la città.", "Le méchant veut détruire la ville."],
+        ["B1", "il potere", "le pouvoir", "Ogni eroe ha un potere speciale.", "Chaque héros a un pouvoir particulier."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "L'animé du moment",
+          "lignes": [["A", "Che anime guardi adesso?", "Quel animé regardes-tu en ce moment ?"], ["B", "", ""], ["A", "Wow, è lungo! A che episodio sei?", "Oh, il est long ! Tu en es à quel épisode ?"]],
+          "bonne": ["Adesso guardo One Piece.", "En ce moment, je regarde One Piece."],
+          "pieges": [["L'eroe è molto coraggioso.", "Le héros est très courageux."], ["Disegno ogni sera.", "Je dessine tous les soirs."]],
+          "aide": "« adesso » = maintenant, en ce moment. « guardare » = regarder."
+        },
+        {
+          "n": "A2",
+          "titre": "Le personnage préféré",
+          "lignes": [["A", "Chi è il tuo personaggio preferito?", "Quel est ton personnage préféré ?"], ["B", "", ""], ["A", "È vero, è coraggioso e divertente.", "C'est vrai, il est courageux et drôle."]],
+          "bonne": ["Luffy, perché non si arrende mai.", "Luffy, parce qu'il n'abandonne jamais."],
+          "pieges": [["L'episodio dura venti minuti.", "L'épisode dure vingt minutes."], ["Ho comprato il manga ieri.", "J'ai acheté le manga hier."]],
+          "aide": "« perché » veut dire à la fois « pourquoi » et « parce que ». « arrendersi » = abandonner."
+        }
+      ],
+      "affirmations": [
+        ["A2", "En italien, « perché » veut dire à la fois « pourquoi » et « parce que ».", "V", "« Perché studi? — Perché mi piace. »"],
+        ["A1", "« il mio personaggio preferito » veut dire « mon personnage préféré ».", "V", "« preferito » = préféré."]
+      ]
+    },
+    "series": {
+      "mots": [
+        ["A1", "il film", "le film", "Il film comincia alle otto.", "Le film commence à huit heures."],
+        ["A1", "guardare", "regarder", "Vogliamo guardare una serie.", "Nous voulons regarder une série."],
+        ["A1", "divertente", "drôle, amusant", "Questa serie è molto divertente.", "Cette série est très drôle."],
+        ["A1", "il cinema", "le cinéma", "Stasera andiamo al cinema.", "Ce soir, nous allons au cinéma."],
+        ["A1", "l'attore", "l'acteur", "L'attore è molto famoso.", "L'acteur est très célèbre."],
+        ["A2", "la stagione", "la saison (d'une série)", "La seconda stagione è migliore.", "La deuxième saison est meilleure."],
+        ["A2", "i sottotitoli", "les sous-titres", "Guardo i film con i sottotitoli.", "Je regarde les films avec les sous-titres."],
+        ["A2", "la puntata", "l'épisode (à la télévision)", "L'ultima puntata è stata bellissima.", "Le dernier épisode était magnifique."],
+        ["B1", "la trama", "l'intrigue", "La trama è abbastanza complicata.", "L'intrigue est assez compliquée."],
+        ["B1", "il finale", "la fin", "Il finale mi ha sorpreso.", "La fin m'a surpris."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Une soirée film",
+          "lignes": [["A", "Sei libero stasera?", "Tu es libre ce soir ?"], ["B", "", ""], ["A", "Buona idea! Porto i popcorn.", "Bonne idée ! J'apporte le pop-corn."]],
+          "bonne": ["Sì. Guardiamo un film?", "Oui. On regarde un film ?"],
+          "pieges": [["La stagione ha dieci puntate.", "La saison a dix épisodes."], ["Mi chiamo Paul e vengo da Douala.", "Je m'appelle Paul et je viens de Douala."]],
+          "aide": "« Guardiamo … ? » = on regarde … ? C'est la manière simple de proposer."
+        },
+        {
+          "n": "A2",
+          "titre": "Ton avis sur la série",
+          "lignes": [["A", "Cosa pensi della nuova serie?", "Que penses-tu de la nouvelle série ?"], ["B", "", ""], ["A", "Sì, la prima stagione era migliore.", "Oui, la première saison était meilleure."]],
+          "bonne": ["È bella, ma un po' lunga.", "Elle est bien, mais un peu longue."],
+          "pieges": [["Sabato vado al cinema.", "Samedi, je vais au cinéma."], ["L'attrice abita a Milano.", "L'actrice habite à Milan."]],
+          "aide": "« Cosa pensi di … ? » = que penses-tu de … ? « un po' » = un peu."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« Andiamo al cinema » veut dire « allons au cinéma ».", "V", "« andiamo » = nous allons, ou « allons-y »."],
+        ["A2", "En Italie, la plupart des films étrangers passent doublés en italien.", "V", "Le doublage (« il doppiaggio ») est une tradition du pays."]
+      ]
+    },
+    "debats": {
+      "mots": [
+        ["A1", "l'opinione", "l'avis", "Questa è la mia opinione.", "C'est mon avis."],
+        ["A1", "giusto", "juste, correct", "Sì, è giusto.", "Oui, c'est juste."],
+        ["A1", "sbagliato", "faux", "Secondo me è sbagliato.", "À mon avis, c'est faux."],
+        ["A1", "la domanda", "la question", "Ho una domanda.", "J'ai une question."],
+        ["A1", "le notizie", "les informations", "Guardo le notizie ogni mattina.", "Je regarde les informations chaque matin."],
+        ["A2", "credere", "croire", "Non ci posso credere!", "Je n'arrive pas à y croire !"],
+        ["A2", "il motivo", "la raison", "Qual è il motivo?", "Quelle est la raison ?"],
+        ["A2", "d'accordo", "d'accord", "Non sono d'accordo con te.", "Je ne suis pas d'accord avec toi."],
+        ["B1", "convincere", "convaincre", "Prima mi devi convincere.", "Tu dois d'abord me convaincre."],
+        ["B1", "la differenza", "la différence", "La differenza è molto grande.", "La différence est très grande."]
+      ],
+      "dialogues": [
+        {
+          "n": "A2",
+          "titre": "Pas d'accord",
+          "lignes": [["A", "Secondo me i social sono pericolosi.", "À mon avis, les réseaux sociaux sont dangereux."], ["B", "", ""], ["A", "Perché? Spiegami.", "Pourquoi ? Explique-moi."]],
+          "bonne": ["Non sono d'accordo.", "Je ne suis pas d'accord."],
+          "pieges": [["Non ho il telefono con me.", "Je n'ai pas mon téléphone sur moi."], ["Il telegiornale comincia alle otto.", "Le journal télévisé commence à huit heures."]],
+          "aide": "« Non sono d'accordo » = je ne suis pas d'accord. « Secondo me » = à mon avis."
+        },
+        {
+          "n": "B1",
+          "titre": "Une année à l'étranger",
+          "lignes": [["A", "Tutti gli studenti dovrebbero studiare un anno all'estero?", "Tous les étudiants devraient-ils étudier un an à l'étranger ?"], ["B", "", ""], ["A", "È vero, ma costa anche tanto.", "C'est vrai, mais ça coûte aussi cher."]],
+          "bonne": ["Secondo me sì, perché si impara molto.", "À mon avis oui, parce qu'on apprend beaucoup."],
+          "pieges": [["L'anno scorso ero malato.", "L'année dernière, j'étais malade."], ["La differenza non è grande.", "La différence n'est pas grande."]],
+          "aide": "« Secondo me » = à mon avis. « all'estero » = à l'étranger."
+        }
+      ],
+      "affirmations": [
+        ["A2", "« Secondo me » veut dire « à mon avis ».", "V", "Mot à mot : « selon moi »."],
+        ["A1", "« Hai ragione » veut dire « tu as tort ».", "F", "« Hai ragione » = tu as raison. « Tu as tort » se dit « Hai torto »."]
+      ]
+    },
+    "cuisine": {
+      "mots": [
+        ["A1", "il pane", "le pain", "Il pane è ancora caldo.", "Le pain est encore chaud."],
+        ["A1", "cucinare", "cuisiner", "Mi piace cucinare.", "J'aime cuisiner."],
+        ["A1", "buono", "bon", "Questo piatto è molto buono.", "Ce plat est très bon."],
+        ["A1", "l'acqua", "l'eau", "Vorrei un po' d'acqua.", "Je voudrais un peu d'eau."],
+        ["A1", "il riso", "le riz", "Il riso è pronto.", "Le riz est prêt."],
+        ["A2", "la ricetta", "la recette", "La ricetta è molto semplice.", "La recette est très simple."],
+        ["A2", "tagliare", "couper", "Devi tagliare le cipolle.", "Tu dois couper les oignons."],
+        ["A2", "piccante", "épicé, piquant", "La salsa è molto piccante.", "La sauce est très épicée."],
+        ["B1", "l'ingrediente", "l'ingrédient", "L'ingrediente segreto è la pazienza.", "L'ingrédient secret, c'est la patience."],
+        ["B1", "assaggiare", "goûter", "Devi assaggiare questo piatto!", "Tu dois goûter ce plat !"]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Au restaurant",
+          "lignes": [["A", "Buongiorno! Cosa desidera mangiare?", "Bonjour ! Que désirez-vous manger ?"], ["B", "", ""], ["A", "Certo. E da bere?", "Bien sûr. Et comme boisson ?"]],
+          "bonne": ["Vorrei pollo con riso, per favore.", "Je voudrais du poulet avec du riz, s'il vous plaît."],
+          "pieges": [["Cucino ogni domenica.", "Je cuisine tous les dimanches."], ["Il pane costa due euro.", "Le pain coûte deux euros."]],
+          "aide": "« Vorrei …, per favore » est la formule polie pour commander."
+        },
+        {
+          "n": "A2",
+          "titre": "Chez des amis",
+          "lignes": [["A", "Ti piace il piatto?", "Tu aimes le plat ?"], ["B", "", ""], ["A", "È ndolé, un piatto del Camerun.", "C'est du ndolé, un plat du Cameroun."]],
+          "bonne": ["Sì, è buonissimo. Che cos'è?", "Oui, c'est très bon. Qu'est-ce que c'est ?"],
+          "pieges": [["Sto tagliando i pomodori.", "Je suis en train de couper les tomates."], ["No, non ho sete.", "Non, je n'ai pas soif."]],
+          "aide": "« buonissimo » = très bon. « Che cos'è? » = qu'est-ce que c'est ?"
+        }
+      ],
+      "affirmations": [
+        ["A1", "« Vorrei » veut dire « je voudrais ».", "V", "C'est plus poli que « voglio » (je veux)."],
+        ["A2", "En italien, « caldo » veut dire « froid ».", "F", "« caldo » veut dire chaud. Froid se dit « freddo »."]
+      ]
+    },
+    "jeux": {
+      "mots": [
+        ["A1", "il gioco", "le jeu", "Questo gioco è difficile.", "Ce jeu est difficile."],
+        ["A1", "il livello", "le niveau", "Sono all'ultimo livello.", "Je suis au dernier niveau."],
+        ["A1", "perdere", "perdre", "Non voglio perdere.", "Je ne veux pas perdre."],
+        ["A1", "veloce", "rapide", "Devi essere veloce.", "Tu dois être rapide."],
+        ["A1", "il punto", "le point", "Hai un punto in più.", "Tu as un point de plus."],
+        ["A2", "l'avversario", "l'adversaire", "Il mio avversario gioca bene.", "Mon adversaire joue bien."],
+        ["A2", "la sfida", "le défi", "Questa è una vera sfida.", "C'est un vrai défi."],
+        ["A2", "insieme", "ensemble", "Giochiamo insieme ogni sera.", "Nous jouons ensemble tous les soirs."],
+        ["B1", "arrendersi", "abandonner, se rendre", "Non bisogna mai arrendersi.", "Il ne faut jamais abandonner."],
+        ["B1", "il vincitore", "le vainqueur", "Il vincitore riceve un premio.", "Le vainqueur reçoit un prix."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Une partie ce soir",
+          "lignes": [["A", "Giochi con noi stasera?", "Tu joues avec nous ce soir ?"], ["B", "", ""], ["A", "Alle nove. Ti mando il link.", "À neuf heures. Je t'envoie le lien."]],
+          "bonne": ["Certo! A che ora?", "Bien sûr ! À quelle heure ?"],
+          "pieges": [["Il mio telefono è nuovo.", "Mon téléphone est neuf."], ["Ieri ho perso.", "Hier, j'ai perdu."]],
+          "aide": "« A che ora? » = à quelle heure ? On répond « alle nove » (à neuf heures)."
+        },
+        {
+          "n": "A2",
+          "titre": "Encore perdu",
+          "lignes": [["A", "Oh no, abbiamo perso di nuovo!", "Oh non, on a encore perdu !"], ["B", "", ""], ["A", "Va bene, ma questa volta comincio io.", "D'accord, mais cette fois c'est moi qui commence."]],
+          "bonne": ["Non importa, proviamo ancora una volta.", "Ce n'est pas grave, essayons encore une fois."],
+          "pieges": [["Il gioco costa venti euro.", "Le jeu coûte vingt euros."], ["Ho tre fratelli.", "J'ai trois frères."]],
+          "aide": "« ancora una volta » = encore une fois. « di nuovo » = de nouveau."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« Ho vinto » veut dire « j'ai perdu ».", "F", "« Ho vinto » = j'ai gagné. « J'ai perdu » se dit « Ho perso »."],
+        ["A2", "« Giochiamo insieme » veut dire « jouons ensemble ».", "V", "« insieme » = ensemble."]
+      ]
+    },
+    "mode": {
+      "mots": [
+        ["A1", "il vestito", "la robe, le vêtement", "Questo vestito è molto bello.", "Cette robe est très belle."],
+        ["A1", "le scarpe", "les chaussures", "Le scarpe sono troppo piccole.", "Les chaussures sont trop petites."],
+        ["A1", "il colore", "la couleur", "Mi piace questo colore.", "J'aime cette couleur."],
+        ["A1", "caro", "cher", "Questo cappotto è troppo caro.", "Ce manteau est trop cher."],
+        ["A1", "la giacca", "la veste", "La giacca è nera.", "La veste est noire."],
+        ["A2", "la taglia", "la taille (de vêtement)", "Che taglia porta?", "Quelle taille faites-vous ?"],
+        ["A2", "provare", "essayer", "Posso provare questo vestito?", "Puis-je essayer cette robe ?"],
+        ["A2", "indossare", "porter (un vêtement)", "Cosa vuoi indossare stasera?", "Que veux-tu porter ce soir ?"],
+        ["B1", "il parrucchiere", "le coiffeur", "Domani vado dal parrucchiere.", "Demain, je vais chez le coiffeur."],
+        ["B1", "di moda", "à la mode", "Questa giacca è molto di moda.", "Cette veste est très à la mode."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Au magasin",
+          "lignes": [["A", "Posso aiutarLa?", "Puis-je vous aider ?"], ["B", "", ""], ["A", "Le giacche sono qui davanti.", "Les vestes sont ici, devant."]],
+          "bonne": ["Sì, cerco una giacca nera.", "Oui, je cherche une veste noire."],
+          "pieges": [["Questo colore è bello.", "Cette couleur est belle."], ["Mia sorella è parrucchiera.", "Ma sœur est coiffeuse."]],
+          "aide": "« Cerco … » = je cherche… Le vendeur vouvoie : « aiutarLa » est la forme polie (avec « La » en majuscule)."
+        },
+        {
+          "n": "A2",
+          "titre": "Dans la cabine",
+          "lignes": [["A", "Come vanno i pantaloni?", "Comment va le pantalon ?"], ["B", "", ""], ["A", "Un momento, controllo.", "Un instant, je vérifie."]],
+          "bonne": ["Sono troppo piccoli. Ha una taglia più grande?", "Il est trop petit. Avez-vous une taille au-dessus ?"],
+          "pieges": [["Pago con la carta.", "Je paie par carte."], ["Il parrucchiere è chiuso oggi.", "Le coiffeur est fermé aujourd'hui."]],
+          "aide": "« i pantaloni » est au pluriel : « sono troppo piccoli ». « una taglia più grande » = une taille au-dessus."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« caro » se dit d'un prix élevé et aussi d'une personne qu'on aime.", "V", "Comme en français : « è troppo caro » (c'est trop cher) et « caro amico » (cher ami)."],
+        ["A2", "En italien, « i pantaloni » (le pantalon) est au pluriel.", "V", "On dit « i pantaloni sono nuovi »."]
+      ]
+    },
+    "tech": {
+      "mots": [
+        ["A1", "il telefono", "le téléphone", "Il mio telefono è rotto.", "Mon téléphone est cassé."],
+        ["A1", "il caricatore", "le chargeur", "Dov'è il mio caricatore?", "Où est mon chargeur ?"],
+        ["A1", "mandare", "envoyer", "Mi puoi mandare la foto?", "Peux-tu m'envoyer la photo ?"],
+        ["A1", "lento", "lent", "Oggi internet è molto lento.", "Aujourd'hui, l'internet est très lent."],
+        ["A1", "il messaggio", "le message", "Ti scrivo un messaggio.", "Je t'écris un message."],
+        ["A2", "la batteria", "la batterie", "La batteria è quasi scarica.", "La batterie est presque vide."],
+        ["A2", "scaricare", "télécharger", "Devi scaricare l'app.", "Tu dois télécharger l'application."],
+        ["A2", "lo schermo", "l'écran", "Lo schermo è troppo scuro.", "L'écran est trop sombre."],
+        ["B1", "l'aggiornamento", "la mise à jour", "C'è un nuovo aggiornamento.", "Il y a une nouvelle mise à jour."],
+        ["B1", "l'intelligenza artificiale", "l'intelligence artificielle", "L'intelligenza artificiale cambia molti lavori.", "L'intelligence artificielle change beaucoup de métiers."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Le wifi à la maison",
+          "lignes": [["A", "Hai il wifi a casa?", "Tu as le wifi à la maison ?"], ["B", "", ""], ["A", "Anche da me. La sera è terribile.", "Chez moi aussi. Le soir, c'est terrible."]],
+          "bonne": ["Sì, ma è abbastanza lento.", "Oui, mais il est assez lent."],
+          "pieges": [["Il mio telefono ha tre anni.", "Mon téléphone a trois ans."], ["Sto scaricando l'app.", "Je télécharge l'application."]],
+          "aide": "« abbastanza » = assez. « Anche da me » = chez moi aussi."
+        },
+        {
+          "n": "A2",
+          "titre": "Le mot de passe",
+          "lignes": [["A", "Scusi, qual è la password del wifi?", "Excusez-moi, quel est le mot de passe du wifi ?"], ["B", "", ""], ["A", "Ah, ho capito. Grazie mille!", "Ah, j'ai compris. Merci beaucoup !"]],
+          "bonne": ["È scritta sul foglio vicino alla porta.", "Il est écrit sur la feuille, près de la porte."],
+          "pieges": [["La mia batteria è scarica.", "Ma batterie est vide."], ["Domani ti mando una foto.", "Demain, je t'envoie une photo."]],
+          "aide": "« È scritta su … » = elle est écrite sur… « Ho capito » = j'ai compris."
+        }
+      ],
+      "affirmations": [
+        ["A1", "En italien, un téléphone portable s'appelle « il cellulare ».", "V", "On dit aussi « il telefonino », ou simplement « il telefono »."],
+        ["A2", "« scaricare un'app » veut dire « supprimer une application ».", "F", "« scaricare » = télécharger. Supprimer se dit « cancellare »."]
+      ]
+    },
+    "business": {
+      "mots": [
+        ["A1", "i soldi", "l'argent", "Non ho soldi con me.", "Je n'ai pas d'argent sur moi."],
+        ["A1", "comprare", "acheter", "Voglio comprare un biglietto.", "Je veux acheter un billet."],
+        ["A1", "il prezzo", "le prix", "Il prezzo è troppo alto.", "Le prix est trop élevé."],
+        ["A1", "economico", "bon marché", "Questo biglietto è molto economico.", "Ce billet est très bon marché."],
+        ["A1", "pagare", "payer", "Posso pagare con la carta?", "Puis-je payer par carte ?"],
+        ["A2", "risparmiare", "économiser", "Devo risparmiare ogni mese.", "Je dois économiser chaque mois."],
+        ["A2", "il conto", "le compte ; l'addition", "Vorrei aprire un conto.", "Je voudrais ouvrir un compte."],
+        ["A2", "il cliente", "le client", "Il cliente ha sempre ragione.", "Le client a toujours raison."],
+        ["B1", "l'azienda", "l'entreprise", "L'azienda cerca nuovo personale.", "L'entreprise cherche du nouveau personnel."],
+        ["B1", "la fattura", "la facture", "La fattura arriva per email.", "La facture arrive par e-mail."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Au marché",
+          "lignes": [["A", "Quanto costa, per favore?", "Combien ça coûte, s'il vous plaît ?"], ["B", "", ""], ["A", "Bene, ne prendo due.", "Bien, j'en prends deux."]],
+          "bonne": ["Costa cinque euro.", "Ça coûte cinq euros."],
+          "pieges": [["Domani pago l'affitto.", "Demain, je paie le loyer."], ["Il cliente è già andato via.", "Le client est déjà parti."]],
+          "aide": "« Quanto costa? » = combien ça coûte ? « ne prendo due » = j'en prends deux."
+        },
+        {
+          "n": "A2",
+          "titre": "À la banque",
+          "lignes": [["A", "Buongiorno, vorrei aprire un conto.", "Bonjour, je voudrais ouvrir un compte."], ["B", "", ""], ["A", "Sì, eccolo.", "Oui, le voici."]],
+          "bonne": ["Certo. Ha il passaporto con sé?", "Bien sûr. Avez-vous votre passeport sur vous ?"],
+          "pieges": [["Oggi il prezzo è molto basso.", "Aujourd'hui, le prix est très bas."], ["Risparmio per una macchina nuova.", "J'économise pour une nouvelle voiture."]],
+          "aide": "« aprire un conto » = ouvrir un compte. « eccolo » = le voici."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« economico » veut dire « cher ».", "F", "« economico » = bon marché. Cher se dit « caro »."],
+        ["A2", "Au restaurant, pour payer, on demande « Il conto, per favore ».", "V", "« il conto » = l'addition, et aussi le compte en banque."]
+      ]
+    },
+    "visa": {
+      "mots": [
+        ["A1", "il passaporto", "le passeport", "Il mio passaporto è ancora valido.", "Mon passeport est encore valable."],
+        ["A1", "l'appuntamento", "le rendez-vous", "Domani ho un appuntamento.", "Demain, j'ai un rendez-vous."],
+        ["A1", "il modulo", "le formulaire", "Deve compilare questo modulo.", "Vous devez remplir ce formulaire."],
+        ["A1", "l'ambasciata", "l'ambassade", "L'ambasciata è a Yaoundé.", "L'ambassade est à Yaoundé."],
+        ["A1", "firmare", "signer", "Deve firmare qui.", "Vous devez signer ici."],
+        ["A2", "la richiesta", "la demande", "Vorrei presentare una richiesta.", "Je voudrais déposer une demande."],
+        ["A2", "il visto", "le visa", "Ho bisogno di un visto.", "J'ai besoin d'un visa."],
+        ["A2", "il soggiorno", "le séjour", "Quanto dura il Suo soggiorno?", "Combien de temps dure votre séjour ?"],
+        ["B1", "il permesso di soggiorno", "le titre de séjour", "Devo rinnovare il permesso di soggiorno.", "Je dois renouveler le titre de séjour."],
+        ["B1", "la scadenza", "la date limite", "La scadenza è venerdì prossimo.", "La date limite est vendredi prochain."]
+      ],
+      "dialogues": [
+        {
+          "n": "A2",
+          "titre": "L'entretien de visa",
+          "lignes": [["A", "Perché vuole studiare in Italia?", "Pourquoi voulez-vous étudier en Italie ?"], ["B", "", ""], ["A", "E che cosa vuole studiare?", "Et que voulez-vous étudier ?"]],
+          "bonne": ["Perché le università italiane sono molto buone.", "Parce que les universités italiennes sont très bonnes."],
+          "pieges": [["Ho due fratelli e una sorella.", "J'ai deux frères et une sœur."], ["Il mio passaporto è nella valigia.", "Mon passeport est dans la valise."]],
+          "aide": "À « Perché … ? » (pourquoi), on répond avec « Perché … » (parce que) : c'est le même mot."
+        },
+        {
+          "n": "A2",
+          "titre": "Au guichet",
+          "lignes": [["A", "Buongiorno. Ha un appuntamento?", "Bonjour. Avez-vous un rendez-vous ?"], ["B", "", ""], ["A", "Grazie. Si accomodi, prego.", "Merci. Installez-vous, je vous en prie."]],
+          "bonne": ["Sì, alle dieci. Mi chiamo Kamga.", "Oui, à dix heures. Je m'appelle Kamga."],
+          "pieges": [["No grazie, non ho fame.", "Non merci, je n'ai pas faim."], ["L'ambasciata è molto grande.", "L'ambassade est très grande."]],
+          "aide": "« Si accomodi » = asseyez-vous, installez-vous (forme polie)."
+        }
+      ],
+      "affirmations": [
+        ["A1", "Dans une administration italienne, on vouvoie avec « Lei ».", "V", "« Lei » est la forme polie : « Lei ha un appuntamento? »"],
+        ["A2", "« il permesso di soggiorno » est le billet d'avion.", "F", "C'est le titre de séjour, le document qui autorise à rester en Italie."]
+      ]
+    },
+    "logement": {
+      "mots": [
+        ["A1", "la casa", "la maison, le logement", "La casa è piccola ma luminosa.", "Le logement est petit mais lumineux."],
+        ["A1", "la stanza", "la chambre, la pièce", "La mia stanza è al secondo piano.", "Ma chambre est au deuxième étage."],
+        ["A1", "l'affitto", "le loyer", "L'affitto è molto alto.", "Le loyer est très élevé."],
+        ["A1", "la chiave", "la clé", "Dov'è la mia chiave?", "Où est ma clé ?"],
+        ["A1", "la cucina", "la cuisine", "La cucina è nuova.", "La cuisine est neuve."],
+        ["A2", "il padrone di casa", "le propriétaire (qui loue)", "Il padrone di casa abita qui vicino.", "Le propriétaire habite tout près."],
+        ["A2", "le spese", "les charges", "Le spese sono incluse?", "Les charges sont-elles comprises ?"],
+        ["A2", "traslocare", "déménager", "Voglio traslocare il mese prossimo.", "Je veux déménager le mois prochain."],
+        ["B1", "la cauzione", "la caution", "Riavrò la cauzione alla fine.", "Je récupérerai la caution à la fin."],
+        ["B1", "il coinquilino", "le colocataire", "Il mio coinquilino è molto ordinato.", "Mon colocataire est très ordonné."]
+      ],
+      "dialogues": [
+        {
+          "n": "A2",
+          "titre": "Visite d'une chambre",
+          "lignes": [["A", "Buongiorno, sono interessato alla stanza.", "Bonjour, la chambre m'intéresse."], ["B", "", ""], ["A", "Sì, volentieri. Va bene alle cinque?", "Oui, volontiers. Cinq heures, cela convient ?"]],
+          "bonne": ["Bene! Vuole vederla oggi?", "Très bien ! Voulez-vous la voir aujourd'hui ?"],
+          "pieges": [["La chiave è sul tavolo.", "La clé est sur la table."], ["Mi piace cucinare la sera.", "J'aime cuisiner le soir."]],
+          "aide": "« Sono interessato a … » = … m'intéresse (une femme dit « interessata »). « volentieri » = volontiers."
+        },
+        {
+          "n": "A2",
+          "titre": "Le loyer",
+          "lignes": [["A", "Quanto costa l'affitto?", "À combien s'élève le loyer ?"], ["B", "", ""], ["A", "Va bene. Quando posso entrare?", "Cela me convient. Quand puis-je emménager ?"]],
+          "bonne": ["Quattrocento euro al mese, spese incluse.", "Quatre cents euros par mois, charges comprises."],
+          "pieges": [["La stanza ha una finestra grande.", "La chambre a une grande fenêtre."], ["Abito qui da un anno.", "J'habite ici depuis un an."]],
+          "aide": "« al mese » = par mois. « spese incluse » = charges comprises. Le montant de ce dialogue n'est qu'un exemple."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« l'affitto » est le loyer.", "V", "« affittare una stanza » = louer une chambre."],
+        ["A2", "« il coinquilino » est le propriétaire du logement.", "F", "« il coinquilino » est le colocataire. Le propriétaire : « il padrone di casa »."]
+      ]
+    },
+    "travail": {
+      "mots": [
+        ["A1", "il lavoro", "le travail", "Cerco un lavoro.", "Je cherche un travail."],
+        ["A1", "il capo", "le chef", "Il mio capo è gentile.", "Mon chef est gentil."],
+        ["A1", "il collega", "le collègue", "Il mio collega mi aiuta spesso.", "Mon collègue m'aide souvent."],
+        ["A1", "la pausa", "la pause", "Facciamo una pausa adesso.", "Faisons une pause maintenant."],
+        ["A1", "lavorare", "travailler", "Voglio lavorare in Italia.", "Je veux travailler en Italie."],
+        ["A2", "lo stipendio", "le salaire", "Lo stipendio arriva a fine mese.", "Le salaire arrive à la fin du mois."],
+        ["A2", "il colloquio", "l'entretien", "Domani ho un colloquio.", "Demain, j'ai un entretien."],
+        ["A2", "l'esperienza", "l'expérience", "Ho tre anni di esperienza.", "J'ai trois ans d'expérience."],
+        ["B1", "il turno", "le service (équipe du matin, de nuit)", "Questa settimana faccio il turno di notte.", "Cette semaine, je travaille de nuit."],
+        ["B1", "il contratto", "le contrat", "Domani firmo il contratto.", "Demain, je signe le contrat."]
+      ],
+      "dialogues": [
+        {
+          "n": "A2",
+          "titre": "Premier jour de travail",
+          "lignes": [["A", "Benvenuto! Sono la signora Bianchi, la responsabile.", "Bienvenue ! Je suis Mme Bianchi, la responsable."], ["B", "", ""], ["A", "Venga, Le mostro la Sua scrivania.", "Venez, je vous montre votre bureau."]],
+          "bonne": ["Buongiorno, signora Bianchi. Piacere!", "Bonjour, Madame Bianchi. Enchanté !"],
+          "pieges": [["Ciao, a domani!", "Salut, à demain !"], ["Adesso faccio una pausa.", "Maintenant, je fais une pause."]],
+          "aide": "« Piacere! » = enchanté. Au travail, on vouvoie avec « Lei » tant qu'on ne vous propose pas le « tu »."
+        },
+        {
+          "n": "B1",
+          "titre": "Entretien d'embauche",
+          "lignes": [["A", "Mi parli un po' di Lei.", "Parlez-moi un peu de vous."], ["B", "", ""], ["A", "Molto bene. E perché vuole lavorare con noi?", "Très bien. Et pourquoi voulez-vous travailler avec nous ?"]],
+          "bonne": ["Sono infermiere e ho cinque anni di esperienza.", "Je suis infirmier et j'ai cinq ans d'expérience."],
+          "pieges": [["Vorrei un caffè, per favore.", "Je voudrais un café, s'il vous plaît."], ["Lo stipendio è troppo basso per me.", "Le salaire est trop bas pour moi."]],
+          "aide": "« Mi parli di Lei » : question classique d'entretien. On répond par son métier et son expérience."
+        }
+      ],
+      "affirmations": [
+        ["A2", "« un colloquio di lavoro » est un entretien d'embauche.", "V", "« colloquio » = entretien, conversation."],
+        ["A1", "« il capo » est le collègue.", "F", "« il capo » est le chef. Le collègue : « il collega »."]
+      ]
+    },
+    "universite": {
+      "mots": [
+        ["A1", "lo studente", "l'étudiant", "Lo studente studia in biblioteca.", "L'étudiant étudie à la bibliothèque."],
+        ["A1", "imparare", "apprendre", "Voglio imparare l'italiano.", "Je veux apprendre l'italien."],
+        ["A1", "l'esame", "l'examen", "L'esame è lunedì.", "L'examen est lundi."],
+        ["A1", "il corso", "le cours, la formation", "Il corso comincia a ottobre.", "Le cours commence en octobre."],
+        ["A1", "la biblioteca", "la bibliothèque", "La biblioteca è chiusa oggi.", "La bibliothèque est fermée aujourd'hui."],
+        ["A2", "la lezione", "le cours, la leçon", "La lezione comincia alle nove.", "Le cours commence à neuf heures."],
+        ["A2", "superare", "réussir (un examen)", "Voglio superare l'esame.", "Je veux réussir l'examen."],
+        ["A2", "le tasse", "les frais de scolarité ; aussi : les impôts", "Le tasse universitarie sono alte.", "Les frais de scolarité sont élevés."],
+        ["B1", "la borsa di studio", "la bourse d'études", "Ho chiesto una borsa di studio.", "J'ai demandé une bourse d'études."],
+        ["B1", "la laurea", "le diplôme universitaire", "Mia sorella ha una laurea in legge.", "Ma sœur a un diplôme de droit."]
+      ],
+      "dialogues": [
+        {
+          "n": "A2",
+          "titre": "Au secrétariat",
+          "lignes": [["A", "Buongiorno, vorrei iscrivermi.", "Bonjour, je voudrais m'inscrire."], ["B", "", ""], ["A", "Sì, eccola.", "Oui, la voici."]],
+          "bonne": ["Certo. Ha la lettera di ammissione?", "Bien sûr. Avez-vous la lettre d'admission ?"],
+          "pieges": [["La lezione era molto interessante.", "Le cours était très intéressant."], ["Imparo parole nuove ogni giorno.", "J'apprends de nouveaux mots chaque jour."]],
+          "aide": "« iscriversi » = s'inscrire. « eccola » = la voici."
+        },
+        {
+          "n": "A2",
+          "titre": "Entre étudiants",
+          "lignes": [["A", "Ciao, anche tu sei nuovo qui?", "Salut, toi aussi tu es nouveau ici ?"], ["B", "", ""], ["A", "Anch'io! Andiamo insieme alla mensa?", "Moi aussi ! On va ensemble au restaurant universitaire ?"]],
+          "bonne": ["Sì, studio informatica, primo anno.", "Oui, j'étudie l'informatique, en première année."],
+          "pieges": [["No, l'esame non è difficile.", "Non, l'examen n'est pas difficile."], ["La biblioteca è là a sinistra.", "La bibliothèque est là-bas à gauche."]],
+          "aide": "Entre étudiants, on se tutoie. « la mensa » = le restaurant universitaire."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« la biblioteca » est l'endroit où l'on achète des livres.", "F", "« la biblioteca » est la bibliothèque. On achète les livres dans « la libreria »."],
+        ["A2", "« superare un esame » veut dire « réussir un examen ».", "V", "Se présenter à un examen se dit « dare un esame »."]
+      ]
+    },
+    "quotidien": {
+      "mots": [
+        ["A1", "la stazione", "la gare", "La stazione non è lontana.", "La gare n'est pas loin."],
+        ["A1", "il biglietto", "le billet", "Ho bisogno di un biglietto per Roma.", "J'ai besoin d'un billet pour Rome."],
+        ["A1", "il supermercato", "le supermarché", "Il supermercato chiude alle otto.", "Le supermarché ferme à huit heures."],
+        ["A1", "il medico", "le médecin", "Devo andare dal medico.", "Je dois aller chez le médecin."],
+        ["A1", "a sinistra", "à gauche", "La farmacia è a sinistra.", "La pharmacie est à gauche."],
+        ["A2", "la fermata", "l'arrêt de bus", "La fermata è proprio qui.", "L'arrêt est juste ici."],
+        ["A2", "cambiare", "changer (de train, de bus)", "Deve cambiare a Bologna.", "Vous devez changer à Bologne."],
+        ["A2", "il ritardo", "le retard", "Il treno ha dieci minuti di ritardo.", "Le train a dix minutes de retard."],
+        ["B1", "la tessera sanitaria", "la carte d'assurance maladie", "Ho bisogno della tessera sanitaria.", "J'ai besoin de la carte d'assurance maladie."],
+        ["B1", "la ricetta medica", "l'ordonnance", "Per questo farmaco serve la ricetta medica.", "Il faut une ordonnance pour ce médicament."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Dans la rue",
+          "lignes": [["A", "Scusi, dov'è la stazione?", "Excusez-moi, où est la gare ?"], ["B", "", ""], ["A", "Grazie mille!", "Merci beaucoup !"]],
+          "bonne": ["Vada sempre dritto, poi a sinistra.", "Allez tout droit, puis à gauche."],
+          "pieges": [["Il treno parte alle nove.", "Le train part à neuf heures."], ["Vado in autobus.", "J'y vais en bus."]],
+          "aide": "« sempre dritto » = tout droit, « a sinistra » = à gauche, « a destra » = à droite."
+        },
+        {
+          "n": "A2",
+          "titre": "Chez le médecin",
+          "lignes": [["A", "Buongiorno. Che problema ha?", "Bonjour. Quel est le problème ?"], ["B", "", ""], ["A", "Capisco. Adesso La visito.", "Je comprends. Je vais vous examiner."]],
+          "bonne": ["Da ieri ho la febbre e mal di testa.", "Depuis hier, j'ai de la fièvre et mal à la tête."],
+          "pieges": [["Prendo l'autobus delle otto.", "Je prends le bus de huit heures."], ["La farmacia è chiusa oggi.", "La pharmacie est fermée aujourd'hui."]],
+          "aide": "« la febbre » = la fièvre, « mal di testa » = mal à la tête. « da ieri » = depuis hier."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« Buonasera » se dit pour saluer le soir.", "V", "« Buonanotte » se dit seulement au moment d'aller dormir."],
+        ["A2", "« Il treno è in ritardo » veut dire que le train est en avance.", "F", "« in ritardo » = en retard. En avance : « in anticipo »."]
+      ]
+    }
+  }
+}

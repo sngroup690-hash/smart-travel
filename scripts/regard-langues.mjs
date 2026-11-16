@@ -206,7 +206,7 @@ const regles = {
 };
 
 const PROFIL = {
-  user_id: UTILISATEUR, nom: "Essai", telephone: "", projet: "TRAVAIL", pays_depart: "CM", ville_depart: "Douala", destination: DESTINATION, diplome: "LICENCE", domaine: "Informatique",
+  user_id: UTILISATEUR, nom: "Essai", telephone: "+237600000000", projet: "TRAVAIL", pays_depart: "CM", ville_depart: "Douala", destination: DESTINATION, diplome: "LICENCE", domaine: "Informatique",
   experience_ans: 3, langues: ["Français"], passeport: true, passeport_expire: null, situation: "CELIBATAIRE", enfants: 0, capital: 3000000, devise: "XAF", capital_eur: 4573, duree_sejour: null,
   essai_fin: new Date(Date.now() + 5 * 86400000).toISOString(), cree_le: new Date().toISOString(), maj_le: new Date().toISOString(),
 };
@@ -381,7 +381,7 @@ try {
   let t = await texte();
   noter(t.indexOf("Français pour le Canada") !== -1 && t.indexOf("Français pour le Canada") < t.indexOf("Allemand"), "accueil : le module du Canada passe avant les autres");
   noter(/TCF Canada\s*Ouvert/.test(t) && /TEF Canada\s*À venir/.test(t), "accueil : TCF Canada « Ouvert », TEF Canada « À venir »");
-  noter(t.includes("Langues") && t.includes("Abonnement") && t.includes("Démarches"), "barre d'onglets : six onglets, dont « Langues »");
+  noter(t.includes("Langues") && t.includes("Profil") && t.includes("Démarches"), "barre d'onglets : six onglets, dont « Langues »");
   await capturer("01-academie");
   await capturerEcran("02-academie-ecran");
 

@@ -1,0 +1,545 @@
+{
+  "langue": "de",
+  "themes": {
+    "sport": {
+      "mots": [
+        ["A2", "der Ball", "le ballon", "Der Ball ist rund.", "Le ballon est rond."],
+        ["A2", "das Tor", "le but", "Das Tor war sehr schön.", "Le but était très beau."],
+        ["A2", "die Mannschaft", "l'équipe", "Meine Mannschaft spielt heute.", "Mon équipe joue aujourd'hui."],
+        ["A1", "spielen", "jouer", "Ich möchte Fußball spielen.", "Je voudrais jouer au football."],
+        ["A2", "der Spieler", "le joueur", "Der Spieler läuft sehr schnell.", "Le joueur court très vite."],
+        ["A2", "gewinnen", "gagner", "Wir wollen das Spiel gewinnen.", "Nous voulons gagner le match."],
+        ["A2", "das Spiel", "le match", "Das Spiel beginnt um acht Uhr.", "Le match commence à huit heures."],
+        ["A2", "der Verein", "le club", "Ich spiele in einem Verein.", "Je joue dans un club."],
+        ["B1", "der Schiedsrichter", "l'arbitre", "Der Schiedsrichter zeigt die rote Karte.", "L'arbitre montre le carton rouge."],
+        ["B1", "die Niederlage", "la défaite", "Die Niederlage war sehr bitter.", "La défaite était très amère."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Après l'entraînement",
+          "lignes": [["A", "Hallo! Spielst du gern Fußball?", "Salut ! Tu aimes jouer au football ?"], ["B", "", ""], ["A", "Super! Komm doch mal zum Training.", "Super ! Viens donc à l'entraînement un jour."]],
+          "bonne": ["Ja, ich spiele jeden Samstag.", "Oui, je joue tous les samedis."],
+          "pieges": [["Ich komme aus Kamerun.", "Je viens du Cameroun."], ["Das Tor ist sehr groß.", "Le but est très grand."]],
+          "aide": "« gern » après le verbe veut dire « aimer faire » : « Ich spiele gern » = « J'aime jouer »."
+        },
+        {
+          "n": "A2",
+          "titre": "Le match d'hier",
+          "lignes": [["A", "Wie war das Spiel gestern?", "Comment était le match hier ?"], ["B", "", ""], ["A", "Glückwunsch! Wer hat die Tore geschossen?", "Félicitations ! Qui a marqué les buts ?"]],
+          "bonne": ["Wir haben zwei zu eins gewonnen.", "Nous avons gagné deux à un."],
+          "pieges": [["Ich gehe morgen ins Stadion.", "Je vais au stade demain."], ["Der Ball kostet zehn Euro.", "Le ballon coûte dix euros."]],
+          "aide": "Pour un score, on dit « zwei zu eins » (deux à un). « gestern » (hier) demande le passé : « haben … gewonnen »."
+        }
+      ],
+      "affirmations": [
+        ["A1", "En allemand, « Fußball » s'écrit avec une majuscule, comme tous les noms.", "V", "En allemand, tous les noms prennent une majuscule : der Ball, das Tor, die Mannschaft."],
+        ["A2", "« das Tor » veut dire à la fois « le but » et « le portail ».", "V", "« das Tor » est le but au football, et aussi une grande porte : das Brandenburger Tor, à Berlin."]
+      ]
+    },
+    "musique": {
+      "mots": [
+        ["A1", "das Lied", "la chanson", "Das Lied ist sehr schön.", "La chanson est très belle."],
+        ["A2", "singen", "chanter", "Ich kann gut singen.", "Je sais bien chanter."],
+        ["A1", "hören", "écouter", "Ich möchte Musik hören.", "Je voudrais écouter de la musique."],
+        ["A2", "die Stimme", "la voix", "Sie hat eine schöne Stimme.", "Elle a une belle voix."],
+        ["A1", "tanzen", "danser", "Wir wollen heute tanzen.", "Nous voulons danser aujourd'hui."],
+        ["A2", "das Konzert", "le concert", "Das Konzert beginnt um neun.", "Le concert commence à neuf heures."],
+        ["A2", "der Sänger", "le chanteur", "Der Sänger kommt aus Berlin.", "Le chanteur vient de Berlin."],
+        ["A2", "laut", "fort, bruyant", "Die Musik ist zu laut.", "La musique est trop forte."],
+        ["B1", "der Ohrwurm", "la chanson qui reste dans la tête", "Dieses Lied ist ein Ohrwurm.", "Cette chanson reste dans la tête."],
+        ["B1", "der Auftritt", "le passage sur scène", "Der Auftritt war ein Erfolg.", "Le passage sur scène a été un succès."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Quelle musique ?",
+          "lignes": [["A", "Was für Musik hörst du gern?", "Quel genre de musique aimes-tu écouter ?"], ["B", "", ""], ["A", "Cool! Kennst du auch deutsche Lieder?", "Cool ! Tu connais aussi des chansons allemandes ?"]],
+          "bonne": ["Ich höre gern Afrobeat.", "J'aime écouter de l'afrobeat."],
+          "pieges": [["Das Konzert ist am Freitag.", "Le concert est vendredi."], ["Ja, ich tanze jeden Tag.", "Oui, je danse tous les jours."]],
+          "aide": "« Was für … ? » veut dire « quel genre de … ? ». On répond avec « Ich höre gern … »."
+        },
+        {
+          "n": "A2",
+          "titre": "Les billets du concert",
+          "lignes": [["A", "Hast du schon Karten für das Konzert?", "Tu as déjà des billets pour le concert ?"], ["B", "", ""], ["A", "Beeil dich, es gibt nur noch wenige!", "Dépêche-toi, il n'en reste que quelques-uns !"]],
+          "bonne": ["Nein, ich kaufe sie heute online.", "Non, je les achète aujourd'hui en ligne."],
+          "pieges": [["Die Sängerin singt auf Englisch.", "La chanteuse chante en anglais."], ["Ich spiele seit zwei Jahren Gitarre.", "Je joue de la guitare depuis deux ans."]],
+          "aide": "« die Karte » = le billet (concert, cinéma). « sie » remplace « die Karten » : « ich kaufe sie »."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« Musik hören » veut dire « écouter de la musique ».", "V", "« hören » = écouter ou entendre : Ich höre Musik."],
+        ["B1", "Quand un Allemand dit « Ich habe einen Ohrwurm », il a mal à l'oreille.", "F", "Il a une chanson qui reste dans la tête. « Ohrwurm » veut dire, mot à mot, « ver d'oreille »."]
+      ]
+    },
+    "mangas": {
+      "mots": [
+        ["A2", "der Held", "le héros", "Der Held rettet die Stadt.", "Le héros sauve la ville."],
+        ["A2", "zeichnen", "dessiner", "Ich kann gut zeichnen.", "Je sais bien dessiner."],
+        ["A2", "die Geschichte", "l'histoire", "Die Geschichte ist spannend.", "L'histoire est captivante."],
+        ["A1", "das Bild", "l'image, le dessin", "Das Bild ist sehr schön.", "Le dessin est très beau."],
+        ["A1", "lesen", "lire", "Ich möchte einen Manga lesen.", "Je voudrais lire un manga."],
+        ["A2", "die Folge", "l'épisode", "Die neue Folge kommt am Freitag.", "Le nouvel épisode sort vendredi."],
+        ["A2", "der Kampf", "le combat", "Der Kampf dauert drei Folgen.", "Le combat dure trois épisodes."],
+        ["A2", "stark", "fort, puissant", "Mein Lieblingsheld ist sehr stark.", "Mon héros préféré est très fort."],
+        ["B1", "die Fähigkeit", "le pouvoir, la capacité", "Jeder Held hat eine besondere Fähigkeit.", "Chaque héros a un pouvoir particulier."],
+        ["B1", "der Bösewicht", "le méchant", "Der Bösewicht will die Stadt zerstören.", "Le méchant veut détruire la ville."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "L'animé du moment",
+          "lignes": [["A", "Welchen Anime schaust du gerade?", "Quel animé regardes-tu en ce moment ?"], ["B", "", ""], ["A", "Oh, der ist lang! Welche Folge?", "Oh, il est long ! Quel épisode ?"]],
+          "bonne": ["Ich schaue gerade One Piece.", "Je regarde One Piece en ce moment."],
+          "pieges": [["Der Held ist sehr stark.", "Le héros est très fort."], ["Ich zeichne jeden Abend.", "Je dessine tous les soirs."]],
+          "aide": "« gerade » veut dire « en ce moment ». « schauen » = regarder (un film, une série)."
+        },
+        {
+          "n": "A2",
+          "titre": "Le personnage préféré",
+          "lignes": [["A", "Wer ist deine Lieblingsfigur?", "Quel est ton personnage préféré ?"], ["B", "", ""], ["A", "Stimmt, er ist mutig und lustig.", "C'est vrai, il est courageux et drôle."]],
+          "bonne": ["Meine Lieblingsfigur ist Luffy, weil er nie aufgibt.", "Mon personnage préféré est Luffy, parce qu'il n'abandonne jamais."],
+          "pieges": [["Die Folge dauert zwanzig Minuten.", "L'épisode dure vingt minutes."], ["Ich habe den Manga gestern gekauft.", "J'ai acheté le manga hier."]],
+          "aide": "« Lieblings- » devant un nom veut dire « préféré ». Après « weil » (parce que), le verbe va à la fin : « weil er nie aufgibt »."
+        }
+      ],
+      "affirmations": [
+        ["A2", "« meine Lieblingsfigur » veut dire « mon personnage préféré ».", "V", "« Lieblings- » + nom = préféré : mein Lieblingsanime, meine Lieblingsfigur."],
+        ["A2", "Après « weil » (parce que), le verbe se place à la fin de la phrase.", "V", "Exemple : Ich mag ihn, weil er mutig ist."]
+      ]
+    },
+    "series": {
+      "mots": [
+        ["A1", "der Film", "le film", "Der Film beginnt um acht.", "Le film commence à huit heures."],
+        ["A1", "schauen", "regarder", "Wir wollen eine Serie schauen.", "Nous voulons regarder une série."],
+        ["A1", "lustig", "drôle", "Die Serie ist sehr lustig.", "La série est très drôle."],
+        ["A1", "das Kino", "le cinéma", "Wir gehen heute ins Kino.", "Nous allons au cinéma aujourd'hui."],
+        ["A2", "der Schauspieler", "l'acteur", "Der Schauspieler ist sehr bekannt.", "L'acteur est très connu."],
+        ["A2", "die Staffel", "la saison (d'une série)", "Die zweite Staffel ist besser.", "La deuxième saison est meilleure."],
+        ["A2", "spannend", "captivant", "Der Film war sehr spannend.", "Le film était très captivant."],
+        ["A2", "die Untertitel", "les sous-titres", "Die Untertitel sind auf Deutsch.", "Les sous-titres sont en allemand."],
+        ["B1", "die Handlung", "l'intrigue", "Die Handlung ist ziemlich kompliziert.", "L'intrigue est assez compliquée."],
+        ["A1", "das Ende", "la fin", "Das Ende hat mich überrascht.", "La fin m'a surpris."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Une soirée film",
+          "lignes": [["A", "Hast du heute Abend Zeit?", "Tu as du temps ce soir ?"], ["B", "", ""], ["A", "Gute Idee! Ich bringe Popcorn mit.", "Bonne idée ! J'apporte du pop-corn."]],
+          "bonne": ["Ja, wollen wir einen Film schauen?", "Oui, on regarde un film ?"],
+          "pieges": [["Die Staffel hat zehn Folgen.", "La saison a dix épisodes."], ["Ich heiße Paul und komme aus Douala.", "Je m'appelle Paul et je viens de Douala."]],
+          "aide": "« Zeit haben » = avoir du temps. « Wollen wir … ? » sert à proposer : « On … ? »."
+        },
+        {
+          "n": "A2",
+          "titre": "Ton avis sur la série",
+          "lignes": [["A", "Wie findest du die neue Serie?", "Comment trouves-tu la nouvelle série ?"], ["B", "", ""], ["A", "Ja, die erste Staffel war besser.", "Oui, la première saison était meilleure."]],
+          "bonne": ["Ich finde sie spannend, aber ein bisschen lang.", "Je la trouve captivante, mais un peu longue."],
+          "pieges": [["Ich gehe am Samstag ins Kino.", "Je vais au cinéma samedi."], ["Die Schauspielerin wohnt in München.", "L'actrice habite à Munich."]],
+          "aide": "Pour donner son avis : « Ich finde … » + adjectif. « sie » remplace « die Serie »."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« ins Kino gehen » veut dire « aller au cinéma ».", "V", "« ins » = « in das » : Wir gehen ins Kino."],
+        ["A2", "En Allemagne, beaucoup de films étrangers passent doublés en allemand.", "V", "Le doublage (« die Synchronisation ») est très courant. La version originale sous-titrée s'appelle « OmU »."]
+      ]
+    },
+    "debats": {
+      "mots": [
+        ["A2", "die Meinung", "l'avis, l'opinion", "Das ist meine Meinung.", "C'est mon avis."],
+        ["A1", "richtig", "juste, correct", "Das ist richtig.", "C'est juste."],
+        ["A1", "falsch", "faux", "Die Antwort ist leider falsch.", "La réponse est malheureusement fausse."],
+        ["A1", "die Frage", "la question", "Ich habe eine Frage.", "J'ai une question."],
+        ["A2", "die Nachrichten", "les informations", "Ich höre jeden Morgen die Nachrichten.", "J'écoute les informations chaque matin."],
+        ["A2", "glauben", "croire", "Das kann ich nicht glauben.", "Je ne peux pas le croire."],
+        ["A2", "der Grund", "la raison", "Was ist der Grund dafür?", "Quelle en est la raison ?"],
+        ["A2", "wichtig", "important", "Das Thema ist sehr wichtig.", "Le sujet est très important."],
+        ["B1", "überzeugen", "convaincre", "Du musst mich erst überzeugen.", "Tu dois d'abord me convaincre."],
+        ["A2", "der Unterschied", "la différence", "Der Unterschied ist sehr groß.", "La différence est très grande."]
+      ],
+      "dialogues": [
+        {
+          "n": "A2",
+          "titre": "Pas d'accord",
+          "lignes": [["A", "Ich finde, soziale Medien sind gefährlich.", "Je trouve que les réseaux sociaux sont dangereux."], ["B", "", ""], ["A", "Warum? Erklär mir das bitte.", "Pourquoi ? Explique-moi, s'il te plaît."]],
+          "bonne": ["Da bin ich anderer Meinung.", "Là, je ne suis pas du même avis."],
+          "pieges": [["Ich habe kein Handy dabei.", "Je n'ai pas mon téléphone sur moi."], ["Die Nachrichten beginnen um acht.", "Les informations commencent à huit heures."]],
+          "aide": "« Da bin ich anderer Meinung » : manière polie de dire qu'on n'est pas d'accord. D'accord : « Da stimme ich zu »."
+        },
+        {
+          "n": "B1",
+          "titre": "Une année à l'étranger",
+          "lignes": [["A", "Sollten alle Studenten ein Jahr im Ausland verbringen?", "Tous les étudiants devraient-ils passer une année à l'étranger ?"], ["B", "", ""], ["A", "Das stimmt, aber es ist auch teuer.", "C'est vrai, mais c'est aussi cher."]],
+          "bonne": ["Meiner Meinung nach ja, weil man viel lernt.", "À mon avis oui, parce qu'on apprend beaucoup."],
+          "pieges": [["Ich war letztes Jahr krank.", "J'étais malade l'année dernière."], ["Der Unterschied ist nicht groß.", "La différence n'est pas grande."]],
+          "aide": "« Meiner Meinung nach » = « à mon avis ». Une formule très utile à l'épreuve orale."
+        }
+      ],
+      "affirmations": [
+        ["A2", "« Ich bin einverstanden » veut dire « je suis d'accord ».", "V", "On dit aussi « Das stimmt » (c'est vrai) ou « Da stimme ich zu » (je suis d'accord)."],
+        ["B1", "Après « Meiner Meinung nach », le verbe vient tout de suite.", "V", "Exemple : Meiner Meinung nach ist das falsch. Le verbe reste à la deuxième place."]
+      ]
+    },
+    "cuisine": {
+      "mots": [
+        ["A1", "das Brot", "le pain", "Das Brot ist noch warm.", "Le pain est encore chaud."],
+        ["A1", "kochen", "cuisiner", "Ich kann gut kochen.", "Je sais bien cuisiner."],
+        ["A2", "lecker", "délicieux", "Das Essen ist sehr lecker.", "Le repas est délicieux."],
+        ["A1", "das Wasser", "l'eau", "Ich trinke gern Wasser.", "J'aime boire de l'eau."],
+        ["A1", "der Reis", "le riz", "Der Reis ist fertig.", "Le riz est prêt."],
+        ["A2", "das Rezept", "la recette", "Das Rezept ist ganz einfach.", "La recette est toute simple."],
+        ["A2", "schneiden", "couper", "Du musst die Zwiebeln schneiden.", "Tu dois couper les oignons."],
+        ["A2", "scharf", "épicé, piquant", "Die Soße ist sehr scharf.", "La sauce est très épicée."],
+        ["B1", "die Zutat", "l'ingrédient", "Die wichtigste Zutat ist Geduld.", "L'ingrédient le plus important est la patience."],
+        ["A2", "probieren", "goûter, essayer", "Du musst das unbedingt probieren.", "Tu dois absolument goûter ça."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Au restaurant",
+          "lignes": [["A", "Guten Tag! Was möchten Sie essen?", "Bonjour ! Que voulez-vous manger ?"], ["B", "", ""], ["A", "Gern. Und was möchten Sie trinken?", "Volontiers. Et que voulez-vous boire ?"]],
+          "bonne": ["Ich möchte Hähnchen mit Reis, bitte.", "Je voudrais du poulet avec du riz, s'il vous plaît."],
+          "pieges": [["Ich koche jeden Sonntag.", "Je cuisine tous les dimanches."], ["Das Brot kostet zwei Euro.", "Le pain coûte deux euros."]],
+          "aide": "« Ich möchte …, bitte » est la formule polie pour commander."
+        },
+        {
+          "n": "A2",
+          "titre": "Chez des amis",
+          "lignes": [["A", "Schmeckt dir das Essen?", "Tu trouves le repas bon ?"], ["B", "", ""], ["A", "Das ist Ndolé, ein Gericht aus Kamerun.", "C'est du ndolé, un plat du Cameroun."]],
+          "bonne": ["Ja, es schmeckt sehr gut. Was ist das?", "Oui, c'est très bon. Qu'est-ce que c'est ?"],
+          "pieges": [["Ich schneide gerade die Tomaten.", "Je suis en train de couper les tomates."], ["Nein, ich habe keinen Durst.", "Non, je n'ai pas soif."]],
+          "aide": "« schmecken » : « Es schmeckt gut » = c'est bon. « Schmeckt es dir? » = tu trouves ça bon ?"
+        }
+      ],
+      "affirmations": [
+        ["A1", "« lecker » se dit d'un plat qui a bon goût.", "V", "« Das ist lecker! » = c'est délicieux !"],
+        ["A2", "Au restaurant, « scharf » veut dire que le plat est servi très chaud.", "F", "« scharf » veut dire épicé, piquant. Chaud (température) se dit « heiß »."]
+      ]
+    },
+    "jeux": {
+      "mots": [
+        ["A1", "das Level", "le niveau", "Ich bin jetzt im letzten Level.", "Je suis maintenant au dernier niveau."],
+        ["A1", "schwer", "difficile", "Das Spiel ist ziemlich schwer.", "Le jeu est assez difficile."],
+        ["A1", "der Punkt", "le point", "Du hast einen Punkt mehr.", "Tu as un point de plus."],
+        ["A2", "verlieren", "perdre", "Ich will nicht verlieren.", "Je ne veux pas perdre."],
+        ["A1", "schnell", "rapide, vite", "Du musst schnell sein.", "Tu dois être rapide."],
+        ["A2", "der Gegner", "l'adversaire", "Mein Gegner spielt sehr gut.", "Mon adversaire joue très bien."],
+        ["A2", "die Runde", "la manche, la partie", "Die nächste Runde beginnt gleich.", "La prochaine manche commence tout de suite."],
+        ["A2", "zusammen", "ensemble", "Wir spielen heute Abend zusammen.", "Nous jouons ensemble ce soir."],
+        ["B1", "die Herausforderung", "le défi", "Das ist eine echte Herausforderung.", "C'est un vrai défi."],
+        ["B1", "aufgeben", "abandonner", "Du darfst jetzt nicht aufgeben.", "Tu ne dois pas abandonner maintenant."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Une partie ce soir",
+          "lignes": [["A", "Spielst du heute Abend mit uns?", "Tu joues avec nous ce soir ?"], ["B", "", ""], ["A", "Um neun. Ich schicke dir den Link.", "À neuf heures. Je t'envoie le lien."]],
+          "bonne": ["Ja, gern! Um wie viel Uhr?", "Oui, volontiers ! À quelle heure ?"],
+          "pieges": [["Mein Handy ist neu.", "Mon téléphone est neuf."], ["Ich habe gestern verloren.", "J'ai perdu hier."]],
+          "aide": "« Um wie viel Uhr? » = à quelle heure ? On répond avec « um » : « um neun »."
+        },
+        {
+          "n": "A2",
+          "titre": "Encore perdu",
+          "lignes": [["A", "Mist, wir haben schon wieder verloren!", "Zut, on a encore perdu !"], ["B", "", ""], ["A", "Okay, aber diesmal spiele ich vorne.", "D'accord, mais cette fois je joue devant."]],
+          "bonne": ["Kein Problem, wir versuchen es noch einmal.", "Pas grave, on essaie encore une fois."],
+          "pieges": [["Das Spiel kostet zwanzig Euro.", "Le jeu coûte vingt euros."], ["Ich habe drei Geschwister.", "J'ai trois frères et sœurs."]],
+          "aide": "« noch einmal » = encore une fois. « schon wieder » = encore (avec agacement)."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« Ich habe gewonnen » veut dire « j'ai perdu ».", "F", "« gewonnen » = gagné. « J'ai perdu » se dit « Ich habe verloren »."],
+        ["A2", "« zusammen spielen » veut dire « jouer ensemble ».", "V", "« zusammen » = ensemble : Wir spielen zusammen."]
+      ]
+    },
+    "mode": {
+      "mots": [
+        ["A2", "das Kleid", "la robe", "Das Kleid ist sehr schön.", "La robe est très belle."],
+        ["A1", "die Schuhe", "les chaussures", "Die Schuhe sind zu klein.", "Les chaussures sont trop petites."],
+        ["A1", "die Farbe", "la couleur", "Die Farbe gefällt mir.", "La couleur me plaît."],
+        ["A1", "tragen", "porter", "Ich möchte heute Weiß tragen.", "Je voudrais porter du blanc aujourd'hui."],
+        ["A1", "teuer", "cher", "Die Jacke ist zu teuer.", "La veste est trop chère."],
+        ["A2", "die Größe", "la taille", "Welche Größe haben Sie?", "Quelle taille faites-vous ?"],
+        ["A2", "anprobieren", "essayer (un vêtement)", "Kann ich das Kleid anprobieren?", "Puis-je essayer la robe ?"],
+        ["A2", "passen", "aller, être à la bonne taille", "Die Hose muss gut passen.", "Le pantalon doit bien aller."],
+        ["A2", "der Friseur", "le coiffeur", "Ich gehe morgen zum Friseur.", "Je vais chez le coiffeur demain."],
+        ["B1", "der Geschmack", "le goût", "Du hast einen guten Geschmack.", "Tu as bon goût."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Au magasin",
+          "lignes": [["A", "Kann ich Ihnen helfen?", "Puis-je vous aider ?"], ["B", "", ""], ["A", "Die Jacken sind hier vorne.", "Les vestes sont ici, devant."]],
+          "bonne": ["Ja, ich suche eine schwarze Jacke.", "Oui, je cherche une veste noire."],
+          "pieges": [["Die Farbe ist schön.", "La couleur est belle."], ["Meine Schwester ist Friseurin.", "Ma sœur est coiffeuse."]],
+          "aide": "« Ich suche … » = je cherche. Le vendeur vouvoie : « Ihnen » est la forme polie."
+        },
+        {
+          "n": "A2",
+          "titre": "Dans la cabine",
+          "lignes": [["A", "Wie passt die Hose?", "Comment va le pantalon ?"], ["B", "", ""], ["A", "Moment, ich schaue mal nach.", "Un instant, je vais voir."]],
+          "bonne": ["Sie ist zu klein. Haben Sie die auch eine Nummer größer?", "Il est trop petit. L'avez-vous aussi une taille au-dessus ?"],
+          "pieges": [["Ich bezahle mit Karte.", "Je paie par carte."], ["Der Friseur hat heute geschlossen.", "Le coiffeur est fermé aujourd'hui."]],
+          "aide": "« zu klein » = trop petit, « zu groß » = trop grand. « eine Nummer größer » = une taille au-dessus."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« Die Schuhe sind zu teuer » veut dire que les chaussures sont trop chères.", "V", "« zu » devant un adjectif = trop : zu teuer, zu klein."],
+        ["A2", "En allemand, « die Hose » (le pantalon) est un mot au singulier.", "V", "On dit « eine Hose » pour un seul pantalon : Die Hose ist neu."]
+      ]
+    },
+    "tech": {
+      "mots": [
+        ["A1", "das Handy", "le téléphone portable", "Mein Handy ist kaputt.", "Mon téléphone est cassé."],
+        ["A1", "das Internet", "l'internet", "Das Internet ist heute langsam.", "L'internet est lent aujourd'hui."],
+        ["A2", "die Nachricht", "le message", "Ich schreibe dir eine Nachricht.", "Je t'écris un message."],
+        ["A1", "schicken", "envoyer", "Kannst du mir das Foto schicken?", "Peux-tu m'envoyer la photo ?"],
+        ["A2", "das Passwort", "le mot de passe", "Ich habe mein Passwort vergessen.", "J'ai oublié mon mot de passe."],
+        ["A2", "der Akku", "la batterie", "Der Akku ist fast leer.", "La batterie est presque vide."],
+        ["A2", "herunterladen", "télécharger", "Du musst die App herunterladen.", "Tu dois télécharger l'application."],
+        ["A2", "der Bildschirm", "l'écran", "Der Bildschirm ist zu dunkel.", "L'écran est trop sombre."],
+        ["B1", "die künstliche Intelligenz", "l'intelligence artificielle", "Die künstliche Intelligenz verändert viele Berufe.", "L'intelligence artificielle change beaucoup de métiers."],
+        ["A2", "die Datei", "le fichier", "Ich schicke dir die Datei.", "Je t'envoie le fichier."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Le wifi à la maison",
+          "lignes": [["A", "Hast du WLAN zu Hause?", "Tu as le wifi à la maison ?"], ["B", "", ""], ["A", "Bei mir auch. Abends ist es schlimm.", "Chez moi aussi. Le soir, c'est terrible."]],
+          "bonne": ["Ja, aber es ist ziemlich langsam.", "Oui, mais il est assez lent."],
+          "pieges": [["Mein Handy ist drei Jahre alt.", "Mon téléphone a trois ans."], ["Ich lade die App herunter.", "Je télécharge l'application."]],
+          "aide": "« WLAN » est le mot allemand pour le wifi. « ziemlich » = assez."
+        },
+        {
+          "n": "A2",
+          "titre": "Le mot de passe",
+          "lignes": [["A", "Entschuldigung, wie ist das WLAN-Passwort?", "Excusez-moi, quel est le mot de passe du wifi ?"], ["B", "", ""], ["A", "Ach so, danke schön!", "Ah d'accord, merci beaucoup !"]],
+          "bonne": ["Es steht auf dem Zettel an der Tür.", "Il est écrit sur le papier, sur la porte."],
+          "pieges": [["Mein Akku ist leider leer.", "Ma batterie est malheureusement vide."], ["Ich schicke dir morgen ein Foto.", "Je t'envoie une photo demain."]],
+          "aide": "« Es steht auf … » = c'est écrit sur… « der Zettel » = le petit papier."
+        }
+      ],
+      "affirmations": [
+        ["A1", "En allemand, un téléphone portable s'appelle « das Handy ».", "V", "Le mot ressemble à de l'anglais, mais seuls les germanophones l'emploient ainsi."],
+        ["A2", "« die Nachricht » (un message) et « die Nachrichten » (les informations) viennent du même mot.", "V", "Au pluriel, « die Nachrichten » désigne aussi le journal de la télévision ou de la radio."]
+      ]
+    },
+    "business": {
+      "mots": [
+        ["A1", "das Geld", "l'argent", "Ich habe kein Geld dabei.", "Je n'ai pas d'argent sur moi."],
+        ["A1", "kaufen", "acheter", "Ich möchte ein Ticket kaufen.", "Je voudrais acheter un billet."],
+        ["A1", "der Preis", "le prix", "Der Preis ist zu hoch.", "Le prix est trop élevé."],
+        ["A1", "billig", "bon marché", "Das Ticket ist sehr billig.", "Le billet est très bon marché."],
+        ["A1", "bezahlen", "payer", "Kann ich mit Karte bezahlen?", "Puis-je payer par carte ?"],
+        ["A2", "sparen", "économiser", "Ich muss jeden Monat sparen.", "Je dois économiser chaque mois."],
+        ["A2", "das Konto", "le compte en banque", "Ich brauche ein Konto in Deutschland.", "J'ai besoin d'un compte en Allemagne."],
+        ["A2", "der Kunde", "le client", "Der Kunde hat immer recht.", "Le client a toujours raison."],
+        ["B1", "das Unternehmen", "l'entreprise", "Das Unternehmen sucht neue Mitarbeiter.", "L'entreprise cherche de nouveaux employés."],
+        ["A1", "die Rechnung", "la facture, l'addition", "Die Rechnung kommt per E-Mail.", "La facture arrive par e-mail."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Au marché",
+          "lignes": [["A", "Was kostet das, bitte?", "Combien ça coûte, s'il vous plaît ?"], ["B", "", ""], ["A", "Gut, dann nehme ich zwei.", "Bien, alors j'en prends deux."]],
+          "bonne": ["Das kostet fünf Euro.", "Ça coûte cinq euros."],
+          "pieges": [["Ich bezahle morgen die Miete.", "Je paie le loyer demain."], ["Der Kunde ist schon weg.", "Le client est déjà parti."]],
+          "aide": "« Was kostet das? » = combien ça coûte ? On répond : « Das kostet … Euro »."
+        },
+        {
+          "n": "A2",
+          "titre": "À la banque",
+          "lignes": [["A", "Guten Tag, ich möchte ein Konto eröffnen.", "Bonjour, je voudrais ouvrir un compte."], ["B", "", ""], ["A", "Ja, hier ist er.", "Oui, le voici."]],
+          "bonne": ["Gern. Haben Sie Ihren Pass dabei?", "Volontiers. Avez-vous votre passeport sur vous ?"],
+          "pieges": [["Der Preis ist heute sehr niedrig.", "Le prix est très bas aujourd'hui."], ["Ich spare für ein neues Auto.", "J'économise pour une nouvelle voiture."]],
+          "aide": "« ein Konto eröffnen » = ouvrir un compte. « dabeihaben » = avoir sur soi : « Haben Sie Ihren Pass dabei? »."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« billig » veut dire « cher ».", "F", "« billig » = bon marché. « Cher » se dit « teuer »."],
+        ["A2", "Au restaurant, pour demander l'addition, on dit : « Die Rechnung, bitte ».", "V", "On peut aussi dire : « Zahlen, bitte »."]
+      ]
+    },
+    "visa": {
+      "mots": [
+        ["A1", "der Pass", "le passeport", "Mein Pass ist noch gültig.", "Mon passeport est encore valable."],
+        ["A1", "der Termin", "le rendez-vous", "Ich habe morgen einen Termin.", "J'ai un rendez-vous demain."],
+        ["A1", "das Formular", "le formulaire", "Bitte füllen Sie das Formular aus.", "Veuillez remplir le formulaire."],
+        ["A2", "die Botschaft", "l'ambassade", "Die Botschaft ist in Jaunde.", "L'ambassade est à Yaoundé."],
+        ["A1", "unterschreiben", "signer", "Sie müssen hier unterschreiben.", "Vous devez signer ici."],
+        ["A2", "der Antrag", "la demande (le dossier)", "Ich möchte einen Antrag stellen.", "Je voudrais déposer une demande."],
+        ["A2", "die Unterlagen", "les pièces du dossier", "Haben Sie alle Unterlagen dabei?", "Avez-vous toutes les pièces du dossier ?"],
+        ["A2", "der Aufenthalt", "le séjour", "Wie lange dauert Ihr Aufenthalt?", "Combien de temps dure votre séjour ?"],
+        ["B1", "die Aufenthaltserlaubnis", "le permis de séjour (temporaire)", "Ich brauche eine Aufenthaltserlaubnis.", "J'ai besoin d'un permis de séjour."],
+        ["B1", "die Bescheinigung", "l'attestation", "Ich brauche eine Bescheinigung von der Universität.", "J'ai besoin d'une attestation de l'université."]
+      ],
+      "dialogues": [
+        {
+          "n": "A2",
+          "titre": "L'entretien de visa",
+          "lignes": [["A", "Warum möchten Sie in Deutschland studieren?", "Pourquoi voulez-vous étudier en Allemagne ?"], ["B", "", ""], ["A", "Und was möchten Sie studieren?", "Et que voulez-vous étudier ?"]],
+          "bonne": ["Weil die Universitäten dort sehr gut sind.", "Parce que les universités y sont très bonnes."],
+          "pieges": [["Ich habe zwei Brüder und eine Schwester.", "J'ai deux frères et une sœur."], ["Mein Pass ist im Koffer.", "Mon passeport est dans la valise."]],
+          "aide": "À « Warum? » (pourquoi), on répond avec « Weil … » et le verbe à la fin : « weil … gut sind »."
+        },
+        {
+          "n": "A2",
+          "titre": "Au guichet",
+          "lignes": [["A", "Guten Tag. Haben Sie einen Termin?", "Bonjour. Avez-vous un rendez-vous ?"], ["B", "", ""], ["A", "Danke. Bitte nehmen Sie Platz.", "Merci. Veuillez vous asseoir."]],
+          "bonne": ["Ja, um zehn Uhr. Mein Name ist Kamga.", "Oui, à dix heures. Mon nom est Kamga."],
+          "pieges": [["Nein danke, ich habe keinen Hunger.", "Non merci, je n'ai pas faim."], ["Die Botschaft ist sehr groß.", "L'ambassade est très grande."]],
+          "aide": "« einen Termin haben » = avoir rendez-vous. On donne l'heure avec « um » : « um zehn Uhr »."
+        }
+      ],
+      "affirmations": [
+        ["A1", "Dans une administration allemande, on dit « Sie » (vous) aux employés.", "V", "Le vouvoiement (« Sie ») est la règle avec les personnes qu'on ne connaît pas."],
+        ["A2", "« einen Antrag stellen » veut dire « retirer un dossier ».", "F", "« einen Antrag stellen » = déposer une demande."]
+      ]
+    },
+    "logement": {
+      "mots": [
+        ["A1", "die Wohnung", "l'appartement", "Die Wohnung ist klein, aber hell.", "L'appartement est petit, mais lumineux."],
+        ["A1", "das Zimmer", "la chambre, la pièce", "Mein Zimmer ist im zweiten Stock.", "Ma chambre est au deuxième étage."],
+        ["A1", "die Miete", "le loyer", "Die Miete ist sehr hoch.", "Le loyer est très élevé."],
+        ["A1", "der Schlüssel", "la clé", "Wo ist mein Schlüssel?", "Où est ma clé ?"],
+        ["A1", "die Küche", "la cuisine", "Die Küche ist ganz neu.", "La cuisine est toute neuve."],
+        ["A2", "der Vermieter", "le propriétaire (qui loue)", "Der Vermieter wohnt im Erdgeschoss.", "Le propriétaire habite au rez-de-chaussée."],
+        ["A2", "die Nebenkosten", "les charges", "Wie hoch sind die Nebenkosten?", "À combien s'élèvent les charges ?"],
+        ["A2", "umziehen", "déménager", "Ich möchte nächsten Monat umziehen.", "Je voudrais déménager le mois prochain."],
+        ["B1", "die Kaution", "la caution", "Die Kaution bekomme ich später zurück.", "Je récupère la caution plus tard."],
+        ["B1", "der Mietvertrag", "le contrat de location", "Ich unterschreibe morgen den Mietvertrag.", "Je signe le contrat de location demain."]
+      ],
+      "dialogues": [
+        {
+          "n": "A2",
+          "titre": "Visite d'une chambre",
+          "lignes": [["A", "Guten Tag, ich interessiere mich für das Zimmer.", "Bonjour, la chambre m'intéresse."], ["B", "", ""], ["A", "Ja, gern. Passt es um siebzehn Uhr?", "Oui, volontiers. Dix-sept heures, cela convient ?"]],
+          "bonne": ["Schön! Möchten Sie es heute besichtigen?", "Très bien ! Voulez-vous la visiter aujourd'hui ?"],
+          "pieges": [["Der Schlüssel liegt auf dem Tisch.", "La clé est sur la table."], ["Ich koche gern in der Küche.", "J'aime cuisiner dans la cuisine."]],
+          "aide": "« sich interessieren für » = s'intéresser à. « besichtigen » = visiter (un logement)."
+        },
+        {
+          "n": "A2",
+          "titre": "Le loyer",
+          "lignes": [["A", "Wie hoch ist die Miete?", "À combien s'élève le loyer ?"], ["B", "", ""], ["A", "Das ist in Ordnung. Wann kann ich einziehen?", "Cela me convient. Quand puis-je emménager ?"]],
+          "bonne": ["Vierhundert Euro im Monat, mit Nebenkosten.", "Quatre cents euros par mois, charges comprises."],
+          "pieges": [["Das Zimmer hat ein großes Fenster.", "La chambre a une grande fenêtre."], ["Ich wohne seit einem Jahr hier.", "J'habite ici depuis un an."]],
+          "aide": "« Wie hoch ist …? » sert à demander un montant. « im Monat » = par mois. Le montant de ce dialogue n'est qu'un exemple."
+        }
+      ],
+      "affirmations": [
+        ["A2", "« die Warmmiete » est le loyer avec les charges.", "V", "« warm » = charges comprises ; « die Kaltmiete » = le loyer seul."],
+        ["A2", "Une « WG » (Wohngemeinschaft) est un logement qu'on partage à plusieurs.", "V", "C'est la colocation : chacun a sa chambre, la cuisine est commune."]
+      ]
+    },
+    "travail": {
+      "mots": [
+        ["A1", "die Arbeit", "le travail", "Die Arbeit beginnt um acht.", "Le travail commence à huit heures."],
+        ["A1", "der Chef", "le chef, le patron", "Der Chef ist sehr nett.", "Le chef est très gentil."],
+        ["A1", "der Kollege", "le collègue", "Mein Kollege hilft mir oft.", "Mon collègue m'aide souvent."],
+        ["A1", "die Pause", "la pause", "Wir machen jetzt eine Pause.", "Nous faisons une pause maintenant."],
+        ["A1", "arbeiten", "travailler", "Ich möchte in Deutschland arbeiten.", "Je voudrais travailler en Allemagne."],
+        ["A2", "das Gehalt", "le salaire", "Das Gehalt kommt am Monatsende.", "Le salaire arrive à la fin du mois."],
+        ["A2", "die Bewerbung", "la candidature", "Ich schreibe heute eine Bewerbung.", "J'écris une candidature aujourd'hui."],
+        ["A2", "die Erfahrung", "l'expérience", "Ich habe drei Jahre Erfahrung.", "J'ai trois ans d'expérience."],
+        ["B1", "das Vorstellungsgespräch", "l'entretien d'embauche", "Morgen habe ich ein Vorstellungsgespräch.", "Demain, j'ai un entretien d'embauche."],
+        ["A2", "die Ausbildung", "la formation à un métier", "Ich mache eine Ausbildung zum Pfleger.", "Je fais une formation de soignant."]
+      ],
+      "dialogues": [
+        {
+          "n": "A2",
+          "titre": "Premier jour de travail",
+          "lignes": [["A", "Herzlich willkommen! Ich bin Frau Becker, Ihre Chefin.", "Bienvenue ! Je suis Mme Becker, votre responsable."], ["B", "", ""], ["A", "Kommen Sie, ich zeige Ihnen Ihren Arbeitsplatz.", "Venez, je vous montre votre poste de travail."]],
+          "bonne": ["Guten Morgen, Frau Becker. Freut mich!", "Bonjour, Madame Becker. Enchanté !"],
+          "pieges": [["Tschüss, bis morgen!", "Salut, à demain !"], ["Ich mache jetzt eine Pause.", "Je fais une pause maintenant."]],
+          "aide": "« Freut mich! » = enchanté. Au travail, on dit « Sie » et « Frau … » ou « Herr … » tant qu'on ne vous propose pas le « du »."
+        },
+        {
+          "n": "B1",
+          "titre": "Entretien d'embauche",
+          "lignes": [["A", "Erzählen Sie bitte etwas über sich.", "Parlez-moi un peu de vous, s'il vous plaît."], ["B", "", ""], ["A", "Sehr gut. Und warum möchten Sie bei uns arbeiten?", "Très bien. Et pourquoi voulez-vous travailler chez nous ?"]],
+          "bonne": ["Ich bin Krankenpfleger und habe fünf Jahre Erfahrung.", "Je suis infirmier et j'ai cinq ans d'expérience."],
+          "pieges": [["Ich möchte bitte einen Kaffee.", "Je voudrais un café, s'il vous plaît."], ["Das Gehalt ist mir zu niedrig.", "Le salaire est trop bas pour moi."]],
+          "aide": "« Erzählen Sie etwas über sich » : question classique d'entretien. On répond par son métier et son expérience."
+        }
+      ],
+      "affirmations": [
+        ["A2", "En Allemagne, on arrive à l'heure exacte à un rendez-vous de travail.", "V", "La ponctualité (« die Pünktlichkeit ») compte beaucoup : mieux vaut arriver un peu en avance."],
+        ["B1", "La « duale Ausbildung » mélange l'école et le travail dans une entreprise.", "V", "C'est la formation en alternance : on apprend un métier à l'école et dans une entreprise."]
+      ]
+    },
+    "universite": {
+      "mots": [
+        ["A1", "der Student", "l'étudiant", "Der Student lernt in der Bibliothek.", "L'étudiant étudie à la bibliothèque."],
+        ["A1", "lernen", "apprendre, étudier", "Ich möchte Deutsch lernen.", "Je voudrais apprendre l'allemand."],
+        ["A1", "die Prüfung", "l'examen", "Die Prüfung ist am Montag.", "L'examen est lundi."],
+        ["A1", "der Kurs", "le cours", "Der Kurs beginnt im Oktober.", "Le cours commence en octobre."],
+        ["A2", "die Bibliothek", "la bibliothèque", "Die Bibliothek ist heute geschlossen.", "La bibliothèque est fermée aujourd'hui."],
+        ["A2", "das Semester", "le semestre", "Das Semester dauert sechs Monate.", "Le semestre dure six mois."],
+        ["A2", "die Vorlesung", "le cours magistral", "Die Vorlesung findet im Hörsaal statt.", "Le cours magistral a lieu dans l'amphithéâtre."],
+        ["A2", "bestehen", "réussir (un examen)", "Ich will die Prüfung bestehen.", "Je veux réussir l'examen."],
+        ["B1", "die Einschreibung", "l'inscription", "Die Einschreibung endet nächste Woche.", "L'inscription se termine la semaine prochaine."],
+        ["B1", "das Stipendium", "la bourse d'études", "Ich bewerbe mich um ein Stipendium.", "Je postule à une bourse."]
+      ],
+      "dialogues": [
+        {
+          "n": "A2",
+          "titre": "Au secrétariat",
+          "lignes": [["A", "Guten Tag, ich möchte mich einschreiben.", "Bonjour, je voudrais m'inscrire."], ["B", "", ""], ["A", "Ja, hier ist sie.", "Oui, la voici."]],
+          "bonne": ["Gern. Haben Sie Ihre Zulassung dabei?", "Volontiers. Avez-vous votre lettre d'admission ?"],
+          "pieges": [["Die Vorlesung war sehr interessant.", "Le cours était très intéressant."], ["Ich lerne jeden Tag neue Wörter.", "J'apprends chaque jour de nouveaux mots."]],
+          "aide": "« sich einschreiben » = s'inscrire (à l'université). « die Zulassung » = l'admission."
+        },
+        {
+          "n": "A2",
+          "titre": "Entre étudiants",
+          "lignes": [["A", "Hallo, bist du auch neu hier?", "Salut, tu es nouveau ici aussi ?"], ["B", "", ""], ["A", "Ich auch! Gehen wir zusammen in die Mensa?", "Moi aussi ! On va ensemble au restaurant universitaire ?"]],
+          "bonne": ["Ja, ich studiere Informatik im ersten Semester.", "Oui, j'étudie l'informatique, en premier semestre."],
+          "pieges": [["Nein, die Prüfung ist nicht schwer.", "Non, l'examen n'est pas difficile."], ["Die Bibliothek ist dort links.", "La bibliothèque est là-bas à gauche."]],
+          "aide": "Entre étudiants, on se tutoie (« du »). « die Mensa » = le restaurant universitaire."
+        }
+      ],
+      "affirmations": [
+        ["A1", "Entre étudiants, en Allemagne, on se dit « du » (tu).", "V", "On garde « Sie » pour les professeurs et pour l'administration."],
+        ["A2", "« die Mensa » est la bibliothèque de l'université.", "F", "« die Mensa » est le restaurant universitaire. La bibliothèque : « die Bibliothek »."]
+      ]
+    },
+    "quotidien": {
+      "mots": [
+        ["A1", "der Bahnhof", "la gare", "Der Bahnhof ist nicht weit.", "La gare n'est pas loin."],
+        ["A1", "die Fahrkarte", "le billet de transport", "Ich brauche eine Fahrkarte nach Berlin.", "J'ai besoin d'un billet pour Berlin."],
+        ["A1", "der Supermarkt", "le supermarché", "Der Supermarkt schließt um acht.", "Le supermarché ferme à huit heures."],
+        ["A1", "der Arzt", "le médecin", "Ich muss zum Arzt gehen.", "Je dois aller chez le médecin."],
+        ["A1", "links", "à gauche", "Die Apotheke ist dort links.", "La pharmacie est là-bas à gauche."],
+        ["A2", "die Haltestelle", "l'arrêt de bus", "Die Haltestelle ist gleich hier.", "L'arrêt est juste ici."],
+        ["A2", "umsteigen", "changer de train ou de bus", "Sie müssen in Köln umsteigen.", "Vous devez changer à Cologne."],
+        ["A2", "die Verspätung", "le retard", "Der Zug hat zehn Minuten Verspätung.", "Le train a dix minutes de retard."],
+        ["B1", "die Krankenversicherung", "l'assurance maladie", "Jeder Student braucht eine Krankenversicherung.", "Chaque étudiant a besoin d'une assurance maladie."],
+        ["B1", "die Anmeldung", "la déclaration de domicile", "Die Anmeldung mache ich im Bürgeramt.", "Je fais ma déclaration de domicile à la mairie de quartier."]
+      ],
+      "dialogues": [
+        {
+          "n": "A1",
+          "titre": "Dans la rue",
+          "lignes": [["A", "Entschuldigung, wo ist der Bahnhof?", "Excusez-moi, où est la gare ?"], ["B", "", ""], ["A", "Vielen Dank!", "Merci beaucoup !"]],
+          "bonne": ["Gehen Sie geradeaus und dann links.", "Allez tout droit, puis à gauche."],
+          "pieges": [["Der Zug fährt um neun Uhr.", "Le train part à neuf heures."], ["Ich fahre mit dem Bus.", "Je prends le bus."]],
+          "aide": "« geradeaus » = tout droit, « links » = à gauche, « rechts » = à droite."
+        },
+        {
+          "n": "A2",
+          "titre": "Chez le médecin",
+          "lignes": [["A", "Guten Tag. Was fehlt Ihnen?", "Bonjour. Qu'est-ce qui ne va pas ?"], ["B", "", ""], ["A", "Ich verstehe. Ich untersuche Sie jetzt.", "Je comprends. Je vais vous examiner."]],
+          "bonne": ["Ich habe seit gestern Fieber und Kopfschmerzen.", "J'ai de la fièvre et mal à la tête depuis hier."],
+          "pieges": [["Ich nehme den Bus um acht.", "Je prends le bus de huit heures."], ["Die Apotheke ist heute geschlossen.", "La pharmacie est fermée aujourd'hui."]],
+          "aide": "« Was fehlt Ihnen? » est la question du médecin : « de quoi souffrez-vous ? ». « seit gestern » = depuis hier."
+        }
+      ],
+      "affirmations": [
+        ["A1", "« Guten Morgen » se dit le matin, « Guten Abend » le soir.", "V", "Dans la journée, on dit « Guten Tag », et « Hallo » entre amis."],
+        ["A2", "Dans une gare allemande, « Verspätung » annonce que le train est en avance.", "F", "« die Verspätung » = le retard. « Der Zug hat Verspätung » : le train est en retard."]
+      ]
+    }
+  }
+}
