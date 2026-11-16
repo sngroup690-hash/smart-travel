@@ -8,3 +8,4 @@ tsconfig.tsbuildinfo
 public/semences-*
 public/noprecache
 data/langues/sujets
+public/worker-*.js

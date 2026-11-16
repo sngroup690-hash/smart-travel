@@ -65,3 +65,4 @@ public/semences-*/
 public/noprecache/
 recherche/.dossier-semences-langues
 recherche/ENVOIS-LANGUES.json
+/public/worker-*.js*
