@@ -121,6 +121,7 @@ export function FormulaireConnexion({ surConnecte }: { surConnecte: () => void }
           surChangement={(v) => {
             if (v.pays !== contact.pays) paysChoisi.current = true;
             setContact(v);
+            setErreur("");
           }}
           prefixe="co"
         />

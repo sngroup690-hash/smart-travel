@@ -51,22 +51,26 @@ export function ChampsContact({ valeur, surChangement, prefixe }: { valeur: Sais
         />
       </div>
       <div>
+        <label htmlFor={`${prefixe}-pays`} className="mb-1 block text-petit font-medium text-ink">
+          Pays de votre numéro WhatsApp
+        </label>
+        <select id={`${prefixe}-pays`} value={valeur.pays} onChange={(e) => surChangement({ ...valeur, pays: e.target.value })} className={CHAMP}>
+          {INDICATIFS.map((p) => (
+            <option key={p.code} value={p.code}>
+              {p.nom} (+{p.indicatif})
+            </option>
+          ))}
+        </select>
+      </div>
+      <div>
         <label htmlFor={`${prefixe}-numero`} className="mb-1 block text-petit font-medium text-ink">
           Numéro WhatsApp
         </label>
-        <div className="flex gap-2">
-          <select
-            aria-label="Pays du numéro"
-            value={valeur.pays}
-            onChange={(e) => surChangement({ ...valeur, pays: e.target.value })}
-            className={`${CHAMP} w-[46%] min-w-0 shrink-0 truncate pr-1`}
-          >
-            {INDICATIFS.map((p) => (
-              <option key={p.code} value={p.code}>
-                {p.nom} (+{p.indicatif})
-              </option>
-            ))}
-          </select>
+        <div className="flex items-stretch gap-2">
+          {/* L'indicatif est rappelé devant la case : la personne voit qu'elle n'a pas à le retaper. */}
+          <span aria-hidden className="montant flex min-h-[48px] shrink-0 items-center rounded-champ border border-line px-3 text-[16px] text-ink-muted">
+            +{pays.indicatif}
+          </span>
           <input
             id={`${prefixe}-numero`}
             type="tel"
@@ -77,7 +81,7 @@ export function ChampsContact({ valeur, surChangement, prefixe }: { valeur: Sais
             onChange={(e) => surChangement({ ...valeur, numero: e.target.value })}
             placeholder={pays.code === "CM" ? "6 77 12 34 56" : "Votre numéro"}
             aria-describedby={`${prefixe}-numero-aide`}
-            className={`${CHAMP} min-w-0 flex-1`}
+            className="min-h-[48px] min-w-0 flex-1 rounded-champ border border-line bg-white px-3 text-[16px] text-ink placeholder:text-ink-muted"
           />
         </div>
         <p id={`${prefixe}-numero-aide`} className="mt-1 text-mention text-ink-muted">
@@ -109,7 +113,14 @@ export function FormulaireContact({ titreBouton, surFini }: { titreBouton: strin
 
   return (
     <form onSubmit={envoyer} noValidate className="flex w-full flex-col gap-4 text-left">
-      <ChampsContact valeur={saisie} surChangement={setSaisie} prefixe="fc" />
+      <ChampsContact
+        valeur={saisie}
+        surChangement={(v) => {
+          setSaisie(v);
+          setErreur("");
+        }}
+        prefixe="fc"
+      />
       {erreur ? (
         <p role="alert" className="rounded-champ border border-danger p-3 text-petit text-danger">
           {erreur}
@@ -137,9 +148,9 @@ export function FenetreContact() {
       <div className="carte rounded-carte p-4">
         <FormulaireContact titreBouton="Continuer" />
       </div>
-      <p className="flex items-start justify-center gap-2 text-center text-mention text-ink-muted">
-        <MessageCircle aria-hidden size={14} className="mt-0.5 shrink-0" />
-        <span>Votre numéro n&apos;est ni vendu ni publié. Compte : {s.email}</span>
+      <p className="text-center text-mention text-ink-muted">
+        <MessageCircle aria-hidden size={14} className="mr-1 inline-block align-[-2px]" />
+        Votre numéro n&apos;est ni vendu ni publié. Compte : {s.email}
       </p>
       <button type="button" onClick={() => void s.seDeconnecter()} className="mx-auto min-h-[44px] text-petit font-medium text-green-700 underline">
         Me déconnecter

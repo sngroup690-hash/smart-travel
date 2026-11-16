@@ -315,7 +315,7 @@ try {
   await toucher("Créer un compte");
   await voir("Votre nom");
   await voir("Numéro WhatsApp");
-  noter((await valeur('select[aria-label="Pays du numéro"]')) === "SN", "le pays du numéro suit le pays de départ du questionnaire (Sénégal)");
+  noter((await valeur("#co-pays")) === "SN", "le pays du numéro suit le pays de départ du questionnaire (Sénégal)");
   await toucher("Créer mon compte");
   await voir("Indiquez votre nom.");
   await ecrire("#co-nom", "Awa Ndiaye");
