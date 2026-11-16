@@ -133,10 +133,11 @@ export default async function PageAccueil() {
         <Reveler comme="section" aria-label="Les chiffres en direct" className="py-4">
           <ul className="grid grid-cols-2 gap-3 lg:grid-cols-4">
             {[
-              { valeur: t.offres, libelle: "offres d'emploi réelles en ce moment", Icone: Briefcase },
-              { valeur: t.visa, libelle: "chez des employeurs qui recrutent aussi à l'étranger", Icone: Sparkles },
-              { valeur: t.formations, libelle: "formations en alternance, payées", Icone: GraduationCap },
-              { valeur: t.bourses, libelle: "bourses officielles ouvertes aux Africains", Icone: BadgeCheck },
+              // Chaque libellé dit ce qu'on compte (demande de Frank, 16/11 : « tout doit être explicite, c'est 690 quoi ? »).
+              { valeur: t.offres, libelle: "offres d'emploi réelles, publiées en ce moment dans nos pays de destination", Icone: Briefcase },
+              { valeur: t.visa, libelle: `offres d'emploi (sur les ${ecrireNombre(t.offres)}) dont l'employeur dit recruter aussi des personnes qui vivent à l'étranger`, Icone: Sparkles },
+              { valeur: t.formations, libelle: "formations en alternance en Allemagne : vous apprenez un métier en étant payé", Icone: GraduationCap },
+              { valeur: t.bourses, libelle: "bourses d'études officielles ouvertes aux étudiants africains", Icone: BadgeCheck },
             ]
               .filter((c) => c.valeur > 0)
               .map(({ valeur, libelle, Icone }) => (

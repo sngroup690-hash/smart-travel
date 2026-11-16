@@ -53,9 +53,9 @@ export function PageDestination({ d, autres }: { d: DestinationPublique; autres:
   const photo = v.photos[0] ?? null;
   const vers = versLePays(d.code, d.nom);
   const chiffres = [
-    { valeur: d.offres.total, libelle: "offres d'emploi réelles en ce moment", Icone: Briefcase },
-    { valeur: d.offres.visa, libelle: "d'employeurs qui disent recruter aussi à l'étranger", Icone: Sparkles },
-    { valeur: d.offres.formations, libelle: "formations en alternance, payées", Icone: GraduationCap },
+    { valeur: d.offres.total, libelle: `offres d'emploi réelles publiées en ce moment ${vers}`, Icone: Briefcase },
+    { valeur: d.offres.visa, libelle: `offres d'emploi (sur les ${ecrireNombre(d.offres.total)}) dont l'employeur dit recruter aussi des personnes qui vivent à l'étranger`, Icone: Sparkles },
+    { valeur: d.offres.formations, libelle: "formations en alternance : vous apprenez un métier en étant payé", Icone: GraduationCap },
     { valeur: v.bourses.length, libelle: v.bourses.length > 1 ? "bourses officielles ouvertes aux Africains" : "bourse officielle ouverte aux Africains", Icone: Award },
   ].filter((c) => c.valeur > 0);
   const verifie = dateCourte(v.verifieLe ?? d.verifieLe);

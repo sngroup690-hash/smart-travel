@@ -44,9 +44,9 @@ export default async function PageDestinations() {
           </p>
           <ul className="flex flex-wrap gap-2">
             {[
-              { Icone: Briefcase, valeur: t.offres, libelle: "offres d'emploi en ce moment" },
-              { Icone: Sparkles, valeur: t.visa, libelle: "d'employeurs qui recrutent à l'étranger" },
-              { Icone: GraduationCap, valeur: t.formations, libelle: "formations en alternance" },
+              { Icone: Briefcase, valeur: t.offres, libelle: "offres d'emploi réelles en ce moment" },
+              { Icone: Sparkles, valeur: t.visa, libelle: "offres dont l'employeur recrute aussi des personnes vivant à l'étranger" },
+              { Icone: GraduationCap, valeur: t.formations, libelle: "formations en alternance payées (Allemagne)" },
             ]
               .filter((c) => c.valeur > 0)
               .map(({ Icone, valeur, libelle }) => (
