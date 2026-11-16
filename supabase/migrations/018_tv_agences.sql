@@ -18,6 +18,7 @@
 insert into public.tv_reglages (cle, valeur, note) values
   ('agences_commission_pourcent', '3'::jsonb,
    'Commission de Smart TRAVEL sur chaque billet vendu par une agence partenaire, en % du prix du billet. Taux donné à chaque nouvelle agence (il reste modifiable agence par agence dans Admin → Agences). Valeur de départ à confirmer par Frank.'),
+  -- 16/11/2026 : Frank confirme 3 %. La note du réglage a été mise à jour en base (« 3 % confirmé par Frank le 16/11/2026 »).
   ('agences_commission_fixe_fcfa', '0'::jsonb,
    'Montant fixe en FCFA ajouté à la commission pour chaque billet (par passager). 0 = aucun.'),
   ('agences_versement', to_jsonb('La commission due se règle chaque mois par Mobile Money à Smart TRAVEL. Le numéro de versement vous est donné sur WhatsApp à la validation de votre agence.'::text),
