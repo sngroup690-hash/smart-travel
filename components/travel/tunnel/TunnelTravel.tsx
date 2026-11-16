@@ -18,26 +18,35 @@ import {
   Languages,
   ListChecks,
   Lock,
+  MapPin,
   MessageCircle,
   MessageSquare,
   PenLine,
   ShieldAlert,
+  Sparkles,
   Wallet,
   X,
   type LucideIcon,
 } from "lucide-react";
-// Nom écrit ici : la constante de Coque vient d'un fichier client et ne se lit pas dans une phrase côté serveur.
-const NOM = "Smart TRAVEL";
 import { Drapeau } from "@/components/travel/Drapeau";
 import { Compteur } from "@/components/travel/vitrine/Animations";
 import { CreditPhoto, FondPays } from "@/components/travel/vitrine/Elements";
 import { DESTINATIONS } from "@/lib/travel/pays";
-import { totaux, versLePays, type ResumeDestination } from "@/lib/travel/vitrine";
+import { totaux, versLePays, type OffreUne, type ResumeDestination } from "@/lib/travel/vitrine";
 import { ModaleInscription } from "./ModaleInscription";
 import { TrajetVisiteur, type Escale } from "./TrajetVisiteur";
 import css from "./tunnel.module.css";
 
+// Nom écrit ici : la constante de Coque vient d'un fichier client et ne se lit pas dans une phrase côté serveur.
+const NOM = "Smart TRAVEL";
 const JAUNE = "text-[#ffd43b]";
+
+/** « 14 nov. » : la date d'une offre, sans l'année. */
+function dateOffre(iso: string | null): string {
+  if (!iso) return "";
+  const d = new Date(`${iso}T12:00:00Z`);
+  return Number.isNaN(d.getTime()) ? "" : d.toLocaleDateString("fr-FR", { day: "numeric", month: "short", timeZone: "UTC" });
+}
 
 const SANS = ["Sans agent", "Sans frais cachés", "Sans fausses promesses"];
 
@@ -119,7 +128,7 @@ const sur = (x: string) => <p className={`text-center text-mention font-bold upp
 const classeTitre = "mx-auto mt-3 max-w-3xl px-1 text-center font-titre text-[27px] font-bold leading-tight text-[#ffffff] sm:text-[36px]";
 const carte = "rounded-2xl bg-[rgba(255,255,255,0.06)] ring-1 ring-[rgba(255,255,255,0.10)]";
 
-export function TunnelTravel({ destinations, pays = null }: { destinations: ResumeDestination[]; pays?: string | null }) {
+export function TunnelTravel({ destinations, offres: toutesOffres = [], pays = null }: { destinations: ResumeDestination[]; offres?: OffreUne[]; pays?: string | null }) {
   const choisi = pays ? DESTINATIONS.find((d) => d.code === pays) ?? null : null;
   const resume = choisi ? destinations.find((d) => d.code === choisi.code) ?? null : null;
   const t = totaux(destinations);
@@ -138,6 +147,19 @@ export function TunnelTravel({ destinations, pays = null }: { destinations: Resu
         .map((d) => escale(d.code))
         .filter((e): e is Escale => e !== null);
   const avecPhoto = destinations.filter((d) => d.photo).sort((a, b) => b.offres - a.offres);
+  // Les offres d'emploi en direct (demande de Frank : les mettre en avant) : celles du pays de la page d'abord,
+  // jamais celles d'un pays avec une alerte (porte fermée) ; on postule depuis son espace, donc après l'inscription.
+  const alerte = new Set(destinations.filter((d) => d.alerte).map((d) => d.code));
+  const vues = new Set<string>();
+  const sures = toutesOffres.filter((o) => {
+    const cle = `${o.destination}|${o.titre}|${o.employeur}`.toLowerCase();
+    if (alerte.has(o.destination) || vues.has(cle)) return false;
+    vues.add(cle);
+    return true;
+  });
+  const duPays = choisi ? sures.filter((o) => o.destination === choisi.code) : [];
+  const offresVues = (duPays.length >= 3 ? duPays : [...duPays, ...sures.filter((o) => !duPays.includes(o))]).slice(0, 6);
+  const nomPays = (code: string) => DESTINATIONS.find((d) => d.code === code)?.nom ?? code;
 
   return (
     <main className="min-h-dvh bg-[#011a14] pb-32 text-[#ffffff]">
@@ -176,6 +198,9 @@ export function TunnelTravel({ destinations, pays = null }: { destinations: Resu
             <li className={`${css.verre} flex items-center gap-1.5 rounded-full px-3.5 py-1.5`}>
               <Check aria-hidden size={14} className={JAUNE} /> Les vrais montants en FCFA
             </li>
+            <li className={`${css.verre} flex items-center gap-1.5 rounded-full px-3.5 py-1.5`}>
+              <Check aria-hidden size={14} className={JAUNE} /> De vraies offres d&apos;emploi
+            </li>
           </ul>
           <p className="mx-auto mt-6 max-w-2xl text-[16px] leading-relaxed text-[rgba(255,255,255,0.80)] sm:text-[18px]">
             {NOM} vous montre ce qui est possible pour vous, combien cela coûte vraiment et chaque démarche dans l&apos;ordre, jusqu&apos;à l&apos;arrivée.
@@ -212,6 +237,63 @@ export function TunnelTravel({ destinations, pays = null }: { destinations: Resu
           </div>
         </div>
       </section>
+
+      {/* ===== LES OFFRES D'EMPLOI EN DIRECT (base, jamais inventées) ===== */}
+      {offresVues.length > 0 ? (
+        <section className="px-4 py-14">
+          <p className={`flex items-center justify-center gap-2 text-center text-mention font-bold uppercase tracking-[0.25em] ${JAUNE}`}>
+            <span className={`h-2 w-2 rounded-full bg-[#ef4444] ${css.pulse}`} /> En direct
+          </p>
+          <h2 className={classeTitre}>
+            De <Trait>vraies offres d&apos;emploi</Trait> en ce moment{choisi && duPays.length >= 3 ? ` ${ou}` : ""}
+          </h2>
+          <p className="mx-auto mt-3 max-w-2xl text-center text-[15px] leading-relaxed text-[rgba(255,255,255,0.75)]">
+            {offres > 0 ? `${entier(offres)} offres réelles${choisi ? ` ${ou}` : ` dans ${t.pays} pays`}. ` : ""}Dans votre espace, vous recevez celles qui correspondent à votre métier, avec le lien pour postuler et votre CV au format du pays.
+          </p>
+          <ul className="mx-auto mt-10 grid max-w-5xl gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {offresVues.map((o, i) => (
+              <li key={`${o.destination}-${o.titre}-${i}`} className={`flex flex-col gap-2 p-4 text-left ${carte}`}>
+                <p className="flex items-center justify-between gap-2 text-mention text-[rgba(255,255,255,0.70)]">
+                  <span className="inline-flex min-w-0 items-center gap-1.5 font-semibold text-[#ffffff]">
+                    <Drapeau code={o.destination} taille={16} /> <span className="truncate">{nomPays(o.destination)}</span>
+                  </span>
+                  {o.publieeLe ? <span className="shrink-0">publiée le {dateOffre(o.publieeLe)}</span> : null}
+                </p>
+                <h3 className="line-clamp-3 font-titre text-[16px] font-bold leading-snug">{o.titre}</h3>
+                {o.employeur || o.lieu ? (
+                  <p className="line-clamp-2 text-petit text-[rgba(255,255,255,0.72)]">
+                    {o.employeur}
+                    {o.employeur && o.lieu ? " · " : ""}
+                    {o.lieu ? (
+                      <span className="inline-flex items-center gap-0.5">
+                        <MapPin aria-hidden size={12} /> {o.lieu}
+                      </span>
+                    ) : null}
+                  </p>
+                ) : null}
+                <div className="mt-auto flex flex-wrap items-center justify-between gap-2 pt-1">
+                  {o.visa ? (
+                    <span className="inline-flex items-center gap-1 rounded-full bg-[rgba(63,224,142,0.15)] px-2.5 py-1 text-mention font-semibold text-[#6ee7b7]">
+                      <Sparkles aria-hidden size={12} /> Recrute aussi à l&apos;étranger
+                    </span>
+                  ) : (
+                    <span />
+                  )}
+                  <a href="#inscription" className={`inline-flex items-center gap-1 text-petit font-bold ${JAUNE}`}>
+                    <Lock aria-hidden size={13} /> Voir l&apos;offre
+                  </a>
+                </div>
+              </li>
+            ))}
+          </ul>
+          <p className="mx-auto mt-5 max-w-2xl text-center text-mention text-[rgba(255,255,255,0.60)]">
+            Vérifiez toujours l&apos;employeur, et ne payez jamais pour être embauché.
+          </p>
+          <div className="mt-8">
+            <Bouton texte="VOIR TOUTES LES OFFRES" />
+          </div>
+        </section>
+      ) : null}
 
       {/* ===== CE QUI FAIT ÉCHOUER ===== */}
       <section className="px-4 py-14">

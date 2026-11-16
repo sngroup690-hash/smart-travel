@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { TunnelTravel } from "@/components/travel/tunnel/TunnelTravel";
 import { DESTINATIONS } from "@/lib/travel/pays";
-import { lireDestinationsPubliques, versLePays } from "@/lib/travel/vitrine";
+import { lireDestinationPublique, lireDestinationsPubliques, lireOffresALaUne, versLePays, type OffreUne } from "@/lib/travel/vitrine";
 
 // Page de pub d'un pays (/inscription/ca, /inscription/lu, /inscription/au…) : même tunnel, titre et photo du pays,
 // et après l'inscription le groupe WhatsApp de ce pays (réglage « groupe_tunnel_ca »…, sinon le groupe général).
@@ -32,6 +32,12 @@ export function generateMetadata({ params }: Params): Metadata {
 export default async function InscriptionPays({ params }: Params) {
   const d = destination(params.pays);
   if (!d) notFound();
-  const destinations = await lireDestinationsPubliques().catch(() => []);
-  return <TunnelTravel destinations={destinations} pays={d.code} />;
+  const [destinations, offres, vitrine] = await Promise.all([
+    lireDestinationsPubliques().catch(() => []),
+    lireOffresALaUne(40).catch(() => []),
+    lireDestinationPublique(d.code).catch(() => null),
+  ]);
+  // Les vraies offres du pays d'abord (sans leur lien : on postule depuis son espace, après l'inscription).
+  const offresPays: OffreUne[] = (vitrine?.offres.exemples ?? []).map((o) => ({ destination: d.code, titre: o.titre, employeur: o.employeur, lieu: o.lieu, visa: o.visa, publieeLe: o.publieeLe }));
+  return <TunnelTravel destinations={destinations} offres={[...offresPays, ...offres]} pays={d.code} />;
 }

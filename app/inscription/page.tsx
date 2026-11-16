@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { TunnelTravel } from "@/components/travel/tunnel/TunnelTravel";
-import { lireDestinationsPubliques } from "@/lib/travel/vitrine";
+import { lireDestinationsPubliques, lireOffresALaUne } from "@/lib/travel/vitrine";
 
 // Tunnel d'entrée (demande de Frank, 16/11/2026), là où arrivent les publicités : le formulaire dès le premier
 // écran, nom + e-mail, et la personne est dans la plateforme. Rien ici ne parle d'essai ni de gratuité.
@@ -14,6 +14,6 @@ export const metadata: Metadata = {
 };
 
 export default async function Inscription() {
-  const destinations = await lireDestinationsPubliques().catch(() => []);
-  return <TunnelTravel destinations={destinations} />;
+  const [destinations, offres] = await Promise.all([lireDestinationsPubliques().catch(() => []), lireOffresALaUne(40).catch(() => [])]);
+  return <TunnelTravel destinations={destinations} offres={offres} />;
 }
