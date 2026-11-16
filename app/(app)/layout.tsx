@@ -1,5 +1,6 @@
 import { BarreOnglets, EnTete, MenuOrdinateur } from "@/components/travel/Coque";
 import { BandeauEssai, Garde } from "@/components/travel/Garde";
+import { LierParrainage } from "@/components/travel/parrainage/LierParrainage";
 
 // L'espace personnel : menu à gauche sur ordinateur, onglets en bas sur téléphone.
 export default function LayoutApp({ children }: { children: React.ReactNode }) {
@@ -14,6 +15,8 @@ export default function LayoutApp({ children }: { children: React.ReactNode }) {
         </div>
         <BarreOnglets />
       </div>
+      {/* Parrainage (session langues-ludiques, 16/11) : rattache un nouvel inscrit à la personne qui l'a invité. */}
+      <LierParrainage />
     </Garde>
   );
 }

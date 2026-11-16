@@ -4,7 +4,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, BookOpen, Bot, Briefcase, CheckCircle2, CircleDashed, Languages, MapPinned } from "lucide-react";
+import { ArrowRight, BookOpen, Bot, Briefcase, CheckCircle2, CircleDashed, Gift, Languages, MapPinned } from "lucide-react";
 import { Carte, Progression, TitreCarte, cx } from "@/components/ui/base";
 import { ecrire } from "@/lib/travel/devises";
 import { avancement, etatsEtapes } from "@/lib/travel/essai";
@@ -164,6 +164,18 @@ export function TableauDeBord() {
         <span className="min-w-0 flex-1">
           <span className="block font-semibold text-ink">Le guide de votre destination</span>
           <span className="block text-petit text-ink-muted">Visas, budget, installation, travail, pièges et conseils de Frank Simo, pays par pays.</span>
+        </span>
+        <ArrowRight aria-hidden size={18} className="shrink-0 text-ink-muted" />
+      </Link>
+
+      {/* Parrainage (session langues-ludiques, 16/11) : 50 inscrits par le lien = la formule Complet offerte. */}
+      <Link href="/parrainage" className="carte flex items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
+          <Gift aria-hidden size={20} />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-semibold text-ink">Invitez vos proches</span>
+          <span className="block text-petit text-ink-muted">Partagez votre lien : quand 50 personnes s&apos;inscrivent, la formule Complet vous est offerte.</span>
         </span>
         <ArrowRight aria-hidden size={18} className="shrink-0 text-ink-muted" />
       </Link>
