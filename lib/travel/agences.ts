@@ -7,7 +7,7 @@
 import { numeroWhatsApp } from "./admin";
 import { DESTINATIONS, PAYS_DEPART, destination as destinationDe, paysDepart } from "./pays";
 
-export type StatutAgence = "en_attente" | "validee" | "refusee" | "suspendue";
+export type StatutAgence = "en_attente" | "validee" | "refusee" | "suspendue" | "repertoriee";
 export type StatutDemande = "nouvelle" | "en_cours" | "billet_emis" | "annulee";
 
 export const STATUTS_AGENCE: Record<StatutAgence, string> = {
@@ -15,6 +15,7 @@ export const STATUTS_AGENCE: Record<StatutAgence, string> = {
   validee: "Agence partenaire",
   refusee: "Inscription refusée",
   suspendue: "Partenariat suspendu",
+  repertoriee: "Dans l'annuaire (pas encore partenaire)",
 };
 
 export const STATUTS_DEMANDE: Record<StatutDemande, string> = {
@@ -34,9 +35,14 @@ export type AgencePublique = {
   iata: boolean;
   compagnies: string;
   destinations: string[];
+  /** Réduction accordée aux voyageurs Smart TRAVEL, en % du prix du billet. */
+  reduction: number;
 };
 
-export type Conditions = { commissionPourcent: number; commissionFixe: number; versement: string; agences: number };
+/** Agence trouvée sur une page publique (annuaire, site de l'agence), pas encore partenaire. Sans numéro. */
+export type AgenceAnnuaire = { id: string; nom: string; pays: string; ville: string; adresse: string; site: string; source: string; verifieLe: string | null; iata: boolean | null };
+
+export type Conditions = { commissionPourcent: number; commissionFixe: number; reductionMinimum: number; versement: string; agences: number };
 
 export type DemandeBillet = {
   id: string;
@@ -80,12 +86,15 @@ export type FicheAgence = {
   motif: string;
   commissionPourcent: number;
   commissionFixe: number;
+  reduction: number;
   creeLe: string;
   valideLe: string | null;
   iata: boolean;
   compagnies: string;
   destinations: string[];
   /** Côté administrateur seulement. */
+  source?: string;
+  verifieLe?: string | null;
   rccm?: string;
   licence?: string;
   site?: string;
@@ -120,12 +129,18 @@ const ETATS_DEMANDE = Object.keys(STATUTS_DEMANDE) as StatutDemande[];
 export function lireAgencePublique(v: unknown): AgencePublique | null {
   const o = objet(v);
   if (!o || !texte(o.id) || !texte(o.nom)) return null;
-  return { id: texte(o.id), nom: texte(o.nom), pays: texte(o.pays), ville: texte(o.ville), quartier: texte(o.quartier), iata: o.iata === true, compagnies: texte(o.compagnies), destinations: codes(o.destinations) };
+  return { id: texte(o.id), nom: texte(o.nom), pays: texte(o.pays), ville: texte(o.ville), quartier: texte(o.quartier), iata: o.iata === true, compagnies: texte(o.compagnies), destinations: codes(o.destinations), reduction: nombre(o.reduction_pourcent) ?? 0 };
+}
+
+export function lireAgenceAnnuaire(v: unknown): AgenceAnnuaire | null {
+  const o = objet(v);
+  if (!o || !texte(o.id) || !texte(o.nom)) return null;
+  return { id: texte(o.id), nom: texte(o.nom), pays: texte(o.pays), ville: texte(o.ville), adresse: texte(o.adresse), site: texte(o.site), source: texte(o.source), verifieLe: ouNull(o.verifie_le), iata: o.iata === true ? true : o.iata === false ? false : null };
 }
 
 export function lireConditions(v: unknown): Conditions {
   const o = objet(v) ?? {};
-  return { commissionPourcent: nombre(o.commission_pourcent) ?? 0, commissionFixe: nombre(o.commission_fixe_fcfa) ?? 0, versement: texte(o.versement), agences: nombre(o.agences) ?? 0 };
+  return { commissionPourcent: nombre(o.commission_pourcent) ?? 0, commissionFixe: nombre(o.commission_fixe_fcfa) ?? 0, reductionMinimum: nombre(o.reduction_minimum) ?? 0, versement: texte(o.versement), agences: nombre(o.agences) ?? 0 };
 }
 
 export function lireDemande(v: unknown): DemandeBillet | null {
@@ -178,13 +193,14 @@ export function lireFicheAgence(v: unknown): FicheAgence | null {
     motif: texte(o.motif),
     commissionPourcent: nombre(o.commission_pourcent) ?? 0,
     commissionFixe: nombre(o.commission_fixe_fcfa) ?? 0,
+    reduction: nombre(o.reduction_pourcent) ?? 0,
     creeLe: texte(o.cree_le),
     valideLe: ouNull(o.valide_le),
     iata: o.iata === true,
     compagnies: texte(o.compagnies),
     destinations: codes(o.destinations),
   };
-  if ("rccm" in o) Object.assign(fiche, { rccm: texte(o.rccm), licence: texte(o.licence), site: texte(o.site), message: texte(o.message) });
+  if ("rccm" in o) Object.assign(fiche, { rccm: texte(o.rccm), licence: texte(o.licence), site: texte(o.site), message: texte(o.message), source: texte(o.source), verifieLe: ouNull(o.verifie_le) });
   if ("demandes" in o) {
     Object.assign(fiche, {
       demandes: nombre(o.demandes) ?? 0,
@@ -287,7 +303,7 @@ export function agencesPour(agences: AgencePublique[], paysDepartCode: string | 
 }
 
 /** Le message que le voyageur envoie à l'agence sur WhatsApp (la référence prouve qu'il vient de Smart TRAVEL). */
-export function messageVersAgence(ref: string, d: { nom: string; departVille: string; destination: string; villeArrivee?: string; dateDepart?: string | null; dateRetour?: string | null; passagers: number }): string {
+export function messageVersAgence(ref: string, d: { nom: string; departVille: string; destination: string; villeArrivee?: string; dateDepart?: string | null; dateRetour?: string | null; passagers: number; reduction?: number }): string {
   const arrivee = [d.villeArrivee, nomDestinationDemande(d.destination)].filter(Boolean).join(", ");
   const lignes = [
     `Bonjour, je viens de Smart TRAVEL (demande ${ref}).`,
@@ -295,7 +311,8 @@ export function messageVersAgence(ref: string, d: { nom: string; departVille: st
     d.dateDepart ? `Départ : ${dateLongue(d.dateDepart)}${d.dateRetour ? `, retour : ${dateLongue(d.dateRetour)}` : " (aller simple)"}.` : "Dates : à voir avec vous.",
     `Passagers : ${d.passagers}.`,
     `Nom : ${d.nom}.`,
-  ];
+    d.reduction && d.reduction > 0 ? `Réduction Smart TRAVEL : ${pourcent(d.reduction)} sur le prix du billet.` : "",
+  ].filter(Boolean);
   return lignes.join("\n");
 }
 
@@ -304,6 +321,22 @@ export function messageVersVoyageur(agence: string, d: Pick<DemandeBillet, "refe
   const prenom = d.nom.trim().split(/\s+/)[0] ?? "";
   const arrivee = [d.villeArrivee, nomDestinationDemande(d.destination)].filter(Boolean).join(", ");
   return `Bonjour ${prenom}, ici ${agence}, agence partenaire de Smart TRAVEL. Nous avons bien reçu votre demande ${d.reference} pour un billet ${d.departVille} → ${arrivee}. Voici nos propositions :`;
+}
+
+/** Lien vers la carte (recherche du nom et de l'adresse), sans clé ni compte. */
+export function lienCarte(a: { nom: string; adresse?: string; ville: string; pays: string }): string {
+  const q = [a.nom, a.adresse, a.ville, nomPays(a.pays)].filter(Boolean).join(", ");
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+}
+
+/** Le message de l'administrateur pour inviter une agence de l'annuaire à devenir partenaire. */
+export function messageInvitation(nomAgence: string, c: { commissionPourcent: number; commissionFixe: number }): string {
+  return [
+    `Bonjour ${nomAgence}, ici Smart TRAVEL (travel.smartbookcm.com), la plateforme qui accompagne les Africains qui partent étudier, travailler ou voyager à l'étranger.`,
+    "Nos voyageurs ont besoin de billets d'avion : nous vendons vos billets à nos voyageurs, avec une réduction réservée aux voyageurs Smart TRAVEL (vous choisissez son montant).",
+    `En échange, Smart TRAVEL reçoit ${ecrireTaux(c.commissionPourcent, c.commissionFixe)} sur chaque billet vendu par ce chemin. Vous encaissez le billet vous-même. L'inscription est gratuite.`,
+    "Pour devenir agence partenaire : https://travel.smartbookcm.com/agences",
+  ].join("\n\n");
 }
 
 export function lienWhatsApp(numero: string, message: string): string {

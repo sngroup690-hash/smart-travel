@@ -6,7 +6,7 @@
 
 import { useEffect, useId, useMemo, useState } from "react";
 import Link from "next/link";
-import { BadgeCheck, CheckCircle2, Loader2, MapPin, MessageCircle, Plane, ShieldCheck } from "lucide-react";
+import { BadgeCheck, CheckCircle2, ExternalLink, Gift, Loader2, MapPin, MessageCircle, Plane, ShieldCheck } from "lucide-react";
 import { Bouton, Carte, cx } from "@/components/ui/base";
 import { useSession } from "@/components/travel/Session";
 import { EnTetePublic, PiedPublic } from "@/components/travel/vitrine/Coque";
@@ -14,11 +14,15 @@ import {
   DESTINATIONS_BILLET,
   PAYS_AGENCES,
   agencesPour,
+  dateLongue,
+  lienCarte,
   lienWhatsApp,
   messageAgences,
   messageVersAgence,
   nomPays,
+  pourcent,
   telephoneInternational,
+  type AgenceAnnuaire,
   type AgencePublique,
 } from "@/lib/travel/agences";
 import { Avis, CHAMP, Champ } from "./Champs";
@@ -26,7 +30,7 @@ import { Avis, CHAMP, Champ } from "./Champs";
 const AUTRE = "AUTRE";
 const aujourdhui = () => new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
 
-type Resultat = { reference: string; agence: { nom: string; ville: string; telephone: string } | null; message: string; telephone: string };
+type Resultat = { reference: string; agence: { nom: string; ville: string; telephone: string } | null; reduction: number; message: string; telephone: string };
 
 export function DemandeBillet({ destinationDepart }: { destinationDepart: string | null }) {
   const id = useId();
@@ -47,6 +51,7 @@ export function DemandeBillet({ destinationDepart }: { destinationDepart: string
   const email = saisi.email ?? session.email ?? "";
 
   const [agences, setAgences] = useState<AgencePublique[] | null>(null);
+  const [annuaire, setAnnuaire] = useState<AgenceAnnuaire[]>([]);
   const [autreDestination, setAutreDestination] = useState("");
   const [dateDepart, setDateDepart] = useState("");
   const [dateRetour, setDateRetour] = useState("");
@@ -68,6 +73,10 @@ export function DemandeBillet({ destinationDepart }: { destinationDepart: string
       .then(({ lireAgencesPubliques }) => lireAgencesPubliques())
       .then(setAgences)
       .catch(() => setAgences([]));
+    import("@/lib/travel/agences-base")
+      .then(({ lireAnnuaire }) => lireAnnuaire())
+      .then(setAnnuaire)
+      .catch(() => setAnnuaire([]));
   }, []);
 
   const pays = PAYS_AGENCES.find((p) => p.code === paysDepart);
@@ -95,6 +104,7 @@ export function DemandeBillet({ destinationDepart }: { destinationDepart: string
     try {
       const { demanderBillet } = await import("@/lib/travel/agences-base");
       const choisie = proches.some((a) => a.id === agence) ? agence : null;
+      const reduction = proches.find((a) => a.id === choisie)?.reduction ?? 0;
       const d = {
         agence: choisie,
         nom: nom.trim(),
@@ -113,8 +123,9 @@ export function DemandeBillet({ destinationDepart }: { destinationDepart: string
       setResultat({
         reference: rep.reference,
         agence: rep.agence,
+        reduction,
         telephone: tel,
-        message: messageVersAgence(rep.reference, { nom: d.nom, departVille: d.depart_ville, destination: dest, villeArrivee: d.ville_arrivee, dateDepart: dateDepart || null, dateRetour: dateRetour || null, passagers }),
+        message: messageVersAgence(rep.reference, { nom: d.nom, departVille: d.depart_ville, destination: dest, villeArrivee: d.ville_arrivee, dateDepart: dateDepart || null, dateRetour: dateRetour || null, passagers, reduction }),
       });
       window.scrollTo({ top: 0, behavior: "smooth" });
     } catch (err) {
@@ -134,8 +145,8 @@ export function DemandeBillet({ destinationDepart }: { destinationDepart: string
           </p>
           <h1 className="titre-lueur font-titre text-[30px] font-bold leading-[1.1] sm:text-[40px]">Achetez votre billet auprès d&apos;une agence partenaire</h1>
           <p className="text-[16px] text-ink-muted">
-            Dites-nous votre trajet : une agence de voyage vérifiée par Smart TRAVEL vous fait ses propositions sur WhatsApp. Vous payez l&apos;agence directement ; Smart
-            TRAVEL ne vous facture rien pour cette mise en relation.
+            Dites-nous votre trajet : une agence de voyage partenaire, vérifiée par Smart TRAVEL, vous fait ses propositions sur WhatsApp, avec une réduction réservée aux
+            voyageurs Smart TRAVEL. Vous payez l&apos;agence directement ; Smart TRAVEL ne vous facture rien.
           </p>
         </section>
 
@@ -234,6 +245,11 @@ export function DemandeBillet({ destinationDepart }: { destinationDepart: string
                       <ChoixAgence key={a.id} nom={`${id}-agence`} actif={agence === a.id} choisir={() => setAgence(a.id)}>
                         <span className="flex flex-wrap items-center gap-2 font-semibold text-ink">
                           {a.nom}
+                          {a.reduction > 0 ? (
+                            <span className="inline-flex items-center gap-1 rounded-full bg-[#ffd43b] px-2 py-0.5 text-mention font-bold text-[#1a1500]">
+                              <Gift aria-hidden size={13} /> -{pourcent(a.reduction)} avec Smart TRAVEL
+                            </span>
+                          ) : null}
                           {a.iata ? (
                             <span className="inline-flex items-center gap-1 rounded-full bg-green-100 px-2 py-0.5 text-mention text-green-700">
                               <BadgeCheck aria-hidden size={13} /> IATA
@@ -262,6 +278,8 @@ export function DemandeBillet({ destinationDepart }: { destinationDepart: string
             </form>
           </Carte>
         )}
+
+        <Annuaire agences={annuaire} pays={paysDepart} ville={villeDepart} />
 
         <Carte className="flex flex-col gap-2">
           <h2 className="flex items-center gap-2 text-[16px] font-semibold text-ink">
@@ -316,6 +334,14 @@ function Confirmation({ r, recommencer }: { r: Resultat; recommencer: () => void
             <MessageCircle aria-hidden size={19} /> Écrire à {r.agence.nom} sur WhatsApp
           </a>
           <p className="text-mention text-ink-muted">Numéro de l&apos;agence : {r.agence.telephone}</p>
+          {r.reduction > 0 ? (
+            <p className="flex items-start gap-2 rounded-champ bg-yellow-100 px-3.5 py-3 text-petit text-ink">
+              <Gift aria-hidden size={18} className="mt-0.5 shrink-0" />
+              <span>
+                Réduction Smart TRAVEL : <strong>{pourcent(r.reduction)}</strong> sur le prix du billet. Donnez votre référence {r.reference} à l&apos;agence pour l&apos;obtenir.
+              </span>
+            </p>
+          ) : null}
         </>
       ) : (
         <p className="text-petit text-ink">Smart TRAVEL transmet votre demande à une agence partenaire vérifiée. Elle vous écrit sur WhatsApp au {r.telephone}.</p>
@@ -324,5 +350,58 @@ function Confirmation({ r, recommencer }: { r: Resultat; recommencer: () => void
         Faire une autre demande
       </button>
     </Carte>
+  );
+}
+
+/**
+ * L'annuaire : les agences de voyage trouvées sur des pages publiques, dans le pays du voyageur (sa ville d'abord).
+ * Elles ne sont pas encore partenaires : ni réduction Smart TRAVEL, ni suivi de la demande. Pas de numéro ici.
+ */
+function Annuaire({ agences, pays, ville }: { agences: AgenceAnnuaire[]; pays: string; ville: string }) {
+  const [tout, setTout] = useState(false);
+  const villeN = ville.trim().toLowerCase();
+  const du = agences.filter((a) => a.pays === pays).sort((a, b) => Number(b.ville.toLowerCase() === villeN) - Number(a.ville.toLowerCase() === villeN) || a.ville.localeCompare(b.ville, "fr") || a.nom.localeCompare(b.nom, "fr"));
+  if (du.length === 0) return null;
+  const visibles = tout ? du : du.slice(0, 8);
+  const villes = new Set(du.map((a) => a.ville)).size;
+  return (
+    <section aria-labelledby="titre-annuaire" className="flex flex-col gap-3">
+      <div className="flex flex-col gap-1">
+        <h2 id="titre-annuaire" className="text-[18px] font-semibold text-ink">
+          Autres agences de voyage : {nomPays(pays)}
+        </h2>
+        <p className="text-petit text-ink-muted">
+          {du.length} agence{du.length > 1 ? "s" : ""} dans {villes} ville{villes > 1 ? "s" : ""}, relevée{du.length > 1 ? "s" : ""} sur des annuaires publics. Elles ne sont pas encore
+          partenaires de Smart TRAVEL : pas de réduction réservée, pas de suivi de votre demande. Pour avoir la réduction, envoyez votre demande ci-dessus : elle part vers une agence partenaire.
+        </p>
+      </div>
+      <ul className="grid gap-2 sm:grid-cols-2">
+        {visibles.map((a) => (
+          <li key={a.id}>
+            <Carte className="flex h-full flex-col gap-1 p-3.5">
+              <span className="font-semibold text-ink">{a.nom}</span>
+              <span className="flex items-start gap-1 text-mention text-ink-muted">
+                <MapPin aria-hidden size={13} className="mt-0.5 shrink-0" /> {[a.adresse, a.ville].filter(Boolean).join(", ")}
+              </span>
+              <span className="mt-auto flex flex-wrap gap-x-3 pt-1 text-mention">
+                <a href={lienCarte(a)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[32px] items-center gap-1 font-semibold text-green-700 underline">
+                  Voir sur la carte
+                </a>
+                {a.source ? (
+                  <a href={a.source} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[32px] items-center gap-1 text-ink-muted underline">
+                    Source{a.verifieLe ? ` (${dateLongue(a.verifieLe)})` : ""} <ExternalLink aria-hidden size={12} />
+                  </a>
+                ) : null}
+              </span>
+            </Carte>
+          </li>
+        ))}
+      </ul>
+      {du.length > visibles.length ? (
+        <button type="button" onClick={() => setTout(true)} className="w-fit text-petit font-semibold text-green-700 underline">
+          Voir les {du.length} agences
+        </button>
+      ) : null}
+    </section>
   );
 }

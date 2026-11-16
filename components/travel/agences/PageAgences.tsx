@@ -6,19 +6,19 @@
 
 import { useEffect, useId, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, BadgeCheck, Banknote, ClipboardList, Loader2, LogOut, MessageCircle, ShieldCheck, Ticket, Users, Wallet } from "lucide-react";
+import { ArrowRight, BadgeCheck, Banknote, ClipboardList, Gift, Loader2, LogOut, MessageCircle, ShieldCheck, Ticket, Wallet } from "lucide-react";
 import { Bouton, Carte, Puce, cx } from "@/components/ui/base";
 import { EntreeRapide } from "@/components/travel/EntreeRapide";
 import { useSession } from "@/components/travel/Session";
 import { EnTetePublic, PiedPublic } from "@/components/travel/vitrine/Coque";
-import { DESTINATIONS_BILLET, PAYS_AGENCES, STATUTS_AGENCE, ecrireTaux, messageAgences, telephoneInternational, type Conditions, type FicheAgence } from "@/lib/travel/agences";
+import { DESTINATIONS_BILLET, PAYS_AGENCES, STATUTS_AGENCE, ecrireTaux, messageAgences, pourcent, telephoneInternational, type Conditions, type FicheAgence } from "@/lib/travel/agences";
 import { Avis, CHAMP, Champ } from "./Champs";
 
 const ETAPES = [
-  { Icone: ClipboardList, titre: "Inscrivez votre agence", texte: "Gratuit. Le nom, la ville, un numéro WhatsApp et, si vous l'avez, votre registre de commerce." },
+  { Icone: ClipboardList, titre: "Inscrivez votre agence", texte: "Gratuit. Le nom, la ville, un numéro WhatsApp, la réduction que vous accordez à nos voyageurs et, si vous l'avez, votre registre de commerce." },
   { Icone: ShieldCheck, titre: "Smart TRAVEL vérifie", texte: "Nous contrôlons l'agence et vous écrivons sur WhatsApp. Seules les agences validées sont montrées aux voyageurs." },
-  { Icone: MessageCircle, titre: "Les voyageurs vous écrivent", texte: "Chaque demande arrive dans votre espace et sur votre WhatsApp, avec une référence « ST-… »." },
-  { Icone: Ticket, titre: "Vous vendez, vous encaissez", texte: "Vous émettez le billet et vous notez la vente dans votre espace : la commission se calcule toute seule." },
+  { Icone: MessageCircle, titre: "Nous vendons vos billets", texte: "Smart TRAVEL présente votre agence et votre réduction à ses voyageurs. Chaque demande arrive dans votre espace et sur votre WhatsApp, avec une référence « ST-… »." },
+  { Icone: Ticket, titre: "Vous émettez, vous encaissez", texte: "Vous appliquez la réduction, émettez le billet et notez la vente dans votre espace : la commission de Smart TRAVEL se calcule toute seule." },
 ];
 
 type Fiche = {
@@ -35,12 +35,13 @@ type Fiche = {
   destinations: string[];
   site: string;
   message: string;
+  reduction: string;
 };
 
-const FICHE_VIDE: Fiche = { nom: "", pays: "CM", ville: "", quartier: "", responsable: "", telephone: "", rccm: "", licence: "", iata: false, compagnies: "", destinations: [], site: "", message: "" };
+const FICHE_VIDE: Fiche = { nom: "", pays: "CM", ville: "", quartier: "", responsable: "", telephone: "", rccm: "", licence: "", iata: false, compagnies: "", destinations: [], site: "", message: "", reduction: "" };
 
 function depuisAgence(a: FicheAgence): Fiche {
-  return { ...FICHE_VIDE, nom: a.nom, pays: a.pays || "CM", ville: a.ville, quartier: a.quartier, responsable: a.responsable, telephone: a.telephone, iata: a.iata, compagnies: a.compagnies, destinations: a.destinations };
+  return { ...FICHE_VIDE, nom: a.nom, pays: a.pays || "CM", ville: a.ville, quartier: a.quartier, responsable: a.responsable, telephone: a.telephone, iata: a.iata, compagnies: a.compagnies, destinations: a.destinations, reduction: a.reduction > 0 ? String(a.reduction).replace(".", ",") : "" };
 }
 
 export function PageAgences() {
@@ -63,10 +64,11 @@ export function PageAgences() {
           <p className="inline-flex w-fit items-center gap-2 rounded-full bg-green-100 px-3 py-1 text-mention font-semibold text-green-700">
             <BadgeCheck aria-hidden size={16} /> Agences de voyage et vendeurs de billets d&apos;avion
           </p>
-          <h1 className="titre-lueur font-titre text-[34px] font-bold leading-[1.08] sm:text-[48px]">Recevez des voyageurs prêts à acheter leur billet d&apos;avion</h1>
+          <h1 className="titre-lueur font-titre text-[34px] font-bold leading-[1.08] sm:text-[48px]">Nous vendons vos billets d&apos;avion à nos voyageurs</h1>
           <p className="max-w-[60ch] text-[17px] text-ink-muted">
             Smart TRAVEL accompagne des Africains qui préparent un départ à l&apos;étranger : études, travail, langue ou voyage. Quand leur projet est prêt, ils
-            ont besoin d&apos;un billet. Devenez l&apos;agence partenaire vers laquelle nous les envoyons.
+            ont besoin d&apos;un billet. Nous leur vendons vos billets, avec une réduction réservée aux voyageurs Smart TRAVEL, et nous recevons une commission sur
+            chaque billet vendu.
           </p>
           <div className="flex flex-wrap gap-3">
             <a href="#inscription" className="bouton-vert inline-flex min-h-[48px] items-center gap-2 rounded-champ px-5 text-[15px] font-semibold">
@@ -121,13 +123,17 @@ export function PageAgences() {
             </p>
           </Carte>
           <Carte className="flex flex-col gap-2">
-            <Users aria-hidden size={22} className="text-green-700" />
-            <h3 className="text-[16px] font-semibold text-ink">Des clients déjà préparés</h3>
+            <Gift aria-hidden size={22} className="text-green-700" />
+            <h3 className="text-[16px] font-semibold text-ink">Une réduction pour nos voyageurs</h3>
             <p className="text-petit text-ink-muted">
-              Les voyageurs arrivent avec leur destination, leur ville de départ, leurs dates et le nombre de passagers. Vous les suivez demande par demande dans votre espace.
+              Vous accordez aux voyageurs Smart TRAVEL une réduction sur votre prix habituel. Vous choisissez son montant
+              {conditions && conditions.reductionMinimum > 0 ? ` (au moins ${pourcent(conditions.reductionMinimum)})` : ""} ; elle est affichée sur votre fiche, c&apos;est ce qui
+              fait choisir votre agence.
             </p>
           </Carte>
         </section>
+
+        <Politique conditions={conditions} taux={taux} />
 
         <section id="inscription" aria-labelledby="titre-inscription" className="scroll-mt-6">
           <Carte className="mx-auto flex w-full max-w-[760px] flex-col gap-5 p-5 sm:p-6">
@@ -249,6 +255,9 @@ function FormulaireAgence({ depart, conditions }: { depart: Fiche; conditions: C
     if (f.responsable.replace(/[^\p{L}]/gu, "").length < 2) return setErreur("Écrivez le nom du responsable.");
     const tel = telephoneInternational(f.telephone, f.pays);
     if (!tel) return setErreur("Écrivez un numéro WhatsApp valide.");
+    const reduction = Number(f.reduction.replace(",", ".").replace(/[^0-9.]/g, ""));
+    if (!(reduction > 0) || reduction > 50) return setErreur("Indiquez la réduction que vous accordez aux voyageurs Smart TRAVEL (en % du prix du billet, plus de 0).");
+    if (conditions && reduction < conditions.reductionMinimum) return setErreur(`La réduction doit être d'au moins ${pourcent(conditions.reductionMinimum)} du prix du billet.`);
     if (!accepte) return setErreur("Acceptez les conditions du partenariat pour envoyer votre inscription.");
     setEnCours(true);
     try {
@@ -310,6 +319,15 @@ function FormulaireAgence({ depart, conditions }: { depart: Fiche; conditions: C
         <Champ id={`${id}-tel`} libelle="Numéro WhatsApp de l'agence" obligatoire aide="Les voyageurs vous écriront à ce numéro.">
           <input id={`${id}-tel`} className={CHAMP} type="tel" inputMode="tel" value={f.telephone} onChange={(e) => changer({ telephone: e.target.value })} placeholder="6 77 12 34 56" autoComplete="tel" maxLength={24} required />
         </Champ>
+        <Champ
+          id={`${id}-reduc`}
+          libelle="Réduction accordée aux voyageurs Smart TRAVEL (en %)"
+          obligatoire
+          className="sm:col-span-2"
+          aide={`Sur votre prix habituel du billet. Exemple : 3 pour 3 %.${conditions && conditions.reductionMinimum > 0 ? ` Au moins ${pourcent(conditions.reductionMinimum)}.` : ""} Elle est affichée aux voyageurs.`}
+        >
+          <input id={`${id}-reduc`} className={CHAMP} inputMode="decimal" value={f.reduction} onChange={(e) => changer({ reduction: e.target.value })} placeholder="Exemple : 3" maxLength={6} required />
+        </Champ>
         <Champ id={`${id}-rccm`} libelle="Registre du commerce (RCCM)">
           <input id={`${id}-rccm`} className={CHAMP} value={f.rccm} onChange={(e) => changer({ rccm: e.target.value })} maxLength={60} />
         </Champ>
@@ -352,9 +370,13 @@ function FormulaireAgence({ depart, conditions }: { depart: Fiche; conditions: C
       <label className="flex items-start gap-3 rounded-champ border border-line p-3.5 text-petit text-ink">
         <input type="checkbox" className="mt-1 h-5 w-5 shrink-0 accent-green-600" checked={accepte} onChange={(e) => setAccepte(e.target.checked)} />
         <span>
-          J&apos;accepte de verser à Smart TRAVEL{" "}
-          {conditions ? <strong>{ecrireTaux(conditions.commissionPourcent, conditions.commissionFixe)}</strong> : "la commission convenue"} sur chaque billet vendu à un voyageur venu par
-          Smart TRAVEL (référence « ST-… »), et de noter chaque vente dans mon espace agence.
+          J&apos;ai lu les{" "}
+          <a href="#conditions" className="font-semibold text-green-700 underline">
+            conditions du partenariat
+          </a>{" "}
+          et je les accepte : j&apos;accorde aux voyageurs Smart TRAVEL la réduction indiquée ci-dessus, je verse à Smart TRAVEL{" "}
+          {conditions ? <strong>{ecrireTaux(conditions.commissionPourcent, conditions.commissionFixe)}</strong> : "la commission convenue"} sur chaque billet vendu à un voyageur
+          venu par Smart TRAVEL (référence « ST-… »), et je note chaque vente dans mon espace agence.
         </span>
       </label>
 
@@ -364,5 +386,62 @@ function FormulaireAgence({ depart, conditions }: { depart: Fiche; conditions: C
         Envoyer mon inscription
       </Bouton>
     </form>
+  );
+}
+
+/** La politique du partenariat (demande de Frank, 16/11/2026) : ce que l'agence accepte en s'inscrivant. */
+function Politique({ conditions, taux }: { conditions: Conditions | null; taux: string | null }) {
+  const minimum = conditions && conditions.reductionMinimum > 0 ? ` d'au moins ${pourcent(conditions.reductionMinimum)}` : "";
+  const regles = [
+    {
+      titre: "Smart TRAVEL vend vos billets",
+      texte: "Nous présentons votre agence à nos voyageurs et leur vendons vos billets d'avion : ils vous envoient leur demande depuis Smart TRAVEL, avec une référence « ST-… ».",
+    },
+    {
+      titre: "Une réduction pour les voyageurs Smart TRAVEL",
+      texte: `Vous accordez à chaque voyageur venu par Smart TRAVEL une réduction${minimum} sur votre prix habituel du billet. Vous la choisissez à l'inscription ; elle est affichée sur votre fiche et rappelée dans chaque demande.`,
+    },
+    {
+      titre: "La commission de Smart TRAVEL",
+      texte: `La commission de Smart TRAVEL est de ${taux ?? "un pourcentage du prix du billet"}, calculée sur le prix réellement payé par le voyageur (après réduction), seulement pour les billets vendus par ce chemin. Rien sur vos autres clients.`,
+    },
+    {
+      titre: "Vous encaissez, puis vous versez la commission",
+      texte: `Le voyageur paie le billet à votre agence. ${conditions?.versement || "La commission se verse à Smart TRAVEL par Mobile Money."}`,
+    },
+    {
+      titre: "Chaque vente est notée",
+      texte: "Dans votre espace agence, vous notez « billet émis » et le prix payé pour chaque demande. Smart TRAVEL peut demander la preuve du billet (numéro de réservation).",
+    },
+    { titre: "Des prix clairs", texte: "Vous annoncez au voyageur le détail du prix (billet, taxes, frais de l'agence) avant qu'il paie." },
+    {
+      titre: "Suspension",
+      texte: "Réduction non appliquée, vente non déclarée ou plainte sérieuse d'un voyageur : Smart TRAVEL peut suspendre le partenariat. Vous pouvez aussi arrêter quand vous voulez en écrivant à Smart TRAVEL.",
+    },
+  ];
+  return (
+    <section id="conditions" aria-labelledby="titre-politique" className="scroll-mt-6">
+      <Carte className="flex flex-col gap-4 p-5 sm:p-6">
+        <div className="flex flex-col gap-1">
+          <h2 id="titre-politique" className="font-titre text-[22px] font-bold text-ink">
+            Les conditions du partenariat
+          </h2>
+          <p className="text-petit text-ink-muted">Ce que vous acceptez en inscrivant votre agence. Inscription gratuite.</p>
+        </div>
+        <ol className="flex flex-col gap-3">
+          {regles.map((r, i) => (
+            <li key={r.titre} className="flex gap-3">
+              <span aria-hidden className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-green-100 text-mention font-bold text-green-700">
+                {i + 1}
+              </span>
+              <span className="min-w-0">
+                <span className="block text-[15px] font-semibold text-ink">{r.titre}</span>
+                <span className="block text-petit text-ink-muted">{r.texte}</span>
+              </span>
+            </li>
+          ))}
+        </ol>
+      </Carte>
+    </section>
   );
 }

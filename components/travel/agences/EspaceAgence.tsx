@@ -22,6 +22,7 @@ import {
   messageVersVoyageur,
   nomDestinationDemande,
   nomPays,
+  pourcent,
   type DemandeBillet,
   type FicheAgence,
   type MonEspace,
@@ -154,7 +155,7 @@ function Tableau({ espace, relire, erreur }: { espace: MonEspace; relire: () => 
           <Badge ton={a.statut === "validee" ? "vert" : a.statut === "en_attente" ? "jaune" : "rouge"}>{STATUTS_AGENCE[a.statut]}</Badge>
         </div>
         <p className="text-petit text-ink-muted">
-          {a.ville}, {nomPays(a.pays)} · commission : {ecrireTaux(a.commissionPourcent, a.commissionFixe)}
+          {a.ville}, {nomPays(a.pays)} · réduction pour les voyageurs Smart TRAVEL : {pourcent(a.reduction)} · commission : {ecrireTaux(a.commissionPourcent, a.commissionFixe)}
         </p>
       </section>
 

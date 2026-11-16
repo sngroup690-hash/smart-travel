@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { agencesPour, commissionDe, ecrireTaux, fcfa, lireDemande, lireMonEspace, messageAgences, messageVersAgence, telephoneInternational, type AgencePublique } from "./agences";
+import { agencesPour, commissionDe, ecrireTaux, fcfa, lienCarte, lireDemande, lireMonEspace, messageAgences, messageInvitation, messageVersAgence, telephoneInternational, type AgencePublique } from "./agences";
 
 describe("commission d'un billet", () => {
   it("suit le même calcul que la base : prix × taux + fixe × passagers", () => {
@@ -25,7 +25,7 @@ describe("numéro WhatsApp", () => {
 });
 
 describe("choix de l'agence", () => {
-  const a = (id: string, pays: string, ville: string, destinations: string[] = []): AgencePublique => ({ id, nom: id, pays, ville, quartier: "", iata: false, compagnies: "", destinations });
+  const a = (id: string, pays: string, ville: string, destinations: string[] = []): AgencePublique => ({ id, nom: id, pays, ville, quartier: "", iata: false, compagnies: "", destinations, reduction: 0 });
   it("met d'abord la même ville, puis le même pays, puis la destination desservie", () => {
     const tri = agencesPour([a("Abidjan", "CI", "Abidjan"), a("Yaoundé", "CM", "Yaoundé", ["FR"]), a("Douala", "CM", "Douala"), a("Douala-JP", "CM", "Douala", ["JP"])], "CM", "Douala", "CA");
     expect(tri.map((x) => x.id)).toEqual(["Douala", "Douala-JP", "Yaoundé", "Abidjan"]);
@@ -56,5 +56,24 @@ describe("message au voyageur et à l'agence", () => {
     expect(m).toContain("ST-ABC234");
     expect(m).toContain("Douala → Montréal, Canada");
     expect(m).toContain("aller simple");
+  });
+});
+
+describe("réduction et annuaire (16/11, 18 h 30)", () => {
+  it("rappelle la réduction Smart TRAVEL dans le message à l'agence", () => {
+    const m = messageVersAgence("ST-ABC234", { nom: "Awa", departVille: "Douala", destination: "FR", passagers: 1, reduction: 2.5 });
+    expect(m).toContain("Réduction Smart TRAVEL : 2,5 % sur le prix du billet.");
+    expect(messageVersAgence("ST-ABC234", { nom: "Awa", departVille: "Douala", destination: "FR", passagers: 1 })).not.toContain("Réduction");
+  });
+  it("invite une agence de l'annuaire avec la politique : réduction pour nos voyageurs et commission", () => {
+    const m = messageInvitation("Essai Voyages", { commissionPourcent: 3, commissionFixe: 0 });
+    expect(m).toContain("nous vendons vos billets à nos voyageurs, avec une réduction");
+    expect(m).toContain("3 % du prix du billet");
+    expect(m).toContain("https://travel.smartbookcm.com/agences");
+  });
+  it("lien de carte sans clé, avec le nom, l'adresse et le pays", () => {
+    expect(lienCarte({ nom: "Essai Voyages", adresse: "Akwa", ville: "Douala", pays: "CM" })).toBe(
+      `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Essai Voyages, Akwa, Douala, Cameroun")}`,
+    );
   });
 });

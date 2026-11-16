@@ -21,14 +21,18 @@ const TAUX = 3;
 const FIXE = 0;
 const VERSEMENT = "La commission due se règle chaque mois par Mobile Money à Smart TRAVEL.";
 const etat = { connecte: false, admin: false, profil: false };
-const agences = [];
+const agences = [
+  // Deux fiches d'annuaire simulées (dans la vraie base : agences relevées sur des pages publiques).
+  { id: randomUUID(), nom: "Annuaire Voyages Bonanjo", pays: "CM", ville: "Douala", quartier: "Bonanjo, rue Essai", telephone: "+237677000077", email: null, statut: "repertoriee", reduction_pourcent: 0, commission_pourcent: 0, commission_fixe_fcfa: 0, user_id: null, source: "https://exemple.invalid/annuaire", verifie_le: "2026-11-16", cree_le: new Date().toISOString(), destinations: [] },
+  { id: randomUUID(), nom: "Annuaire Tours Bastos", pays: "CM", ville: "Yaoundé", quartier: "Bastos", telephone: null, email: null, statut: "repertoriee", reduction_pourcent: 0, commission_pourcent: 0, commission_fixe_fcfa: 0, user_id: null, source: "https://exemple.invalid/annuaire2", verifie_le: "2026-11-16", cree_le: new Date().toISOString(), destinations: [] },
+];
 const demandes = [];
 const recus = {};
 const UTILISATEUR = randomUUID();
 const EMAIL = "agence-essai@exemple.invalid";
 const erreur = (message, code = "22023") => ({ erreur: { code, message, details: null, hint: null } });
 const commission = (prix, p, f, passagers) => Math.round((prix * p) / 100) + f * Math.max(1, passagers);
-const publique = (a) => ({ id: a.id, nom: a.nom, pays: a.pays, ville: a.ville, quartier: a.quartier, iata: a.iata, compagnies: a.compagnies, destinations: a.destinations });
+const publique = (a) => ({ id: a.id, nom: a.nom, pays: a.pays, ville: a.ville, quartier: a.quartier, iata: a.iata, compagnies: a.compagnies, destinations: a.destinations, reduction_pourcent: a.reduction_pourcent });
 const totaux = (liste) => ({
   demandes: liste.length,
   nouvelles: liste.filter((d) => d.statut === "nouvelle").length,
@@ -41,14 +45,17 @@ const totaux = (liste) => ({
 const monAgence = () => agences.find((a) => a.user_id === UTILISATEUR) ?? null;
 
 const regles = {
-  tv_agences_conditions: () => ({ commission_pourcent: TAUX, commission_fixe_fcfa: FIXE, versement: VERSEMENT, agences: agences.filter((a) => a.statut === "validee").length }),
+  tv_agences_conditions: () => ({ commission_pourcent: TAUX, commission_fixe_fcfa: FIXE, reduction_minimum: 0, versement: VERSEMENT, agences: agences.filter((a) => a.statut === "validee").length }),
+  tv_agences_annuaire: () => agences.filter((a) => a.statut === "repertoriee").map((a) => ({ id: a.id, nom: a.nom, pays: a.pays, ville: a.ville, adresse: a.quartier, site: null, source: a.source, verifie_le: a.verifie_le, iata: null })),
   tv_agences_publiques: () => agences.filter((a) => a.statut === "validee").map(publique),
   tv_agence_inscrire: ({ p }) => {
     recus.inscription = p;
     if (!etat.connecte) return erreur("permission denied for function tv_agence_inscrire", "42501");
     if (!p.accepte) return erreur("Acceptez les conditions du partenariat pour envoyer votre inscription.");
     if (!/^\+[0-9]{10,15}$/.test(p.telephone)) return erreur("Écrivez un numéro WhatsApp avec l'indicatif du pays (exemple : +237 6 77 12 34 56).");
-    const a = { id: randomUUID(), ...p, email: EMAIL, statut: "en_attente", motif: "", commission_pourcent: TAUX, commission_fixe_fcfa: FIXE, user_id: UTILISATEUR, cree_le: new Date().toISOString(), valide_le: null };
+    const reduction = Number(String(p.reduction ?? "").replace(",", "."));
+    if (!(reduction > 0) || reduction > 50) return erreur("Indiquez la réduction que vous accordez aux voyageurs Smart TRAVEL (en % du prix du billet, plus de 0).");
+    const a = { id: randomUUID(), ...p, reduction_pourcent: reduction, email: EMAIL, statut: "en_attente", motif: "", commission_pourcent: TAUX, commission_fixe_fcfa: FIXE, user_id: UTILISATEUR, cree_le: new Date().toISOString(), valide_le: null };
     agences.push(a);
     return { id: a.id, nom: a.nom, statut: a.statut, email: a.email };
   },
@@ -94,6 +101,7 @@ const regles = {
     demandes: demandes.map((d) => ({ ...d, agence_nom: agences.find((a) => a.id === d.agence_id)?.nom ?? null })),
     totaux: totaux(demandes),
     reglages: [
+      { cle: "agences_reduction_minimum_pourcent", valeur: 0, note: "" },
       { cle: "agences_commission_fixe_fcfa", valeur: FIXE, note: "" },
       { cle: "agences_commission_pourcent", valeur: TAUX, note: "" },
       { cle: "agences_versement", valeur: VERSEMENT, note: "" },
@@ -102,6 +110,7 @@ const regles = {
   tv_admin_agence_statut: ({ p_id, p_statut, p_motif }) => {
     const a = agences.find((x) => x.id === p_id);
     if (!a) return erreur("Agence introuvable.", "P0002");
+    if (p_statut === "validee" && !a.user_id) return erreur("Cette agence ne s'est pas encore inscrite : envoyez-lui le lien travel.smartbookcm.com/agences.", "42501");
     Object.assign(a, { statut: p_statut, motif: p_motif ?? "", valide_le: p_statut === "validee" ? new Date().toISOString() : a.valide_le });
     return a;
   },
@@ -284,11 +293,15 @@ try {
   // 1. Page publique des agences, sans compte.
   await poserSession(false);
   await ouvrir("/agences");
-  if (await voir("Recevez des voyageurs prêts à acheter leur billet")) {
+  if (await voir("Nous vendons vos billets d'avion à nos voyageurs")) {
     await voir("3 % du prix du billet");
     const t = await texte();
     noter(t.includes("Comment ça marche") && t.includes("Vous encaissez vous-même") && t.includes(VERSEMENT), "agences : étapes, encaissement par l'agence et versement lus en base");
     noter(t.includes("Étape 1 sur 2") && t.includes("Continuer"), "agences sans compte : le compte de l'agence d'abord (nom + e-mail)");
+    noter(
+      t.includes("Les conditions du partenariat") && t.includes("Smart TRAVEL vend vos billets") && t.includes("Une réduction pour les voyageurs Smart TRAVEL") && t.includes("La commission de Smart TRAVEL est de 3 % du prix du billet"),
+      "politique du partenariat : Smart TRAVEL vend les billets avec une réduction pour ses voyageurs et reçoit 3 %",
+    );
     await capturer("01-agences-sans-compte");
     await largeurTenue("page des agences");
   }
@@ -299,6 +312,13 @@ try {
     await voir("Smart TRAVEL choisit pour vous une agence vérifiée");
     const dest = await evaluer(`(() => { const l = [...document.querySelectorAll("label")].find((x) => x.innerText.startsWith("Destination")); return document.getElementById(l.htmlFor).value; })()`);
     noter(dest === "CA", `billet : la destination de la page (Canada) est déjà choisie (${dest})`);
+    await remplir("Ville de départ", "Douala");
+    if (await voir("Autres agences de voyage : Cameroun")) {
+      const t2 = await texte();
+      const ordre = t2.indexOf("Annuaire Voyages Bonanjo") < t2.indexOf("Annuaire Tours Bastos");
+      const carte = await evaluer(`[...document.querySelectorAll("a")].some((a) => a.href.startsWith("https://www.google.com/maps/search/") && decodeURIComponent(a.href).includes("Annuaire Voyages Bonanjo"))`);
+      noter(ordre && carte && !t2.includes("+237677000077") && t2.includes("pas encore"), "billet : annuaire des agences du pays, ville du voyageur d'abord, lien de carte, sans numéro, « pas encore partenaires »");
+    }
     await capturer("02-billet-vide");
     await largeurTenue("demande de billet");
     await toucher("Envoyer ma demande de billet");
@@ -330,12 +350,15 @@ try {
     await cocher("accréditée IATA");
     await toucher("Canada");
     await toucher("Envoyer mon inscription");
+    noter(await voir("Indiquez la réduction que vous accordez aux voyageurs Smart TRAVEL", 4000), "inscription : refusée sans réduction pour les voyageurs Smart TRAVEL");
+    await remplir("Réduction accordée aux voyageurs Smart TRAVEL", "2,5");
+    await toucher("Envoyer mon inscription");
     noter(await voir("Acceptez les conditions du partenariat", 4000), "inscription : refusée tant que les conditions ne sont pas acceptées");
     await capturer("04-inscription-remplie");
-    await cocher("J'accepte de verser à Smart TRAVEL");
+    await cocher("J'ai lu les");
     await toucher("Envoyer mon inscription");
     if (await voir("Inscription reçue pour Essai Voyages Akwa")) {
-      noter(recus.inscription?.telephone === "+237677000001" && recus.inscription?.iata === true && recus.inscription?.destinations?.join() === "CA" && recus.inscription?.accepte === true, `inscription envoyée : ${recus.inscription?.telephone}, IATA, destinations ${recus.inscription?.destinations?.join()}`);
+      noter(recus.inscription?.telephone === "+237677000001" && recus.inscription?.iata === true && recus.inscription?.destinations?.join() === "CA" && recus.inscription?.accepte === true && recus.inscription?.reduction === "2,5", `inscription envoyée : ${recus.inscription?.telephone}, IATA, destinations ${recus.inscription?.destinations?.join()}, réduction ${recus.inscription?.reduction} %`);
       await capturer("05-inscription-recue");
     }
   }
@@ -344,6 +367,7 @@ try {
   await ouvrir("/agences/espace");
   if (await voir("En cours de vérification")) {
     noter((await texte()).includes("Les demandes des voyageurs arriveront ici dès la validation"), "espace agence : en attente, rien à traiter encore");
+    noter((await texte()).includes("réduction pour les voyageurs Smart TRAVEL : 2,5 %"), "espace agence : la réduction accordée est rappelée");
     await capturer("06-espace-en-attente");
     await largeurTenue("espace agence en attente");
   }
@@ -359,12 +383,21 @@ try {
     await capturer("07-admin-a-verifier");
     await largeurTenue("admin agences");
     await toucher("Valider");
-    if (await voir("Agence validée : elle apparaît maintenant aux voyageurs.")) noter(agences[0]?.statut === "validee", "admin : agence validée");
+    if (await voir("Agence validée : elle apparaît maintenant aux voyageurs.")) noter(agences.find((a) => a.nom === "Essai Voyages Akwa")?.statut === "validee", "admin : agence validée");
+    await toucher("Annuaire, à inviter");
+    if (await voir("Annuaire Voyages Bonanjo")) {
+      const invite = await evaluer(`[...document.querySelectorAll("a")].find((a) => a.innerText.includes("Inviter sur WhatsApp"))?.href ?? ""`);
+      const message = decodeURIComponent(invite);
+      noter(invite.startsWith("https://wa.me/237677000077?text=") && message.includes("nous vendons vos billets à nos voyageurs, avec une réduction") && message.includes("3 % du prix du billet"), "admin : invitation WhatsApp d'une agence de l'annuaire avec la politique (réduction + 3 %)");
+      await capturer("07b-admin-annuaire");
+      await toucher("Retirer de l'annuaire");
+      if (await voir("est retirée de l'annuaire.")) noter(agences.find((a) => a.nom === "Annuaire Voyages Bonanjo")?.statut === "refusee", "admin : une agence peut être retirée de l'annuaire");
+    }
     await toucher("Sans agence");
     await evaluer(`(() => { const s = [...document.querySelectorAll("select")].find((x) => [...x.options].some((o) => o.text.includes("Essai Voyages Akwa"))); const v = [...s.options].find((o) => o.text.includes("Essai Voyages Akwa")).value; Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, "value").set.call(s, v); s.dispatchEvent(new Event("change", { bubbles: true })); })()`);
     await attendre(200);
     await toucher("Confier");
-    if (await voir("Demande confiée à l'agence.")) noter(demandes.every((d) => d.agence_id === agences[0].id), "admin : la demande sans agence est confiée à l'agence validée");
+    if (await voir("Demande confiée à l'agence.")) noter(demandes.every((d) => d.agence_id === agences.find((a) => a.nom === "Essai Voyages Akwa")?.id), "admin : la demande sans agence est confiée à l'agence validée");
   }
   etat.admin = false;
 
@@ -374,13 +407,15 @@ try {
   if (await voir("Essai Voyages Akwa")) {
     const pre = await evaluer(`(() => { const v = (l) => { const x = [...document.querySelectorAll("label")].find((y) => y.innerText.startsWith(l)); return document.getElementById(x.htmlFor).value; }; return { nom: v("Votre nom"), tel: v("Votre numéro WhatsApp"), ville: v("Ville de départ") }; })()`);
     noter(pre.nom === "Awa Voyageuse" && pre.tel === "+237699000002" && pre.ville === "Douala", `billet : nom, numéro et ville préremplis depuis le profil (${pre.nom}, ${pre.tel}, ${pre.ville})`);
+    noter((await texte()).includes("-2,5 % avec Smart TRAVEL"), "billet : la réduction de l'agence partenaire est affichée");
     await cocher("Essai Voyages Akwa");
     await remplir("Passagers", "2");
     await toucher("Envoyer ma demande de billet");
     if (await voir("Écrire à Essai Voyages Akwa sur WhatsApp")) {
       const lien = await evaluer(`[...document.querySelectorAll("a")].find((a) => a.innerText.includes("Écrire à Essai Voyages Akwa")).href`);
       const ref = demandes[0].reference;
-      noter(lien.startsWith("https://wa.me/237677000001?text=") && decodeURIComponent(lien).includes(ref), `billet avec agence : lien WhatsApp vers l'agence, message avec la référence ${ref}`);
+      noter(lien.startsWith("https://wa.me/237677000001?text=") && decodeURIComponent(lien).includes(ref) && decodeURIComponent(lien).includes("Réduction Smart TRAVEL : 2,5 %"), `billet avec agence : lien WhatsApp vers l'agence, message avec la référence ${ref} et la réduction`);
+      noter((await texte()).includes("Réduction Smart TRAVEL : 2,5 % sur le prix du billet"), "billet : la réduction est rappelée au voyageur avec sa référence");
       await capturer("08-billet-envoye-agence");
     }
   }

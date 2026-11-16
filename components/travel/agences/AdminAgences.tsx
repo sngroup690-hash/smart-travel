@@ -4,7 +4,7 @@
 // agence par agence), confier une demande sans agence, noter les commissions réglées.
 
 import { useId, useMemo, useState } from "react";
-import { Building2, Loader2, MessageCircle, Plane, Ticket, Wallet } from "lucide-react";
+import { Building2, ExternalLink, Loader2, MapPin, MessageCircle, Plane, Ticket, Wallet } from "lucide-react";
 import { Bouton, Carte, Puce } from "@/components/ui/base";
 import { Attente, Chiffre, Etiquette, Message, Refus, TitrePage, useChargement } from "@/components/travel/admin/briques";
 import {
@@ -13,10 +13,13 @@ import {
   dateLongue,
   ecrireTaux,
   fcfa,
+  lienCarte,
   lienWhatsApp,
+  messageInvitation,
   messageAgences,
   nomDestinationDemande,
   nomPays,
+  pourcent,
   type DemandeBillet,
   type FicheAgence,
   type StatutAgence,
@@ -26,10 +29,10 @@ import { CHAMP } from "./Champs";
 
 const base = () => import("@/lib/travel/agences-base");
 
-type FiltreAgences = "en_attente" | "validee" | "autres";
+type FiltreAgences = "en_attente" | "validee" | "annuaire" | "autres";
 type FiltreDemandes = "sans_agence" | "a_regler" | "toutes";
 
-const TON_AGENCE: Record<StatutAgence, "vert" | "jaune" | "neutre" | "rouge"> = { en_attente: "jaune", validee: "vert", refusee: "rouge", suspendue: "neutre" };
+const TON_AGENCE: Record<StatutAgence, "vert" | "jaune" | "neutre" | "rouge"> = { en_attente: "jaune", validee: "vert", refusee: "rouge", suspendue: "neutre", repertoriee: "neutre" };
 
 export function AdminAgences() {
   const { donnees, erreur, enCours, recharger } = useChargement<VueAdminAgences>(() => base().then((b) => b.lireAdminAgences()), "agences");
@@ -40,7 +43,10 @@ export function AdminAgences() {
   const [annonceD, setAnnonceD] = useState<string | null>(null);
 
   const agences = useMemo(
-    () => (donnees?.agences ?? []).filter((a) => (filtreA === "autres" ? a.statut === "refusee" || a.statut === "suspendue" : a.statut === filtreA)),
+    () =>
+      (donnees?.agences ?? []).filter((a) =>
+        filtreA === "autres" ? a.statut === "refusee" || a.statut === "suspendue" : filtreA === "annuaire" ? a.statut === "repertoriee" : a.statut === filtreA,
+      ),
     [donnees, filtreA],
   );
   const demandes = useMemo(
@@ -52,6 +58,8 @@ export function AdminAgences() {
   );
   const validees = (donnees?.agences ?? []).filter((a) => a.statut === "validee");
   const compte = (s: StatutAgence) => (donnees?.agences ?? []).filter((a) => a.statut === s).length;
+  const lireNombre = (cle: string) => Number(donnees?.reglages.find((g) => g.cle === cle)?.valeur ?? 0) || 0;
+  const commission = { commissionPourcent: lireNombre("agences_commission_pourcent"), commissionFixe: lireNombre("agences_commission_fixe_fcfa") };
 
   return (
     <div className="flex flex-col gap-6">
@@ -61,7 +69,7 @@ export function AdminAgences() {
       {donnees ? (
         <>
           <section aria-label="Chiffres" className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-            <Chiffre titre="Agences validées" valeur={String(validees.length)} detail={compte("en_attente") ? `${compte("en_attente")} à vérifier` : undefined} Icone={Building2} />
+            <Chiffre titre="Agences validées" valeur={String(validees.length)} detail={[compte("en_attente") ? `${compte("en_attente")} à vérifier` : "", compte("repertoriee") ? `${compte("repertoriee")} dans l'annuaire` : ""].filter(Boolean).join(" · ") || undefined} Icone={Building2} />
             <Chiffre titre="Demandes de billet" valeur={String(donnees.totaux.demandes)} detail={donnees.totaux.sansAgence ? `${donnees.totaux.sansAgence} sans agence` : undefined} Icone={Plane} />
             <Chiffre titre="Billets émis" valeur={String(donnees.totaux.billets)} detail={`${fcfa(donnees.totaux.ventes)} de ventes`} Icone={Ticket} />
             <Chiffre titre="Commission à encaisser" valeur={fcfa(donnees.totaux.commissionDue)} detail={`${fcfa(donnees.totaux.commissionPayee)} déjà encaissés`} Icone={Wallet} />
@@ -81,6 +89,9 @@ export function AdminAgences() {
                 <Puce active={filtreA === "validee"} onClick={() => setFiltreA("validee")}>
                   Validées ({compte("validee")})
                 </Puce>
+                <Puce active={filtreA === "annuaire"} onClick={() => setFiltreA("annuaire")}>
+                  Annuaire, à inviter ({compte("repertoriee")})
+                </Puce>
                 <Puce active={filtreA === "autres"} onClick={() => setFiltreA("autres")}>
                   Refusées, suspendues ({compte("refusee") + compte("suspendue")})
                 </Puce>
@@ -95,7 +106,7 @@ export function AdminAgences() {
               <ul className="flex flex-col gap-3">
                 {agences.map((a) => (
                   <li key={a.id}>
-                    <CarteAgence a={a} apres={recharger} annoncer={setAnnonceA} />
+                    {a.statut === "repertoriee" ? <CarteAnnuaire a={a} commission={commission} apres={recharger} annoncer={setAnnonceA} /> : <CarteAgence a={a} apres={recharger} annoncer={setAnnonceA} />}
                   </li>
                 ))}
               </ul>
@@ -143,6 +154,7 @@ function ReglagesCommission({ reglages, apres }: { reglages: Reglage[]; apres: (
   const lire = (cle: string) => reglages.find((g) => g.cle === cle)?.valeur;
   const [pourcentage, setPourcentage] = useState(String(lire("agences_commission_pourcent") ?? ""));
   const [fixe, setFixe] = useState(String(lire("agences_commission_fixe_fcfa") ?? ""));
+  const [minimum, setMinimum] = useState(String(lire("agences_reduction_minimum_pourcent") ?? "0"));
   const [versement, setVersement] = useState(typeof lire("agences_versement") === "string" ? String(lire("agences_versement")) : "");
   const [enCours, setEnCours] = useState(false);
   const [avis, setAvis] = useState<{ ton: "bon" | "refus"; texte: string } | null>(null);
@@ -153,11 +165,14 @@ function ReglagesCommission({ reglages, apres }: { reglages: Reglage[]; apres: (
     const f = Number(fixe.replace(/\s/g, ""));
     if (!Number.isFinite(p) || p < 0 || p > 50) return setAvis({ ton: "refus", texte: "Le taux doit être un nombre entre 0 et 50." });
     if (!Number.isInteger(f) || f < 0) return setAvis({ ton: "refus", texte: "Le montant fixe doit être un nombre entier de FCFA." });
+    const m = Number(minimum.replace(",", "."));
+    if (!Number.isInteger(m) || m < 0 || m > 50) return setAvis({ ton: "refus", texte: "La réduction minimale doit être un nombre entier entre 0 et 50." });
     setEnCours(true);
     try {
       const b = await base();
       await b.modifierReglageAgences("agences_commission_pourcent", p);
       await b.modifierReglageAgences("agences_commission_fixe_fcfa", f);
+      await b.modifierReglageAgences("agences_reduction_minimum_pourcent", m);
       await b.modifierReglageAgences("agences_versement", versement.trim());
       setAvis({ ton: "bon", texte: "Enregistré. Le nouveau taux s'applique aux agences qui s'inscrivent à partir de maintenant ; changez-le agence par agence pour les autres." });
       apres();
@@ -172,8 +187,8 @@ function ReglagesCommission({ reglages, apres }: { reglages: Reglage[]; apres: (
     <Carte className="flex flex-col gap-3">
       <h2 className="text-[16px] font-semibold text-ink">Commission de Smart TRAVEL</h2>
       <p className="text-petit text-ink-muted">
-        Commission = prix du billet × taux + montant fixe × passagers. Elle est calculée et figée quand l&apos;agence note « billet émis ». L&apos;agence encaisse le billet ;
-        elle verse la commission à Smart TRAVEL.
+        Smart TRAVEL vend les billets des agences partenaires à ses voyageurs, avec une réduction accordée par l&apos;agence, et reçoit une commission : prix payé × taux +
+        montant fixe × passagers, calculée et figée quand l&apos;agence note « billet émis ». L&apos;agence encaisse le billet ; elle verse la commission à Smart TRAVEL.
       </p>
       <div className="grid gap-3 sm:grid-cols-2">
         <div className="flex flex-col gap-1.5">
@@ -187,6 +202,12 @@ function ReglagesCommission({ reglages, apres }: { reglages: Reglage[]; apres: (
             Montant fixe par passager (FCFA, 0 = aucun)
           </label>
           <input id={`${id}-f`} className={CHAMP} inputMode="numeric" value={fixe} onChange={(e) => setFixe(e.target.value)} />
+        </div>
+        <div className="flex flex-col gap-1.5 sm:col-span-2">
+          <label htmlFor={`${id}-m`} className="text-petit font-semibold text-ink">
+            Réduction minimale que l&apos;agence accorde aux voyageurs Smart TRAVEL (%, 0 = elle choisit)
+          </label>
+          <input id={`${id}-m`} className={CHAMP} inputMode="numeric" value={minimum} onChange={(e) => setMinimum(e.target.value)} />
         </div>
         <div className="flex flex-col gap-1.5 sm:col-span-2">
           <label htmlFor={`${id}-v`} className="text-petit font-semibold text-ink">
@@ -208,6 +229,7 @@ function CarteAgence({ a, apres, annoncer }: { a: FicheAgence; apres: () => void
   const [motif, setMotif] = useState(a.motif);
   const [pourcentage, setPourcentage] = useState(String(a.commissionPourcent));
   const [fixe, setFixe] = useState(String(a.commissionFixe));
+  const [reduction, setReduction] = useState(String(a.reduction).replace(".", ","));
   const [enCours, setEnCours] = useState(false);
   const [avis, setAvis] = useState<{ ton: "bon" | "refus"; texte: string } | null>(null);
   const numero = a.telephone.replace(/\D/g, "");
@@ -231,8 +253,10 @@ function CarteAgence({ a, apres, annoncer }: { a: FicheAgence; apres: () => void
   const taux = () => {
     const p = Number(pourcentage.replace(",", "."));
     const f = Number(fixe.replace(/\s/g, ""));
-    if (!Number.isFinite(p) || p < 0 || p > 50 || !Number.isInteger(f) || f < 0) return setAvis({ ton: "refus", texte: "Taux entre 0 et 50, montant fixe en FCFA entiers." });
-    return agir(() => base().then((b) => b.changerCommissionAgence(a.id, p, f)), "Commission de l'agence enregistrée (pour ses prochains billets).");
+    const r = Number(reduction.replace(",", "."));
+    if (!Number.isFinite(p) || p < 0 || p > 50 || !Number.isInteger(f) || f < 0 || !Number.isFinite(r) || r < 0 || r > 50)
+      return setAvis({ ton: "refus", texte: "Taux et réduction entre 0 et 50, montant fixe en FCFA entiers." });
+    return agir(() => base().then((b) => b.changerConditionsAgence(a.id, p, f, r)), "Conditions de l'agence enregistrées (pour ses prochains billets).");
   };
 
   return (
@@ -256,6 +280,7 @@ function CarteAgence({ a, apres, annoncer }: { a: FicheAgence; apres: () => void
         <Ligne nom="Compagnies" valeur={a.compagnies || "non précisé"} />
         <Ligne nom="Destinations" valeur={a.destinations.length ? a.destinations.map(nomDestinationDemande).join(", ") : "toutes"} />
         {a.site ? <Ligne nom="Site" valeur={a.site} /> : null}
+        <Ligne nom="Réduction voyageurs" valeur={pourcent(a.reduction)} />
         <Ligne nom="Commission" valeur={ecrireTaux(a.commissionPourcent, a.commissionFixe)} />
         <Ligne nom="Ventes" valeur={`${a.billets ?? 0} billet(s), ${fcfa(a.ventes)} · à encaisser ${fcfa(a.commissionDue)}`} />
       </dl>
@@ -289,7 +314,7 @@ function CarteAgence({ a, apres, annoncer }: { a: FicheAgence; apres: () => void
       </div>
 
       <details className="rounded-champ border border-line p-3">
-        <summary className="cursor-pointer text-petit font-semibold text-ink">Motif et commission de cette agence</summary>
+        <summary className="cursor-pointer text-petit font-semibold text-ink">Motif, réduction et commission de cette agence</summary>
         <div className="mt-3 grid gap-3 sm:grid-cols-3">
           <div className="flex flex-col gap-1.5 sm:col-span-3">
             <label htmlFor={`${id}-motif`} className="text-petit font-semibold text-ink">
@@ -309,9 +334,15 @@ function CarteAgence({ a, apres, annoncer }: { a: FicheAgence; apres: () => void
             </label>
             <input id={`${id}-f`} className={CHAMP} inputMode="numeric" value={fixe} onChange={(e) => setFixe(e.target.value)} />
           </div>
-          <div className="flex items-end">
-            <Bouton variante="secondaire" onClick={() => void taux()} disabled={enCours} className="min-h-[48px] w-full text-petit">
-              Enregistrer la commission
+          <div className="flex flex-col gap-1.5">
+            <label htmlFor={`${id}-r`} className="text-petit font-semibold text-ink">
+              Réduction voyageurs (%)
+            </label>
+            <input id={`${id}-r`} className={CHAMP} inputMode="decimal" value={reduction} onChange={(e) => setReduction(e.target.value)} />
+          </div>
+          <div className="flex items-end sm:col-span-3">
+            <Bouton variante="secondaire" onClick={() => void taux()} disabled={enCours} className="min-h-[48px] w-full text-petit sm:w-fit">
+              Enregistrer la réduction et la commission
             </Bouton>
           </div>
         </div>
@@ -436,6 +467,72 @@ function CarteDemandeAdmin({ d, validees, apres, annoncer }: { d: DemandeBillet;
         )}
       </div>
       {avis ? <Message ton={avis.ton}>{avis.texte}</Message> : null}
+    </Carte>
+  );
+}
+
+/** Une agence de l'annuaire (trouvée sur une page publique) : l'inviter à devenir partenaire, ou la retirer. */
+function CarteAnnuaire({ a, commission, apres, annoncer }: { a: FicheAgence; commission: { commissionPourcent: number; commissionFixe: number }; apres: () => void; annoncer: (texte: string) => void }) {
+  const [enCours, setEnCours] = useState(false);
+  const [erreur, setErreur] = useState("");
+  const numero = (a.telephone ?? "").replace(/\D/g, "");
+
+  async function retirer() {
+    setErreur("");
+    setEnCours(true);
+    try {
+      await (await base()).changerStatutAgence(a.id, "refusee", "Retirée de l'annuaire");
+      annoncer(`${a.nom} est retirée de l'annuaire.`);
+      apres();
+    } catch (e) {
+      setErreur(messageAgences(e));
+    } finally {
+      setEnCours(false);
+    }
+  }
+
+  return (
+    <Carte className="flex flex-col gap-2">
+      <div className="flex flex-wrap items-start justify-between gap-2">
+        <div className="min-w-0">
+          <h3 className="text-[16px] font-semibold text-ink">{a.nom}</h3>
+          <p className="flex items-start gap-1 text-petit text-ink-muted">
+            <MapPin aria-hidden size={14} className="mt-0.5 shrink-0" /> {[a.quartier, a.ville, nomPays(a.pays)].filter(Boolean).join(", ")}
+          </p>
+        </div>
+        <Etiquette ton="neutre">Annuaire</Etiquette>
+      </div>
+      <dl className="grid gap-x-4 gap-y-1 text-petit sm:grid-cols-2">
+        <Ligne nom="Téléphone" valeur={a.telephone || "non publié"} />
+        {a.email ? <Ligne nom="E-mail" valeur={a.email} /> : null}
+        {a.site ? <Ligne nom="Site" valeur={a.site} /> : null}
+        {a.iata ? <Ligne nom="IATA" valeur="oui (selon la source)" /> : null}
+        {a.message ? <Ligne nom="Note" valeur={a.message} /> : null}
+      </dl>
+      <div className="flex flex-wrap gap-2">
+        {numero.length >= 10 ? (
+          <a
+            href={lienWhatsApp(numero, messageInvitation(a.nom, commission))}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bouton-vert inline-flex min-h-[44px] items-center gap-2 rounded-champ px-4 text-petit font-semibold"
+          >
+            <MessageCircle aria-hidden size={16} /> Inviter sur WhatsApp
+          </a>
+        ) : null}
+        <a href={lienCarte({ nom: a.nom, adresse: a.quartier, ville: a.ville, pays: a.pays })} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center gap-2 rounded-champ border border-line px-3 text-petit font-semibold text-ink hover:border-green-600">
+          <MapPin aria-hidden size={16} /> Carte
+        </a>
+        {a.source ? (
+          <a href={a.source} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center gap-2 rounded-champ border border-line px-3 text-petit font-semibold text-ink hover:border-green-600">
+            <ExternalLink aria-hidden size={16} /> Source{a.verifieLe ? ` (${dateLongue(a.verifieLe)})` : ""}
+          </a>
+        ) : null}
+        <Bouton variante="secondaire" onClick={() => void retirer()} disabled={enCours} className="min-h-[44px] text-petit">
+          Retirer de l&apos;annuaire
+        </Bouton>
+      </div>
+      {erreur ? <Message ton="refus">{erreur}</Message> : null}
     </Carte>
   );
 }

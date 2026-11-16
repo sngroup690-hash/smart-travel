@@ -3,12 +3,14 @@
 
 import { supabase } from "@/lib/supabase";
 import {
+  lireAgenceAnnuaire,
   lireAgencePublique,
   lireConditions,
   lireDemande,
   lireFicheAgence,
   lireMonEspace,
   lireTotaux,
+  type AgenceAnnuaire,
   type AgencePublique,
   type Conditions,
   type DemandeBillet,
@@ -35,6 +37,12 @@ export async function lireAgencesPubliques(): Promise<AgencePublique[]> {
   return (Array.isArray(brut) ? brut : []).map(lireAgencePublique).filter((a): a is AgencePublique => a !== null);
 }
 
+/** Agences trouvées sur des pages publiques, pas encore partenaires (sans numéro). */
+export async function lireAnnuaire(): Promise<AgenceAnnuaire[]> {
+  const brut = await appeler<unknown[]>("tv_agences_annuaire");
+  return (Array.isArray(brut) ? brut : []).map(lireAgenceAnnuaire).filter((a): a is AgenceAnnuaire => a !== null);
+}
+
 export type InscriptionAgence = {
   nom: string;
   pays: string;
@@ -49,6 +57,8 @@ export type InscriptionAgence = {
   destinations: string[];
   site: string;
   message: string;
+  /** Réduction accordée aux voyageurs Smart TRAVEL, en % (texte saisi, « 2,5 » accepté). */
+  reduction: string;
   accepte: boolean;
 };
 
@@ -100,7 +110,8 @@ export async function lireAdminAgences(): Promise<VueAdminAgences> {
 }
 
 export const changerStatutAgence = (id: string, statut: StatutAgence, motif: string) => appeler("tv_admin_agence_statut", { p_id: id, p_statut: statut, p_motif: motif || null });
-export const changerCommissionAgence = (id: string, pourcentage: number, fixe: number) => appeler("tv_admin_agence_commission", { p_id: id, p_pourcent: pourcentage, p_fixe: fixe });
+export const changerConditionsAgence = (id: string, pourcentage: number, fixe: number, reduction: number) =>
+  appeler("tv_admin_agence_conditions", { p_id: id, p_pourcent: pourcentage, p_fixe: fixe, p_reduction: reduction });
 export const attribuerDemande = (id: string, agence: string | null) => appeler("tv_admin_demande_attribuer", { p_id: id, p_agence: agence });
 export const noterCommissionPayee = (id: string, payee: boolean, note: string) => appeler("tv_admin_commission_payee", { p_id: id, p_payee: payee, p_note: note || null });
 export const modifierReglageAgences = (cle: string, valeur: unknown) => appeler("tv_admin_reglage_modifier", { p_cle: cle, p_valeur: valeur });
