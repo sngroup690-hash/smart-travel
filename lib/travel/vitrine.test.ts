@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ecrireChiffre, ecrireMontantPublic, ecrireNombre, lireDestination, lireResume, lireVitrine, totaux, versLePays } from "./vitrine";
+import { ecrireChiffre, ecrireMontantPublic, ecrireNombre, lireDestination, lireOffreUne, lireResume, lireVitrine, totaux, versLePays } from "./vitrine";
 
 describe("écriture des chiffres", () => {
   it("garde les décimales telles quelles, sans arrondi", () => {
@@ -75,6 +75,13 @@ describe("lecture de la vitrine", () => {
     expect(liste[0]?.projets).toEqual(["ETUDES", "TRAVAIL"]);
     expect(liste[1]?.offres).toBe(58);
     expect(liste[2]).toBeNull();
+    expect(liste[0]?.vol).toBeNull();
+    expect(lireResume({ code: "CH", nom: "Suisse", volMin: 496, volDevise: "eur" })?.vol).toEqual({ min: 496, devise: "EUR" });
+    expect(lireResume({ code: "JP", nom: "Japon", volMin: null, volDevise: "JPY" })?.vol).toBeNull();
+    // Offres à la une : titre en majuscules adouci, date vérifiée, ligne sans pays écartée.
+    expect(lireOffreUne({ destination: "pt", titre: "AGRICULTOR E TRABALHADOR", employeur: "", lieu: "", visa: false, publieeLe: "2026-11-16" })).toEqual({ destination: "PT", titre: "Agricultor e trabalhador", employeur: "", lieu: "", visa: false, publieeLe: "2026-11-16" });
+    expect(lireOffreUne({ destination: "CH", titre: "Produktmanager:in", visa: true, publieeLe: "hier" })?.publieeLe).toBeNull();
+    expect(lireOffreUne({ destination: "", titre: "Cuisinier" })).toBeNull();
     expect(totaux(liste.filter((d): d is NonNullable<typeof d> => d !== null))).toEqual({ pays: 2, offres: 879, visa: 93, formations: 195, bourses: 4 });
   });
 

@@ -16,6 +16,7 @@ import { Logo, NOM } from "./Coque";
 import { EntreeRapide } from "./EntreeRapide";
 import { FenetreContact } from "./FicheContact";
 import { useSession } from "./Session";
+import { Embarquement } from "./vitrine/Embarquement";
 
 export function BandeauEssai() {
   const s = useSession();
@@ -151,6 +152,8 @@ export function Garde({ children }: { children: React.ReactNode }) {
         <Link href="/bienvenue" className="text-center text-petit font-medium text-green-700 underline">
           Revoir mes réponses
         </Link>
+        {/* Simulation de départ animée (demande de Frank du 16/11) : sa ville, son pays d'arrivée en premier, puis les autres. */}
+        <Embarquement />
       </main>
     );
   }

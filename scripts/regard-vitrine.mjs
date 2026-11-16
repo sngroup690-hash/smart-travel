@@ -4,12 +4,14 @@
 // se montrent tous avant la capture. Le texte de la page est écrit dans la console.
 // Profil temporaire d'Edge sur le disque dur E: (jamais sur C:), supprimé à la fin.
 import { spawn, spawnSync } from "node:child_process";
-import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-const [adresse, capture, largeurTexte] = process.argv.slice(2);
-if (!adresse || !capture) throw new Error("usage : node scripts/regard-vitrine.mjs <adresse> <capture.png> [largeur]");
+// [stockage.json] (facultatif) : des valeurs posées dans le stockage du navigateur avant d'ouvrir la page,
+// par exemple des réponses de questionnaire simulées : { "tv-reponses-v1": { ... } }.
+const [adresse, capture, largeurTexte, fichierStockage] = process.argv.slice(2);
+if (!adresse || !capture) throw new Error("usage : node scripts/regard-vitrine.mjs <adresse> <capture.png> [largeur] [stockage.json]");
 const largeur = Number(largeurTexte) || 390;
 const hauteurEcran = largeur < 600 ? 844 : 900;
 const EDGE = ["C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe", "C:/Program Files/Microsoft/Edge/Application/msedge.exe"];
@@ -66,6 +68,12 @@ try {
 
   await envoyer("Page.enable");
   await envoyer("Emulation.setDeviceMetricsOverride", { width: largeur, height: hauteurEcran, deviceScaleFactor: 2, mobile: largeur < 600 });
+  if (fichierStockage) {
+    const valeurs = JSON.parse(readFileSync(fichierStockage, "utf8"));
+    await envoyer("Page.navigate", { url: new URL(adresse).origin + "/hors-ligne" });
+    await attendre(3000);
+    for (const [cle, valeur] of Object.entries(valeurs)) await evaluer(`localStorage.setItem(${JSON.stringify(cle)}, ${JSON.stringify(typeof valeur === "string" ? valeur : JSON.stringify(valeur))})`);
+  }
   await envoyer("Page.navigate", { url: adresse });
   await attendre(7000);
   // Parcours de la page, écran par écran, pour faire apparaître les blocs animés.

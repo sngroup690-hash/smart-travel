@@ -142,7 +142,103 @@
   }
 }
 
+/* ---------------------------------------------------------------- Simulation de départ (pages d'entrée) */
+/* Nouvelle photo qui arrive en fondu par-dessus la précédente. */
+.entre {
+  animation: entre 1100ms ease-out both;
+}
+@keyframes entre {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Lettres de la ville d'arrivée qui se retournent, comme un tableau des départs d'aéroport. */
+.volets {
+  perspective: 400px;
+}
+.volet {
+  display: inline-block;
+  transform-origin: 50% 50%;
+  animation: volet 520ms cubic-bezier(0.3, 0.7, 0.2, 1) both;
+  animation-delay: calc(var(--i, 0) * 38ms + 180ms);
+}
+@keyframes volet {
+  from {
+    transform: rotateX(-90deg);
+    opacity: 0;
+  }
+  60% {
+    opacity: 1;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+/* Chiffres du pays qui se posent quand l'avion atterrit. */
+.atterrit {
+  animation: atterrit 600ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  animation-delay: var(--delai, 0ms);
+}
+@keyframes atterrit {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Point d'arrivée qui s'allume à l'atterrissage. */
+.arrivee {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: arrivee 1.6s ease-out 2.4s both;
+}
+@keyframes arrivee {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  40% {
+    transform: scale(2.2);
+    opacity: 0.35;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Barre qui se remplit jusqu'au trajet suivant (durée = --duree). */
+.progres {
+  transform-origin: left center;
+  animation: progres var(--duree, 6s) linear both;
+}
+@keyframes progres {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .entre,
+  .volet,
+  .atterrit,
+  .arrivee,
+  .progres {
+    animation: none;
+  }
   .revele[data-etat="cache"] {
     opacity: 1;
     transform: none;

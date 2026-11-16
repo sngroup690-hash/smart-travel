@@ -38,6 +38,8 @@ export type ResumeDestination = {
   formations: number;
   bourses: number;
   opportunites: number;
+  /** Prix d'appel de l'aller simple depuis le Cameroun (estimation relevée sur un comparateur), ou null. */
+  vol: { min: number; devise: string } | null;
 };
 
 export type MontantPublic = { montant: number | null; devise: string; detail?: string; source?: string; unite?: string; non_exige?: boolean; sans_montant_fixe?: boolean };
@@ -150,6 +152,11 @@ export function lireResume(v: unknown): ResumeDestination | null {
     formations: entier(d.formations),
     bourses: entier(d.bourses),
     opportunites: entier(d.opportunites),
+    vol: (() => {
+      const min = nombre(d.volMin);
+      const devise = texte(d.volDevise, 3).toUpperCase();
+      return min !== null && min > 0 && /^[A-Z]{3}$/.test(devise) ? { min, devise } : null;
+    })(),
   };
 }
 
@@ -227,6 +234,27 @@ async function appeler(fonction: string, corps: Ligne): Promise<unknown> {
 
 export async function lireDestinationsPubliques(): Promise<ResumeDestination[]> {
   return liste(await appeler("tv_vitrines_publiques", {})).map(lireResume).filter((d): d is ResumeDestination => d !== null);
+}
+
+/** Une offre d'emploi « à la une » de la page d'accueil (sans lien : on postule depuis son espace). */
+export type OffreUne = { destination: string; titre: string; employeur: string; lieu: string; visa: boolean; publieeLe: string | null };
+
+/** Un titre écrit tout en majuscules (fréquent sur EURES) est remis en minuscules, première lettre en majuscule. */
+function adoucir(t: string): string {
+  return /\p{Lu}/u.test(t) && t === t.toUpperCase() ? t.charAt(0) + t.slice(1).toLocaleLowerCase("fr") : t;
+}
+
+export function lireOffreUne(v: unknown): OffreUne | null {
+  const o = objet(v);
+  const destination = texte(o.destination, 2).toUpperCase();
+  const titre = adoucir(texte(o.titre, 140));
+  if (!/^[A-Z]{2}$/.test(destination) || titre.length < 4) return null;
+  const date = texte(o.publieeLe, 10);
+  return { destination, titre, employeur: adoucir(texte(o.employeur, 80)), lieu: adoucir(texte(o.lieu, 80)), visa: o.visa === true, publieeLe: /^\d{4}-\d{2}-\d{2}$/.test(date) ? date : null };
+}
+
+export async function lireOffresALaUne(limite = 24): Promise<OffreUne[]> {
+  return liste(await appeler("tv_offres_a_la_une", { p_limite: limite })).map(lireOffreUne).filter((o): o is OffreUne => o !== null);
 }
 
 export async function lireDestinationPublique(code: string): Promise<DestinationPublique | null> {
