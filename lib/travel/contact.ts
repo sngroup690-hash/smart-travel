@@ -108,6 +108,15 @@ export function decouperNumero(numero: string | null | undefined, paysParDefaut 
   return { code: indicatifDe(paysParDefaut).code, local: chiffres };
 }
 
+/**
+ * Vrai si la fiche suffit pour ouvrir l'espace (tunnel du 16/11/2026 : nom + e-mail) : un nom valide, et le
+ * numéro WhatsApp seulement s'il a été donné (alors au format international). Le numéro reste facultatif.
+ */
+export function contactSuffisant(nom: string | null | undefined, telephone: string | null | undefined): boolean {
+  const numero = String(telephone ?? "").trim();
+  return nomValide(nom ?? "") && (numero === "" || NUMERO_INTERNATIONAL.test(numero));
+}
+
 /** Vrai si la fiche est complète : un nom et un numéro au format international. */
 export function contactComplet(nom: string | null | undefined, telephone: string | null | undefined): boolean {
   return nomValide(nom ?? "") && NUMERO_INTERNATIONAL.test(telephone ?? "");

@@ -27,7 +27,7 @@ export function Invitation({ code }: { code: string }) {
       <div className="flex flex-col gap-2">
         <p className="text-petit font-semibold text-green-700">Smart TRAVEL</p>
         <h1 className="titre-lueur text-[28px] leading-tight">{valide ? "Un proche vous invite à préparer votre départ" : "Préparez votre départ à l'étranger"}</h1>
-        <p className="text-petit leading-relaxed text-ink-muted">Études, travail ou voyage : Smart TRAVEL vous dit ce qui est possible, ce que cela coûte vraiment et quoi faire, dans l&apos;ordre. Essai gratuit de 7 jours.</p>
+        <p className="text-petit leading-relaxed text-ink-muted">Études, travail ou voyage : Smart TRAVEL vous dit ce qui est possible, ce que cela coûte vraiment et quoi faire, dans l&apos;ordre.</p>
       </div>
       <ul className="flex flex-col gap-3">
         {POINTS.map(({ Icone, texte }) => (
@@ -40,8 +40,8 @@ export function Invitation({ code }: { code: string }) {
         ))}
       </ul>
       <div className="flex flex-col gap-2">
-        <Link href="/bienvenue" className="bouton-vert inline-flex min-h-[52px] items-center justify-center rounded-champ px-4 text-[16px] font-semibold">
-          Commencer gratuitement
+        <Link href="/inscription" className="bouton-vert inline-flex min-h-[52px] items-center justify-center rounded-champ px-4 text-[16px] font-semibold">
+          Commencer
         </Link>
         <Link href="/accueil" className="inline-flex min-h-[44px] items-center justify-center text-petit font-semibold text-green-700">
           J&apos;ai déjà un compte

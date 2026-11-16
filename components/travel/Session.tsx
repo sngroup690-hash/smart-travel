@@ -4,7 +4,7 @@
 // Avant la création du compte, les réponses restent dans le téléphone ; ensuite elles sont dans la base.
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
-import { contactComplet, nomPropre } from "@/lib/travel/contact";
+import { contactSuffisant, nomPropre } from "@/lib/travel/contact";
 import { TAUX_FIXES, versEuro, type Taux } from "@/lib/travel/devises";
 import { reponsesCompletes } from "@/lib/travel/faisabilite";
 import type { MonAbonnement } from "@/lib/travel/paiement";
@@ -169,10 +169,10 @@ export function FournisseurSession({ children }: { children: React.ReactNode }) 
         const { lireProfil, enregistrerProfil } = await import("@/lib/travel/base");
         let profil = await lireProfil(userId);
         if (!profil && reponsesCompletes(reponsesRef.current)) {
-          // Le profil ne se crée qu'avec un nom et un numéro WhatsApp : ceux donnés à la création du compte,
-          // sinon la fenêtre « Comment vous joindre ? » les demande (voir Garde).
+          // Le profil se crée avec le nom donné à l'entrée (le numéro WhatsApp est facultatif depuis le 16/11/2026) ;
+          // sans nom, la fenêtre « Comment vous joindre ? » le demande (voir Garde).
           const c = compteRef.current;
-          if (contactComplet(c.nom, c.telephone)) {
+          if (contactSuffisant(c.nom, c.telephone)) {
             const r = reponsesRef.current;
             await enregistrerProfil(userId, r, r.capital !== null && r.devise ? versEuro(r.capital, r.devise, tauxRef.current) : null, false, { nom: nomPropre(c.nom), telephone: c.telephone });
             profil = await lireProfil(userId);
@@ -186,7 +186,7 @@ export function FournisseurSession({ children }: { children: React.ReactNode }) 
           setEssaiFin(profil.essaiFin);
           setNom(profil.nom);
           setTelephone(profil.telephone);
-          setContactManquant(!contactComplet(profil.nom, profil.telephone));
+          setContactManquant(!contactSuffisant(profil.nom, profil.telephone));
           const { lireMonAbonnement } = await import("@/lib/travel/paiement-base");
           const a = await lireMonAbonnement().catch(() => null);
           if (vivant) {
@@ -226,10 +226,10 @@ export function FournisseurSession({ children }: { children: React.ReactNode }) 
           await enregistrerProfil(userId, r, capitalEur, true);
           return null;
         }
-        // Premier enregistrement : il faut le nom et le numéro WhatsApp. S'ils manquent, les réponses restent dans le
+        // Premier enregistrement : il faut le nom (numéro facultatif). S'il manque, les réponses restent dans le
         // téléphone et la fenêtre « Comment vous joindre ? » les demande avant de créer le profil.
         const c = compteRef.current;
-        if (!contactComplet(c.nom, c.telephone)) {
+        if (!contactSuffisant(c.nom, c.telephone)) {
           setContactManquant(true);
           return null;
         }
@@ -240,7 +240,7 @@ export function FournisseurSession({ children }: { children: React.ReactNode }) 
           setEssaiFin(profil.essaiFin);
           setNom(profil.nom);
           setTelephone(profil.telephone);
-          setContactManquant(!contactComplet(profil.nom, profil.telephone));
+          setContactManquant(!contactSuffisant(profil.nom, profil.telephone));
         }
         return null;
       } catch (e) {
@@ -272,7 +272,7 @@ export function FournisseurSession({ children }: { children: React.ReactNode }) 
         setEssaiFin(profil.essaiFin);
         setNom(profil.nom);
         setTelephone(profil.telephone);
-        setContactManquant(!contactComplet(profil.nom, profil.telephone));
+        setContactManquant(!contactSuffisant(profil.nom, profil.telephone));
         if (!existant) {
           const { lireMonAbonnement } = await import("@/lib/travel/paiement-base");
           const a = await lireMonAbonnement().catch(() => null);

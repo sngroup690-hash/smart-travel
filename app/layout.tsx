@@ -18,7 +18,7 @@ const poppins = Poppins({
 
 const ADRESSE = "https://travel.smartbookcm.com";
 const TITRE_APERCU = "Smart TRAVEL : votre projet à l'étranger, étape par étape";
-const TEXTE_APERCU = "Études, travail, séjour linguistique ou voyage : les vraies démarches, les vrais montants et où aller dans votre ville. 7 jours gratuits.";
+const TEXTE_APERCU = "Études, travail, séjour linguistique ou voyage : les vraies démarches, les vrais montants et où aller dans votre ville.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(ADRESSE),

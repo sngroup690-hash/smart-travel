@@ -13,7 +13,7 @@ import { calculerFaisabilite, reponsesCompletes } from "@/lib/travel/faisabilite
 import { DESTINATIONS, DIPLOMES, DOMAINES, LANGUES, PAYS_DEPART, PROJETS, SITUATIONS, paysDepart } from "@/lib/travel/pays";
 import { Drapeau } from "./Drapeau";
 import type { Apercu, Projet, Reponses } from "@/lib/travel/types";
-import { FormulaireConnexion } from "./FormulaireConnexion";
+import { EntreeRapide } from "./EntreeRapide";
 import { Logo, NOM } from "./Coque";
 import { ResultatFaisabilite } from "./Resultat";
 import { useSession } from "./Session";
@@ -381,18 +381,20 @@ export function Questionnaire({ modification = false }: { modification?: boolean
           </Bouton>
         ) : (
           <Bouton className="flex-1" disabled={envoi === "en-cours" || !reponsesCompletes(r)} onClick={terminer}>
-            {envoi === "en-cours" ? "Un instant" : s.userId ? (modification ? "Enregistrer" : "Ouvrir mon tableau de bord") : "Garder mon plan : 7 jours gratuits"}
+            {envoi === "en-cours" ? "Un instant" : s.userId ? (modification ? "Enregistrer" : "Ouvrir mon tableau de bord") : "Garder mon plan"}
             <ArrowRight aria-hidden size={18} />
           </Bouton>
         )}
       </div>
-      {etape === 4 && !s.userId ? <p className="mt-2 text-center text-mention text-ink-muted">Sans carte bancaire. Votre compte sert aussi sur Smart Book.</p> : null}
+      {etape === 4 && !s.userId ? <p className="mt-2 text-center text-mention text-ink-muted">Votre nom et votre e-mail suffisent. Votre compte sert aussi sur Smart Book.</p> : null}
 
-      <Feuille ouverte={connexion} surFermeture={() => setConnexion(false)} titre="Mon compte SMART" description="Un seul compte pour tous les Smart. Vos réponses servent à préparer votre plan ; notre équipe peut vous écrire sur WhatsApp pour vous accompagner.">
-        <FormulaireConnexion
-          surConnecte={() => {
+      {/* Tunnel du 16/11/2026 : nom + e-mail, compte créé tout seul, puis le groupe WhatsApp. */}
+      <Feuille ouverte={connexion} surFermeture={() => setConnexion(false)} titre="Gardez votre plan" description="Votre nom et votre e-mail suffisent : votre espace s'ouvre tout de suite. Un seul compte pour tous les Smart.">
+        <EntreeRapide
+          bouton="Ouvrir mon plan"
+          surEntree={(nouveau) => {
             setConnexion(false);
-            routeur.push("/accueil");
+            routeur.push(nouveau ? "/inscription/groupe" : "/accueil");
           }}
         />
       </Feuille>

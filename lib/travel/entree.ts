@@ -1,0 +1,71 @@
+// Entrée rapide du tunnel (demande de Frank, 16/11/2026) : nom + e-mail, et la personne est dans la plateforme.
+// Le compte est créé par la fonction « entree-rapide » de la base (supabase/functions/entree-rapide) ; elle rend
+// un jeton à usage unique que l'on échange ici contre une session. Un e-mail qui a déjà un compte n'est jamais
+// ouvert sans preuve : on envoie alors un code à 6 chiffres par e-mail (ou la personne tape son mot de passe).
+
+import { supabase, messageErreur } from "../supabase";
+
+export const EMAIL_VALIDE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+export type Entree = { etat: "entre" } | { etat: "existe" } | { etat: "erreur"; message: string };
+
+/** Le nom tel qu'on le range : espaces réduits, 80 caractères au plus. */
+export function nomSaisi(brut: string): string {
+  return brut.replace(/\s+/g, " ").trim().slice(0, 80);
+}
+
+/** Vrai si le nom contient au moins deux lettres. */
+export function nomAccepte(brut: string): boolean {
+  return nomSaisi(brut).replace(/[^\p{L}]/gu, "").length >= 2;
+}
+
+export async function entrerAvecNomEtEmail(nomBrut: string, emailBrut: string): Promise<Entree> {
+  const nom = nomSaisi(nomBrut);
+  const email = emailBrut.trim().toLowerCase();
+  if (!nomAccepte(nom)) return { etat: "erreur", message: "Écrivez votre nom." };
+  if (!EMAIL_VALIDE.test(email)) return { etat: "erreur", message: "Écrivez une adresse e-mail valide." };
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const cle = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
+  if (!url) return { etat: "erreur", message: "Service indisponible pour le moment." };
+  try {
+    const r = await fetch(`${url}/functions/v1/entree-rapide`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", apikey: cle },
+      body: JSON.stringify({ site: "travel", nom, email }),
+    });
+    const d = (await r.json().catch(() => ({}))) as { jeton?: string; existe?: boolean; erreur?: string };
+    if (d.existe) return { etat: "existe" };
+    if (!r.ok || !d.jeton) return { etat: "erreur", message: d.erreur || "Une erreur est survenue. Réessayez." };
+    const base = await supabase();
+    const { error } = await base.auth.verifyOtp({ token_hash: d.jeton, type: "magiclink" });
+    if (error) throw error;
+    return { etat: "entre" };
+  } catch (e) {
+    return { etat: "erreur", message: messageErreur(e) };
+  }
+}
+
+/** Compte existant : envoie un code à 6 chiffres par e-mail (jamais de nouveau compte ici). */
+export async function envoyerCode(emailBrut: string): Promise<string | null> {
+  try {
+    const base = await supabase();
+    const { error } = await base.auth.signInWithOtp({ email: emailBrut.trim().toLowerCase(), options: { shouldCreateUser: false } });
+    if (error) throw error;
+    return null;
+  } catch (e) {
+    return messageErreur(e);
+  }
+}
+
+/** Compte existant : vérifie le code reçu par e-mail et ouvre la session. */
+export async function verifierCode(emailBrut: string, code: string): Promise<string | null> {
+  try {
+    const base = await supabase();
+    const { error } = await base.auth.verifyOtp({ email: emailBrut.trim().toLowerCase(), token: code.replace(/\D/g, ""), type: "email" });
+    if (error) throw error;
+    return null;
+  } catch (e) {
+    const texte = messageErreur(e);
+    return texte === "Une erreur est survenue. Réessayez." ? "Code incorrect ou expiré. Demandez un nouveau code." : texte;
+  }
+}

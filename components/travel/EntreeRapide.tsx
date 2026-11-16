@@ -1,0 +1,206 @@
+"use client";
+
+// Le formulaire du tunnel (demande de Frank, 16/11/2026) : nom + e-mail, « Valider », et la personne est dedans.
+// Pas de mot de passe à choisir, pas d'e-mail à ouvrir. Rien ici ne parle d'essai ni de gratuité : l'accès
+// gratuit s'annonce une fois dans la plateforme.
+// Un e-mail qui a déjà un compte Smart reçoit un code à 6 chiffres (ou la personne tape son mot de passe).
+
+import { useId, useState } from "react";
+import { ArrowRight, Loader2 } from "lucide-react";
+import { Bouton } from "@/components/ui/base";
+import { entrerAvecNomEtEmail, envoyerCode, verifierCode, EMAIL_VALIDE, nomAccepte } from "@/lib/travel/entree";
+import { FormulaireConnexion } from "./FormulaireConnexion";
+
+const CHAMP =
+  "min-h-[52px] w-full rounded-champ border border-line bg-white px-4 text-[16px] text-ink placeholder:text-ink-muted focus:border-green-600 focus:outline-none focus:ring-2 focus:ring-green-100";
+
+type Etape = "saisie" | "existe" | "code" | "mot-de-passe";
+
+export function EntreeRapide({
+  surEntree,
+  bouton = "Accéder à la plateforme",
+  sombre = false,
+}: {
+  /** Appelé quand la session est ouverte ; « nouveau » est vrai si le compte vient d'être créé. */
+  surEntree: (nouveau: boolean) => void;
+  bouton?: string;
+  /** Texte clair sur fond sombre (page du tunnel). */
+  sombre?: boolean;
+}) {
+  const id = useId();
+  const [etape, setEtape] = useState<Etape>("saisie");
+  const [nom, setNom] = useState("");
+  const [email, setEmail] = useState("");
+  const [code, setCode] = useState("");
+  const [enCours, setEnCours] = useState(false);
+  const [erreur, setErreur] = useState("");
+  const [info, setInfo] = useState("");
+  const etiquette = sombre ? "text-on-band" : "text-ink";
+  const doux = sombre ? "text-on-band-muted" : "text-ink-muted";
+  const lien = sombre ? "text-yellow-500" : "text-green-700";
+
+  async function valider(e: React.FormEvent) {
+    e.preventDefault();
+    setErreur("");
+    if (!nomAccepte(nom)) return setErreur("Écrivez votre nom.");
+    if (!EMAIL_VALIDE.test(email.trim())) return setErreur("Écrivez une adresse e-mail valide.");
+    setEnCours(true);
+    const r = await entrerAvecNomEtEmail(nom, email);
+    setEnCours(false);
+    if (r.etat === "entre") return surEntree(true);
+    if (r.etat === "existe") return setEtape("existe");
+    setErreur(r.message);
+  }
+
+  async function demanderCode() {
+    setErreur("");
+    setInfo("");
+    setEnCours(true);
+    const refus = await envoyerCode(email);
+    setEnCours(false);
+    if (refus) return setErreur(refus);
+    setEtape("code");
+    setInfo(`Code envoyé à ${email.trim().toLowerCase()}. Regardez aussi dans les courriers indésirables.`);
+  }
+
+  async function validerCode(e: React.FormEvent) {
+    e.preventDefault();
+    setErreur("");
+    if (code.replace(/\D/g, "").length < 6) return setErreur("Le code a 6 chiffres.");
+    setEnCours(true);
+    const refus = await verifierCode(email, code);
+    setEnCours(false);
+    if (refus) return setErreur(refus);
+    surEntree(false);
+  }
+
+  const alerte = erreur ? (
+    <p role="alert" className={sombre ? "rounded-champ bg-danger p-3 text-petit text-on-danger" : "rounded-champ border border-danger p-3 text-petit text-danger"}>
+      {erreur}
+    </p>
+  ) : null;
+
+  if (etape === "mot-de-passe") {
+    return (
+      <div className={sombre ? "rounded-carte bg-white p-4 text-left" : "text-left"}>
+        <FormulaireConnexion emailDepart={email} surConnecte={() => surEntree(false)} />
+        <button type="button" onClick={() => setEtape("saisie")} className="mt-3 min-h-[44px] w-full text-center text-petit font-medium text-green-700 underline">
+          Retour
+        </button>
+      </div>
+    );
+  }
+
+  if (etape === "existe" || etape === "code") {
+    return (
+      <form onSubmit={validerCode} noValidate className="flex w-full flex-col gap-3 text-left">
+        <p className={`text-[15px] leading-relaxed ${etiquette}`}>
+          Vous avez déjà un compte Smart avec <strong className="break-all">{email.trim().toLowerCase()}</strong>. Pour l&apos;ouvrir, on vous envoie un code à 6 chiffres par e-mail.
+        </p>
+        {etape === "code" ? (
+          <>
+            {info ? <p role="status" className={`text-petit ${doux}`}>{info}</p> : null}
+            <label htmlFor={`${id}-code`} className={`text-petit font-medium ${etiquette}`}>
+              Code reçu par e-mail
+            </label>
+            <input
+              id={`${id}-code`}
+              inputMode="numeric"
+              autoComplete="one-time-code"
+              maxLength={8}
+              value={code}
+              onChange={(e) => setCode(e.target.value)}
+              placeholder="123456"
+              className={`${CHAMP} montant tracking-[0.3em]`}
+            />
+            {alerte}
+            <Bouton type="submit" disabled={enCours} className="w-full">
+              {enCours ? <Loader2 aria-hidden size={18} className="animate-spin" /> : null}
+              Ouvrir mon compte
+            </Bouton>
+            <button type="button" disabled={enCours} onClick={demanderCode} className={`min-h-[44px] text-petit font-medium underline ${lien}`}>
+              Renvoyer un code
+            </button>
+          </>
+        ) : (
+          <>
+            {alerte}
+            <Bouton type="button" disabled={enCours} onClick={demanderCode} className="w-full">
+              {enCours ? <Loader2 aria-hidden size={18} className="animate-spin" /> : null}
+              Recevoir mon code
+            </Bouton>
+          </>
+        )}
+        <div className="flex flex-wrap justify-center gap-x-5">
+          <button type="button" onClick={() => setEtape("mot-de-passe")} className={`min-h-[44px] text-petit font-medium underline ${lien}`}>
+            J&apos;ai un mot de passe
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              setEtape("saisie");
+              setErreur("");
+              setCode("");
+            }}
+            className={`min-h-[44px] text-petit font-medium underline ${lien}`}
+          >
+            Changer d&apos;e-mail
+          </button>
+        </div>
+      </form>
+    );
+  }
+
+  return (
+    <form onSubmit={valider} noValidate className="flex w-full flex-col gap-3 text-left">
+      <div>
+        <label htmlFor={`${id}-nom`} className={`mb-1 block text-petit font-medium ${etiquette}`}>
+          Votre nom
+        </label>
+        <input
+          id={`${id}-nom`}
+          autoComplete="name"
+          autoCapitalize="words"
+          enterKeyHint="next"
+          value={nom}
+          onChange={(e) => {
+            setNom(e.target.value);
+            setErreur("");
+          }}
+          placeholder="Prénom et nom"
+          className={CHAMP}
+        />
+      </div>
+      <div>
+        <label htmlFor={`${id}-email`} className={`mb-1 block text-petit font-medium ${etiquette}`}>
+          Votre adresse e-mail
+        </label>
+        <input
+          id={`${id}-email`}
+          type="email"
+          inputMode="email"
+          autoComplete="email"
+          autoCapitalize="none"
+          spellCheck={false}
+          enterKeyHint="go"
+          value={email}
+          onChange={(e) => {
+            setEmail(e.target.value);
+            setErreur("");
+          }}
+          placeholder="vous@exemple.com"
+          className={CHAMP}
+        />
+      </div>
+      {alerte}
+      <Bouton type="submit" disabled={enCours} className="min-h-[56px] w-full text-[17px]">
+        {enCours ? <Loader2 aria-hidden size={20} className="animate-spin" /> : null}
+        {enCours ? "Un instant" : bouton}
+        {enCours ? null : <ArrowRight aria-hidden size={20} />}
+      </Bouton>
+      <button type="button" onClick={() => setEtape("mot-de-passe")} className={`min-h-[44px] text-center text-petit font-medium underline ${lien}`}>
+        J&apos;ai déjà un compte
+      </button>
+    </form>
+  );
+}

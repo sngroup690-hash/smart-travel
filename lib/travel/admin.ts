@@ -169,6 +169,7 @@ export function destinationDansPhrase(code: string | null | undefined): string {
 
 const TITRES_REGLAGES: Record<string, string> = {
   jours_essai: "Durée de l'essai gratuit (jours)",
+  groupe_tunnel: "Tunnel : lien du groupe WhatsApp rejoint juste après l'inscription (vide = l'essai démarre tout seul)",
   etapes_gratuites: "Étapes ouvertes après l'essai",
   conseiller_jour: "Conseiller : questions par jour (essai ou abonné)",
   conseiller_jour_expire: "Conseiller : questions par jour (essai terminé)",
@@ -195,7 +196,7 @@ export function titreReglage(cle: string): string {
 export const GROUPES_REGLAGES = ["Essai et feuille de route", "Conseiller IA", "Emploi", "Langues", "Messages de relance WhatsApp", "Autres réglages"] as const;
 
 export function groupeReglage(cle: string): (typeof GROUPES_REGLAGES)[number] {
-  if (cle === "jours_essai" || cle === "etapes_gratuites") return "Essai et feuille de route";
+  if (cle === "jours_essai" || cle === "etapes_gratuites" || cle === "groupe_tunnel") return "Essai et feuille de route";
   if (cle.startsWith("conseiller_")) return "Conseiller IA";
   if (cle.startsWith("emploi_")) return "Emploi";
   if (cle.startsWith("langues_")) return "Langues";

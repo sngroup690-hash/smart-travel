@@ -1,5 +1,5 @@
 import { BarreOnglets, EnTete, MenuOrdinateur } from "@/components/travel/Coque";
-import { BandeauEssai, Garde } from "@/components/travel/Garde";
+import { AnnonceEssai, BandeauEssai, Garde } from "@/components/travel/Garde";
 import { LierParrainage } from "@/components/travel/parrainage/LierParrainage";
 
 // L'espace personnel : menu à gauche sur ordinateur, onglets en bas sur téléphone.
@@ -17,6 +17,8 @@ export default function LayoutApp({ children }: { children: React.ReactNode }) {
       </div>
       {/* Parrainage (session langues-ludiques, 16/11) : rattache un nouvel inscrit à la personne qui l'a invité. */}
       <LierParrainage />
+      {/* Tunnel du 16/11/2026 : « c'est gratuit pour vous pendant N jours », une fois dans l'espace. */}
+      <AnnonceEssai />
     </Garde>
   );
 }

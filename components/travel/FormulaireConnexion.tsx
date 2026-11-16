@@ -22,9 +22,9 @@ const CHAMP =
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
-export function FormulaireConnexion({ surConnecte }: { surConnecte: () => void }) {
+export function FormulaireConnexion({ surConnecte, emailDepart = "" }: { surConnecte: () => void; emailDepart?: string }) {
   const [mode, setMode] = useState<Mode>("connexion");
-  const [email, setEmail] = useState("");
+  const [email, setEmail] = useState(emailDepart);
   const [motDePasse, setMotDePasse] = useState("");
   const [visible, setVisible] = useState(false);
   const [enCours, setEnCours] = useState(false);
