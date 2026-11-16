@@ -26,8 +26,13 @@ export function Contenu() {
 
   // /admin/contenu#offres ouvre directement l'onglet demandé.
   useEffect(() => {
-    const demande = window.location.hash.replace("#", "");
-    if (ONGLETS.some((o) => o.code === demande)) setOnglet(demande as Onglet);
+    const lire = () => {
+      const demande = window.location.hash.replace("#", "");
+      if (ONGLETS.some((o) => o.code === demande)) setOnglet(demande as Onglet);
+    };
+    lire();
+    window.addEventListener("hashchange", lire);
+    return () => window.removeEventListener("hashchange", lire);
   }, []);
 
   function choisir(code: Onglet) {

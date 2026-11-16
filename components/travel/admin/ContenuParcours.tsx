@@ -79,7 +79,7 @@ function DetailParcours({ id }: { id: string }) {
   return (
     <div className="flex flex-col gap-3 border-t border-line pt-3">
       {texte(detail.resume) ? <p className="text-petit text-ink">{texte(detail.resume)}</p> : null}
-      <dl className="grid gap-x-6 gap-y-1 text-petit sm:grid-cols-2">
+      <dl className="grid grid-cols-1 gap-x-6 gap-y-1 text-petit sm:grid-cols-2">
         <div>
           <dt className="text-mention text-ink-muted">Preuve de fonds</dt>
           <dd className="text-ink">{montantLisible(detail.preuve_fonds) || "À confirmer"}</dd>

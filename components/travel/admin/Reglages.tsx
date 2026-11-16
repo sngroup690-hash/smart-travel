@@ -199,7 +199,7 @@ function CarteFormule({ formule, colonnes, surChange }: { formule: Champs; colon
       >
         {texte(formule.nom) || code}
       </TitreCarte>
-      <div className="grid gap-3 sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
         {noms.map((nom) => {
           const genre = genreChamp(formule[nom], typeDe(nom));
           const identifiant = `formule-${code}-${nom}`;
@@ -301,7 +301,7 @@ export function Reglages() {
             <p className="text-petit text-ink-muted">Aucune formule en base.</p>
           </Carte>
         ) : (
-          <div className="grid items-start gap-4 lg:grid-cols-2">
+          <div className="grid grid-cols-1 items-start gap-4 lg:grid-cols-2">
             {formules.map((f) => (
               <CarteFormule
                 key={texte(f.code)}

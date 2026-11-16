@@ -235,7 +235,7 @@ export function FicheClient({ id }: { id: string }) {
         <BlocIllisible key={nom} nom={nom} message={b.erreur} />
       ))}
 
-      <div className="grid items-start gap-4 lg:grid-cols-2">
+      <div className="grid grid-cols-1 items-start gap-4 lg:grid-cols-2">
         <div className="flex flex-col gap-4">
           <Carte>
             <TitreCarte>Contact</TitreCarte>
@@ -373,7 +373,7 @@ export function FicheClient({ id }: { id: string }) {
         )}
       </Carte>
 
-      <div className="grid items-start gap-4 lg:grid-cols-2">
+      <div className="grid grid-cols-1 items-start gap-4 lg:grid-cols-2">
         <Carte>
           <TitreCarte>Emploi et CV</TitreCarte>
           {!emploi ? (

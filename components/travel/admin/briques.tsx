@@ -86,14 +86,17 @@ export function Message({ ton, children }: { ton: "bon" | "refus"; children: Rea
   );
 }
 
-export function Chiffre({ titre, valeur, detail, Icone }: { titre: string; valeur: string; detail?: React.ReactNode; Icone?: LucideIcon }) {
+export function Chiffre({ titre, valeur, unite, detail, Icone }: { titre: string; valeur: string; unite?: string; detail?: React.ReactNode; Icone?: LucideIcon }) {
   return (
-    <Carte className="flex min-w-0 flex-col gap-1">
-      <p className="flex items-center gap-2 text-petit text-ink-muted">
-        {Icone && <Icone aria-hidden size={16} className="shrink-0 text-green-700" />}
-        <span className="min-w-0 truncate">{titre}</span>
+    <Carte className="flex h-full min-w-0 flex-col gap-1">
+      <p className="flex items-start gap-2 text-petit leading-5 text-ink-muted">
+        {Icone && <Icone aria-hidden size={16} className="mt-0.5 shrink-0 text-green-700" />}
+        <span className="min-w-0">{titre}</span>
       </p>
-      <p className="montant font-titre text-[26px] font-semibold leading-tight text-ink">{valeur}</p>
+      <p className="flex flex-wrap items-baseline gap-x-1.5 font-titre font-semibold leading-tight text-ink">
+        <span className="montant text-[24px] sm:text-[26px]">{valeur}</span>
+        {unite ? <span className="text-petit font-medium text-ink-muted">{unite}</span> : null}
+      </p>
       {detail ? <p className="text-mention text-ink-muted">{detail}</p> : null}
     </Carte>
   );

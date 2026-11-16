@@ -37,7 +37,8 @@ function Tuiles({ v }: { v: Vue }) {
         <Chiffre
           titre="Revenus du mois"
           Icone={Banknote}
-          valeur={fcfa(revenus.mois_fcfa)}
+          valeur={entier(revenus.mois_fcfa)}
+          unite="FCFA"
           detail={`${pluriel(revenus.mois_nombre, "paiement réussi", "paiements réussis")} · mois dernier : ${fcfa(revenus.mois_avant_fcfa)}`}
         />
       )}
@@ -105,7 +106,7 @@ export function VueEnsemble() {
 
       <Tuiles v={v} />
 
-      <div className="grid gap-4 lg:grid-cols-3">
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
         <Carte className="lg:col-span-2">
           <TitreCarte>Inscriptions par jour, 30 derniers jours</TitreCarte>
           {enErreur(par_jour) || !par_jour ? <p className="text-petit text-ink-muted">Chiffres indisponibles.</p> : <BarresJours donnees={par_jour} unite={["inscrit", "inscrits"]} />}
@@ -140,7 +141,7 @@ export function VueEnsemble() {
       </div>
 
       {!enErreur(repartition) && repartition ? (
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <Carte>
             <TitreCarte>Par destination</TitreCarte>
             <Repartition vide="Aucun inscrit pour l'instant." lignes={repartition.destinations.map((d) => ({ nom: d.nom ?? d.code, n: d.n }))} />
@@ -163,33 +164,33 @@ export function VueEnsemble() {
             <Chiffre titre="Étapes validées" Icone={ListChecks} valeur={entier(etapes.total)} detail={`${entier(etapes.sept_jours)} en 7 jours · ${pluriel(etapes.personnes, "personne", "personnes")}`} />
           ) : null}
           {!enErreur(candidatures) && candidatures ? (
-            <Chiffre titre="Candidatures suivies" Icone={Briefcase} valeur={entier(candidatures.total)} detail={`${entier(candidatures.sept_jours)} en 7 jours · ${pluriel(candidatures.personnes, "personne", "personnes")}`} />
+            <Chiffre titre="Candidatures" Icone={Briefcase} valeur={entier(candidatures.total)} detail={`${entier(candidatures.sept_jours)} en 7 jours · ${pluriel(candidatures.personnes, "personne", "personnes")}`} />
           ) : null}
           {!enErreur(cv) && cv ? <Chiffre titre="CV remplis" Icone={FileText} valeur={entier(cv.remplis)} detail={cv.total > cv.remplis ? `${entier(cv.total - cv.remplis)} commencés, encore vides` : undefined} /> : null}
           {!enErreur(langues) && langues ? (
             <Chiffre
-              titre="Passages d'examens de langue"
+              titre="Examens de langue"
               Icone={Languages}
               valeur={entier(langues.total)}
-              detail={`${pluriel(langues.examens_blancs_termines, "examen blanc terminé", "examens blancs terminés")} · ${entier(langues.entrainements)} entraînements · ${entier(langues.revisions)} révisions`}
+              detail={`passages en tout · ${pluriel(langues.examens_blancs_termines, "examen blanc terminé", "examens blancs terminés")} · ${entier(langues.entrainements)} entraînements · ${entier(langues.revisions)} révisions`}
             />
           ) : null}
           {!enErreur(offres) && offres ? (
             <Chiffre
-              titre="Offres d'emploi collectées"
+              titre="Offres d'emploi"
               Icone={UserPlus}
               valeur={entier(offres.total)}
               detail={
                 offres.total === 0
                   ? "Aucune offre collectée pour l'instant"
-                  : `${entier(offres.actives)} en ligne · ${entier(offres.sept_jours)} nouvelles en 7 jours${offres.derniere_collecte ? ` · dernière collecte le ${dateCourte(offres.derniere_collecte)}` : ""}`
+                  : `collectées · ${entier(offres.actives)} en ligne · ${entier(offres.sept_jours)} nouvelles en 7 jours${offres.derniere_collecte ? ` · dernière collecte le ${dateCourte(offres.derniere_collecte)}` : ""}`
               }
             />
           ) : null}
           {!enErreur(relances) && relances ? <Chiffre titre="Relances WhatsApp" Icone={MessageCircle} valeur={entier(relances.sept_jours)} detail={`en 7 jours · ${entier(relances.total)} depuis le début`} /> : null}
           {!enErreur(inscrits) && inscrits ? (
-            <Link href="/admin/clients?sans=1" className="block rounded-carte focus-visible:outline-offset-4">
-              <Chiffre titre="Sans numéro de téléphone" Icone={PhoneOff} valeur={entier(inscrits.sans_telephone)} detail="Voir ces personnes" />
+            <Link href="/admin/clients?sans=1" className="block h-full rounded-carte focus-visible:outline-offset-4">
+              <Chiffre titre="Sans téléphone" Icone={PhoneOff} valeur={entier(inscrits.sans_telephone)} detail="Voir ces personnes" />
             </Link>
           ) : null}
         </div>

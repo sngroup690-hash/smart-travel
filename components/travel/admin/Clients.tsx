@@ -47,7 +47,7 @@ function telecharger(nom: string, contenu: string) {
 
 function Trajet({ c }: { c: ClientLigne }) {
   return (
-    <span className="min-w-0">
+    <span className="block min-w-0">
       <span className="block truncate text-ink">
         {nomDepart(c.pays_depart)} → {nomDestination(c.destination)}
       </span>
@@ -76,8 +76,8 @@ function BoutonRelance({ c, message, noter, compact }: { c: ClientLigne; message
   const wa = numeroWhatsApp(numero, c.pays_depart);
   if (!wa) {
     return (
-      <span className={cx("inline-flex min-h-[44px] items-center gap-1.5 rounded-champ border border-line px-3 text-mention text-ink-muted", compact && "justify-center")}>
-        <PhoneOff aria-hidden size={16} /> {numero ? "Numéro à corriger" : "Pas de numéro"}
+      <span className={cx("inline-flex min-h-[44px] items-center gap-1.5 rounded-champ border border-line px-3 text-left text-mention leading-4 text-ink-muted", compact && "justify-center")}>
+        <PhoneOff aria-hidden size={16} className="shrink-0" /> {numero ? "Numéro à corriger" : "Pas de numéro"}
       </span>
     );
   }
@@ -209,12 +209,12 @@ export function Clients() {
       {lignes.length > 0 ? (
         <>
           {/* Téléphone et tablette : une carte par personne */}
-          <ul className={cx("grid gap-3 sm:grid-cols-2 lg:hidden", enCours && "opacity-60")}>
+          <ul className={cx("grid grid-cols-1 gap-3 sm:grid-cols-2 lg:hidden", enCours && "opacity-60")}>
             {lignes.map((c) => {
               const { numero } = meilleurNumero(c);
               return (
-                <li key={c.id}>
-                  <Carte className="flex h-full flex-col gap-3">
+                <li key={c.id} className="min-w-0">
+                  <Carte className="flex h-full min-w-0 flex-col gap-3">
                     <div className="flex items-start justify-between gap-2">
                       <Link href={`/admin/clients/${c.id}`} className="min-w-0">
                         <span className="block truncate text-[16px] font-semibold text-ink">{c.nom || "Sans nom"}</span>
@@ -246,16 +246,22 @@ export function Clients() {
             })}
           </ul>
 
-          {/* Ordinateur : un tableau */}
-          <Carte className={cx("hidden overflow-x-auto p-0 lg:block", enCours && "opacity-60")}>
-            <table className="w-full min-w-[700px] text-left text-petit">
+          {/* Ordinateur : un tableau qui tient dans la largeur (colonnes fixes, textes longs coupés) */}
+          <Carte className={cx("hidden p-0 lg:block", enCours && "opacity-60")}>
+            <table className="w-full table-fixed text-left text-petit">
+              <colgroup>
+                <col />
+                <col />
+                <col className="w-[190px]" />
+                <col className="w-[130px]" />
+                <col className="w-[150px]" />
+              </colgroup>
               <thead className="text-mention text-ink-muted">
                 <tr>
                   <th scope="col" className="px-4 py-3 font-medium">Personne</th>
                   <th scope="col" className="px-3 py-3 font-medium">Projet</th>
                   <th scope="col" className="px-3 py-3 font-medium">Accès</th>
-                  <th scope="col" className="w-[150px] px-3 py-3 font-medium">Avancement</th>
-                  <th scope="col" className="px-3 py-3 font-medium">Inscrit</th>
+                  <th scope="col" className="px-3 py-3 font-medium">Avancement</th>
                   <th scope="col" className="px-4 py-3 text-right font-medium">Relance</th>
                 </tr>
               </thead>
@@ -264,29 +270,27 @@ export function Clients() {
                   const { numero } = meilleurNumero(c);
                   return (
                     <tr key={c.id} className="border-t border-line align-top">
-                      <td className="max-w-[240px] px-4 py-3">
+                      <td className="px-4 py-3">
                         <Link href={`/admin/clients/${c.id}`} className="block min-w-0 hover:underline">
                           <span className="block truncate text-[15px] font-semibold text-ink">{c.nom || "Sans nom"}</span>
                           <span className="block truncate text-mention text-ink-muted">{c.email ?? "E-mail inconnu"}</span>
                           <span className="montant block truncate text-mention text-ink-muted">{numero || "Pas de numéro"}</span>
                         </Link>
                       </td>
-                      <td className="max-w-[200px] px-3 py-3">
+                      <td className="px-3 py-3">
                         <Trajet c={c} />
+                        <span className="montant block truncate text-mention text-ink-muted">Inscrit le {dateCourte(c.cree_le)}</span>
                       </td>
                       <td className="px-3 py-3">
                         <BadgeAcces acces={c.acces} />
-                        <span className="mt-1 block whitespace-nowrap text-mention text-ink-muted">{detailAcces(c, maintenant)}</span>
+                        <span className="mt-1 block text-mention text-ink-muted">{detailAcces(c, maintenant)}</span>
                       </td>
                       <td className="px-3 py-3">
                         <Avancement c={c} />
                       </td>
-                      <td className="montant whitespace-nowrap px-3 py-3 text-ink-muted">
-                        {dateCourte(c.cree_le)}
-                        {c.derniere_relance ? <span className="block text-mention">relancé {ilYA(c.derniere_relance, maintenant)}</span> : null}
-                      </td>
                       <td className="px-4 py-3 text-right">
                         <BoutonRelance c={c} message={relancePour(c, modeles, maintenant)} noter={noter} />
+                        {c.derniere_relance ? <span className="mt-1 block text-mention text-ink-muted">relancé {ilYA(c.derniere_relance, maintenant)}</span> : null}
                       </td>
                     </tr>
                   );
