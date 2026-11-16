@@ -257,7 +257,7 @@ try {
   console.log("\n2. Essai en cours : les trois niveaux");
   await voir("Essai gratuit : 5 jours restants");
   for (const morceau of ["Gratuit", "0 FCFA", "Essentiel", "1 000 FCFA", "Complet", "1 500 FCFA", "par mois", "Les 2 premières étapes de la feuille de route", "Le conseiller IA : 2 questions par jour", "Emploi : 3 offres visibles",
-    "Le conseiller IA : 15 questions par jour", "Votre CV au format du pays d'arrivée", "Choisir Essentiel", "Choisir Complet"]) await voir(morceau, 4000);
+    "Le conseiller IA : 15 questions par jour", "Votre CV au format du pays d'arrivée", "Le guide complet de chaque destination", "Choisir Essentiel", "Choisir Complet"]) await voir(morceau, 4000);
   await voir("La liste des démarches dans votre ville, sans le détail", 4000);
   await voir("Les démarches dans votre ville : adresses, prix et pièces, avec la carte", 4000);
   await absent("€");

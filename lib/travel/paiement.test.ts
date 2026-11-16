@@ -82,9 +82,10 @@ describe("ce que chaque niveau ouvre", () => {
     expect(d.essentiel.filter((x) => x.ouvert).map((x) => x.texte).join(" | ")).toMatch(/Toute la feuille de route.*15 questions par jour/);
     expect(d.essentiel.filter((x) => !x.ouvert).map((x) => x.texte).join(" ")).toMatch(/emploi.*CV.*langues/);
   });
-  it("Complet ouvre tout", () => {
+  it("Complet ouvre tout, guides des destinations compris", () => {
     expect(d.complet.every((x) => x.ouvert)).toBe(true);
-    expect(d.complet.map((x) => x.texte).join(" ")).toMatch(/Essentiel.*emploi.*CV.*examens blancs/);
+    expect(d.complet.map((x) => x.texte).join(" ")).toMatch(/Essentiel.*emploi.*CV.*examens blancs.*guide complet de chaque destination/);
+    expect(d.essentiel.find((x) => !x.ouvert)?.texte).toMatch(/guides complets des destinations/);
   });
   it("accorde le singulier et suit un réglage mis à zéro", () => {
     const un = droits({ ...REGLAGES_DEFAUT, etapesGratuites: 1, conseillerJourExpire: 1, emploiOffresExpire: 0 });

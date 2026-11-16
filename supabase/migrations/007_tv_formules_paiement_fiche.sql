@@ -21,7 +21,7 @@ alter table public.tv_formules
 
 insert into public.tv_formules (code, nom, prix_fcfa, jours, niveau, description, ordre) values
   ('essentiel', 'Essentiel', 1000, 30, 1, 'Votre dossier de départ, étape par étape, avec le conseiller IA.', 1),
-  ('complet', 'Complet', 1500, 30, 2, 'Tout Smart TRAVEL : le dossier, l''emploi, le CV et les langues.', 2)
+  ('complet', 'Complet', 1500, 30, 2, 'Tout Smart TRAVEL : le dossier, l''emploi, le CV, les langues et le guide complet de chaque destination.', 2)
 on conflict (code) do update
   set nom = excluded.nom, prix_fcfa = excluded.prix_fcfa, jours = excluded.jours, niveau = excluded.niveau,
       description = excluded.description, ordre = excluded.ordre, actif = true;

@@ -124,13 +124,15 @@ export function droits(r: Reglages): { gratuit: Droit[]; essentiel: Droit[]; com
       { texte: "Les démarches dans votre ville : adresses, prix et pièces, avec la carte", ouvert: true },
       { texte: conseiller, ouvert: true },
       { texte: "Les motifs de refus les plus fréquents et les conseils du terrain", ouvert: true },
-      { texte: "Les offres d'emploi selon votre profil, le CV et les langues sans limite", ouvert: false },
+      { texte: "Les offres d'emploi selon votre profil, le CV, les langues sans limite et les guides complets des destinations", ouvert: false },
     ],
     complet: [
       { texte: "Tout ce que contient la formule Essentiel", ouvert: true },
       { texte: "Les offres d'emploi choisies pour votre profil, sans limite, avec les alertes", ouvert: true },
       { texte: "Votre CV au format du pays d'arrivée", ouvert: true },
       { texte: "Les langues sans limite, avec les examens blancs", ouvert: true },
+      // Guides des destinations (session langues, décision de Frank du 16/11) : ouverts par tv_complet_de.
+      { texte: "Le guide complet de chaque destination : visas, budget, installation, travail, pièges et conseils de Frank Simo", ouvert: true },
     ],
   };
 }
