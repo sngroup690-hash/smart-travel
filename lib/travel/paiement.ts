@@ -101,7 +101,8 @@ export type Droit = { texte: string; ouvert: boolean };
 
 /**
  * Les droits des trois niveaux, écrits avec les nombres de la base.
- * Gratuit = après l'essai, sans formule. Essentiel = le dossier et le conseiller. Complet = tout.
+ * Gratuit = après l'essai, sans formule. Essentiel = le dossier, les démarches locales et le conseiller. Complet = tout.
+ * Les démarches locales et l'annuaire sont réservés à Essentiel (migration 010) : en gratuit, seuls leurs titres restent.
  */
 export function droits(r: Reglages): { gratuit: Droit[]; essentiel: Droit[]; complet: Droit[] } {
   const conseillerLimite = `Le conseiller IA : ${pluriel(r.conseillerJourExpire, "question", "questions")} par jour`;
@@ -113,14 +114,14 @@ export function droits(r: Reglages): { gratuit: Droit[]; essentiel: Droit[]; com
     gratuit: [
       { texte: "Votre faisabilité, votre budget et votre score de préparation", ouvert: true },
       { texte: `Les ${pluriel(r.etapesGratuites, "première étape", "premières étapes")} de la feuille de route`.replace(/^Les 1 /, "La "), ouvert: r.etapesGratuites > 0 },
-      { texte: "Les démarches dans votre ville, avec la carte", ouvert: true },
+      { texte: "La liste des démarches dans votre ville, sans le détail", ouvert: true },
       { texte: conseillerLimite, ouvert: r.conseillerJourExpire > 0 },
       { texte: emploiLimite, ouvert: r.emploiOffresExpire > 0 },
       { texte: languesLimite, ouvert: true },
     ],
     essentiel: [
       { texte: "Toute la feuille de route : chaque étape, ses pièces, ses adresses et ses coûts", ouvert: true },
-      { texte: "Les démarches dans votre ville, avec la carte", ouvert: true },
+      { texte: "Les démarches dans votre ville : adresses, prix et pièces, avec la carte", ouvert: true },
       { texte: conseiller, ouvert: true },
       { texte: "Les motifs de refus les plus fréquents et les conseils du terrain", ouvert: true },
       { texte: "Les offres d'emploi selon votre profil, le CV et les langues sans limite", ouvert: false },

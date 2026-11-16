@@ -73,6 +73,11 @@ describe("ce que chaque niveau ouvre", () => {
     expect(textes).toContain("3 offres visibles");
     expect(textes).toContain("10 questions d'entraînement par jour");
   });
+  it("les démarches locales : la liste seule en gratuit, le détail avec Essentiel", () => {
+    expect(d.gratuit.map((x) => x.texte)).toContain("La liste des démarches dans votre ville, sans le détail");
+    expect(d.gratuit.map((x) => x.texte).join(" ")).not.toMatch(/adresses, prix et pièces|avec la carte/);
+    expect(d.essentiel.filter((x) => x.ouvert).map((x) => x.texte)).toContain("Les démarches dans votre ville : adresses, prix et pièces, avec la carte");
+  });
   it("Essentiel ouvre toute la feuille de route et le conseiller, pas l'emploi ni les langues sans limite", () => {
     expect(d.essentiel.filter((x) => x.ouvert).map((x) => x.texte).join(" | ")).toMatch(/Toute la feuille de route.*15 questions par jour/);
     expect(d.essentiel.filter((x) => !x.ouvert).map((x) => x.texte).join(" ")).toMatch(/emploi.*CV.*langues/);

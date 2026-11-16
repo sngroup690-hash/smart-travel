@@ -74,6 +74,14 @@ function repondre(url, methode, corps) {
   }
   if (chemin === "/rest/v1/rpc/tv_offre") return { code: 200, corps: JSON.stringify(OFFRE) };
   if (chemin === "/rest/v1/rpc/tv_mon_abonnement") return { code: 200, corps: JSON.stringify(etat.abonnement) };
+  // Démarches locales : réservées à l'essai et aux formules payantes ; sinon les titres seulement (migration 010).
+  if (chemin === "/rest/v1/rpc/tv_demarches_titres") {
+    return { code: 200, corps: JSON.stringify({ ouvert: etat.abonnement.acces !== "EXPIRE", demarches: [{ code: "PASSEPORT", titre: "Demander le passeport biométrique" }, { code: "CASIER", titre: "Obtenir l'extrait de casier judiciaire" }, { code: "LEGALISATION", titre: "Faire légaliser ses diplômes" }], lieux: 56 }) };
+  }
+  if (chemin === "/rest/v1/tv_demarches") {
+    etat.lecturesDemarches = (etat.lecturesDemarches ?? 0) + 1;
+    return { code: 200, corps: JSON.stringify(etat.abonnement.acces === "EXPIRE" ? [] : [{ id: randomUUID(), pays: "CM", code: "PASSEPORT", ordre: 1, titre: "Demander le passeport biométrique", description: "Pré-enrôlement en ligne puis rendez-vous.", cout: { montant: 110000, devise: "XAF" }, delai: "48 heures", pieces: ["Acte de naissance"], ou: "Centre des passeports, Yaoundé", en_ligne: "", pieges: [], sources: [], publie: true }]) };
+  }
   if (chemin === "/rest/v1/tv_profils") {
     if (methode === "GET") return { code: 200, corps: JSON.stringify(etat.profil ? [etat.profil] : []) };
     const ligne = JSON.parse(corps || "{}");
@@ -250,10 +258,20 @@ try {
   await voir("Essai gratuit : 5 jours restants");
   for (const morceau of ["Gratuit", "0 FCFA", "Essentiel", "1 000 FCFA", "Complet", "1 500 FCFA", "par mois", "Les 2 premières étapes de la feuille de route", "Le conseiller IA : 2 questions par jour", "Emploi : 3 offres visibles",
     "Le conseiller IA : 15 questions par jour", "Votre CV au format du pays d'arrivée", "Choisir Essentiel", "Choisir Complet"]) await voir(morceau, 4000);
+  await voir("La liste des démarches dans votre ville, sans le détail", 4000);
+  await voir("Les démarches dans votre ville : adresses, prix et pièces, avec la carte", 4000);
   await absent("€");
   await capturer("2-abonnement-essai");
   await sansDebordement(360, "abonnement");
   await sansDebordement(320, "abonnement");
+  // Pendant l'essai, les démarches locales sont ouvertes.
+  await ouvrir("/demarches");
+  await voir("Où aller, et combien ça coûte");
+  await toucher("Papiers à réunir");
+  await voir("Demander le passeport biométrique");
+  await absent("Réservé à la formule Essentiel");
+  await ouvrir("/abonnement");
+  await voir("Choisir Complet");
 
   // 3. Paiement de la formule Complet.
   console.log("\n3. Paiement Mobile Money");
@@ -285,6 +303,19 @@ try {
   await voir("Votre essai est terminé. Vous êtes en formule gratuite.");
   await voir("Votre niveau");
   await capturer("6-gratuit");
+  // Les démarches locales sont réservées à la formule Essentiel : il ne reste que les titres.
+  const lecturesAvant = etat.lecturesDemarches ?? 0;
+  await ouvrir("/demarches");
+  await voir("Réservé à la formule Essentiel");
+  await voir("Les démarches à prévoir");
+  await voir("Obtenir l'extrait de casier judiciaire");
+  await voir("56 lieux vérifiés");
+  await voir("Voir les formules");
+  await absent("Papiers à réunir");
+  await absent("110 000");
+  noter((etat.lecturesDemarches ?? 0) === lecturesAvant, "l'écran verrouillé ne demande pas le détail des démarches à la base");
+  await capturer("6b-demarches-reservees");
+  await sansDebordement(360, "démarches réservées");
 
   // 5. Formule Essentiel active : passage à Complet.
   console.log("\n5. Passage d'Essentiel à Complet");

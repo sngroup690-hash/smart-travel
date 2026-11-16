@@ -219,6 +219,25 @@ export async function lirePoints(pays: string): Promise<Point[]> {
   }));
 }
 
+/** Ce que tout le monde voit des démarches locales : les titres et le nombre de lieux. `ouvert` = le détail est lisible. */
+export type TitresDemarches = { ouvert: boolean; demarches: { code: string; titre: string }[]; lieux: number };
+
+/**
+ * Les démarches locales et l'annuaire sont réservés à l'essai et aux formules payantes (Essentiel, Complet).
+ * La base dit si le détail est ouvert pour la personne connectée ; sinon elle ne rend que les titres.
+ */
+export async function lireTitresDemarches(pays: string): Promise<TitresDemarches> {
+  const base = await supabase();
+  const { data, error } = await base.rpc("tv_demarches_titres", { p_pays: pays });
+  if (error) throw error;
+  const d = (data && typeof data === "object" ? data : {}) as Ligne;
+  return {
+    ouvert: d.ouvert === true,
+    demarches: liste<Ligne>(d.demarches).map((x) => ({ code: texte(x.code), titre: texte(x.titre) })).filter((x) => x.titre),
+    lieux: nombre(d.lieux) ?? 0,
+  };
+}
+
 export async function lireDemarches(pays: string): Promise<Demarche[]> {
   const base = await supabase();
   const { data, error } = await base.from("tv_demarches").select("*").eq("pays", pays).eq("publie", true).order("ordre");

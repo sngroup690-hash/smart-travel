@@ -3,8 +3,10 @@
 // Démarches locales : les papiers à réunir au pays de départ, et où aller (carte + annuaire).
 
 import { useEffect, useMemo, useState } from "react";
-import { ChevronDown, Clock, ExternalLink, FileText, Globe, LocateFixed, MapPin, Navigation, Phone, TriangleAlert } from "lucide-react";
+import Link from "next/link";
+import { ChevronDown, Clock, ExternalLink, FileText, Globe, LocateFixed, Lock, MapPin, Navigation, Phone, TriangleAlert } from "lucide-react";
 import { Bouton, Carte, Puce, cx } from "@/components/ui/base";
+import type { TitresDemarches } from "@/lib/travel/base";
 import { ecrire } from "@/lib/travel/devises";
 import { distanceKm, ecrireDistance, lienItineraire, type Position } from "@/lib/travel/distance";
 import { DEPARTS_COMPLETS, destination as trouverDestination, paysDepart } from "@/lib/travel/pays";
@@ -108,14 +110,24 @@ export function Demarches() {
   const [position, setPosition] = useState<Position | null>(null);
   const [geo, setGeo] = useState<"" | "en-cours" | "refus">("");
   const [choisi, setChoisi] = useState<string | null>(null);
+  /** Non nul quand le détail est fermé pour cette personne : il ne reste que les titres. */
+  const [verrou, setVerrou] = useState<TitresDemarches | null>(null);
 
+  // Le détail est réservé à l'essai et aux formules payantes : la base le dit, et ne rend sinon que les titres.
+  const niveau = s.abonnement?.acces ?? "";
   useEffect(() => {
     let vivant = true;
     setEtat("en-cours");
     import("@/lib/travel/base")
-      .then(async ({ lirePoints, lireDemarches }) => Promise.all([lirePoints(pays), lireDemarches(pays)]))
-      .then(([p, d]) => {
+      .then(async ({ lirePoints, lireDemarches, lireTitresDemarches }) => {
+        const titres = await lireTitresDemarches(pays);
+        if (!titres.ouvert) return { titres, p: [] as Point[], d: [] as Demarche[] };
+        const [p, d] = await Promise.all([lirePoints(pays), lireDemarches(pays)]);
+        return { titres: null, p, d };
+      })
+      .then(({ titres, p, d }) => {
         if (!vivant) return;
+        setVerrou(titres);
         setPoints(p);
         setDemarches(d);
         setEtat("");
@@ -124,7 +136,8 @@ export function Demarches() {
     return () => {
       vivant = false;
     };
-  }, [pays]);
+    // `niveau` : après un paiement, l'écran se rouvre tout seul.
+  }, [pays, niveau]);
 
   const visibles = useMemo(() => {
     const liste = points.filter((p) => (!categorie || p.categorie === categorie) && (!pourMoi || !dest || p.paysConcernes.length === 0 || p.paysConcernes.includes(dest.code)));
@@ -152,6 +165,49 @@ export function Demarches() {
       },
       () => setGeo("refus"),
       { enableHighAccuracy: false, timeout: 12000, maximumAge: 600000 },
+    );
+  }
+
+  // Essai terminé, sans formule : les titres seulement, et le chemin vers la formule Essentiel.
+  if (etat === "" && verrou) {
+    return (
+      <div className="flex flex-col gap-4">
+        <div>
+          <p className="text-petit text-ink-muted">Démarches locales · {nomPays}</p>
+          <h1 className="titre-lueur text-[24px]">Où aller, et combien ça coûte</h1>
+        </div>
+        <Carte phare className="flex flex-col gap-3">
+          <p className="flex items-center gap-2 text-[16px] font-semibold text-ink">
+            <Lock aria-hidden size={18} className="shrink-0 text-yellow-500" /> Réservé à la formule Essentiel
+          </p>
+          <p className="text-petit text-ink-muted">
+            Votre essai est terminé. Les adresses, les prix, les pièces à réunir et les pièges de chaque démarche s&apos;ouvrent avec la formule Essentiel.
+          </p>
+          <Link href="/abonnement" className="bouton-or inline-flex min-h-[48px] items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
+            Voir les formules
+          </Link>
+        </Carte>
+        {verrou.demarches.length > 0 ? (
+          <Carte>
+            <h2 className="mb-3 text-[16px] text-ink">Les démarches à prévoir</h2>
+            <ol className="flex flex-col gap-2">
+              {verrou.demarches.map((d, i) => (
+                <li key={d.code || d.titre} className="flex items-start gap-3 text-petit text-ink">
+                  <span className="montant flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-green-100 text-mention font-semibold text-green-700">{i + 1}</span>
+                  <span className="min-w-0 flex-1">{d.titre}</span>
+                  <Lock aria-hidden size={14} className="mt-0.5 shrink-0 text-ink-muted" />
+                </li>
+              ))}
+            </ol>
+          </Carte>
+        ) : null}
+        {verrou.lieux > 0 ? (
+          <p className="text-petit text-ink-muted">
+            L&apos;annuaire compte aussi <span className="montant font-semibold text-ink">{verrou.lieux}</span> {verrou.lieux > 1 ? "lieux vérifiés" : "lieu vérifié"} (ambassades, centres de visas, médecins agréés, traducteurs),
+            avec la carte.
+          </p>
+        ) : null}
+      </div>
     );
   }
 
