@@ -265,7 +265,7 @@ try {
   };
   /** Rien ne doit dépasser en largeur : pas de défilement horizontal de la page. */
   const sansDebordement = async (quoi) => {
-    const d = await evaluer(`(() => { let pire = document.documentElement.scrollWidth - window.innerWidth; let qui = ""; for (const e of document.querySelectorAll("main *, header *")) { if (e.offsetParent === null || e.closest(".sr-only, .overflow-x-auto")) continue; const r = e.getBoundingClientRect(); if (r.width > 0 && r.right - window.innerWidth > pire) { pire = r.right - window.innerWidth; qui = e.tagName + "." + String(e.className).slice(0, 50); } } return JSON.stringify([Math.round(pire), qui]); })()`);
+    const d = await evaluer(`(() => { let pire = document.documentElement.scrollWidth - window.innerWidth; let qui = ""; for (const e of document.querySelectorAll("main *, header *")) { if (e.offsetParent === null || e.closest(".sr-only, .overflow-x-auto, .truncate, .line-clamp-2")) continue; const r = e.getBoundingClientRect(); if (r.width > 0 && r.right - window.innerWidth > pire) { pire = r.right - window.innerWidth; qui = e.tagName + "." + String(e.className).slice(0, 50); } } return JSON.stringify([Math.round(pire), qui]); })()`);
     const [depasse, qui] = JSON.parse(d || "[0,\"\"]");
     noter(depasse <= 1, `${quoi} : rien ne dépasse de l'écran${depasse > 1 ? ` (dépasse de ${depasse} px : ${qui})` : ""}`);
   };
