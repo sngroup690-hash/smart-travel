@@ -175,7 +175,7 @@ export function FeuilleCv({ cv, destination, aujourdhui }: { cv: Cv; destination
       {cv.langues.length ? (
         <section style={{ breakInside: "avoid" }}>
           <Titre>{t.langues}</Titre>
-          <p style={ligne}>{cv.langues.map((l) => `${l.langue} (${l.niveau})`).join(" · ")}</p>
+          <p style={ligne}>{cv.langues.map((l) => `${l.langue} (${l.niveau === "Langue maternelle" ? t.maternelle : l.niveau})`).join(" · ")}</p>
         </section>
       ) : null}
 

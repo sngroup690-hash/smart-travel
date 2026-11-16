@@ -33,10 +33,11 @@ import { useSession } from "../Session";
 
 const message = (e: unknown, defaut: string): string => (e instanceof Error && e.message && !/fetch|network/i.test(e.message) ? e.message : defaut);
 
-export function Offres({ genre }: { genre: Genre }) {
+/** `apercu` : données fournies d'avance (contrôle de l'écran sans compte) ; rien n'est alors lu en base. */
+export function Offres({ genre, apercu }: { genre: Genre; apercu?: MesOffres }) {
   const s = useSession();
-  const [mes, setMes] = useState<MesOffres | null>(null);
-  const [etat, setEtat] = useState<"en-cours" | "" | "erreur">("en-cours");
+  const [mes, setMes] = useState<MesOffres | null>(apercu ?? null);
+  const [etat, setEtat] = useState<"en-cours" | "" | "erreur">(apercu ? "" : "en-cours");
   const [metier, setMetier] = useState("");
   const [recherche, setRecherche] = useState(false);
   const [info, setInfo] = useState("");
@@ -57,11 +58,11 @@ export function Offres({ genre }: { genre: Genre }) {
   }, [genre]);
 
   useEffect(() => {
-    if (!s.userId || !s.profilEnLigne) return;
+    if (apercu || !s.userId || !s.profilEnLigne) return;
     setEtat("en-cours");
     void charger();
     void etatNotifications().then(setNotifs).catch(() => undefined);
-  }, [s.userId, s.profilEnLigne, charger]);
+  }, [apercu, s.userId, s.profilEnLigne, charger]);
 
   const sansSource = mes ? !PAYS_AVEC_OFFRES.includes(mes.destination) : false;
   useEffect(() => {

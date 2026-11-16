@@ -12,10 +12,11 @@ import { useSession } from "../Session";
 
 const CHAMP = "h-12 w-full rounded-champ border border-line bg-white px-3 text-[16px] text-ink outline-none focus:border-green-600";
 
-export function Candidatures() {
+/** `apercu` : données fournies d'avance (contrôle de l'écran sans compte) ; rien n'est alors lu en base. */
+export function Candidatures({ apercu }: { apercu?: Candidature[] }) {
   const s = useSession();
-  const [liste, setListe] = useState<Candidature[]>([]);
-  const [etat, setEtat] = useState<"en-cours" | "" | "erreur">("en-cours");
+  const [liste, setListe] = useState<Candidature[]>(apercu ?? []);
+  const [etat, setEtat] = useState<"en-cours" | "" | "erreur">(apercu ? "" : "en-cours");
   const [erreur, setErreur] = useState("");
   const [ajout, setAjout] = useState(false);
   const [nouvelle, setNouvelle] = useState({ titre: "", employeur: "", url: "" });
@@ -25,7 +26,7 @@ export function Candidatures() {
   useEffect(() => setAujourdhui(new Date()), []);
 
   useEffect(() => {
-    if (!s.userId || !s.profilEnLigne) return;
+    if (apercu || !s.userId || !s.profilEnLigne) return;
     let vivant = true;
     lireCandidatures()
       .then((l) => {
@@ -37,7 +38,7 @@ export function Candidatures() {
     return () => {
       vivant = false;
     };
-  }, [s.userId, s.profilEnLigne]);
+  }, [apercu, s.userId, s.profilEnLigne]);
 
   const compte = useMemo(() => {
     const c: Partial<Record<Statut, number>> = {};

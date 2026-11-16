@@ -84,13 +84,14 @@ const lignes = (t: string, max: number, longueur: number): string[] =>
     .filter(Boolean)
     .slice(0, max);
 
-export function EditeurCv() {
+/** `apercu` : CV et pays fournis d'avance (contrôle de l'écran sans compte) ; rien n'est alors lu ni enregistré en base. */
+export function EditeurCv({ apercu }: { apercu?: { cv: Cv; destination: string } }) {
   const s = useSession();
-  const destination = s.reponses.destination;
+  const destination = apercu?.destination ?? s.reponses.destination;
   const norme = normeDe(destination);
   const nomPays = trouverDestination(destination)?.nom ?? "votre pays d'arrivée";
-  const [cv, setCv] = useState<Cv | null>(null);
-  const [etat, setEtat] = useState<"en-cours" | "" | "erreur">("en-cours");
+  const [cv, setCv] = useState<Cv | null>(apercu?.cv ?? null);
+  const [etat, setEtat] = useState<"en-cours" | "" | "erreur">(apercu ? "" : "en-cours");
   const [sauve, setSauve] = useState<"" | "en-cours" | "fait" | "erreur">("");
   const [ouverte, setOuverte] = useState("identite");
   const [regles, setRegles] = useState<{ format: string; regles: string[]; source: string } | null>(null);
@@ -108,7 +109,7 @@ export function EditeurCv() {
   useEffect(() => setAujourdhui(new Date()), []);
 
   useEffect(() => {
-    if (!s.userId || !s.profilEnLigne) return;
+    if (apercu || !s.userId || !s.profilEnLigne) return;
     let vivant = true;
     lireCv()
       .then((lu) => {
@@ -272,7 +273,7 @@ export function EditeurCv() {
           <ArrowLeft aria-hidden size={16} /> Emploi
         </Link>
         <h1 className="titre-lueur text-[26px]">Mon CV</h1>
-        <p className="mt-1 text-petit text-ink-muted">Remplissez une rubrique après l&apos;autre. Tout s&apos;enregistre tout seul, et le CV se met à la forme attendue pour {nomPays}.</p>
+        <p className="mt-1 text-petit text-ink-muted">Remplissez une rubrique après l&apos;autre. Tout s&apos;enregistre tout seul, et le CV prend la forme attendue dans votre pays d&apos;arrivée ({nomPays}).</p>
       </div>
 
       <Carte phare className="flex flex-col gap-3">
@@ -529,7 +530,7 @@ export function EditeurCv() {
 
       {regles ? (
         <Carte className="flex flex-col gap-2">
-          <h2 className="text-[16px] text-ink">Ce qu&apos;on attend d&apos;un CV pour {nomPays}</h2>
+          <h2 className="text-[16px] text-ink">Les règles du CV : {nomPays}</h2>
           {regles.format ? <p className="text-petit font-medium text-ink">{regles.format}</p> : null}
           <ul className="flex flex-col gap-1">
             {regles.regles.map((r) => (
