@@ -36,7 +36,7 @@ const ETAPES = [
 const QUESTIONS = [
   { q: "Smart TRAVEL garantit-il le visa ?", r: "Non, et personne ne le peut. La décision appartient au consulat. Smart TRAVEL vous donne les règles officielles, les montants exacts et l'ordre des démarches, pour déposer un dossier complet et éviter les erreurs qui coûtent un refus." },
   { q: "D'où viennent les montants affichés ?", r: "Des portails officiels d'immigration, des ambassades et des centres de visas. Chaque montant porte le lien de sa source et sa date de vérification. Quand un chiffre n'est pas confirmé, nous l'écrivons au lieu de l'inventer." },
-  { q: "Combien ça coûte ?", r: "Les 7 premiers jours sont gratuits, sans carte bancaire. Ensuite, votre score et les premières étapes restent gratuits. La formule Essentiel (1 000 FCFA par mois) ouvre tout votre dossier de départ et le conseiller ; la formule Complet (1 500 FCFA par mois) ajoute l'emploi, le CV, les langues et le guide de chaque destination. Paiement par Mobile Money." },
+  { q: "Combien ça coûte ?", r: "Votre score et les premières étapes sont gratuits. La formule Essentiel (1 000 FCFA par mois) ouvre tout votre dossier de départ et le conseiller ; la formule Complet (1 500 FCFA par mois) ajoute l'emploi, le CV, les langues et le guide de chaque destination. Paiement par Mobile Money." },
   { q: "Êtes-vous une agence de voyage ou un agent d'immigration ?", r: "Non. Smart TRAVEL est un assistant d'information et d'organisation. Vous faites vos démarches vous-même, directement auprès des services officiels, sans intermédiaire à payer." },
 ];
 
@@ -61,10 +61,12 @@ export default async function PageAccueil() {
             Études, travail, séjour linguistique ou voyage : {NOM} vous dit ce qu&apos;il faut réunir, combien cela coûte vraiment et où aller dans votre ville. Sans intermédiaire.
           </p>
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-            <Link href="/bienvenue" className="bouton-vert inline-flex min-h-[54px] items-center justify-center gap-2 rounded-champ px-6 text-[16px] font-semibold">
-              Tester ma faisabilité <ArrowRight aria-hidden size={18} />
+            <Link href="/inscription" className="bouton-vert inline-flex min-h-[54px] items-center justify-center gap-2 rounded-champ px-6 text-[16px] font-semibold">
+              Accéder à la plateforme <ArrowRight aria-hidden size={18} />
             </Link>
-            <span className="text-petit text-ink-muted">7 jours gratuits, sans carte bancaire.</span>
+            <Link href="/bienvenue" className="inline-flex min-h-[44px] items-center text-petit font-semibold text-green-700 underline">
+              Tester ma faisabilité en 5 questions
+            </Link>
           </div>
           {t.offres > 0 ? (
             <Link href="/destinations" className="inline-flex w-fit flex-wrap items-center gap-2 rounded-full border border-line px-4 py-2 text-petit text-ink-muted hover:border-green-600">
@@ -223,10 +225,10 @@ export default async function PageAccueil() {
 
       <Reveler comme="section" className="carte-phare mt-6 flex flex-col items-center gap-4 rounded-carte px-5 py-10 text-center">
         <h2 className="titre-lueur max-w-[22ch] text-[28px]">Savoir où vous en êtes prend cinq minutes.</h2>
-        <Link href="/bienvenue" className="bouton-vert inline-flex min-h-[54px] items-center justify-center gap-2 rounded-champ px-6 text-[16px] font-semibold">
+        <Link href="/inscription" className="bouton-vert inline-flex min-h-[54px] items-center justify-center gap-2 rounded-champ px-6 text-[16px] font-semibold">
           Commencer maintenant <ArrowRight aria-hidden size={18} />
         </Link>
-        <p className="text-petit text-ink-muted">Gratuit pendant 7 jours. Votre compte sert aussi sur Smart Book.</p>
+        <p className="text-petit text-ink-muted">Votre nom et votre e-mail suffisent. Votre compte sert aussi sur Smart Book.</p>
       </Reveler>
 
       <footer className="mt-10 flex flex-col gap-1 border-t border-line pt-6 text-mention text-ink-muted">
