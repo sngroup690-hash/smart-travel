@@ -1,0 +1,134 @@
+/* Page de vente du tunnel Smart TRAVEL (16/11/2026), sur le modèle de la page de l'atelier Smart Gain :
+   fond sombre avec aurore lumineuse qui bouge, verre dépoli, bouton jaune qui clignote et qu'un éclat traverse,
+   mot souligné d'un trait tracé à la main. Couleurs de la charte Smart : nuit verte, vert, jaune, blanc. */
+
+.futur {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background-color: #010b08;
+}
+.futur::before {
+  content: "";
+  position: absolute;
+  inset: -30%;
+  z-index: -2;
+  pointer-events: none;
+  background: radial-gradient(34% 30% at 20% 26%, rgba(16, 240, 160, 0.4), transparent 70%), radial-gradient(28% 26% at 84% 16%, rgba(34, 211, 238, 0.26), transparent 70%),
+    radial-gradient(40% 34% at 64% 92%, rgba(5, 150, 105, 0.55), transparent 70%), radial-gradient(22% 22% at 50% 0%, rgba(255, 212, 59, 0.18), transparent 70%);
+  filter: blur(40px);
+  animation: aurore 12s ease-in-out infinite alternate;
+}
+.futur::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: conic-gradient(from 180deg at 50% -8%, transparent 0 160deg, rgba(110, 231, 183, 0.16) 172deg, rgba(255, 255, 255, 0.1) 180deg, rgba(103, 232, 249, 0.14) 188deg, transparent 200deg 360deg),
+    linear-gradient(180deg, rgba(1, 11, 8, 0) 70%, rgba(1, 11, 8, 0.55));
+}
+@keyframes aurore {
+  0% {
+    transform: translate(0, 0) rotate(0) scale(1);
+  }
+  50% {
+    transform: translate(6%, -5%) rotate(10deg) scale(1.12);
+  }
+  100% {
+    transform: translate(-5%, 6%) rotate(-8deg) scale(1.04);
+  }
+}
+
+.verre {
+  background: rgba(255, 255, 255, 0.08);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.14);
+}
+
+.clignote {
+  position: relative;
+  overflow: hidden;
+  animation: clignote 1.3s ease-in-out infinite;
+}
+.clignote::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -60%;
+  width: 40%;
+  transform: skewX(-20deg);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.65), transparent);
+  animation: eclat 2.2s ease-in-out infinite;
+}
+@keyframes clignote {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(255, 212, 59, 0.8), 0 18px 40px -10px rgba(255, 212, 59, 0.75);
+    filter: brightness(1);
+  }
+  50% {
+    transform: scale(1.04);
+    box-shadow: 0 0 0 14px rgba(255, 212, 59, 0), 0 18px 50px -6px rgba(255, 212, 59, 1);
+    filter: brightness(1.12);
+  }
+}
+@keyframes eclat {
+  0% {
+    left: -60%;
+  }
+  60%,
+  100% {
+    left: 130%;
+  }
+}
+
+.trait {
+  position: relative;
+  display: inline-block;
+}
+.trait > svg {
+  position: absolute;
+  left: -2%;
+  bottom: -0.12em;
+  width: 104%;
+  height: 0.32em;
+  overflow: visible;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: tracer 900ms 500ms cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+@keyframes tracer {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.pulse {
+  animation: pulse 1.4s ease-in-out infinite;
+}
+@keyframes pulse {
+  50% {
+    opacity: 0.35;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .futur::before,
+  .clignote,
+  .clignote::after,
+  .pulse {
+    animation: none;
+  }
+  .trait > svg {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}
