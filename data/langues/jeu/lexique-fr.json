@@ -4,11 +4,11 @@
     "sport": {
       "mots": [
         ["B1", "le coup d'envoi", "le début du match", "Le coup d'envoi est à vingt heures.", "Le match commence à vingt heures."],
-        ["B1", "la prolongation", "le temps de jeu ajouté quand il y a égalité", "Le but arrive pendant la prolongation.", "Le but est marqué dans le temps ajouté."],
+        ["B1", "la prolongation", "le temps de jeu ajouté quand il y a égalité", "Le but tombe pendant la prolongation.", "Le but est marqué pendant le temps supplémentaire."],
         ["B1", "le supporter", "la personne qui encourage son équipe", "Chaque supporter chante dans le stade.", "Tous ceux qui soutiennent l'équipe chantent."],
         ["B1", "s'entraîner", "se préparer en répétant des exercices", "Il faut s'entraîner chaque semaine.", "Il faut se préparer toutes les semaines."],
         ["B1", "le classement", "la liste des équipes, de la première à la dernière", "Notre équipe monte au classement.", "Notre équipe gagne des places."],
-        ["B2", "mouiller le maillot", "faire beaucoup d'efforts", "Pour réussir, il faut mouiller le maillot.", "Pour réussir, il faut se donner à fond."],
+        ["B2", "mouiller le maillot", "faire beaucoup d'efforts (familier)", "Pour réussir, il faut mouiller le maillot.", "Pour réussir, il faut se donner à fond."],
         ["B2", "le pronostic", "ce que l'on prévoit avant le résultat", "Quel est ton pronostic pour ce soir ?", "Qui va gagner ce soir, à ton avis ?"],
         ["B2", "tenir la distance", "rester fort jusqu'au bout", "Ce coureur sait tenir la distance.", "Ce coureur reste fort jusqu'à l'arrivée."],
         ["C1", "le revers", "une défaite, un échec", "L'équipe subit un nouveau revers.", "L'équipe perd encore une fois."],
@@ -40,11 +40,11 @@
     "musique": {
       "mots": [
         ["B1", "le refrain", "la partie d'une chanson qui revient plusieurs fois", "Tout le monde connaît le refrain.", "Tout le monde sait chanter cette partie."],
-        ["B1", "le tube", "une chanson qui a un très grand succès", "Cette chanson est le tube de l'été.", "C'est la chanson la plus écoutée de l'été."],
+        ["B1", "le tube", "une chanson qui a un très grand succès (familier)", "Cette chanson est le tube de l'été.", "C'est la chanson la plus écoutée de l'été."],
         ["B1", "les paroles", "le texte d'une chanson", "Je connais les paroles par cœur.", "Je sais tout le texte de la chanson."],
         ["B1", "la scène", "l'endroit où les artistes jouent devant le public", "Le chanteur monte sur la scène.", "Le chanteur arrive devant le public."],
         ["B1", "fredonner", "chanter doucement, sans les paroles", "J'aime fredonner sous la douche.", "J'aime chanter tout bas sous la douche."],
-        ["B2", "connaître la musique", "savoir déjà comment les choses se passent", "Pas de souci, je commence à connaître la musique.", "Je sais maintenant comment cela se passe."],
+        ["B2", "connaître la musique", "savoir déjà comment les choses se passent (familier)", "Pas de souci, je commence à connaître la musique.", "Je sais maintenant comment cela se passe."],
         ["B2", "le mélomane", "la personne qui aime beaucoup la musique", "Mon oncle est un vrai mélomane.", "Mon oncle adore la musique."],
         ["B2", "en sourdine", "à faible volume, discrètement", "La radio joue en sourdine.", "La radio joue tout bas."],
         ["C1", "donner le la", "montrer l'exemple que les autres suivent", "C'est elle qui va donner le la.", "C'est elle qui montrera l'exemple."],
@@ -84,7 +84,7 @@
         ["B2", "dévorer", "lire très vite, avec passion", "Je vais dévorer ce tome ce soir.", "Je vais lire ce livre d'un seul coup."],
         ["B2", "le dénouement", "la fin, où tout s'explique", "Le dénouement m'a vraiment surpris.", "La fin de l'histoire m'a surpris."],
         ["C1", "l'antihéros", "un personnage principal sans les qualités d'un héros", "Ce personnage est un antihéros attachant.", "Il a des défauts, mais on l'aime."],
-        ["C1", "tenir en haleine", "garder quelqu'un dans l'attente de la suite", "Cette série sait tenir en haleine.", "On a toujours envie de connaître la suite."]
+        ["C1", "tenir en haleine", "garder quelqu'un dans l'attente de la suite", "Cette série sait nous tenir en haleine.", "On a toujours envie de connaître la suite."]
       ],
       "dialogues": [
         {
@@ -116,9 +116,9 @@
         ["B1", "le comédien", "l'acteur", "Ce comédien joue très juste.", "Cet acteur joue très bien."],
         ["B1", "le tournage", "le moment où l'on filme", "Le tournage dure trois mois.", "On filme pendant trois mois."],
         ["B1", "la bande-annonce", "le court film qui présente un film", "La bande-annonce donne envie.", "Le court extrait donne envie de voir le film."],
-        ["B2", "divulgâcher", "raconter la fin et gâcher la surprise", "Je ne veux rien divulgâcher.", "Je ne veux pas raconter la fin."],
+        ["B2", "divulgâcher", "révéler un moment clé d'une histoire (souvent la fin) et gâcher la surprise", "Je ne veux rien divulgâcher.", "Je ne veux pas raconter la fin."],
         ["B2", "le navet", "un très mauvais film (familier)", "Ce film est un vrai navet.", "Ce film est vraiment mauvais."],
-        ["B2", "crever l'écran", "être remarquable dans un film", "Cette actrice va crever l'écran.", "Cette actrice va être remarquée."],
+        ["B2", "crever l'écran", "être remarquable dans un film (familier)", "Cette actrice va crever l'écran.", "Cette actrice va être remarquée."],
         ["C1", "le huis clos", "une histoire qui se passe dans un seul lieu fermé", "Ce film est un huis clos.", "Tout le film se passe dans un seul lieu."],
         ["C1", "le second rôle", "un personnage important, mais pas le principal", "Il a obtenu un second rôle.", "Il joue un personnage important, pas le principal."]
       ],
@@ -126,7 +126,7 @@
         {
           "n": "B1",
           "titre": "Le programme du soir",
-          "lignes": [["A", "On regarde quoi ce soir ?", ""], ["B", "", ""], ["A", "Bonne idée, j'ai entendu qu'elle était excellente.", ""]],
+          "lignes": [["A", "On regarde quoi ce soir ?", ""], ["B", "", ""], ["A", "Bonne idée, j'ai entendu dire qu'elle était excellente.", ""]],
           "bonne": ["On pourrait commencer la série dont tout le monde parle.", ""],
           "pieges": [["Le cinéma se trouve en face de la gare.", ""], ["J'ai rendez-vous chez le médecin demain.", ""]],
           "aide": "« On pourrait … » sert à proposer avec douceur. « dont » remplace « de laquelle »."
@@ -141,14 +141,14 @@
         }
       ],
       "affirmations": [
-        ["B2", "« Divulgâcher » est un mot né au Québec pour dire « révéler la fin ».", "V", "Il réunit « divulguer » et « gâcher »."],
+        ["B2", "« Divulgâcher » est un mot né au Québec pour dire « révéler un moment clé d'une histoire ».", "V", "Il réunit « divulguer » et « gâcher »."],
         ["B2", "Un « navet » est un film excellent.", "F", "Un « navet » est un très mauvais film. Un film excellent est « un chef-d'œuvre »."]
       ]
     },
     "debats": {
       "mots": [
         ["B1", "l'argument", "une raison donnée pour convaincre", "Ton argument est très solide.", "Ta raison est très convaincante."],
-        ["B1", "nuancer", "exprimer avec précision, sans exagérer", "Il faut nuancer cette idée.", "Il faut préciser cette idée, sans exagérer."],
+        ["B2", "nuancer", "exprimer avec précision, sans exagérer", "Il faut nuancer cette idée.", "Il faut préciser cette idée, sans exagérer."],
         ["B1", "convaincre", "amener quelqu'un à être d'accord", "Je vais essayer de te convaincre.", "Je vais essayer de te faire changer d'avis."],
         ["B1", "le point de vue", "la manière de voir les choses", "Je comprends ton point de vue.", "Je comprends ta manière de voir."],
         ["B1", "en revanche", "au contraire, par contre", "Lui, en revanche, n'est pas d'accord.", "Lui, au contraire, n'est pas d'accord."],
@@ -263,7 +263,7 @@
         ["B2", "être tiré à quatre épingles", "être habillé avec beaucoup de soin", "Pour l'entretien, il veut être tiré à quatre épingles.", "Pour l'entretien, il veut être très bien habillé."],
         ["B2", "le prêt-à-porter", "les vêtements vendus tout faits, en magasin", "Elle travaille dans le prêt-à-porter.", "Elle travaille dans la vente de vêtements."],
         ["B2", "chic", "élégant", "Cette tenue est simple et chic.", "Ces vêtements sont simples et élégants."],
-        ["C1", "coûter les yeux de la tête", "coûter très cher", "Ce manteau doit coûter les yeux de la tête.", "Ce manteau doit être très cher."],
+        ["B2", "coûter les yeux de la tête", "coûter très cher", "Ce manteau doit coûter les yeux de la tête.", "Ce manteau doit être très cher."],
         ["C1", "sur mesure", "fait exactement pour une personne", "Il porte un costume sur mesure.", "Son costume a été fait pour lui."]
       ],
       "dialogues": [
@@ -331,12 +331,12 @@
         ["B1", "la facture", "le document qui demande le paiement", "La facture est à régler ce mois-ci.", "Il faut payer ce mois-ci."],
         ["B1", "rembourser", "rendre l'argent", "Je vais vous rembourser demain.", "Je vous rends l'argent demain."],
         ["B1", "les économies", "l'argent mis de côté", "J'ai fait des économies cette année.", "J'ai mis de l'argent de côté cette année."],
-        ["B1", "le compte", "l'endroit où la banque garde votre argent", "Je voudrais ouvrir un compte.", "Je voudrais déposer mon argent à la banque."],
+        ["B1", "le compte", "l'endroit où la banque garde votre argent", "Je voudrais ouvrir un compte.", "Je voudrais avoir un compte dans cette banque."],
         ["B2", "joindre les deux bouts", "arriver à payer toutes ses dépenses", "Il est difficile de joindre les deux bouts.", "Il est difficile de tout payer."],
         ["B2", "le chiffre d'affaires", "le total des ventes d'une entreprise", "Le chiffre d'affaires augmente chaque année.", "L'entreprise vend plus chaque année."],
         ["B2", "un acompte", "une partie du prix payée d'avance", "Il faut verser un acompte.", "Il faut payer une partie d'avance."],
         ["C1", "mettre de l'eau dans son vin", "devenir moins exigeant", "Chacun doit mettre de l'eau dans son vin.", "Chacun doit accepter de céder un peu."],
-        ["C1", "rentable", "qui rapporte plus qu'il ne coûte", "Ce projet n'est pas encore rentable.", "Ce projet coûte encore plus qu'il ne rapporte."]
+        ["B2", "rentable", "qui rapporte plus qu'il ne coûte", "Ce projet n'est pas encore rentable.", "Ce projet coûte encore plus qu'il ne rapporte."]
       ],
       "dialogues": [
         {
@@ -367,8 +367,8 @@
         ["B1", "la démarche", "ce qu'il faut faire pour obtenir un document", "Cette démarche se fait en ligne.", "On fait cette demande sur internet."],
         ["B1", "le rendez-vous", "le moment fixé pour une rencontre", "J'ai un rendez-vous à la préfecture.", "Je suis attendu à la préfecture."],
         ["B1", "le guichet", "le comptoir où l'on est reçu", "Présentez-vous au guichet numéro trois.", "Allez au comptoir numéro trois."],
-        ["B1", "le récépissé", "le papier qui prouve qu'un dossier est déposé", "Gardez bien ce récépissé.", "Gardez bien ce papier, il prouve votre dépôt."],
-        ["B2", "la préfecture", "en France : le bureau de l'État dans un département", "La préfecture traite les titres de séjour.", "Ce bureau de l'État s'occupe des titres de séjour."],
+        ["B2", "le récépissé", "le papier qui prouve qu'un dossier est déposé", "Gardez bien ce récépissé.", "Gardez bien ce papier, il prouve votre dépôt."],
+        ["B1", "la préfecture", "en France : le bureau de l'État dans un département", "La préfecture traite les titres de séjour.", "Ce bureau de l'État s'occupe des titres de séjour."],
         ["B2", "la pièce justificative", "un document demandé pour un dossier", "Il manque une pièce justificative.", "Il manque un document dans le dossier."],
         ["B2", "en règle", "conforme à la loi, avec tous ses papiers", "Tous mes papiers sont en règle.", "Tous mes papiers sont valables et complets."],
         ["C1", "le délai d'instruction", "le temps que prend l'étude d'un dossier", "Le délai d'instruction est assez long.", "L'étude du dossier prend du temps."],
@@ -401,7 +401,7 @@
       "mots": [
         ["B1", "le loyer", "l'argent payé chaque mois pour un logement", "Le loyer se paie en début de mois.", "On paie le logement au début du mois."],
         ["B1", "le bail", "le contrat de location", "Nous signons le bail demain.", "Nous signons le contrat du logement demain."],
-        ["B1", "le dépôt de garantie", "la somme versée à l'entrée et rendue à la sortie", "Le dépôt de garantie est rendu à la sortie.", "On récupère cette somme en quittant le logement."],
+        ["B1", "le dépôt de garantie", "la somme versée à l'entrée, rendue à la sortie moins les dégâts ou impayés", "Le dépôt de garantie est rendu à la sortie.", "On récupère cette somme en quittant le logement."],
         ["B1", "le locataire", "la personne qui loue un logement", "Le locataire paie le loyer.", "Celui qui habite le logement paie chaque mois."],
         ["B1", "les charges", "les frais en plus du loyer (eau, entretien…)", "Les charges sont comprises.", "L'eau et l'entretien sont dans le prix."],
         ["B2", "le garant", "la personne qui s'engage à payer si le locataire ne paie pas", "Le propriétaire demande un garant.", "Le propriétaire veut quelqu'un qui s'engage pour vous."],
@@ -414,16 +414,16 @@
         {
           "n": "B1",
           "titre": "L'annonce du studio",
-          "lignes": [["A", "Bonjour, j'appelle pour l'annonce du studio.", ""], ["B", "", ""], ["A", "Demain à dix-sept heures, cela me convient.", ""]],
+          "lignes": [["A", "Bonjour, j'appelle pour l'annonce du studio.", ""], ["B", "", ""], ["A", "Oui, demain à dix-sept heures, si cela vous convient.", ""]],
           "bonne": ["Bonjour ! Il est toujours libre. Voulez-vous le visiter ?", ""],
           "pieges": [["Bonjour ! Le train part dans dix minutes.", ""], ["Bonjour ! Je vous conseille le plat du jour.", ""]],
-          "aide": "« l'annonce » = le texte qui propose le logement. « Cela me convient » = c'est bon pour moi."
+          "aide": "« l'annonce » = le texte qui propose le logement. « si cela vous convient » = si c'est bon pour vous."
         },
         {
           "n": "B2",
           "titre": "Le dossier",
           "lignes": [["A", "Le studio me plaît. Que faut-il pour le dossier ?", ""], ["B", "", ""], ["A", "Très bien, je vous envoie tout cela demain.", ""]],
-          "bonne": ["Vos justificatifs de revenus et un garant.", ""],
+          "bonne": ["Vos justificatifs de revenus et les papiers de votre garant.", ""],
           "pieges": [["Vos chaussures et un parapluie.", ""], ["Un billet de train et une valise.", ""]],
           "aide": "« un garant » : la personne qui s'engage à payer si vous ne pouvez pas. « les revenus » = l'argent que l'on gagne."
         }
@@ -459,7 +459,7 @@
           "n": "B2",
           "titre": "Entretien d'embauche",
           "lignes": [["A", "Quels sont vos principaux atouts pour ce poste ?", ""], ["B", "", ""], ["A", "Pouvez-vous me donner un exemple précis ?", ""]],
-          "bonne": ["Je suis rigoureux, polyvalent, et j'apprends vite.", ""],
+          "bonne": ["Je suis rigoureux, polyvalent et j'apprends vite.", ""],
           "pieges": [["Je suis né un mardi, à Douala.", ""], ["J'aimerais un café sans sucre.", ""]],
           "aide": "« vos atouts » = vos points forts. Donnez trois qualités, puis un exemple vécu."
         }
@@ -473,14 +473,14 @@
       "mots": [
         ["B1", "l'inscription", "le fait de s'enregistrer dans une école", "L'inscription se fait en ligne.", "On s'enregistre sur internet."],
         ["B1", "le partiel", "l'examen de milieu ou de fin de semestre", "J'ai un partiel vendredi.", "J'ai un examen vendredi."],
-        ["B1", "l'amphi", "la grande salle de cours (amphithéâtre)", "Le cours a lieu en amphi.", "Le cours se passe dans la grande salle."],
+        ["B1", "l'amphi", "la grande salle de cours (familier, pour amphithéâtre)", "Le cours a lieu en amphi.", "Le cours se passe dans la grande salle."],
         ["B1", "la bourse", "l'aide en argent pour étudier", "J'ai obtenu une bourse d'études.", "Je reçois une aide pour étudier."],
         ["B1", "réviser", "revoir ses cours avant un examen", "Je dois réviser ce week-end.", "Je dois revoir mes cours ce week-end."],
         ["B2", "le relevé de notes", "le document qui liste les notes", "Il me faut mon relevé de notes.", "J'ai besoin du document de mes résultats."],
         ["B2", "valider", "réussir une matière ou une année", "Elle veut valider son semestre.", "Elle veut réussir son semestre."],
         ["B2", "le mémoire", "le long travail écrit de fin d'études", "Je rédige mon mémoire de master.", "J'écris mon grand travail de fin d'études."],
         ["C1", "le cursus", "le parcours d'études", "Ce cursus dure trois ans.", "Ce parcours d'études dure trois ans."],
-        ["C1", "l'équivalence", "la reconnaissance d'un diplôme étranger", "J'ai demandé une équivalence de diplôme.", "J'ai demandé que mon diplôme soit reconnu."]
+        ["C1", "l'équivalence", "la reconnaissance d'études ou d'un diplôme pour entrer dans une formation", "J'ai demandé une équivalence de diplôme.", "J'ai demandé que mon diplôme soit reconnu."]
       ],
       "dialogues": [
         {
@@ -502,7 +502,7 @@
       ],
       "affirmations": [
         ["B1", "Entre étudiants, en France, on se tutoie dès la première rencontre.", "V", "On vouvoie les professeurs et le personnel de l'université."],
-        ["C1", "Une « équivalence » est une réduction sur les frais d'inscription.", "F", "C'est la reconnaissance d'un diplôme obtenu dans un autre pays."]
+        ["C1", "Une « équivalence » est une réduction sur les frais d'inscription.", "F", "C'est la reconnaissance d'études ou d'un diplôme pour entrer dans une formation. En France, un diplôme étranger reçoit plutôt une « attestation de comparabilité »."]
       ]
     },
     "quotidien": {
@@ -515,17 +515,17 @@
         ["B2", "magasiner", "au Québec : faire les magasins", "On va magasiner samedi matin.", "On va faire les magasins samedi matin."],
         ["B2", "septante", "en Belgique et en Suisse : soixante-dix", "Mon grand-père a septante ans.", "Mon grand-père a soixante-dix ans."],
         ["B2", "la fin de semaine", "au Québec : le samedi et le dimanche", "Bonne fin de semaine à tous !", "Bon samedi et bon dimanche à tous !"],
-        ["C1", "poser un lapin", "ne pas venir à un rendez-vous, sans prévenir", "Il vient de me poser un lapin.", "Il n'est pas venu et ne m'a pas prévenu."],
-        ["C1", "tomber des cordes", "pleuvoir très fort", "Prends un parapluie, il va tomber des cordes.", "Prends un parapluie, il va pleuvoir très fort."]
+        ["B2", "poser un lapin", "ne pas venir à un rendez-vous, sans prévenir (familier)", "Il vient de me poser un lapin.", "Il n'est pas venu et ne m'a pas prévenu."],
+        ["B2", "tomber des cordes", "pleuvoir très fort (familier)", "Prends un parapluie, il va tomber des cordes.", "Prends un parapluie, il va pleuvoir très fort."]
       ],
       "dialogues": [
         {
           "n": "B1",
           "titre": "À la gare",
           "lignes": [["A", "Excusez-moi, ce train va bien à Lyon ?", ""], ["B", "", ""], ["A", "Merci beaucoup, bonne journée !", ""]],
-          "bonne": ["Non, pour Lyon, c'est le quai numéro deux.", ""],
+          "bonne": ["Non, pour Lyon, c'est la voie deux.", ""],
           "pieges": [["Non, je préfère le poulet au poisson.", ""], ["Oui, ma sœur habite à Douala.", ""]],
-          "aide": "« le quai » : l'endroit où l'on attend le train. « va bien à » = va effectivement à."
+          "aide": "« la voie » : là d'où part le train ; « le quai » : là où l'on attend. « va bien à » = va effectivement à."
         },
         {
           "n": "B2",
