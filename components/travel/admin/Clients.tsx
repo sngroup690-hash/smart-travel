@@ -1,0 +1,306 @@
+"use client";
+
+// Clients : liste avec recherche et filtres, relance WhatsApp en un geste, export pour un tableur.
+
+import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
+import { ChevronRight, Download, MessageCircle, PhoneOff, RefreshCw } from "lucide-react";
+import { Bouton, Carte, Progression, cx } from "@/components/ui/base";
+import {
+  dateCourte,
+  detailAcces,
+  entier,
+  ENTETES_CLIENTS,
+  FILTRES_VIDES,
+  filtresFormules,
+  ilYA,
+  lienWhatsApp,
+  ligneCsvClient,
+  meilleurNumero,
+  messageAdmin,
+  modelesRelance,
+  nomDepart,
+  nomDestination,
+  nomProjetAdmin,
+  numeroWhatsApp,
+  relancePour,
+  versCsv,
+  type ClientLigne,
+  type FiltresClients,
+} from "@/lib/travel/admin";
+import { lireClients, lireReglages, lireTousLesClients, noterRelance } from "@/lib/travel/admin-base";
+import { DESTINATIONS, PAYS_DEPART, PROJETS } from "@/lib/travel/pays";
+import { Attente, BadgeAcces, Choix, Message, Pages, Recherche, Refus, TitrePage, useChargement } from "./briques";
+
+const PAR_PAGE = 50;
+
+function telecharger(nom: string, contenu: string) {
+  const adresse = URL.createObjectURL(new Blob([contenu], { type: "text/csv;charset=utf-8" }));
+  const lien = document.createElement("a");
+  lien.href = adresse;
+  lien.download = nom;
+  document.body.appendChild(lien);
+  lien.click();
+  lien.remove();
+  setTimeout(() => URL.revokeObjectURL(adresse), 2000);
+}
+
+function Trajet({ c }: { c: ClientLigne }) {
+  return (
+    <span className="min-w-0">
+      <span className="block truncate text-ink">
+        {nomDepart(c.pays_depart)} → {nomDestination(c.destination)}
+      </span>
+      <span className="block truncate text-mention text-ink-muted">
+        {nomProjetAdmin(c.projet)}
+        {c.ville_depart ? ` · ${c.ville_depart}` : ""}
+      </span>
+    </span>
+  );
+}
+
+function Avancement({ c }: { c: ClientLigne }) {
+  if (c.etapes_total === 0) return <span className="text-mention text-ink-muted">Pas de parcours publié</span>;
+  return (
+    <span className="flex min-w-0 flex-col gap-1">
+      <span className="montant text-mention text-ink-muted">
+        {c.etapes_faites} étape{c.etapes_faites > 1 ? "s" : ""} sur {c.etapes_total}
+      </span>
+      <Progression valeur={c.etapes_faites / c.etapes_total} couleur={c.etapes_faites > 0 ? "vert" : "jaune"} libelle={`Avancement de ${c.nom || "cette personne"}`} />
+    </span>
+  );
+}
+
+function BoutonRelance({ c, message, noter, compact }: { c: ClientLigne; message: string; noter: (c: ClientLigne, message: string) => void; compact?: boolean }) {
+  const { numero } = meilleurNumero(c);
+  const wa = numeroWhatsApp(numero, c.pays_depart);
+  if (!wa) {
+    return (
+      <span className={cx("inline-flex min-h-[44px] items-center gap-1.5 rounded-champ border border-line px-3 text-mention text-ink-muted", compact && "justify-center")}>
+        <PhoneOff aria-hidden size={16} /> {numero ? "Numéro à corriger" : "Pas de numéro"}
+      </span>
+    );
+  }
+  return (
+    <a
+      href={lienWhatsApp(wa, message)}
+      target="_blank"
+      rel="noopener noreferrer"
+      onClick={() => noter(c, message)}
+      className="bouton-vert inline-flex min-h-[44px] items-center justify-center gap-1.5 whitespace-nowrap rounded-champ px-3 text-petit font-semibold"
+    >
+      <MessageCircle aria-hidden size={16} /> Relancer<span className="sr-only"> {c.nom} sur WhatsApp</span>
+    </a>
+  );
+}
+
+export function Clients() {
+  const [filtres, setFiltres] = useState<FiltresClients>(FILTRES_VIDES);
+  const [decalage, setDecalage] = useState(0);
+  const [exportEnCours, setExportEnCours] = useState(false);
+  const [avis, setAvis] = useState<{ ton: "bon" | "refus"; texte: string } | null>(null);
+  const maintenant = useMemo(() => new Date(), []);
+
+  // Lien venu de la vue d'ensemble : /admin/clients?sans=1 ouvre la liste des personnes sans numéro.
+  useEffect(() => {
+    const p = new URLSearchParams(window.location.search);
+    const acces = p.get("acces") ?? "";
+    if (p.get("sans") === "1" || acces) setFiltres((f) => ({ ...f, sansTel: p.get("sans") === "1", acces: ["ACTIF", "ESSAI", "EXPIRE", "ESSENTIEL", "COMPLET"].includes(acces) ? acces : "" }));
+  }, []);
+
+  const cle = JSON.stringify([filtres, decalage]);
+  const { donnees, erreur, enCours, recharger, setDonnees } = useChargement(() => lireClients(filtres, PAR_PAGE, decalage), cle);
+  const { donnees: reglages } = useChargement(lireReglages, "reglages");
+  const modeles = useMemo(() => modelesRelance(reglages?.reglages), [reglages]);
+
+  function changer(morceau: Partial<FiltresClients>) {
+    setDecalage(0);
+    setFiltres((f) => ({ ...f, ...morceau }));
+  }
+
+  function noter(c: ClientLigne, message: string) {
+    noterRelance(c.id, message)
+      .then((r) => setDonnees((d) => (d ? { ...d, lignes: d.lignes.map((l) => (l.id === c.id ? { ...l, derniere_relance: r.cree_le } : l)) } : d)))
+      .catch((e) => setAvis({ ton: "refus", texte: `WhatsApp s'est ouvert, mais la relance n'a pas pu être notée. ${messageAdmin(e)}` }));
+  }
+
+  async function exporter() {
+    setExportEnCours(true);
+    setAvis(null);
+    try {
+      const tout = await lireTousLesClients(filtres);
+      const jour = new Date().toISOString().slice(0, 10);
+      telecharger(`smart-travel-clients-${jour}.csv`, versCsv(ENTETES_CLIENTS, tout.map(ligneCsvClient)));
+      setAvis({ ton: "bon", texte: `Fichier prêt : ${entier(tout.length)} personne${tout.length > 1 ? "s" : ""}. Il s'ouvre dans Excel ou Google Sheets.` });
+    } catch (e) {
+      setAvis({ ton: "refus", texte: messageAdmin(e) });
+    } finally {
+      setExportEnCours(false);
+    }
+  }
+
+  const lignes = donnees?.lignes ?? [];
+  const total = donnees?.total ?? 0;
+  const filtresActifs = filtres.recherche || filtres.depart || filtres.destination || filtres.projet || filtres.acces || filtres.sansTel;
+
+  return (
+    <div className="flex flex-col gap-4">
+      <TitrePage
+        sur="Administration"
+        titre="Clients"
+        droite={
+          <Bouton variante="secondaire" className="min-h-[44px]" onClick={exporter} disabled={exportEnCours || total === 0}>
+            <Download aria-hidden size={16} /> {exportEnCours ? "Préparation" : "Exporter (CSV)"}
+          </Bouton>
+        }
+      />
+
+      <Carte className="flex flex-col gap-3">
+        <Recherche nom="Chercher une personne" exemple="Nom, e-mail, numéro ou ville" valeur={filtres.recherche} changer={(v) => changer({ recherche: v })} />
+        <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+          <Choix nom="Pays de départ" valeur={filtres.depart} changer={(v) => changer({ depart: v })} options={[{ valeur: "", nom: "Tous" }, ...PAYS_DEPART.map((p) => ({ valeur: p.code, nom: p.nom }))]} />
+          <Choix nom="Destination" valeur={filtres.destination} changer={(v) => changer({ destination: v })} options={[{ valeur: "", nom: "Toutes" }, ...DESTINATIONS.map((d) => ({ valeur: d.code, nom: d.nom }))]} />
+          <Choix nom="Projet" valeur={filtres.projet} changer={(v) => changer({ projet: v })} options={[{ valeur: "", nom: "Tous" }, ...PROJETS.map((p) => ({ valeur: p.code, nom: p.nom }))]} />
+          <Choix
+            nom="Accès"
+            valeur={filtres.acces}
+            changer={(v) => changer({ acces: v })}
+            options={[
+              { valeur: "", nom: "Tous" },
+              { valeur: "ESSAI", nom: "Essai en cours" },
+              { valeur: "ACTIF", nom: "Abonné (toutes formules)" },
+              ...filtresFormules(reglages?.formules),
+              { valeur: "EXPIRE", nom: "Essai terminé" },
+            ]}
+          />
+        </div>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <label className="inline-flex min-h-[44px] cursor-pointer items-center gap-2 text-petit text-ink">
+            <input type="checkbox" className="h-5 w-5 accent-[var(--green-600)]" checked={filtres.sansTel} onChange={(e) => changer({ sansTel: e.target.checked })} />
+            Sans numéro de téléphone
+          </label>
+          <div className="flex items-center gap-3">
+            <p className="montant text-petit text-ink-muted" aria-live="polite">
+              {enCours && !donnees ? "Lecture" : `${entier(total)} personne${total > 1 ? "s" : ""}`}
+            </p>
+            {filtresActifs ? (
+              <button type="button" className="min-h-[44px] text-petit font-medium text-green-700 underline" onClick={() => changer(FILTRES_VIDES)}>
+                Tout afficher
+              </button>
+            ) : null}
+            <button type="button" aria-label="Actualiser la liste" onClick={recharger} className="flex h-11 w-11 items-center justify-center rounded-full text-ink-muted hover:text-ink">
+              <RefreshCw aria-hidden size={18} className={enCours ? "animate-spin" : undefined} />
+            </button>
+          </div>
+        </div>
+      </Carte>
+
+      {avis && <Message ton={avis.ton}>{avis.texte}</Message>}
+      {erreur && <Refus message={erreur} reessayer={recharger} />}
+      {!donnees && enCours ? <Attente lignes={4} /> : null}
+
+      {donnees && lignes.length === 0 ? (
+        <Carte>
+          <p className="text-[15px] text-ink">{filtresActifs ? "Personne ne correspond à ces filtres." : "Personne n'est encore inscrit."}</p>
+          <p className="mt-1 text-petit text-ink-muted">{filtresActifs ? "Retirez un filtre ou changez la recherche." : "Les personnes apparaissent ici dès qu'elles ont rempli leur questionnaire et créé leur compte."}</p>
+        </Carte>
+      ) : null}
+
+      {lignes.length > 0 ? (
+        <>
+          {/* Téléphone et tablette : une carte par personne */}
+          <ul className={cx("grid gap-3 sm:grid-cols-2 lg:hidden", enCours && "opacity-60")}>
+            {lignes.map((c) => {
+              const { numero } = meilleurNumero(c);
+              return (
+                <li key={c.id}>
+                  <Carte className="flex h-full flex-col gap-3">
+                    <div className="flex items-start justify-between gap-2">
+                      <Link href={`/admin/clients/${c.id}`} className="min-w-0">
+                        <span className="block truncate text-[16px] font-semibold text-ink">{c.nom || "Sans nom"}</span>
+                        <span className="block truncate text-mention text-ink-muted">{c.email ?? "E-mail inconnu"}</span>
+                        <span className="montant block truncate text-mention text-ink-muted">{numero || "Pas de numéro"}</span>
+                      </Link>
+                      <span className="flex shrink-0 flex-col items-end gap-1">
+                        <BadgeAcces acces={c.acces} />
+                        <span className="text-mention text-ink-muted">{detailAcces(c, maintenant)}</span>
+                      </span>
+                    </div>
+                    <div className="text-petit">
+                      <Trajet c={c} />
+                    </div>
+                    <Avancement c={c} />
+                    <p className="text-mention text-ink-muted">
+                      Inscrit le {dateCourte(c.cree_le)}
+                      {c.derniere_relance ? ` · relancé ${ilYA(c.derniere_relance, maintenant)}` : ""}
+                    </p>
+                    <div className="mt-auto grid grid-cols-2 gap-2">
+                      <Link href={`/admin/clients/${c.id}`} className="inline-flex min-h-[44px] items-center justify-center gap-1 rounded-champ border border-line bg-white px-3 text-petit font-semibold text-ink hover:border-green-600">
+                        Fiche <ChevronRight aria-hidden size={16} />
+                      </Link>
+                      <BoutonRelance c={c} message={relancePour(c, modeles, maintenant)} noter={noter} compact />
+                    </div>
+                  </Carte>
+                </li>
+              );
+            })}
+          </ul>
+
+          {/* Ordinateur : un tableau */}
+          <Carte className={cx("hidden overflow-x-auto p-0 lg:block", enCours && "opacity-60")}>
+            <table className="w-full min-w-[700px] text-left text-petit">
+              <thead className="text-mention text-ink-muted">
+                <tr>
+                  <th scope="col" className="px-4 py-3 font-medium">Personne</th>
+                  <th scope="col" className="px-3 py-3 font-medium">Projet</th>
+                  <th scope="col" className="px-3 py-3 font-medium">Accès</th>
+                  <th scope="col" className="w-[150px] px-3 py-3 font-medium">Avancement</th>
+                  <th scope="col" className="px-3 py-3 font-medium">Inscrit</th>
+                  <th scope="col" className="px-4 py-3 text-right font-medium">Relance</th>
+                </tr>
+              </thead>
+              <tbody>
+                {lignes.map((c) => {
+                  const { numero } = meilleurNumero(c);
+                  return (
+                    <tr key={c.id} className="border-t border-line align-top">
+                      <td className="max-w-[240px] px-4 py-3">
+                        <Link href={`/admin/clients/${c.id}`} className="block min-w-0 hover:underline">
+                          <span className="block truncate text-[15px] font-semibold text-ink">{c.nom || "Sans nom"}</span>
+                          <span className="block truncate text-mention text-ink-muted">{c.email ?? "E-mail inconnu"}</span>
+                          <span className="montant block truncate text-mention text-ink-muted">{numero || "Pas de numéro"}</span>
+                        </Link>
+                      </td>
+                      <td className="max-w-[200px] px-3 py-3">
+                        <Trajet c={c} />
+                      </td>
+                      <td className="px-3 py-3">
+                        <BadgeAcces acces={c.acces} />
+                        <span className="mt-1 block whitespace-nowrap text-mention text-ink-muted">{detailAcces(c, maintenant)}</span>
+                      </td>
+                      <td className="px-3 py-3">
+                        <Avancement c={c} />
+                      </td>
+                      <td className="montant whitespace-nowrap px-3 py-3 text-ink-muted">
+                        {dateCourte(c.cree_le)}
+                        {c.derniere_relance ? <span className="block text-mention">relancé {ilYA(c.derniere_relance, maintenant)}</span> : null}
+                      </td>
+                      <td className="px-4 py-3 text-right">
+                        <BoutonRelance c={c} message={relancePour(c, modeles, maintenant)} noter={noter} />
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </Carte>
+
+          <Pages total={total} limite={PAR_PAGE} decalage={decalage} changer={setDecalage} />
+          <p className="text-mention text-ink-muted">
+            « Relancer » ouvre WhatsApp avec un message déjà écrit au prénom et à la destination de la personne. Vous le relisez avant de l&apos;envoyer. Le message se règle dans l&apos;onglet Réglages.
+          </p>
+        </>
+      ) : null}
+    </div>
+  );
+}

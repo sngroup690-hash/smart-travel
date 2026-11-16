@@ -1,0 +1,78 @@
+// Tableau de bord des administrateurs : appels à la base (fonctions tv_admin_*, clé publique + compte connecté).
+// Chaque fonction vérifie elle-même, dans la base, que le compte est administrateur.
+
+import { supabase } from "@/lib/supabase";
+import type { Contenu, FicheClient, FiltresClients, ListeClients, ListeOffres, ListeSavoir, Reglage, ReglagesEtFormules, Vue } from "./admin";
+
+type Champs = Record<string, unknown>;
+
+async function appeler<T>(fonction: string, parametres?: Champs): Promise<T> {
+  const base = await supabase();
+  const { data, error } = await base.rpc(fonction, parametres);
+  if (error) throw error;
+  return data as T;
+}
+
+export async function estAdmin(): Promise<boolean> {
+  return (await appeler<boolean>("tv_est_admin")) === true;
+}
+
+export async function seConnecter(email: string, motDePasse: string): Promise<void> {
+  const base = await supabase();
+  const { error } = await base.auth.signInWithPassword({ email, password: motDePasse });
+  if (error) throw error;
+}
+
+export const lireVue = () => appeler<Vue>("tv_admin_vue");
+
+export function lireClients(f: FiltresClients, limite: number, decalage: number) {
+  return appeler<ListeClients>("tv_admin_clients", {
+    p_recherche: f.recherche,
+    p_depart: f.depart,
+    p_destination: f.destination,
+    p_projet: f.projet,
+    p_acces: f.acces,
+    p_sans_tel: f.sansTel,
+    p_limite: limite,
+    p_decalage: decalage,
+  });
+}
+
+/** Toutes les personnes qui passent les filtres, page après page (pour l'export). */
+export async function lireTousLesClients(f: FiltresClients): Promise<ListeClients["lignes"]> {
+  const tout: ListeClients["lignes"] = [];
+  for (let decalage = 0; decalage < 100000; decalage += 500) {
+    const page = await lireClients(f, 500, decalage);
+    tout.push(...(page.lignes ?? []));
+    if ((page.lignes ?? []).length < 500 || tout.length >= page.total) break;
+  }
+  return tout;
+}
+
+export const lireClient = (id: string) => appeler<FicheClient>("tv_admin_client", { p_user: id });
+
+export const noterRelance = (id: string, message: string) => appeler<{ id: string; cree_le: string }>("tv_admin_relance_noter", { p_user: id, p_message: message });
+
+export const lireReglages = () => appeler<ReglagesEtFormules>("tv_admin_reglages");
+
+export const modifierReglage = (cle: string, valeur: unknown) => appeler<Reglage>("tv_admin_reglage_modifier", { p_cle: cle, p_valeur: valeur });
+
+export const modifierFormule = (code: string, champs: Champs) => appeler<Champs>("tv_admin_formule_modifier", { p_code: code, p_champs: champs });
+
+export const lireContenu = () => appeler<Contenu>("tv_admin_contenu");
+
+export const lireParcours = (id: string) => appeler<Champs>("tv_admin_parcours", { p_id: id });
+
+export function lireOffres(f: { recherche: string; destination: string; etat: string }, limite: number, decalage: number) {
+  return appeler<ListeOffres>("tv_admin_offres", { p_recherche: f.recherche, p_destination: f.destination, p_etat: f.etat, p_limite: limite, p_decalage: decalage });
+}
+
+export const retirerOffre = (id: string, retirer: boolean) => appeler<{ id: string; retiree: boolean }>("tv_admin_offre_retirer", { p_id: id, p_retirer: retirer });
+
+export function lireSavoir(f: { recherche: string; type: string; destination: string; etat: string }, limite: number, decalage: number) {
+  return appeler<ListeSavoir>("tv_admin_savoir", { p_recherche: f.recherche, p_type: f.type, p_destination: f.destination, p_etat: f.etat, p_limite: limite, p_decalage: decalage });
+}
+
+export const modifierPhrase = (id: string, phrase: string) => appeler<{ id: string; texte: string; publie: boolean; change: boolean }>("tv_admin_savoir_modifier", { p_id: id, p_texte: phrase });
+
+export const retirerPhrase = (id: string, retirer: boolean) => appeler<{ id: string; publie: boolean }>("tv_admin_savoir_retirer", { p_id: id, p_retirer: retirer });
