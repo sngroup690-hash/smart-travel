@@ -1,0 +1,81 @@
+{
+  "pays": "GA",
+  "verifie_le": "2026-11-16",
+  "opportunites": [
+    {
+      "type": "emploi",
+      "titre": "Inscription au Pôle National de Promotion de l'Emploi (PNPE) : placement et accompagnement",
+      "organisme": "Pôle National de Promotion de l'Emploi (PNPE)",
+      "texte": "Le PNPE est le service public de l'emploi au Gabon. Créez votre compte de demandeur d'emploi : c'est la première étape pour accéder à ses programmes (placement en entreprise, renforcement des compétences, accompagnement). Les Gabonais de la diaspora peuvent aussi être accompagnés. Inscription en ligne ou dans une antenne du PNPE.",
+      "public": "Demandeurs d'emploi gabonais, sur le territoire et dans la diaspora",
+      "gratuit": null,
+      "lieu": "Tout le pays (antennes provinciales) et en ligne",
+      "etat": "permanent",
+      "periode": "",
+      "date_limite": null,
+      "url": "https://www.pnpe.ga/espace-demandeur.html",
+      "source": "https://www.pnpe.ga/",
+      "preuve": "« L'inscription au PNPE est la première étape de tous nos programmes »"
+    },
+    {
+      "type": "entrepreneuriat",
+      "titre": "PNPE Auto-emploi : concours de plan d'affaires, formation et financement (C'Bon 241)",
+      "organisme": "Pôle National de Promotion de l'Emploi (PNPE)",
+      "texte": "Pour créer votre activité, le parcours auto-emploi du PNPE commence par l'inscription, puis un concours de plan d'affaires avec formation, pré-incubation et financement des projets retenus. En juillet 2026, le PNPE a lancé « Auto-entrepreneurs C'Bon 241 » dans les neuf provinces. Les candidatures se déposent dans les antennes du PNPE.",
+      "public": "Demandeurs d'emploi inscrits au PNPE, porteurs d'un projet d'entreprise",
+      "gratuit": null,
+      "lieu": "Tout le pays (antennes provinciales et départementales du PNPE)",
+      "etat": "recurrent",
+      "periode": "",
+      "date_limite": null,
+      "url": "https://www.pnpe.ga/auto-emploi.html",
+      "source": "https://gabonmediatime.com/pnpe-le-projet-auto-entrepreneurs-cbon-241-pour-soutenir-lauto-emploi-des-jeunes/",
+      "preuve": "« a officiellement lancé, le vendredi 10 juillet 2026 à Libreville, le projet »"
+    },
+    {
+      "type": "formation",
+      "titre": "Concours d'entrée gratuit dans les centres publics de formation professionnelle (ANFEP)",
+      "organisme": "Agence Nationale de Formation et d'Enseignement Professionnels (ANFEP)",
+      "texte": "L'ANFEP gère 14 centres publics de formation professionnelle et 132 filières. L'entrée se fait par un concours national gratuit : fin du primaire pour le CAP, BEPC pour le BT, BAC pour le BTS. Le concours 2026-2027 s'est terminé le 10 novembre 2026 : abonnez-vous à la lettre d'information de l'ANFEP pour le prochain.",
+      "public": "Selon la filière : fin de cycle primaire (CAP), BEPC (BT), BAC (BTS)",
+      "gratuit": true,
+      "lieu": "Tout le pays (14 centres)",
+      "etat": "recurrent",
+      "periode": "Publié le 29/10/2026, date limite 10/11/2026 (session 2026-2027)",
+      "date_limite": null,
+      "url": "https://anfep.ga/comment-sinscrire/",
+      "source": "https://anfep.ga/examens-concours/",
+      "preuve": "« Concours terminé le : 10/11/2026 »"
+    },
+    {
+      "type": "bourse",
+      "titre": "Bourses d'études de l'État gabonais (ANBG)",
+      "organisme": "Agence Nationale des Bourses du Gabon (ANBG)",
+      "texte": "L'ANBG attribue les bourses de l'État aux élèves et étudiants gabonais qui remplissent les critères fixés par les textes. Pour 2026-2027, les offres ont été recentrées sur des filières jugées prioritaires pour l'emploi. Les démarches passent par la plateforme e-bourse, accessible depuis le site de l'ANBG : suivez ses communiqués officiels.",
+      "public": "Gabonais scolarisés remplissant les conditions et critères d'attribution",
+      "gratuit": null,
+      "lieu": "Tout le pays (études au Gabon ou à l'étranger)",
+      "etat": "recurrent",
+      "periode": "",
+      "date_limite": null,
+      "url": "https://www.anbg-ga.com/attribution-de-bourses/",
+      "source": "https://www.gabonreview.com/lanbg-adopte-un-plan-strategique-2026-2028-et-redefinit-ses-offres-de-bourses/",
+      "preuve": "« validation des offres de bourses pour l'année académique 2026-2027 »"
+    },
+    {
+      "type": "bourse",
+      "titre": "Bourses Yam'NA (Eramet Comilog et Setrag) pour étudier au Gabon",
+      "organisme": "Eramet Comilog et SETRAG",
+      "texte": "Bourses d'études pour des bacheliers gabonais de milieux modestes qui poursuivent leurs études supérieures au Gabon dans l'industrie, les métiers techniques ou les métiers verts, pour trois ans au maximum. L'édition 2026-2027 recevait les candidatures du 8 au 28 juillet 2026 : surveillez la prochaine édition.",
+      "public": "Bacheliers gabonais de moins de 25 ans, bac obtenu au premier tour, moyenne d'au moins 10,5/20 les deux dernières années, critères sociaux",
+      "gratuit": null,
+      "lieu": "Gabon",
+      "etat": "recurrent",
+      "periode": "Candidatures du 8 au 28 juillet 2026 (3e édition)",
+      "date_limite": null,
+      "url": "https://comilog.eramet.com/wp-content/uploads/sites/4/2026/07/2026-Comilog-Setrag-Bourses-YAMNA.pdf",
+      "source": "https://www.gabonreview.com/bourses-yamna-2026-eramet-comilog-et-la-setrag-misent-sur-les-competences-pour-faconner-lavenir-industriel-du-gabon/",
+      "preuve": "« Les candidatures seront ouvertes du 8 au 28 juillet 2026 »"
+    }
+  ]
+}

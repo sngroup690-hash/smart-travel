@@ -3,11 +3,12 @@
 // Contenu du site : parcours, démarches locales, offres d'emploi, conseils tirés des livres.
 
 import { useEffect, useState } from "react";
-import { BookOpen, Briefcase, MapPinned, Route } from "lucide-react";
+import { BookOpen, Briefcase, GraduationCap, MapPinned, Route } from "lucide-react";
 import { Puce } from "@/components/ui/base";
 import { lireContenu } from "@/lib/travel/admin-base";
 import { Attente, Refus, TitrePage, useChargement } from "./briques";
 import { ListeOffres } from "./ContenuOffres";
+import { ListeOpportunites } from "./ContenuOpportunites";
 import { ListeDemarches, ListeParcours } from "./ContenuParcours";
 import { ListeSavoir } from "./ContenuSavoir";
 
@@ -15,6 +16,8 @@ const ONGLETS = [
   { code: "parcours", nom: "Parcours", Icone: Route },
   { code: "demarches", nom: "Démarches", Icone: MapPinned },
   { code: "offres", nom: "Offres d'emploi", Icone: Briefcase },
+  // Emploi → « En attendant » : opportunités du pays de départ, nos formations en premier (session opportunités, 16/11).
+  { code: "opportunites", nom: "Opportunités", Icone: GraduationCap },
   { code: "conseils", nom: "Conseils des livres", Icone: BookOpen },
 ] as const;
 
@@ -65,6 +68,7 @@ export function Contenu() {
       {onglet === "parcours" && contenu ? <ListeParcours contenu={contenu} /> : null}
       {onglet === "demarches" && contenu ? <ListeDemarches contenu={contenu} /> : null}
       {onglet === "offres" ? <ListeOffres contenu={contenu} /> : null}
+      {onglet === "opportunites" ? <ListeOpportunites /> : null}
       {onglet === "conseils" ? <ListeSavoir contenu={contenu} /> : null}
     </div>
   );

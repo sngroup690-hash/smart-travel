@@ -11,9 +11,10 @@ import { lireCv, PAYS_AVEC_FORMATIONS } from "@/lib/travel/emploi";
 import { destination as trouverDestination } from "@/lib/travel/pays";
 import { useSession } from "../Session";
 import { Candidatures } from "./Candidatures";
+import { EnAttendant } from "./EnAttendant";
 import { Offres } from "./Offres";
 
-type Onglet = "offres" | "formations" | "candidatures" | "cv";
+type Onglet = "offres" | "attente" | "formations" | "candidatures" | "cv";
 
 export function EspaceEmploi() {
   const s = useSession();
@@ -25,11 +26,13 @@ export function EspaceEmploi() {
   // Un lien peut ouvrir directement un onglet : /emploi?onglet=cv
   useEffect(() => {
     const voulu = new URLSearchParams(window.location.search).get("onglet");
-    if (voulu === "cv" || voulu === "candidatures" || voulu === "formations" || voulu === "offres") setOnglet(voulu);
+    if (voulu === "cv" || voulu === "candidatures" || voulu === "formations" || voulu === "offres" || voulu === "attente") setOnglet(voulu);
   }, []);
 
   const onglets: { cle: Onglet; nom: string }[] = [
     { cle: "offres", nom: "Offres" },
+    // « Ce que je peux faire en attendant les offres » : opportunités du pays de départ, nos formations en premier (session opportunités, 16/11).
+    { cle: "attente", nom: "En attendant" },
     ...(formations ? [{ cle: "formations" as const, nom: "Formations" }] : []),
     { cle: "candidatures", nom: "Candidatures" },
     { cle: "cv", nom: "Mon CV" },
@@ -40,7 +43,7 @@ export function EspaceEmploi() {
       <div>
         <p className="text-petit text-ink-muted">{pays ? `Travailler · ${pays}` : "Votre recherche d'emploi"}</p>
         <h1 className="titre-lueur text-[26px]">Emploi</h1>
-        <p className="mt-1 text-petit text-ink-muted">Des offres réelles cherchées pour vous plusieurs fois par jour, le suivi de vos candidatures, et un CV à la forme attendue par le pays.</p>
+        <p className="mt-1 text-petit text-ink-muted">Des offres réelles cherchées pour vous plusieurs fois par jour, le suivi de vos candidatures, un CV à la forme attendue par le pays, et ce que vous pouvez faire chez vous en attendant.</p>
       </div>
 
       <div role="tablist" aria-label="Rubriques de l'espace emploi" className="flex flex-wrap gap-2">
@@ -52,6 +55,7 @@ export function EspaceEmploi() {
       </div>
 
       {onglet === "offres" ? <Offres genre="emploi" /> : null}
+      {onglet === "attente" ? <EnAttendant /> : null}
       {onglet === "formations" && formations ? <Offres genre="formation" /> : null}
       {onglet === "candidatures" ? <Candidatures /> : null}
       {onglet === "cv" ? <ResumeCv /> : null}

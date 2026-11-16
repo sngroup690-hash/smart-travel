@@ -1,0 +1,66 @@
+{
+  "pays": "ML",
+  "verifie_le": "2026-11-16",
+  "opportunites": [
+    {
+      "type": "emploi",
+      "titre": "EOJ Emploi : plateforme de l'APEJ (emplois, stages, formations, création d'entreprise)",
+      "organisme": "Agence pour la Promotion de l'Emploi des Jeunes (APEJ)",
+      "texte": "EOJ est la plateforme numérique de l'APEJ pour aider les jeunes Maliens à trouver un emploi. Créez un compte demandeur pour consulter les postes à pourvoir, les stages, les formations et les aides pour créer une entreprise. Les offres sont mises à jour en continu.",
+      "public": "Jeunes Maliens",
+      "gratuit": null,
+      "lieu": "En ligne",
+      "etat": "permanent",
+      "periode": "",
+      "date_limite": null,
+      "url": "https://www.eojmali.ml/",
+      "source": "https://www.eojmali.ml/",
+      "preuve": "« la plateforme numérique de l'APEJ » ; « © Copyright 2026 EOJ Emploi »"
+    },
+    {
+      "type": "stage",
+      "titre": "Stage de formation professionnelle de l'APEJ (contingents annuels)",
+      "organisme": "Agence pour la Promotion de l'Emploi des Jeunes (APEJ)",
+      "texte": "L'APEJ place de jeunes diplômés en stage de formation professionnelle pour les aider à entrer dans la vie active. Inscrivez-vous sur la plateforme EOJ de l'APEJ et suivez l'annonce du prochain contingent.",
+      "public": "Jeunes diplômés",
+      "gratuit": null,
+      "lieu": "Tout le pays",
+      "etat": "recurrent",
+      "periode": "14e contingent : cérémonie d'engagement en mars 2025",
+      "date_limite": null,
+      "url": "https://apej.ml/mecanisme/",
+      "source": "https://afrique.le360.ma/societe/mali-14e-contingent-de-lapej-se-former-pour-relever-les-defis-du-moment_AS7NR5Z2XNE57PVGEH4ZIFSZ3A/",
+      "preuve": "« ce sont 2.500 jeunes diplômés qui ont été retenus »"
+    },
+    {
+      "type": "concours",
+      "titre": "Concours directs de recrutement dans la fonction publique",
+      "organisme": "Ministère du Travail, de la Fonction publique et du Dialogue social",
+      "texte": "Le ministère publie sur son site officiel l'ouverture des concours directs de recrutement dans la fonction publique. Le dernier communiqué en ligne concerne l'année 2024. Surveillez la rubrique « Concours direct » pour la prochaine session et lisez bien les conditions (diplôme, âge, pièces).",
+      "public": "",
+      "gratuit": null,
+      "lieu": "Tout le pays",
+      "etat": "recurrent",
+      "periode": "",
+      "date_limite": null,
+      "url": "https://fonctionpublique.gouv.ml/concours-direct/",
+      "source": "https://fonctionpublique.gouv.ml/ouverture-des-concours-directs-de-recrutement-dans-la-fonction-publique-au-titre-de-lannee-2024/",
+      "preuve": "« Ouverture des concours directs de recrutement dans la Fonction Publique au titre de l'année 2024 »"
+    },
+    {
+      "type": "concours",
+      "titre": "Concours d'entrée à l'École nationale d'administration (ENA) du Mali",
+      "organisme": "École nationale d'administration (ENA) du Mali",
+      "texte": "L'ENA de Bamako organise un concours d'entrée pour son cycle de formation initiale, qui prépare aux métiers de l'administration. Le dernier concours publié sur son site est celui de l'année 2025 (présélection, puis épreuves par centre). Lisez la page des conditions d'accès et surveillez l'annonce du prochain concours.",
+      "public": "",
+      "gratuit": null,
+      "lieu": "Bamako",
+      "etat": "recurrent",
+      "periode": "Concours 2025",
+      "date_limite": null,
+      "url": "https://enamali.ml/concours-dentree/",
+      "source": "https://enamali.ml/concours-dentree/",
+      "preuve": "« CONCOURS D'ENTREE A L'ECOLE NATIONALE D'ADMINISTRATION AU TITRE DE L'ANNEE 2025 »"
+    }
+  ]
+}

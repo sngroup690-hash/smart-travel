@@ -1,0 +1,66 @@
+{
+  "pays": "BF",
+  "verifie_le": "2026-11-16",
+  "opportunites": [
+    {
+      "type": "formation",
+      "titre": "Orange Digital Center : numérique, métiers pratiques et incubation",
+      "organisme": "Orange Burkina Faso",
+      "texte": "L'Orange Digital Center propose aux jeunes l'École du code (intelligence artificielle, cybersécurité, développement), des formations pratiques (réparation de téléphones, installation de kits solaires), un espace de fabrication numérique et un espace d'incubation. Centres à Ouagadougou, Bobo-Dioulasso et, depuis juillet 2026, à l'Université Norbert Zongo de Koudougou. Renseignez-vous sur place.",
+      "public": "Jeunes, notamment les étudiants",
+      "gratuit": null,
+      "lieu": "Ouagadougou, Bobo-Dioulasso, Koudougou",
+      "etat": "permanent",
+      "periode": "",
+      "date_limite": null,
+      "url": "https://www.orange.bf/fr/orange-digital-center.html",
+      "source": "https://burkina24.com/2026/08/04/koudougou-orange-burkina-faso-inaugure-son-troisieme-orange-digital-center-a-luniversite-norbert-zongo/",
+      "preuve": "« Orange Burkina Faso inaugure son troisième Orange Digital Center à l'Université Norbert Zongo »"
+    },
+    {
+      "type": "formation",
+      "titre": "Programme de reconversion des diplômés du système universitaire (PRDSU)",
+      "organisme": "Burkina Suudu Bawdè (BSB), ministère de l'Enseignement secondaire et de la Formation professionnelle et technique",
+      "texte": "Ce programme forme des diplômés de l'université à un métier pratique : aviculture, pisciculture, maintenance TIC, communication digitale, arts culinaires, référent digital, boulangerie-pâtisserie ou transformation de tubercules. La 2e édition, lancée le 19 octobre 2026, vise 1 000 diplômés dans 13 régions. Les plans d'affaires sont soutenus par le FBDES.",
+      "public": "Diplômés du système universitaire",
+      "gratuit": null,
+      "lieu": "13 régions",
+      "etat": "recurrent",
+      "periode": "IIe édition lancée le 19 octobre 2026",
+      "date_limite": null,
+      "url": "https://www.sidwaya.info/2026/10/19/programme-de-reconversion-des-diplomes-du-systeme-universitaire-1000-beneficiaires-a-former/",
+      "source": "https://www.sidwaya.info/2026/10/19/programme-de-reconversion-des-diplomes-du-systeme-universitaire-1000-beneficiaires-a-former/",
+      "preuve": "« 1 000 diplômés du système universitaire, dans huit packs de métiers intégrés »"
+    },
+    {
+      "type": "formation",
+      "titre": "BenkadiBaara : formation de jeunes aux métiers verts",
+      "organisme": "LuxDev (agence luxembourgeoise de coopération), avec le soutien de l'Union européenne",
+      "texte": "Le projet BenkadiBaara vise à former 45 000 jeunes aux métiers verts et verdissants, avec un soutien renforcé pour les jeunes en situation de handicap, les personnes déplacées et les mères célibataires. Il couvre les régions du Kadiogo, Nando, Guiriko, Bankui et Sourou. Les formations passent par des centres partenaires : renseignez-vous auprès de LuxDev.",
+      "public": "Jeunes, avec une attention aux jeunes handicapés, déplacés et mères célibataires",
+      "gratuit": null,
+      "lieu": "Kadiogo, Nando, Guiriko, Bankui, Sourou",
+      "etat": "recurrent",
+      "periode": "Lancé le 7 octobre 2025",
+      "date_limite": null,
+      "url": "https://www.luxdev.lu/en/projects/benkadibaara-all-together-youth-employment",
+      "source": "https://www.eeas.europa.eu/delegations/burkina-faso/l%E2%80%99union-europ%C3%A9enne-soutient-la-formation-professionnelle-de-45-000-jeunes-au-burkina-faso_fr",
+      "preuve": "« L'Union européenne soutient la formation professionnelle de 45 000 jeunes au Burkina Faso »"
+    },
+    {
+      "type": "concours",
+      "titre": "Concours directs et professionnels de la fonction publique (plateforme e-concours)",
+      "organisme": "Ministère des Serviteurs du peuple (fonction publique)",
+      "texte": "Chaque année, l'État recrute par concours directs (du niveau CEP à la licence) et par concours professionnels. L'inscription se fait uniquement en ligne sur e-concours. Créez votre compte à l'avance et surveillez l'ouverture de la prochaine session.",
+      "public": "",
+      "gratuit": null,
+      "lieu": "Tout le pays (inscription en ligne)",
+      "etat": "recurrent",
+      "periode": "Session 2026 : inscriptions du 30 mars au 10 avril, puis du 11 mai au 11 juin 2026",
+      "date_limite": null,
+      "url": "https://www.econcours.gov.bf/",
+      "source": "https://fr.allafrica.com/stories/202605220422.html",
+      "preuve": "Inscriptions « du 11 mai au 11 juin 2026 sur www.econcours.gov.bf »"
+    }
+  ]
+}

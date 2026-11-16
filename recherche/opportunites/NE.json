@@ -1,0 +1,66 @@
+{
+  "pays": "NE",
+  "verifie_le": "2026-11-16",
+  "opportunites": [
+    {
+      "type": "emploi",
+      "titre": "ANPE Niger : offres d'emploi et de stage, programmes PAIJ et COSIVIP",
+      "organisme": "Agence Nationale pour la Promotion de l'Emploi (ANPE)",
+      "texte": "L'ANPE publie des offres d'emploi et de stage, à consulter sur son site ou dans ses agences et antennes. Son programme PAIJ aide les jeunes en difficulté d'insertion ou qui veulent entreprendre, et le dispositif COSIVIP accompagne ceux qui cherchent une première expérience professionnelle. Rendez-vous à l'agence la plus proche pour être accompagné.",
+      "public": "Jeunes primo-demandeurs d'emploi et jeunes en difficulté d'insertion",
+      "gratuit": null,
+      "lieu": "Tout le pays (agences et antennes)",
+      "etat": "permanent",
+      "periode": "",
+      "date_limite": null,
+      "url": "https://anpe-niger.ne/offres-demploi/",
+      "source": "https://anpe-niger.ne/",
+      "preuve": "« La date limite de dépôt de dossier est fixée au 15 novembre 2026 »"
+    },
+    {
+      "type": "stage",
+      "titre": "Kohar Aiki : plateforme nationale de stages et de premières expériences",
+      "organisme": "Gouvernement du Niger et PNUD (projet PAISE-J), plateforme développée par l'ANSI",
+      "texte": "Kohar Aiki met en relation les jeunes diplômés nigériens avec des employeurs publics et privés, pour une première expérience professionnelle (stages et volontariat avec l'ANVD et l'ANPE). Créez votre compte candidat sur la plateforme. La deuxième cohorte de stagiaires et de volontaires a été lancée en mai 2026.",
+      "public": "Jeunes diplômés nigériens",
+      "gratuit": null,
+      "lieu": "Tout le pays (en ligne)",
+      "etat": "permanent",
+      "periode": "",
+      "date_limite": null,
+      "url": "https://www.koharaiki.ne/",
+      "source": "https://www.undp.org/fr/node/585376",
+      "preuve": "« Lancement de la deuxième cohorte de jeunes stagiaires et volontaires de la plateforme Kohar Aiki »"
+    },
+    {
+      "type": "concours",
+      "titre": "Concours et recrutements de la fonction publique (MFPTE)",
+      "organisme": "Ministère de la Fonction publique, du Travail et de l'Emploi (MFPTE)",
+      "texte": "Le ministère publie sur son site les concours de recrutement direct (Économie et Finances, Pétrole, Santé…) et les grands recrutements de l'année, comme celui de 11 015 enseignants contractuels en 2026. Le ministère rappelle que les annonces officielles ne sont publiées que sur son site : consultez régulièrement la rubrique « Recrutements ».",
+      "public": "",
+      "gratuit": null,
+      "lieu": "Tout le pays",
+      "etat": "recurrent",
+      "periode": "",
+      "date_limite": null,
+      "url": "https://mfpte.gouv.ne/recrutements/",
+      "source": "https://mfpte.gouv.ne/recrutements/",
+      "preuve": "« Recrutement de 11015 Enseignants contractuels » (listes de présélection, septembre 2026)"
+    },
+    {
+      "type": "bourse",
+      "titre": "Bourses d'études au Maroc via l'ANAB",
+      "organisme": "Agence nigérienne des allocations et des bourses (ANAB)",
+      "texte": "Chaque année, l'ANAB sélectionne des étudiants nigériens pour des bourses offertes par le Maroc. Il fallait le baccalauréat 2025 ou 2026 avec mention et avoir entre 19 et 23 ans (master et doctorat possibles selon les conditions marocaines). Les candidatures en ligne de l'ANAB sont fermées pour le moment : surveillez le prochain appel.",
+      "public": "Bacheliers 2025 ou 2026 avec mention, âgés de 19 à 23 ans",
+      "gratuit": null,
+      "lieu": "Niamey (ANAB), études au Maroc",
+      "etat": "recurrent",
+      "periode": "Communiqué de l'ANAB du 20 mai 2026",
+      "date_limite": null,
+      "url": "https://www.anab.ne/",
+      "source": "https://en.yabiladi.com/articles/details/195188/morocco-grants-university-scholarships-nigerien.html",
+      "preuve": "« 200 scholarships to students from Niger for the 2026–2027 academic year »"
+    }
+  ]
+}

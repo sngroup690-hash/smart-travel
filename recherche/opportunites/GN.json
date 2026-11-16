@@ -1,0 +1,81 @@
+{
+  "pays": "GN",
+  "verifie_le": "2026-11-16",
+  "opportunites": [
+    {
+      "type": "formation",
+      "titre": "eFonij : formations, bootcamps et stages du FONIJ",
+      "organisme": "Fonds national pour l'insertion des jeunes (FONIJ), Ministère de la Jeunesse",
+      "texte": "La plateforme nationale eFonij publie des formations, des bootcamps (ex. transformation agroalimentaire), des stages et des opportunités pour les jeunes, avec mentorat et appui à vos projets. Créez votre compte : votre « Passeport Jeune FONIJ » est créé automatiquement. L'inscription est gratuite ; le coût éventuel d'une formation est indiqué dans sa description.",
+      "public": "Jeunes ; les bootcamps affichés visent les 18 à 35 ans sachant lire et écrire en français",
+      "gratuit": true,
+      "lieu": "Conakry et en ligne",
+      "etat": "permanent",
+      "periode": "",
+      "date_limite": null,
+      "url": "https://www.efonij.gn/",
+      "source": "https://www.efonij.gn/",
+      "preuve": "Le FONIJ recrute 25 jeunes pour le Programme NSIA Talent'Avenir"
+    },
+    {
+      "type": "emploi",
+      "titre": "S'inscrire comme demandeur d'emploi à l'AGUIPE-E",
+      "organisme": "Agence Guinéenne pour la Promotion de l'Emploi et de l'Entrepreneuriat (AGUIPE-E)",
+      "texte": "Créez votre compte en ligne pour consulter les offres d'emploi et de stage, gérer votre profil et accéder aux services d'orientation et de formation. Les demandeurs orientés par l'AGUIPE-E peuvent bénéficier de formations et d'offres ciblées.",
+      "public": "Demandeurs d'emploi",
+      "gratuit": null,
+      "lieu": "Tout le pays et en ligne",
+      "etat": "permanent",
+      "periode": "",
+      "date_limite": null,
+      "url": "https://www.aguipe.gov.gn/auth/sign-up",
+      "source": "https://www.aguipe.gov.gn/auth/sign-up",
+      "preuve": "Créez votre compte AGUIPE pour accéder aux services d'emploi, d'orientation et de formation."
+    },
+    {
+      "type": "concours",
+      "titre": "Plan présidentiel de recrutement 2026-2027 : concours de la fonction publique",
+      "organisme": "Ministère de la Modernisation de l'Administration et de la Fonction Publique (MMAFP)",
+      "texte": "Le ministère a publié un calendrier de concours jusqu'en 2027 (enseignants, santé, greffiers, magistrats, agents contractuels). Les inscriptions se font sur la plateforme officielle des concours. Les conditions et modalités sont communiquées au lancement de chaque opération : préparez votre dossier à l'avance.",
+      "public": "",
+      "gratuit": null,
+      "lieu": "Tout le pays",
+      "etat": "recurrent",
+      "periode": "Calendrier prévisionnel du ministère, relayé par la presse : prochaines inscriptions annoncées du 28 novembre au 28 décembre 2026 (à confirmer sur la plateforme officielle)",
+      "date_limite": null,
+      "url": "https://concours.gov.gn/",
+      "source": "https://guineenews.org/2026/09/19/guinee-le-calendrier-des-concours-dintegration-a-ladministration-publique-devoile/",
+      "preuve": "Les inscriptions auront lieu du 28 novembre au 28 décembre 2026"
+    },
+    {
+      "type": "formation",
+      "titre": "Formations professionnelles de l'ONFPP",
+      "organisme": "Office National de Formation et de Perfectionnement Professionnels (ONFPP)",
+      "texte": "Établissement public de formation professionnelle, l'ONFPP organise des sessions de formation et de perfectionnement et oriente les demandeurs d'emploi vers des filières qui recrutent. Des sessions sont lancées dans les régions au fil de l'année. Renseignez-vous auprès de l'ONFPP ou de son antenne la plus proche.",
+      "public": "Demandeurs d'emploi, travailleurs et entreprises",
+      "gratuit": null,
+      "lieu": "Conakry et antennes régionales",
+      "etat": "recurrent",
+      "periode": "",
+      "date_limite": null,
+      "url": "https://onfpp.gov.gn/",
+      "source": "https://guineenews.org/2026/06/16/boke-lonfpp-lance-une-formation-en-hsse-au-profit-de-25-jeunes/",
+      "preuve": "l'ONFPP lance une formation en HSSE au profit de 25 jeunes"
+    },
+    {
+      "type": "formation",
+      "titre": "ParcourSup Guinée : orientation des bacheliers dans le supérieur public",
+      "organisme": "Ministère de l'Enseignement Supérieur et de la Recherche Scientifique (MESRS)",
+      "texte": "Chaque année, les nouveaux bacheliers demandent leur orientation dans les institutions d'enseignement supérieur publiques sur la plateforme ParcourSup. Les bacheliers non orientés des sessions précédentes peuvent aussi postuler. Surveillez l'ouverture de la prochaine session sur le site.",
+      "public": "Bacheliers de l'année et bacheliers non orientés des deux sessions précédentes",
+      "gratuit": null,
+      "lieu": "En ligne",
+      "etat": "recurrent",
+      "periode": "Session 2026 : du 10 septembre au 24 septembre 2026 à 23h59 (close)",
+      "date_limite": null,
+      "url": "https://parcoursupguinee.org/",
+      "source": "https://parcoursupguinee.org/",
+      "preuve": "Lancement des orientations le Jeudi 10 Septembre 2026"
+    }
+  ]
+}

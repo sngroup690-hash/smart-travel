@@ -1,0 +1,36 @@
+{
+  "pays": "CF",
+  "verifie_le": "2026-11-16",
+  "opportunites": [
+    {
+      "type": "formation",
+      "titre": "Projet IPAJ : préformation et formation professionnelle des 18-30 ans à Bangui",
+      "organisme": "Institut Européen de Coopération et de Développement (IECD), cofinancé par l'AFD et l'Union européenne",
+      "texte": "L'Initiative Pour l'Autonomisation de la Jeunesse propose une préformation, une formation professionnelle dans des centres partenaires à Bangui et un appui à l'insertion et à l'entrepreneuriat, avec une attention particulière aux jeunes femmes. Le projet se poursuit jusqu'en décembre 2027 : renseignez-vous auprès de l'IECD à Bangui.",
+      "public": "Jeunes de 18 à 30 ans déscolarisés et jeunes inscrits dans les centres de formation appuyés par l'IECD",
+      "gratuit": null,
+      "lieu": "Bangui et sa périphérie",
+      "etat": "permanent",
+      "periode": "Jusqu'en décembre 2027",
+      "date_limite": null,
+      "url": "https://www.iecd.org/liecd-s-engage-aupres-de-la-jeunesse-centrafricaine/",
+      "source": "https://www.iecd.org/en/?p=30809",
+      "preuve": "« Le projet se poursuivra jusqu'en décembre 2027 » (traduit de l'anglais)"
+    },
+    {
+      "type": "formation",
+      "titre": "Formation par apprentissage avec l'ACFPE (projet PADA)",
+      "organisme": "Agence Centrafricaine pour la Formation Professionnelle et l'Emploi (ACFPE), avec l'appui de l'AFD",
+      "texte": "L'ACFPE propose des formations courtes par apprentissage en alternance pour les jeunes sans qualification ou peu qualifiés, avec l'appui de l'AFD (projet PADA). Elle met aussi en œuvre le projet I-COMPETE financé par la Banque mondiale (BTP, bois, agriculture). Présentez-vous à l'ACFPE pour connaître les prochaines sessions.",
+      "public": "Jeunes déscolarisés de niveau primaire, sans compétences ou peu qualifiés",
+      "gratuit": null,
+      "lieu": "Bangui, Bimbo, Begoua, Mbaïki, Berbérati, Bouar, Bossangoa",
+      "etat": "permanent",
+      "periode": "",
+      "date_limite": null,
+      "url": "https://www.afd.fr/fr/carte-des-projets/pada-appui-au-developpement-de-lapprentissage",
+      "source": "https://www.afd.fr/fr/carte-des-projets/pada-appui-au-developpement-de-lapprentissage",
+      "preuve": "Statut du projet sur la page AFD : « En cours »"
+    }
+  ]
+}

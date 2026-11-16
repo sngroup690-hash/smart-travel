@@ -1,0 +1,66 @@
+{
+  "pays": "CG",
+  "verifie_le": "2026-11-16",
+  "opportunites": [
+    {
+      "type": "bourse",
+      "titre": "Bourses de recherche du Centre d'Excellence d'Oyo (3e édition, 2026-2027)",
+      "organisme": "Centre d'Excellence d'Oyo pour les Énergies Renouvelables et l'Efficacité Énergétique (CEO)",
+      "texte": "Programme national de bourses de recherche en énergies renouvelables et efficacité énergétique pour les étudiants congolais en Master 2, post-Master ou doctorat dans une université publique. La bourse comprend une allocation mensuelle et l'hébergement au Centre. Candidature uniquement en ligne, avant le 25 novembre 2026.",
+      "public": "Étudiants congolais en Master (énergie, physique, chimie ou filière connexe), post-Master ou doctorat ; 28 ans maximum (Master 2, post-Master), 30 ans maximum (doctorat)",
+      "gratuit": null,
+      "lieu": "Oyo (Cuvette)",
+      "etat": "ouvert",
+      "periode": "Ouverture des candidatures : 22 octobre 2026 ; clôture des candidatures : 25 novembre 2026",
+      "date_limite": "2026-11-25",
+      "url": "https://ceo.cg/candidature-bourses-ceo-2025/",
+      "source": "https://ceo.cg/programme-de-bourses-de-recherche-ceo-2eme-edition-2025-2026/",
+      "preuve": "« Clôture des candidatures : 25 novembre 2026 »"
+    },
+    {
+      "type": "emploi",
+      "titre": "Inscription gratuite à l'Agence Congolaise Pour l'Emploi (ACPE) et offres d'emploi",
+      "organisme": "Agence Congolaise Pour l'Emploi (ACPE)",
+      "texte": "Créez gratuitement votre compte de demandeur d'emploi sur acpe.cg pour recevoir des offres adaptées à votre profil et postuler en ligne : emplois, stages professionnels, alternance, contrats d'apprentissage. L'ACPE porte aussi des dispositifs d'accompagnement vers l'emploi des jeunes, avec l'appui du projet Mosala.",
+      "public": "Demandeurs d'emploi, jeunes diplômés",
+      "gratuit": true,
+      "lieu": "Tout le pays (siège à Brazzaville) et en ligne",
+      "etat": "permanent",
+      "periode": "",
+      "date_limite": null,
+      "url": "https://www.acpe.cg/register",
+      "source": "https://www.acpe.cg/",
+      "preuve": "« Créez un compte gratuit » ; offres avec « Date limite (…) 04-12-2026 »"
+    },
+    {
+      "type": "formation",
+      "titre": "Formations financées par le FONEA, puis aide à l'insertion ou à la création d'entreprise",
+      "organisme": "Fonds National d'Appui à l'Employabilité et à l'Apprentissage (FONEA)",
+      "texte": "Le FONEA finance des formations qualifiantes (outils d'intelligence artificielle, perlage, autres métiers) puis aide à trouver un emploi ou à créer son entreprise. Candidatez en ligne sur l'espace membre ou dans l'agence FONEA de votre département : votre dossier est étudié, puis vous êtes orienté vers un organisme de formation.",
+      "public": "Citoyens congolais, à partir de 16 ans",
+      "gratuit": null,
+      "lieu": "Tout le pays (agences départementales) et en ligne",
+      "etat": "permanent",
+      "periode": "",
+      "date_limite": null,
+      "url": "https://espacemembre.fonea.cg/login",
+      "source": "https://www.fonea.cg/formations",
+      "preuve": "« mardi 20 octobre 2026 Lancement officiel de la formation de 500 jeunes aux outils IA »"
+    },
+    {
+      "type": "entrepreneuriat",
+      "titre": "Créer son entreprise avec l'ACPCE et le portail « Un jeune, une entreprise »",
+      "organisme": "Agence Congolaise pour la Création des Entreprises (ACPCE)",
+      "texte": "L'ACPCE est l'agence publique de création d'entreprises (entreprise individuelle, société, succursale), avec une procédure en ligne. Elle héberge aussi le portail « Un jeune, une entreprise » où les 18-40 ans porteurs de projet peuvent s'inscrire comme candidats. Vérifiez sur le portail si une session est ouverte.",
+      "public": "Porteurs de projets ; portail « Un jeune, une entreprise » : 18 à 40 ans",
+      "gratuit": null,
+      "lieu": "Tout le pays et en ligne",
+      "etat": "permanent",
+      "periode": "",
+      "date_limite": null,
+      "url": "https://monentreprise.acpce.cg/",
+      "source": "https://acpce.cg/",
+      "preuve": "« la QUATRIEME réunion du comité de direction de l'ACPCE du 21 AVRIL 2026 »"
+    }
+  ]
+}
