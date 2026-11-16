@@ -35,6 +35,9 @@ export function AdminAgences() {
   const { donnees, erreur, enCours, recharger } = useChargement<VueAdminAgences>(() => base().then((b) => b.lireAdminAgences()), "agences");
   const [filtreA, setFiltreA] = useState<FiltreAgences>("en_attente");
   const [filtreD, setFiltreD] = useState<FiltreDemandes>("toutes");
+  // Les messages restent visibles même quand la carte quitte le filtre (agence validée, demande confiée).
+  const [annonceA, setAnnonceA] = useState<string | null>(null);
+  const [annonceD, setAnnonceD] = useState<string | null>(null);
 
   const agences = useMemo(
     () => (donnees?.agences ?? []).filter((a) => (filtreA === "autres" ? a.statut === "refusee" || a.statut === "suspendue" : a.statut === filtreA)),
@@ -83,6 +86,7 @@ export function AdminAgences() {
                 </Puce>
               </div>
             </div>
+            {annonceA ? <Message ton="bon">{annonceA}</Message> : null}
             {agences.length === 0 ? (
               <Carte className="text-petit text-ink-muted">
                 {donnees.agences.length === 0 ? "Aucune agence inscrite pour le moment. Lien d'inscription à partager : travel.smartbookcm.com/agences" : "Aucune agence dans ce filtre."}
@@ -91,7 +95,7 @@ export function AdminAgences() {
               <ul className="flex flex-col gap-3">
                 {agences.map((a) => (
                   <li key={a.id}>
-                    <CarteAgence a={a} apres={recharger} />
+                    <CarteAgence a={a} apres={recharger} annoncer={setAnnonceA} />
                   </li>
                 ))}
               </ul>
@@ -115,13 +119,14 @@ export function AdminAgences() {
                 </Puce>
               </div>
             </div>
+            {annonceD ? <Message ton="bon">{annonceD}</Message> : null}
             {demandes.length === 0 ? (
               <Carte className="text-petit text-ink-muted">Aucune demande dans ce filtre.</Carte>
             ) : (
               <ul className="flex flex-col gap-3">
                 {demandes.map((d) => (
                   <li key={d.id}>
-                    <CarteDemandeAdmin d={d} validees={validees} apres={recharger} />
+                    <CarteDemandeAdmin d={d} validees={validees} apres={recharger} annoncer={setAnnonceD} />
                   </li>
                 ))}
               </ul>
@@ -198,7 +203,7 @@ function ReglagesCommission({ reglages, apres }: { reglages: Reglage[]; apres: (
   );
 }
 
-function CarteAgence({ a, apres }: { a: FicheAgence; apres: () => void }) {
+function CarteAgence({ a, apres, annoncer }: { a: FicheAgence; apres: () => void; annoncer: (texte: string) => void }) {
   const id = useId();
   const [motif, setMotif] = useState(a.motif);
   const [pourcentage, setPourcentage] = useState(String(a.commissionPourcent));
@@ -212,7 +217,8 @@ function CarteAgence({ a, apres }: { a: FicheAgence; apres: () => void }) {
     setEnCours(true);
     try {
       await action();
-      setAvis({ ton: "bon", texte });
+      setAvis(null);
+      annoncer(texte);
       apres();
     } catch (e) {
       setAvis({ ton: "refus", texte: messageAgences(e) });
@@ -324,7 +330,7 @@ function Ligne({ nom, valeur }: { nom: string; valeur: string }) {
   );
 }
 
-function CarteDemandeAdmin({ d, validees, apres }: { d: DemandeBillet; validees: FicheAgence[]; apres: () => void }) {
+function CarteDemandeAdmin({ d, validees, apres, annoncer }: { d: DemandeBillet; validees: FicheAgence[]; apres: () => void; annoncer: (texte: string) => void }) {
   const id = useId();
   const [choix, setChoix] = useState(d.agenceId ?? "");
   const [note, setNote] = useState(d.commissionNote ?? "");
@@ -338,7 +344,8 @@ function CarteDemandeAdmin({ d, validees, apres }: { d: DemandeBillet; validees:
     setEnCours(true);
     try {
       await action();
-      setAvis({ ton: "bon", texte });
+      setAvis(null);
+      annoncer(texte);
       apres();
     } catch (e) {
       setAvis({ ton: "refus", texte: messageAgences(e) });

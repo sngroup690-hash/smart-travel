@@ -32,33 +32,36 @@ export function DemandeBillet({ destinationDepart }: { destinationDepart: string
   const id = useId();
   const session = useSession();
   const r = session.reponses;
-  const destInitiale = DESTINATIONS_BILLET.find((d) => d.code === (destinationDepart ?? r.destination ?? ""))?.code ?? "";
+
+  // Préremplissage avec ce que le site sait de la personne (profil d'abord, puis compte). Ces informations
+  // arrivent l'une après l'autre : tant que la personne n'a pas touché un champ, il suit la meilleure valeur connue.
+  const [saisi, setSaisi] = useState<Partial<Record<"destination" | "villeArrivee" | "paysDepart" | "villeDepart" | "nom" | "telephone" | "email", string>>>({});
+  const saisir = (cle: keyof typeof saisi) => (valeur: string) => setSaisi((s) => ({ ...s, [cle]: valeur }));
+  const destParDefaut = DESTINATIONS_BILLET.find((d) => d.code === (destinationDepart ?? r.destination ?? ""))?.code ?? "";
+  const destination = saisi.destination ?? destParDefaut;
+  const villeArrivee = saisi.villeArrivee ?? DESTINATIONS_BILLET.find((d) => d.code === destination)?.ville ?? "";
+  const paysDepart = saisi.paysDepart ?? (r.paysDepart && PAYS_AGENCES.some((p) => p.code === r.paysDepart) ? r.paysDepart : "CM");
+  const villeDepart = saisi.villeDepart ?? r.villeDepart ?? "";
+  const nom = saisi.nom ?? (session.nom || session.nomCompte || "");
+  const telephone = saisi.telephone ?? (session.telephone || session.telephoneCompte || "");
+  const email = saisi.email ?? session.email ?? "";
 
   const [agences, setAgences] = useState<AgencePublique[] | null>(null);
-  const [destination, setDestination] = useState(destInitiale);
   const [autreDestination, setAutreDestination] = useState("");
-  const [villeArrivee, setVilleArrivee] = useState(DESTINATIONS_BILLET.find((d) => d.code === destInitiale)?.ville ?? "");
-  const [paysDepart, setPaysDepart] = useState(r.paysDepart && PAYS_AGENCES.some((p) => p.code === r.paysDepart) ? r.paysDepart : "CM");
-  const [villeDepart, setVilleDepart] = useState(r.villeDepart ?? "");
   const [dateDepart, setDateDepart] = useState("");
   const [dateRetour, setDateRetour] = useState("");
   const [passagers, setPassagers] = useState(1);
-  const [nom, setNom] = useState("");
-  const [telephone, setTelephone] = useState("");
-  const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
   const [agence, setAgence] = useState<string>("");
   const [enCours, setEnCours] = useState(false);
   const [erreur, setErreur] = useState("");
   const [resultat, setResultat] = useState<Resultat | null>(null);
-
-  // Préremplissage avec ce que le site sait déjà de la personne (réponses, compte).
-  useEffect(() => {
-    setNom((v) => v || session.nom || session.nomCompte);
-    setTelephone((v) => v || session.telephone || session.telephoneCompte);
-    setEmail((v) => v || session.email || "");
-    if (r.villeDepart) setVilleDepart((v) => v || r.villeDepart || "");
-  }, [session.nom, session.nomCompte, session.telephone, session.telephoneCompte, session.email, r.villeDepart]);
+  const setPaysDepart = saisir("paysDepart");
+  const setVilleDepart = saisir("villeDepart");
+  const setVilleArrivee = saisir("villeArrivee");
+  const setNom = saisir("nom");
+  const setTelephone = saisir("telephone");
+  const setEmail = saisir("email");
 
   useEffect(() => {
     import("@/lib/travel/agences-base")
@@ -73,9 +76,8 @@ export function DemandeBillet({ destinationDepart }: { destinationDepart: string
   const proches = triees.filter((a) => a.pays === paysDepart);
 
   function choisirDestination(code: string) {
-    setDestination(code);
-    const d = DESTINATIONS_BILLET.find((x) => x.code === code);
-    setVilleArrivee(d ? d.ville : "");
+    // La ville d'arrivée suit le pays choisi.
+    setSaisi((s) => ({ ...s, destination: code, villeArrivee: DESTINATIONS_BILLET.find((x) => x.code === code)?.ville ?? "" }));
   }
 
   async function envoyer(e: React.FormEvent) {

@@ -406,15 +406,16 @@ try {
 
   // 8. Les liens posés là où le site parle de vols (pages rendues par le serveur, vraies données).
   await poserSession(false);
-  await ouvrir("/destinations/canada");
+  await ouvrir("/destinations/ca");
+  await attendre(1500);
   const lienPays = await evaluer(`[...document.querySelectorAll("a")].some((a) => a.getAttribute("href") === "/billet?destination=CA")`);
+  const lienPied = await evaluer(`[...document.querySelectorAll("footer a")].some((a) => a.getAttribute("href") === "/agences")`);
   noter(lienPays === true, "page du Canada : lien « Acheter mon billet auprès d'une agence partenaire »");
+  noter(lienPied === true, "pied des pages publiques : lien « Agences de voyage : devenez partenaire »");
   await ouvrir("/");
   await attendre(3000);
   const lienAccueil = await evaluer(`[...document.querySelectorAll("a")].filter((a) => (a.getAttribute("href") ?? "").startsWith("/billet")).length`);
-  const lienPied = await evaluer(`[...document.querySelectorAll("a")].some((a) => a.getAttribute("href") === "/agences")`);
-  noter(lienAccueil >= 1, `accueil : ${lienAccueil} lien(s) vers l'achat du billet (simulation de départ, tableau des pays)`);
-  noter(lienPied === true || (await evaluer(`location.pathname`)) !== "/", "accueil ou pied de page : lien vers la page des agences");
+  noter(lienAccueil >= 2, `accueil : ${lienAccueil} liens vers l'achat du billet (simulation de départ, tableau des pays)`);
 
   // 9. Ordinateur : la page des agences et l'admin restent nets en grand.
   largeurEcran = 1280;
