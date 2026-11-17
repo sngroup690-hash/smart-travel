@@ -34,6 +34,7 @@ import {
 import { lireClient, lireReglages, noterRelance } from "@/lib/travel/admin-base";
 import { ecrire } from "@/lib/travel/devises";
 import { DIPLOMES, SITUATIONS } from "@/lib/travel/pays";
+import { DonnerAcces } from "./DonnerAcces";
 import { Attente, BadgeAcces, BlocIllisible, Etiquette, Message, Refus, useChargement } from "./briques";
 
 function Ligne({ nom, valeur }: { nom: string; valeur: React.ReactNode }) {
@@ -234,6 +235,8 @@ export function FicheClient({ id }: { id: string }) {
       {illisibles.map(([nom, b]) => (
         <BlocIllisible key={nom} nom={nom} message={b.erreur} />
       ))}
+
+      {email ? <DonnerAcces emailFixe={email} surDonne={recharger} /> : null}
 
       <div className="grid grid-cols-1 items-start gap-4 lg:grid-cols-2">
         <div className="flex flex-col gap-4">

@@ -386,10 +386,10 @@ export function Questionnaire({ modification = false }: { modification?: boolean
           </Bouton>
         )}
       </div>
-      {etape === 4 && !s.userId ? <p className="mt-2 text-center text-mention text-ink-muted">Votre nom et votre e-mail suffisent. Votre compte sert aussi sur Smart Book.</p> : null}
+      {etape === 4 && !s.userId ? <p className="mt-2 text-center text-mention text-ink-muted">Votre nom, votre e-mail et votre numéro WhatsApp suffisent. Votre compte sert aussi sur Smart Book.</p> : null}
 
       {/* Tunnel du 16/11/2026 : nom + e-mail, compte créé tout seul, puis le groupe WhatsApp. */}
-      <Feuille ouverte={connexion} surFermeture={() => setConnexion(false)} titre="Gardez votre plan" description="Votre nom et votre e-mail suffisent : votre espace s'ouvre tout de suite. Un seul compte pour tous les Smart.">
+      <Feuille ouverte={connexion} surFermeture={() => setConnexion(false)} titre="Gardez votre plan" description="Votre nom, votre e-mail et votre numéro WhatsApp suffisent : votre espace s'ouvre tout de suite. Un seul compte pour tous les Smart.">
         <EntreeRapide
           bouton="Ouvrir mon plan"
           surEntree={(nouveau) => {

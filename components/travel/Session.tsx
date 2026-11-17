@@ -4,7 +4,7 @@
 // Avant la création du compte, les réponses restent dans le téléphone ; ensuite elles sont dans la base.
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
-import { contactSuffisant, nomPropre } from "@/lib/travel/contact";
+import { contactSuffisant, garderNumeroEnAttente, nomPropre, numeroEnAttente } from "@/lib/travel/contact";
 import { TAUX_FIXES, versEuro, type Taux } from "@/lib/travel/devises";
 import { reponsesCompletes } from "@/lib/travel/faisabilite";
 import type { MonAbonnement } from "@/lib/travel/paiement";
@@ -49,7 +49,8 @@ type Etat = {
 /** Nom et numéro rangés dans le compte SMART à sa création. */
 function contactDuCompte(meta: Record<string, unknown> | undefined): { nom: string; telephone: string } {
   const lire = (v: unknown) => (typeof v === "string" ? v.trim() : "");
-  return { nom: lire(meta?.nom) || lire(meta?.full_name) || lire(meta?.name), telephone: lire(meta?.telephone) };
+  // Compte tout neuf : le numéro tapé dans le formulaire d'entrée arrive dans le compte juste après l'ouverture.
+  return { nom: lire(meta?.nom) || lire(meta?.full_name) || lire(meta?.name), telephone: lire(meta?.telephone) || (meta ? numeroEnAttente() : "") };
 }
 
 const Contexte = createContext<Etat | null>(null);
@@ -138,6 +139,7 @@ export function FournisseurSession({ children }: { children: React.ReactNode }) 
           setUserId(session?.user.id ?? null);
           setEmail(session?.user.email ?? null);
           if (!session) {
+            garderNumeroEnAttente("");
             setProfilEnLigne(false);
             setEssaiFin(null);
             setAbonnementFin(null);
@@ -169,8 +171,8 @@ export function FournisseurSession({ children }: { children: React.ReactNode }) 
         const { lireProfil, enregistrerProfil } = await import("@/lib/travel/base");
         let profil = await lireProfil(userId);
         if (!profil && reponsesCompletes(reponsesRef.current)) {
-          // Le profil se crée avec le nom donné à l'entrée (le numéro WhatsApp est facultatif depuis le 16/11/2026) ;
-          // sans nom, la fenêtre « Comment vous joindre ? » le demande (voir Garde).
+          // Le profil se crée avec le nom et le numéro WhatsApp donnés à l'entrée (obligatoires depuis le 17/11/2026) ;
+          // s'il en manque un, la fenêtre « Comment vous joindre ? » le demande (voir Garde).
           const c = compteRef.current;
           if (contactSuffisant(c.nom, c.telephone)) {
             const r = reponsesRef.current;
@@ -226,7 +228,7 @@ export function FournisseurSession({ children }: { children: React.ReactNode }) 
           await enregistrerProfil(userId, r, capitalEur, true);
           return null;
         }
-        // Premier enregistrement : il faut le nom (numéro facultatif). S'il manque, les réponses restent dans le
+        // Premier enregistrement : il faut le nom et le numéro WhatsApp. S'il en manque un, les réponses restent dans le
         // téléphone et la fenêtre « Comment vous joindre ? » les demande avant de créer le profil.
         const c = compteRef.current;
         if (!contactSuffisant(c.nom, c.telephone)) {

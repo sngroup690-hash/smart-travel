@@ -109,12 +109,22 @@ export function decouperNumero(numero: string | null | undefined, paysParDefaut 
 }
 
 /**
- * Vrai si la fiche suffit pour ouvrir l'espace (tunnel du 16/11/2026 : nom + e-mail) : un nom valide, et le
- * numéro WhatsApp seulement s'il a été donné (alors au format international). Le numéro reste facultatif.
+ * Vrai si la fiche suffit pour ouvrir l'espace : un nom valide ET un numéro WhatsApp au format international.
+ * Le numéro est de nouveau OBLIGATOIRE (demande de Frank, 17/11/2026) : sans lui, la fenêtre
+ * « Comment vous joindre ? » le demande avant d'entrer.
  */
 export function contactSuffisant(nom: string | null | undefined, telephone: string | null | undefined): boolean {
-  const numero = String(telephone ?? "").trim();
-  return nomValide(nom ?? "") && (numero === "" || NUMERO_INTERNATIONAL.test(numero));
+  return nomValide(nom ?? "") && NUMERO_INTERNATIONAL.test(String(telephone ?? "").trim());
+}
+
+// Numéro donné dans le formulaire d'entrée, gardé le temps que le compte tout neuf le reçoive : la session
+// s'ouvre une fraction de seconde avant que le numéro soit rangé dans le compte.
+let enAttente = "";
+export function garderNumeroEnAttente(numero: string): void {
+  enAttente = NUMERO_INTERNATIONAL.test(numero) ? numero : "";
+}
+export function numeroEnAttente(): string {
+  return enAttente;
 }
 
 /** Vrai si la fiche est complète : un nom et un numéro au format international. */

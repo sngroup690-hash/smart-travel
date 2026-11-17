@@ -76,3 +76,7 @@ export function lireSavoir(f: { recherche: string; type: string; destination: st
 export const modifierPhrase = (id: string, phrase: string) => appeler<{ id: string; texte: string; publie: boolean; change: boolean }>("tv_admin_savoir_modifier", { p_id: id, p_texte: phrase });
 
 export const retirerPhrase = (id: string, retirer: boolean) => appeler<{ id: string; publie: boolean }>("tv_admin_savoir_retirer", { p_id: id, p_retirer: retirer });
+
+/** Donne l'accès sans paiement au compte de cet e-mail (niveau 1 = Essentiel, 2 = Complet). */
+export const donnerAcces = (email: string, niveau: number, jours: number) =>
+  appeler<{ formule: string; niveau: number; jours: number; fin: string | null; complet_fin: string | null; profil: boolean }>("tv_admin_acces_donner", { p_email: email, p_niveau: niveau, p_jours: jours });

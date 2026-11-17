@@ -5,9 +5,10 @@
 // gratuit s'annonce une fois dans la plateforme.
 // Un e-mail qui a déjà un compte Smart reçoit un code à 6 chiffres (ou la personne tape son mot de passe).
 
-import { useId, useState } from "react";
+import { useEffect, useId, useState } from "react";
 import { ArrowRight, Loader2 } from "lucide-react";
 import { Bouton } from "@/components/ui/base";
+import { INDICATIFS, indicatifDe, numeroWhatsApp } from "@/lib/travel/contact";
 import { entrerAvecNomEtEmail, envoyerCode, verifierCode, EMAIL_VALIDE, nomAccepte } from "@/lib/travel/entree";
 import { FormulaireConnexion } from "./FormulaireConnexion";
 import { inscriptionPixel } from "@/lib/travel/pixel";
@@ -22,7 +23,10 @@ export function EntreeRapide({
   bouton = "Accéder à la plateforme",
   sombre = false,
   suiviPub = true,
+  avecNumero = true,
 }: {
+  /** Numéro WhatsApp obligatoire (demande de Frank, 17/11/2026). Faux pour les agences : leur fiche le demande. */
+  avecNumero?: boolean;
   /** Appelé quand la session est ouverte ; « nouveau » est vrai si le compte vient d'être créé. */
   surEntree: (nouveau: boolean) => void;
   bouton?: string;
@@ -36,7 +40,15 @@ export function EntreeRapide({
   const [nom, setNom] = useState("");
   const [email, setEmail] = useState("");
   const [code, setCode] = useState("");
+  const [pays, setPays] = useState("CM");
+  const [numero, setNumero] = useState("");
   const [enCours, setEnCours] = useState(false);
+
+  // L'indicatif proposé est celui du pays du visiteur (témoin posé par le tunnel), sinon le Cameroun.
+  useEffect(() => {
+    const vu = /(?:^|;\s*)tv_pays_visiteur=([A-Za-z]{2})/.exec(document.cookie)?.[1]?.toUpperCase();
+    if (vu && INDICATIFS.some((p) => p.code === vu)) setPays(vu);
+  }, []);
   const [erreur, setErreur] = useState("");
   const [info, setInfo] = useState("");
   const etiquette = sombre ? "text-on-band" : "text-ink";
@@ -48,8 +60,14 @@ export function EntreeRapide({
     setErreur("");
     if (!nomAccepte(nom)) return setErreur("Écrivez votre nom.");
     if (!EMAIL_VALIDE.test(email.trim())) return setErreur("Écrivez une adresse e-mail valide.");
+    let telephone = "";
+    if (avecNumero) {
+      const lu = numeroWhatsApp(pays, numero);
+      if (lu.erreur !== null) return setErreur(lu.erreur);
+      telephone = lu.numero;
+    }
     setEnCours(true);
-    const r = await entrerAvecNomEtEmail(nom, email);
+    const r = await entrerAvecNomEtEmail(nom, email, telephone);
     setEnCours(false);
     if (r.etat === "entre") {
       if (suiviPub) inscriptionPixel();
@@ -200,6 +218,46 @@ export function EntreeRapide({
           className={CHAMP}
         />
       </div>
+      {avecNumero ? (
+        <div>
+          <label htmlFor={`${id}-numero`} className={`mb-1 block text-petit font-medium ${etiquette}`}>
+            Votre numéro WhatsApp
+          </label>
+          <div className="flex items-stretch gap-2">
+            <select
+              aria-label="Pays de votre numéro WhatsApp"
+              value={pays}
+              onChange={(e) => {
+                setPays(e.target.value);
+                setErreur("");
+              }}
+              className={`${CHAMP} montant !w-[104px] shrink-0 !px-2`}
+            >
+              {INDICATIFS.map((p) => (
+                <option key={p.code} value={p.code}>
+                  +{p.indicatif} {p.nom}
+                </option>
+              ))}
+            </select>
+            <input
+              id={`${id}-numero`}
+              data-entree-numero
+              type="tel"
+              inputMode="tel"
+              autoComplete="tel-national"
+              enterKeyHint="go"
+              maxLength={24}
+              value={numero}
+              onChange={(e) => {
+                setNumero(e.target.value);
+                setErreur("");
+              }}
+              placeholder={indicatifDe(pays).code === "CM" ? "6 77 12 34 56" : "Votre numéro"}
+              className={`${CHAMP} min-w-0 flex-1`}
+            />
+          </div>
+        </div>
+      ) : null}
       {alerte}
       <Bouton type="submit" disabled={enCours} className="min-h-[56px] w-full text-[17px]">
         {enCours ? <Loader2 aria-hidden size={20} className="animate-spin" /> : null}

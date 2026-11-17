@@ -86,7 +86,7 @@ export function EspaceAgence() {
               <h1 className="titre-lueur text-[24px]">Mon espace agence</h1>
               <p className="text-petit text-ink-muted">Entrez le nom du responsable et l&apos;adresse e-mail de votre agence, celle de votre inscription.</p>
             </div>
-            <EntreeRapide bouton="Ouvrir mon espace" surEntree={() => undefined} />
+            <EntreeRapide bouton="Ouvrir mon espace" surEntree={() => undefined} avecNumero={false} />
             <p className="text-mention text-ink-muted">
               Pas encore inscrite ?{" "}
               <Link href="/agences#inscription" className="font-semibold text-green-700 underline">

@@ -144,7 +144,7 @@ export function Garde({ children }: { children: React.ReactNode }) {
         <div className="flex flex-col items-center gap-3 text-center">
           <Logo taille={56} />
           <h1 className="titre-lueur text-[24px]">Accédez à votre plan</h1>
-          <p className="text-petit text-ink-muted">Votre nom et votre e-mail suffisent pour ouvrir votre espace {NOM}.</p>
+          <p className="text-petit text-ink-muted">Votre nom, votre e-mail et votre numéro WhatsApp suffisent pour ouvrir votre espace {NOM}.</p>
         </div>
         <Carte>
           <EntreeRapide surEntree={(nouveau) => (nouveau ? routeur.push("/inscription/groupe") : undefined)} />

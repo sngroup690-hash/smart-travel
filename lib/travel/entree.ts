@@ -4,6 +4,7 @@
 // ouvert sans preuve : on envoie alors un code à 6 chiffres par e-mail (ou la personne tape son mot de passe).
 
 import { supabase, messageErreur } from "../supabase";
+import { garderNumeroEnAttente } from "./contact";
 
 export const EMAIL_VALIDE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -19,7 +20,8 @@ export function nomAccepte(brut: string): boolean {
   return nomSaisi(brut).replace(/[^\p{L}]/gu, "").length >= 2;
 }
 
-export async function entrerAvecNomEtEmail(nomBrut: string, emailBrut: string): Promise<Entree> {
+/** `telephone` : numéro WhatsApp déjà contrôlé (« +237677123456 »), rangé dans le compte dès sa création. */
+export async function entrerAvecNomEtEmail(nomBrut: string, emailBrut: string, telephone = ""): Promise<Entree> {
   const nom = nomSaisi(nomBrut);
   const email = emailBrut.trim().toLowerCase();
   if (!nomAccepte(nom)) return { etat: "erreur", message: "Écrivez votre nom." };
@@ -37,8 +39,11 @@ export async function entrerAvecNomEtEmail(nomBrut: string, emailBrut: string): 
     if (d.existe) return { etat: "existe" };
     if (!r.ok || !d.jeton) return { etat: "erreur", message: d.erreur || "Une erreur est survenue. Réessayez." };
     const base = await supabase();
+    garderNumeroEnAttente(telephone);
     const { error } = await base.auth.verifyOtp({ token_hash: d.jeton, type: "magiclink" });
     if (error) throw error;
+    // Le numéro est aussi rangé dans le compte, pour les prochaines visites et les autres téléphones.
+    if (telephone) await base.auth.updateUser({ data: { telephone } }).catch(() => undefined);
     return { etat: "entre" };
   } catch (e) {
     return { etat: "erreur", message: messageErreur(e) };

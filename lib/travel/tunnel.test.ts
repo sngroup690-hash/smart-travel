@@ -4,9 +4,9 @@ import { EMAIL_VALIDE, nomAccepte, nomSaisi } from "./entree";
 import { cleAnnonce, joursAvant } from "./tunnel";
 
 describe("tunnel d'entrée (16/11/2026)", () => {
-  it("le nom suffit, le numéro WhatsApp est facultatif mais vérifié s'il est donné", () => {
-    expect(contactSuffisant("Awa Diallo", "")).toBe(true);
-    expect(contactSuffisant("Awa Diallo", null)).toBe(true);
+  it("le nom et le numéro WhatsApp sont obligatoires (17/11/2026)", () => {
+    expect(contactSuffisant("Awa Diallo", "")).toBe(false);
+    expect(contactSuffisant("Awa Diallo", null)).toBe(false);
     expect(contactSuffisant("Awa Diallo", "+237677123456")).toBe(true);
     expect(contactSuffisant("Awa Diallo", "677123456")).toBe(false);
     expect(contactSuffisant("", "+237677123456")).toBe(false);

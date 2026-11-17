@@ -30,6 +30,7 @@ import {
 } from "@/lib/travel/admin";
 import { lireClients, lireReglages, lireTousLesClients, noterRelance } from "@/lib/travel/admin-base";
 import { DESTINATIONS, PAYS_DEPART, PROJETS } from "@/lib/travel/pays";
+import { DonnerAcces } from "./DonnerAcces";
 import { Attente, BadgeAcces, Choix, Message, Pages, Recherche, Refus, TitrePage, useChargement } from "./briques";
 
 const PAR_PAGE = 50;
@@ -154,6 +155,8 @@ export function Clients() {
           </Bouton>
         }
       />
+
+      <DonnerAcces surDonne={recharger} />
 
       <Carte className="flex flex-col gap-3">
         <Recherche nom="Chercher une personne" exemple="Nom, e-mail, numéro ou ville" valeur={filtres.recherche} changer={(v) => changer({ recherche: v })} />

@@ -380,7 +380,7 @@ export default async function PageAccueil() {
         <Link href="/inscription" className={`bouton-vert inline-flex min-h-[54px] items-center justify-center gap-2 rounded-champ px-6 text-[16px] font-semibold ${css.pouls}`}>
           Accéder à la plateforme <ArrowRight aria-hidden size={18} />
         </Link>
-        <p className="text-petit text-ink-muted">Votre nom et votre e-mail suffisent. Votre compte sert aussi sur Smart Book.</p>
+        <p className="text-petit text-ink-muted">Votre nom, votre e-mail et votre numéro WhatsApp suffisent. Votre compte sert aussi sur Smart Book.</p>
       </Reveler>
 
       <footer className="mt-10 flex flex-col gap-1 border-t border-line pt-6 text-mention text-ink-muted">
