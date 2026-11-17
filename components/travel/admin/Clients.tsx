@@ -47,6 +47,9 @@ function telecharger(nom: string, contenu: string) {
 }
 
 function Trajet({ c }: { c: ClientLigne }) {
+  if (c.questionnaire === false) {
+    return <span className="block min-w-0 truncate text-mention text-ink-muted">Inscrit · questionnaire pas encore rempli</span>;
+  }
   return (
     <span className="block min-w-0">
       <span className="block truncate text-ink">

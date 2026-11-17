@@ -21,7 +21,7 @@ function Tuiles({ v }: { v: Vue }) {
           titre="Inscrits"
           Icone={Users}
           valeur={entier(inscrits.total)}
-          detail={`${inscrits.aujourdhui > 0 ? `+${entier(inscrits.aujourdhui)} aujourd'hui · ` : ""}${pluriel(inscrits.sept_jours, "nouveau", "nouveaux")} en 7 jours`}
+          detail={`${inscrits.aujourdhui > 0 ? `+${entier(inscrits.aujourdhui)} aujourd'hui · ` : ""}${pluriel(inscrits.sept_jours, "nouveau", "nouveaux")} en 7 jours${typeof inscrits.questionnaire === "number" ? ` · ${entier(inscrits.questionnaire)} avec questionnaire` : ""}`}
         />
       )}
       {enErreur(acces) || !acces ? null : (

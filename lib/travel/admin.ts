@@ -16,7 +16,7 @@ export function enErreur<T>(bloc: Bloc<T> | null | undefined): bloc is { erreur:
 export type LigneCompte = { code: string; nom?: string; n: number };
 
 export type Vue = {
-  inscrits?: Bloc<{ total: number; aujourdhui: number; sept_jours: number; trente_jours: number; sans_telephone: number }>;
+  inscrits?: Bloc<{ total: number; aujourdhui: number; sept_jours: number; trente_jours: number; sans_telephone: number; questionnaire?: number }>;
   par_jour?: Bloc<{ jour: string; n: number }[]>;
   acces?: Bloc<{ essai: number; actif: number; expire: number; essais_fin_proche: number }>;
   abonnes?: Bloc<LigneCompte[]>;
@@ -37,10 +37,13 @@ export type ClientLigne = {
   email: string | null;
   telephone: string;
   telephone_compte: string;
-  pays_depart: string;
+  /** Vides (null) tant que la personne n'a pas rempli le questionnaire. */
+  pays_depart: string | null;
   ville_depart: string;
-  destination: string;
-  projet: string;
+  destination: string | null;
+  projet: string | null;
+  /** Faux : compte créé (nom, e-mail, numéro) mais questionnaire pas encore rempli. */
+  questionnaire?: boolean;
   acces: AccesAdmin;
   essai_fin: string | null;
   abonnement_fin: string | null;
