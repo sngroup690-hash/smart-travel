@@ -20,6 +20,24 @@ export function nomAccepte(brut: string): boolean {
   return nomSaisi(brut).replace(/[^\p{L}]/gu, "").length >= 2;
 }
 
+// Dernier e-mail entré sur ce téléphone : le bouton « Continuer avec … » évite de tout retaper (Frank, 18/11/2026).
+const CLE_DERNIER_EMAIL = "tv-dernier-email";
+export function dernierEmail(): string {
+  try {
+    const e = window.localStorage.getItem(CLE_DERNIER_EMAIL) ?? "";
+    return EMAIL_VALIDE.test(e) ? e : "";
+  } catch {
+    return "";
+  }
+}
+function retenirEmail(e: string) {
+  try {
+    window.localStorage.setItem(CLE_DERNIER_EMAIL, e);
+  } catch {
+    // navigation privée : rien à retenir
+  }
+}
+
 /** `telephone` : numéro WhatsApp déjà contrôlé (« +237677123456 »), rangé dans le compte dès sa création. */
 export async function entrerAvecNomEtEmail(nomBrut: string, emailBrut: string, telephone = ""): Promise<Entree> {
   const nom = nomSaisi(nomBrut);
@@ -44,6 +62,7 @@ export async function entrerAvecNomEtEmail(nomBrut: string, emailBrut: string, t
     if (error) throw error;
     // Le numéro est aussi rangé dans le compte, pour les prochaines visites et les autres téléphones.
     if (telephone) await base.auth.updateUser({ data: { telephone } }).catch(() => undefined);
+    retenirEmail(email);
     return { etat: "entre" };
   } catch (e) {
     return { etat: "erreur", message: messageErreur(e) };
@@ -57,7 +76,7 @@ export async function entrerAvecNomEtEmail(nomBrut: string, emailBrut: string, t
 export async function entrerAvecEmail(emailBrut: string, code = ""): Promise<Entree> {
   const email = emailBrut.trim().toLowerCase();
   if (!EMAIL_VALIDE.test(email)) return { etat: "erreur", message: "Écrivez une adresse e-mail valide." };
-  const chiffres = code.replace(/D/g, "");
+  const chiffres = code.replace(/\D/g, "");
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const cle = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
   if (!url) return { etat: "erreur", message: "Service indisponible pour le moment." };
@@ -74,6 +93,7 @@ export async function entrerAvecEmail(emailBrut: string, code = ""): Promise<Ent
     const base = await supabase();
     const { error } = await base.auth.verifyOtp({ token_hash: d.jeton, type: "magiclink" });
     if (error) throw error;
+    retenirEmail(email);
     return { etat: "entre" };
   } catch (e) {
     return { etat: "erreur", message: messageErreur(e) };

@@ -9,7 +9,7 @@ import { useEffect, useId, useState } from "react";
 import { ArrowRight, Loader2 } from "lucide-react";
 import { Bouton } from "@/components/ui/base";
 import { INDICATIFS, indicatifDe, numeroWhatsApp } from "@/lib/travel/contact";
-import { entrerAvecEmail, entrerAvecNomEtEmail, EMAIL_VALIDE, nomAccepte } from "@/lib/travel/entree";
+import { dernierEmail, entrerAvecEmail, entrerAvecNomEtEmail, EMAIL_VALIDE, nomAccepte } from "@/lib/travel/entree";
 import { FormulaireConnexion } from "./FormulaireConnexion";
 import { inscriptionPixel } from "@/lib/travel/pixel";
 
@@ -48,7 +48,9 @@ export function EntreeRapide({
   useEffect(() => {
     const vu = /(?:^|;\s*)tv_pays_visiteur=([A-Za-z]{2})/.exec(document.cookie)?.[1]?.toUpperCase();
     if (vu && INDICATIFS.some((p) => p.code === vu)) setPays(vu);
+    setDejaVu(dernierEmail());
   }, []);
+  const [dejaVu, setDejaVu] = useState("");
   const [erreur, setErreur] = useState("");
   const etiquette = sombre ? "text-on-band" : "text-ink";
   const lien = sombre ? "text-yellow-500" : "text-green-700";
@@ -79,7 +81,7 @@ export function EntreeRapide({
   async function validerCode(e: React.FormEvent) {
     e.preventDefault();
     setErreur("");
-    if (code.replace(/D/g, "").length !== 6) return setErreur("Le code a 6 chiffres.");
+    if (code.replace(/\D/g, "").length !== 6) return setErreur("Le code a 6 chiffres.");
     setEnCours(true);
     const r = await entrerAvecEmail(email, code);
     setEnCours(false);
@@ -198,8 +200,31 @@ export function EntreeRapide({
     );
   }
 
+  // Frank (18/11/2026) : « on me redemande encore mes informations ». Sur un téléphone où la personne est déjà entrée,
+  // un seul bouton la reconnecte (l'e-mail seul ouvre un compte client).
+  async function continuerAvec(adresse: string) {
+    setErreur("");
+    setEmail(adresse);
+    setEnCours(true);
+    const r = await entrerAvecEmail(adresse);
+    setEnCours(false);
+    if (r.etat === "entre") return surEntree(false);
+    if (r.etat === "existe") return setEtape(r.authenticator ? "code" : "mot-de-passe");
+    setErreur(r.message);
+  }
+
   return (
     <form onSubmit={valider} noValidate className="flex w-full flex-col gap-3 text-left">
+      {dejaVu ? (
+        <div className="flex flex-col gap-2">
+          <Bouton type="button" disabled={enCours} onClick={() => void continuerAvec(dejaVu)} className="min-h-[56px] w-full text-[16px]">
+            {enCours ? <Loader2 aria-hidden size={20} className="animate-spin" /> : null}
+            <span className="min-w-0 truncate">Continuer avec {dejaVu}</span>
+            {enCours ? null : <ArrowRight aria-hidden size={20} />}
+          </Bouton>
+          <p className={`text-center text-mention ${sombre ? "text-on-band/70" : "text-ink-muted"}`}>Ou une autre personne :</p>
+        </div>
+      ) : null}
       <div>
         <label htmlFor={`${id}-nom`} className={`mb-1 block text-petit font-medium ${etiquette}`}>
           Votre nom

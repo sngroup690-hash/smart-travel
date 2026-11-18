@@ -219,24 +219,41 @@ export function FournisseurSession({ children }: { children: React.ReactNode }) 
     async (donnees?: Reponses): Promise<string | null> => {
       const r = donnees ?? reponsesRef.current;
       ecrireLocal(r);
-      if (!userId) return null;
       if (!reponsesCompletes(r)) return "Le questionnaire n'est pas complet.";
       try {
+        // 18/11/2026 : juste après l'inscription, cette fonction était appelée avec l'état d'AVANT la connexion
+        // (personne pas encore connectée) : le dossier n'était jamais enregistré et les informations étaient
+        // redemandées. On relit donc toujours la connexion du moment, directement.
+        const { supabase } = await import("@/lib/supabase");
+        const { data: sess } = await (await supabase()).auth.getSession();
+        const uid = sess.session?.user.id ?? userId;
+        if (!uid) return null;
         const { lireProfil, enregistrerProfil } = await import("@/lib/travel/base");
         const capitalEur = r.capital !== null && r.devise ? versEuro(r.capital, r.devise, tauxRef.current) : null;
-        if (profilEnLigne) {
-          await enregistrerProfil(userId, r, capitalEur, true);
+        if (profilEnLigne || (await lireProfil(uid))) {
+          await enregistrerProfil(uid, r, capitalEur, true);
+          if (!profilEnLigne) {
+            const p = await lireProfil(uid);
+            if (p) {
+              setProfilEnLigne(true);
+              setEssaiFin(p.essaiFin);
+              setNom(p.nom);
+              setTelephone(p.telephone);
+              setContactManquant(!contactSuffisant(p.nom, p.telephone));
+            }
+          }
           return null;
         }
-        // Premier enregistrement : il faut le nom et le numéro WhatsApp. S'il en manque un, les réponses restent dans le
-        // téléphone et la fenêtre « Comment vous joindre ? » les demande avant de créer le profil.
-        const c = compteRef.current;
+        // Premier enregistrement : il faut le nom et le numéro WhatsApp (ceux du compte, relus à l'instant). S'il en
+        // manque un, les réponses restent dans le téléphone et la fenêtre « Comment vous joindre ? » les demande.
+        const lu = contactDuCompte(sess.session?.user.user_metadata);
+        const c = contactSuffisant(lu.nom, lu.telephone) ? lu : compteRef.current;
         if (!contactSuffisant(c.nom, c.telephone)) {
           setContactManquant(true);
           return null;
         }
-        await enregistrerProfil(userId, r, capitalEur, false, { nom: nomPropre(c.nom), telephone: c.telephone });
-        const profil = await lireProfil(userId);
+        await enregistrerProfil(uid, r, capitalEur, false, { nom: nomPropre(c.nom), telephone: c.telephone });
+        const profil = await lireProfil(uid);
         if (profil) {
           setProfilEnLigne(true);
           setEssaiFin(profil.essaiFin);
