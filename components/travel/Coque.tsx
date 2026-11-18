@@ -4,8 +4,11 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Briefcase, CreditCard, Hourglass, Languages, LayoutDashboard, ListChecks, MapPinned, UserRound } from "lucide-react";
+import { useEffect, useState } from "react";
+import { Briefcase, CreditCard, Crown, Hourglass, Languages, LayoutDashboard, ListChecks, MapPinned, UserRound } from "lucide-react";
 import { cx } from "@/components/ui/base";
+import { etatAcces } from "@/lib/travel/essai";
+import { useSession } from "./Session";
 
 export const NOM = "Smart TRAVEL";
 
@@ -42,6 +45,30 @@ function estActif(chemin: string, href: string): boolean {
   return chemin === href || chemin.startsWith(`${href}/`);
 }
 
+/**
+ * « Devenir Premium », toujours visible tant que la personne n'a pas pris de formule (Frank, 18/11/2026) :
+ * pendant l'essai offert comme après. Il mène à la page des formules, qui montre d'abord tous les avantages.
+ */
+export function BoutonPremium({ large = false }: { large?: boolean }) {
+  const s = useSession();
+  const chemin = usePathname();
+  const [maintenant, setMaintenant] = useState<Date | null>(null);
+  useEffect(() => setMaintenant(new Date()), []);
+  if (!maintenant || !s.userId || chemin.startsWith("/abonnement")) return null;
+  if (etatAcces(s.essaiFin, s.abonnementFin, maintenant).acces === "ACTIF") return null;
+  return (
+    <Link
+      href="/abonnement"
+      className={cx(
+        "bouton-premium-travel inline-flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-full bg-[#ffd43b] font-titre text-[14px] font-bold text-[#0e1712]",
+        large ? "mt-4 w-full justify-center px-4 py-2.5" : "px-3.5",
+      )}
+    >
+      <Crown aria-hidden size={16} /> Devenir Premium
+    </Link>
+  );
+}
+
 export function EnTete() {
   return (
     <header className="verre sticky top-0 z-30 border-b border-line pt-safe lg:hidden">
@@ -50,7 +77,9 @@ export function EnTete() {
           <Logo taille={32} />
           <span className="truncate font-titre text-[16px] font-semibold text-ink">{NOM}</span>
         </Link>
-        <Link href="/profil" aria-label="Mon profil" className="ml-auto flex h-11 w-11 items-center justify-center rounded-full border border-line text-ink-muted hover:text-ink">
+        <span className="ml-auto" />
+        <BoutonPremium />
+        <Link href="/profil" aria-label="Mon profil" className="flex h-11 w-11 items-center justify-center rounded-full border border-line text-ink-muted hover:text-ink">
           <UserRound aria-hidden size={20} />
         </Link>
       </div>
@@ -113,6 +142,7 @@ export function MenuOrdinateur() {
           );
         })}
       </nav>
+      <BoutonPremium large />
     </aside>
   );
 }

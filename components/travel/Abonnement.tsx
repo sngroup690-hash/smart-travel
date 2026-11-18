@@ -6,8 +6,9 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { Check, Clock, Lock, Minus, ShieldCheck } from "lucide-react";
+import { Check, CheckCircle2, Clock, Crown, Lock, Minus, ShieldCheck } from "lucide-react";
 import { Bouton, Carte, TitreCarte, cx } from "@/components/ui/base";
+import { NOM } from "./Coque";
 import { decouperNumero } from "@/lib/travel/contact";
 import {
   PAYS_PAIEMENT,
@@ -343,6 +344,23 @@ export function Abonnement() {
           </Bouton>
         </Carte>
       ) : null}
+
+      {/* Frank (18/11/2026) : d'abord tous les avantages, ensuite seulement les prix. */}
+      <Carte phare className="flex flex-col gap-3">
+        <p className="flex items-center gap-2 text-mention font-bold uppercase tracking-[0.18em] text-green-700">
+          <Crown aria-hidden size={16} /> Ce que vous débloquez
+        </p>
+        <h2 className="font-titre text-[20px] font-bold leading-snug text-ink">Tout {NOM}, de la première démarche jusqu&apos;au départ</h2>
+        <ul className="flex flex-col gap-2.5">
+          {[...d.essentiel.filter((x) => x.ouvert), ...d.complet.slice(1)].map((x) => (
+            <li key={x.texte} className="flex items-start gap-2.5 text-[15px] leading-snug text-ink">
+              <CheckCircle2 aria-hidden size={19} className="mt-0.5 shrink-0 text-green-700" />
+              <span>{x.texte}</span>
+            </li>
+          ))}
+        </ul>
+        <p className="text-petit text-ink-muted">Les prix sont juste en dessous. Rien ne se renouvelle tout seul.</p>
+      </Carte>
 
       {offre ? (
         <div className="flex flex-col gap-3">
