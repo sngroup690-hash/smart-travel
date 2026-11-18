@@ -185,7 +185,7 @@ export function scorePreparation(
     diplome = ok ? 15 : 0;
     conseilDiplome = ok ? "Votre diplôme permet de candidater dans le supérieur." : "Le baccalauréat (ou équivalent) est le minimum pour entrer à l'université.";
   } else if (reponses.projet === "TRAVAIL") {
-    const qualifie = reponses.diplome !== null && ["CERTIFICAT_PRO", "LICENCE", "MASTER", "DOCTORAT"].includes(reponses.diplome);
+    const qualifie = reponses.diplome !== null && ["CERTIFICAT_PRO", "BTS", "LICENCE", "MASTER", "DOCTORAT"].includes(reponses.diplome);
     const experience = (reponses.experienceAns ?? 0) >= 2;
     diplome = (qualifie ? 10 : reponses.diplome === "BAC" ? 5 : 0) + (experience ? 5 : 0);
     conseilDiplome = qualifie

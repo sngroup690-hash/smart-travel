@@ -64,6 +64,7 @@ export const DIPLOMES: { code: Diplome; nom: string }[] = [
   { code: "BEPC", nom: "BEPC" },
   { code: "BAC", nom: "Baccalauréat" },
   { code: "CERTIFICAT_PRO", nom: "Certificat professionnel" },
+  { code: "BTS", nom: "BTS" },
   { code: "LICENCE", nom: "Licence" },
   { code: "MASTER", nom: "Master" },
   { code: "DOCTORAT", nom: "Doctorat" },

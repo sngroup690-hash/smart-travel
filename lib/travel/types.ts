@@ -2,7 +2,7 @@
 
 export type Projet = "ETUDES" | "TRAVAIL" | "LANGUE" | "TOURISME";
 
-export type Diplome = "AUCUN" | "BEPC" | "BAC" | "LICENCE" | "MASTER" | "DOCTORAT" | "CERTIFICAT_PRO";
+export type Diplome = "AUCUN" | "BEPC" | "BAC" | "LICENCE" | "MASTER" | "DOCTORAT" | "CERTIFICAT_PRO" | "BTS";
 
 export type Situation = "CELIBATAIRE" | "MARIE" | "AUTRE";
 
