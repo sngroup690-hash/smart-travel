@@ -215,6 +215,17 @@ export function DemandeBillet({ destinationDepart }: { destinationDepart: string
                 </div>
               </div>
             ) : null}
+            {/* Sans visa et transports (18/11/2026). */}
+            <p className="mt-3 text-petit text-ink-muted">
+              Vous ne savez pas si votre passeport suffit ?{" "}
+              <Link href="/sans-visa" className="font-semibold text-green-700 underline">
+                Voir les pays où vous pouvez aller sans visa
+              </Link>
+              {" · "}
+              <Link href="/transports" className="font-semibold text-green-700 underline">
+                Voyager dans votre pays (car, train, avion)
+              </Link>
+            </p>
           </Carte>
         ) : null}
 

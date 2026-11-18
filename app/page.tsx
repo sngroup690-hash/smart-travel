@@ -204,6 +204,30 @@ export default async function PageAccueil() {
         </section>
       ) : null}
 
+      {/* ---------------------------------------------------------------- Sans visa et transports (18/11/2026) */}
+      <section aria-label="Voyager facilement" className="py-6">
+        <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          {[
+            { href: "/sans-visa", emoji: "🌍", sur: "Avec votre passeport", titre: "Où aller sans visa ?", texte: "Les pays ouverts sans visa, avec visa à l'arrivée ou en ligne : durée, frais, contacts sur place." },
+            { href: "/transports", emoji: "🚌", sur: "Car · train · avion · bateau", titre: "Voyager dans le pays", texte: "D'une ville à l'autre : compagnies, gares, numéros pour réserver, tarifs publiés." },
+          ].map((c, i) => (
+            <Reveler key={c.href} comme="li" delai={i * 90}>
+              <Link href={c.href} className="carte-phare group flex h-full items-start gap-4 rounded-carte p-4 transition-transform hover:-translate-y-0.5">
+                <span aria-hidden className="text-[34px] leading-none transition-transform group-hover:scale-110">
+                  {c.emoji}
+                </span>
+                <span className="flex min-w-0 flex-col gap-1">
+                  <span className="text-mention font-semibold uppercase tracking-wider text-[#FFD400]">{c.sur}</span>
+                  <span className="font-titre text-[20px] font-semibold text-ink">{c.titre}</span>
+                  <span className="text-petit text-ink-muted">{c.texte}</span>
+                </span>
+                <ArrowRight aria-hidden size={18} className="ml-auto mt-1 shrink-0 text-green-700" />
+              </Link>
+            </Reveler>
+          ))}
+        </ul>
+      </section>
+
       {/* ---------------------------------------------------------------- Les opportunités, pays par pays */}
       <section aria-labelledby="titre-destinations" className="py-8">
         <Reveler className="mb-4 flex flex-wrap items-end justify-between gap-3">

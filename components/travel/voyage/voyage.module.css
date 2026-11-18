@@ -1,0 +1,100 @@
+/* Animations de « Où aller sans visa ? » et « Voyager dans le pays ». Rien ne bouge si la personne a demandé moins d'animations. */
+
+.entre {
+  animation: entre 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(min(var(--i, 0), 18) * 35ms);
+}
+@keyframes entre {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.carte {
+  transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+.carte:hover,
+.carte:focus-visible {
+  transform: translateY(-3px);
+  border-color: var(--couleur, #2bd47d);
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.25), 0 0 0 1px var(--couleur, #2bd47d) inset;
+}
+
+/* Le petit avion qui traverse le haut de la page. */
+.ciel {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.avion {
+  position: absolute;
+  top: 28%;
+  left: -10%;
+  font-size: 26px;
+  animation: vole 14s linear infinite;
+  filter: drop-shadow(0 4px 10px rgb(255 212 0 / 0.35));
+}
+@keyframes vole {
+  0% {
+    transform: translate(0, 0) rotate(8deg);
+  }
+  50% {
+    transform: translate(60vw, -40px) rotate(-4deg);
+  }
+  100% {
+    transform: translate(125vw, 10px) rotate(6deg);
+  }
+}
+.trace {
+  position: absolute;
+  top: 34%;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: repeating-linear-gradient(90deg, rgb(255 212 0 / 0.55) 0 10px, transparent 10px 22px);
+  animation: defile 1.6s linear infinite;
+  opacity: 0.45;
+}
+@keyframes defile {
+  to {
+    background-position: 44px 0;
+  }
+}
+
+.onglet {
+  transition: background-color 200ms ease, color 200ms ease, transform 200ms ease;
+}
+.onglet[aria-pressed="true"] {
+  transform: translateY(-1px);
+}
+
+.pouls {
+  animation: pouls 2.4s ease-in-out infinite;
+}
+@keyframes pouls {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgb(255 212 0 / 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgb(255 212 0 / 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .entre,
+  .avion,
+  .trace,
+  .pouls {
+    animation: none;
+  }
+  .carte:hover {
+    transform: none;
+  }
+}

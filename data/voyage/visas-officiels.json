@@ -1,0 +1,181 @@
+{
+  "_lisez_moi": "Règles vérifiées sur une source officielle (lue le 18/11/2026). Elles remplacent la liste ouverte. Chaque règle : à qui (departs), vers où (arrivees), régime, durée, frais, papiers, source.",
+  "regles": [
+    {
+      "nom": "Rwanda : 30 jours sans visa pour tous les pays de l'Union africaine",
+      "departs": "*",
+      "arrivees": [
+        "RW"
+      ],
+      "regime": "libre",
+      "duree_jours": 30,
+      "frais_texte": "Gratuit",
+      "papiers": "Passeport valable",
+      "portail_url": "https://www.migration.gov.rw",
+      "source_nom": "Gouvernement du Rwanda (ambassade au Zimbabwe), régime des visas du 10 mars 2020",
+      "source_url": "https://rwandainzimbabwe.gov.rw/actualites/info-details/three-things-to-know-about-rwandas-visa-free-policy",
+      "verifie_le": "2026-11-18"
+    },
+    {
+      "nom": "Bénin : 90 jours sans visa pour les 53 pays africains",
+      "departs": "*",
+      "arrivees": [
+        "BJ"
+      ],
+      "regime": "libre",
+      "duree_jours": 90,
+      "frais_texte": "Gratuit",
+      "papiers": "Passeport valable",
+      "portail_url": "https://evisa.bj",
+      "source_nom": "Gouvernement du Bénin, ministère des Affaires étrangères (liste de septembre 2020)",
+      "source_url": "https://www.gouv.bj/doc/151/download",
+      "verifie_le": "2026-11-18"
+    },
+    {
+      "nom": "CEMAC : libre circulation entre les 6 pays",
+      "departs": [
+        "CM",
+        "GA",
+        "CG",
+        "TD",
+        "CF",
+        "GQ"
+      ],
+      "arrivees": [
+        "CM",
+        "GA",
+        "CG",
+        "TD",
+        "CF",
+        "GQ"
+      ],
+      "regime": "libre",
+      "duree_jours": null,
+      "frais_texte": "Gratuit",
+      "papiers": "Carte nationale d'identité ou passeport biométrique valable",
+      "note": "Durée non précisée par la source : demandez à l'ambassade avant un long séjour.",
+      "source_nom": "Cameroon Tribune (quotidien de l'État camerounais), 26/06/2026",
+      "source_url": "https://www.cameroon-tribune.cm/article.html/78107/fr.html/",
+      "verifie_le": "2026-11-18"
+    },
+    {
+      "nom": "Togo : sans visa jusqu'à 30 jours pour les Africains, formulaire en ligne 24 h avant",
+      "departs": "*",
+      "arrivees": [
+        "TG"
+      ],
+      "regime": "libre",
+      "duree_jours": 30,
+      "frais_texte": "Gratuit (formulaire en ligne obligatoire)",
+      "papiers": "Passeport valable + formulaire rempli sur voyage.gouv.tg au moins 24 h avant l'arrivée",
+      "portail_url": "https://voyage.gouv.tg/",
+      "source_nom": "Gouvernement togolais, portail voyage.gouv.tg",
+      "source_url": "https://voyage.gouv.tg/",
+      "verifie_le": "2026-11-18"
+    },
+    {
+      "nom": "Ghana : autorisation électronique gratuite pour les Africains (depuis le 25/05/2026)",
+      "departs": "*",
+      "arrivees": [
+        "GH"
+      ],
+      "regime": "ave",
+      "duree_jours": null,
+      "frais_texte": "Gratuit (demande en ligne obligatoire)",
+      "papiers": "Passeport valable + autorisation électronique demandée en ligne",
+      "portail_url": "https://evisa.immigration.gov.gh/",
+      "note": "Annoncé par le gouvernement ghanéen et rapporté par le Daily Graphic ; le portail officiel n'a pas pu être lu le 18/11/2026.",
+      "officiel": false,
+      "source_nom": "Daily Graphic (Ghana), lancement du 25/05/2026",
+      "source_url": "https://www.graphic.com.gh/news/general-news/ghana-launches-e-visa-system-waives-visa-fees-for-african-passport-holders.html",
+      "verifie_le": "2026-11-18"
+    },
+    {
+      "nom": "CEDEAO : 90 jours sans visa entre pays membres",
+      "departs": [
+        "CI",
+        "SN",
+        "BJ",
+        "TG",
+        "GN"
+      ],
+      "arrivees": [
+        "BJ",
+        "CV",
+        "GM",
+        "GH",
+        "GN",
+        "GW",
+        "LR",
+        "NG",
+        "SN",
+        "SL",
+        "TG",
+        "CI"
+      ],
+      "regime": "libre",
+      "duree_jours": 90,
+      "frais_texte": "Gratuit",
+      "papiers": "Passeport valable (ou carte d'identité CEDEAO) et carnet de vaccination international",
+      "source_nom": "CEDEAO, protocole A/P.1/5/79 sur la libre circulation des personnes",
+      "source_url": "https://ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+      "verifie_le": "2026-11-18"
+    },
+    {
+      "nom": "Kenya : exemption de 60 jours",
+      "departs": [
+        "CM",
+        "CI",
+        "SN",
+        "GA"
+      ],
+      "arrivees": [
+        "KE"
+      ],
+      "regime": "libre",
+      "duree_jours": 60,
+      "frais_texte": "Gratuit",
+      "papiers": "Passeport valable",
+      "portail_url": "https://www.etakenya.go.ke/",
+      "source_nom": "Gouvernement du Kenya, portail officiel de l'autorisation électronique (questions fréquentes)",
+      "source_url": "https://www.etakenya.go.ke/faqs",
+      "verifie_le": "2026-11-18"
+    },
+    {
+      "nom": "Afrique du Sud : Gabon exempté 30 jours",
+      "departs": [
+        "GA"
+      ],
+      "arrivees": [
+        "ZA"
+      ],
+      "regime": "libre",
+      "duree_jours": 30,
+      "frais_texte": "Gratuit",
+      "papiers": "Passeport ordinaire valable",
+      "portail_url": "https://www.dha.gov.za/index.php/immigration-services/exempt-countries",
+      "source_nom": "Ministère sud-africain de l'Intérieur (liste des pays exemptés)",
+      "source_url": "https://www.dha.gov.za/index.php/immigration-services/exempt-countries",
+      "verifie_le": "2026-11-18"
+    },
+    {
+      "nom": "Afrique du Sud : visa obligatoire (passeport ordinaire)",
+      "departs": [
+        "CM",
+        "CI",
+        "SN"
+      ],
+      "arrivees": [
+        "ZA"
+      ],
+      "regime": "obligatoire",
+      "duree_jours": null,
+      "frais_texte": null,
+      "papiers": "Demande de visa auprès du haut-commissariat",
+      "portail_url": "https://www.dha.gov.za/index.php/immigration-services/exempt-countries",
+      "source_nom": "Ministère sud-africain de l'Intérieur (liste des pays exemptés)",
+      "source_url": "https://www.dha.gov.za/index.php/immigration-services/exempt-countries",
+      "verifie_le": "2026-11-18"
+    }
+  ]
+}

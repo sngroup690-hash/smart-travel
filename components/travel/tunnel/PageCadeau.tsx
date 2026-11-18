@@ -108,6 +108,15 @@ export function PageCadeau() {
           </Link>
         </Carte>
       )}
+      {/* Sans visa et transports (18/11/2026). */}
+      <div className="grid grid-cols-1 gap-2 min-[420px]:grid-cols-2">
+        <Link href="/sans-visa" className="carte flex min-h-[56px] items-center gap-3 rounded-carte px-4 py-3 text-petit font-semibold text-ink hover:border-green-600">
+          <span aria-hidden className="text-[22px]">🌍</span> Où aller sans visa ?
+        </Link>
+        <Link href="/transports" className="carte flex min-h-[56px] items-center gap-3 rounded-carte px-4 py-3 text-petit font-semibold text-ink hover:border-green-600">
+          <span aria-hidden className="text-[22px]">🚌</span> Voyager dans le pays
+        </Link>
+      </div>
     </main>
   );
 }

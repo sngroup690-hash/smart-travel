@@ -42,6 +42,14 @@ export function PiedPublic() {
           Acheter un billet d&apos;avion
         </Link>{" "}
         ·{" "}
+        <Link href="/sans-visa" className="underline">
+          Où aller sans visa ?
+        </Link>{" "}
+        ·{" "}
+        <Link href="/transports" className="underline">
+          Voyager dans le pays
+        </Link>{" "}
+        ·{" "}
         <Link href="/agences" className="underline">
           Agences de voyage : devenez partenaire
         </Link>
