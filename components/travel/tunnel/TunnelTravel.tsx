@@ -30,6 +30,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { Drapeau } from "@/components/travel/Drapeau";
+import { VIDEO_PRETE, VideoExplication } from "@/components/travel/VideoExplication";
 import { Compteur } from "@/components/travel/vitrine/Animations";
 import { CreditPhoto, FondPays } from "@/components/travel/vitrine/Elements";
 import { DESTINATIONS } from "@/lib/travel/pays";
@@ -255,6 +256,16 @@ export function TunnelTravel({ destinations, offres: toutesOffres = [], pays = n
           </div>
         </div>
       </section>
+
+      {/* ===== LA VIDÉO : toute la plateforme, étape par étape (Frank, 18/11/2026) ===== */}
+      {VIDEO_PRETE ? (
+        <section className="px-4 pb-6 pt-2">
+          <VideoExplication titre={`Voyez tout ${NOM} en vidéo`} />
+          <div className="mt-6 flex justify-center">
+            <Bouton />
+          </div>
+        </section>
+      ) : null}
 
       {/* ===== LES OFFRES D'EMPLOI EN DIRECT (base, jamais inventées) ===== */}
       {offresVues.length > 0 ? (

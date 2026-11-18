@@ -9,6 +9,7 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, Download, ShieldAlert } from "lucide-react";
 import { NOM } from "./Coque";
+import { VIDEO_PRETE, VideoExplication } from "./VideoExplication";
 
 type Etape = { titre: string; texte: string[]; aFaire: string[]; lien: { href: string; libelle: string; pourquoi: string } };
 
@@ -109,6 +110,12 @@ export function GuideOffert() {
           <Download aria-hidden size={17} /> Télécharger en PDF
         </button>
       </header>
+
+      {VIDEO_PRETE ? (
+        <section className="rounded-carte bg-[#04140d] px-4 py-6">
+          <VideoExplication titre={`Toute la plateforme ${NOM}, étape par étape`} />
+        </section>
+      ) : null}
 
       {ETAPES.map((e, i) => (
         <section key={e.titre} className="carte rounded-carte p-5">
