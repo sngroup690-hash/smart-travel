@@ -37,7 +37,7 @@ export default async function PageTransports({ searchParams }: { searchParams: {
         <EnTetePublic />
         <div className="relative mx-auto flex w-full max-w-[1080px] flex-col gap-4 px-4 pb-8 pt-10">
           <p className="text-petit font-semibold uppercase tracking-[0.14em] text-[#FFD400]">Car · train · avion · bateau</p>
-          <TitreAnime texte="Voyager dans le pays" className="titre-lueur font-titre text-[34px] font-bold leading-tight sm:text-[48px]" />
+          <TitreAnime texte="Voyager dans le pays" className="font-titre text-[34px] font-bold leading-tight text-ink sm:text-[48px]" />
           <p className="max-w-[640px] text-[16px] text-ink-muted">
             D&apos;une ville à l&apos;autre : les compagnies, les gares, les numéros pour réserver, et les tarifs quand ils sont publiés. Sinon, on vous donne le numéro à appeler.
           </p>
