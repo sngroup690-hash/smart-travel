@@ -50,6 +50,34 @@ export async function entrerAvecNomEtEmail(nomBrut: string, emailBrut: string, t
   }
 }
 
+/**
+ * Retour sans mot de passe ni code (Frank, 18/11/2026) : l'e-mail seul ouvre le compte. Seuls les comptes
+ * d'administrateur et d'équipe répondent « existe » (code par e-mail), la base en décide (entree_rapide_retour).
+ */
+export async function entrerAvecEmail(emailBrut: string): Promise<Entree> {
+  const email = emailBrut.trim().toLowerCase();
+  if (!EMAIL_VALIDE.test(email)) return { etat: "erreur", message: "Écrivez une adresse e-mail valide." };
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const cle = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
+  if (!url) return { etat: "erreur", message: "Service indisponible pour le moment." };
+  try {
+    const r = await fetch(`${url}/functions/v1/entree-rapide`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", apikey: cle },
+      body: JSON.stringify({ site: "travel", mode: "retour", email }),
+    });
+    const d = (await r.json().catch(() => ({}))) as { jeton?: string; existe?: boolean; erreur?: string };
+    if (d.existe) return { etat: "existe" };
+    if (!r.ok || !d.jeton) return { etat: "erreur", message: d.erreur || "Une erreur est survenue. Réessayez." };
+    const base = await supabase();
+    const { error } = await base.auth.verifyOtp({ token_hash: d.jeton, type: "magiclink" });
+    if (error) throw error;
+    return { etat: "entre" };
+  } catch (e) {
+    return { etat: "erreur", message: messageErreur(e) };
+  }
+}
+
 /** Compte existant : envoie un code à 6 chiffres par e-mail (jamais de nouveau compte ici). */
 export async function envoyerCode(emailBrut: string): Promise<string | null> {
   try {

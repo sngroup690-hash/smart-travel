@@ -9,14 +9,14 @@ import { useEffect, useId, useState } from "react";
 import { ArrowRight, Loader2 } from "lucide-react";
 import { Bouton } from "@/components/ui/base";
 import { INDICATIFS, indicatifDe, numeroWhatsApp } from "@/lib/travel/contact";
-import { entrerAvecNomEtEmail, envoyerCode, verifierCode, EMAIL_VALIDE, nomAccepte } from "@/lib/travel/entree";
+import { entrerAvecEmail, entrerAvecNomEtEmail, envoyerCode, verifierCode, EMAIL_VALIDE, nomAccepte } from "@/lib/travel/entree";
 import { FormulaireConnexion } from "./FormulaireConnexion";
 import { inscriptionPixel } from "@/lib/travel/pixel";
 
 const CHAMP =
   "min-h-[52px] w-full rounded-champ border border-line bg-white px-4 text-[16px] text-ink placeholder:text-ink-muted focus:border-green-600 focus:outline-none focus:ring-2 focus:ring-green-100";
 
-type Etape = "saisie" | "existe" | "code" | "mot-de-passe";
+type Etape = "saisie" | "retour" | "existe" | "code" | "mot-de-passe";
 
 export function EntreeRapide({
   surEntree,
@@ -113,6 +113,56 @@ export function EntreeRapide({
           Retour
         </button>
       </div>
+    );
+  }
+
+  // Frank (18/11/2026) : « J'ai déjà un compte » = l'e-mail seul, sans mot de passe ni code.
+  async function validerRetour(e: React.FormEvent) {
+    e.preventDefault();
+    setErreur("");
+    if (!EMAIL_VALIDE.test(email.trim())) return setErreur("Écrivez une adresse e-mail valide.");
+    setEnCours(true);
+    const r = await entrerAvecEmail(email);
+    setEnCours(false);
+    if (r.etat === "entre") return surEntree(false);
+    if (r.etat === "existe") return setEtape("existe");
+    setErreur(r.message);
+  }
+
+  if (etape === "retour") {
+    return (
+      <form onSubmit={validerRetour} noValidate className="flex w-full flex-col gap-3 text-left">
+        <div>
+          <label htmlFor={`${id}-email-retour`} className={`mb-1 block text-petit font-medium ${etiquette}`}>
+            Votre adresse e-mail
+          </label>
+          <input
+            id={`${id}-email-retour`}
+            type="email"
+            inputMode="email"
+            autoComplete="email"
+            autoCapitalize="none"
+            spellCheck={false}
+            enterKeyHint="go"
+            value={email}
+            onChange={(e) => {
+              setEmail(e.target.value);
+              setErreur("");
+            }}
+            placeholder="vous@exemple.com"
+            className={CHAMP}
+          />
+        </div>
+        {alerte}
+        <Bouton type="submit" disabled={enCours} className="min-h-[56px] w-full text-[17px]">
+          {enCours ? <Loader2 aria-hidden size={20} className="animate-spin" /> : null}
+          {enCours ? "Un instant" : "Entrer"}
+          {enCours ? null : <ArrowRight aria-hidden size={20} />}
+        </Bouton>
+        <button type="button" onClick={() => setEtape("saisie")} className={`min-h-[44px] text-center text-petit font-medium underline ${lien}`}>
+          Je n&apos;ai pas encore de compte
+        </button>
+      </form>
     );
   }
 
@@ -264,7 +314,7 @@ export function EntreeRapide({
         {enCours ? "Un instant" : bouton}
         {enCours ? null : <ArrowRight aria-hidden size={20} />}
       </Bouton>
-      <button type="button" onClick={() => setEtape("mot-de-passe")} className={`min-h-[44px] text-center text-petit font-medium underline ${lien}`}>
+      <button type="button" onClick={() => setEtape("retour")} className={`min-h-[44px] text-center text-petit font-medium underline ${lien}`}>
         J&apos;ai déjà un compte
       </button>
     </form>
