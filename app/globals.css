@@ -503,3 +503,11 @@
 }
 @keyframes prem-reflet { 0% { transform: translateX(-140%); } 60%, 100% { transform: translateX(140%); } }
 @media (prefers-reduced-motion: reduce) { .bouton-premium-travel, .bouton-premium-travel::after { animation: none; } }
+
+/* Fenêtre de confirmation d'une formule : elle monte du bas, puis ses étapes apparaissent une à une. */
+.fenetre-monte { animation: fenetre-monte 0.38s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@keyframes fenetre-monte { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: 1; } }
+.etape-paiement { animation: fenetre-monte 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.etape-paiement:nth-child(2) { animation-delay: 0.12s; }
+.etape-paiement:nth-child(3) { animation-delay: 0.24s; }
+@media (prefers-reduced-motion: reduce) { .fenetre-monte, .etape-paiement { animation: none; } }

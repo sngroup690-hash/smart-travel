@@ -5,8 +5,9 @@
 // qui relit le prix en base. Rien ne se renouvelle tout seul.
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import Link from "next/link";
-import { Check, CheckCircle2, Clock, Crown, Lock, Minus, ShieldCheck } from "lucide-react";
+import { Check, CheckCircle2, Clock, Crown, Lock, Minus, ShieldCheck, X } from "lucide-react";
 import { Bouton, Carte, TitreCarte, cx } from "@/components/ui/base";
 import { NOM } from "./Coque";
 import { decouperNumero } from "@/lib/travel/contact";
@@ -98,6 +99,17 @@ export function Abonnement() {
   const moyenChoisiALaMain = useRef(false);
   const numeroPrerempli = useRef(false);
   const zonePaiement = useRef<HTMLDivElement>(null);
+  const [fenetre, setFenetre] = useState(false);
+  useEffect(() => {
+    if (!fenetre) return;
+    const fermer = (e: KeyboardEvent) => e.key === "Escape" && setFenetre(false);
+    window.addEventListener("keydown", fermer);
+    document.body.style.overflow = "hidden";
+    return () => {
+      window.removeEventListener("keydown", fermer);
+      document.body.style.overflow = "";
+    };
+  }, [fenetre]);
   const rafraichir = s.rafraichirAbonnement;
   const email = s.email;
 
@@ -266,8 +278,8 @@ export function Abonnement() {
     setChoisie(f.code);
     setErreur("");
     setEtape("choix");
-    // La zone de paiement est juste en dessous des formules : on y amène la personne.
-    setTimeout(() => zonePaiement.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
+    // Frank (18/11/2026) : choisir une formule ouvre une fenêtre qui montre les étapes à confirmer.
+    setFenetre(true);
   }
 
   async function payer() {
@@ -440,85 +452,116 @@ export function Abonnement() {
               J&apos;ai annulé sur mon téléphone, recommencer
             </Bouton>
           </Carte>
+        ) : formule && fenetre && typeof document !== "undefined" ? (
+          createPortal(
+            <div role="dialog" aria-modal="true" aria-label={`Payer la formule ${formule.nom}`} onClick={() => setFenetre(false)}
+              className="fixed inset-0 z-[60] flex items-end justify-center bg-[rgba(1,11,8,0.7)] backdrop-blur-sm sm:items-center sm:p-4">
+              <div onClick={(e) => e.stopPropagation()} className="fenetre-monte relative max-h-[92dvh] w-full max-w-lg overflow-y-auto rounded-t-[2rem] bg-bg p-4 pb-[calc(env(safe-area-inset-bottom,0px)+16px)] shadow-carte sm:rounded-[2rem]">
+                <button type="button" onClick={() => setFenetre(false)} aria-label="Fermer" className="absolute right-3 top-3 z-10 grid h-10 w-10 place-items-center rounded-full border border-line bg-white text-ink-muted">
+                  <X aria-hidden size={18} />
+                </button>
+                <p className="pr-12 font-titre text-[20px] font-bold text-ink">Confirmez votre formule</p>
+                <ol className="mb-3 mt-3 flex flex-col gap-2">
+                  <li className="etape-paiement flex items-start gap-3">
+                    <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-green-600 text-on-green"><Check aria-hidden size={15} strokeWidth={3} /></span>
+                    <span className="text-petit text-ink"><strong>1. {formule.nom}</strong> : {fcfa(formule.prixFcfa)} pour {duree(formule.jours)}, en une fois.</span>
+                  </li>
+                  <li className="etape-paiement flex items-start gap-3">
+                    <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-yellow-100 font-bold text-ink">2</span>
+                    <span className="text-petit text-ink"><strong>2. Le numéro qui paie</strong> et le moyen de paiement, juste en dessous.</span>
+                  </li>
+                  <li className="etape-paiement flex items-start gap-3">
+                    <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-line font-bold text-ink-muted">3</span>
+                    <span className="text-petit text-ink"><strong>3. Vous validez sur votre téléphone</strong> : votre formule s&apos;ouvre toute seule.</span>
+                  </li>
+                </ol>
+                  <Carte className="flex flex-col gap-3">
+                    <TitreCarte droite={<span className="montant shrink-0 text-[15px] font-semibold text-ink">{fcfa(formule.prixFcfa)}</span>}>Payer la formule {formule.nom}</TitreCarte>
+                    {niveau === 1 && formule.niveau === 2 ? (
+                      <p className="rounded-champ bg-green-100 px-3 py-2 text-petit text-ink">
+                        {formule.nom} s&apos;ouvre tout de suite pour {formule.jours} jours. Vos jours {essentiel?.nom ?? "Essentiel"} déjà payés ne sont pas perdus : ils reprennent ensuite.
+                      </p>
+                    ) : niveau === 2 && formule.niveau === 1 ? (
+                      <p className="rounded-champ bg-green-100 px-3 py-2 text-petit text-ink">Ces {formule.jours} jours s&apos;ajoutent après la fin de votre formule {complet?.nom ?? "Complet"}.</p>
+                    ) : essaiEnCours && s.essaiFin ? (
+                      <p className="rounded-champ bg-green-100 px-3 py-2 text-petit text-ink">
+                        Votre essai n&apos;est pas perdu : les {formule.jours} jours payés commencent à la fin de l&apos;essai, le {dateFr(s.essaiFin)}.
+                      </p>
+                    ) : null}
+                    <label className="block">
+                      <span className="mb-1 block text-petit font-medium text-ink">Pays du numéro de paiement</span>
+                      <select className={CHAMP} value={pays} onChange={(e) => setPays(e.target.value)}>
+                        {PAYS_PAIEMENT.map((p) => (
+                          <option key={p.code} value={p.code}>
+                            {p.nom} (+{p.indicatif})
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                    {!parCarte ? (
+                      <label className="block">
+                        <span className="mb-1 block text-petit font-medium text-ink">Numéro Mobile Money</span>
+                        <input className={CHAMP} type="tel" inputMode="tel" autoComplete="tel-national" maxLength={24} placeholder={pays === "CM" ? "6 77 12 34 56" : "Votre numéro"} value={telephone} onChange={(e) => setTelephone(e.target.value)} />
+                        {reconnu ? <span className="mt-1 block text-mention text-green-700">Opérateur reconnu d&apos;après le numéro : {reconnu.nom}.</span> : null}
+                      </label>
+                    ) : null}
+                    <div>
+                      <span className="mb-1 block text-petit font-medium text-ink">Moyen de paiement</span>
+                      {moyens.length === 0 && chargementMoyens === "en-cours" ? (
+                        <p className="text-petit text-ink-muted">Recherche des moyens de paiement de ce pays.</p>
+                      ) : moyens.length === 0 ? (
+                        <div className="flex flex-col items-start gap-2">
+                          <p className="text-petit text-ink-muted">Aucun moyen de paiement trouvé pour ce pays.</p>
+                          <Bouton variante="secondaire" onClick={() => setEssaiMoyens((n) => n + 1)}>
+                            Réessayer
+                          </Bouton>
+                        </div>
+                      ) : (
+                        <div className="flex flex-wrap gap-2">
+                          {moyens.map((o) => (
+                            <button
+                              key={o.slug}
+                              type="button"
+                              aria-pressed={moyen === o.slug}
+                              onClick={() => {
+                                moyenChoisiALaMain.current = true;
+                                setMoyen(o.slug);
+                              }}
+                              className={cx("min-h-[44px] rounded-full border px-4 text-petit font-medium", moyen === o.slug ? "border-green-600 bg-green-100 text-ink" : "border-line bg-white text-ink-muted")}
+                            >
+                              {o.nom}
+                            </button>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                    {codeDemande ? (
+                      <label className="block">
+                        <span className="mb-1 block text-petit font-medium text-ink">Code de validation</span>
+                        <input className={CHAMP} inputMode="numeric" autoComplete="one-time-code" maxLength={12} value={otp} onChange={(e) => setOtp(e.target.value)} />
+                        <span className="mt-1 block text-mention text-ink-muted">
+                          {moyenRetenu?.ussd ? `Composez ${moyenRetenu.ussd} sur votre téléphone pour obtenir ce code.` : "Votre opérateur vous envoie ce code pour autoriser le paiement."}
+                        </span>
+                      </label>
+                    ) : null}
+                    {erreur ? (
+                      <p role="alert" className="rounded-champ border border-danger p-3 text-petit text-danger">
+                        {erreur}
+                      </p>
+                    ) : null}
+                    <Bouton disabled={envoi || !moyenRetenu || (!parCarte && !numeroOk) || !codeOk} onClick={() => void payer()} className="min-h-[48px] text-[16px]">
+                      {envoi ? "Un instant" : `Payer ${fcfa(formule.prixFcfa)}`}
+                    </Bouton>
+                    <p className="text-mention text-ink-muted">Paiement unique, sans renouvellement automatique. Compte : {email}.</p>
+                  </Carte>
+                      </div>
+            </div>,
+            document.body,
+          )
         ) : formule ? (
-          <Carte className="flex flex-col gap-3">
-            <TitreCarte droite={<span className="montant shrink-0 text-[15px] font-semibold text-ink">{fcfa(formule.prixFcfa)}</span>}>Payer la formule {formule.nom}</TitreCarte>
-            {niveau === 1 && formule.niveau === 2 ? (
-              <p className="rounded-champ bg-green-100 px-3 py-2 text-petit text-ink">
-                {formule.nom} s&apos;ouvre tout de suite pour {formule.jours} jours. Vos jours {essentiel?.nom ?? "Essentiel"} déjà payés ne sont pas perdus : ils reprennent ensuite.
-              </p>
-            ) : niveau === 2 && formule.niveau === 1 ? (
-              <p className="rounded-champ bg-green-100 px-3 py-2 text-petit text-ink">Ces {formule.jours} jours s&apos;ajoutent après la fin de votre formule {complet?.nom ?? "Complet"}.</p>
-            ) : essaiEnCours && s.essaiFin ? (
-              <p className="rounded-champ bg-green-100 px-3 py-2 text-petit text-ink">
-                Votre essai n&apos;est pas perdu : les {formule.jours} jours payés commencent à la fin de l&apos;essai, le {dateFr(s.essaiFin)}.
-              </p>
-            ) : null}
-            <label className="block">
-              <span className="mb-1 block text-petit font-medium text-ink">Pays du numéro de paiement</span>
-              <select className={CHAMP} value={pays} onChange={(e) => setPays(e.target.value)}>
-                {PAYS_PAIEMENT.map((p) => (
-                  <option key={p.code} value={p.code}>
-                    {p.nom} (+{p.indicatif})
-                  </option>
-                ))}
-              </select>
-            </label>
-            {!parCarte ? (
-              <label className="block">
-                <span className="mb-1 block text-petit font-medium text-ink">Numéro Mobile Money</span>
-                <input className={CHAMP} type="tel" inputMode="tel" autoComplete="tel-national" maxLength={24} placeholder={pays === "CM" ? "6 77 12 34 56" : "Votre numéro"} value={telephone} onChange={(e) => setTelephone(e.target.value)} />
-                {reconnu ? <span className="mt-1 block text-mention text-green-700">Opérateur reconnu d&apos;après le numéro : {reconnu.nom}.</span> : null}
-              </label>
-            ) : null}
-            <div>
-              <span className="mb-1 block text-petit font-medium text-ink">Moyen de paiement</span>
-              {moyens.length === 0 && chargementMoyens === "en-cours" ? (
-                <p className="text-petit text-ink-muted">Recherche des moyens de paiement de ce pays.</p>
-              ) : moyens.length === 0 ? (
-                <div className="flex flex-col items-start gap-2">
-                  <p className="text-petit text-ink-muted">Aucun moyen de paiement trouvé pour ce pays.</p>
-                  <Bouton variante="secondaire" onClick={() => setEssaiMoyens((n) => n + 1)}>
-                    Réessayer
-                  </Bouton>
-                </div>
-              ) : (
-                <div className="flex flex-wrap gap-2">
-                  {moyens.map((o) => (
-                    <button
-                      key={o.slug}
-                      type="button"
-                      aria-pressed={moyen === o.slug}
-                      onClick={() => {
-                        moyenChoisiALaMain.current = true;
-                        setMoyen(o.slug);
-                      }}
-                      className={cx("min-h-[44px] rounded-full border px-4 text-petit font-medium", moyen === o.slug ? "border-green-600 bg-green-100 text-ink" : "border-line bg-white text-ink-muted")}
-                    >
-                      {o.nom}
-                    </button>
-                  ))}
-                </div>
-              )}
-            </div>
-            {codeDemande ? (
-              <label className="block">
-                <span className="mb-1 block text-petit font-medium text-ink">Code de validation</span>
-                <input className={CHAMP} inputMode="numeric" autoComplete="one-time-code" maxLength={12} value={otp} onChange={(e) => setOtp(e.target.value)} />
-                <span className="mt-1 block text-mention text-ink-muted">
-                  {moyenRetenu?.ussd ? `Composez ${moyenRetenu.ussd} sur votre téléphone pour obtenir ce code.` : "Votre opérateur vous envoie ce code pour autoriser le paiement."}
-                </span>
-              </label>
-            ) : null}
-            {erreur ? (
-              <p role="alert" className="rounded-champ border border-danger p-3 text-petit text-danger">
-                {erreur}
-              </p>
-            ) : null}
-            <Bouton disabled={envoi || !moyenRetenu || (!parCarte && !numeroOk) || !codeOk} onClick={() => void payer()} className="min-h-[48px] text-[16px]">
-              {envoi ? "Un instant" : `Payer ${fcfa(formule.prixFcfa)}`}
-            </Bouton>
-            <p className="text-mention text-ink-muted">Paiement unique, sans renouvellement automatique. Compte : {email}.</p>
+          <Carte className="flex flex-col items-start gap-2">
+            <p className="text-[15px] text-ink">Formule choisie : <strong>{formule.nom}</strong> ({fcfa(formule.prixFcfa)})</p>
+            <Bouton onClick={() => setFenetre(true)}>Continuer le paiement</Bouton>
           </Carte>
         ) : etape === "echec" && erreur ? (
           <Carte>
