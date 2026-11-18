@@ -10,6 +10,11 @@
 // - un e-mail d'administrateur ou de collaborateur (même sans compte) passe par la connexion normale ;
 // - frein : 30 comptes par heure depuis un même réseau, 600 par heure en tout.
 //
+// Retour sans mot de passe ni code (Frank, 18/11/2026) : la personne retape son e-mail et elle est dedans,
+// SEULEMENT si la base l'accepte (entree_rapide_retour : compte né de l'inscription rapide, jamais rien payé,
+// aucun droit d'équipe, voir smart-recettes-africaines/supabase/migrations/023_sr_entree_sans_friction.sql).
+// Sinon la réponse reste « existe » et l'écran demande le code par e-mail.
+//
 // Le même fichier est gardé dans les deux dépôts (smart-travel et smart-recettes-africaines).
 
 import { createClient } from "jsr:@supabase/supabase-js@2";
@@ -54,6 +59,11 @@ function nomPropre(brut: unknown): string {
   return String(brut ?? "").replace(/[\u0000-\u001f<>]/g, " ").replace(/\s+/g, " ").trim().slice(0, 80);
 }
 
+function telephonePropre(brut: unknown): string {
+  const chiffres = String(brut ?? "").replace(/\D/g, "");
+  return chiffres.length >= 8 && chiffres.length <= 15 ? `+${chiffres}` : "";
+}
+
 function motDePasseAuHasard(): string {
   const octets = crypto.getRandomValues(new Uint8Array(24));
   return btoa(String.fromCharCode(...octets)).replace(/[^A-Za-z0-9]/g, "").slice(0, 28) + "7a";
@@ -76,7 +86,8 @@ Deno.serve(async (req) => {
   if (!site) return reponse({ erreur: "Site inconnu." }, 400, origine);
   const nom = nomPropre(corps.nom);
   const email = String(corps.email ?? "").trim().toLowerCase().slice(0, 200);
-  if (nom.replace(/[^\p{L}]/gu, "").length < 2) return reponse({ erreur: "Écrivez votre nom." }, 400, origine);
+  const retour = corps.mode === "retour";
+  if (!retour && nom.replace(/[^\p{L}]/gu, "").length < 2) return reponse({ erreur: "Écrivez votre nom." }, 400, origine);
   if (!EMAIL.test(email)) return reponse({ erreur: "Écrivez une adresse e-mail valide." }, 400, origine);
 
   const url = Deno.env.get("SUPABASE_URL")!;
@@ -96,18 +107,32 @@ Deno.serve(async (req) => {
     base.from("entree_rapide_journal").select("id", { count: "exact", head: true }).eq("reseau", reseau).gte("cree_le", depuis),
     base.from("entree_rapide_journal").select("id", { count: "exact", head: true }).gte("cree_le", depuis),
   ]);
+  // Ouvre un compte existant avec l'e-mail seul, si la base l'accepte ; sinon « existe » (code par e-mail).
+  const ouvrirExistant = async () => {
+    const { data: uid, error } = await base.rpc("entree_rapide_retour", { p_email: email });
+    if (error || !uid) return reponse({ existe: true }, 200, origine);
+    const { data: lienRetour, error: refusRetour } = await base.auth.admin.generateLink({ type: "magiclink", email });
+    const jetonRetour = lienRetour?.properties?.hashed_token;
+    if (refusRetour || !jetonRetour) return reponse({ existe: true }, 200, origine);
+    await base.from("entree_rapide_journal").insert({ site: `${String(corps.site)}-retour`, reseau, user_id: uid });
+    return reponse({ ok: true, jeton: jetonRetour, retour: true }, 200, origine);
+  };
+
   if ((parReseau.count ?? 0) >= PAR_RESEAU_HEURE || (enTout.count ?? 0) >= EN_TOUT_HEURE) {
     return reponse({ erreur: "Beaucoup d'inscriptions en ce moment. Réessayez dans quelques minutes." }, 429, origine);
   }
 
+  if (retour) return await ouvrirExistant();
+
+  const telephone = telephonePropre(corps.telephone);
   const { error: refusCreation } = await base.auth.admin.createUser({
     email,
     password: motDePasseAuHasard(),
     email_confirm: true,
-    user_metadata: { nom, source: site.source, entree_rapide: String(corps.site) },
+    user_metadata: { nom, source: site.source, entree_rapide: String(corps.site), ...(telephone ? { telephone } : {}) },
   });
   if (refusCreation) {
-    if (/already|exists|registered/i.test(refusCreation.message)) return reponse({ existe: true }, 200, origine);
+    if (/already|exists|registered/i.test(refusCreation.message)) return await ouvrirExistant();
     return reponse({ erreur: "Le compte n'a pas pu être créé. Réessayez dans un instant." }, 503, origine);
   }
 
