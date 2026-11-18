@@ -430,11 +430,11 @@ export function Questionnaire({ modification = false }: { modification?: boolean
           </Bouton>
         ) : null}
         {etape < 4 ? (
-          <Bouton className={cx("flex-1", !etapeValide(etape, r) && "opacity-80")} onClick={avancer}>
+          <Bouton key={`continuer-${etape}-${etapeValide(etape, r) ? "pret" : "attente"}`} className={cx("q-continuer flex-1", etapeValide(etape, r) ? "q-pret" : "opacity-80")} onClick={avancer}>
             {etape === 3 ? "Voir ma faisabilité" : "Continuer"} <ArrowRight aria-hidden size={18} />
           </Bouton>
         ) : (
-          <Bouton className="flex-1" disabled={envoi === "en-cours" || !reponsesCompletes(r)} onClick={terminer}>
+          <Bouton className={cx("q-continuer flex-1", reponsesCompletes(r) && envoi !== "en-cours" && "q-pret")} disabled={envoi === "en-cours" || !reponsesCompletes(r)} onClick={terminer}>
             {envoi === "en-cours" ? "Un instant" : s.userId ? (modification ? "Enregistrer" : "Ouvrir mon tableau de bord") : "Garder mon plan"}
             <ArrowRight aria-hidden size={18} />
           </Bouton>
