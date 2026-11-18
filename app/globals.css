@@ -439,3 +439,27 @@
   80% { transform: translateY(0) rotate(6deg); }
   90% { transform: translateY(-1px) rotate(0); }
 }
+
+/* Page « En attendant » (18/11/2026) : les cartes arrivent l'une après l'autre, le sablier se retourne doucement. */
+@media (prefers-reduced-motion: no-preference) {
+  .attente-entree { animation: attente-monte 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+  .attente-sablier { animation: attente-retourne 4s ease-in-out infinite; }
+}
+@keyframes attente-monte { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes attente-retourne { 0%, 70% { transform: rotate(0); } 85%, 100% { transform: rotate(180deg); } }
+
+/* Carte « Apprendre l'anglais en jouant » (18/11/2026) : un reflet passe toutes les 3,5 s pour attirer l'œil. */
+.anglais-reflet { background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.28) 50%, transparent 65%); transform: translateX(-120%); }
+@media (prefers-reduced-motion: no-preference) {
+  .anglais-reflet { animation: anglais-reflet 3.5s ease-in-out infinite; }
+}
+@keyframes anglais-reflet { 0%, 55% { transform: translateX(-120%); } 85%, 100% { transform: translateX(120%); } }
+
+/* Feuille de route (18/11/2026) : les étapes arrivent l'une après l'autre, l'étape à faire respire, le détail s'ouvre en glissant. */
+@media (prefers-reduced-motion: no-preference) {
+  .etape-entree { animation: attente-monte 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }
+  .etape-active { animation: attente-monte 0.45s cubic-bezier(0.22, 1, 0.36, 1) both, etape-respire 2.6s ease-in-out 0.6s infinite; }
+  .etape-ouvre { animation: etape-glisse 0.3s ease-out both; }
+}
+@keyframes etape-respire { 0%, 100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); } 50% { box-shadow: 0 0 0 5px rgba(22, 163, 74, 0.18); } }
+@keyframes etape-glisse { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }

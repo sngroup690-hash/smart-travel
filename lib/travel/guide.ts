@@ -166,7 +166,7 @@ export function versGuide(v: unknown): Guide | null {
       lien: groupe.ouvert === true && estLienWhatsApp(lien) ? lien : null,
       reglage: texte(groupe.reglage) || null,
     },
-    parrainageSeuil: nombre(g.parrainageSeuil) ?? 50,
+    parrainageSeuil: nombre(g.parrainageSeuil) ?? 11,
     acces: acces(g.acces),
     formule: versFormule(g.formule),
     destination: { code: texte(d.code), nom: texte(d.nom), devise: texte(d.devise), verifieLe: texte(d.verifieLe) || null },

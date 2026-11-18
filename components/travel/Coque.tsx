@@ -4,24 +4,27 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Briefcase, CreditCard, Languages, LayoutDashboard, ListChecks, MapPinned, UserRound } from "lucide-react";
+import { Briefcase, CreditCard, Hourglass, Languages, LayoutDashboard, ListChecks, MapPinned, UserRound } from "lucide-react";
 import { cx } from "@/components/ui/base";
 
 export const NOM = "Smart TRAVEL";
 
+// Frank (18/11/2026) : « En attendant » doit être dans le menu (la procédure ne commence pas à l'instant T) et
+// l'anglais doit être mis en avant : « Langues » devient « Anglais » (les autres langues restent dans la page).
 export const ONGLETS = [
-  { href: "/accueil", nom: "Accueil", Icone: LayoutDashboard },
-  { href: "/parcours", nom: "Parcours", Icone: ListChecks },
-  { href: "/demarches", nom: "Démarches", Icone: MapPinned },
-  { href: "/langues", nom: "Langues", Icone: Languages },
-  { href: "/emploi", nom: "Emploi", Icone: Briefcase },
-  { href: "/abonnement", nom: "Abonnement", Icone: CreditCard },
-  { href: "/profil", nom: "Profil", Icone: UserRound },
+  { href: "/accueil", nom: "Accueil", Icone: LayoutDashboard, telephone: true },
+  { href: "/parcours", nom: "Parcours", Icone: ListChecks, telephone: true },
+  { href: "/en-attendant", nom: "En attendant", Icone: Hourglass, telephone: true },
+  { href: "/langues", nom: "Anglais", nomOrdinateur: "Anglais et langues", Icone: Languages, telephone: true },
+  { href: "/demarches", nom: "Démarches", Icone: MapPinned, telephone: true },
+  { href: "/emploi", nom: "Emploi", Icone: Briefcase, telephone: true },
+  { href: "/abonnement", nom: "Abonnement", Icone: CreditCard, telephone: false },
+  { href: "/profil", nom: "Profil", Icone: UserRound, telephone: false },
 ] as const;
 
-// Sur téléphone, six onglets au plus tiennent sur 360 points : « Abonnement » laisse sa place à « Emploi ».
-// Il reste dans le menu de l'ordinateur, dans le bandeau de l'essai et dans les boutons « Voir les formules ».
-const ONGLETS_TELEPHONE = ONGLETS.filter((o) => o.href !== "/abonnement");
+// Sur téléphone, six onglets au plus tiennent sur 360 points. « Abonnement » reste dans le menu de l'ordinateur, le
+// bandeau de l'essai et les boutons « Voir les formules » ; « Profil » passe en haut à droite de l'en-tête.
+const ONGLETS_TELEPHONE = ONGLETS.filter((o) => o.telephone);
 
 /** Le logo : une trajectoire qui part d'un point jaune et monte vers la destination. */
 export function Logo({ taille = 36 }: { taille?: number }) {
@@ -46,6 +49,9 @@ export function EnTete() {
         <Link href="/accueil" className="flex min-h-[44px] min-w-0 items-center gap-2">
           <Logo taille={32} />
           <span className="truncate font-titre text-[16px] font-semibold text-ink">{NOM}</span>
+        </Link>
+        <Link href="/profil" aria-label="Mon profil" className="ml-auto flex h-11 w-11 items-center justify-center rounded-full border border-line text-ink-muted hover:text-ink">
+          <UserRound aria-hidden size={20} />
         </Link>
       </div>
     </header>
@@ -72,7 +78,7 @@ export function BarreOnglets() {
                 <span className={cx("flex h-8 items-center justify-center rounded-full transition-colors", serre ? "w-11" : "w-12", actif && "bg-green-100")}>
                   <Icone aria-hidden size={20} strokeWidth={actif ? 2.4 : 2} />
                 </span>
-                <span className={serre ? "whitespace-nowrap" : "max-w-full truncate"}>{nom}</span>
+                <span className={serre ? "max-w-full text-center leading-[11px]" : "max-w-full truncate"}>{nom}</span>
               </Link>
             </li>
           );
@@ -91,7 +97,8 @@ export function MenuOrdinateur() {
         <span className="font-titre text-[18px] font-semibold text-ink">{NOM}</span>
       </Link>
       <nav aria-label="Menu" className="flex flex-col gap-1">
-        {ONGLETS.map(({ href, nom, Icone }) => {
+        {ONGLETS.map((o) => {
+          const { href, nom, Icone } = o;
           const actif = estActif(chemin, href);
           return (
             <Link
@@ -101,7 +108,7 @@ export function MenuOrdinateur() {
               className={cx("flex min-h-[46px] items-center gap-3 rounded-champ px-3 text-[15px] font-medium transition-colors", actif ? "bg-green-100 text-ink" : "text-ink-muted hover:bg-white hover:text-ink")}
             >
               <Icone aria-hidden size={20} className={actif ? "text-green-700" : undefined} />
-              {nom}
+              {"nomOrdinateur" in o ? o.nomOrdinateur : nom}
             </Link>
           );
         })}

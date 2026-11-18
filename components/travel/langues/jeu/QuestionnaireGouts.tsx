@@ -3,13 +3,13 @@
 // Le court questionnaire de goûts : langue, niveau ressenti, centres d'intérêt, minutes par jour.
 // Quatre petites étapes, une question par écran.
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, Check } from "lucide-react";
 import { Badge, Bouton, Carte, Progression, cx } from "@/components/ui/base";
 import { FICHES_LANGUES, GOUTS, languesPour } from "@/lib/travel/langues/jeu/contenu";
 import { objectifDe } from "@/lib/travel/langues/jeu/regles";
-import { MINUTES, type EtatJeu, type Gouts, type LangueJeu, type Minutes, type NiveauRessenti } from "@/lib/travel/langues/jeu/types";
+import { LANGUES_JEU, MINUTES, type EtatJeu, type Gouts, type LangueJeu, type Minutes, type NiveauRessenti } from "@/lib/travel/langues/jeu/types";
 import { destination as trouverDestination } from "@/lib/travel/pays";
 import { Drapeau } from "../../Drapeau";
 import { useSession } from "../../Session";
@@ -76,6 +76,11 @@ function Formulaire({ etat }: { etat: EtatJeu }) {
 
   const [etape, setEtape] = useState(1);
   const [langue, setLangue] = useState<LangueJeu | null>(deja?.langue ?? conseillees[0] ?? null);
+  // Le menu « Apprendre l'anglais » ouvre ce questionnaire avec ?langue=en (Frank, 18/11/2026 : l'anglais mis en avant).
+  useEffect(() => {
+    const voulue = new URLSearchParams(window.location.search).get("langue");
+    if (voulue && (LANGUES_JEU as readonly string[]).includes(voulue)) setLangue(voulue as LangueJeu);
+  }, []);
   const [niveau, setNiveau] = useState<NiveauRessenti | null>(deja?.niveau ?? null);
   const [gouts, setGouts] = useState<string[]>(deja?.gouts ?? []);
   const [minutes, setMinutes] = useState<Minutes | null>(deja?.minutes ?? null);

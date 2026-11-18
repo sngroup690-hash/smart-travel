@@ -5,7 +5,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Check, ChevronDown, ExternalLink, FileText, Lock, MapPin, ShieldAlert, Undo2 } from "lucide-react";
+import { ArrowRight, Check, ChevronDown, ExternalLink, FileText, Lock, MapPin, ShieldAlert, Undo2 } from "lucide-react";
 import { Badge, Bouton, Carte, Progression, TitreCarte, cx } from "@/components/ui/base";
 import { depuisEuro, ecrire, versEuro } from "@/lib/travel/devises";
 import { avancement, etatsEtapes, type EtatEtape } from "@/lib/travel/essai";
@@ -42,11 +42,25 @@ function Cout({ cout }: { cout: Montant | null }) {
   );
 }
 
+// Frank (18/11/2026) : « l'étape "préparer son CV et sa lettre de motivation" doit aider la personne à le faire ».
+// Une étape qui parle d'une chose que Smart TRAVEL sait faire ouvre directement l'outil, au lieu d'un simple texte.
+const OUTILS: { motif: RegExp; href: string; texte: string }[] = [
+  { motif: /\bcv\b|curriculum|lettre de motivation/i, href: "/emploi/cv", texte: "Préparer mon CV maintenant" },
+  { motif: /anglais|allemand|langue|ielts|toefl|toeic|tcf|tef|goethe|delf|dalf/i, href: "/langues", texte: "M'entraîner à la langue" },
+  { motif: /offre|emploi|employeur|candidat|recrut/i, href: "/emploi", texte: "Voir les offres d'emploi" },
+  { motif: /billet|vol\b|avion|compagnie a[ée]rienne/i, href: "/billet", texte: "Demander mon billet d'avion" },
+];
+function outilPour(etape: Etape): { href: string; texte: string } | null {
+  const t = `${etape.titre} ${etape.description ?? ""}`;
+  return OUTILS.find((o) => o.motif.test(t)) ?? null;
+}
+
 function CarteEtape({ etape, etat, enAction, surValider }: { etape: Etape; etat: EtatEtape; enAction: boolean; surValider: (fait: boolean) => void }) {
   const [ouverte, setOuverte] = useState(etat === "en-cours");
   const lisible = etat === "faite" || etat === "en-cours";
+  const outil = outilPour(etape);
   return (
-    <li className={cx("rounded-carte", etat === "en-cours" ? "carte-phare" : "carte", etat === "a-venir" && "opacity-70")}>
+    <li className={cx("etape-entree rounded-carte", etat === "en-cours" ? "carte-phare etape-active" : "carte", etat === "a-venir" && "opacity-70")} style={{ animationDelay: `${Math.min(etape.ordre, 12) * 60}ms` }}>
       <button type="button" className="flex w-full items-center gap-3 p-4 text-left" aria-expanded={lisible ? ouverte : undefined} onClick={() => lisible && setOuverte((o) => !o)} disabled={!lisible}>
         <span
           className={cx(
@@ -66,7 +80,7 @@ function CarteEtape({ etape, etat, enAction, surValider }: { etape: Etape; etat:
       </button>
 
       {lisible && ouverte ? (
-        <div className="flex flex-col gap-3 border-t border-line px-4 pb-4 pt-3">
+        <div className="etape-ouvre flex flex-col gap-3 border-t border-line px-4 pb-4 pt-3">
           {etape.description ? <p className="whitespace-pre-line text-[15px] leading-relaxed text-ink">{etape.description}</p> : null}
           {etape.ou ? (
             <p className="flex items-start gap-2 text-petit text-ink">
@@ -94,6 +108,11 @@ function CarteEtape({ etape, etat, enAction, surValider }: { etape: Etape; etat:
                 ))}
               </ul>
             </div>
+          ) : null}
+          {outil ? (
+            <Link href={outil.href} className="bouton-or inline-flex min-h-[48px] items-center justify-center gap-2 rounded-champ px-4 text-[15px] font-semibold">
+              {outil.texte} <ArrowRight aria-hidden size={18} />
+            </Link>
           ) : null}
           {etat === "en-cours" ? (
             <Bouton disabled={enAction} onClick={() => surValider(true)}>

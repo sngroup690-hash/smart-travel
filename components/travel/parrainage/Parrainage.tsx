@@ -75,7 +75,7 @@ export function Parrainage() {
         </p>
         <h1 className="titre-lueur text-[24px]">Invitez, et la formule Complet vous est offerte</h1>
         <p className="mt-1 text-petit leading-relaxed text-ink-muted">
-          Partagez votre lien. Quand {p?.seuil ?? 50} personnes se sont inscrites grâce à lui, vous recevez automatiquement {p?.jours ?? 30} jours de formule Complet : les guides des dix destinations, le groupe WhatsApp d&apos;entraide, l&apos;emploi, le CV et les langues.
+          Partagez votre lien. Quand {p?.seuil ?? 11} personnes se sont inscrites grâce à lui, vous recevez automatiquement {p?.jours ?? 30} jours de formule Complet : les guides des dix destinations, le groupe WhatsApp d&apos;entraide, l&apos;emploi, le CV et les langues.
         </p>
       </div>
 

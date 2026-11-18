@@ -63,11 +63,22 @@ export function Academie() {
     <div className="flex flex-col gap-5">
       <div>
         <p className="flex items-center gap-2 text-petit text-ink-muted">
-          <GraduationCap aria-hidden size={16} /> Académie de langues
+          <GraduationCap aria-hidden size={16} /> Anglais et langues
         </p>
-        <h1 className="titre-lueur text-[24px]">Préparez votre test de langue</h1>
-        <p className="mt-1 text-petit text-ink-muted">Les quatre épreuves de chaque examen, au format exact : lecture, écoute, écrit et oral. Entraînement corrigé, examen blanc minuté, révision de vos erreurs, et correction de l&apos;écrit et de l&apos;oral sur la grille officielle.</p>
+        <h1 className="titre-lueur text-[24px]">Apprenez l&apos;anglais, préparez votre test</h1>
+        <p className="mt-1 text-petit text-ink-muted">L&apos;anglais en jouant quelques minutes par jour, puis les quatre épreuves de chaque examen au format exact : lecture, écoute, écrit et oral, avec correction sur la grille officielle.</p>
       </div>
+
+      {/* Frank (18/11/2026) : « il faut mettre là où on apprend l'anglais, en exergue ». Grande porte d'entrée, qui brille. */}
+      <Link href="/langues/jeu/gouts?langue=en" className="anglais-phare relative flex items-center gap-4 overflow-hidden rounded-carte border border-yellow-500 p-5 text-white shadow-carte transition hover:-translate-y-0.5" style={{ background: "linear-gradient(135deg, #0B3D2E, #011A14)" }}>
+        <span aria-hidden className="anglais-reflet pointer-events-none absolute inset-0" />
+        <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full text-[28px]" style={{ background: "rgba(255,255,255,0.14)" }} aria-hidden>🇬🇧</span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-titre text-[19px] font-bold">Apprendre l&apos;anglais en jouant</span>
+          <span className="mt-0.5 block text-petit leading-snug text-white opacity-80">5 à 15 minutes par jour, sur ce que vous aimez et sur votre départ. Missions, vidéos, série de jours et récompenses.</span>
+        </span>
+        <ChevronRight aria-hidden size={22} className="shrink-0 text-white opacity-80" />
+      </Link>
 
       {/* L'autre porte de l'académie : apprendre la langue en jouant, selon ses goûts (les tests, eux, ne changent pas). */}
       <Link href="/langues/jeu" className="carte-phare flex items-center gap-3 rounded-carte p-4 transition-colors hover:border-green-600">
@@ -75,7 +86,7 @@ export function Academie() {
           <Gamepad2 aria-hidden size={24} />
         </span>
         <span className="min-w-0 flex-1">
-          <span className="block font-titre text-[17px] font-semibold text-ink">Apprendre en jouant</span>
+          <span className="block font-titre text-[17px] font-semibold text-ink">Une autre langue en jouant</span>
           <span className="mt-0.5 block text-petit leading-snug text-ink-muted">Des missions de quelques minutes, sur ce que vous aimez et sur votre départ. Séries, vidéos, série de jours et récompenses.</span>
         </span>
         <ChevronRight aria-hidden size={20} className="shrink-0 text-ink-muted" />
