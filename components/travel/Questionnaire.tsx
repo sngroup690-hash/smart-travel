@@ -23,14 +23,40 @@ const ICONES: Record<Projet, typeof Briefcase> = { ETUDES: GraduationCap, TRAVAI
 
 const TITRES = ["Votre projet", "Départ et destination", "Votre profil", "Votre situation", "Votre faisabilité"];
 
-function Question({ titre, aide, children }: { titre: string; aide?: string; children: React.ReactNode }) {
+// Frank (18/11/2026) : « ludique, fluide, animé » ; ce qui reste à choisir clignote pour guider la personne.
+function Question({ titre, aide, manque = false, relance = 0, children }: { titre: string; aide?: string; manque?: boolean; relance?: number; children: React.ReactNode }) {
   return (
-    <fieldset className="flex flex-col gap-2">
-      <legend className="mb-1 text-[15px] font-semibold text-ink">{titre}</legend>
+    <fieldset
+      key={manque && relance ? `relance-${relance}` : "q"}
+      data-manque={manque || undefined}
+      className={cx("q-question flex flex-col gap-2 rounded-carte", manque && "q-manque", manque && relance > 0 && "q-relance")}
+    >
+      <legend className="mb-1 text-[15px] font-semibold text-ink">
+        {titre}
+        {manque ? <span className="q-pastille" aria-label="(à choisir)" /> : null}
+      </legend>
       {aide ? <p className="-mt-1 text-petit text-ink-muted">{aide}</p> : null}
       {children}
     </fieldset>
   );
+}
+
+/** Les questions sans réponse de l'étape (celles qui clignotent). */
+function manquants(etape: number, r: Reponses): Set<string> {
+  const m = new Set<string>();
+  if (etape === 0 && r.projet === null) m.add("projet");
+  if (etape === 1) {
+    if (!r.paysDepart) m.add("pays");
+    if (!r.villeDepart || !r.villeDepart.trim()) m.add("ville");
+    if (!r.destination) m.add("destination");
+  }
+  if (etape === 2 && r.diplome === null) m.add("diplome");
+  if (etape === 3) {
+    if (r.passeport === null || (r.passeport && !r.passeportExpire)) m.add("passeport");
+    if (r.situation === null) m.add("situation");
+    if (r.capital === null || r.capital < 0 || !r.devise) m.add("capital");
+  }
+  return m;
 }
 
 function etapeValide(etape: number, r: Reponses): boolean {
@@ -45,7 +71,24 @@ export function Questionnaire({ modification = false }: { modification?: boolean
   const s = useSession();
   const routeur = useRouter();
   const { reponses: r, changer } = s;
-  const [etape, setEtape] = useState(0);
+  const [etape, setEtapeBrute] = useState(0);
+  const [sens, setSens] = useState<"avant" | "arriere">("avant");
+  const [relance, setRelance] = useState(0);
+  const setEtape = (n: number) => {
+    setSens(n >= etape ? "avant" : "arriere");
+    setRelance(0);
+    setEtapeBrute(n);
+    if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+  const manque = manquants(etape, r);
+  const vide = (cle: string) => manque.has(cle);
+  // Continuer sans tout avoir choisi : les questions manquantes clignotent et la première vient à l'écran.
+  const avancer = () => {
+    if (etapeValide(etape, r)) return setEtape(etape + 1);
+    setRelance((n) => n + 1);
+    try { navigator.vibrate?.(60); } catch { /* pas de vibreur */ }
+    window.setTimeout(() => document.querySelector("[data-manque]")?.scrollIntoView({ behavior: "smooth", block: "center" }), 30);
+  };
   const [destinations, setDestinations] = useState(DESTINATIONS.map((d) => ({ code: d.code, nom: d.nom })));
   const [apercu, setApercu] = useState<(Apercu & { departExact: boolean }) | null>(null);
   const [chargement, setChargement] = useState<"" | "en-cours" | "absent" | "erreur">("");
@@ -92,6 +135,11 @@ export function Questionnaire({ modification = false }: { modification?: boolean
   }, [etape, r.paysDepart, r.destination, r.projet]);
 
   const pays = paysDepart(r.paysDepart);
+  // La monnaie affichée est retenue d'office : avant, « FCFA » s'affichait sans être choisi et le bouton restait bloqué.
+  const deviseParDefaut = pays?.devise ?? "XAF";
+  useEffect(() => {
+    if (etape === 3 && !r.devise) changer({ devise: deviseParDefaut });
+  }, [etape, r.devise, deviseParDefaut, changer]);
   const faisabilite = useMemo(() => (apercu ? calculerFaisabilite(apercu, r, s.taux) : null), [apercu, r, s.taux]);
   const capitalEur = r.capital !== null && r.devise ? versEuro(r.capital, r.devise, s.taux) : null;
 
@@ -121,16 +169,18 @@ export function Questionnaire({ modification = false }: { modification?: boolean
       </header>
       <div className="mb-5 grid grid-cols-5 gap-1.5" aria-hidden>
         {TITRES.map((t, i) => (
-          <span key={t} className={cx("h-1.5 rounded-full transition-colors", i <= etape ? "bg-green-600" : "bg-line")} />
+          <span key={t} className="relative h-1.5 overflow-hidden rounded-full bg-line">
+            <span className={cx("q-barre absolute inset-0 rounded-full bg-green-600", i <= etape && "q-barre-pleine", i === etape && "q-barre-active")} />
+          </span>
         ))}
       </div>
 
-      <div className="scene flex-1">
-        <div className="flex flex-col gap-5">
+      <div className="scene questionnaire flex-1">
+        <div key={etape} className={cx("flex flex-col gap-5", sens === "avant" ? "q-entre-avant" : "q-entre-arriere")}>
           {etape === 0 ? (
             <>
               <h1 className="titre-lueur text-[26px]">Quel est votre projet ?</h1>
-              <div className="grid gap-3 sm:grid-cols-2">
+              <div data-manque={vide("projet") || undefined} className={cx("grid gap-3 rounded-carte sm:grid-cols-2", vide("projet") && "q-manque", vide("projet") && relance > 0 && "q-relance")}>
                 {PROJETS.map((p) => {
                   const Icone = ICONES[p.code];
                   const choisi = r.projet === p.code;
@@ -139,7 +189,10 @@ export function Questionnaire({ modification = false }: { modification?: boolean
                       key={p.code}
                       type="button"
                       aria-pressed={choisi}
-                      onClick={() => changer({ projet: p.code })}
+                      onClick={() => {
+                        changer({ projet: p.code });
+                        window.setTimeout(() => setEtape(1), 380);
+                      }}
                       className={cx("flex min-h-[84px] items-center gap-3 rounded-carte p-4 text-left transition", choisi ? "carte-phare" : "carte hover:border-green-600")}
                     >
                       <span className={cx("flex h-12 w-12 shrink-0 items-center justify-center rounded-full", choisi ? "bg-green-600 text-on-green" : "bg-green-100 text-green-700")}>
@@ -160,7 +213,7 @@ export function Questionnaire({ modification = false }: { modification?: boolean
           {etape === 1 ? (
             <>
               <h1 className="titre-lueur text-[26px]">D&apos;où partez-vous, et vers où ?</h1>
-              <Question titre="Votre pays actuel">
+              <Question titre="Votre pays actuel" manque={vide("pays")} relance={relance}>
                 <select
                   className="champ"
                   value={r.paysDepart ?? ""}
@@ -178,7 +231,7 @@ export function Questionnaire({ modification = false }: { modification?: boolean
                 </select>
               </Question>
               {pays ? (
-                <Question titre="Votre ville" aide="Pour vous indiquer les bureaux les plus proches.">
+                <Question titre="Votre ville" manque={vide("ville")} relance={relance} aide="Pour vous indiquer les bureaux les plus proches.">
                   <div className="flex flex-wrap gap-2">
                     {pays.villes.map((v) => (
                       <Puce key={v} active={r.villeDepart === v} onClick={() => changer({ villeDepart: v })}>
@@ -195,7 +248,7 @@ export function Questionnaire({ modification = false }: { modification?: boolean
                   />
                 </Question>
               ) : null}
-              <Question titre="Le pays visé">
+              <Question titre="Le pays visé" manque={vide("destination")} relance={relance}>
                 <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
                   {destinations.map((d) => (
                     <Puce key={d.code} active={r.destination === d.code} onClick={() => changer({ destination: d.code })} className="justify-start">
@@ -211,7 +264,7 @@ export function Questionnaire({ modification = false }: { modification?: boolean
           {etape === 2 ? (
             <>
               <h1 className="titre-lueur text-[26px]">Votre parcours jusqu&apos;ici</h1>
-              <Question titre="Dernier diplôme obtenu">
+              <Question titre="Dernier diplôme obtenu" manque={vide("diplome")} relance={relance}>
                 <div className="flex flex-wrap gap-2">
                   {DIPLOMES.map((d) => (
                     <Puce key={d.code} active={r.diplome === d.code} onClick={() => changer({ diplome: d.code })}>
@@ -264,7 +317,7 @@ export function Questionnaire({ modification = false }: { modification?: boolean
           {etape === 3 ? (
             <>
               <h1 className="titre-lueur text-[26px]">Votre situation aujourd&apos;hui</h1>
-              <Question titre={"Avez-vous un passeport valide ?"}>
+              <Question titre={"Avez-vous un passeport valide ?"} manque={vide("passeport")} relance={relance}>
                 <div className="flex gap-2">
                   <Puce active={r.passeport === true} onClick={() => changer({ passeport: true })}>
                     Oui
@@ -280,7 +333,7 @@ export function Questionnaire({ modification = false }: { modification?: boolean
                   </label>
                 ) : null}
               </Question>
-              <Question titre="Situation familiale">
+              <Question titre="Situation familiale" manque={vide("situation")} relance={relance}>
                 <div className="flex flex-wrap gap-2">
                   {SITUATIONS.map((x) => (
                     <Puce key={x.code} active={r.situation === x.code} onClick={() => changer({ situation: x.code })}>
@@ -301,7 +354,7 @@ export function Questionnaire({ modification = false }: { modification?: boolean
                   </span>
                 </label>
               </Question>
-              <Question titre="Capital disponible pour le projet" aide="Ce que vous pouvez réellement mobiliser : épargne, aide de la famille, garant. Personne d'autre que vous ne voit ce montant.">
+              <Question titre="Capital disponible pour le projet" manque={vide("capital")} relance={relance} aide="Ce que vous pouvez réellement mobiliser : épargne, aide de la famille, garant. Personne d'autre que vous ne voit ce montant.">
                 <div className="flex gap-2">
                   <input
                     className="champ montant"
@@ -313,7 +366,7 @@ export function Questionnaire({ modification = false }: { modification?: boolean
                       changer({ capital: chiffres === "" ? null : Number(chiffres) });
                     }}
                   />
-                  <select className="champ w-[120px] shrink-0" value={r.devise ?? ""} onChange={(e) => changer({ devise: e.target.value || null })} aria-label="Monnaie">
+                  <select className="champ w-[120px] shrink-0" value={r.devise ?? deviseParDefaut} onChange={(e) => changer({ devise: e.target.value || null })} aria-label="Monnaie">
                     {[...new Set([pays?.devise ?? "XAF", "EUR"])].map((d) => (
                       <option key={d} value={d}>
                         {d === "EUR" ? "Euros" : d === "XAF" || d === "XOF" ? "FCFA" : d}
@@ -377,7 +430,7 @@ export function Questionnaire({ modification = false }: { modification?: boolean
           </Bouton>
         ) : null}
         {etape < 4 ? (
-          <Bouton className="flex-1" disabled={!etapeValide(etape, r)} onClick={() => setEtape(etape + 1)}>
+          <Bouton className={cx("flex-1", !etapeValide(etape, r) && "opacity-80")} onClick={avancer}>
             {etape === 3 ? "Voir ma faisabilité" : "Continuer"} <ArrowRight aria-hidden size={18} />
           </Bouton>
         ) : (
