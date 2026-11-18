@@ -13,6 +13,7 @@ import { destination as trouverDestination } from "@/lib/travel/pays";
 import type { Apercu } from "@/lib/travel/types";
 import { Billet, Jauge } from "./Resultat";
 import { useSession } from "./Session";
+import { CarteGuideOffert } from "./GuideOffert";
 import { useFeuille } from "./useFeuille";
 
 export function TableauDeBord() {
@@ -50,6 +51,9 @@ export function TableauDeBord() {
         <p className="text-petit text-ink-muted">Bonjour{s.email ? `, ${s.email.split("@")[0]}` : ""}</p>
         <h1 className="titre-lueur text-[26px]">Votre projet, où il en est</h1>
       </div>
+
+      {/* Frank (18/11/2026) : le guide pratique offert à l'inscription, toujours à portée de main. */}
+      <CarteGuideOffert />
 
       <Billet reponses={r} nomVisa={feuille?.procedure?.nomVisa ?? apercu?.nomVisa} />
 
@@ -168,14 +172,15 @@ export function TableauDeBord() {
         <ArrowRight aria-hidden size={18} className="shrink-0 text-ink-muted" />
       </Link>
 
-      {/* Parrainage (session langues-ludiques, 16/11) : 50 inscrits par le lien = la formule Complet offerte. */}
-      <Link href="/parrainage" className="carte flex items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
-        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
+      {/* Parrainage : 11 inscrits par le lien = la formule Complet offerte (Frank, 18/11/2026 : « 50 c'est beaucoup, mets 11 »,
+          et le bandeau doit clignoter). Le vrai seuil est en base (tv_reglages.parrainage_seuil = 11). */}
+      <Link href="/parrainage" className="parrainage-clignote carte flex items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
+        <span className="parrainage-cadeau flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
           <Gift aria-hidden size={20} />
         </span>
         <span className="min-w-0 flex-1">
           <span className="block font-semibold text-ink">Invitez vos proches</span>
-          <span className="block text-petit text-ink-muted">Partagez votre lien : quand 50 personnes s&apos;inscrivent, la formule Complet vous est offerte.</span>
+          <span className="block text-petit text-ink-muted">Partagez votre lien : quand 11 personnes s&apos;inscrivent, la formule Complet vous est offerte.</span>
         </span>
         <ArrowRight aria-hidden size={18} className="shrink-0 text-ink-muted" />
       </Link>

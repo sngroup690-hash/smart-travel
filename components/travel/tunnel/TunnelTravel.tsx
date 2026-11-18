@@ -15,6 +15,7 @@ import {
   CalendarX,
   Check,
   FileWarning,
+  Gift,
   Languages,
   ListChecks,
   Lock,
@@ -106,6 +107,22 @@ function Trait({ children }: { children: React.ReactNode }) {
 }
 
 /** Le bouton du tunnel : un lien vers #inscription, intercepté par ModaleInscription (le formulaire s'ouvre par-dessus). */
+// Frank (18/11/2026) : dire tout de suite qu'un guide pratique complet est offert dès l'inscription.
+function CadeauGuide() {
+  return (
+    <a href="#inscription" className={`${css.verre} mx-auto mt-5 flex max-w-md items-center gap-3 rounded-2xl px-4 py-3 text-left ring-1 ring-[rgba(255,212,59,0.45)]`}>
+      <span className="grid h-11 w-11 flex-none place-items-center rounded-xl bg-[#ffd43b] text-[#0e1712]">
+        <Gift aria-hidden size={22} />
+      </span>
+      <span className="min-w-0">
+        <span className={`block text-mention font-bold uppercase tracking-widest ${JAUNE}`}>Offert dès l&apos;inscription</span>
+        <span className="block font-titre text-[16px] font-bold leading-snug">Le guide pratique complet « Partir à l&apos;étranger, étape par étape »</span>
+        <span className="block text-mention text-[rgba(255,255,255,0.72)]">Pour faire vos démarches pas à pas, même en dehors de la plateforme.</span>
+      </span>
+    </a>
+  );
+}
+
 function Bouton({ texte = "ACCÉDER À LA PLATEFORME", grand = false }: { texte?: string; grand?: boolean }) {
   return (
     <div className="flex flex-col items-center px-4">
@@ -189,6 +206,7 @@ export function TunnelTravel({ destinations, offres: toutesOffres = [], pays = n
           <div className="mt-7">
             <Bouton grand />
           </div>
+          <CadeauGuide />
           <ul className="mx-auto mt-6 flex max-w-2xl flex-wrap justify-center gap-2 text-petit font-semibold">
             {SANS.map((x) => (
               <li key={x} className={`${css.verre} flex items-center gap-1.5 rounded-full px-3.5 py-1.5`}>
@@ -472,12 +490,12 @@ export function TunnelTravel({ destinations, offres: toutesOffres = [], pays = n
           <div className="relative">
             <h2 className="px-3 font-titre text-[28px] font-bold leading-tight md:text-[38px]">Votre départ {choisi ? ou : ""} commence aujourd&apos;hui</h2>
             <p className="mx-auto mt-3 max-w-xl px-3 text-[rgba(255,255,255,0.80)]">
-              Créez votre espace en 30 secondes, puis rejoignez le groupe WhatsApp {NOM}
-              {choisi ? ` ${choisi.nom}` : ""} : votre plan vous attend.
+              Créez votre espace en 30 secondes : votre plan{choisi ? ` pour ${choisi.nom}` : ""} vous attend, et votre guide pratique complet vous est offert tout de suite.
             </p>
             <div className="mt-8">
               <Bouton grand />
             </div>
+            <CadeauGuide />
             <p className="mt-3 text-mention text-[rgba(255,255,255,0.60)]">Vos informations restent privées · Zéro spam</p>
           </div>
         </div>

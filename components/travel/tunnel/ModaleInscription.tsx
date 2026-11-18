@@ -68,6 +68,7 @@ export function ModaleInscription({ pays = null, titre }: { pays?: string | null
             <p className="text-mention font-bold uppercase tracking-[0.2em] text-[#3fe08e]">Inscription en 30 secondes</p>
             <p className="mt-1 font-titre text-[22px] font-bold leading-tight text-ink">{titre}</p>
             <p className="mt-1 text-petit text-ink-muted">Votre nom, votre e-mail et votre numéro WhatsApp. Pas de mot de passe à retenir.</p>
+            <p className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-yellow-100 px-3 py-1 text-mention font-semibold text-ink">Cadeau : votre guide pratique complet, tout de suite après l&apos;inscription</p>
           </div>
           <button type="button" onClick={() => setOuverte(false)} aria-label="Fermer" className="grid h-10 w-10 flex-none place-items-center rounded-full border border-line text-ink-muted">
             <X aria-hidden size={18} />
