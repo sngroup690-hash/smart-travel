@@ -9,7 +9,7 @@ import { useEffect, useId, useState } from "react";
 import { ArrowRight, Loader2 } from "lucide-react";
 import { Bouton } from "@/components/ui/base";
 import { INDICATIFS, indicatifDe, numeroWhatsApp } from "@/lib/travel/contact";
-import { entrerAvecEmail, entrerAvecNomEtEmail, envoyerCode, verifierCode, EMAIL_VALIDE, nomAccepte } from "@/lib/travel/entree";
+import { entrerAvecEmail, entrerAvecNomEtEmail, EMAIL_VALIDE, nomAccepte } from "@/lib/travel/entree";
 import { FormulaireConnexion } from "./FormulaireConnexion";
 import { inscriptionPixel } from "@/lib/travel/pixel";
 
@@ -50,9 +50,7 @@ export function EntreeRapide({
     if (vu && INDICATIFS.some((p) => p.code === vu)) setPays(vu);
   }, []);
   const [erreur, setErreur] = useState("");
-  const [info, setInfo] = useState("");
   const etiquette = sombre ? "text-on-band" : "text-ink";
-  const doux = sombre ? "text-on-band-muted" : "text-ink-muted";
   const lien = sombre ? "text-yellow-500" : "text-green-700";
 
   async function valider(e: React.FormEvent) {
@@ -73,30 +71,20 @@ export function EntreeRapide({
       if (suiviPub) inscriptionPixel();
       return surEntree(true);
     }
-    if (r.etat === "existe") return setEtape("existe");
+    if (r.etat === "existe") return setEtape(r.authenticator ? "code" : "mot-de-passe");
     setErreur(r.message);
   }
 
-  async function demanderCode() {
-    setErreur("");
-    setInfo("");
-    setEnCours(true);
-    const refus = await envoyerCode(email);
-    setEnCours(false);
-    if (refus) return setErreur(refus);
-    setEtape("code");
-    setInfo(`Code envoyé à ${email.trim().toLowerCase()}. Regardez aussi dans les courriers indésirables.`);
-  }
-
+  // Équipe et comptes avec Authenticator : le code de l'application (Frank, 18/11/2026 : plus de code par e-mail).
   async function validerCode(e: React.FormEvent) {
     e.preventDefault();
     setErreur("");
-    if (code.replace(/\D/g, "").length < 6) return setErreur("Le code a 6 chiffres.");
+    if (code.replace(/D/g, "").length !== 6) return setErreur("Le code a 6 chiffres.");
     setEnCours(true);
-    const refus = await verifierCode(email, code);
+    const r = await entrerAvecEmail(email, code);
     setEnCours(false);
-    if (refus) return setErreur(refus);
-    surEntree(false);
+    if (r.etat === "entre") return surEntree(false);
+    setErreur(r.etat === "erreur" ? r.message : "Code incorrect.");
   }
 
   const alerte = erreur ? (
@@ -125,7 +113,7 @@ export function EntreeRapide({
     const r = await entrerAvecEmail(email);
     setEnCours(false);
     if (r.etat === "entre") return surEntree(false);
-    if (r.etat === "existe") return setEtape("existe");
+    if (r.etat === "existe") return setEtape(r.authenticator ? "code" : "mot-de-passe");
     setErreur(r.message);
   }
 
@@ -170,42 +158,26 @@ export function EntreeRapide({
     return (
       <form onSubmit={validerCode} noValidate className="flex w-full flex-col gap-3 text-left">
         <p className={`text-[15px] leading-relaxed ${etiquette}`}>
-          Vous avez déjà un compte Smart avec <strong className="break-all">{email.trim().toLowerCase()}</strong>. Pour l&apos;ouvrir, on vous envoie un code à 6 chiffres par e-mail.
+          Ce compte est protégé (<strong className="break-all">{email.trim().toLowerCase()}</strong>). Ouvrez votre application Authenticator et tapez le code à 6 chiffres affiché pour Smart.
         </p>
-        {etape === "code" ? (
-          <>
-            {info ? <p role="status" className={`text-petit ${doux}`}>{info}</p> : null}
-            <label htmlFor={`${id}-code`} className={`text-petit font-medium ${etiquette}`}>
-              Code reçu par e-mail
-            </label>
-            <input
-              id={`${id}-code`}
-              inputMode="numeric"
-              autoComplete="one-time-code"
-              maxLength={8}
-              value={code}
-              onChange={(e) => setCode(e.target.value)}
-              placeholder="123456"
-              className={`${CHAMP} montant tracking-[0.3em]`}
-            />
-            {alerte}
-            <Bouton type="submit" disabled={enCours} className="w-full">
-              {enCours ? <Loader2 aria-hidden size={18} className="animate-spin" /> : null}
-              Ouvrir mon compte
-            </Bouton>
-            <button type="button" disabled={enCours} onClick={demanderCode} className={`min-h-[44px] text-petit font-medium underline ${lien}`}>
-              Renvoyer un code
-            </button>
-          </>
-        ) : (
-          <>
-            {alerte}
-            <Bouton type="button" disabled={enCours} onClick={demanderCode} className="w-full">
-              {enCours ? <Loader2 aria-hidden size={18} className="animate-spin" /> : null}
-              Recevoir mon code
-            </Bouton>
-          </>
-        )}
+        <label htmlFor={`${id}-code`} className={`text-petit font-medium ${etiquette}`}>
+          Code de l&apos;application Authenticator
+        </label>
+        <input
+          id={`${id}-code`}
+          inputMode="numeric"
+          autoComplete="one-time-code"
+          maxLength={8}
+          value={code}
+          onChange={(e) => setCode(e.target.value)}
+          placeholder="123456"
+          className={`${CHAMP} montant tracking-[0.3em]`}
+        />
+        {alerte}
+        <Bouton type="submit" disabled={enCours} className="w-full">
+          {enCours ? <Loader2 aria-hidden size={18} className="animate-spin" /> : null}
+          Ouvrir mon compte
+        </Bouton>
         <div className="flex flex-wrap justify-center gap-x-5">
           <button type="button" onClick={() => setEtape("mot-de-passe")} className={`min-h-[44px] text-petit font-medium underline ${lien}`}>
             J&apos;ai un mot de passe

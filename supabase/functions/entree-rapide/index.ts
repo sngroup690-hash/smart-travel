@@ -64,6 +64,37 @@ function telephonePropre(brut: unknown): string {
   return chiffres.length >= 8 && chiffres.length <= 15 ? `+${chiffres}` : "";
 }
 
+// Code à 6 chiffres d'une application Authenticator (TOTP, 30 s, SHA-1), calculé à partir de la clé du compte.
+function base32(texte: string): Uint8Array {
+  const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567";
+  let bits = "";
+  for (const c of texte.replace(/=+$/, "").toUpperCase()) {
+    const v = alphabet.indexOf(c);
+    if (v >= 0) bits += v.toString(2).padStart(5, "0");
+  }
+  const octets = new Uint8Array(Math.floor(bits.length / 8));
+  for (let i = 0; i < octets.length; i++) octets[i] = parseInt(bits.slice(i * 8, i * 8 + 8), 2);
+  return octets;
+}
+
+async function codeAuthenticator(cle: string, pas: number): Promise<string> {
+  const k = await crypto.subtle.importKey("raw", base32(cle), { name: "HMAC", hash: "SHA-1" }, false, ["sign"]);
+  const compteur = new ArrayBuffer(8);
+  new DataView(compteur).setBigUint64(0, BigInt(pas));
+  const h = new Uint8Array(await crypto.subtle.sign("HMAC", k, compteur));
+  const o = h[h.length - 1] & 15;
+  const n = ((h[o] & 127) << 24) | (h[o + 1] << 16) | (h[o + 2] << 8) | h[o + 3];
+  return String(n % 1_000_000).padStart(6, "0");
+}
+
+async function authenticatorValide(cles: string[], code: string): Promise<boolean> {
+  const pas = Math.floor(Date.now() / 30_000);
+  for (const cle of cles) {
+    for (const d of [-1, 0, 1]) if ((await codeAuthenticator(cle, pas + d)) === code) return true;
+  }
+  return false;
+}
+
 function motDePasseAuHasard(): string {
   const octets = crypto.getRandomValues(new Uint8Array(24));
   return btoa(String.fromCharCode(...octets)).replace(/[^A-Za-z0-9]/g, "").slice(0, 28) + "7a";
@@ -87,7 +118,7 @@ Deno.serve(async (req) => {
   const nom = nomPropre(corps.nom);
   const email = String(corps.email ?? "").trim().toLowerCase().slice(0, 200);
   const retour = corps.mode === "retour";
-  if (!retour && nom.replace(/[^\p{L}]/gu, "").length < 2) return reponse({ erreur: "Écrivez votre nom." }, 400, origine);
+  if (!retour && corps.mode !== "authenticator" && nom.replace(/[^\p{L}]/gu, "").length < 2) return reponse({ erreur: "Écrivez votre nom." }, 400, origine);
   if (!EMAIL.test(email)) return reponse({ erreur: "Écrivez une adresse e-mail valide." }, 400, origine);
 
   const url = Deno.env.get("SUPABASE_URL")!;
@@ -110,7 +141,11 @@ Deno.serve(async (req) => {
   // Ouvre un compte existant avec l'e-mail seul, si la base l'accepte ; sinon « existe » (code par e-mail).
   const ouvrirExistant = async () => {
     const { data: uid, error } = await base.rpc("entree_rapide_retour", { p_email: email });
-    if (error || !uid) return reponse({ existe: true }, 200, origine);
+    if (error || !uid) {
+      // Compte protégé ou avec Authenticator : l'écran demande le code de l'application, sinon le mot de passe.
+      const { data: cles } = await base.rpc("entree_rapide_authenticator", { p_email: email });
+      return reponse({ existe: true, authenticator: Array.isArray(cles) && cles.length > 0 }, 200, origine);
+    }
     const { data: lienRetour, error: refusRetour } = await base.auth.admin.generateLink({ type: "magiclink", email });
     const jetonRetour = lienRetour?.properties?.hashed_token;
     if (refusRetour || !jetonRetour) return reponse({ existe: true }, 200, origine);
@@ -123,6 +158,27 @@ Deno.serve(async (req) => {
   }
 
   if (retour) return await ouvrirExistant();
+
+  // E-mail + code de l'application Authenticator (administrateurs, équipe, comptes qui l'ont réglée).
+  if (corps.mode === "authenticator") {
+    const code = String(corps.code ?? "").replace(/\D/g, "");
+    if (code.length !== 6) return reponse({ erreur: "Le code a 6 chiffres." }, 400, origine);
+    const quart = new Date(Date.now() - 900_000).toISOString();
+    const { count: echecs } = await base.from("entree_rapide_journal").select("id", { count: "exact", head: true })
+      .eq("reseau", reseau).like("site", "%-a2f-echec").gte("cree_le", quart);
+    if ((echecs ?? 0) >= 8) return reponse({ erreur: "Trop d'essais. Réessayez dans 15 minutes." }, 429, origine);
+    const { data: cles } = await base.rpc("entree_rapide_authenticator", { p_email: email });
+    const ok = Array.isArray(cles) && cles.length > 0 && (await authenticatorValide(cles as string[], code));
+    if (!ok) {
+      await base.from("entree_rapide_journal").insert({ site: `${String(corps.site)}-a2f-echec`, reseau, user_id: null });
+      return reponse({ erreur: "Code incorrect. Regardez le code affiché maintenant dans votre application." }, 400, origine);
+    }
+    const { data: lienA2f, error: refusA2f } = await base.auth.admin.generateLink({ type: "magiclink", email });
+    const jetonA2f = lienA2f?.properties?.hashed_token;
+    if (refusA2f || !jetonA2f) return reponse({ erreur: "Service indisponible, réessayez dans un instant." }, 503, origine);
+    await base.from("entree_rapide_journal").insert({ site: `${String(corps.site)}-a2f`, reseau, user_id: lienA2f.user?.id ?? null });
+    return reponse({ ok: true, jeton: jetonA2f, retour: true }, 200, origine);
+  }
 
   const telephone = telephonePropre(corps.telephone);
   const { error: refusCreation } = await base.auth.admin.createUser({

@@ -10,6 +10,7 @@ import { Lock, X } from "lucide-react";
 import { NOM } from "@/components/travel/Coque";
 import { EntreeRapide } from "@/components/travel/EntreeRapide";
 import { useSession } from "@/components/travel/Session";
+import { ouvrirCadeau } from "@/lib/travel/tunnel";
 
 export function ModaleInscription({ pays = null, titre }: { pays?: string | null; titre: string }) {
   const s = useSession();
@@ -72,7 +73,18 @@ export function ModaleInscription({ pays = null, titre }: { pays?: string | null
             <X aria-hidden size={18} />
           </button>
         </div>
-        <EntreeRapide bouton={`Entrer dans ${NOM}`} surEntree={(nouveau) => routeur.push(nouveau ? "/inscription/groupe" : "/accueil")} />
+        {/* Frank (18/11/2026) : plus de détour par le groupe WhatsApp (les inscrits partaient sur WhatsApp et ne
+            faisaient jamais leur dossier). Accès offert ouvert tout de suite, puis le dossier ; le groupe est proposé
+            par le bandeau de l'espace. */}
+        <EntreeRapide
+          bouton={`Entrer dans ${NOM}`}
+          surEntree={(nouveau) => {
+            if (!nouveau) return routeur.push("/accueil");
+            void ouvrirCadeau()
+              .catch(() => undefined)
+              .finally(() => routeur.push("/bienvenue"));
+          }}
+        />
         <p className="mt-3 flex items-center justify-center gap-1.5 text-center text-mention text-ink-muted">
           <Lock aria-hidden size={13} className="shrink-0" /> Aucune carte bancaire · Vos informations restent privées
         </p>

@@ -17,6 +17,7 @@ import { EntreeRapide } from "./EntreeRapide";
 import { Logo, NOM } from "./Coque";
 import { ResultatFaisabilite } from "./Resultat";
 import { useSession } from "./Session";
+import { ouvrirCadeau } from "@/lib/travel/tunnel";
 
 const ICONES: Record<Projet, typeof Briefcase> = { ETUDES: GraduationCap, TRAVAIL: Briefcase, LANGUE: Languages, TOURISME: Camera };
 
@@ -394,7 +395,10 @@ export function Questionnaire({ modification = false }: { modification?: boolean
           bouton="Ouvrir mon plan"
           surEntree={(nouveau) => {
             setConnexion(false);
-            routeur.push(nouveau ? "/inscription/groupe" : "/accueil");
+            // Frank (18/11/2026) : le dossier est gardé et l'accès offert ouvert tout de suite, sans détour par le groupe.
+            void (nouveau ? ouvrirCadeau().catch(() => undefined) : Promise.resolve())
+              .then(() => s.enregistrer())
+              .finally(() => routeur.push("/accueil"));
           }}
         />
       </Feuille>

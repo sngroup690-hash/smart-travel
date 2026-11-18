@@ -8,7 +8,7 @@ import { garderNumeroEnAttente } from "./contact";
 
 export const EMAIL_VALIDE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
-export type Entree = { etat: "entre" } | { etat: "existe" } | { etat: "erreur"; message: string };
+export type Entree = { etat: "entre" } | { etat: "existe"; authenticator: boolean } | { etat: "erreur"; message: string };
 
 /** Le nom tel qu'on le range : espaces réduits, 80 caractères au plus. */
 export function nomSaisi(brut: string): string {
@@ -35,8 +35,8 @@ export async function entrerAvecNomEtEmail(nomBrut: string, emailBrut: string, t
       headers: { "Content-Type": "application/json", apikey: cle },
       body: JSON.stringify({ site: "travel", nom, email }),
     });
-    const d = (await r.json().catch(() => ({}))) as { jeton?: string; existe?: boolean; erreur?: string };
-    if (d.existe) return { etat: "existe" };
+    const d = (await r.json().catch(() => ({}))) as { jeton?: string; existe?: boolean; authenticator?: boolean; erreur?: string };
+    if (d.existe) return { etat: "existe", authenticator: d.authenticator === true };
     if (!r.ok || !d.jeton) return { etat: "erreur", message: d.erreur || "Une erreur est survenue. Réessayez." };
     const base = await supabase();
     garderNumeroEnAttente(telephone);
@@ -54,9 +54,10 @@ export async function entrerAvecNomEtEmail(nomBrut: string, emailBrut: string, t
  * Retour sans mot de passe ni code (Frank, 18/11/2026) : l'e-mail seul ouvre le compte. Seuls les comptes
  * d'administrateur et d'équipe répondent « existe » (code par e-mail), la base en décide (entree_rapide_retour).
  */
-export async function entrerAvecEmail(emailBrut: string): Promise<Entree> {
+export async function entrerAvecEmail(emailBrut: string, code = ""): Promise<Entree> {
   const email = emailBrut.trim().toLowerCase();
   if (!EMAIL_VALIDE.test(email)) return { etat: "erreur", message: "Écrivez une adresse e-mail valide." };
+  const chiffres = code.replace(/D/g, "");
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const cle = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
   if (!url) return { etat: "erreur", message: "Service indisponible pour le moment." };
@@ -64,10 +65,11 @@ export async function entrerAvecEmail(emailBrut: string): Promise<Entree> {
     const r = await fetch(`${url}/functions/v1/entree-rapide`, {
       method: "POST",
       headers: { "Content-Type": "application/json", apikey: cle },
-      body: JSON.stringify({ site: "travel", mode: "retour", email }),
+      // Avec un code : celui de l'application Authenticator (équipe, comptes protégés), jamais un code par e-mail.
+      body: JSON.stringify(chiffres ? { site: "travel", mode: "authenticator", email, code: chiffres } : { site: "travel", mode: "retour", email }),
     });
-    const d = (await r.json().catch(() => ({}))) as { jeton?: string; existe?: boolean; erreur?: string };
-    if (d.existe) return { etat: "existe" };
+    const d = (await r.json().catch(() => ({}))) as { jeton?: string; existe?: boolean; authenticator?: boolean; erreur?: string };
+    if (d.existe) return { etat: "existe", authenticator: d.authenticator === true };
     if (!r.ok || !d.jeton) return { etat: "erreur", message: d.erreur || "Une erreur est survenue. Réessayez." };
     const base = await supabase();
     const { error } = await base.auth.verifyOtp({ token_hash: d.jeton, type: "magiclink" });

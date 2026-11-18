@@ -11,7 +11,7 @@ import { Clock, Gift, Lock, MessageCircle } from "lucide-react";
 import { Bouton, Carte } from "@/components/ui/base";
 import { etatAcces } from "@/lib/travel/essai";
 import { reponsesCompletes } from "@/lib/travel/faisabilite";
-import { cadeauDejaOuvert, cleAnnonce, lireGroupeTunnel } from "@/lib/travel/tunnel";
+import { cadeauDejaOuvert, cleAnnonce, lireGroupeTunnel, ouvrirCadeau } from "@/lib/travel/tunnel";
 import { Logo, NOM } from "./Coque";
 import { EntreeRapide } from "./EntreeRapide";
 import { FenetreContact } from "./FicheContact";
@@ -53,7 +53,7 @@ export function BandeauEssai() {
       <Link href="/inscription/groupe" className="flex min-h-[44px] items-center justify-center gap-2 bg-green-100 px-4 py-2 text-center text-petit text-ink">
         <MessageCircle aria-hidden size={16} className="shrink-0 text-green-700" />
         <span>
-          Votre accès complet vous attend dans le groupe WhatsApp {NOM}. <strong className="underline">Rejoindre le groupe</strong>
+          Rejoignez le groupe WhatsApp {NOM} pour bénéficier de toutes les exclusivités. <strong className="underline">Rejoindre le groupe</strong>
         </span>
       </Link>
     );
@@ -147,7 +147,15 @@ export function Garde({ children }: { children: React.ReactNode }) {
           <p className="text-petit text-ink-muted">Votre nom, votre e-mail et votre numéro WhatsApp suffisent pour ouvrir votre espace {NOM}.</p>
         </div>
         <Carte>
-          <EntreeRapide surEntree={(nouveau) => (nouveau ? routeur.push("/inscription/groupe") : undefined)} />
+          {/* Frank (18/11/2026) : nouveau compte → accès offert tout de suite, puis le dossier (plus de détour par le groupe). */}
+          <EntreeRapide
+            surEntree={(nouveau) => {
+              if (!nouveau) return;
+              void ouvrirCadeau()
+                .catch(() => undefined)
+                .finally(() => routeur.push("/bienvenue"));
+            }}
+          />
         </Carte>
         <Link href="/bienvenue" className="text-center text-petit font-medium text-green-700 underline">
           Revoir mes réponses
