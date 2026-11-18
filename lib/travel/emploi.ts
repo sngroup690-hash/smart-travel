@@ -50,10 +50,13 @@ export const SOURCES: Record<string, string> = {
   eures: "EURES, portail européen de l'emploi",
   "workforce-australia": "Workforce Australia (gouvernement australien)",
   "guichet-emplois": "Guichet-Emplois (gouvernement du Canada)",
+  himalayas: "Himalayas (offres tech et télétravail)",
+  remotive: "Remotive (offres 100 % télétravail)",
+  jobicy: "Jobicy (offres télétravail dans le monde)",
 };
 
 /** Pays pour lesquels une source d'offres publique est branchée. Ailleurs, on renvoie vers les portails officiels. */
-export const PAYS_AVEC_OFFRES = ["DE", "LU", "FR", "BE", "IT", "AU", "CA"];
+export const PAYS_AVEC_OFFRES = ["DE", "LU", "FR", "BE", "IT", "AU", "CA", "PT", "ES", "NL", "PL", "IE", "CH", "GB"];
 /** Pays où des formations en alternance payées sont proposées (source : agence allemande). */
 export const PAYS_AVEC_FORMATIONS = ["DE"];
 
