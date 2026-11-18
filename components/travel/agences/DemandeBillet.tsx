@@ -6,7 +6,7 @@
 
 import { useEffect, useId, useMemo, useState } from "react";
 import Link from "next/link";
-import { BadgeCheck, CheckCircle2, ExternalLink, Gift, Loader2, MapPin, MessageCircle, Plane, ShieldCheck } from "lucide-react";
+import { BadgeCheck, CheckCircle2, ExternalLink, Gift, Loader2, MapPin, MessageCircle, Plane, ShieldAlert, ShieldCheck } from "lucide-react";
 import { Bouton, Carte, cx } from "@/components/ui/base";
 import { useSession } from "@/components/travel/Session";
 import { EnTetePublic, PiedPublic } from "@/components/travel/vitrine/Coque";
@@ -29,6 +29,19 @@ import { Avis, CHAMP, Champ } from "./Champs";
 
 const AUTRE = "AUTRE";
 const aujourdhui = () => new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+
+// Frank (18/11/2026) : on n'achète jamais un billet sans visa. La question du visa vient en premier :
+// visa obtenu ou pas besoin → billet ; visa pas encore obtenu ou en cours → pas de billet, seulement une réservation
+// de vol (sans achat) pour le dossier de visa, et les liens pour préparer le visa.
+type EtatVisa = "obtenu" | "pas-besoin" | "en-cours" | "pas-encore";
+const VISAS: { code: EtatVisa; titre: string; detail: string }[] = [
+  { code: "obtenu", titre: "J'ai mon visa", detail: "Il m'a été accordé" },
+  { code: "pas-besoin", titre: "Pas besoin de visa", detail: "Mon passeport suffit pour ce pays" },
+  { code: "en-cours", titre: "Ma demande est en cours", detail: "J'attends la réponse" },
+  { code: "pas-encore", titre: "Pas encore", detail: "Je n'ai pas commencé" },
+];
+const libelleVisa = (v: EtatVisa) =>
+  v === "obtenu" ? "Visa : déjà obtenu." : v === "pas-besoin" ? "Visa : pas nécessaire pour ce pays." : v === "en-cours" ? "Visa : demande en cours." : "Visa : pas encore demandé.";
 
 type Resultat = { reference: string; agence: { nom: string; ville: string; telephone: string } | null; reduction: number; message: string; telephone: string };
 
@@ -58,6 +71,9 @@ export function DemandeBillet({ destinationDepart }: { destinationDepart: string
   const [passagers, setPassagers] = useState(1);
   const [message, setMessage] = useState("");
   const [agence, setAgence] = useState<string>("");
+  const [visa, setVisa] = useState<EtatVisa | null>(null);
+  // Sans visa accordé : une réservation de vol pour le dossier, jamais un achat.
+  const reservation = visa === "en-cours" || visa === "pas-encore";
   const [enCours, setEnCours] = useState(false);
   const [erreur, setErreur] = useState("");
   const [resultat, setResultat] = useState<Resultat | null>(null);
@@ -93,6 +109,7 @@ export function DemandeBillet({ destinationDepart }: { destinationDepart: string
     e.preventDefault();
     if (enCours) return;
     setErreur("");
+    if (!visa) return setErreur("Dites-nous d'abord où en est votre visa.");
     const dest = destination === AUTRE ? autreDestination.trim() : destination;
     if (!dest || dest.length < 2) return setErreur("Choisissez votre destination.");
     if (villeDepart.trim().length < 2) return setErreur("Écrivez la ville d'où vous partez.");
@@ -117,7 +134,8 @@ export function DemandeBillet({ destinationDepart }: { destinationDepart: string
         date_depart: dateDepart,
         date_retour: dateRetour,
         passagers,
-        message: message.trim(),
+        // le statut du visa et le type de demande partent avec la demande, pour l'agence
+        message: [reservation ? "RÉSERVATION DE VOL POUR LE DOSSIER DE VISA (pas d'achat de billet)." : "", libelleVisa(visa), message.trim()].filter(Boolean).join(" "),
       };
       const rep = await demanderBillet(d);
       setResultat({
@@ -125,7 +143,7 @@ export function DemandeBillet({ destinationDepart }: { destinationDepart: string
         agence: rep.agence,
         reduction,
         telephone: tel,
-        message: messageVersAgence(rep.reference, { nom: d.nom, departVille: d.depart_ville, destination: dest, villeArrivee: d.ville_arrivee, dateDepart: dateDepart || null, dateRetour: dateRetour || null, passagers, reduction }),
+        message: messageVersAgence(rep.reference, { nom: d.nom, departVille: d.depart_ville, destination: dest, villeArrivee: d.ville_arrivee, dateDepart: dateDepart || null, dateRetour: dateRetour || null, passagers, reduction, visa, reservation }),
       });
       window.scrollTo({ top: 0, behavior: "smooth" });
     } catch (err) {
@@ -143,17 +161,68 @@ export function DemandeBillet({ destinationDepart }: { destinationDepart: string
           <p className="inline-flex w-fit items-center gap-2 rounded-full bg-green-100 px-3 py-1 text-mention font-semibold text-green-700">
             <Plane aria-hidden size={16} /> Billet d&apos;avion
           </p>
-          <h1 className="titre-lueur font-titre text-[30px] font-bold leading-[1.1] sm:text-[40px]">Achetez votre billet auprès d&apos;une agence partenaire</h1>
+          <h1 className="titre-lueur font-titre text-[30px] font-bold leading-[1.1] sm:text-[40px]">
+            {reservation ? "Votre réservation de vol pour le dossier de visa" : "Achetez votre billet auprès d'une agence partenaire"}
+          </h1>
           <p className="text-[16px] text-ink-muted">
             Dites-nous votre trajet : une agence de voyage partenaire, vérifiée par Smart TRAVEL, vous fait ses propositions sur WhatsApp, avec une réduction réservée aux
             voyageurs Smart TRAVEL. Vous payez l&apos;agence directement ; Smart TRAVEL ne vous facture rien.
           </p>
         </section>
 
+        {!resultat ? (
+          <Carte className="p-5 sm:p-6">
+            <p className="text-[17px] font-semibold text-ink">1. Où en est votre visa ?</p>
+            <p className="mt-1 text-petit text-ink-muted">Un billet acheté avant le visa est souvent perdu si le visa est refusé.</p>
+            <div className="mt-3 grid gap-2 sm:grid-cols-2">
+              {VISAS.map((v) => (
+                <button
+                  key={v.code}
+                  type="button"
+                  aria-pressed={visa === v.code}
+                  onClick={() => {
+                    setVisa(v.code);
+                    setErreur("");
+                  }}
+                  className={cx(
+                    "flex min-h-[56px] flex-col items-start justify-center rounded-champ border px-4 py-2.5 text-left transition",
+                    visa === v.code ? "border-green-600 bg-green-100" : "border-line bg-white hover:border-green-600",
+                    !visa && "q-manque",
+                  )}
+                >
+                  <span className="text-[15px] font-semibold text-ink">{v.titre}</span>
+                  <span className="text-mention text-ink-muted">{v.detail}</span>
+                </button>
+              ))}
+            </div>
+            {reservation ? (
+              <div role="status" className="mt-4 flex gap-3 rounded-champ border border-yellow-500 bg-yellow-100 p-4">
+                <ShieldAlert aria-hidden size={22} className="mt-0.5 shrink-0 text-yellow-500" />
+                <div className="min-w-0 text-petit text-ink">
+                  <p className="font-semibold">N&apos;achetez pas encore votre billet.</p>
+                  <p className="mt-1">
+                    Tant que le visa n&apos;est pas accordé, vous risquez de perdre votre argent. Beaucoup de consulats demandent seulement une <strong>réservation de vol</strong> (sans
+                    paiement du billet) dans le dossier : l&apos;agence peut vous la préparer ci-dessous.
+                  </p>
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    <Link href="/guide" className="inline-flex min-h-[40px] items-center rounded-full bg-green-600 px-4 text-petit font-semibold text-on-green">
+                      Préparer mon visa
+                    </Link>
+                    <Link href="/parcours" className="inline-flex min-h-[40px] items-center rounded-full border border-line bg-white px-4 text-petit font-semibold text-ink">
+                      Ma feuille de route
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            ) : null}
+          </Carte>
+        ) : null}
+
         {resultat ? (
           <Confirmation r={resultat} recommencer={() => setResultat(null)} />
-        ) : (
+        ) : !visa ? null : (
           <Carte className="p-5 sm:p-6">
+            <p className="mb-3 text-[17px] font-semibold text-ink">{reservation ? "2. Votre réservation de vol (sans achat)" : "2. Votre billet"}</p>
             <form onSubmit={envoyer} noValidate className="flex flex-col gap-5">
               <fieldset className="grid gap-4 sm:grid-cols-2">
                 <legend className="mb-3 text-[17px] font-semibold text-ink">Votre trajet</legend>
@@ -273,7 +342,7 @@ export function DemandeBillet({ destinationDepart }: { destinationDepart: string
               {erreur ? <Avis ton="refus">{erreur}</Avis> : null}
               <Bouton type="submit" disabled={enCours} className="w-full">
                 {enCours ? <Loader2 aria-hidden size={18} className="animate-spin" /> : <Plane aria-hidden size={18} />}
-                Envoyer ma demande de billet
+                {reservation ? "Demander ma réservation de vol" : "Envoyer ma demande de billet"}
               </Bouton>
             </form>
           </Carte>
@@ -283,7 +352,7 @@ export function DemandeBillet({ destinationDepart }: { destinationDepart: string
 
         <Carte className="flex flex-col gap-2">
           <h2 className="flex items-center gap-2 text-[16px] font-semibold text-ink">
-            <ShieldCheck aria-hidden size={18} className="text-green-700" /> Avant de payer votre billet
+            <ShieldCheck aria-hidden size={18} className="text-green-700" /> Avant de payer votre billet (seulement avec le visa)
           </h2>
           <ul className="flex list-disc flex-col gap-1 pl-5 text-petit text-ink-muted">
             <li>Demandez le détail du prix : billet, taxes et frais de l&apos;agence.</li>

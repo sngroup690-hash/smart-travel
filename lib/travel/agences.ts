@@ -303,11 +303,15 @@ export function agencesPour(agences: AgencePublique[], paysDepartCode: string | 
 }
 
 /** Le message que le voyageur envoie à l'agence sur WhatsApp (la référence prouve qu'il vient de Smart TRAVEL). */
-export function messageVersAgence(ref: string, d: { nom: string; departVille: string; destination: string; villeArrivee?: string; dateDepart?: string | null; dateRetour?: string | null; passagers: number; reduction?: number }): string {
+export function messageVersAgence(ref: string, d: { nom: string; departVille: string; destination: string; villeArrivee?: string; dateDepart?: string | null; dateRetour?: string | null; passagers: number; reduction?: number; visa?: "obtenu" | "pas-besoin" | "en-cours" | "pas-encore"; reservation?: boolean }): string {
   const arrivee = [d.villeArrivee, nomDestinationDemande(d.destination)].filter(Boolean).join(", ");
   const lignes = [
     `Bonjour, je viens de Smart TRAVEL (demande ${ref}).`,
-    `Je souhaite un billet d'avion ${d.departVille} → ${arrivee}.`,
+    // Frank (18/11/2026) : sans visa accordé, on demande une réservation de vol pour le dossier, jamais un achat.
+    d.reservation
+      ? `Je n'ai pas encore mon visa : je souhaite une réservation de vol ${d.departVille} → ${arrivee} pour mon dossier de visa, sans acheter le billet.`
+      : `Je souhaite un billet d'avion ${d.departVille} → ${arrivee}.`,
+    d.visa === "obtenu" ? "Mon visa est déjà accordé." : d.visa === "pas-besoin" ? "Je n'ai pas besoin de visa pour ce pays." : "",
     d.dateDepart ? `Départ : ${dateLongue(d.dateDepart)}${d.dateRetour ? `, retour : ${dateLongue(d.dateRetour)}` : " (aller simple)"}.` : "Dates : à voir avec vous.",
     `Passagers : ${d.passagers}.`,
     `Nom : ${d.nom}.`,
