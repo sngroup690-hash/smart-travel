@@ -18,8 +18,9 @@ const poppins = Poppins({
 });
 
 const ADRESSE = "https://travel.smartbookcm.com";
-const TITRE_APERCU = "Smart TRAVEL : votre projet à l'étranger, étape par étape";
-const TEXTE_APERCU = "Études, travail, séjour linguistique ou voyage : les vraies démarches, les vrais montants et où aller dans votre ville.";
+// Frank (18/11/2026) : l'aperçu du lien montre le voyage (les 20 destinations), pas sa photo.
+const TITRE_APERCU = "Smart TRAVEL : 20 pays, un vrai plan pour partir";
+const TEXTE_APERCU = "Canada, France, Allemagne, Belgique, Royaume-Uni, Australie et 14 autres pays : pour étudier, travailler, apprendre la langue ou voyager, les démarches officielles et les vrais montants en FCFA, pays par pays.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(ADRESSE),
@@ -30,13 +31,13 @@ export const metadata: Metadata = {
     siteName: "Smart TRAVEL",
     title: TITRE_APERCU,
     description: TEXTE_APERCU,
-    images: [{ url: "/apercu-inscription.jpg", width: 1200, height: 630, alt: TITRE_APERCU }],
+    images: [{ url: "/apercu-voyage.jpg", width: 1200, height: 630, alt: TITRE_APERCU }],
   },
   twitter: {
     card: "summary_large_image",
     title: TITRE_APERCU,
     description: TEXTE_APERCU,
-    images: ["/apercu-inscription.jpg"],
+    images: ["/apercu-voyage.jpg"],
   },
   title: {
     default: "Smart TRAVEL",

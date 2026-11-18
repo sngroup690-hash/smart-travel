@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 // Aperçu des liens partagés (WhatsApp, Facebook, SMS) des pages d'inscription : Frank Simo à l'image et
 // « Inscription gratuite » (jamais l'essai gratuit avant l'entrée). Image fabriquée par scripts/apercu-inscription.mjs.
 export const IMAGE_APERCU = {
-  url: "/apercu-inscription.jpg",
+  url: "/apercu-voyage.jpg",
   width: 1200,
   height: 630,
   alt: "Partir étudier ou travailler à l'étranger avec Smart TRAVEL et Frank Simo",
