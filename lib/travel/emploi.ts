@@ -53,7 +53,67 @@ export const SOURCES: Record<string, string> = {
   himalayas: "Himalayas (offres tech et télétravail)",
   remotive: "Remotive (offres 100 % télétravail)",
   jobicy: "Jobicy (offres télétravail dans le monde)",
+  "fne-cameroun": "FNE, Fonds National de l'Emploi (Cameroun, service public gratuit)",
+  "emploi-cm": "Emploi.cm",
+  "emploi-ci": "Emploi.ci",
+  africarrieres: "Africarrières (annonces notées « fiables » ou « vérifiées »)",
+  "cameroon-desks": "Cameroon Desk",
+  goafrica: "GoAfrica (annuaire des entreprises africaines)",
+  freelancer: "Freelancer.com (missions freelance)",
+  codeur: "Codeur.com (missions freelance en français)",
+  "telegram-fne-bafia": "Groupe Telegram « FNE BAFIA - Emploi & Opportunités »",
 };
+
+// ---------------------------------------------------------------- Offres dans mon pays (19/11)
+/** Pays dont on rassemble les offres locales (le code REMOTE = travail à distance et missions freelance). */
+export const PAYS_LOCAUX: Record<string, string> = {
+  CM: "Cameroun", CI: "Côte d'Ivoire", SN: "Sénégal", CG: "Congo", CD: "RD Congo", GA: "Gabon", BJ: "Bénin", TG: "Togo", ML: "Mali", BF: "Burkina Faso",
+  GN: "Guinée", NE: "Niger", TD: "Tchad", MG: "Madagascar", MA: "Maroc", RW: "Rwanda", CF: "Centrafrique", REMOTE: "À distance et freelance",
+};
+export type OffreLocale = { id: string; titre: string; employeur: string; lieu: string; resume: string; url: string; source: string; publieeLe: string | null; dateLimite: string | null; pays: string; nouvelle: boolean };
+export type OffresPays = { pays: string; complet: boolean; total: number; offres: OffreLocale[]; paysDispo: { code: string; n: number }[] };
+/** Minuscules et sans accents : c'est la forme sous laquelle les offres sont rangées. */
+export const motRecherche = (t: string): string => t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim().slice(0, 60);
+
+export async function lireOffresPays(pays: string | null, mot = ""): Promise<OffresPays> {
+  const base = await supabase();
+  const { data, error } = await base.rpc("tv_offres_pays", { p_pays: pays ?? "", p_mot: motRecherche(mot), p_limite: 120 });
+  if (error) throw error;
+  const d = (data ?? {}) as Ligne;
+  return {
+    pays: texte(d.pays) || "CM",
+    complet: d.complet === true,
+    total: typeof d.total === "number" ? d.total : 0,
+    offres: liste(d.offres).map((x) => {
+      const o = x as Ligne;
+      return { id: texte(o.id), titre: texte(o.titre), employeur: texte(o.employeur), lieu: texte(o.lieu), resume: texte(o.resume), url: texte(o.url), source: texte(o.source),
+        publieeLe: texte(o.publieeLe) || null, dateLimite: texte(o.dateLimite) || null, pays: texte(o.pays), nouvelle: o.nouvelle === true };
+    }),
+    paysDispo: liste(d.paysDispo).map((x) => ({ code: texte((x as Ligne).code), n: Number((x as Ligne).n) || 0 })).filter((p) => p.code in PAYS_LOCAUX),
+  };
+}
+
+export type FicheEntreprise = { nom: string; trouve: boolean; resume: string; activite: string; creation: string; taille: string; implantation: string; valeurs: string[]; actualites: string[]; sources: string[] };
+export type FicheOffre = { entreprise: FicheEntreprise | null; cherche: string[]; employeType: string; motsCles: string[]; cv: string[]; lettre: string[]; objetMail: string; entretien: string[]; vigilance: string[] };
+const textes = (v: unknown): string[] => liste(v).map(texte).filter(Boolean);
+function lireFicheBrute(d: Ligne): FicheOffre {
+  const e = d.entreprise as Ligne | null | undefined;
+  return {
+    entreprise: e && typeof e === "object" ? { nom: texte(e.nom), trouve: e.trouve === true, resume: texte(e.resume), activite: texte(e.activite), creation: texte(e.creation), taille: texte(e.taille),
+      implantation: texte(e.implantation), valeurs: textes(e.valeurs), actualites: textes(e.actualites), sources: textes(e.sources).filter((u) => /^https?:\/\//.test(u)) } : null,
+    cherche: textes(d.cherche), employeType: texte(d.employeType), motsCles: textes(d.motsCles), cv: textes(d.cv), lettre: textes(d.lettre), objetMail: texte(d.objetMail),
+    entretien: textes(d.entretien), vigilance: textes(d.vigilance),
+  };
+}
+/** La fiche « Bien postuler » : déjà prête en base, sinon préparée par le relais (recherches sur l'entreprise, puis conseils pour cette offre). */
+export async function lireFiche(offreId: string): Promise<FicheOffre> {
+  const base = await supabase();
+  const { data } = await base.rpc("tv_fiche_offre", { p_offre: offreId });
+  if (data && typeof data === "object") return lireFicheBrute(data as Ligne);
+  const { statut, rep } = await demander("fiche", { offreId });
+  if (statut !== 200) throw new Error(rep.erreur || "La fiche n'a pas pu être préparée. Réessayez.");
+  return lireFicheBrute(rep);
+}
 
 /** Pays pour lesquels une source d'offres publique est branchée. Ailleurs, on renvoie vers les portails officiels. */
 export const PAYS_AVEC_OFFRES = ["DE", "LU", "FR", "BE", "IT", "AU", "CA", "PT", "ES", "NL", "PL", "IE", "CH", "GB"];
@@ -271,7 +331,7 @@ async function jeton(): Promise<string> {
 
 export type ReponseRelais = Record<string, unknown> & { erreur?: string };
 
-async function demander(action: "metier" | "cv" | "essai", corps: Ligne): Promise<{ statut: number; rep: ReponseRelais }> {
+async function demander(action: "metier" | "cv" | "essai" | "fiche", corps: Ligne): Promise<{ statut: number; rep: ReponseRelais }> {
   const r = await fetch(`/api/emploi/${action}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...corps, jeton: await jeton() }) });
   const rep = ((await r.json().catch(() => null)) ?? {}) as ReponseRelais;
   return { statut: r.status, rep };

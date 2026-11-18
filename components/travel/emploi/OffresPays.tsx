@@ -1,0 +1,308 @@
+"use client";
+
+// Onglet « Dans mon pays » : les offres d'emploi du pays choisi (Cameroun, Côte d'Ivoire, Sénégal…) et les missions freelance,
+// rangées par pays, chacune avec sa source et le lien de l'annonce d'origine.
+// Pour chaque offre, la fiche « Bien postuler » : l'entreprise (ce qu'Internet en dit, avec les sources), ce qu'elle cherche,
+// l'employé type, et comment adapter SON CV et SA lettre à CETTE offre. Jamais de CV universel.
+
+import { useCallback, useEffect, useState } from "react";
+import Link from "next/link";
+import { ArrowUpRight, Building2, Check, ChevronDown, ChevronUp, FileText, Loader2, Search, ShieldAlert, Sparkles } from "lucide-react";
+import { Badge, Carte, cx } from "@/components/ui/base";
+import { dateCourte } from "@/lib/travel/conseiller";
+import { aujourdhuiIso, creerCandidature, lireFiche, lireOffresPays, PAYS_LOCAUX, SOURCES, type FicheOffre, type OffreLocale, type OffresPays as Donnees } from "@/lib/travel/emploi";
+import { useSession } from "../Session";
+
+const message = (e: unknown, defaut: string): string => (e instanceof Error && e.message && !/fetch|network/i.test(e.message) ? e.message : defaut);
+
+/** Groupes, chaînes et sites à suivre soi-même : leurs messages ne peuvent pas être lus automatiquement. */
+const A_SUIVRE: { nom: string; url: string; note: string; pays: string }[] = [
+  { nom: "FNE, offres d'emploi en ligne", url: "https://fnecm.org/offres", note: "Service public camerounais, gratuit : inscription, offres et 17 agences.", pays: "CM" },
+  { nom: "Agences du FNE", url: "https://fnecm.org/agences", note: "Pour être reçu, conseillé et inscrit aux programmes (PED-CI, PEJ…).", pays: "CM" },
+  { nom: "Groupe Telegram « FNE BAFIA - Emploi & Opportunités »", url: "https://t.me/+RheLNbIhLbZiZjM0", note: "Affiches d'offres relayées par l'agence FNE de Bafia.", pays: "CM" },
+  { nom: "Cameroon Desk : groupe et chaîne WhatsApp", url: "https://www.cameroondesks.com/p/bienvenue-sur-cameroon-desk-cameroon.html", note: "Offres, stages et concours au Cameroun.", pays: "CM" },
+  { nom: "GoAfrica Emploi", url: "https://www.goafricaonline.com/cm/emploi", note: "Offres et fiches des entreprises (Cameroun, Côte d'Ivoire, Sénégal…).", pays: "" },
+  { nom: "Africarrières", url: "https://africarrieres.com/", note: "Offres dans 54 pays d'Afrique, avec une note de confiance.", pays: "" },
+  { nom: "Upwork", url: "https://www.upwork.com/", note: "Grande plateforme de missions freelance (en anglais) : créez votre profil et répondez aux missions.", pays: "REMOTE" },
+  { nom: "Malt", url: "https://www.malt.fr/", note: "Missions freelance en français (France, Belgique, Suisse…).", pays: "REMOTE" },
+  { nom: "ComeUp (ex-5euros)", url: "https://comeup.com/fr", note: "Vous y proposez vos services à petit prix (logo, rédaction, montage…), les clients viennent à vous.", pays: "REMOTE" },
+];
+
+export function OffresPays() {
+  const s = useSession();
+  const [pays, setPays] = useState<string | null>(null);
+  const [mot, setMot] = useState("");
+  const [donnees, setDonnees] = useState<Donnees | null>(null);
+  const [etat, setEtat] = useState<"en-cours" | "" | "erreur">("en-cours");
+  const [ouverte, setOuverte] = useState<string>("");
+  const [fiches, setFiches] = useState<Record<string, FicheOffre | "en-cours" | { erreur: string }>>({});
+  const [notees, setNotees] = useState<Record<string, boolean>>({});
+
+  const charger = useCallback(async (p: string | null, m: string) => {
+    setEtat("en-cours");
+    try {
+      const d = await lireOffresPays(p, m);
+      setDonnees(d);
+      setEtat("");
+    } catch {
+      setEtat("erreur");
+    }
+  }, []);
+
+  useEffect(() => {
+    if (!s.userId) return;
+    void charger(pays, "");
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [s.userId, pays]);
+
+  const ouvrirFiche = async (o: OffreLocale) => {
+    if (ouverte === o.id) return setOuverte("");
+    setOuverte(o.id);
+    if (fiches[o.id] && !("erreur" in (fiches[o.id] as object))) return;
+    setFiches((f) => ({ ...f, [o.id]: "en-cours" }));
+    try {
+      const fiche = await lireFiche(o.id);
+      setFiches((f) => ({ ...f, [o.id]: fiche }));
+    } catch (e) {
+      setFiches((f) => ({ ...f, [o.id]: { erreur: message(e, "La fiche n'a pas pu être préparée. Réessayez.") } }));
+    }
+  };
+
+  const noter = async (o: OffreLocale) => {
+    try {
+      await creerCandidature({ offreId: o.id, titre: o.titre, employeur: o.employeur, lieu: o.lieu, url: o.url, statut: "envoyee", envoyeeLe: aujourdhuiIso(new Date()) });
+      setNotees((n) => ({ ...n, [o.id]: true }));
+    } catch {
+      /* la candidature pourra être notée dans l'onglet Candidatures */
+    }
+  };
+
+  if (!s.userId) return <p className="text-petit text-ink-muted">Connectez-vous pour voir les offres de votre pays.</p>;
+
+  const paysActuel = donnees?.pays ?? pays ?? "CM";
+  const cachees = donnees ? Math.max(0, donnees.total - donnees.offres.length) : 0;
+  const aSuivre = A_SUIVRE.filter((x) => !x.pays || x.pays === paysActuel);
+
+  return (
+    <div className="flex flex-col gap-4">
+      <Carte className="flex flex-col gap-2">
+        <h2 className="text-[17px] font-semibold text-ink">Les offres d&apos;emploi dans votre pays</h2>
+        <p className="text-petit text-ink-muted">
+          Pour ceux qui veulent travailler chez eux pendant qu&apos;ils préparent leur départ, ou tout de suite. Les offres viennent de sources publiques nommées sous chaque annonce et se mettent à jour
+          plusieurs fois par jour.
+        </p>
+        <div className="flex items-start gap-3 rounded-champ border border-green-600/40 bg-green-50 p-3">
+          <FileText aria-hidden size={20} className="mt-0.5 shrink-0 text-green-700" />
+          <p className="text-petit text-ink">
+            <span className="font-semibold">Un CV par offre, jamais un CV universel.</span> Pour chaque offre, adaptez votre CV, votre lettre de motivation et votre message à ce que cette entreprise
+            cherche. Ouvrez « Bien postuler » sous l&apos;offre : nous préparons la fiche de l&apos;entreprise et les conseils pour cette offre précise.
+          </p>
+        </div>
+      </Carte>
+
+      <div className="flex flex-wrap gap-2" role="tablist" aria-label="Choisir le pays">
+        {(donnees?.paysDispo.length ? donnees.paysDispo : [{ code: paysActuel, n: donnees?.total ?? 0 }]).map((p) => (
+          <button
+            key={p.code}
+            type="button"
+            role="tab"
+            aria-selected={p.code === paysActuel}
+            onClick={() => setPays(p.code)}
+            className={cx("min-h-[40px] rounded-full border px-3 text-petit font-medium", p.code === paysActuel ? "border-green-600 bg-green-600 text-white" : "border-line bg-white text-ink hover:border-green-600")}
+          >
+            {PAYS_LOCAUX[p.code] ?? p.code} <span className="opacity-75">· {p.n}</span>
+          </button>
+        ))}
+      </div>
+
+      <form
+        className="flex gap-2"
+        onSubmit={(e) => {
+          e.preventDefault();
+          void charger(paysActuel, mot);
+        }}
+      >
+        <label className="sr-only" htmlFor="mot-pays">Métier ou mot</label>
+        <input id="mot-pays" value={mot} onChange={(e) => setMot(e.target.value)} placeholder="Métier ou mot : comptable, chauffeur, stage…" className="min-h-[46px] flex-1 rounded-champ border border-line bg-white px-3 text-[15px] text-ink" />
+        <button type="submit" className="bouton-vert inline-flex min-h-[46px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
+          <Search aria-hidden size={16} /> Chercher
+        </button>
+      </form>
+
+      {etat === "en-cours" ? (
+        <p className="flex items-center gap-2 text-petit text-ink-muted">
+          <Loader2 aria-hidden size={16} className="animate-spin" /> Chargement des offres…
+        </p>
+      ) : null}
+      {etat === "erreur" ? <p className="text-petit text-danger">Les offres n&apos;ont pas pu être chargées. Vérifiez votre connexion puis réessayez.</p> : null}
+
+      {donnees && etat === "" ? (
+        <>
+          <h3 className="text-[16px] text-ink">
+            {donnees.total > 0 ? `${donnees.total} offre${donnees.total > 1 ? "s" : ""} · ${PAYS_LOCAUX[paysActuel] ?? paysActuel}` : `Aucune offre pour l'instant · ${PAYS_LOCAUX[paysActuel] ?? paysActuel}`}
+          </h3>
+          <ul className="flex flex-col gap-3">
+            {donnees.offres.map((o) => {
+              const fiche = fiches[o.id];
+              return (
+                <li key={o.id} className="carte flex flex-col gap-2 rounded-carte p-4">
+                  <div className="flex flex-wrap items-center gap-2">
+                    {o.nouvelle ? <Badge ton="vert">Nouvelle</Badge> : null}
+                    {o.dateLimite ? <Badge ton="jaune">Jusqu&apos;au {dateCourte(o.dateLimite)}</Badge> : null}
+                    {notees[o.id] ? <Badge ton="vert">Candidature notée</Badge> : null}
+                  </div>
+                  <h4 className="text-[16px] font-semibold leading-snug text-ink">{o.titre}</h4>
+                  <p className="text-petit text-ink-muted">{[o.employeur, o.lieu].filter(Boolean).join(" · ") || "Employeur non précisé dans l'annonce"}</p>
+                  {o.resume ? <p className="line-clamp-4 text-petit text-ink-muted">{o.resume}</p> : null}
+                  <p className="text-mention text-ink-muted">
+                    Source : {SOURCES[o.source] ?? "source publique"}
+                    {o.publieeLe ? ` · publiée le ${dateCourte(o.publieeLe)}` : ""}
+                  </p>
+                  <div className="mt-1 flex flex-wrap items-center gap-2">
+                    <a href={o.url} target="_blank" rel="noopener noreferrer" className="bouton-vert inline-flex min-h-[44px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
+                      Voir l&apos;annonce <ArrowUpRight aria-hidden size={16} />
+                    </a>
+                    <button type="button" aria-expanded={ouverte === o.id} onClick={() => void ouvrirFiche(o)} className="bouton-or inline-flex min-h-[44px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
+                      <Sparkles aria-hidden size={16} /> Bien postuler {ouverte === o.id ? <ChevronUp aria-hidden size={16} /> : <ChevronDown aria-hidden size={16} />}
+                    </button>
+                    {!notees[o.id] ? (
+                      <button type="button" onClick={() => void noter(o)} className="inline-flex min-h-[44px] items-center gap-1 rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600">
+                        <Check aria-hidden size={16} /> J&apos;ai postulé
+                      </button>
+                    ) : null}
+                  </div>
+                  {ouverte === o.id ? <Fiche fiche={fiche} /> : null}
+                </li>
+              );
+            })}
+          </ul>
+          {cachees > 0 ? (
+            <Carte className="flex flex-col gap-2">
+              <p className="text-petit text-ink-muted">
+                {cachees} autre{cachees > 1 ? "s" : ""} offre{cachees > 1 ? "s" : ""} dans ce pays. Elles s&apos;ouvrent avec la formule Complet.
+              </p>
+              <Link href="/abonnement" className="bouton-or inline-flex min-h-[46px] items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
+                Voir les formules
+              </Link>
+            </Carte>
+          ) : null}
+        </>
+      ) : null}
+
+      {aSuivre.length ? (
+        <Carte className="flex flex-col gap-2">
+          <h3 className="text-[16px] font-semibold text-ink">{paysActuel === "REMOTE" ? "Plateformes freelance à consulter vous-même" : "Groupes, chaînes et sites à suivre"}</h3>
+          <ul className="flex flex-col gap-2">
+            {aSuivre.map((x) => (
+              <li key={x.url}>
+                <a href={x.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-petit font-semibold text-green-700 underline">
+                  {x.nom} <ArrowUpRight aria-hidden size={14} />
+                </a>
+                <p className="text-mention text-ink-muted">{x.note}</p>
+              </li>
+            ))}
+          </ul>
+        </Carte>
+      ) : null}
+
+      <div className="flex items-start gap-3 rounded-champ border border-line bg-white p-3">
+        <ShieldAlert aria-hidden size={20} className="mt-0.5 shrink-0 text-yellow-500" />
+        <p className="text-petit text-ink-muted">
+          <span className="font-semibold text-ink">Ne payez jamais pour être embauché.</span> Aucun vrai recruteur ne demande d&apos;argent pour un dossier, un entretien ou une formation obligatoire.
+          Nous écartons les annonces qui en demandent, mais vérifiez toujours que l&apos;entreprise existe (site, adresse, numéro) avant d&apos;envoyer vos papiers. De faux avis circulent au nom de grandes
+          entreprises : seule leur page officielle fait foi.
+        </p>
+      </div>
+    </div>
+  );
+}
+
+function Liste({ titre, points }: { titre: string; points: string[] }) {
+  if (!points.length) return null;
+  return (
+    <div className="flex flex-col gap-1">
+      <p className="text-petit font-semibold text-ink">{titre}</p>
+      <ul className="flex list-disc flex-col gap-1 pl-5 text-petit text-ink-muted">
+        {points.map((p) => (
+          <li key={p}>{p}</li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function Fiche({ fiche }: { fiche: FicheOffre | "en-cours" | { erreur: string } | undefined }) {
+  if (!fiche || fiche === "en-cours")
+    return (
+      <p className="flex items-center gap-2 rounded-champ bg-green-50 p-3 text-petit text-ink-muted">
+        <Loader2 aria-hidden size={16} className="animate-spin" /> Nous cherchons des informations sur l&apos;entreprise et préparons vos conseils pour cette offre (jusqu&apos;à une minute)…
+      </p>
+    );
+  if ("erreur" in fiche) return <p className="rounded-champ bg-red-50 p-3 text-petit text-danger">{fiche.erreur}</p>;
+  const e = fiche.entreprise;
+  return (
+    <div className="flex flex-col gap-3 rounded-champ border border-green-600/30 bg-green-50/60 p-3">
+      <div className="flex flex-col gap-1">
+        <p className="flex items-center gap-2 text-[15px] font-semibold text-ink">
+          <Building2 aria-hidden size={18} className="text-green-700" /> L&apos;entreprise{e?.nom ? ` : ${e.nom}` : ""}
+        </p>
+        {e?.trouve ? (
+          <>
+            {e.resume ? <p className="text-petit text-ink">{e.resume}</p> : null}
+            <ul className="flex flex-col gap-0.5 text-petit text-ink-muted">
+              {e.activite ? <li>Activité : {e.activite}</li> : null}
+              {e.creation ? <li>Création : {e.creation}</li> : null}
+              {e.taille ? <li>Taille : {e.taille}</li> : null}
+              {e.implantation ? <li>Présence : {e.implantation}</li> : null}
+              {e.valeurs.length ? <li>Ce qu&apos;elle met en avant : {e.valeurs.join(", ")}</li> : null}
+            </ul>
+            <Liste titre="Actualités trouvées" points={e.actualites} />
+            {e.sources.length ? (
+              <p className="text-mention text-ink-muted">
+                Sources :{" "}
+                {e.sources.map((u, i) => (
+                  <a key={u} href={u} target="_blank" rel="noopener noreferrer" className="underline">
+                    {u.split("/")[2]}
+                    {i < e.sources.length - 1 ? ", " : ""}
+                  </a>
+                ))}
+              </p>
+            ) : null}
+          </>
+        ) : (
+          <p className="text-petit text-ink-muted">
+            Nous n&apos;avons rien trouvé de fiable sur Internet au sujet de cette entreprise. Ce n&apos;est pas forcément mauvais signe (beaucoup de PME n&apos;ont pas de site), mais vérifiez qu&apos;elle existe :
+            adresse, numéro, page Facebook ou LinkedIn, avis de personnes qui la connaissent.
+          </p>
+        )}
+      </div>
+      <Liste titre="Ce que l'entreprise cherche" points={fiche.cherche} />
+      {fiche.employeType ? (
+        <div className="flex flex-col gap-1">
+          <p className="text-petit font-semibold text-ink">L&apos;employé type qu&apos;elle aimerait</p>
+          <p className="text-petit text-ink-muted">{fiche.employeType}</p>
+        </div>
+      ) : null}
+      {fiche.motsCles.length ? (
+        <div className="flex flex-col gap-1">
+          <p className="text-petit font-semibold text-ink">Les mots de l&apos;annonce à reprendre dans votre CV</p>
+          <div className="flex flex-wrap gap-1.5">
+            {fiche.motsCles.map((m) => (
+              <span key={m} className="rounded-full border border-green-600/40 bg-white px-2 py-0.5 text-mention text-ink">
+                {m}
+              </span>
+            ))}
+          </div>
+        </div>
+      ) : null}
+      <Liste titre="Votre CV pour cette offre" points={fiche.cv} />
+      <Liste titre="Votre lettre de motivation pour cette offre" points={fiche.lettre} />
+      {fiche.objetMail ? <p className="text-petit text-ink-muted"><span className="font-semibold text-ink">Objet du mail conseillé :</span> {fiche.objetMail}</p> : null}
+      <Liste titre="Questions probables à l'entretien" points={fiche.entretien} />
+      <Liste titre="À vérifier avant d'envoyer vos papiers" points={fiche.vigilance} />
+      <Link href="/emploi?onglet=cv" className="bouton-vert inline-flex min-h-[44px] items-center justify-center gap-1 rounded-champ px-4 text-petit font-semibold">
+        <FileText aria-hidden size={16} /> Adapter mon CV à cette offre
+      </Link>
+    </div>
+  );
+}

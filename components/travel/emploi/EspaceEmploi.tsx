@@ -13,8 +13,9 @@ import { useSession } from "../Session";
 import { Candidatures } from "./Candidatures";
 import { EnAttendant } from "./EnAttendant";
 import { Offres } from "./Offres";
+import { OffresPays } from "./OffresPays";
 
-type Onglet = "offres" | "attente" | "formations" | "candidatures" | "cv";
+type Onglet = "offres" | "pays" | "attente" | "formations" | "candidatures" | "cv";
 
 export function EspaceEmploi() {
   const s = useSession();
@@ -26,11 +27,13 @@ export function EspaceEmploi() {
   // Un lien peut ouvrir directement un onglet : /emploi?onglet=cv
   useEffect(() => {
     const voulu = new URLSearchParams(window.location.search).get("onglet");
-    if (voulu === "cv" || voulu === "candidatures" || voulu === "formations" || voulu === "offres" || voulu === "attente") setOnglet(voulu);
+    if (voulu === "cv" || voulu === "candidatures" || voulu === "formations" || voulu === "offres" || voulu === "attente" || voulu === "pays") setOnglet(voulu);
   }, []);
 
   const onglets: { cle: Onglet; nom: string }[] = [
     { cle: "offres", nom: "Offres" },
+    // Offres d'emploi dans le pays de la personne et missions freelance, par pays, avec la fiche « Bien postuler » (19/11).
+    { cle: "pays", nom: "Dans mon pays" },
     // « Ce que je peux faire en attendant les offres » : opportunités du pays de départ, nos formations en premier (session opportunités, 16/11).
     { cle: "attente", nom: "En attendant" },
     ...(formations ? [{ cle: "formations" as const, nom: "Formations" }] : []),
@@ -55,6 +58,7 @@ export function EspaceEmploi() {
       </div>
 
       {onglet === "offres" ? <Offres genre="emploi" /> : null}
+      {onglet === "pays" ? <OffresPays /> : null}
       {onglet === "attente" ? <EnAttendant /> : null}
       {onglet === "formations" && formations ? <Offres genre="formation" /> : null}
       {onglet === "candidatures" ? <Candidatures /> : null}

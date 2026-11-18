@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 export const maxDuration = 60;
 
 const RELAIS = (process.env.NEXT_PUBLIC_RELAIS_URL || "https://relais.smartbookcm.com").replace(/\/$/, "");
-const CHEMINS: Record<string, string> = { metier: "/travel/emploi/metier", cv: "/travel/cv/ia", essai: "/travel/push/essai" };
+const CHEMINS: Record<string, string> = { metier: "/travel/emploi/metier", cv: "/travel/cv/ia", essai: "/travel/push/essai", fiche: "/travel/emploi/fiche" };
 
 export async function POST(requete: Request, { params }: { params: { action: string } }) {
   const chemin = CHEMINS[params.action];
