@@ -9,14 +9,14 @@ export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Entreprises : publiez votre offre d'emploi",
-  description: "Vous recrutez ? Publiez votre offre d'emploi sur Smart TRAVEL pour 1 000 FCFA : elle est vue par des milliers de candidats d'Afrique francophone qui cherchent du travail dans leur pays.",
+  description: "Vous recrutez ? Publiez votre offre d'emploi sur Smart TRAVEL pour 1 000 FCFA : elle est vue par les membres de Smart TRAVEL qui cherchent un emploi dans votre pays.",
   alternates: { canonical: "/recruteurs" },
 };
 
 // 💼 Page des entreprises qui recrutent (Frank, 19/11/2026) : déposer une offre d'emploi pour 1 000 FCFA (Mobile Money),
 // relue avant publication, puis visible dans l'onglet « Dans mon pays » de l'espace des membres.
 const ATOUTS = [
-  { Icone: Users, titre: "Des candidats motivés", texte: "Des milliers de membres de Smart TRAVEL cherchent un emploi dans leur pays et reçoivent les nouvelles offres." },
+  { Icone: Users, titre: "Des candidats motivés", texte: "Les membres de Smart TRAVEL qui cherchent un emploi dans votre pays voient les nouvelles offres dans leur espace." },
   { Icone: Globe2, titre: "Votre offre en tête", texte: "Les offres déposées par les entreprises passent avant les autres dans la liste de leur pays, avec leur propre page." },
   { Icone: BadgeCheck, titre: "1 000 FCFA, une seule fois", texte: "Pas d'abonnement : vous payez l'offre par Mobile Money, les candidats vous contactent directement." },
   { Icone: ShieldCheck, titre: "Relue pour protéger tout le monde", texte: "Chaque offre est vérifiée avant publication. Smart TRAVEL refuse les offres qui demandent de l'argent aux candidats." },
