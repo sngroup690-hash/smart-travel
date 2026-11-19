@@ -140,14 +140,45 @@ function lireFicheBrute(d: Ligne): FicheOffre {
     entretien: textes(d.entretien), vigilance: textes(d.vigilance),
   };
 }
-/** La fiche « Bien postuler » : déjà prête en base, sinon préparée par le relais (recherches sur l'entreprise, puis conseils pour cette offre). */
-export async function lireFiche(offreId: string): Promise<FicheOffre> {
-  const base = await supabase();
-  const { data } = await base.rpc("tv_fiche_offre", { p_offre: offreId });
-  if (data && typeof data === "object") return lireFicheBrute(data as Ligne);
-  const { statut, rep } = await demander("fiche", { offreId });
-  if (statut !== 200) throw new Error(rep.erreur || "La fiche n'a pas pu être préparée. Réessayez.");
-  return lireFicheBrute(rep);
+/** Fiche « Bien postuler » construite dans le navigateur, sans IA, à partir de l'annonce : le dernier filet, pour qu'aucune erreur ne s'affiche jamais. */
+export function ficheDeSecours(o: { titre: string; employeur: string; resume: string }): FicheOffre {
+  const titre = o.titre, employeur = o.employeur.replace(/\s*\([^)]*\)\s*/g, " ").trim(), chez = employeur ? ` chez ${employeur}` : "";
+  const exigences = o.resume.split(/\s*(?:·|\.|;|\n)\s+/).map((x) => x.trim())
+    .filter((x) => x.length > 12 && /profil|comp[ée]tence|exp[ée]rience|dipl[ôo]me|bac|licence|master|ma[îi]tris|niveau|langue|bilingue|permis|qualit/i.test(x)).slice(0, 5);
+  const vides = new Set("avec dans pour vous nous votre notre leurs elles sont avoir moins toute toutes cette afin ainsi entre comme aussi poste offre candidature limite envoyer adresse".split(" "));
+  const compte = new Map<string, number>();
+  for (const m of `${titre} ${titre} ${o.resume}`.toLowerCase().split(/[^\p{L}]+/u)) if (m.length >= 5 && !vides.has(m)) compte.set(m, (compte.get(m) ?? 0) + 1);
+  return {
+    entreprise: null,
+    cherche: exigences.length ? exigences : [`Une personne capable de tenir le poste « ${titre} »${chez}.`, "Quelqu'un de sérieux, disponible, qui montre ce qu'il a déjà fait de concret."],
+    employeType: `La personne idéale pour « ${titre} »${chez} remplit les exigences de l'annonce, le montre avec des exemples concrets de son parcours et explique pourquoi ce poste et cette entreprise l'intéressent.`,
+    motsCles: [...compte.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8).map(([m]) => m),
+    cv: [`Mettez en haut du CV le titre exact du poste : « ${titre} ».`, "Reprenez les mots de l'annonce dans votre profil et vos expériences, avec vos propres faits.",
+      "Pour chaque expérience, une ligne qui commence par un verbe d'action et dit ce que vous avez obtenu.", "Gardez seulement ce qui sert ce poste ; une à deux pages au plus."],
+    lettre: [`Première phrase : le poste visé (« ${titre} ») et où vous avez vu l'offre.`, "Un exemple précis de votre parcours qui répond à ce que l'annonce demande.",
+      `Une phrase sur ce qui vous attire${chez || " dans cette entreprise"}.`, "Fin : votre disponibilité pour un entretien et vos remerciements."],
+    objetMail: `Candidature – ${titre}`,
+    entretien: ["Présentez-vous en deux minutes.", `Pourquoi voulez-vous ce poste de « ${titre} » ?`, "Racontez une situation difficile que vous avez réglée.", "Quelles sont vos disponibilités ?"],
+    vigilance: ["Vérifiez que l'entreprise existe : adresse, numéro, site ou page sur les réseaux.", "Une vraie entreprise ne vous demande jamais d'argent pour postuler, passer un entretien ou être embauché."],
+  };
+}
+/** La fiche « Bien postuler » : déjà prête en base, sinon préparée par le relais (recherches sur l'entreprise, puis conseils pour cette offre).
+ *  Règle de Frank (19/11) : elle ne doit jamais échouer. Trois essais espacés, puis, en dernier recours, la fiche construite sans IA. */
+export async function lireFiche(offreId: string, offre?: { titre: string; employeur: string; resume: string }): Promise<FicheOffre> {
+  for (let essai = 0; essai < 3; essai++) {
+    try {
+      const base = await supabase();
+      const { data } = await base.rpc("tv_fiche_offre", { p_offre: offreId });
+      if (data && typeof data === "object") return lireFicheBrute(data as Ligne);
+      const { statut, rep } = await demander("fiche", { offreId });
+      if (statut === 200) return lireFicheBrute(rep);
+    } catch {
+      /* réseau coupé ou réponse trop lente : nouvel essai */
+    }
+    if (essai < 2) await new Promise((ok) => setTimeout(ok, 8000));
+  }
+  if (offre) return ficheDeSecours(offre);
+  throw new Error("La fiche se prépare encore. Rouvrez la page dans un instant.");
 }
 
 /** Pays pour lesquels une source d'offres publique est branchée. Ailleurs, on renvoie vers les portails officiels. */

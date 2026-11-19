@@ -54,7 +54,7 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
     if (fiches[o.id] && !("erreur" in (fiches[o.id] as object))) return;
     setFiches((f) => ({ ...f, [o.id]: "en-cours" }));
     try {
-      const fiche = await lireFiche(o.id);
+      const fiche = await lireFiche(o.id, o);
       setFiches((f) => ({ ...f, [o.id]: fiche }));
     } catch (e) {
       setFiches((f) => ({ ...f, [o.id]: { erreur: message(e, "La fiche n'a pas pu être préparée. Réessayez.") } }));

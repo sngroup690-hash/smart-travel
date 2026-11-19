@@ -50,9 +50,8 @@ export function FicheOffreComplete({ id }: { id: string }) {
         if (o) {
           // « Bien postuler » se prépare tout de suite, en bas de la page
           setFiche("en-cours");
-          // l'IA gratuite ne répond pas toujours du premier coup : un deuxième essai part tout seul 15 s plus tard
-          lireFiche(o.id)
-            .catch(() => new Promise<void>((ok) => window.setTimeout(ok, 15_000)).then(() => lireFiche(o.id)))
+          // plusieurs essais, puis une fiche construite sans IA : jamais d'erreur affichée
+          lireFiche(o.id, o)
             .then((f) => vivant && setFiche(f))
             .catch((e) => vivant && setFiche({ erreur: message(e, "La fiche n'a pas pu être préparée. Rouvrez la page dans une minute.") }));
         }
