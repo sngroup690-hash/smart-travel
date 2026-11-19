@@ -4,6 +4,16 @@ import Link from "next/link";
 import { BoutonsAffichage } from "@/components/travel/BoutonsAffichage";
 import { Logo, NOM } from "@/components/travel/Coque";
 import { cx } from "@/components/ui/base";
+import { BarreMembre } from "./BarreMembre";
+
+const LIENS_PIED = [
+  ["/billet", "Acheter un billet d'avion"],
+  ["/sans-visa", "Où aller sans visa ?"],
+  ["/transports", "Voyager dans le pays"],
+  ["/recruteurs", "Entreprises : publiez une offre d'emploi"],
+  ["/agences", "Agences de voyage : devenez partenaire"],
+  ["/transporteurs", "Compagnies de car, train, bateau : devenez partenaire"],
+] as const;
 
 export function EnTetePublic({ surPhoto = false }: { surPhoto?: boolean }) {
   return (
@@ -38,28 +48,17 @@ export function PiedPublic() {
       <p>
         Les offres d&apos;emploi viennent de sites publics : vérifiez toujours l&apos;employeur, et ne payez jamais pour être embauché. Un service de Frank Simo.
       </p>
-      {/* Agences partenaires (session « agences », 16/11/2026). */}
-      <p>
-        <Link href="/billet" className="underline">
-          Acheter un billet d&apos;avion
-        </Link>{" "}
-        ·{" "}
-        <Link href="/sans-visa" className="underline">
-          Où aller sans visa ?
-        </Link>{" "}
-        ·{" "}
-        <Link href="/transports" className="underline">
-          Voyager dans le pays
-        </Link>{" "}
-        ·{" "}
-        <Link href="/agences" className="underline">
-          Agences de voyage : devenez partenaire
-        </Link>{" "}
-        ·{" "}
-        <Link href="/transporteurs" className="underline">
-          Compagnies de car, train, bateau : devenez partenaire
-        </Link>
-      </p>
+      {/* Agences partenaires (session « agences », 16/11/2026). Liens hauts de 44 points : faciles à toucher au doigt. */}
+      <ul className="flex flex-wrap gap-x-4">
+        {LIENS_PIED.map(([href, nom]) => (
+          <li key={href}>
+            <Link href={href} className="inline-flex min-h-[44px] items-center underline">
+              {nom}
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <BarreMembre />
     </footer>
   );
 }

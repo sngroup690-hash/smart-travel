@@ -3,7 +3,7 @@
 // Recherche « De … vers … » dans un pays : toutes les façons d'y aller (car, train, avion, bateau),
 // avec l'opérateur, la durée, les horaires, le tarif publié (ou « non affiché, appeler ») et les boutons de contact.
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { ArrowRightLeft } from "lucide-react";
 import { Drapeau } from "@/components/travel/Drapeau";
@@ -81,8 +81,28 @@ export function CarteLigne({ l, t, i = 0 }: { l: LigneTransport; t: Transports; 
   );
 }
 
-export function RechercheTransports({ t, pays, paysDispo }: { t: Transports; pays: string; paysDispo: { code: string; nom: string }[] }) {
+const VIDE: Transports = { operateurs: [], lieux: [], lignes: [] };
+
+// La page n'envoie que les trajets du pays affiché (la page pesait 366 Ko avec les 24 pays) ; les autres pays sont
+// chargés à la demande, une seule fois chacun.
+export function RechercheTransports({ t: initial, pays, paysDispo }: { t: Transports; pays: string; paysDispo: { code: string; nom: string }[] }) {
   const [code, setCode] = useState(pays);
+  const [parPays, setParPays] = useState<Record<string, Transports>>({ [pays]: initial });
+  const [charge, setCharge] = useState(false);
+  const t = useMemo(() => parPays[code] ?? VIDE, [parPays, code]);
+  useEffect(() => {
+    if (parPays[code]) return;
+    let vivant = true;
+    setCharge(true);
+    fetch(`/api/transports?pays=${code}`)
+      .then((r) => (r.ok ? (r.json() as Promise<Transports>) : null))
+      .then((d) => vivant && d && setParPays((x) => ({ ...x, [code]: d })))
+      .catch(() => undefined)
+      .finally(() => vivant && setCharge(false));
+    return () => {
+      vivant = false;
+    };
+  }, [code, parPays]);
   const [de, setDe] = useState("");
   const [vers, setVers] = useState("");
   const [mode, setMode] = useState<Mode | "tous">("tous");
@@ -126,6 +146,11 @@ export function RechercheTransports({ t, pays, paysDispo }: { t: Transports; pay
               <Drapeau code={p.code} taille={18} /> {p.nom}
             </button>
           ))}
+          {charge && (
+            <span role="status" className="inline-flex min-h-[44px] shrink-0 items-center px-2 text-petit text-ink-muted">
+              Chargement des trajets…
+            </span>
+          )}
         </div>
         <div className="flex flex-col gap-2 sm:flex-row sm:items-end">
           <label className="flex min-w-0 flex-1 flex-col gap-1">

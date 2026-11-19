@@ -216,7 +216,7 @@ export function FicheOffreComplete({ id }: { id: string }) {
         <h2 id="bien-postuler" className="flex items-center gap-2 text-[18px] font-semibold text-ink">
           <Sparkles aria-hidden size={18} className="text-yellow-500" /> Bien postuler à cette offre
         </h2>
-        <Fiche fiche={fiche} />
+        <Fiche fiche={fiche} titre={offre.titre} />
       </section>
     </div>
   );

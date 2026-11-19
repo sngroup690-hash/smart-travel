@@ -34,7 +34,7 @@ function Cout({ cout }: { cout: Montant | null }) {
       <strong>{ecrire(cout.montant, cout.devise)}</strong>
       {autre !== null && deviseAutre ? <span className="text-ink-muted"> (environ {ecrire(autre, deviseAutre)})</span> : null}
       {cout.source ? (
-        <a href={cout.source} target="_blank" rel="noreferrer" className="ml-2 inline-flex items-center gap-1 text-mention text-ink-muted underline">
+        <a href={cout.source} target="_blank" rel="noreferrer" className="ml-2 inline-flex min-h-[44px] items-center gap-1 text-mention text-ink-muted underline">
           Source <ExternalLink aria-hidden size={12} />
         </a>
       ) : null}
@@ -274,7 +274,7 @@ export function FeuilleDeRoute() {
                   <li key={c.texte}>
                     {c.texte}
                     {c.source ? (
-                      <a href={c.source} target="_blank" rel="noreferrer" className="ml-2 inline-flex items-center gap-1 text-mention text-ink-muted underline">
+                      <a href={c.source} target="_blank" rel="noreferrer" className="ml-2 inline-flex min-h-[44px] items-center gap-1 text-mention text-ink-muted underline">
                         {nomSource(c.source)} <ExternalLink aria-hidden size={12} />
                       </a>
                     ) : null}
@@ -292,7 +292,7 @@ export function FeuilleDeRoute() {
           <ul className="flex flex-col gap-1 text-petit">
             {p.sources.map((src) => (
               <li key={src}>
-                <a href={src} target="_blank" rel="noreferrer" className="inline-flex min-h-[36px] max-w-full items-center gap-1 text-green-700 underline">
+                <a href={src} target="_blank" rel="noreferrer" className="inline-flex min-h-[44px] max-w-full items-center gap-1 text-green-700 underline">
                   <span className="truncate">{nomSource(src)}</span> <ExternalLink aria-hidden size={12} className="shrink-0" />
                 </a>
               </li>

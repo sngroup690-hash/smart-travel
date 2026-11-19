@@ -369,7 +369,7 @@ export function prochainGeste(c: Pick<Candidature, "statut" | "envoyeeLe" | "rel
   if (c.statut === "a_envoyer") return "À envoyer : adaptez votre CV à l'annonce, puis notez la date d'envoi.";
   if (c.statut === "envoyee") {
     const jours = joursDepuis(c.envoyeeLe, aujourdhui);
-    if (jours !== null && jours >= 10) return `Sans réponse depuis ${jours} jours : envoyez une relance courte et polie.`;
+    if (jours !== null && jours >= JOURS_AVANT_RELANCE) return `Sans réponse depuis ${jours} jours : envoyez une relance courte et polie (message prêt ci-dessous).`;
     return "";
   }
   if (c.statut === "relancee") {
@@ -379,6 +379,35 @@ export function prochainGeste(c: Pick<Candidature, "statut" | "envoyeeLe" | "rel
   }
   if (c.statut === "entretien") return "Entretien : préparez-le à voix haute, avec des exemples concrets.";
   return "";
+}
+
+/** Frank (19/11/2026) : on propose la relance 7 jours après l'envoi. */
+export const JOURS_AVANT_RELANCE = 7;
+
+/** Vrai quand la candidature attend une relance (envoyée il y a au moins 7 jours, pas encore relancée). */
+export function aRelancer(c: Pick<Candidature, "statut" | "envoyeeLe">, aujourdhui: Date): boolean {
+  const jours = joursDepuis(c.envoyeeLe, aujourdhui);
+  return c.statut === "envoyee" && jours !== null && jours >= JOURS_AVANT_RELANCE;
+}
+
+/** Le message de relance prêt à envoyer : court, poli, sans insister. */
+export function messageRelance(c: Pick<Candidature, "titre" | "employeur" | "envoyeeLe">, nomCandidat: string): { objet: string; texte: string } {
+  const poste = c.titre.trim() || "le poste proposé";
+  const quand = c.envoyeeLe && /^\d{4}-\d{2}-\d{2}$/.test(c.envoyeeLe) ? ` le ${c.envoyeeLe.slice(8, 10)}/${c.envoyeeLe.slice(5, 7)}/${c.envoyeeLe.slice(0, 4)}` : "";
+  const signature = nomCandidat.trim();
+  return {
+    objet: `Suivi de ma candidature : ${poste}`,
+    texte: [
+      "Bonjour,",
+      "",
+      `Je me permets de revenir vers vous au sujet de ma candidature au poste de ${poste}${c.employeur.trim() ? ` chez ${c.employeur.trim()}` : ""}, envoyée${quand}.`,
+      "Ce poste m'intéresse toujours beaucoup et je reste disponible pour un entretien, à la date qui vous convient.",
+      "Je peux aussi vous renvoyer mon CV et ma lettre si besoin.",
+      "",
+      "Je vous remercie pour votre attention.",
+      ...(signature ? ["", signature] : []),
+    ].join("\n"),
+  };
 }
 
 export const aujourdhuiIso = (d: Date): string => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;

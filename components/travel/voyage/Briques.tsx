@@ -45,7 +45,7 @@ export function Source({ url, nom, date, className = "" }: { url: string; nom?: 
   return (
     <p className={cx("text-mention text-ink-muted", className)}>
       Source :{" "}
-      <a href={url} target="_blank" rel="noopener noreferrer" className="underline decoration-line underline-offset-2 hover:text-ink">
+      <a href={url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center underline decoration-line underline-offset-2 hover:text-ink">
         {hote}
       </a>
       {date ? `, vérifiée le ${dateFr(date)}` : ""}

@@ -3,11 +3,11 @@
 // Mes candidatures : où j'ai postulé, où j'en suis, ce qu'il faut faire maintenant.
 
 import { useEffect, useMemo, useState } from "react";
-import { ArrowUpRight, Plus, Trash2 } from "lucide-react";
+import { ArrowUpRight, Copy, Mail, MessageCircle, Plus, Trash2 } from "lucide-react";
 import { Bouton, Carte, TitreCarte, cx } from "@/components/ui/base";
 import { Feuille } from "@/components/ui/Feuille";
 import { dateCourte } from "@/lib/travel/conseiller";
-import { aujourdhuiIso, creerCandidature, lireCandidatures, modifierCandidature, nomStatut, prochainGeste, STATUTS, supprimerCandidature, type Candidature, type Statut } from "@/lib/travel/emploi";
+import { aRelancer, aujourdhuiIso, creerCandidature, messageRelance, lireCandidatures, modifierCandidature, nomStatut, prochainGeste, STATUTS, supprimerCandidature, type Candidature, type Statut } from "@/lib/travel/emploi";
 import { useSession } from "../Session";
 
 const CHAMP = "h-12 w-full rounded-champ border border-line bg-white px-3 text-[16px] text-ink outline-none focus:border-green-600";
@@ -95,6 +95,11 @@ export function Candidatures({ apercu }: { apercu?: Candidature[] }) {
     <div className="flex flex-col gap-4">
       <Carte className="flex flex-col gap-3">
         <TitreCarte droite={<span className="montant font-titre text-[20px] font-bold text-ink">{liste.length}</span>}>Mes candidatures</TitreCarte>
+        {aujourdhui && liste.some((c) => aRelancer(c, aujourdhui)) ? (
+          <p className="rounded-champ bg-yellow-100 px-3 py-2 text-petit font-semibold text-ink">
+            {liste.filter((c) => aRelancer(c, aujourdhui)).length} candidature(s) à relancer : le message est prêt sous chacune.
+          </p>
+        ) : null}
         {liste.length ? (
           <ul className="flex flex-wrap gap-2">
             {STATUTS.filter((x) => compte[x.code]).map((x) => (
@@ -138,6 +143,7 @@ export function Candidatures({ apercu }: { apercu?: Candidature[] }) {
                 {c.relanceLe ? ` · relancée le ${dateCourte(c.relanceLe)}` : ""}
               </p>
               {geste ? <p className="rounded-champ border border-line bg-bg px-3 py-2 text-petit text-ink">{geste}</p> : null}
+              {aujourdhui && aRelancer(c, aujourdhui) ? <Relance c={c} nom={s.nom} relancee={() => void changer(c, { statut: "relancee" })} /> : null}
               {c.note ? <p className="whitespace-pre-wrap text-petit text-ink-muted">{c.note}</p> : null}
               <div className="mt-1 flex flex-wrap items-center gap-2">
                 <label className="min-w-0">
@@ -220,6 +226,39 @@ export function Candidatures({ apercu }: { apercu?: Candidature[] }) {
           </div>
         ) : null}
       </Feuille>
+    </div>
+  );
+}
+
+/** Le message de relance prêt à envoyer (7 jours après l'envoi), à copier ou à ouvrir dans l'e-mail ou WhatsApp. */
+function Relance({ c, nom, relancee }: { c: Candidature; nom: string; relancee: () => void }) {
+  const [copie, setCopie] = useState(false);
+  const m = messageRelance(c, nom);
+  const bouton = "inline-flex min-h-[44px] items-center gap-1.5 rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600";
+  return (
+    <div className="flex flex-col gap-2 rounded-champ border border-green-600/40 bg-green-50 p-3">
+      <p className="text-petit font-semibold text-ink">Votre message de relance, prêt à envoyer</p>
+      <p className="whitespace-pre-wrap rounded-champ bg-white p-3 text-petit text-ink">{m.texte}</p>
+      <div className="flex flex-wrap gap-2">
+        <button
+          type="button"
+          className={bouton}
+          onClick={() => {
+            void navigator.clipboard?.writeText(m.texte).then(() => setCopie(true)).catch(() => undefined);
+          }}
+        >
+          <Copy aria-hidden size={16} /> {copie ? "Copié" : "Copier"}
+        </button>
+        <a className={bouton} href={`mailto:?subject=${encodeURIComponent(m.objet)}&body=${encodeURIComponent(m.texte)}`}>
+          <Mail aria-hidden size={16} /> E-mail
+        </a>
+        <a className={bouton} href={`https://wa.me/?text=${encodeURIComponent(m.texte)}`} target="_blank" rel="noopener noreferrer">
+          <MessageCircle aria-hidden size={16} /> WhatsApp
+        </a>
+        <button type="button" className="inline-flex min-h-[44px] items-center rounded-champ bg-green-600 px-3 text-petit font-semibold text-[#ffffff]" onClick={relancee}>
+          C&apos;est fait : j&apos;ai relancé
+        </button>
+      </div>
     </div>
   );
 }

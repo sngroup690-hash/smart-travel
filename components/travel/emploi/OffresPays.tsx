@@ -12,6 +12,7 @@ import { Badge, Carte, cx } from "@/components/ui/base";
 import { dateCourte } from "@/lib/travel/conseiller";
 import { aujourdhuiIso, creerCandidature, lireFiche, lireOffresPays, PAYS_LOCAUX, SOURCES, type FicheOffre, type OffreLocale, type OffresPays as Donnees } from "@/lib/travel/emploi";
 import { useSession } from "../Session";
+import { NoteCv } from "./NoteCv";
 
 const message = (e: unknown, defaut: string): string => (e instanceof Error && e.message && !/fetch|network/i.test(e.message) ? e.message : defaut);
 
@@ -212,7 +213,7 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
                       </button>
                     ) : null}
                   </div>
-                  {ouverte === o.id ? <Fiche fiche={fiche} /> : null}
+                  {ouverte === o.id ? <Fiche fiche={fiche} titre={o.titre} /> : null}
                 </li>
               );
             })}
@@ -261,7 +262,7 @@ function Liste({ titre, points }: { titre: string; points: string[] }) {
   );
 }
 
-export function Fiche({ fiche }: { fiche: FicheOffre | "en-cours" | { erreur: string } | undefined }) {
+export function Fiche({ fiche, titre = "" }: { fiche: FicheOffre | "en-cours" | { erreur: string } | undefined; titre?: string }) {
   if (!fiche || fiche === "en-cours")
     return (
       <p className="flex items-center gap-2 rounded-champ bg-green-50 p-3 text-petit text-ink-muted">
@@ -353,6 +354,8 @@ export function Fiche({ fiche }: { fiche: FicheOffre | "en-cours" | { erreur: st
           <p className="text-petit text-ink-muted">{fiche.employeType}</p>
         </div>
       ) : null}
+      {/* Note du CV pour cette offre, avec la correction en un clic (19/11/2026). */}
+      <NoteCv motsCles={fiche.motsCles} titre={titre} />
       {fiche.motsCles.length ? (
         <div className="flex flex-col gap-1">
           <p className="text-petit font-semibold text-ink">Les mots de l&apos;annonce à reprendre dans votre CV</p>

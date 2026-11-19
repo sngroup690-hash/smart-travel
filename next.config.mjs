@@ -30,6 +30,22 @@ const withPWA = withPWAInit({
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  // Protections du navigateur (19/11/2026) : aucun autre site ne peut afficher Smart TRAVEL dans une fenêtre piégée
+  // (seuls nos propres sites le peuvent), le navigateur ne devine jamais le type d'un fichier, et l'adresse complète
+  // des pages n'est pas transmise aux autres sites. Micro, caméra et position restent permis à Smart TRAVEL lui-même.
+  async headers() {
+    return [
+      {
+        source: "/:chemin*",
+        headers: [
+          { key: "Content-Security-Policy", value: "frame-ancestors 'self' https://smartbookcm.com https://*.smartbookcm.com" },
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Permissions-Policy", value: "camera=(self), microphone=(self), geolocation=(self)" },
+        ],
+      },
+    ];
+  },
 };
 
 export default withPWA(nextConfig);

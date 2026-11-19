@@ -7,7 +7,7 @@ import { Prudence } from "@/components/travel/voyage/Briques";
 import { RechercheTransports } from "@/components/travel/voyage/RechercheTransports";
 import css from "@/components/travel/voyage/voyage.module.css";
 import { nomPays } from "@/lib/travel/continents";
-import { lireTransports } from "@/lib/travel/voyage";
+import { lireTransports, type Transports } from "@/lib/travel/voyage";
 
 export const revalidate = 3600;
 
@@ -19,6 +19,11 @@ export const metadata: Metadata = {
 };
 
 const ORDRE = ["CM"];
+
+/** Seulement le pays affiché part vers le téléphone (les autres sont chargés à la demande). */
+function duPays(t: Transports, pays: string): Transports {
+  return { operateurs: t.operateurs.filter((o) => o.pays === pays), lieux: t.lieux.filter((l) => l.pays === pays), lignes: t.lignes.filter((l) => l.pays === pays) };
+}
 
 export default async function PageTransports({ searchParams }: { searchParams: { pays?: string } }) {
   const t = await lireTransports();
@@ -51,7 +56,7 @@ export default async function PageTransports({ searchParams }: { searchParams: {
       </header>
       <main className="mx-auto flex w-full max-w-[1080px] flex-col gap-6 px-4 pb-10">
         {t.lignes.length ? (
-          <RechercheTransports t={t} pays={pays} paysDispo={codes.map((c) => ({ code: c, nom: nomPays(c) }))} />
+          <RechercheTransports t={duPays(t, pays)} pays={pays} paysDispo={codes.map((c) => ({ code: c, nom: nomPays(c) }))} />
         ) : (
           <p className="carte rounded-carte p-4 text-petit text-ink-muted">Les trajets se chargent. Réessayez dans un instant.</p>
         )}

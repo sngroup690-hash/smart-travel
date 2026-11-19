@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { aujourdhuiIso, cleEnOctets, joursDepuis, nomStatut, PAYS_AVEC_FORMATIONS, PAYS_AVEC_OFFRES, prochainGeste, SOURCES } from "./emploi";
+import { aRelancer, aujourdhuiIso, messageRelance, cleEnOctets, joursDepuis, nomStatut, PAYS_AVEC_FORMATIONS, PAYS_AVEC_OFFRES, prochainGeste, SOURCES } from "./emploi";
 
 const AUJOURDHUI = new Date(2026, 10, 16, 15, 30);
 
@@ -22,13 +22,23 @@ describe("suivi des candidatures", () => {
     expect(prochainGeste({ statut: "refusee", envoyeeLe: null, relanceLe: null }, AUJOURDHUI)).toBe("");
     expect(nomStatut("relancee")).toBe("Relancée");
   });
+
+  it("propose la relance 7 jours après l'envoi, avec un message prêt", () => {
+    expect(aRelancer({ statut: "envoyee", envoyeeLe: "2026-11-09" }, AUJOURDHUI)).toBe(true);
+    expect(aRelancer({ statut: "envoyee", envoyeeLe: "2026-11-10" }, AUJOURDHUI)).toBe(false);
+    expect(aRelancer({ statut: "relancee", envoyeeLe: "2026-11-01" }, AUJOURDHUI)).toBe(false);
+    const m = messageRelance({ titre: "Comptable", employeur: "SCB Cameroun", envoyeeLe: "2026-11-09" }, "Aline Ngono");
+    expect(m.objet).toBe("Suivi de ma candidature : Comptable");
+    expect(m.texte).toContain("poste de Comptable chez SCB Cameroun, envoyée le 09/11/2026");
+    expect(m.texte.trim().endsWith("Aline Ngono")).toBe(true);
+  });
 });
 
 describe("sources et notifications", () => {
   it("nomme chaque source branchée", () => {
     for (const source of ["arbeitsagentur", "arbeitnow", "eures", "workforce-australia", "guichet-emplois"]) expect(SOURCES[source]).toBeTruthy();
     expect(PAYS_AVEC_OFFRES).toContain("LU");
-    expect(PAYS_AVEC_OFFRES).not.toContain("GB");
+    expect(PAYS_AVEC_OFFRES).toContain("GB");
     expect(PAYS_AVEC_FORMATIONS).toEqual(["DE"]);
   });
 

@@ -4,8 +4,9 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, BookOpen, Bot, Briefcase, CheckCircle2, CircleDashed, Gift, Languages, MapPinned } from "lucide-react";
+import { ArrowRight, BookOpen, Bot, Briefcase, Bus, CheckCircle2, CircleDashed, Gift, Languages, MapPinned, Plane } from "lucide-react";
 import { Carte, Progression, TitreCarte, cx } from "@/components/ui/base";
+import { prenom } from "@/lib/travel/admin";
 import { ecrire } from "@/lib/travel/devises";
 import { avancement, etatsEtapes } from "@/lib/travel/essai";
 import { calculerFaisabilite, scorePreparation } from "@/lib/travel/faisabilite";
@@ -15,6 +16,12 @@ import { Billet, Jauge } from "./Resultat";
 import { useSession } from "./Session";
 import { CarteGuideOffert } from "./GuideOffert";
 import { useFeuille } from "./useFeuille";
+
+const RACCOURCIS = [
+  { href: "/emploi?onglet=pays", nom: "Dans mon pays", detail: "Offres et opportunités", Icone: Briefcase },
+  { href: "/sans-visa", nom: "Sans visa", detail: "Où aller sans visa", Icone: Plane },
+  { href: "/transports", nom: "Transports", detail: "Voyager entre villes", Icone: Bus },
+] as const;
 
 export function TableauDeBord() {
   const s = useSession();
@@ -48,9 +55,23 @@ export function TableauDeBord() {
   return (
     <div className="flex flex-col gap-4">
       <div>
-        <p className="text-petit text-ink-muted">Bonjour{s.email ? `, ${s.email.split("@")[0]}` : ""}</p>
+        {/* Le vrai prénom (donné à l'entrée), jamais le début de l'adresse e-mail. */}
+        <p className="text-petit text-ink-muted">Bonjour{prenom(s.nom) ? ` ${prenom(s.nom)}` : ""},</p>
         <h1 className="titre-lueur text-[26px]">Votre projet, où il en est</h1>
       </div>
+
+      {/* Frank (19/11/2026) : l'accueil ne parle pas que du départ. Trois raccourcis vers ce qui sert tout de suite. */}
+      <nav aria-label="Raccourcis" className="grid grid-cols-3 gap-2">
+        {RACCOURCIS.map(({ href, nom, detail, Icone }) => (
+          <Link key={href} href={href} className="carte flex min-h-[96px] flex-col items-start gap-1.5 rounded-carte p-3 transition hover:border-green-600">
+            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-green-100 text-green-700">
+              <Icone aria-hidden size={18} />
+            </span>
+            <span className="text-petit font-semibold leading-tight text-ink">{nom}</span>
+            <span className="text-mention leading-tight text-ink-muted">{detail}</span>
+          </Link>
+        ))}
+      </nav>
 
       {/* Frank (18/11/2026) : le guide pratique offert à l'inscription, toujours à portée de main. */}
       <CarteGuideOffert />
