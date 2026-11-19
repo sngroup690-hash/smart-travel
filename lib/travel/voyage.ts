@@ -245,12 +245,14 @@ export function lienPrixVol(villeDepart: string, paysArrivee: string): string {
 const URL_BASE = (process.env.NEXT_PUBLIC_SUPABASE_URL ?? "").replace(/\/$/, "");
 const CLE = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
 export const FRAICHEUR_VOYAGE = 3600;
+/** À augmenter après chaque chargement de données : Vercel garde ses lectures d'une mise en ligne à l'autre. */
+const VERSION_DONNEES = "2026-11-19-b";
 
 async function lireTable(table: string, filtre: string): Promise<L[]> {
   if (!URL_BASE || !CLE) return [];
   try {
     const r = await fetch(`${URL_BASE}/rest/v1/${table}?${filtre}`, {
-      headers: { apikey: CLE, Authorization: `Bearer ${CLE}`, Range: "0-1999" },
+      headers: { apikey: CLE, Authorization: `Bearer ${CLE}`, Range: "0-1999", "X-Version-Donnees": VERSION_DONNEES },
       next: { revalidate: FRAICHEUR_VOYAGE },
       signal: AbortSignal.timeout(10_000),
     });
