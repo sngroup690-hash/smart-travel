@@ -68,3 +68,33 @@ export function departDuVisiteur(temoins: string): { code: string; escale: Escal
   if (!p) return null;
   return { code: p.code, escale: { ville: p.villes[0] ?? p.nom, pays: p.nom } };
 }
+
+// ——— Frank (20/11/2026) : la page du lien touché sur Facebook (?suite=/langues, /emploi, /guide…) s'ouvre juste après
+// l'inscription, AVANT le questionnaire ; une personne déjà inscrite sur ce téléphone y va tout de suite, sans revoir le tunnel.
+const CLE_SUITE = "tv_suite";
+/** Seulement une page du site (jamais une autre adresse), jamais le tunnel lui-même. */
+export function suiteSure(brut: string | null | undefined): string | null {
+  const s = String(brut ?? "").trim();
+  return /^\/(?!\/)[^\s\\]*$/.test(s) && !s.startsWith("/inscription") ? s : null;
+}
+/** La page voulue : lue dans l'adresse (?suite=) puis gardée pour la visite. */
+export function lireSuite(): string | null {
+  if (typeof window === "undefined") return null;
+  const s = suiteSure(new URLSearchParams(window.location.search).get("suite"));
+  try {
+    if (s) sessionStorage.setItem(CLE_SUITE, s);
+    return s ?? suiteSure(sessionStorage.getItem(CLE_SUITE));
+  } catch {
+    return s;
+  }
+}
+/** Vrai si cette page est celle du lien touché : la garde l'ouvre avant le questionnaire. */
+export function estPageVoulue(chemin: string): boolean {
+  if (typeof window === "undefined") return false;
+  try {
+    const s = sessionStorage.getItem(CLE_SUITE);
+    return !!s && s.split("?")[0] === chemin;
+  } catch {
+    return false;
+  }
+}

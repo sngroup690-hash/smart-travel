@@ -11,7 +11,8 @@ import { Clock, Gift, Lock, MessageCircle } from "lucide-react";
 import { Bouton, Carte } from "@/components/ui/base";
 import { etatAcces } from "@/lib/travel/essai";
 import { reponsesCompletes } from "@/lib/travel/faisabilite";
-import { cadeauDejaOuvert, cleAnnonce, lireGroupeTunnel, ouvrirCadeau } from "@/lib/travel/tunnel";
+import { cadeauDejaOuvert, cleAnnonce, estPageVoulue, lireGroupeTunnel, ouvrirCadeau } from "@/lib/travel/tunnel";
+import { usePathname } from "next/navigation";
 import { Logo, NOM } from "./Coque";
 import { EntreeRapide } from "./EntreeRapide";
 import { FenetreContact } from "./FicheContact";
@@ -122,7 +123,10 @@ export function AnnonceEssai() {
 export function Garde({ children }: { children: React.ReactNode }) {
   const s = useSession();
   const routeur = useRouter();
-  const sansProjet = s.pret && s.compteVerifie && !s.profilEnLigne && !reponsesCompletes(s.reponses);
+  const chemin = usePathname() ?? "";
+  // 20/11 (Frank) : la page du lien touché sur Facebook passe avant le questionnaire (pour un compte connecté)
+  const pageVoulue = !!s.userId && estPageVoulue(chemin);
+  const sansProjet = s.pret && s.compteVerifie && !s.profilEnLigne && !reponsesCompletes(s.reponses) && !pageVoulue;
 
   useEffect(() => {
     // Ni projet rempli, ni profil en ligne : on commence par le questionnaire.

@@ -10,13 +10,20 @@ import { Lock, X } from "lucide-react";
 import { NOM } from "@/components/travel/Coque";
 import { EntreeRapide } from "@/components/travel/EntreeRapide";
 import { useSession } from "@/components/travel/Session";
-import { ouvrirCadeau } from "@/lib/travel/tunnel";
+import { lireSuite, ouvrirCadeau } from "@/lib/travel/tunnel";
 
 export function ModaleInscription({ pays = null, titre }: { pays?: string | null; titre: string }) {
   const s = useSession();
   const routeur = useRouter();
   const [ouverte, setOuverte] = useState(false);
   const { changer, pret } = s;
+
+  // 20/11 (Frank) : une personne déjà inscrite sur ce téléphone est reconnue et va directement à la page de son lien
+  // (?voir=1 : montrer quand même le tunnel, pour l'équipe)
+  useEffect(() => {
+    if (!pret || !s.compteVerifie || !s.userId || new URLSearchParams(window.location.search).has("voir")) return;
+    routeur.replace(lireSuite() ?? "/accueil");
+  }, [pret, s.compteVerifie, s.userId, routeur]);
 
   // Après la relecture des réponses du téléphone (sinon elle effacerait le pays).
   useEffect(() => {
@@ -80,10 +87,11 @@ export function ModaleInscription({ pays = null, titre }: { pays?: string | null
         <EntreeRapide
           bouton={`Entrer dans ${NOM}`}
           surEntree={(nouveau) => {
-            if (!nouveau) return routeur.push("/accueil");
+            const suite = lireSuite();
+            if (!nouveau) return routeur.push(suite ?? "/accueil");
             void ouvrirCadeau()
               .catch(() => undefined)
-              .finally(() => routeur.push("/bienvenue"));
+              .finally(() => routeur.push(suite ?? "/bienvenue"));
           }}
         />
         <p className="mt-3 flex items-center justify-center gap-1.5 text-center text-mention text-ink-muted">
