@@ -68,8 +68,8 @@ export const viewport: Viewport = {
   themeColor: "#060d09",
 };
 
-// Applique le thème choisi (clair, sombre) avant le premier affichage, pour éviter un éclair blanc.
-const SCRIPT_THEME = `try{var t=localStorage.getItem("tv-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}`;
+// Applique le thème choisi (jour par défaut depuis le 19/11, nuit si la personne l'a choisie) avant le premier affichage, pour éviter un éclair blanc.
+const SCRIPT_THEME = `try{var t=localStorage.getItem("tv-theme");document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light")}catch(e){document.documentElement.setAttribute("data-theme","light")}`;
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
