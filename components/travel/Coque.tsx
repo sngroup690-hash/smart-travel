@@ -73,15 +73,15 @@ export function BoutonPremium({ large = false }: { large?: boolean }) {
 export function EnTete() {
   return (
     <header className="verre sticky top-0 z-30 border-b border-line pt-safe lg:hidden">
-      <div className="mx-auto flex h-14 max-w-[640px] items-center gap-2 px-4">
+      <div className="mx-auto flex h-14 max-w-[640px] items-center gap-1.5 px-3 min-[400px]:gap-2 min-[400px]:px-4">
         <Link href="/accueil" className="flex min-h-[44px] min-w-0 items-center gap-2">
           <Logo taille={32} />
-          <span className="truncate font-titre text-[16px] font-semibold text-ink">{NOM}</span>
+          <span className="hidden truncate font-titre text-[16px] font-semibold text-ink min-[440px]:inline">{NOM}</span>
         </Link>
         <span className="ml-auto" />
         <BoutonsAffichage />
         <BoutonPremium />
-        <Link href="/profil" aria-label="Mon profil" className="flex h-11 w-11 items-center justify-center rounded-full border border-line text-ink-muted hover:text-ink">
+        <Link href="/profil" aria-label="Mon profil" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-line text-ink-muted hover:text-ink">
           <UserRound aria-hidden size={20} />
         </Link>
       </div>
