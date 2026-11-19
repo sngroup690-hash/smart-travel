@@ -29,6 +29,8 @@ const MENU = [
   { href: "/admin/prospection", nom: "Prospection", court: "Prospects", Icone: Bus },
   // Entreprises qui recrutent, à inviter à publier sur Smart Travel (19/11/2026).
   { href: "/admin/prospection-emploi", nom: "Prospection emploi", court: "Recruteurs", Icone: Briefcase },
+  // Offres d’emploi déposées et payées par les entreprises (1 000 F l’offre), à relire puis publier (19/11/2026).
+  { href: "/admin/recruteurs", nom: "Offres déposées", court: "Offres", Icone: Briefcase },
 ] as const;
 
 function estActif(chemin: string, href: string): boolean {
