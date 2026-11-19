@@ -99,6 +99,12 @@ export function BarreOnglets() {
   const serre = ONGLETS_TELEPHONE.length > 5;
   // Plus de six onglets : la barre défile de côté (58 points par onglet) au lieu d'écraser les noms.
   const defile = ONGLETS_TELEPHONE.length > 6;
+  // L'onglet de la page ouverte est toujours ramené en vue dans la barre qui défile.
+  useEffect(() => {
+    if (!defile) return;
+    const lien = document.querySelector<HTMLElement>('nav[aria-label="Onglets"] a[aria-current="page"]');
+    lien?.scrollIntoView({ block: "nearest", inline: "center" });
+  }, [chemin, defile]);
   return (
     <nav aria-label="Onglets" className="fixed inset-x-0 bottom-0 z-30 px-3 pb-[calc(env(safe-area-inset-bottom,0px)+10px)] lg:hidden">
       <ul
