@@ -30,7 +30,8 @@ import { paysDepart } from "@/lib/travel/pays";
 import { useSession } from "../Session";
 import { OffresPays } from "./OffresPays";
 
-export function EnAttendant() {
+/** `pays` : onglet « Dans mon pays » (offres et opportunités du pays) ; `attente` : onglet « En attendant » (offres, opportunités et formations). */
+export function EnAttendant({ mode = "attente" }: { mode?: "attente" | "pays" }) {
   const s = useSession();
   const [mes, setMes] = useState<MesOpportunites | null>(null);
   const [etat, setEtat] = useState<"en-cours" | "" | "erreur">("en-cours");
@@ -65,6 +66,7 @@ export function EnAttendant() {
 
   return (
     <div className="flex flex-col gap-4">
+      {mode === "attente" ? (
       <div>
         <h2 className="text-[18px] font-semibold text-ink">Ce que je peux faire en attendant les offres d&apos;emploi</h2>
         <p className="mt-1 text-petit text-ink-muted">
@@ -72,8 +74,9 @@ export function EnAttendant() {
           activité. Chaque opportunité vient d&apos;une source officielle, avec son lien.
         </p>
       </div>
+      ) : null}
 
-      {mes.nous.length ? (
+      {mode === "attente" && mes.nous.length ? (
         <section aria-labelledby="nos-formations" className="flex flex-col gap-3">
           <div className="flex items-center gap-2">
             <Sparkles aria-hidden size={18} className="shrink-0 text-yellow-500" />
@@ -96,7 +99,7 @@ export function EnAttendant() {
         <h3 id="offres-pays" className="text-[16px] font-semibold text-ink">
           Les offres d&apos;emploi {dansLePays(code)}
         </h3>
-        <OffresPays integre />
+        <OffresPays integre={mode === "attente"} />
       </section>
 
       {!mes.profil ? (
@@ -125,7 +128,7 @@ export function EnAttendant() {
           ) : (
             <Carte>
               <p className="text-petit text-ink-muted">
-                Nous vérifions en ce moment les programmes officiels {dansLePays(code)}. Ils apparaîtront ici dès qu&apos;ils seront prêts. En attendant, nos formations ci-dessus sont ouvertes.
+                Nous vérifions en ce moment les programmes officiels {dansLePays(code)}. Ils apparaîtront ici dès qu&apos;ils seront prêts.{mode === "attente" ? " En attendant, nos formations ci-dessus sont ouvertes." : ""}
               </p>
             </Carte>
           )}

@@ -5,15 +5,14 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, FileDown, FileText } from "lucide-react";
-import { Carte, Progression, Puce, TitreCarte } from "@/components/ui/base";
+import { Carte, Progression, TitreCarte, cx } from "@/components/ui/base";
 import { avancementCv, relireCv, rubriques, type Cv } from "@/lib/travel/cv";
 import { lireCv, PAYS_AVEC_FORMATIONS } from "@/lib/travel/emploi";
-import { destination as trouverDestination } from "@/lib/travel/pays";
+import { destination as trouverDestination, paysDepart } from "@/lib/travel/pays";
 import { useSession } from "../Session";
 import { Candidatures } from "./Candidatures";
 import { EnAttendant } from "./EnAttendant";
 import { Offres } from "./Offres";
-import { OffresPays } from "./OffresPays";
 
 type Onglet = "offres" | "pays" | "attente" | "formations" | "candidatures" | "cv";
 
@@ -23,6 +22,7 @@ export function EspaceEmploi() {
   const destination = s.reponses.destination;
   const pays = trouverDestination(destination)?.nom;
   const formations = PAYS_AVEC_FORMATIONS.includes(destination ?? "");
+  const chezMoi = paysDepart(s.reponses.paysDepart ?? null)?.nom;
 
   // Un lien peut ouvrir directement un onglet : /emploi?onglet=cv
   useEffect(() => {
@@ -30,15 +30,16 @@ export function EspaceEmploi() {
     if (voulu === "cv" || voulu === "candidatures" || voulu === "formations" || voulu === "offres" || voulu === "attente" || voulu === "pays") setOnglet(voulu);
   }, []);
 
-  const onglets: { cle: Onglet; nom: string }[] = [
-    { cle: "offres", nom: "Offres" },
+  // Sous chaque onglet, une ligne dit clairement ce qu'il contient (demande de Frank, 19/11).
+  const onglets: { cle: Onglet; nom: string; detail: string }[] = [
+    { cle: "offres", nom: "Offres", detail: pays ? `Pour le pays où vous voulez aller : ${pays}` : "Pour le pays où vous voulez aller" },
     // Offres d'emploi dans le pays de la personne et missions freelance, par pays, avec la fiche « Bien postuler » (19/11).
-    { cle: "pays", nom: "Dans mon pays" },
+    { cle: "pays", nom: "Dans mon pays", detail: chezMoi ? `Offres et opportunités · ${chezMoi}` : "Offres et opportunités de votre pays" },
     // « Ce que je peux faire en attendant les offres » : opportunités du pays de départ, nos formations en premier (session opportunités, 16/11).
-    { cle: "attente", nom: "En attendant" },
-    ...(formations ? [{ cle: "formations" as const, nom: "Formations" }] : []),
-    { cle: "candidatures", nom: "Candidatures" },
-    { cle: "cv", nom: "Mon CV" },
+    { cle: "attente", nom: "En attendant", detail: chezMoi ? `Offres, opportunités et formations · ${chezMoi}` : "Offres, opportunités et formations de votre pays" },
+    ...(formations ? [{ cle: "formations" as const, nom: "Formations", detail: "Alternance payée dans le pays visé" }] : []),
+    { cle: "candidatures", nom: "Candidatures", detail: "Le suivi de vos envois" },
+    { cle: "cv", nom: "Mon CV", detail: "Votre CV, adapté à chaque offre" },
   ];
 
   return (
@@ -49,16 +50,24 @@ export function EspaceEmploi() {
         <p className="mt-1 text-petit text-ink-muted">Des offres réelles cherchées pour vous plusieurs fois par jour, le suivi de vos candidatures, un CV à la forme attendue par le pays, et ce que vous pouvez faire chez vous en attendant.</p>
       </div>
 
-      <div role="tablist" aria-label="Rubriques de l'espace emploi" className="flex flex-wrap gap-2">
+      <div role="tablist" aria-label="Rubriques de l'espace emploi" className="grid grid-cols-2 gap-2 sm:grid-cols-3">
         {onglets.map((o) => (
-          <Puce key={o.cle} role="tab" aria-selected={onglet === o.cle} active={onglet === o.cle} onClick={() => setOnglet(o.cle)}>
-            {o.nom}
-          </Puce>
+          <button
+            key={o.cle}
+            type="button"
+            role="tab"
+            aria-selected={onglet === o.cle}
+            onClick={() => setOnglet(o.cle)}
+            className={cx("flex min-h-[56px] flex-col items-start justify-center rounded-champ border px-3 py-2 text-left", onglet === o.cle ? "border-green-600 bg-green-600/15" : "border-line bg-white/5 hover:border-green-600")}
+          >
+            <span className="text-[15px] font-semibold text-ink">{o.nom}</span>
+            <span className="text-mention leading-snug text-ink-muted">{o.detail}</span>
+          </button>
         ))}
       </div>
 
       {onglet === "offres" ? <Offres genre="emploi" /> : null}
-      {onglet === "pays" ? <OffresPays /> : null}
+      {onglet === "pays" ? <EnAttendant mode="pays" /> : null}
       {onglet === "attente" ? <EnAttendant /> : null}
       {onglet === "formations" && formations ? <Offres genre="formation" /> : null}
       {onglet === "candidatures" ? <Candidatures /> : null}

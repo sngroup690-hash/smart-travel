@@ -277,6 +277,19 @@ export function Fiche({ fiche }: { fiche: FicheOffre | "en-cours" | { erreur: st
             adresse, numéro, page Facebook ou LinkedIn, avis de personnes qui la connaissent.
           </p>
         )}
+        {e?.reseaux.length ? (
+          <div className="flex flex-col gap-1">
+            <p className="text-petit font-semibold text-ink">Ses comptes sur les réseaux</p>
+            <div className="flex flex-wrap gap-2">
+              {e.reseaux.map((r) => (
+                <a key={r.url} href={r.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[40px] items-center gap-1 rounded-full border border-green-600/40 bg-white px-3 text-petit font-medium text-green-700">
+                  {r.plateforme} <ArrowUpRight aria-hidden size={14} />
+                </a>
+              ))}
+            </div>
+            <p className="text-mention text-ink-muted">Regardez ses dernières publications : vous comprendrez mieux ce qu&apos;elle fait et comment en parler dans votre lettre.</p>
+          </div>
+        ) : null}
       </div>
       <Liste titre="Ce que l'entreprise cherche" points={fiche.cherche} />
       {fiche.employeType ? (

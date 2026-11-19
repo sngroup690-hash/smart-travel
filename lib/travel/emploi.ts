@@ -127,14 +127,15 @@ export const estMobile = (tel: string): boolean => {
 };
 export const lienWhatsApp = (tel: string): string => `https://wa.me/${numeroComplet(tel)}`;
 
-export type FicheEntreprise = { nom: string; trouve: boolean; resume: string; activite: string; creation: string; taille: string; implantation: string; valeurs: string[]; actualites: string[]; sources: string[] };
+export type FicheEntreprise = { nom: string; trouve: boolean; resume: string; activite: string; creation: string; taille: string; implantation: string; valeurs: string[]; actualites: string[]; sources: string[]; reseaux: { plateforme: string; url: string }[] };
 export type FicheOffre = { entreprise: FicheEntreprise | null; cherche: string[]; employeType: string; motsCles: string[]; cv: string[]; lettre: string[]; objetMail: string; entretien: string[]; vigilance: string[] };
 const textes = (v: unknown): string[] => liste(v).map(texte).filter(Boolean);
 function lireFicheBrute(d: Ligne): FicheOffre {
   const e = d.entreprise as Ligne | null | undefined;
   return {
     entreprise: e && typeof e === "object" ? { nom: texte(e.nom), trouve: e.trouve === true, resume: texte(e.resume), activite: texte(e.activite), creation: texte(e.creation), taille: texte(e.taille),
-      implantation: texte(e.implantation), valeurs: textes(e.valeurs), actualites: textes(e.actualites), sources: textes(e.sources).filter((u) => /^https?:\/\//.test(u)) } : null,
+      implantation: texte(e.implantation), valeurs: textes(e.valeurs), actualites: textes(e.actualites), sources: textes(e.sources).filter((u) => /^https?:\/\//.test(u)),
+      reseaux: liste(e.reseaux).map((x) => ({ plateforme: texte((x as Ligne).plateforme), url: texte((x as Ligne).url) })).filter((x) => x.plateforme && /^https:\/\//.test(x.url)) } : null,
     cherche: textes(d.cherche), employeType: texte(d.employeType), motsCles: textes(d.motsCles), cv: textes(d.cv), lettre: textes(d.lettre), objetMail: texte(d.objetMail),
     entretien: textes(d.entretien), vigilance: textes(d.vigilance),
   };
