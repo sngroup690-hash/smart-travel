@@ -87,7 +87,8 @@ export function FormulaireOffre() {
         <label className={libelle}>Poste proposé<input className={CHAMP} value={o.titre} onChange={maj("titre")} required minLength={3} maxLength={140} placeholder="Ex. : Commercial terrain" /></label>
         <label className={libelle}>Pays du poste
           <select className={CHAMP} value={o.pays} onChange={maj("pays")}>
-            {(destinations.length ? destinations : [{ code: "CM", nom: "Cameroun", devise: "XAF" }]).map((d) => <option key={d.code} value={d.code}>{d.nom}</option>)}
+            {/* les pays d’Afrique d’abord (Cameroun en tête), puis les destinations de Smart TRAVEL */}
+            {[...PAYS_PAIEMENT.map((p) => ({ code: p.code, nom: p.nom })), ...destinations.filter((d) => !PAYS_PAIEMENT.some((p) => p.code === d.code))].map((d) => <option key={d.code} value={d.code}>{d.nom}</option>)}
           </select>
         </label>
         <label className={libelle}>Ville<input className={CHAMP} value={o.ville} onChange={maj("ville")} maxLength={80} placeholder="Ex. : Douala" /></label>

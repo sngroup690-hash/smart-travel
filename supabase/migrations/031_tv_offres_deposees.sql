@@ -78,7 +78,7 @@ begin
     return jsonb_build_object('statut', 'refusee');
   end if;
   if o.statut <> 'payee' then raise exception 'Seule une offre payée peut être publiée.'; end if;
-  if not exists (select 1 from public.tv_destinations where code = o.pays) then raise exception 'Ce pays n''est pas encore ouvert dans Smart TRAVEL.'; end if;
+  if o.pays !~ '^([A-Z]{2}|REMOTE)$' then raise exception 'Pays illisible.'; end if;
   contact := concat_ws(' · ', nullif(o.postuler, ''), 'WhatsApp / téléphone : +' || ltrim(o.telephone, '+'), nullif(o.email, ''));
   insert into public.tv_offres as t (source, ref, destination, genre, titre, employeur, lieu, resume, url, image, langue, domaine, titre_n, mots, cles, visa, publiee_le, date_limite, vue_le, active)
   values ('entreprise-directe', o.id::text, o.pays, 'emploi', o.titre, o.entreprise, o.ville,
