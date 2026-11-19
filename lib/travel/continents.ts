@@ -41,3 +41,33 @@ export function nomPays(code: string): string {
     return c;
   }
 }
+
+/** Pays de départ de « Où aller sans visa ? » : toute l'Afrique francophone, avec la capitale (ville de départ des vols). */
+export const DEPARTS_VOYAGE: { code: string; capitale: string }[] = [
+  { code: "CM", capitale: "Douala" },
+  { code: "CI", capitale: "Abidjan" },
+  { code: "SN", capitale: "Dakar" },
+  { code: "CD", capitale: "Kinshasa" },
+  { code: "BJ", capitale: "Cotonou" },
+  { code: "TG", capitale: "Lomé" },
+  { code: "ML", capitale: "Bamako" },
+  { code: "BF", capitale: "Ouagadougou" },
+  { code: "GN", capitale: "Conakry" },
+  { code: "GA", capitale: "Libreville" },
+  { code: "CG", capitale: "Brazzaville" },
+  { code: "TD", capitale: "N'Djamena" },
+  { code: "NE", capitale: "Niamey" },
+  { code: "CF", capitale: "Bangui" },
+  { code: "GQ", capitale: "Malabo" },
+  { code: "MG", capitale: "Antananarivo" },
+  { code: "RW", capitale: "Kigali" },
+  { code: "BI", capitale: "Bujumbura" },
+  { code: "DJ", capitale: "Djibouti" },
+  { code: "KM", capitale: "Moroni" },
+  { code: "MR", capitale: "Nouakchott" },
+  { code: "MA", capitale: "Casablanca" },
+  { code: "TN", capitale: "Tunis" },
+  { code: "DZ", capitale: "Alger" },
+  { code: "SC", capitale: "Victoria" },
+  { code: "MU", capitale: "Port-Louis" },
+];

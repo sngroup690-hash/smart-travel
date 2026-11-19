@@ -8,6 +8,7 @@ import { useEffect, useState } from "react";
 import { Briefcase, CreditCard, Crown, Hourglass, Languages, LayoutDashboard, ListChecks, MapPinned, UserRound } from "lucide-react";
 import { cx } from "@/components/ui/base";
 import { etatAcces } from "@/lib/travel/essai";
+import { BoutonsAffichage } from "./BoutonsAffichage";
 import { useSession } from "./Session";
 
 export const NOM = "Smart TRAVEL";
@@ -78,6 +79,7 @@ export function EnTete() {
           <span className="truncate font-titre text-[16px] font-semibold text-ink">{NOM}</span>
         </Link>
         <span className="ml-auto" />
+        <BoutonsAffichage />
         <BoutonPremium />
         <Link href="/profil" aria-label="Mon profil" className="flex h-11 w-11 items-center justify-center rounded-full border border-line text-ink-muted hover:text-ink">
           <UserRound aria-hidden size={20} />
@@ -143,6 +145,9 @@ export function MenuOrdinateur() {
         })}
       </nav>
       <BoutonPremium large />
+      <div className="mt-3 px-2">
+        <BoutonsAffichage />
+      </div>
     </aside>
   );
 }

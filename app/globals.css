@@ -511,3 +511,8 @@
 .etape-paiement:nth-child(2) { animation-delay: 0.12s; }
 .etape-paiement:nth-child(3) { animation-delay: 0.24s; }
 @media (prefers-reduced-motion: reduce) { .fenetre-monte, .etape-paiement { animation: none; } }
+
+/* Version anglaise : la page reste invisible le temps de la traduire (2,5 s au plus, voir lib/i18n/traduire.ts). */
+html[data-langue="en"]:not([data-traduit]) body {
+  opacity: 0;
+}

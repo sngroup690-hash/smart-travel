@@ -6,8 +6,7 @@ import { Drapeau } from "@/components/travel/Drapeau";
 import { EnTetePublic, PiedPublic } from "@/components/travel/vitrine/Coque";
 import { BoutonsContact, EtatRegle, Prudence, Source } from "@/components/travel/voyage/Briques";
 import css from "@/components/travel/voyage/voyage.module.css";
-import { nomPays } from "@/lib/travel/continents";
-import { PAYS_DEPART } from "@/lib/travel/pays";
+import { DEPARTS_VOYAGE, nomPays } from "@/lib/travel/continents";
 import { dateFr, lienPrixVol, lireContactsPour, lireRegle1, REGIMES, type ContactVisa } from "@/lib/travel/voyage";
 
 export const revalidate = 3600;
@@ -40,8 +39,7 @@ export default async function FicheSansVisa({ params }: Params) {
   const [regle, contacts] = await Promise.all([lireRegle1(depart, arrivee), lireContactsPour(depart, arrivee)]);
   if (!regle) notFound();
   const info = REGIMES.find((r) => r.code === regle.regime)!;
-  const paysDepart = PAYS_DEPART.find((p) => p.code === depart);
-  const capitale = paysDepart?.villes[0] ?? nomPays(depart);
+  const capitale = DEPARTS_VOYAGE.find((p) => p.code === depart)?.capitale ?? nomPays(depart);
 
   return (
     <div className="min-h-dvh">

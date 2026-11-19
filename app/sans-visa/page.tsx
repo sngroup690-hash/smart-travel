@@ -6,7 +6,7 @@ import { TitreAnime } from "@/components/travel/vitrine/Elements";
 import { ListeSansVisa } from "@/components/travel/voyage/ListeSansVisa";
 import { Prudence } from "@/components/travel/voyage/Briques";
 import css from "@/components/travel/voyage/voyage.module.css";
-import { PAYS_DEPART } from "@/lib/travel/pays";
+import { DEPARTS_VOYAGE, nomPays } from "@/lib/travel/continents";
 import { lireReglesDepuis } from "@/lib/travel/voyage";
 
 export const revalidate = 3600;
@@ -20,7 +20,8 @@ export const metadata: Metadata = {
 
 export default async function PageSansVisa({ searchParams }: { searchParams: { depart?: string } }) {
   const demande = (searchParams.depart ?? "CM").toUpperCase();
-  const pays = PAYS_DEPART.find((p) => p.code === demande) ?? PAYS_DEPART[0];
+  const choix = DEPARTS_VOYAGE.find((p) => p.code === demande) ?? DEPARTS_VOYAGE[0];
+  const pays = { code: choix.code, nom: nomPays(choix.code) };
   const regles = await lireReglesDepuis(pays.code);
   const sansVisa = regles.filter((r) => r.regime === "libre").length;
   const facile = regles.filter((r) => r.regime === "arrivee" || r.regime === "evisa" || r.regime === "ave").length;
@@ -54,7 +55,7 @@ export default async function PageSansVisa({ searchParams }: { searchParams: { d
 
       <main className="mx-auto flex w-full max-w-[1080px] flex-col gap-6 px-4 pb-10">
         {regles.length ? (
-          <ListeSansVisa regles={regles} depart={pays.code} departs={PAYS_DEPART.map((p) => ({ code: p.code, nom: p.nom }))} />
+          <ListeSansVisa regles={regles} depart={pays.code} departs={DEPARTS_VOYAGE.map((p) => ({ code: p.code, nom: nomPays(p.code) })).sort((a, b) => a.nom.localeCompare(b.nom, "fr"))} />
         ) : (
           <p className="carte rounded-carte p-4 text-petit text-ink-muted">La liste de ce pays se charge. Réessayez dans un instant.</p>
         )}

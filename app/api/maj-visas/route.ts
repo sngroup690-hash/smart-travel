@@ -4,12 +4,13 @@
 // Rien n'est jamais changé tout seul : l'administrateur relit la source officielle dans /admin/voyage.
 
 import { NextResponse } from "next/server";
+import { DEPARTS_VOYAGE } from "@/lib/travel/continents";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
 
 const LISTE_URL = "https://raw.githubusercontent.com/imorte/passport-index-data/main/passport-index-tidy-iso2.csv";
-const DEPARTS = new Set(["CM", "CI", "SN", "CD", "BJ", "TG", "ML", "BF", "GN", "GA", "CG", "TD", "NE", "CF"]);
+const DEPARTS = new Set(DEPARTS_VOYAGE.map((d) => d.code));
 
 export async function GET(req: Request) {
   const secret = process.env.CRON_SECRET ?? "";

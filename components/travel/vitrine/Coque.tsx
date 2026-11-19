@@ -1,6 +1,7 @@
 // En-tête et pied des pages publiques (accueil, destinations).
 
 import Link from "next/link";
+import { BoutonsAffichage } from "@/components/travel/BoutonsAffichage";
 import { Logo, NOM } from "@/components/travel/Coque";
 import { cx } from "@/components/ui/base";
 
@@ -11,7 +12,8 @@ export function EnTetePublic({ surPhoto = false }: { surPhoto?: boolean }) {
         <Logo taille={34} />
         <span className={cx("hidden font-titre text-[17px] font-semibold min-[400px]:inline", surPhoto ? "text-[#ffffff]" : "text-ink")}>{NOM}</span>
       </Link>
-      <nav aria-label="Pages" className="flex items-center gap-2">
+      <nav aria-label="Pages" className="flex items-center gap-1.5 sm:gap-2">
+        <BoutonsAffichage surPhoto={surPhoto} />
         <Link
           href="/destinations"
           className={cx("inline-flex min-h-[44px] items-center rounded-champ px-2 text-petit font-semibold sm:px-3", surPhoto ? "text-[rgba(255,255,255,0.90)] hover:text-[#ffffff]" : "text-ink-muted hover:text-ink")}

@@ -2,6 +2,8 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Poppins } from "next/font/google";
 import "./globals.css";
 import { FournisseurSession } from "@/components/travel/Session";
+import { LangueAuDemarrage } from "@/components/travel/BoutonsAffichage";
+import { SCRIPT_LANGUE } from "@/lib/i18n/traduire";
 import { PixelMeta } from "@/components/travel/PixelMeta";
 
 const inter = Inter({
@@ -74,10 +76,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="fr" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: SCRIPT_THEME }} />
+        <script dangerouslySetInnerHTML={{ __html: SCRIPT_LANGUE }} />
       </head>
       <body className={`${inter.variable} ${poppins.variable} antialiased`}>
         <FournisseurSession>{children}</FournisseurSession>
         <PixelMeta />
+        <LangueAuDemarrage />
       </body>
     </html>
   );

@@ -120,10 +120,10 @@ export function TrajetAnime({ depart, arrivee, id = "vol", className = "" }: { d
 /** Un titre dont les mots montent l'un après l'autre. */
 export function TitreAnime({ texte, className = "" }: { texte: string; className?: string }) {
   return (
-    <h1 className={className}>
+    <h1 className={className} data-texte={texte}>
       {texte.split(" ").map((mot, i) => (
         <span key={`${mot}-${i}`}>
-          <span className={css.mot} style={{ ["--i" as string]: i }}>
+          <span className={css.mot} data-mot style={{ ["--i" as string]: i }}>
             {mot}
           </span>{" "}
         </span>

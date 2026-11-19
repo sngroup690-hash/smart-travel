@@ -11,7 +11,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 
 const LISTE_URL = "https://raw.githubusercontent.com/imorte/passport-index-data/main/passport-index-tidy-iso2.csv";
 const LISTE_PAGE = "https://github.com/imorte/passport-index-data";
-const DEPARTS = ["CM", "CI", "SN", "CD", "BJ", "TG", "ML", "BF", "GN", "GA", "CG", "TD", "NE", "CF"];
+const DEPARTS = ["CM", "CI", "SN", "CD", "BJ", "TG", "ML", "BF", "GN", "GA", "CG", "TD", "NE", "CF", "GQ", "MG", "RW", "BI", "DJ", "KM", "MR", "MA", "TN", "DZ", "SC", "MU"];
 
 export function regimeDeListe(v) {
   if (/^\d+$/.test(v)) return { regime: "libre", duree: Number(v) };

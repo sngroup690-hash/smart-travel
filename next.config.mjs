@@ -10,7 +10,7 @@ const withPWA = withPWAInit({
   aggressiveFrontEndNavCaching: true,
   reloadOnOnline: false,
   // la vidéo d'explication (plusieurs Mo) ne part pas dans la copie hors connexion
-  publicExcludes: ["!noprecache/**/*", "!videos/**/*"],
+  publicExcludes: ["!noprecache/**/*", "!videos/**/*", "!drapeaux/**/*", "!i18n/**/*"],
   fallbacks: {
     document: "/hors-ligne",
   },
