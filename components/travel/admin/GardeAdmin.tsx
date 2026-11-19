@@ -9,7 +9,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { ArrowLeft, Bus, Eye, EyeOff, Globe2, LayoutDashboard, Library, LogOut, Plane, ShieldCheck, SlidersHorizontal, Users } from "lucide-react";
+import { ArrowLeft, Briefcase, Bus, Eye, EyeOff, Globe2, LayoutDashboard, Library, LogOut, Plane, ShieldCheck, SlidersHorizontal, Users } from "lucide-react";
 import { Bouton, Carte, cx } from "@/components/ui/base";
 import { messageAdmin } from "@/lib/travel/admin";
 import { Logo, NOM } from "../Coque";
@@ -27,6 +27,8 @@ const MENU = [
   { href: "/admin/voyage", nom: "Voyage", court: "Voyage", Icone: Globe2 },
   // Compagnies de transport partenaires (19/11/2026).
   { href: "/admin/prospection", nom: "Prospection", court: "Prospects", Icone: Bus },
+  // Entreprises qui recrutent, à inviter à publier sur Smart Travel (19/11/2026).
+  { href: "/admin/prospection-emploi", nom: "Prospection emploi", court: "Recruteurs", Icone: Briefcase },
 ] as const;
 
 function estActif(chemin: string, href: string): boolean {
