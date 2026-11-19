@@ -9,6 +9,7 @@ import { ArrowLeft, FileDown } from "lucide-react";
 import { moisCourt, normeDe, relireCv, TITRES, type Cv } from "@/lib/travel/cv";
 import { lireCv } from "@/lib/travel/emploi";
 import { useSession } from "../Session";
+import { ApercuCv, StylesCv } from "./DesignCv";
 
 const NOIR = "#111827";
 const GRIS = "#4b5563";
@@ -22,6 +23,8 @@ export function PageCv() {
   const [cv, setCv] = useState<Cv | null>(null);
   const [etat, setEtat] = useState<"en-cours" | "" | "vide" | "erreur">("en-cours");
   const [aujourdhui, setAujourdhui] = useState<Date | null>(null);
+  // Le design choisi (modèles de Smart Design) ou la version simple, une colonne.
+  const [simple, setSimple] = useState(false);
 
   useEffect(() => setAujourdhui(new Date()), []);
 
@@ -44,11 +47,23 @@ export function PageCv() {
     };
   }, [s.compteVerifie, s.userId]);
 
+  const design = cv?.modele && !simple ? cv.modele : null;
+  const norme = normeDe(s.reponses.destination);
   const bloquants = cv && aujourdhui ? relireCv(cv, s.reponses.destination, aujourdhui).filter((r) => r.niveau === "bloquant") : [];
 
   return (
     <div className="min-h-dvh">
-      <style>{`
+      {design ? <StylesCv /> : null}
+      <style>{design ? `
+        @page { size: A4; margin: 0; }
+        @media print {
+          html, body { background: #ffffff !important; height: 297mm; overflow: hidden; }
+          .hors-impression { display: none !important; }
+          .feuille-design { max-width: none !important; margin: 0 !important; padding: 0 !important; box-shadow: none !important; }
+          .feuille-design .cadre-cv { height: auto !important; aspect-ratio: auto !important; overflow: visible !important; }
+          .feuille-design .page-cv { transform: none !important; zoom: 0.635; }
+        }
+      ` : `
         @page { size: A4; margin: 14mm 15mm; }
         @media print {
           html, body { background: #ffffff !important; }
@@ -74,6 +89,21 @@ export function PageCv() {
                 {bloquants.map((b) => b.texte).join(" ")}
               </p>
             ) : null}
+            {cv.modele ? (
+              <div className="flex gap-2">
+                {([[false, "Mon design"], [true, "Version simple"]] as const).map(([v, nom]) => (
+                  <button key={nom} type="button" onClick={() => setSimple(v)} aria-pressed={simple === v} className={`inline-flex min-h-[44px] flex-1 items-center justify-center rounded-champ border px-3 text-petit font-semibold ${simple === v ? "border-green-600 bg-green-100 text-ink" : "border-line text-ink-muted"}`}>
+                    {nom}
+                  </button>
+                ))}
+              </div>
+            ) : (
+              <Link href="/emploi/cv" className="text-petit font-medium text-green-700 underline">Choisir un design parmi les modèles</Link>
+            )}
+            {design && !norme.photo && cv.photo && design.style !== 6 ? (
+              <p className="text-mention text-ink-muted">Dans ce pays, les recruteurs préfèrent un CV sans photo. Pour l&apos;envoyer, la mise en page « Classique » (sans photo) est conseillée.</p>
+            ) : null}
+            {!design && cv.modele ? <p className="text-mention text-ink-muted">Version simple : une colonne, lue sans faute par les logiciels de tri des grandes entreprises.</p> : null}
             <button type="button" onClick={() => window.print()} className="bouton-vert inline-flex min-h-[48px] items-center justify-center gap-2 rounded-champ px-4 text-[15px] font-semibold">
               <FileDown aria-hidden size={18} /> Télécharger en PDF
             </button>
@@ -82,7 +112,15 @@ export function PageCv() {
         ) : null}
       </div>
 
-      {cv ? <FeuilleCv cv={cv} destination={s.reponses.destination} aujourdhui={aujourdhui} /> : null}
+      {cv && design ? (
+        <div className="feuille-design mx-auto mb-10 w-full max-w-[794px] px-4 sm:px-0">
+          <div className="overflow-hidden rounded-[6px] shadow-carte">
+            <ApercuCv cv={cv} modele={design} naissance={norme.naissance} impression />
+          </div>
+        </div>
+      ) : cv ? (
+        <FeuilleCv cv={cv} destination={s.reponses.destination} aujourdhui={aujourdhui} />
+      ) : null}
     </div>
   );
 }

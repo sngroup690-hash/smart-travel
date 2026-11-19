@@ -9,6 +9,7 @@ import Link from "next/link";
 import { AlertTriangle, ArrowLeft, ArrowUpRight, Check, ChevronDown, FileDown, Info, Languages, Plus, Sparkles, Trash2 } from "lucide-react";
 import { Bouton, Carte, Progression, cx } from "@/components/ui/base";
 import { avancementCv, avecTextes, cvDeDepart, LANGUES_DU_CV, NIVEAUX, normeDe, relireCv, rubriques, textesDuCv, type Cv, type Experience, type Formation, type LangueDuCv, type NiveauLangue } from "@/lib/travel/cv";
+import { ChoixDesign } from "./DesignCv";
 import { ameliorer, enregistrerCv, lireCv, lireReglesCv, traduire } from "@/lib/travel/emploi";
 import { destination as trouverDestination, paysDepart } from "@/lib/travel/pays";
 import { useSession } from "../Session";
@@ -58,19 +59,19 @@ function ChoixMois({ nom, valeur, surChange, inactif }: { nom: string; valeur: s
   );
 }
 
-/** Réduit une photo dans le téléphone (240 × 300, cadrée au centre) : c'est cette petite image qui est gardée. */
+/** Réduit une photo dans le téléphone (300 × 375, cadrée au centre) : c'est cette petite image qui est gardée. */
 async function reduirePhoto(fichier: File): Promise<string> {
   const image = await createImageBitmap(fichier);
   const toile = document.createElement("canvas");
-  toile.width = 240;
-  toile.height = 300;
+  toile.width = 300;
+  toile.height = 375;
   const ctx = toile.getContext("2d");
   if (!ctx) throw new Error("photo");
-  const echelle = Math.max(240 / image.width, 300 / image.height);
+  const echelle = Math.max(300 / image.width, 375 / image.height);
   const l = image.width * echelle;
   const h = image.height * echelle;
-  ctx.drawImage(image, (240 - l) / 2, (300 - h) / 2, l, h);
-  for (const qualite of [0.82, 0.7, 0.55, 0.4]) {
+  ctx.drawImage(image, (300 - l) / 2, (375 - h) / 2, l, h);
+  for (const qualite of [0.85, 0.75, 0.62, 0.5, 0.4]) {
     const donnees = toile.toDataURL("image/jpeg", qualite);
     if (donnees.length < 38_000) return donnees;
   }
@@ -323,6 +324,19 @@ export function EditeurCv({ apercu }: { apercu?: { cv: Cv; destination: string }
         </Link>
       </Carte>
 
+      <ChoixDesign
+        cv={cv}
+        destination={destination}
+        domaine={s.reponses.domaine || null}
+        nomPays={nomPays}
+        choisir={(modele) => changer((c) => ({ ...c, modele }))}
+        ajouterPhoto={(fichier) =>
+          void reduirePhoto(fichier)
+            .then((photo) => changer((c) => ({ ...c, photo })))
+            .catch(() => setMessage("Cette photo n'a pas pu être lue. Essayez-en une autre."))
+        }
+      />
+
       {message ? (
         <div className="flex flex-col gap-2 rounded-champ border border-line bg-white p-3">
           <p className="text-petit text-ink">{message}</p>
@@ -368,7 +382,7 @@ export function EditeurCv({ apercu }: { apercu?: { cv: Cv; destination: string }
             </Champ>
           ) : null}
         </div>
-        {norme.photo || cv.photo ? (
+        {(
           <div className="flex items-center gap-3">
             {cv.photo ? (
               // eslint-disable-next-line @next/next/no-img-element
@@ -396,10 +410,10 @@ export function EditeurCv({ apercu }: { apercu?: { cv: Cv; destination: string }
                   Retirer la photo
                 </button>
               ) : null}
-              <span className="text-mention text-ink-muted">{norme.photo ? "Photo professionnelle, de face, sur fond neutre." : "Ne sera pas imprimée : pas de photo sur le CV dans ce pays."}</span>
+              <span className="text-mention text-ink-muted">{norme.photo ? "Photo professionnelle, de face, sur fond neutre." : "Pas l'usage dans ce pays : la version sans photo est conseillée pour l'envoyer."}</span>
             </div>
           </div>
-        ) : null}
+        )}
       </>)}
 
       {rubrique("titre", <>

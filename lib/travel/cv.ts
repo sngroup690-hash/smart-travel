@@ -3,6 +3,7 @@
 // Les règles détaillées de chaque pays (avec leur source) sont dans la base (tv_destinations.cv) et s'affichent à côté.
 
 import type { Reponses } from "./types";
+import type { ModeleCv } from "./cv-modeles";
 
 export type Experience = { poste: string; employeur: string; lieu: string; debut: string; fin: string; enCours: boolean; taches: string[] };
 export type Formation = { diplome: string; etablissement: string; lieu: string; debut: string; fin: string; detail: string };
@@ -36,6 +37,8 @@ export type Cv = {
   centres: string[];
   /** Langue dans laquelle le CV est écrit. */
   langueCv: LangueDuCv;
+  /** Design choisi parmi les modèles de Smart Design (null = feuille simple, une colonne). */
+  modele: ModeleCv | null;
 };
 
 export const NIVEAUX: NiveauLangue[] = ["A1", "A2", "B1", "B2", "C1", "C2", "Langue maternelle"];
@@ -74,6 +77,7 @@ export const CV_VIDE: Cv = {
   certifications: [],
   centres: [],
   langueCv: "fr",
+  modele: null,
 };
 
 const MAX = { experiences: 12, formations: 8, taches: 8, competences: 24, langues: 8, certifications: 10, centres: 8 };
@@ -86,6 +90,13 @@ const objet = (v: unknown): Record<string, unknown> => (v && typeof v === "objec
 const mois = (v: unknown): string => (typeof v === "string" && /^(19|20)\d{2}-(0[1-9]|1[0-2])$/.test(v) ? v : "");
 const jour = (v: unknown): string => (typeof v === "string" && /^(19|20)\d{2}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(v) ? v : "");
 const textes = (v: unknown, max: number, longueur: number): string[] => [...new Set(liste(v).map((x) => texte(x, longueur)).filter(Boolean))].slice(0, max);
+
+function modeleValable(v: unknown): ModeleCv | null {
+  const m = objet(v);
+  const style = Number(m.style);
+  if (!Number.isInteger(style) || style < 0 || style > 9 || typeof m.couleur !== "string" || !/^[a-z]{2,12}$/.test(m.couleur)) return null;
+  return { style, couleur: m.couleur, police: m.police === "montserrat" ? "montserrat" : "jakarta" };
+}
 
 /** Remet un CV lu dans la base ou rendu par l'IA à la bonne forme : tout ce qui dépasse ou n'a pas le bon type est écarté. */
 export function nettoyerCv(v: unknown): Cv {
@@ -132,6 +143,7 @@ export function nettoyerCv(v: unknown): Cv {
     certifications: textes(d.certifications, MAX.certifications, 140),
     centres: textes(d.centres, MAX.centres, 60),
     langueCv: (["fr", "en", "de", "it"] as string[]).includes(String(d.langueCv)) ? (d.langueCv as LangueDuCv) : "fr",
+    modele: modeleValable(d.modele),
   };
 }
 
