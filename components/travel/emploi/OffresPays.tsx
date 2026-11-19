@@ -257,6 +257,31 @@ export function Fiche({ fiche }: { fiche: FicheOffre | "en-cours" | { erreur: st
               {e.taille ? <li>Taille : {e.taille}</li> : null}
               {e.implantation ? <li>Présence : {e.implantation}</li> : null}
               {e.valeurs.length ? <li>Ce qu&apos;elle met en avant : {e.valeurs.join(", ")}</li> : null}
+              {e.adresse ? (
+                <li>
+                  Adresse : {e.adresse.texte}
+                  {e.adresse.source ? (
+                    <>
+                      {" "}(<a href={e.adresse.source} target="_blank" rel="noopener noreferrer" className="underline">{e.adresse.source.split("/")[2]}</a>)
+                    </>
+                  ) : null}
+                </li>
+              ) : null}
+              {e.telephone ? (
+                <li>
+                  Téléphone : <a href={`tel:${e.telephone.texte.replace(/[^\d+]/g, "")}`} className="underline">{e.telephone.texte}</a>
+                  {e.telephone.source ? (
+                    <>
+                      {" "}(<a href={e.telephone.source} target="_blank" rel="noopener noreferrer" className="underline">{e.telephone.source.split("/")[2]}</a>)
+                    </>
+                  ) : null}
+                </li>
+              ) : null}
+              {e.site ? (
+                <li>
+                  Site : <a href={e.site} target="_blank" rel="noopener noreferrer" className="underline">{e.site.replace(/^https:\/\//, "").replace(/\/$/, "")}</a>
+                </li>
+              ) : null}
             </ul>
             <Liste titre="Actualités trouvées" points={e.actualites} />
             {e.sources.length ? (
@@ -272,9 +297,11 @@ export function Fiche({ fiche }: { fiche: FicheOffre | "en-cours" | { erreur: st
             ) : null}
           </>
         ) : (
+          // Règle de Frank (19/11) : on ne demande jamais au candidat de vérifier lui-même ; on dit où Smart Travel a cherché.
           <p className="text-petit text-ink-muted">
-            Nous n&apos;avons rien trouvé de fiable sur Internet au sujet de cette entreprise. Ce n&apos;est pas forcément mauvais signe (beaucoup de PME n&apos;ont pas de site), mais vérifiez qu&apos;elle existe :
-            adresse, numéro, page Facebook ou LinkedIn, avis de personnes qui la connaissent.
+            {e?.sourcesCherchees.length
+              ? `Smart Travel a cherché cette entreprise sur ${e.sourcesCherchees.join(", ")} : aucune information publique n'existe à son sujet pour l'instant. Les contacts pour postuler sont dans l'annonce ci-dessus.`
+              : "Smart Travel recherche en ce moment cette entreprise sur le web, les cartes et les réseaux sociaux. Rouvrez la page dans quelques minutes pour voir ce qui a été trouvé."}
           </p>
         )}
         {e?.reseaux.length ? (

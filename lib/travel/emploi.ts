@@ -127,7 +127,15 @@ export const estMobile = (tel: string): boolean => {
 };
 export const lienWhatsApp = (tel: string): string => `https://wa.me/${numeroComplet(tel)}`;
 
-export type FicheEntreprise = { nom: string; trouve: boolean; resume: string; activite: string; creation: string; taille: string; implantation: string; valeurs: string[]; actualites: string[]; sources: string[]; reseaux: { plateforme: string; url: string }[] };
+export type FicheEntreprise = { nom: string; trouve: boolean; resume: string; activite: string; creation: string; taille: string; implantation: string; valeurs: string[]; actualites: string[]; sources: string[]; reseaux: { plateforme: string; url: string }[];
+  /** Coordonnées trouvées par Smart Travel, chacune avec sa source. */
+  adresse: { texte: string; source: string } | null; telephone: { texte: string; source: string } | null; site: string;
+  /** Les sources où la recherche a été faite (affichées quand rien n'est trouvé). */
+  sourcesCherchees: string[] };
+const coordonnee = (v: unknown): { texte: string; source: string } | null => {
+  const x = v as Ligne | null;
+  return x && typeof x === "object" && texte(x.texte) ? { texte: texte(x.texte), source: /^https?:\/\//.test(texte(x.source)) ? texte(x.source) : "" } : null;
+};
 export type FicheOffre = { entreprise: FicheEntreprise | null; cherche: string[]; employeType: string; motsCles: string[]; cv: string[]; lettre: string[]; objetMail: string; entretien: string[]; vigilance: string[] };
 const textes = (v: unknown): string[] => liste(v).map(texte).filter(Boolean);
 function lireFicheBrute(d: Ligne): FicheOffre {
@@ -135,7 +143,8 @@ function lireFicheBrute(d: Ligne): FicheOffre {
   return {
     entreprise: e && typeof e === "object" ? { nom: texte(e.nom), trouve: e.trouve === true, resume: texte(e.resume), activite: texte(e.activite), creation: texte(e.creation), taille: texte(e.taille),
       implantation: texte(e.implantation), valeurs: textes(e.valeurs), actualites: textes(e.actualites), sources: textes(e.sources).filter((u) => /^https?:\/\//.test(u)),
-      reseaux: liste(e.reseaux).map((x) => ({ plateforme: texte((x as Ligne).plateforme), url: texte((x as Ligne).url) })).filter((x) => x.plateforme && /^https:\/\//.test(x.url)) } : null,
+      reseaux: liste(e.reseaux).map((x) => ({ plateforme: texte((x as Ligne).plateforme), url: texte((x as Ligne).url) })).filter((x) => x.plateforme && /^https:\/\//.test(x.url)),
+      adresse: coordonnee(e.adresse), telephone: coordonnee(e.telephone), site: /^https:\/\//.test(texte(e.site)) ? texte(e.site) : "", sourcesCherchees: textes(e.cherche) } : null,
     cherche: textes(d.cherche), employeType: texte(d.employeType), motsCles: textes(d.motsCles), cv: textes(d.cv), lettre: textes(d.lettre), objetMail: texte(d.objetMail),
     entretien: textes(d.entretien), vigilance: textes(d.vigilance),
   };
@@ -159,7 +168,7 @@ export function ficheDeSecours(o: { titre: string; employeur: string; resume: st
       `Une phrase sur ce qui vous attire${chez || " dans cette entreprise"}.`, "Fin : votre disponibilité pour un entretien et vos remerciements."],
     objetMail: `Candidature – ${titre}`,
     entretien: ["Présentez-vous en deux minutes.", `Pourquoi voulez-vous ce poste de « ${titre} » ?`, "Racontez une situation difficile que vous avez réglée.", "Quelles sont vos disponibilités ?"],
-    vigilance: ["Vérifiez que l'entreprise existe : adresse, numéro, site ou page sur les réseaux.", "Une vraie entreprise ne vous demande jamais d'argent pour postuler, passer un entretien ou être embauché."],
+    vigilance: ["N'envoyez pas de copie de pièce d'identité ou de données bancaires avant un entretien.", "Une vraie entreprise ne vous demande jamais d'argent pour postuler, passer un entretien ou être embauché."],
   };
 }
 /** La fiche « Bien postuler » : déjà prête en base, sinon préparée par le relais (recherches sur l'entreprise, puis conseils pour cette offre).
