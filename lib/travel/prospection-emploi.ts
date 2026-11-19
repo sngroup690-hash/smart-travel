@@ -72,5 +72,42 @@ export function messageWhatsApp(p: ProspectEmploi): string {
 
 export const objetEmail = (p: ProspectEmploi) => `Publiez vos offres d'emploi sur Smart Travel (${PRIX_OFFRE} par offre) – ${p.entreprise}`;
 
+// ---------------------------------------------------------------- Fichier pour Smart Radar (format donné par sa session, 19/11)
+// CSV séparé par « ; », UTF-8 avec BOM, une ligne par entreprise :
+// nom;secteur;ville;pays;telephone;whatsapp;email;site;source;lien_source;message_whatsapp;message_email
+const SECTEURS: [string, RegExp][] = [
+  ["finance", /banque|bank|finance|assurance|microfinance|cr[ée]dit|tr[ée]sorerie|comptab|audit/i],
+  ["sante", /m[ée]dical|clinique|h[ôo]pital|sant[ée]|infirmi|pharma|sage-femme|soins|laboratoire/i],
+  ["hotellerie", /h[ôo]tel|resort|auberge/i],
+  ["restauration", /restaurant|cuisin|serveu|traiteur/i],
+  ["education", /[ée]cole|lyc[ée]e|universit|enseign|formation|academy|acad[ée]mie/i],
+  ["btp", /btp|g[ée]nie civil|construction|chantier|b[âa]timent|ing[ée]nieur structure/i],
+  ["tech", /informatique|d[ée]veloppeur|r[ée]seau|t[ée]l[ée]com|digital|num[ée]rique|logiciel|web/i],
+  ["voyage", /voyage|travel|tourisme|a[ée]rien/i],
+  ["securite", /s[ée]curit[ée]|gardiennage/i],
+  ["immobilier", /immobili/i],
+  ["beaute", /beaut[ée]|esth[ée]ti|coiff/i],
+  ["alimentation", /agroalimentaire|alimentaire|huilerie|boisson|brasserie|food/i],
+  ["industrie", /industri|usine|[ée]nergie|solaire|[ée]lectrom[ée]cani/i],
+  ["stations", /p[ée]trol|station-service/i],
+];
+const secteurDe = (p: ProspectEmploi) => SECTEURS.find(([, motif]) => motif.test(`${p.entreprise} ${p.postes.join(" ")}`))?.[0] ?? "";
+const champ = (v: string) => (/[;"\n\r]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v);
+const indicatif = (t: string) => { const n = t.replace(/\D/g, ""); return n.length === 9 ? `237${n}` : n; };
+const estMobileNum = (n: string) => !n.startsWith("237") || n.slice(3).startsWith("6");
+
+export function csvSmartRadar(liste: ProspectEmploi[]): string {
+  const tete = "nom;secteur;ville;pays;telephone;whatsapp;email;site;source;lien_source;message_whatsapp;message_email";
+  const lignes = liste.map((p) => {
+    const tels = p.telephones.map(indicatif);
+    const site = p.emails.map((e) => e.split("@")[1]).find((d) => d && !/^(gmail|yahoo|hotmail|outlook|live|icloud|aol|ymail)\./i.test(d));
+    return [
+      p.entreprise, secteurDe(p), "", p.pays, tels[0] ?? "", tels.find(estMobileNum) ?? "", p.emails[0] ?? "", site ? `https://www.${site.replace(/^www\./, "")}` : "",
+      `Smart Travel – offres d'emploi (${p.sources})`, p.lien, messageWhatsApp(p), `${objetEmail(p)}\n\n${messageWhatsApp(p)}`,
+    ].map((v) => champ(String(v ?? ""))).join(";");
+  });
+  return `﻿${[tete, ...lignes].join("\r\n")}`;
+}
+
 export const lienEmail = (p: ProspectEmploi) =>
   `mailto:${p.emails.join(",")}?subject=${encodeURIComponent(objetEmail(p))}&body=${encodeURIComponent(messageWhatsApp(p))}`;

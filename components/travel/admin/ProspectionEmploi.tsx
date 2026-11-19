@@ -5,11 +5,11 @@
 // directement sur Smart Travel (1 000 FCFA par offre). La liste se met à jour seule à chaque collecte ; le suivi est gardé.
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { Copy, ExternalLink, Mail, MessageCircle, Phone } from "lucide-react";
+import { Copy, Download, ExternalLink, Mail, MessageCircle, Phone } from "lucide-react";
 import { Carte, cx } from "@/components/ui/base";
 import { Drapeau } from "@/components/travel/Drapeau";
 import { lienWhatsApp, numeroComplet, PAYS_LOCAUX, SOURCES } from "@/lib/travel/emploi";
-import { LIEN_RECRUTEURS, lienEmail, lireProspectsEmploi, messageWhatsApp, PRIX_OFFRE, STATUTS_PROSPECT, suivreProspect, type ProspectEmploi, type StatutProspect } from "@/lib/travel/prospection-emploi";
+import { csvSmartRadar, LIEN_RECRUTEURS, lienEmail, lireProspectsEmploi, messageWhatsApp, PRIX_OFFRE, STATUTS_PROSPECT, suivreProspect, type ProspectEmploi, type StatutProspect } from "@/lib/travel/prospection-emploi";
 import { Attente, Message, TitrePage } from "./briques";
 
 export function ProspectionEmploi() {
@@ -103,6 +103,20 @@ export function ProspectionEmploi() {
               <input type="checkbox" checked={avecContact} onChange={(e) => setAvecContact(e.target.checked)} /> Seulement avec un contact
             </label>
             <span className="text-petit text-ink-muted">{visibles.length} affichées</span>
+            <button
+              type="button"
+              onClick={() => {
+                const url = URL.createObjectURL(new Blob([csvSmartRadar(visibles)], { type: "text/csv;charset=utf-8" }));
+                const a = document.createElement("a");
+                a.href = url;
+                a.download = `prospects-emploi-smart-travel-${new Date().toISOString().slice(0, 10)}.csv`;
+                a.click();
+                window.setTimeout(() => URL.revokeObjectURL(url), 2000);
+              }}
+              className="inline-flex min-h-[44px] items-center gap-1 rounded-champ border border-green-600 bg-white px-3 text-petit font-semibold text-green-700"
+            >
+              <Download aria-hidden size={16} /> Télécharger pour Smart Radar ({visibles.length})
+            </button>
           </div>
 
           <ul className="flex flex-col gap-3">
