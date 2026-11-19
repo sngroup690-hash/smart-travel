@@ -5,7 +5,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { Briefcase, CreditCard, Crown, Hourglass, Languages, LayoutDashboard, ListChecks, MapPinned, UserRound } from "lucide-react";
+import { Briefcase, Bus, CreditCard, Crown, Hourglass, Languages, LayoutDashboard, ListChecks, MapPinned, Plane, UserRound } from "lucide-react";
 import { cx } from "@/components/ui/base";
 import { etatAcces } from "@/lib/travel/essai";
 import { BoutonsAffichage } from "./BoutonsAffichage";
@@ -17,6 +17,9 @@ export const NOM = "Smart TRAVEL";
 // l'anglais doit être mis en avant : « Langues » devient « Anglais » (les autres langues restent dans la page).
 export const ONGLETS = [
   { href: "/accueil", nom: "Accueil", Icone: LayoutDashboard, telephone: true },
+  // Frank (19/11/2026) : « Sans visa » et le voyage entre villes doivent être dans les onglets.
+  { href: "/sans-visa", nom: "Sans visa", nomOrdinateur: "Où aller sans visa", Icone: Plane, telephone: true },
+  { href: "/transports", nom: "Transports", nomOrdinateur: "Transports entre villes", Icone: Bus, telephone: true },
   { href: "/parcours", nom: "Parcours", Icone: ListChecks, telephone: true },
   { href: "/en-attendant", nom: "En attendant", Icone: Hourglass, telephone: true },
   { href: "/langues", nom: "Anglais", nomOrdinateur: "Anglais et langues", Icone: Languages, telephone: true },
@@ -94,13 +97,18 @@ export function BarreOnglets() {
   // La grille suit le nombre d'onglets. Au-delà de cinq, les noms sont écrits un peu plus petit et ne sont
   // plus coupés : « Abonnement » tient en entier sur un téléphone de 360 points de large.
   const serre = ONGLETS_TELEPHONE.length > 5;
+  // Plus de six onglets : la barre défile de côté (58 points par onglet) au lieu d'écraser les noms.
+  const defile = ONGLETS_TELEPHONE.length > 6;
   return (
     <nav aria-label="Onglets" className="fixed inset-x-0 bottom-0 z-30 px-3 pb-[calc(env(safe-area-inset-bottom,0px)+10px)] lg:hidden">
-      <ul className="verre mx-auto grid max-w-[520px] rounded-[26px] border border-line shadow-carte" style={{ gridTemplateColumns: `repeat(${ONGLETS_TELEPHONE.length}, minmax(0, 1fr))` }}>
+      <ul
+        className={cx("verre mx-auto max-w-[560px] rounded-[26px] border border-line shadow-carte", defile ? "flex overflow-x-auto overscroll-x-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" : "grid")}
+        style={defile ? undefined : { gridTemplateColumns: `repeat(${ONGLETS_TELEPHONE.length}, minmax(0, 1fr))` }}
+      >
         {ONGLETS_TELEPHONE.map(({ href, nom, Icone }) => {
           const actif = estActif(chemin, href);
           return (
-            <li key={href} className="min-w-0">
+            <li key={href} className={defile ? "w-[58px] shrink-0 grow" : "min-w-0"}>
               <Link
                 href={href}
                 aria-current={actif ? "page" : undefined}
