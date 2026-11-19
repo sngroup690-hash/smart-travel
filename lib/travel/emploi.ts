@@ -61,7 +61,7 @@ export const SOURCES: Record<string, string> = {
   goafrica: "GoAfrica (annuaire des entreprises africaines)",
   freelancer: "Freelancer.com (missions freelance)",
   codeur: "Codeur.com (missions freelance en français)",
-  "telegram-fne-bafia": "Groupe Telegram « FNE BAFIA - Emploi & Opportunités »",
+  "telegram-fne-bafia": "Affiche relayée par l'agence FNE de Bafia",
 };
 
 // ---------------------------------------------------------------- Offres dans mon pays (19/11)
@@ -70,7 +70,7 @@ export const PAYS_LOCAUX: Record<string, string> = {
   CM: "Cameroun", CI: "Côte d'Ivoire", SN: "Sénégal", CG: "Congo", CD: "RD Congo", GA: "Gabon", BJ: "Bénin", TG: "Togo", ML: "Mali", BF: "Burkina Faso",
   GN: "Guinée", NE: "Niger", TD: "Tchad", MG: "Madagascar", MA: "Maroc", RW: "Rwanda", CF: "Centrafrique", REMOTE: "À distance et freelance",
 };
-export type OffreLocale = { id: string; titre: string; employeur: string; lieu: string; resume: string; url: string; source: string; publieeLe: string | null; dateLimite: string | null; pays: string; nouvelle: boolean };
+export type OffreLocale = { id: string; titre: string; employeur: string; lieu: string; resume: string; url: string; source: string; publieeLe: string | null; dateLimite: string | null; pays: string; nouvelle: boolean; pourMoi: boolean };
 export type OffresPays = { pays: string; complet: boolean; total: number; offres: OffreLocale[]; paysDispo: { code: string; n: number }[] };
 /** Minuscules et sans accents : c'est la forme sous laquelle les offres sont rangées. */
 export const motRecherche = (t: string): string => t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim().slice(0, 60);
@@ -87,7 +87,7 @@ export async function lireOffresPays(pays: string | null, mot = ""): Promise<Off
     offres: liste(d.offres).map((x) => {
       const o = x as Ligne;
       return { id: texte(o.id), titre: texte(o.titre), employeur: texte(o.employeur), lieu: texte(o.lieu), resume: texte(o.resume), url: texte(o.url), source: texte(o.source),
-        publieeLe: texte(o.publieeLe) || null, dateLimite: texte(o.dateLimite) || null, pays: texte(o.pays), nouvelle: o.nouvelle === true };
+        publieeLe: texte(o.publieeLe) || null, dateLimite: texte(o.dateLimite) || null, pays: texte(o.pays), nouvelle: o.nouvelle === true, pourMoi: o.pourMoi === true };
     }),
     paysDispo: liste(d.paysDispo).map((x) => ({ code: texte((x as Ligne).code), n: Number((x as Ligne).n) || 0 })).filter((p) => p.code in PAYS_LOCAUX),
   };

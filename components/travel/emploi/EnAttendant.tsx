@@ -28,6 +28,7 @@ import {
 } from "@/lib/travel/opportunites";
 import { paysDepart } from "@/lib/travel/pays";
 import { useSession } from "../Session";
+import { OffresPays } from "./OffresPays";
 
 export function EnAttendant() {
   const s = useSession();
@@ -89,6 +90,14 @@ export function EnAttendant() {
           </ul>
         </section>
       ) : null}
+
+      {/* Les offres d'emploi du pays de la personne, triées selon son métier (demande de Frank, 19/11) */}
+      <section aria-labelledby="offres-pays" className="flex flex-col gap-3">
+        <h3 id="offres-pays" className="text-[16px] font-semibold text-ink">
+          Les offres d&apos;emploi {dansLePays(code)}
+        </h3>
+        <OffresPays integre />
+      </section>
 
       {!mes.profil ? (
         <Carte className="flex flex-col gap-3">

@@ -15,20 +15,13 @@ import { useSession } from "../Session";
 
 const message = (e: unknown, defaut: string): string => (e instanceof Error && e.message && !/fetch|network/i.test(e.message) ? e.message : defaut);
 
-/** Groupes, chaînes et sites à suivre soi-même : leurs messages ne peuvent pas être lus automatiquement. */
-const A_SUIVRE: { nom: string; url: string; note: string; pays: string }[] = [
-  { nom: "FNE, offres d'emploi en ligne", url: "https://fnecm.org/offres", note: "Service public camerounais, gratuit : inscription, offres et 17 agences.", pays: "CM" },
-  { nom: "Agences du FNE", url: "https://fnecm.org/agences", note: "Pour être reçu, conseillé et inscrit aux programmes (PED-CI, PEJ…).", pays: "CM" },
-  { nom: "Groupe Telegram « FNE BAFIA - Emploi & Opportunités »", url: "https://t.me/+RheLNbIhLbZiZjM0", note: "Affiches d'offres relayées par l'agence FNE de Bafia.", pays: "CM" },
-  { nom: "Cameroon Desk : groupe et chaîne WhatsApp", url: "https://www.cameroondesks.com/p/bienvenue-sur-cameroon-desk-cameroon.html", note: "Offres, stages et concours au Cameroun.", pays: "CM" },
-  { nom: "GoAfrica Emploi", url: "https://www.goafricaonline.com/cm/emploi", note: "Offres et fiches des entreprises (Cameroun, Côte d'Ivoire, Sénégal…).", pays: "" },
-  { nom: "Africarrières", url: "https://africarrieres.com/", note: "Offres dans 54 pays d'Afrique, avec une note de confiance.", pays: "" },
-  { nom: "Upwork", url: "https://www.upwork.com/", note: "Grande plateforme de missions freelance (en anglais) : créez votre profil et répondez aux missions.", pays: "REMOTE" },
-  { nom: "Malt", url: "https://www.malt.fr/", note: "Missions freelance en français (France, Belgique, Suisse…).", pays: "REMOTE" },
-  { nom: "ComeUp (ex-5euros)", url: "https://comeup.com/fr", note: "Vous y proposez vos services à petit prix (logo, rédaction, montage…), les clients viennent à vous.", pays: "REMOTE" },
-];
+/** Une offre sans page en ligne (affiche) garde notre adresse : on n'affiche alors pas « Voir l'annonce », les coordonnées sont dans le texte. */
+const sansPage = (url: string) => /^https:\/\/travel\.smartbookcm\.com\//.test(url);
+/** Dans « En attendant », on montre les premières offres, puis un lien vers l'onglet complet. */
+const MONTREES_INTEGRE = 6;
 
-export function OffresPays() {
+/** `integre` : version courte placée dans l'onglet « En attendant ». */
+export function OffresPays({ integre = false }: { integre?: boolean }) {
   const s = useSession();
   const [pays, setPays] = useState<string | null>(null);
   const [mot, setMot] = useState("");
@@ -81,10 +74,15 @@ export function OffresPays() {
 
   const paysActuel = donnees?.pays ?? pays ?? "CM";
   const cachees = donnees ? Math.max(0, donnees.total - donnees.offres.length) : 0;
-  const aSuivre = A_SUIVRE.filter((x) => !x.pays || x.pays === paysActuel);
+  const offres = donnees ? (integre ? donnees.offres.slice(0, MONTREES_INTEGRE) : donnees.offres) : [];
 
   return (
     <div className="flex flex-col gap-4">
+      {integre ? (
+        <p className="text-petit text-ink-muted">
+          Les offres de votre pays, celles qui correspondent à votre métier en premier. Pour chacune, ouvrez « Bien postuler » : un CV et une lettre adaptés à cette offre, jamais un CV universel.
+        </p>
+      ) : (
       <Carte className="flex flex-col gap-2">
         <h2 className="text-[17px] font-semibold text-ink">Les offres d&apos;emploi dans votre pays</h2>
         <p className="text-petit text-ink-muted">
@@ -99,6 +97,7 @@ export function OffresPays() {
           </p>
         </div>
       </Carte>
+      )}
 
       <div className="flex flex-wrap gap-2" role="tablist" aria-label="Choisir le pays">
         {(donnees?.paysDispo.length ? donnees.paysDispo : [{ code: paysActuel, n: donnees?.total ?? 0 }]).map((p) => (
@@ -142,11 +141,12 @@ export function OffresPays() {
             {donnees.total > 0 ? `${donnees.total} offre${donnees.total > 1 ? "s" : ""} · ${PAYS_LOCAUX[paysActuel] ?? paysActuel}` : `Aucune offre pour l'instant · ${PAYS_LOCAUX[paysActuel] ?? paysActuel}`}
           </h3>
           <ul className="flex flex-col gap-3">
-            {donnees.offres.map((o) => {
+            {offres.map((o) => {
               const fiche = fiches[o.id];
               return (
                 <li key={o.id} className="carte flex flex-col gap-2 rounded-carte p-4">
                   <div className="flex flex-wrap items-center gap-2">
+                    {o.pourMoi ? <Badge ton="vert">Pour votre métier</Badge> : null}
                     {o.nouvelle ? <Badge ton="vert">Nouvelle</Badge> : null}
                     {o.dateLimite ? <Badge ton="jaune">Jusqu&apos;au {dateCourte(o.dateLimite)}</Badge> : null}
                     {notees[o.id] ? <Badge ton="vert">Candidature notée</Badge> : null}
@@ -159,9 +159,11 @@ export function OffresPays() {
                     {o.publieeLe ? ` · publiée le ${dateCourte(o.publieeLe)}` : ""}
                   </p>
                   <div className="mt-1 flex flex-wrap items-center gap-2">
-                    <a href={o.url} target="_blank" rel="noopener noreferrer" className="bouton-vert inline-flex min-h-[44px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
-                      Voir l&apos;annonce <ArrowUpRight aria-hidden size={16} />
-                    </a>
+                    {!sansPage(o.url) ? (
+                      <a href={o.url} target="_blank" rel="noopener noreferrer" className="bouton-vert inline-flex min-h-[44px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
+                        Voir l&apos;annonce <ArrowUpRight aria-hidden size={16} />
+                      </a>
+                    ) : null}
                     <button type="button" aria-expanded={ouverte === o.id} onClick={() => void ouvrirFiche(o)} className="bouton-or inline-flex min-h-[44px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
                       <Sparkles aria-hidden size={16} /> Bien postuler {ouverte === o.id ? <ChevronUp aria-hidden size={16} /> : <ChevronDown aria-hidden size={16} />}
                     </button>
@@ -176,7 +178,12 @@ export function OffresPays() {
               );
             })}
           </ul>
-          {cachees > 0 ? (
+          {integre && donnees.offres.length > MONTREES_INTEGRE ? (
+            <a href="/emploi?onglet=pays" className="bouton-vert inline-flex min-h-[46px] items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
+              Voir les {donnees.offres.length} offres de mon pays
+            </a>
+          ) : null}
+          {cachees > 0 && !integre ? (
             <Carte className="flex flex-col gap-2">
               <p className="text-petit text-ink-muted">
                 {cachees} autre{cachees > 1 ? "s" : ""} offre{cachees > 1 ? "s" : ""} dans ce pays. Elles s&apos;ouvrent avec la formule Complet.
@@ -187,22 +194,6 @@ export function OffresPays() {
             </Carte>
           ) : null}
         </>
-      ) : null}
-
-      {aSuivre.length ? (
-        <Carte className="flex flex-col gap-2">
-          <h3 className="text-[16px] font-semibold text-ink">{paysActuel === "REMOTE" ? "Plateformes freelance à consulter vous-même" : "Groupes, chaînes et sites à suivre"}</h3>
-          <ul className="flex flex-col gap-2">
-            {aSuivre.map((x) => (
-              <li key={x.url}>
-                <a href={x.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-petit font-semibold text-green-700 underline">
-                  {x.nom} <ArrowUpRight aria-hidden size={14} />
-                </a>
-                <p className="text-mention text-ink-muted">{x.note}</p>
-              </li>
-            ))}
-          </ul>
-        </Carte>
       ) : null}
 
       <div className="flex items-start gap-3 rounded-champ border border-line bg-white p-3">
