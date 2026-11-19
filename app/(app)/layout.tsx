@@ -1,10 +1,13 @@
 import { BarreOnglets, EnTete, MenuOrdinateur } from "@/components/travel/Coque";
 import { AnnonceEssai, BandeauEssai, Garde } from "@/components/travel/Garde";
 import { LierParrainage } from "@/components/travel/parrainage/LierParrainage";
+import PorteSmart from "@/components/PorteSmart";
 
 // L'espace personnel : menu à gauche sur ordinateur, onglets en bas sur téléphone.
 export default function LayoutApp({ children }: { children: React.ReactNode }) {
+  // Un compte par Smart : une personne connectée qui n'a pas encore de compte Smart Travel le crée avant d'entrer
   return (
+    <PorteSmart smart="smart-travel" nomSmart="Smart Travel">
     <Garde>
       <div className="flex min-h-dvh">
         <MenuOrdinateur />
@@ -20,5 +23,6 @@ export default function LayoutApp({ children }: { children: React.ReactNode }) {
       {/* Tunnel du 16/11/2026 : « c'est gratuit pour vous pendant N jours », une fois dans l'espace. */}
       <AnnonceEssai />
     </Garde>
+    </PorteSmart>
   );
 }
