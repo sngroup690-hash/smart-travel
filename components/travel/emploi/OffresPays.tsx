@@ -25,16 +25,17 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
   const s = useSession();
   const [pays, setPays] = useState<string | null>(null);
   const [mot, setMot] = useState("");
+  const [ville, setVille] = useState("");
   const [donnees, setDonnees] = useState<Donnees | null>(null);
   const [etat, setEtat] = useState<"en-cours" | "" | "erreur">("en-cours");
   const [ouverte, setOuverte] = useState<string>("");
   const [fiches, setFiches] = useState<Record<string, FicheOffre | "en-cours" | { erreur: string }>>({});
   const [notees, setNotees] = useState<Record<string, boolean>>({});
 
-  const charger = useCallback(async (p: string | null, m: string) => {
+  const charger = useCallback(async (p: string | null, m: string, v = "") => {
     setEtat("en-cours");
     try {
-      const d = await lireOffresPays(p, m);
+      const d = await lireOffresPays(p, m, v);
       setDonnees(d);
       setEtat("");
     } catch {
@@ -44,6 +45,7 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
 
   useEffect(() => {
     if (!s.userId) return;
+    setVille("");
     void charger(pays, "");
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [s.userId, pays]);
@@ -73,6 +75,8 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
   if (!s.userId) return <p className="text-petit text-ink-muted">Connectez-vous pour voir les offres de votre pays.</p>;
 
   const paysActuel = donnees?.pays ?? pays ?? "CM";
+  const nomVille = donnees?.villes.find((v) => v.cle === ville)?.nom;
+  const nomLieu = nomVille ? `${nomVille} (${PAYS_LOCAUX[paysActuel] ?? paysActuel})` : (PAYS_LOCAUX[paysActuel] ?? paysActuel);
   const cachees = donnees ? Math.max(0, donnees.total - donnees.offres.length) : 0;
   const offres = donnees ? (integre ? donnees.offres.slice(0, MONTREES_INTEGRE) : donnees.offres) : [];
 
@@ -114,11 +118,35 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
         ))}
       </div>
 
+      {donnees?.villes.length ? (
+        <div className="flex flex-col gap-1.5">
+          <p className="text-mention font-semibold text-ink-muted">Ville</p>
+          <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:px-0" role="tablist" aria-label="Choisir la ville">
+            {[{ cle: "", nom: "Toutes les villes", n: 0 }, ...donnees.villes].map((v) => (
+              <button
+                key={v.cle || "toutes"}
+                type="button"
+                role="tab"
+                aria-selected={v.cle === ville}
+                onClick={() => {
+                  setVille(v.cle);
+                  void charger(paysActuel, mot, v.cle);
+                }}
+                className={cx("min-h-[40px] shrink-0 rounded-full border px-3 text-petit font-medium", v.cle === ville ? "border-[#FFD400] bg-[#FFD400] text-[#011A14]" : "border-line bg-white text-ink hover:border-green-600")}
+              >
+                {v.nom}
+                {v.n ? <span className="opacity-75"> · {v.n}</span> : null}
+              </button>
+            ))}
+          </div>
+        </div>
+      ) : null}
+
       <form
         className="flex gap-2"
         onSubmit={(e) => {
           e.preventDefault();
-          void charger(paysActuel, mot);
+          void charger(paysActuel, mot, ville);
         }}
       >
         <label className="sr-only" htmlFor="mot-pays">Métier ou mot</label>
@@ -138,7 +166,7 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
       {donnees && etat === "" ? (
         <>
           <h3 className="text-[16px] text-ink">
-            {donnees.total > 0 ? `${donnees.total} offre${donnees.total > 1 ? "s" : ""} · ${PAYS_LOCAUX[paysActuel] ?? paysActuel}` : `Aucune offre pour l'instant · ${PAYS_LOCAUX[paysActuel] ?? paysActuel}`}
+            {donnees.total > 0 ? `${donnees.total} offre${donnees.total > 1 ? "s" : ""} · ${nomLieu}` : `Aucune offre pour l'instant · ${nomLieu}`}
           </h3>
           <ul className="flex flex-col gap-3">
             {offres.map((o) => {

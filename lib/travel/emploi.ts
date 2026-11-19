@@ -71,13 +71,14 @@ export const PAYS_LOCAUX: Record<string, string> = {
   GN: "Guinée", NE: "Niger", TD: "Tchad", MG: "Madagascar", MA: "Maroc", RW: "Rwanda", CF: "Centrafrique", REMOTE: "À distance et freelance",
 };
 export type OffreLocale = { id: string; titre: string; employeur: string; lieu: string; resume: string; url: string; source: string; publieeLe: string | null; dateLimite: string | null; pays: string; nouvelle: boolean; pourMoi: boolean; image: string | null };
-export type OffresPays = { pays: string; complet: boolean; total: number; offres: OffreLocale[]; paysDispo: { code: string; n: number }[] };
+export type OffresPays = { pays: string; complet: boolean; total: number; offres: OffreLocale[]; paysDispo: { code: string; n: number }[]; villes: { cle: string; nom: string; n: number }[] };
 /** Minuscules et sans accents : c'est la forme sous laquelle les offres sont rangées. */
 export const motRecherche = (t: string): string => t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim().slice(0, 60);
 
-export async function lireOffresPays(pays: string | null, mot = ""): Promise<OffresPays> {
+/** `ville` : la clé d'une ville renvoyée dans `villes` (vide = tout le pays). */
+export async function lireOffresPays(pays: string | null, mot = "", ville = ""): Promise<OffresPays> {
   const base = await supabase();
-  const { data, error } = await base.rpc("tv_offres_pays", { p_pays: pays ?? "", p_mot: motRecherche(mot), p_limite: 120 });
+  const { data, error } = await base.rpc("tv_offres_pays", { p_pays: pays ?? "", p_mot: motRecherche(mot), p_limite: 120, p_ville: ville });
   if (error) throw error;
   const d = (data ?? {}) as Ligne;
   return {
@@ -89,6 +90,7 @@ export async function lireOffresPays(pays: string | null, mot = ""): Promise<Off
       return { id: texte(o.id), titre: texte(o.titre), employeur: texte(o.employeur), lieu: texte(o.lieu), resume: texte(o.resume), url: texte(o.url), source: texte(o.source),
         publieeLe: texte(o.publieeLe) || null, dateLimite: texte(o.dateLimite) || null, pays: texte(o.pays), nouvelle: o.nouvelle === true, pourMoi: o.pourMoi === true, image: texte(o.image) || null };
     }),
+    villes: liste(d.villes).map((x) => ({ cle: texte((x as Ligne).cle), nom: texte((x as Ligne).nom), n: Number((x as Ligne).n) || 0 })).filter((v) => v.cle && v.nom),
     paysDispo: liste(d.paysDispo).map((x) => ({ code: texte((x as Ligne).code), n: Number((x as Ligne).n) || 0 })).filter((p) => p.code in PAYS_LOCAUX),
   };
 }
