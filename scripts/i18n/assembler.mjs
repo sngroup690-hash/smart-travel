@@ -6,7 +6,11 @@
 import { readdirSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 
 const dico = {};
-for (const f of readdirSync("data/i18n").filter((f) => /^en(-\d+)?\.json$/.test(f)).sort()) Object.assign(dico, JSON.parse(readFileSync(`data/i18n/${f}`, "utf8")));
+// en-extra.json (corrections à la main) passe en dernier : il a le dernier mot.
+const fichiers = readdirSync("data/i18n")
+  .filter((f) => /^en(-\d+|-extra)?\.json$/.test(f))
+  .sort((a, b) => Number(a.includes("extra")) - Number(b.includes("extra")) || a.localeCompare(b));
+for (const f of fichiers) Object.assign(dico, JSON.parse(readFileSync(`data/i18n/${f}`, "utf8")));
 
 // Noms des pays : les pages les écrivent en français (Intl), le dictionnaire les met en anglais.
 const fr = new Intl.DisplayNames(["fr"], { type: "region" });

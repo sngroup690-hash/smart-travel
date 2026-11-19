@@ -13,16 +13,16 @@ export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Voyager dans le pays",
-  description: "Car, train, avion, bateau entre les grandes villes du Cameroun, de Côte d'Ivoire, du Sénégal, du Gabon : compagnies, gares, numéros pour réserver, horaires et tarifs publiés.",
+  description: "Car, train, avion, bateau entre les grandes villes de 24 pays d'Afrique francophone : compagnies, gares, numéros pour réserver, horaires et tarifs publiés.",
   alternates: { canonical: "/transports" },
   openGraph: { title: "Voyager dans le pays | Smart TRAVEL", description: "Toutes les façons d'aller d'une ville à l'autre, avec les numéros pour réserver.", url: "/transports" },
 };
 
-const ORDRE = ["CM", "CI", "SN", "GA"];
+const ORDRE = ["CM"];
 
 export default async function PageTransports({ searchParams }: { searchParams: { pays?: string } }) {
   const t = await lireTransports();
-  const codes = [...new Set(t.lignes.map((l) => l.pays))].sort((a, b) => (ORDRE.indexOf(a) + 1 || 99) - (ORDRE.indexOf(b) + 1 || 99));
+  const codes = [...new Set(t.lignes.map((l) => l.pays))].sort((a, b) => (ORDRE.indexOf(a) + 1 || 99) - (ORDRE.indexOf(b) + 1 || 99) || nomPays(a).localeCompare(nomPays(b), "fr"));
   const demande = (searchParams.pays ?? "").toUpperCase();
   const pays = codes.includes(demande) ? demande : (codes[0] ?? "CM");
 

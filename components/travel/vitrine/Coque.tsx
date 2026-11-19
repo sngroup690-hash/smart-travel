@@ -22,7 +22,7 @@ export function EnTetePublic({ surPhoto = false }: { surPhoto?: boolean }) {
         </Link>
         <Link
           href="/accueil"
-          className={cx("inline-flex min-h-[44px] items-center rounded-champ border px-4 text-petit font-semibold", surPhoto ? "border-[rgba(255,255,255,0.35)] bg-[rgba(0,0,0,0.30)] text-[#ffffff] backdrop-blur hover:border-[rgba(255,255,255,0.70)]" : "border-line text-ink hover:border-green-600")}
+          className={cx("inline-flex min-h-[44px] items-center whitespace-nowrap rounded-champ border px-3 text-petit font-semibold sm:px-4", surPhoto ? "border-[rgba(255,255,255,0.35)] bg-[rgba(0,0,0,0.30)] text-[#ffffff] backdrop-blur hover:border-[rgba(255,255,255,0.70)]" : "border-line text-ink hover:border-green-600")}
         >
           Mon espace
         </Link>

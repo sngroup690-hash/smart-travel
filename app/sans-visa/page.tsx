@@ -39,7 +39,7 @@ export default async function PageSansVisa({ searchParams }: { searchParams: { d
           <p className="text-petit font-semibold uppercase tracking-[0.14em] text-[#FFD400]">Voyager avec son passeport</p>
           <TitreAnime texte="Où aller sans visa ?" className="font-titre text-[34px] font-bold leading-tight text-ink sm:text-[48px]" />
           <p className="max-w-[640px] text-[16px] text-ink-muted">
-            Avec un passeport {pays.nom === "Cameroun" ? "camerounais" : `de ${pays.nom}`}, voici les pays ouverts : {sansVisa} sans visa et {facile} avec un visa à l&apos;arrivée ou en ligne. Pour chacun : la durée, les frais, les papiers et
+            {pays.nom} : avec ce passeport, voici les pays ouverts : {sansVisa} sans visa et {facile} avec un visa à l&apos;arrivée ou en ligne. Pour chacun : la durée, les frais, les papiers et
             les contacts sur place.
           </p>
           <div className="flex flex-wrap gap-2">
