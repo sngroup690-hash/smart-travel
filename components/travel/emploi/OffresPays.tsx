@@ -151,17 +151,28 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
                     {o.dateLimite ? <Badge ton="jaune">Jusqu&apos;au {dateCourte(o.dateLimite)}</Badge> : null}
                     {notees[o.id] ? <Badge ton="vert">Candidature notée</Badge> : null}
                   </div>
-                  <h4 className="text-[16px] font-semibold leading-snug text-ink">{o.titre}</h4>
-                  <p className="text-petit text-ink-muted">{[o.employeur, o.lieu].filter(Boolean).join(" · ") || "Employeur non précisé dans l'annonce"}</p>
-                  {o.resume ? <p className="line-clamp-4 text-petit text-ink-muted">{o.resume}</p> : null}
+                  <Link href={`/emploi/offre/${o.id}`} className="flex gap-3 rounded-champ hover:bg-green-50/60">
+                    {o.image ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={o.image} alt="" loading="lazy" className="h-20 w-20 shrink-0 rounded-champ border border-line bg-white object-cover" />
+                    ) : null}
+                    <span className="flex min-w-0 flex-col gap-1">
+                      <span className="text-[16px] font-semibold leading-snug text-ink underline-offset-2 hover:underline">{o.titre}</span>
+                      <span className="text-petit text-ink-muted">{[o.employeur, o.lieu].filter(Boolean).join(" · ") || "Employeur non précisé dans l'annonce"}</span>
+                    </span>
+                  </Link>
+                  {o.resume ? <p className="line-clamp-3 text-petit text-ink-muted">{o.resume}</p> : null}
                   <p className="text-mention text-ink-muted">
                     Source : {SOURCES[o.source] ?? "source publique"}
                     {o.publieeLe ? ` · publiée le ${dateCourte(o.publieeLe)}` : ""}
                   </p>
                   <div className="mt-1 flex flex-wrap items-center gap-2">
+                    <Link href={`/emploi/offre/${o.id}`} className="bouton-vert inline-flex min-h-[44px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
+                      Voir l&apos;offre en entier <ArrowUpRight aria-hidden size={16} />
+                    </Link>
                     {!sansPage(o.url) ? (
-                      <a href={o.url} target="_blank" rel="noopener noreferrer" className="bouton-vert inline-flex min-h-[44px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
-                        Voir l&apos;annonce <ArrowUpRight aria-hidden size={16} />
+                      <a href={o.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center gap-1 rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600">
+                        Annonce d&apos;origine <ArrowUpRight aria-hidden size={16} />
                       </a>
                     ) : null}
                     <button type="button" aria-expanded={ouverte === o.id} onClick={() => void ouvrirFiche(o)} className="bouton-or inline-flex min-h-[44px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
@@ -222,7 +233,7 @@ function Liste({ titre, points }: { titre: string; points: string[] }) {
   );
 }
 
-function Fiche({ fiche }: { fiche: FicheOffre | "en-cours" | { erreur: string } | undefined }) {
+export function Fiche({ fiche }: { fiche: FicheOffre | "en-cours" | { erreur: string } | undefined }) {
   if (!fiche || fiche === "en-cours")
     return (
       <p className="flex items-center gap-2 rounded-champ bg-green-50 p-3 text-petit text-ink-muted">

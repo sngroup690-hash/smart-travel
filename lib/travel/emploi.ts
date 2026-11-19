@@ -70,7 +70,7 @@ export const PAYS_LOCAUX: Record<string, string> = {
   CM: "Cameroun", CI: "Côte d'Ivoire", SN: "Sénégal", CG: "Congo", CD: "RD Congo", GA: "Gabon", BJ: "Bénin", TG: "Togo", ML: "Mali", BF: "Burkina Faso",
   GN: "Guinée", NE: "Niger", TD: "Tchad", MG: "Madagascar", MA: "Maroc", RW: "Rwanda", CF: "Centrafrique", REMOTE: "À distance et freelance",
 };
-export type OffreLocale = { id: string; titre: string; employeur: string; lieu: string; resume: string; url: string; source: string; publieeLe: string | null; dateLimite: string | null; pays: string; nouvelle: boolean; pourMoi: boolean };
+export type OffreLocale = { id: string; titre: string; employeur: string; lieu: string; resume: string; url: string; source: string; publieeLe: string | null; dateLimite: string | null; pays: string; nouvelle: boolean; pourMoi: boolean; image: string | null };
 export type OffresPays = { pays: string; complet: boolean; total: number; offres: OffreLocale[]; paysDispo: { code: string; n: number }[] };
 /** Minuscules et sans accents : c'est la forme sous laquelle les offres sont rangées. */
 export const motRecherche = (t: string): string => t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim().slice(0, 60);
@@ -87,11 +87,45 @@ export async function lireOffresPays(pays: string | null, mot = ""): Promise<Off
     offres: liste(d.offres).map((x) => {
       const o = x as Ligne;
       return { id: texte(o.id), titre: texte(o.titre), employeur: texte(o.employeur), lieu: texte(o.lieu), resume: texte(o.resume), url: texte(o.url), source: texte(o.source),
-        publieeLe: texte(o.publieeLe) || null, dateLimite: texte(o.dateLimite) || null, pays: texte(o.pays), nouvelle: o.nouvelle === true, pourMoi: o.pourMoi === true };
+        publieeLe: texte(o.publieeLe) || null, dateLimite: texte(o.dateLimite) || null, pays: texte(o.pays), nouvelle: o.nouvelle === true, pourMoi: o.pourMoi === true, image: texte(o.image) || null };
     }),
     paysDispo: liste(d.paysDispo).map((x) => ({ code: texte((x as Ligne).code), n: Number((x as Ligne).n) || 0 })).filter((p) => p.code in PAYS_LOCAUX),
   };
 }
+
+/** Une offre en entier, pour sa page /emploi/offre/<id>. */
+export type OffreDetail = OffreLocale & { genre: Genre; langue: string; ouverte: boolean };
+export async function lireOffre(id: string): Promise<OffreDetail | null> {
+  const base = await supabase();
+  const { data, error } = await base.rpc("tv_offre_detail", { p_id: id });
+  if (error) throw error;
+  if (!data || typeof data !== "object") return null;
+  const o = data as Ligne;
+  return {
+    id: texte(o.id), genre: o.genre === "formation" ? "formation" : "emploi", titre: texte(o.titre), employeur: texte(o.employeur), lieu: texte(o.lieu), resume: texte(o.resume),
+    url: texte(o.url), image: texte(o.image) || null, langue: texte(o.langue), source: texte(o.source), pays: texte(o.pays), publieeLe: texte(o.publieeLe) || null,
+    dateLimite: texte(o.dateLimite) || null, nouvelle: false, pourMoi: false, ouverte: o.active === true,
+  };
+}
+/** Les moyens de postuler écrits dans l'annonce : adresses e-mail, numéros (Cameroun et autres) et liens. */
+export function contactsDe(t: string): { emails: string[]; telephones: string[]; liens: string[] } {
+  const emails = [...new Set(t.match(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g) ?? [])].slice(0, 6);
+  const telephones = [...new Set((t.match(/(?:\+?\d{3}[\s.]?)?(?:\(?\d{1,3}\)?[\s.-]?)?\d{2,3}(?:[\s.-]?\d{2,3}){2,4}/g) ?? [])
+    .map((x) => x.replace(/[^\d+]/g, "")).filter((x) => x.replace("+", "").length >= 9 && x.replace("+", "").length <= 13))].slice(0, 6);
+  const liens = [...new Set((t.match(/https?:\/\/[^\s,;)»"]+/g) ?? []).map((x) => x.replace(/[.]+$/, "")))].slice(0, 4);
+  return { emails, telephones, liens };
+}
+/** Numéro complet : 9 chiffres = Cameroun (indicatif 237 ajouté). */
+export const numeroComplet = (tel: string): string => {
+  const n = tel.replace(/\D/g, "");
+  return n.length === 9 ? `237${n}` : n;
+};
+/** Un mobile (WhatsApp possible) : au Cameroun, les mobiles commencent par 6. */
+export const estMobile = (tel: string): boolean => {
+  const n = numeroComplet(tel);
+  return !n.startsWith("237") || n.slice(3).startsWith("6");
+};
+export const lienWhatsApp = (tel: string): string => `https://wa.me/${numeroComplet(tel)}`;
 
 export type FicheEntreprise = { nom: string; trouve: boolean; resume: string; activite: string; creation: string; taille: string; implantation: string; valeurs: string[]; actualites: string[]; sources: string[] };
 export type FicheOffre = { entreprise: FicheEntreprise | null; cherche: string[]; employeType: string; motsCles: string[]; cv: string[]; lettre: string[]; objetMail: string; entretien: string[]; vigilance: string[] };
