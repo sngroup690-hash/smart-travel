@@ -54,6 +54,10 @@ export function PiedPublic() {
         ·{" "}
         <Link href="/agences" className="underline">
           Agences de voyage : devenez partenaire
+        </Link>{" "}
+        ·{" "}
+        <Link href="/transporteurs" className="underline">
+          Compagnies de car, train, bateau : devenez partenaire
         </Link>
       </p>
     </footer>

@@ -9,7 +9,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { ArrowLeft, Eye, EyeOff, Globe2, LayoutDashboard, Library, LogOut, Plane, ShieldCheck, SlidersHorizontal, Users } from "lucide-react";
+import { ArrowLeft, Bus, Eye, EyeOff, Globe2, LayoutDashboard, Library, LogOut, Plane, ShieldCheck, SlidersHorizontal, Users } from "lucide-react";
 import { Bouton, Carte, cx } from "@/components/ui/base";
 import { messageAdmin } from "@/lib/travel/admin";
 import { Logo, NOM } from "../Coque";
@@ -25,6 +25,8 @@ const MENU = [
   { href: "/admin/agences", nom: "Agences", court: "Agences", Icone: Plane },
   // Sans visa et transports (18/11/2026).
   { href: "/admin/voyage", nom: "Voyage", court: "Voyage", Icone: Globe2 },
+  // Compagnies de transport partenaires (19/11/2026).
+  { href: "/admin/prospection", nom: "Prospection", court: "Prospects", Icone: Bus },
 ] as const;
 
 function estActif(chemin: string, href: string): boolean {
@@ -155,11 +157,12 @@ function Menu({ email, sortir }: { email: string | null; sortir: () => void }) {
           </button>
         </div>
         <nav aria-label="Menu de l'administration" className="mx-auto max-w-[900px] px-2 pb-2">
-          <ul className="grid grid-cols-5 gap-1">
+          {/* Plus de 5 rubriques : la barre défile de côté sur téléphone au lieu de passer sur deux lignes. */}
+          <ul className="flex gap-1 overflow-x-auto">
             {MENU.map(({ href, nom, court, Icone }) => {
               const actif = estActif(chemin, href);
               return (
-                <li key={href} className="min-w-0">
+                <li key={href} className="min-w-[84px] flex-1">
                   <Link
                     href={href}
                     aria-current={actif ? "page" : undefined}

@@ -44,6 +44,9 @@ export default async function PageTransports({ searchParams }: { searchParams: {
           <Link href="/sans-visa" className="inline-flex min-h-[48px] items-center gap-2 self-start rounded-champ border border-line px-4 text-[15px] font-semibold text-ink hover:border-green-600">
             <Globe2 size={18} aria-hidden /> Où aller sans visa ?
           </Link>
+          <Link href="/transporteurs" className="text-petit font-semibold text-[#FFD400] underline">
+            Vous êtes une compagnie de transport ? Devenez partenaire
+          </Link>
         </div>
       </header>
       <main className="mx-auto flex w-full max-w-[1080px] flex-col gap-6 px-4 pb-10">
@@ -53,8 +56,7 @@ export default async function PageTransports({ searchParams }: { searchParams: {
           <p className="carte rounded-carte p-4 text-petit text-ink-muted">Les trajets se chargent. Réessayez dans un instant.</p>
         )}
         <Prudence>
-          Les tarifs affichés sont ceux publiés sur Internet à la date indiquée : ils changent souvent (carburant, fêtes, rentrée). Appelez toujours la compagnie avant de partir. Smart TRAVEL n&apos;est lié à aucune de ces
-          compagnies et ne prend aucune commission sur ces trajets.
+          Les tarifs affichés sont ceux publiés sur Internet à la date indiquée : ils changent souvent (carburant, fêtes, rentrée). Appelez toujours la compagnie avant de partir. Les compagnies marquées « Partenaire » offrent une réduction aux voyageurs Smart TRAVEL et versent une petite commission à Smart TRAVEL ; les autres ne sont liées à Smart TRAVEL d&apos;aucune façon.
         </Prudence>
         <PiedPublic />
       </main>

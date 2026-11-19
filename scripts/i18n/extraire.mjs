@@ -79,7 +79,9 @@ function marcher(d) {
 for (const d of DOSSIERS) marcher(d);
 
 mkdirSync("data/i18n", { recursive: true });
-const deja = existsSync("data/i18n/en.json") ? JSON.parse(readFileSync("data/i18n/en.json", "utf8")) : {};
+// Déjà traduits : tous les fichiers en-*.json (et les textes identiques en anglais retirés du dictionnaire assemblé).
+const deja = {};
+for (const f of readdirSync("data/i18n").filter((f) => /^en(-\d+|-extra)?\.json$/.test(f))) Object.assign(deja, JSON.parse(readFileSync(`data/i18n/${f}`, "utf8")));
 const reste = [...textes].filter((t) => !(t in deja)).sort();
 writeFileSync("data/i18n/a-traduire.json", JSON.stringify(reste, null, 1));
 console.log(`${textes.size} textes relevés, ${reste.length} à traduire (${reste.join("").length} caractères).`);

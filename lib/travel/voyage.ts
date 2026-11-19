@@ -59,7 +59,7 @@ export const MODES: { code: Mode; nom: string; emoji: string }[] = [
   { code: "bateau", nom: "Bateau", emoji: "⛴️" },
 ];
 
-export type Operateur = { id: string; pays: string; nom: string; mode: Mode; site: string | null; telephone: string | null; whatsapp: string | null; note: string | null; sourceUrl: string; verifieLe: string };
+export type Operateur = { id: string; pays: string; nom: string; mode: Mode; site: string | null; telephone: string | null; whatsapp: string | null; note: string | null; sourceUrl: string; verifieLe: string; partenaire: boolean; reductionFcfa: number };
 export type Lieu = { id: string; pays: string; operateurId: string | null; type: "gare" | "agence" | "aeroport" | "port"; ville: string; nom: string; adresse: string | null; telephone: string | null; sourceUrl: string; verifieLe: string };
 export type LigneTransport = {
   id: string;
@@ -143,7 +143,7 @@ export function lireOperateur(x: L): Operateur | null {
   const nom = t(x.nom, 120);
   const sourceUrl = url(x.source_url);
   if (!nom || !sourceUrl || !MOD.includes(String(x.mode))) return null;
-  return { id: String(x.id), pays: t(x.pays, 2) ?? "", nom, mode: x.mode as Mode, site: url(x.site), telephone: t(x.telephone, 60), whatsapp: t(x.whatsapp, 40), note: t(x.note, 400), sourceUrl, verifieLe: t(x.verifie_le, 10) ?? "" };
+  return { id: String(x.id), pays: t(x.pays, 2) ?? "", nom, mode: x.mode as Mode, site: url(x.site), telephone: t(x.telephone, 60), whatsapp: t(x.whatsapp, 40), note: t(x.note, 400), sourceUrl, verifieLe: t(x.verifie_le, 10) ?? "", partenaire: x.partenaire === true, reductionFcfa: Math.max(0, n(x.reduction_fcfa) ?? 0) };
 }
 
 export function lireLieu(x: L): Lieu | null {
@@ -246,7 +246,7 @@ const URL_BASE = (process.env.NEXT_PUBLIC_SUPABASE_URL ?? "").replace(/\/$/, "")
 const CLE = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
 export const FRAICHEUR_VOYAGE = 3600;
 /** À augmenter après chaque chargement de données : Vercel garde ses lectures d'une mise en ligne à l'autre. */
-const VERSION_DONNEES = "2026-11-19-b";
+const VERSION_DONNEES = "2026-11-19-c";
 
 async function lireTable(table: string, filtre: string): Promise<L[]> {
   if (!URL_BASE || !CLE) return [];
@@ -294,7 +294,7 @@ export async function lireDepartsSuivis(): Promise<string[]> {
 export async function lireTransports(pays?: string): Promise<Transports> {
   const f = pays && /^[A-Z]{2}$/.test(pays) ? `&pays=eq.${pays}` : "";
   const [o, l, g] = await Promise.all([
-    lireTable("tv_transport_operateurs", `select=*${f}&order=nom`),
+    lireTable("tv_transport_operateurs", `select=*${f}&order=partenaire.desc,nom`),
     lireTable("tv_transport_lieux", `select=*${f}&order=ville`),
     lireTable("tv_transport_lignes", `select=*${f}&order=de`),
   ]);

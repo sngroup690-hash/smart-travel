@@ -10,6 +10,7 @@ import { Drapeau } from "@/components/travel/Drapeau";
 import { cx } from "@/components/ui/base";
 import { dateFr, formatTarif, MODES, simple, type LigneTransport, type Mode, type Transports } from "@/lib/travel/voyage";
 import { BoutonsContact, Source } from "./Briques";
+import { Reserver } from "./Reserver";
 import css from "./voyage.module.css";
 
 export function CarteLigne({ l, t, i = 0 }: { l: LigneTransport; t: Transports; i?: number }) {
@@ -31,6 +32,9 @@ export function CarteLigne({ l, t, i = 0 }: { l: LigneTransport; t: Transports; 
           <p className="text-petit text-ink-muted">
             {mode.nom} · {op?.nom ?? l.compagnies ?? "Plusieurs compagnies"}
           </p>
+          {op?.partenaire ? (
+            <p className="mt-1 inline-flex rounded-full bg-[#FFD400] px-2 py-0.5 text-mention font-bold text-[#1a1500]">Partenaire Smart TRAVEL{op.reductionFcfa > 0 ? ` · −${new Intl.NumberFormat("fr-FR").format(op.reductionFcfa)} F` : ""}</p>
+          ) : null}
         </div>
       </div>
       <dl className="grid grid-cols-1 gap-1 text-petit min-[420px]:grid-cols-2">
@@ -65,8 +69,14 @@ export function CarteLigne({ l, t, i = 0 }: { l: LigneTransport; t: Transports; 
           </div>
         ) : null}
       </dl>
+      {op?.partenaire ? <Reserver operateurId={op.id} ligneId={l.id} de={l.de} vers={l.vers} reduction={op.reductionFcfa} /> : null}
       <BoutonsContact telephone={tel} whatsapp={op?.whatsapp} site={op?.site} nomSite="Réserver en ligne" message={`Bonjour, je voudrais réserver un trajet ${l.de} → ${l.vers}. Quels sont les horaires et le prix ?`} />
       <Source url={l.sourceUrl} date={l.verifieLe} />
+      {op && !op.partenaire && !tarif ? (
+        <a href="/transporteurs" className="text-mention text-ink-muted underline">
+          Vous êtes {op.nom} ? Affichez vos tarifs gratuitement
+        </a>
+      ) : null}
     </li>
   );
 }
