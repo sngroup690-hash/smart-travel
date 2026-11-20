@@ -355,7 +355,9 @@ export function FicheClient({ id }: { id: string }) {
             </thead>
             <tbody>
               {paiements.map((x, i) => {
-                const statut = STATUTS_PAIEMENT[texte(x.statut)] ?? { nom: texte(x.statut) || "Inconnu", ton: "jaune" as const };
+                // Resté « en cours » plus de 15 minutes sans nouvelle : jamais validé sur le téléphone.
+                const abandonne = texte(x.statut) === "en_cours" && Date.now() - new Date(texte(x.maj_le) || texte(x.cree_le)).getTime() > 15 * 60_000;
+                const statut = abandonne ? { nom: "Abandonné", ton: "jaune" as const } : (STATUTS_PAIEMENT[texte(x.statut)] ?? { nom: texte(x.statut) || "Inconnu", ton: "jaune" as const });
                 return (
                   <tr key={texte(x.id) || i} className="border-t border-line">
                     <td className="montant py-2 pr-3 text-ink">{dateHeure(texte(x.cree_le))}</td>

@@ -9,7 +9,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { ArrowLeft, Briefcase, Bus, Eye, EyeOff, Globe2, LayoutDashboard, Library, LogOut, Plane, ShieldCheck, SlidersHorizontal, Users } from "lucide-react";
+import { ArrowLeft, Banknote, Briefcase, Bus, Eye, EyeOff, Globe2, LayoutDashboard, Library, LogOut, Plane, ShieldCheck, SlidersHorizontal, Users } from "lucide-react";
 import { Bouton, Carte, cx } from "@/components/ui/base";
 import { messageAdmin } from "@/lib/travel/admin";
 import { Logo, NOM } from "../Coque";
@@ -19,6 +19,8 @@ import { Refus } from "./briques";
 const MENU = [
   { href: "/admin", nom: "Vue d'ensemble", court: "Vue", Icone: LayoutDashboard },
   { href: "/admin/clients", nom: "Clients", court: "Clients", Icone: Users },
+  // Réussis, échoués, abandonnés, avec relance WhatsApp (20/11/2026).
+  { href: "/admin/paiements", nom: "Paiements", court: "Paiements", Icone: Banknote },
   { href: "/admin/reglages", nom: "Réglages", court: "Réglages", Icone: SlidersHorizontal },
   { href: "/admin/contenu", nom: "Contenu", court: "Contenu", Icone: Library },
   // Agences partenaires (session « agences », 16/11/2026).

@@ -3,6 +3,7 @@
 
 import { supabase } from "@/lib/supabase";
 import type { Contenu, FicheClient, FiltresClients, ListeClients, ListeOffres, ListeSavoir, Reglage, ReglagesEtFormules, Vue } from "./admin";
+import type { FiltresPaiements, ListePaiements } from "./paiements-admin";
 
 type Champs = Record<string, unknown>;
 
@@ -76,6 +77,30 @@ export function lireSavoir(f: { recherche: string; type: string; destination: st
 export const modifierPhrase = (id: string, phrase: string) => appeler<{ id: string; texte: string; publie: boolean; change: boolean }>("tv_admin_savoir_modifier", { p_id: id, p_texte: phrase });
 
 export const retirerPhrase = (id: string, retirer: boolean) => appeler<{ id: string; publie: boolean }>("tv_admin_savoir_retirer", { p_id: id, p_retirer: retirer });
+
+/** Paiements (Admin → Paiements, migration 035) : une page, avec les compteurs des onglets et les totaux. */
+export function lirePaiements(f: FiltresPaiements, limite: number, decalage: number) {
+  return appeler<ListePaiements>("tv_admin_paiements", {
+    p_etat: f.etat,
+    p_recherche: f.recherche,
+    p_du: f.du || null,
+    p_au: f.au || null,
+    p_operateur: f.operateur,
+    p_limite: limite,
+    p_decalage: decalage,
+  });
+}
+
+/** Tous les paiements qui passent les filtres (pour l'export). */
+export async function lireTousLesPaiements(f: FiltresPaiements): Promise<ListePaiements["lignes"]> {
+  const tout: ListePaiements["lignes"] = [];
+  for (let decalage = 0; decalage < 100000; decalage += 500) {
+    const page = await lirePaiements(f, 500, decalage);
+    tout.push(...(page.lignes ?? []));
+    if ((page.lignes ?? []).length < 500 || tout.length >= page.total) break;
+  }
+  return tout;
+}
 
 /** Donne l'accès sans paiement au compte de cet e-mail (niveau 1 = Essentiel, 2 = Complet). */
 export const donnerAcces = (email: string, niveau: number, jours: number) =>

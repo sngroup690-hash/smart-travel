@@ -184,6 +184,8 @@ const TITRES_REGLAGES: Record<string, string> = {
   relance_essai: "Message de relance : essai en cours",
   relance_expire: "Message de relance : essai terminé",
   relance_abonne: "Message de relance : abonné",
+  relance_paiement_echoue: "Message de relance : paiement échoué ou abandonné (Admin → Paiements)",
+  relance_paiement_reussi: "Message après un paiement réussi (Admin → Paiements)",
 };
 
 /** « emploi_avis_heures » → « Emploi avis heures » quand le réglage n'a pas encore de titre ici. */
