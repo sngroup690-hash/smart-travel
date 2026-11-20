@@ -22,6 +22,17 @@ const CLIENTS = [
   { id: "22222222-2222-4222-8222-222222222222", nom: "Brice Tchoumi", email: "brice.tchoumi@exemple.invalid", telephone: "+237 6 77 12 34 56", telephone_compte: "", pays_depart: "CM", ville_depart: "Yaoundé", destination: "DE", projet: "TRAVAIL", acces: "ACTIF", essai_fin: jour(-20), abonnement_fin: jour(18), formule: "Complet", niveau: 2, cree_le: jour(-27), etapes_faites: 6, etapes_total: 9, derniere_relance: jour(-2) },
   { id: "33333333-3333-4333-8333-333333333333", nom: "Carine Mballa Essomba de la Très Longue Lignée", email: "carine.mballa.essomba.adresse.tres.longue@exemple.invalid", telephone: "", telephone_compte: "", pays_depart: "CI", ville_depart: "Abidjan", destination: "FR", projet: "TOURISME", acces: "EXPIRE", essai_fin: jour(-6), abonnement_fin: null, formule: null, niveau: null, cree_le: jour(-13), etapes_faites: 0, etapes_total: 7, derniere_relance: null },
 ];
+const paiement = (c, etat, motif, operateur, montant, paye_ensuite = false) => ({
+  id: `${c.id.slice(0, 30)}${etat.slice(0, 6).padEnd(6, "0")}`, user_id: c.id, nom: c.nom, email: c.email, telephone_paiement: c.telephone.replace(/\D/g, ""),
+  telephone: c.telephone, telephone_compte: "", pays_depart: c.pays_depart, destination: c.destination, projet: c.projet, formule_code: "complet", formule: "Complet",
+  niveau: 2, jours: 30, montant_fcfa: montant, operateur, transaction_id: "26112010000012345678", etat, motif, paye_ensuite, cree_le: jour(-1), maj_le: jour(-1), derniere_relance: null,
+});
+const PAIEMENTS = [
+  paiement(CLIENTS[1], "reussi", "", "orange-cm", 5000),
+  paiement(CLIENTS[0], "echoue", "Refusé ou annulé sur le téléphone (solde insuffisant, code non saisi ou délai dépassé).", "mtn-cm", 1500),
+  paiement(CLIENTS[2], "abandonne", "Demande envoyée au téléphone, jamais validée.", "wave-ci", 5000),
+  paiement(CLIENTS[1], "echoue", "La demande n'est pas partie chez l'opérateur (numéro refusé, service de paiement indisponible).", "mtn-cm", 5000, true),
+];
 const VUE = {
   inscrits: { total: 128, aujourdhui: 6, sept_jours: 41, trente_jours: 128, sans_telephone: 9 },
   par_jour: Array.from({ length: 30 }, (_, i) => ({ jour: new Date(Date.now() - (29 - i) * 86400000).toISOString().slice(0, 10), n: i < 12 ? 0 : [1, 3, 2, 5, 4, 8, 6, 9, 12, 7, 5, 11, 14, 9, 13, 10, 3, 6][i - 12] })),
@@ -120,6 +131,16 @@ function repondreALaBase(adresse, methode, corps) {
       return ok({ total: lignes.length, limite: 50, decalage: 0, lignes });
     }
     if (f === "tv_admin_client") return ok(FICHE);
+    if (f === "tv_admin_paiements") {
+      const lignes = PAIEMENTS.filter((x) => !p.p_etat || x.etat === p.p_etat || (p.p_etat === "a_relancer" && ["echoue", "abandonne"].includes(x.etat) && !x.paye_ensuite));
+      return ok({
+        total: lignes.length, limite: 50, decalage: 0,
+        onglets: { tous: 4, reussi: 1, echoue: 2, abandonne: 1, en_attente: 0, a_relancer: 2, montant_reussi: 5000 },
+        periodes: { jour: { montant: 5000, reussis: 1, echoues: 1, abandonnes: 0, clients: 1 }, semaine: { montant: 5000, reussis: 1, echoues: 2, abandonnes: 1, clients: 1 }, mois: { montant: 5000, reussis: 1, echoues: 2, abandonnes: 1, clients: 1 } },
+        operateurs: ["mtn-cm", "orange-cm", "wave-ci"],
+        lignes,
+      });
+    }
     if (f === "tv_admin_relance_noter") return ok({ id: "r1", cree_le: jour(0) });
     if (f === "tv_admin_reglages") return ok(REGLAGES);
     if (f === "tv_admin_reglage_modifier") return typeof p.p_valeur === "number" && p.p_valeur < 0 ? refus("22023", "Valeur refusée : le nombre doit être compris entre 0 et 1 000 000.") : ok({ ...REGLAGES.reglages.find((r) => r.cle === p.p_cle), valeur: p.p_valeur });
@@ -311,6 +332,7 @@ try {
   const ECRANS = [
     ["/admin", "vue", "Inscriptions par jour"],
     ["/admin/clients", "clients", "Brice Tchoumi"],
+    ["/admin/paiements", "paiements", "A payé ensuite"],
     [`/admin/clients/${CLIENTS[0].id}`, "fiche", "Relancer sur WhatsApp"],
     ["/admin/reglages", "reglages", "Formules d'abonnement"],
     ["/admin/contenu", "contenu-parcours", "Permis d'études du Canada"],

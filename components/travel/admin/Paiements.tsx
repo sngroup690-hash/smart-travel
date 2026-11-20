@@ -332,7 +332,10 @@ export function Paiements() {
               <tbody>
                 {lignes.map((p) => (
                   <tr key={p.id} className="border-t border-line align-top">
-                    <td className="montant whitespace-pre-line px-4 py-3 text-ink">{dateHeure(p.cree_le).replace(" à ", "\n")}</td>
+                    <td className="montant px-4 py-3 text-ink">
+                      <span className="block">{dateHeure(p.cree_le).split(" à ")[0]}</span>
+                      <span className="block text-mention text-ink-muted">{dateHeure(p.cree_le).split(" à ")[1]}</span>
+                    </td>
                     <td className="px-3 py-3">
                       <Personne p={p} />
                     </td>
