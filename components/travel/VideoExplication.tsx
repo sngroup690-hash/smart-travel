@@ -8,13 +8,13 @@
 import { useRef, useState } from "react";
 import { Play } from "lucide-react";
 
-// Mise en ligne seulement quand la voix finale est faite (le 18/11 au soir, la fin manquait encore) : passer à true
-// après avoir déposé public/videos/smart-travel-etape-par-etape.mp4 et .jpg.
-export const VIDEO_PRETE = false;
+// 20/11/2026 : la vidéo de base « Rester ou partir » (79 s, motion design) remplace la visite guidée du 18/11, refusée par Frank.
+// Fichiers : public/videos/smart-travel-rester-ou-partir.mp4 et .jpg.
+export const VIDEO_PRETE = true;
 
-export const VIDEO_EXPLICATION = { mp4: "/videos/smart-travel-etape-par-etape.mp4", image: "/videos/smart-travel-etape-par-etape.jpg", duree: "3 min 30" };
+export const VIDEO_EXPLICATION = { mp4: "/videos/smart-travel-rester-ou-partir.mp4", image: "/videos/smart-travel-rester-ou-partir.jpg", duree: "1 min 20" };
 
-export function VideoExplication({ titre = "Toute la plateforme, étape par étape", sombre = true }: { titre?: string; sombre?: boolean }) {
+export function VideoExplication({ titre = "Rester ou partir, avec un vrai plan", sombre = true }: { titre?: string; sombre?: boolean }) {
   const ref = useRef<HTMLVideoElement>(null);
   const [lancee, setLancee] = useState(false);
   if (!VIDEO_PRETE) return null;

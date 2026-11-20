@@ -113,7 +113,7 @@ export function GuideOffert() {
 
       {VIDEO_PRETE ? (
         <section className="rounded-carte bg-[#04140d] px-4 py-6">
-          <VideoExplication titre={`Toute la plateforme ${NOM}, étape par étape`} />
+          <VideoExplication titre={`Rester ou partir : ce que ${NOM} t'apporte`} />
         </section>
       ) : null}
 
