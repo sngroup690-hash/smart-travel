@@ -1,4 +1,13 @@
-// Entrée rapide des tunnels Smart TRAVEL et Smart Foods (base Smart Book rzaepmvnkzmrhgdesssv).
+// Entrée rapide des tunnels Smart TRAVEL, Smart Foods et Smart Voice (base Smart Book rzaepmvnkzmrhgdesssv).
+// Smart Voice ajouté le 22/11/2026 (Frank : « le mail seul doit suffire », comme sur Smart Foods).
+//
+// 01/12/2026 (Frank) : sur Smart TRAVEL et Smart Foods, le NOM + le NUMÉRO WhatsApp suffisent (« beaucoup ne savent
+// pas ce qu'est une adresse e-mail »). Sans e-mail, le compte reçoit une adresse technique tirée du numéro
+// (<chiffres>@tel.smartbookcm.com, jamais utilisée pour écrire) et le drapeau user_metadata.groupe = "attente" :
+// le site montre alors « ton espace n'est pas encore activé : rejoins le groupe WhatsApp ». Un numéro déjà inscrit
+// rouvre SON compte, seulement si c'est un compte né de l'inscription rapide Travel/Foods
+// (entree_rapide_email_du_telephone, migration smart-travel 036) ; sinon la personne entre avec son e-mail.
+// Smart Voice et les appels avec e-mail marchent exactement comme avant.
 // Demande de Frank (16/11/2026) : sur le téléphone, la personne donne son nom et son e-mail, valide, et elle
 // est dans la plateforme. Le compte est créé tout seul (même compte pour tous les Smart), sans mot de passe
 // à choisir et sans e-mail à ouvrir. La fonction rend un jeton à usage unique que le navigateur échange
@@ -22,12 +31,18 @@ import { createClient } from "jsr:@supabase/supabase-js@2";
 const SITES: Record<string, { source: string; nomSite: string }> = {
   travel: { source: "smarttravel", nomSite: "Smart TRAVEL" },
   foods: { source: "smartfoods", nomSite: "Smart Foods" },
+  voice: { source: "smartvoice", nomSite: "Smart Voice" },
 };
 
+// Sites où le numéro seul suffit (sans e-mail).
+const PAR_TELEPHONE = new Set(["travel", "foods"]);
+const DOMAINE_TECHNIQUE = "tel.smartbookcm.com";
+
 const ORIGINES = [
-  /^https:\/\/(travel|foods|recettes|www)\.smartbookcm\.com$/,
+  /^https:\/\/(travel|foods|recettes|voice|www)\.smartbookcm\.com$/,
   /^https:\/\/smart-travel(-[a-z0-9-]+)?\.vercel\.app$/,
   /^https:\/\/smart-recettes-africaines(-[a-z0-9-]+)?\.vercel\.app$/,
+  /^https:\/\/smart-voice(-[a-z0-9-]+)?\.vercel\.app$/,
   /^http:\/\/(localhost|127\.0\.0\.1):\d{2,5}$/,
 ];
 
@@ -116,19 +131,33 @@ Deno.serve(async (req) => {
   const site = SITES[String(corps.site ?? "")];
   if (!site) return reponse({ erreur: "Site inconnu." }, 400, origine);
   const nom = nomPropre(corps.nom);
-  const email = String(corps.email ?? "").trim().toLowerCase().slice(0, 200);
+  let email = String(corps.email ?? "").trim().toLowerCase().slice(0, 200);
   const retour = corps.mode === "retour";
   if (!retour && corps.mode !== "authenticator" && nom.replace(/[^\p{L}]/gu, "").length < 2) return reponse({ erreur: "Écrivez votre nom." }, 400, origine);
-  if (!EMAIL.test(email)) return reponse({ erreur: "Écrivez une adresse e-mail valide." }, 400, origine);
+  // Sans e-mail (Travel, Foods) : le numéro WhatsApp suffit.
+  const parTelephone = !email && corps.mode !== "authenticator" && PAR_TELEPHONE.has(String(corps.site));
+  const telephoneSaisi = telephonePropre(corps.telephone);
+  if (parTelephone && !telephoneSaisi) return reponse({ erreur: "Écrivez votre numéro WhatsApp en entier." }, 400, origine);
+  if (!parTelephone && !EMAIL.test(email)) return reponse({ erreur: "Écrivez une adresse e-mail valide." }, 400, origine);
 
   const url = Deno.env.get("SUPABASE_URL")!;
   const cle = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
   const base = createClient(url, cle, { auth: { persistSession: false, autoRefreshToken: false } });
 
+  // Numéro déjà inscrit : on retrouve l'adresse de son compte (comptes de l'inscription rapide Travel/Foods seulement).
+  let numeroConnu = false;
+  if (parTelephone) {
+    const { data: trouve, error: refusNumero } = await base.rpc("entree_rapide_email_du_telephone", { p_tel: telephoneSaisi });
+    if (refusNumero) return reponse({ erreur: "Service indisponible, réessayez dans un instant." }, 503, origine);
+    numeroConnu = typeof trouve === "string" && trouve.length > 0;
+    email = numeroConnu ? String(trouve).toLowerCase() : `${telephoneSaisi.slice(1)}@${DOMAINE_TECHNIQUE}`;
+    if (retour && !numeroConnu) return reponse({ inconnu: true, erreur: "Aucun compte avec ce numéro. Inscrivez-vous avec votre nom et votre numéro." }, 200, origine);
+  }
+
   // Administrateurs et collaborateurs : jamais d'entrée sans mot de passe.
   const { data: protege, error: refusProtege } = await base.rpc("entree_rapide_protege", { p_email: email });
   if (refusProtege) return reponse({ erreur: "Service indisponible, réessayez dans un instant." }, 503, origine);
-  if (protege === true) return reponse({ existe: true }, 200, origine);
+  if (protege === true) return reponse(parTelephone ? { existe: true, parTelephone: true } : { existe: true }, 200, origine);
 
   // Frein : comptes créés depuis ce réseau et en tout dans la dernière heure.
   const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || "inconnu";
@@ -143,12 +172,14 @@ Deno.serve(async (req) => {
     const { data: uid, error } = await base.rpc("entree_rapide_retour", { p_email: email });
     if (error || !uid) {
       // Compte protégé ou avec Authenticator : l'écran demande le code de l'application, sinon le mot de passe.
+      // Jamais l'adresse retrouvée par le numéro dans la réponse : la personne entrera avec son e-mail.
+      if (parTelephone) return reponse({ existe: true, parTelephone: true }, 200, origine);
       const { data: cles } = await base.rpc("entree_rapide_authenticator", { p_email: email });
       return reponse({ existe: true, authenticator: Array.isArray(cles) && cles.length > 0 }, 200, origine);
     }
     const { data: lienRetour, error: refusRetour } = await base.auth.admin.generateLink({ type: "magiclink", email });
     const jetonRetour = lienRetour?.properties?.hashed_token;
-    if (refusRetour || !jetonRetour) return reponse({ existe: true }, 200, origine);
+    if (refusRetour || !jetonRetour) return reponse(parTelephone ? { existe: true, parTelephone: true } : { existe: true }, 200, origine);
     await base.from("entree_rapide_journal").insert({ site: `${String(corps.site)}-retour`, reseau, user_id: uid });
     return reponse({ ok: true, jeton: jetonRetour, retour: true }, 200, origine);
   };
@@ -157,7 +188,7 @@ Deno.serve(async (req) => {
     return reponse({ erreur: "Beaucoup d'inscriptions en ce moment. Réessayez dans quelques minutes." }, 429, origine);
   }
 
-  if (retour) return await ouvrirExistant();
+  if (retour || numeroConnu) return await ouvrirExistant();
 
   // E-mail + code de l'application Authenticator (administrateurs, équipe, comptes qui l'ont réglée).
   if (corps.mode === "authenticator") {
@@ -180,12 +211,19 @@ Deno.serve(async (req) => {
     return reponse({ ok: true, jeton: jetonA2f, retour: true }, 200, origine);
   }
 
-  const telephone = telephonePropre(corps.telephone);
+  const telephone = telephoneSaisi;
   const { error: refusCreation } = await base.auth.admin.createUser({
     email,
     password: motDePasseAuHasard(),
     email_confirm: true,
-    user_metadata: { nom, source: site.source, entree_rapide: String(corps.site), ...(telephone ? { telephone } : {}) },
+    user_metadata: {
+      nom,
+      source: site.source,
+      entree_rapide: String(corps.site),
+      ...(telephone ? { telephone } : {}),
+      // Inscrit par le numéro : espace à activer en rejoignant le groupe WhatsApp (comme l'atelier Smart Gain).
+      ...(parTelephone ? { sans_email: true, groupe: "attente" } : {}),
+    },
   });
   if (refusCreation) {
     if (/already|exists|registered/i.test(refusCreation.message)) return await ouvrirExistant();
@@ -197,5 +235,5 @@ Deno.serve(async (req) => {
   if (refusLien || !jeton) return reponse({ erreur: "Compte créé. Connectez-vous avec « J'ai déjà un compte »." }, 503, origine);
 
   await base.from("entree_rapide_journal").insert({ site: String(corps.site), reseau, user_id: lien.user?.id ?? null });
-  return reponse({ ok: true, jeton }, 200, origine);
+  return reponse({ ok: true, jeton, nouveau: true }, 200, origine);
 });

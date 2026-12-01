@@ -5,6 +5,7 @@
 // qui relit le prix en base. Rien ne se renouvelle tout seul.
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { emailAffiche } from "@/lib/travel/entree";
 import { createPortal } from "react-dom";
 import Link from "next/link";
 import { Check, CheckCircle2, Clock, Crown, Lock, Minus, ShieldCheck, X } from "lucide-react";
@@ -552,7 +553,7 @@ export function Abonnement() {
                     <Bouton disabled={envoi || !moyenRetenu || (!parCarte && !numeroOk) || !codeOk} onClick={() => void payer()} className="min-h-[48px] text-[16px]">
                       {envoi ? "Un instant" : `Payer ${fcfa(formule.prixFcfa)}`}
                     </Bouton>
-                    <p className="text-mention text-ink-muted">Paiement unique, sans renouvellement automatique. Compte : {email}.</p>
+                    <p className="text-mention text-ink-muted">Paiement unique, sans renouvellement automatique.{emailAffiche(email) ? ` Compte : ${emailAffiche(email)}.` : ""}</p>
                   </Carte>
                       </div>
             </div>,

@@ -412,7 +412,7 @@ export function TunnelTravel({ destinations, offres: toutesOffres = [], pays = n
           </h2>
           <div className="mx-auto mt-10 grid max-w-4xl gap-6 md:grid-cols-3 md:gap-8">
             {[
-              { Icone: PenLine, titre: "Vous vous inscrivez ici", texte: "Touchez le bouton, entrez votre nom et votre e-mail. 30 secondes." },
+              { Icone: PenLine, titre: "Vous vous inscrivez ici", texte: "Touchez le bouton, entrez votre nom et votre numéro WhatsApp. 30 secondes." },
               { Icone: MessageCircle, titre: `Vous rejoignez le groupe WhatsApp`, texte: `Juste après : on y discute, on s'entraide, et votre accès complet vous y attend${choisi ? ` (groupe ${choisi.nom})` : ""}.` },
               { Icone: BookOpen, titre: "Vous préparez votre départ", texte: "Cinq questions sur votre projet, et votre feuille de route est prête." },
             ].map(({ Icone, titre, texte }, i) => (

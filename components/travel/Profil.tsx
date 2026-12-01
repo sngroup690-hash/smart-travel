@@ -3,6 +3,7 @@
 // Profil : le compte, le projet en cours (modifiable), le thème, la déconnexion.
 
 import { useEffect, useState } from "react";
+import { emailAffiche } from "@/lib/travel/entree";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { LogOut, Moon, Pencil, Sun } from "lucide-react";
@@ -61,7 +62,7 @@ export function Profil() {
 
       <Carte>
         <TitreCarte>Compte SMART</TitreCarte>
-        <p className="truncate text-[15px] font-semibold text-ink">{s.email}</p>
+        <p className="truncate text-[15px] font-semibold text-ink">{emailAffiche(s.email) || s.telephone || s.telephoneCompte || s.nom}</p>
         <p className="mt-1 text-petit text-ink-muted">Le même compte ouvre Smart Book et les autres Smart.</p>
       </Carte>
 

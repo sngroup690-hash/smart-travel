@@ -1,22 +1,25 @@
 "use client";
 
-// Le formulaire du tunnel (demande de Frank, 16/11/2026) : nom + e-mail, « Valider », et la personne est dedans.
-// Pas de mot de passe à choisir, pas d'e-mail à ouvrir. Rien ici ne parle d'essai ni de gratuité : l'accès
-// gratuit s'annonce une fois dans la plateforme.
-// Un e-mail qui a déjà un compte Smart reçoit un code à 6 chiffres (ou la personne tape son mot de passe).
+// Le formulaire du tunnel (demande de Frank, 16/11/2026) : « Valider », et la personne est dedans.
+// Depuis le 01/12/2026 (Frank : « beaucoup ne savent pas ce qu'est une adresse e-mail ») : le NOM + le NUMÉRO
+// WhatsApp suffisent aux voyageurs. Le compte est créé tout seul et s'active ensuite en rejoignant le groupe
+// WhatsApp (page /activer, comme l'atelier Smart Gain). Les agences (avecNumero=false) gardent l'e-mail.
+// Les anciens comptes entrent avec leur numéro, ou avec leur e-mail (« Entrer avec mon adresse e-mail »).
+// Pas de mot de passe à choisir. Rien ici ne parle d'essai ni de gratuité : l'accès gratuit s'annonce une fois
+// dans la plateforme.
 
 import { useEffect, useId, useState } from "react";
 import { ArrowRight, Loader2 } from "lucide-react";
 import { Bouton } from "@/components/ui/base";
 import { INDICATIFS, indicatifDe, numeroWhatsApp } from "@/lib/travel/contact";
-import { dernierEmail, entrerAvecEmail, entrerAvecNomEtEmail, EMAIL_VALIDE, nomAccepte } from "@/lib/travel/entree";
+import { dernierEmail, dernierNumero, entrerAvecEmail, entrerAvecNomEtEmail, entrerAvecNumero, EMAIL_VALIDE, nomAccepte } from "@/lib/travel/entree";
 import { FormulaireConnexion } from "./FormulaireConnexion";
 import { inscriptionPixel } from "@/lib/travel/pixel";
 
 const CHAMP =
   "min-h-[52px] w-full rounded-champ border border-line bg-white px-4 text-[16px] text-ink placeholder:text-ink-muted focus:border-green-600 focus:outline-none focus:ring-2 focus:ring-green-100";
 
-type Etape = "saisie" | "retour" | "existe" | "code" | "mot-de-passe";
+type Etape = "saisie" | "retour" | "retour-email" | "existe" | "code" | "mot-de-passe";
 
 export function EntreeRapide({
   surEntree,
@@ -25,7 +28,7 @@ export function EntreeRapide({
   suiviPub = true,
   avecNumero = true,
 }: {
-  /** Numéro WhatsApp obligatoire (demande de Frank, 17/11/2026). Faux pour les agences : leur fiche le demande. */
+  /** Voyageurs : nom + numéro WhatsApp, sans e-mail (Frank, 01/12/2026). Faux pour les agences : nom + e-mail. */
   avecNumero?: boolean;
   /** Appelé quand la session est ouverte ; « nouveau » est vrai si le compte vient d'être créé. */
   surEntree: (nouveau: boolean) => void;
@@ -43,31 +46,50 @@ export function EntreeRapide({
   const [pays, setPays] = useState("CM");
   const [numero, setNumero] = useState("");
   const [enCours, setEnCours] = useState(false);
+  const [dejaVu, setDejaVu] = useState("");
+  const [erreur, setErreur] = useState("");
+  const [info, setInfo] = useState("");
 
   // L'indicatif proposé est celui du pays du visiteur (témoin posé par le tunnel), sinon le Cameroun.
   useEffect(() => {
     const vu = /(?:^|;\s*)tv_pays_visiteur=([A-Za-z]{2})/.exec(document.cookie)?.[1]?.toUpperCase();
     if (vu && INDICATIFS.some((p) => p.code === vu)) setPays(vu);
-    setDejaVu(dernierEmail());
-  }, []);
-  const [dejaVu, setDejaVu] = useState("");
-  const [erreur, setErreur] = useState("");
+    // Voyageurs : le dernier numéro entré sur ce téléphone, sinon l'e-mail d'un ancien compte.
+    setDejaVu((avecNumero && dernierNumero()) || dernierEmail());
+  }, [avecNumero]);
+
   const etiquette = sombre ? "text-on-band" : "text-ink";
   const lien = sombre ? "text-yellow-500" : "text-green-700";
+
+  /** Numéro lié à un compte protégé (payé, équipe) : la personne entre avec l'e-mail de ce compte. */
+  function versEmail() {
+    setErreur("");
+    setInfo("Ce numéro est déjà lié à un compte. Entrez avec l'adresse e-mail de ce compte.");
+    setEtape("retour-email");
+  }
 
   async function valider(e: React.FormEvent) {
     e.preventDefault();
     setErreur("");
     if (!nomAccepte(nom)) return setErreur("Écrivez votre nom.");
-    if (!EMAIL_VALIDE.test(email.trim())) return setErreur("Écrivez une adresse e-mail valide.");
-    let telephone = "";
     if (avecNumero) {
+      // Nom + numéro seulement : le compte est créé (ou retrouvé) d'après le numéro.
       const lu = numeroWhatsApp(pays, numero);
       if (lu.erreur !== null) return setErreur(lu.erreur);
-      telephone = lu.numero;
+      setEnCours(true);
+      const r = await entrerAvecNumero(lu.numero, nom);
+      setEnCours(false);
+      if (r.etat === "entre") {
+        if (suiviPub && r.nouveau) inscriptionPixel();
+        return surEntree(r.nouveau);
+      }
+      if (r.etat === "email") return versEmail();
+      return setErreur(r.message);
     }
+    // Agences : nom + e-mail, comme avant.
+    if (!EMAIL_VALIDE.test(email.trim())) return setErreur("Écrivez une adresse e-mail valide.");
     setEnCours(true);
-    const r = await entrerAvecNomEtEmail(nom, email, telephone);
+    const r = await entrerAvecNomEtEmail(nom, email);
     setEnCours(false);
     if (r.etat === "entre") {
       if (suiviPub) inscriptionPixel();
@@ -89,11 +111,130 @@ export function EntreeRapide({
     setErreur(r.etat === "erreur" ? r.message : "Code incorrect.");
   }
 
+  // Frank (18/11/2026) : « J'ai déjà un compte » = sans mot de passe ni code (l'e-mail seul, ou le numéro seul).
+  async function validerRetourEmail(e: React.FormEvent) {
+    e.preventDefault();
+    setErreur("");
+    if (!EMAIL_VALIDE.test(email.trim())) return setErreur("Écrivez une adresse e-mail valide.");
+    setEnCours(true);
+    const r = await entrerAvecEmail(email);
+    setEnCours(false);
+    if (r.etat === "entre") return surEntree(false);
+    if (r.etat === "existe") return setEtape(r.authenticator ? "code" : "mot-de-passe");
+    setErreur(r.message);
+  }
+
+  async function validerRetourNumero(e: React.FormEvent) {
+    e.preventDefault();
+    setErreur("");
+    const lu = numeroWhatsApp(pays, numero);
+    if (lu.erreur !== null) return setErreur(lu.erreur);
+    setEnCours(true);
+    const r = await entrerAvecNumero(lu.numero);
+    setEnCours(false);
+    if (r.etat === "entre") return surEntree(false);
+    if (r.etat === "email") return versEmail();
+    setErreur(r.message);
+  }
+
+  // Frank (18/11/2026) : « on me redemande encore mes informations ». Sur un téléphone où la personne est déjà entrée,
+  // un seul bouton la reconnecte (son numéro, ou l'e-mail d'un ancien compte).
+  async function continuerAvec(valeur: string) {
+    setErreur("");
+    setEnCours(true);
+    if (valeur.startsWith("+")) {
+      const r = await entrerAvecNumero(valeur);
+      setEnCours(false);
+      if (r.etat === "entre") return surEntree(false);
+      if (r.etat === "email") return versEmail();
+      return setErreur(r.message);
+    }
+    setEmail(valeur);
+    const r = await entrerAvecEmail(valeur);
+    setEnCours(false);
+    if (r.etat === "entre") return surEntree(false);
+    if (r.etat === "existe") return setEtape(r.authenticator ? "code" : "mot-de-passe");
+    setErreur(r.message);
+  }
+
   const alerte = erreur ? (
     <p role="alert" className={sombre ? "rounded-champ bg-danger p-3 text-petit text-on-danger" : "rounded-champ border border-danger p-3 text-petit text-danger"}>
       {erreur}
     </p>
   ) : null;
+
+  const boutonEnvoi = (texte: string) => (
+    <Bouton type="submit" disabled={enCours} className="min-h-[56px] w-full text-[17px]">
+      {enCours ? <Loader2 aria-hidden size={20} className="animate-spin" /> : null}
+      {enCours ? "Un instant" : texte}
+      {enCours ? null : <ArrowRight aria-hidden size={20} />}
+    </Bouton>
+  );
+
+  const champNumero = (
+    <div>
+      <label htmlFor={`${id}-numero`} className={`mb-1 block text-petit font-medium ${etiquette}`}>
+        Votre numéro WhatsApp
+      </label>
+      <div className="flex items-stretch gap-2">
+        <select
+          aria-label="Pays de votre numéro WhatsApp"
+          value={pays}
+          onChange={(e) => {
+            setPays(e.target.value);
+            setErreur("");
+          }}
+          className={`${CHAMP} montant !w-[104px] shrink-0 !px-2`}
+        >
+          {INDICATIFS.map((p) => (
+            <option key={p.code} value={p.code}>
+              +{p.indicatif} {p.nom}
+            </option>
+          ))}
+        </select>
+        <input
+          id={`${id}-numero`}
+          data-entree-numero
+          type="tel"
+          inputMode="tel"
+          autoComplete="tel-national"
+          enterKeyHint="go"
+          maxLength={24}
+          value={numero}
+          onChange={(e) => {
+            setNumero(e.target.value);
+            setErreur("");
+          }}
+          placeholder={indicatifDe(pays).code === "CM" ? "6 77 12 34 56" : "Votre numéro"}
+          className={`${CHAMP} min-w-0 flex-1`}
+        />
+      </div>
+    </div>
+  );
+
+  const champEmail = (suffixe: string, enter: "go" | "next") => (
+    <div>
+      <label htmlFor={`${id}-${suffixe}`} className={`mb-1 block text-petit font-medium ${etiquette}`}>
+        Votre adresse e-mail
+      </label>
+      <input
+        id={`${id}-${suffixe}`}
+        type="email"
+        inputMode="email"
+        autoComplete="email"
+        autoCapitalize="none"
+        spellCheck={false}
+        enterKeyHint={enter}
+        value={email}
+        onChange={(e) => {
+          setEmail(e.target.value);
+          setErreur("");
+        }}
+        placeholder="vous@exemple.com"
+        className={CHAMP}
+      />
+    </div>
+  );
 
   if (etape === "mot-de-passe") {
     return (
@@ -106,51 +247,42 @@ export function EntreeRapide({
     );
   }
 
-  // Frank (18/11/2026) : « J'ai déjà un compte » = l'e-mail seul, sans mot de passe ni code.
-  async function validerRetour(e: React.FormEvent) {
-    e.preventDefault();
-    setErreur("");
-    if (!EMAIL_VALIDE.test(email.trim())) return setErreur("Écrivez une adresse e-mail valide.");
-    setEnCours(true);
-    const r = await entrerAvecEmail(email);
-    setEnCours(false);
-    if (r.etat === "entre") return surEntree(false);
-    if (r.etat === "existe") return setEtape(r.authenticator ? "code" : "mot-de-passe");
-    setErreur(r.message);
+  // Retour par le numéro (voyageurs) ; les anciens comptes peuvent encore entrer avec leur e-mail.
+  if (etape === "retour" && avecNumero) {
+    return (
+      <form onSubmit={validerRetourNumero} noValidate className="flex w-full flex-col gap-3 text-left">
+        {champNumero}
+        {alerte}
+        {boutonEnvoi("Entrer")}
+        <div className="flex flex-wrap justify-center gap-x-5">
+          <button type="button" onClick={() => { setErreur(""); setInfo(""); setEtape("retour-email"); }} className={`min-h-[44px] text-petit font-medium underline ${lien}`}>
+            Entrer avec mon adresse e-mail
+          </button>
+          <button type="button" onClick={() => { setErreur(""); setEtape("saisie"); }} className={`min-h-[44px] text-petit font-medium underline ${lien}`}>
+            Je n&apos;ai pas encore de compte
+          </button>
+        </div>
+      </form>
+    );
   }
 
-  if (etape === "retour") {
+  if (etape === "retour" || etape === "retour-email") {
     return (
-      <form onSubmit={validerRetour} noValidate className="flex w-full flex-col gap-3 text-left">
-        <div>
-          <label htmlFor={`${id}-email-retour`} className={`mb-1 block text-petit font-medium ${etiquette}`}>
-            Votre adresse e-mail
-          </label>
-          <input
-            id={`${id}-email-retour`}
-            type="email"
-            inputMode="email"
-            autoComplete="email"
-            autoCapitalize="none"
-            spellCheck={false}
-            enterKeyHint="go"
-            value={email}
-            onChange={(e) => {
-              setEmail(e.target.value);
-              setErreur("");
-            }}
-            placeholder="vous@exemple.com"
-            className={CHAMP}
-          />
-        </div>
+      <form onSubmit={validerRetourEmail} noValidate className="flex w-full flex-col gap-3 text-left">
+        {info ? <p className={`text-[15px] leading-relaxed ${etiquette}`}>{info}</p> : null}
+        {champEmail("email-retour", "go")}
         {alerte}
-        <Bouton type="submit" disabled={enCours} className="min-h-[56px] w-full text-[17px]">
-          {enCours ? <Loader2 aria-hidden size={20} className="animate-spin" /> : null}
-          {enCours ? "Un instant" : "Entrer"}
-          {enCours ? null : <ArrowRight aria-hidden size={20} />}
-        </Bouton>
-        <button type="button" onClick={() => setEtape("saisie")} className={`min-h-[44px] text-center text-petit font-medium underline ${lien}`}>
-          Je n&apos;ai pas encore de compte
+        {boutonEnvoi("Entrer")}
+        <button
+          type="button"
+          onClick={() => {
+            setErreur("");
+            setInfo("");
+            setEtape("saisie");
+          }}
+          className={`min-h-[44px] text-center text-petit font-medium underline ${lien}`}
+        >
+          {avecNumero ? "Retour" : "Je n'ai pas encore de compte"}
         </button>
       </form>
     );
@@ -200,26 +332,13 @@ export function EntreeRapide({
     );
   }
 
-  // Frank (18/11/2026) : « on me redemande encore mes informations ». Sur un téléphone où la personne est déjà entrée,
-  // un seul bouton la reconnecte (l'e-mail seul ouvre un compte client).
-  async function continuerAvec(adresse: string) {
-    setErreur("");
-    setEmail(adresse);
-    setEnCours(true);
-    const r = await entrerAvecEmail(adresse);
-    setEnCours(false);
-    if (r.etat === "entre") return surEntree(false);
-    if (r.etat === "existe") return setEtape(r.authenticator ? "code" : "mot-de-passe");
-    setErreur(r.message);
-  }
-
   return (
     <form onSubmit={valider} noValidate className="flex w-full flex-col gap-3 text-left">
       {dejaVu ? (
         <div className="flex flex-col gap-2">
           <Bouton type="button" disabled={enCours} onClick={() => void continuerAvec(dejaVu)} className="min-h-[56px] w-full text-[16px]">
             {enCours ? <Loader2 aria-hidden size={20} className="animate-spin" /> : null}
-            <span className="min-w-0 truncate">Continuer avec {dejaVu}</span>
+            <span className="montant min-w-0 truncate">Continuer avec {dejaVu}</span>
             {enCours ? null : <ArrowRight aria-hidden size={20} />}
           </Bouton>
           <p className={`text-center text-mention ${sombre ? "text-on-band/70" : "text-ink-muted"}`}>Ou une autre personne :</p>
@@ -244,74 +363,17 @@ export function EntreeRapide({
           className={CHAMP}
         />
       </div>
-      <div>
-        <label htmlFor={`${id}-email`} className={`mb-1 block text-petit font-medium ${etiquette}`}>
-          Votre adresse e-mail
-        </label>
-        <input
-          id={`${id}-email`}
-          type="email"
-          inputMode="email"
-          autoComplete="email"
-          autoCapitalize="none"
-          spellCheck={false}
-          enterKeyHint="go"
-          value={email}
-          onChange={(e) => {
-            setEmail(e.target.value);
-            setErreur("");
-          }}
-          placeholder="vous@exemple.com"
-          className={CHAMP}
-        />
-      </div>
-      {avecNumero ? (
-        <div>
-          <label htmlFor={`${id}-numero`} className={`mb-1 block text-petit font-medium ${etiquette}`}>
-            Votre numéro WhatsApp
-          </label>
-          <div className="flex items-stretch gap-2">
-            <select
-              aria-label="Pays de votre numéro WhatsApp"
-              value={pays}
-              onChange={(e) => {
-                setPays(e.target.value);
-                setErreur("");
-              }}
-              className={`${CHAMP} montant !w-[104px] shrink-0 !px-2`}
-            >
-              {INDICATIFS.map((p) => (
-                <option key={p.code} value={p.code}>
-                  +{p.indicatif} {p.nom}
-                </option>
-              ))}
-            </select>
-            <input
-              id={`${id}-numero`}
-              data-entree-numero
-              type="tel"
-              inputMode="tel"
-              autoComplete="tel-national"
-              enterKeyHint="go"
-              maxLength={24}
-              value={numero}
-              onChange={(e) => {
-                setNumero(e.target.value);
-                setErreur("");
-              }}
-              placeholder={indicatifDe(pays).code === "CM" ? "6 77 12 34 56" : "Votre numéro"}
-              className={`${CHAMP} min-w-0 flex-1`}
-            />
-          </div>
-        </div>
-      ) : null}
+      {avecNumero ? champNumero : champEmail("email", "go")}
       {alerte}
-      <Bouton type="submit" disabled={enCours} className="min-h-[56px] w-full text-[17px]">
-        {enCours ? <Loader2 aria-hidden size={20} className="animate-spin" /> : null}
-        {enCours ? "Un instant" : bouton}
-        {enCours ? null : <ArrowRight aria-hidden size={20} />}
-      </Bouton>
-      <button type="button" onClick={() => setEtape("retour")} className={`min-h-[44px] text-center text-petit font-medium underline ${lien}`}>
+      {boutonEnvoi(bouton)}
+      <button
+        type="button"
+        onClick={() => {
+          setErreur("");
+          setEtape("retour");
+        }}
+        className={`min-h-[44px] text-center text-petit font-medium underline ${lien}`}
+      >
         J&apos;ai déjà un compte
       </button>
     </form>

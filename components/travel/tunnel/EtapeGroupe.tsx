@@ -103,7 +103,7 @@ export function EtapeGroupe() {
             <Lock aria-hidden size={15} /> Groupe réservé aux inscrits
           </p>
           <h1 className="font-titre text-[24px] font-bold leading-tight text-ink">Inscrivez-vous pour rejoindre le groupe WhatsApp {NOM}</h1>
-          <p className="text-petit text-ink-muted">Votre nom, votre e-mail et votre numéro WhatsApp. Le lien du groupe s&apos;affiche juste après.</p>
+          <p className="text-petit text-ink-muted">Votre nom et votre numéro WhatsApp. Le lien du groupe s&apos;affiche juste après.</p>
         </div>
         <Carte>
           <EntreeRapide bouton="M'inscrire et rejoindre le groupe" surEntree={() => {

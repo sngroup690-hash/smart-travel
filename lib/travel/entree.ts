@@ -69,6 +69,86 @@ export async function entrerAvecNomEtEmail(nomBrut: string, emailBrut: string, t
   }
 }
 
+// ─── Inscription par le numéro seul (Frank, 01/12/2026) ───────────────────────────────────────────────────────
+// « Beaucoup ne savent pas ce qu'est une adresse e-mail » : le nom + le numéro WhatsApp créent le compte. La base
+// lui donne une adresse technique tirée du numéro (jamais montrée, jamais utilisée pour écrire) et le drapeau
+// user_metadata.groupe = "attente" : l'espace s'active en rejoignant le groupe WhatsApp (comme l'atelier Smart Gain).
+
+export const DOMAINE_TECHNIQUE = "@tel.smartbookcm.com";
+
+/** L'adresse à montrer : rien pour une adresse technique tirée du numéro. */
+export function emailAffiche(email: string | null | undefined): string {
+  const e = (email ?? "").trim();
+  return e.toLowerCase().endsWith(DOMAINE_TECHNIQUE) ? "" : e;
+}
+
+/** Vrai si le compte attend encore d'être activé par le groupe WhatsApp. */
+export function groupeEnAttente(meta: Record<string, unknown> | undefined | null): boolean {
+  return meta?.groupe === "attente";
+}
+
+export type EntreeNumero =
+  | { etat: "entre"; nouveau: boolean }
+  | { etat: "email" } // numéro lié à un compte protégé : entrer avec l'e-mail
+  | { etat: "inconnu"; message: string }
+  | { etat: "erreur"; message: string };
+
+const CLE_DERNIER_NUMERO = "tv-dernier-numero";
+export function dernierNumero(): string {
+  try {
+    const n = window.localStorage.getItem(CLE_DERNIER_NUMERO) ?? "";
+    return /^\+\d{8,15}$/.test(n) ? n : "";
+  } catch {
+    return "";
+  }
+}
+function retenirNumero(n: string) {
+  try {
+    window.localStorage.setItem(CLE_DERNIER_NUMERO, n);
+  } catch {
+    // navigation privée : rien à retenir
+  }
+}
+
+/**
+ * Nom + numéro (« +237677123456 ») : crée le compte, ou rouvre celui de ce numéro. Sans nom : retour seulement
+ * (la personne a déjà un compte).
+ */
+export async function entrerAvecNumero(telephone: string, nomBrut = ""): Promise<EntreeNumero> {
+  const nom = nomSaisi(nomBrut);
+  const retour = !nom;
+  if (!retour && !nomAccepte(nom)) return { etat: "erreur", message: "Écrivez votre nom." };
+  if (!/^\+\d{8,15}$/.test(telephone)) return { etat: "erreur", message: "Écrivez votre numéro WhatsApp en entier." };
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const cle = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
+  if (!url) return { etat: "erreur", message: "Service indisponible pour le moment." };
+  try {
+    const r = await fetch(`${url}/functions/v1/entree-rapide`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", apikey: cle },
+      body: JSON.stringify(retour ? { site: "travel", mode: "retour", telephone } : { site: "travel", nom, telephone }),
+    });
+    const d = (await r.json().catch(() => ({}))) as { jeton?: string; existe?: boolean; inconnu?: boolean; nouveau?: boolean; erreur?: string };
+    if (d.existe) return { etat: "email" };
+    if (d.inconnu) return { etat: "inconnu", message: d.erreur || "Aucun compte avec ce numéro." };
+    if (!r.ok || !d.jeton) return { etat: "erreur", message: d.erreur || "Une erreur est survenue. Réessayez." };
+    const base = await supabase();
+    garderNumeroEnAttente(telephone);
+    const { error } = await base.auth.verifyOtp({ token_hash: d.jeton, type: "magiclink" });
+    if (error) throw error;
+    retenirNumero(telephone);
+    return { etat: "entre", nouveau: d.nouveau === true };
+  } catch (e) {
+    return { etat: "erreur", message: messageErreur(e) };
+  }
+}
+
+/** L'espace est activé : la personne a touché « Rejoindre le groupe WhatsApp » (comme l'atelier Smart Gain). */
+export async function activerEspace(): Promise<void> {
+  const base = await supabase();
+  await base.auth.updateUser({ data: { groupe: new Date().toISOString() } });
+}
+
 /**
  * Retour sans mot de passe ni code (Frank, 18/11/2026) : l'e-mail seul ouvre le compte. Seuls les comptes
  * d'administrateur et d'équipe répondent « existe » (code par e-mail), la base en décide (entree_rapide_retour).

@@ -5,6 +5,7 @@
 // Tout est enregistré tout seul dans son espace (table tv_cv).
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { emailAffiche } from "@/lib/travel/entree";
 import Link from "next/link";
 import { AlertTriangle, ArrowLeft, ArrowUpRight, Check, ChevronDown, FileDown, Info, Languages, Plus, Sparkles, Trash2 } from "lucide-react";
 import { Bouton, Carte, Progression, cx } from "@/components/ui/base";
@@ -115,7 +116,7 @@ export function EditeurCv({ apercu }: { apercu?: { cv: Cv; destination: string }
     lireCv()
       .then((lu) => {
         if (!vivant) return;
-        setCv(lu ?? cvDeDepart(s.reponses, s.email, paysDepart(s.reponses.paysDepart)?.nom ?? ""));
+        setCv(lu ?? cvDeDepart(s.reponses, emailAffiche(s.email), paysDepart(s.reponses.paysDepart)?.nom ?? ""));
         setEtat("");
       })
       .catch(() => vivant && setEtat("erreur"));

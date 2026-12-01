@@ -11,10 +11,11 @@ import { Clock, Gift, Lock, MessageCircle } from "lucide-react";
 import { Bouton, Carte } from "@/components/ui/base";
 import { etatAcces } from "@/lib/travel/essai";
 import { reponsesCompletes } from "@/lib/travel/faisabilite";
-import { cadeauDejaOuvert, cleAnnonce, estPageVoulue, lireGroupeTunnel, ouvrirCadeau } from "@/lib/travel/tunnel";
+import { cadeauDejaOuvert, cleAnnonce, estPageVoulue, lireGroupeTunnel } from "@/lib/travel/tunnel";
 import { usePathname } from "next/navigation";
 import { Logo, NOM } from "./Coque";
 import { EntreeRapide } from "./EntreeRapide";
+import { ActivationEspace } from "./tunnel/ActivationEspace";
 import { FenetreContact } from "./FicheContact";
 import { useSession } from "./Session";
 import { Embarquement } from "./vitrine/Embarquement";
@@ -148,16 +149,13 @@ export function Garde({ children }: { children: React.ReactNode }) {
         <div className="flex flex-col items-center gap-3 text-center">
           <Logo taille={56} />
           <h1 className="titre-lueur text-[24px]">Accédez à votre plan</h1>
-          <p className="text-petit text-ink-muted">Votre nom, votre e-mail et votre numéro WhatsApp suffisent pour ouvrir votre espace {NOM}.</p>
+          <p className="text-petit text-ink-muted">Votre nom et votre numéro WhatsApp suffisent pour ouvrir votre espace {NOM}.</p>
         </div>
         <Carte>
-          {/* Frank (18/11/2026) : nouveau compte → accès offert tout de suite, puis le dossier (plus de détour par le groupe). */}
+          {/* Frank (01/12/2026) : nouveau compte → page « activez votre espace voyage » (groupe WhatsApp). */}
           <EntreeRapide
             surEntree={(nouveau) => {
-              if (!nouveau) return;
-              void ouvrirCadeau()
-                .catch(() => undefined)
-                .finally(() => routeur.push("/bienvenue"));
+              if (nouveau) routeur.push("/activer");
             }}
           />
         </Carte>
@@ -169,6 +167,9 @@ export function Garde({ children }: { children: React.ReactNode }) {
       </main>
     );
   }
+
+  // Inscrit par le numéro (01/12/2026) : l'espace s'ouvre après le groupe WhatsApp, comme l'atelier Smart Gain.
+  if (s.groupeEnAttente) return <ActivationEspace />;
 
   if (sansProjet) {
     return (

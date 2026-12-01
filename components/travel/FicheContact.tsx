@@ -5,6 +5,7 @@
 // qui les demande avant de continuer. Le numéro sert à l'équipe pour accompagner la personne.
 
 import { useState } from "react";
+import { emailAffiche } from "@/lib/travel/entree";
 import { MessageCircle } from "lucide-react";
 import { Bouton } from "@/components/ui/base";
 import { INDICATIFS, decouperNumero, indicatifDe, nomPropre, nomValide, numeroWhatsApp } from "@/lib/travel/contact";
@@ -150,7 +151,7 @@ export function FenetreContact() {
       </div>
       <p className="text-center text-mention text-ink-muted">
         <MessageCircle aria-hidden size={14} className="mr-1 inline-block align-[-2px]" />
-        Votre numéro n&apos;est ni vendu ni publié. Compte : {s.email}
+        Votre numéro n&apos;est ni vendu ni publié.{emailAffiche(s.email) ? ` Compte : ${emailAffiche(s.email)}` : ""}
       </p>
       <button type="button" onClick={() => void s.seDeconnecter()} className="mx-auto min-h-[44px] text-petit font-medium text-green-700 underline">
         Me déconnecter

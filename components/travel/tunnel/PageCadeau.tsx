@@ -62,7 +62,7 @@ export function PageCadeau() {
         <Carte phare className="flex flex-col gap-4 p-5">
           <div className="text-center">
             <h1 className="font-titre text-[24px] font-bold leading-tight text-ink">Votre accès {NOM} vous attend</h1>
-            <p className="mt-1 text-petit text-ink-muted">Votre nom et votre e-mail, et il s&apos;ouvre tout de suite.</p>
+            <p className="mt-1 text-petit text-ink-muted">Votre nom et votre numéro WhatsApp, et il s&apos;ouvre tout de suite.</p>
           </div>
           <EntreeRapide surEntree={() => undefined} bouton="Ouvrir mon accès" />
         </Carte>

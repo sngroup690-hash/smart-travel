@@ -17,7 +17,6 @@ import { EntreeRapide } from "./EntreeRapide";
 import { Logo, NOM } from "./Coque";
 import { ResultatFaisabilite } from "./Resultat";
 import { useSession } from "./Session";
-import { ouvrirCadeau } from "@/lib/travel/tunnel";
 
 const ICONES: Record<Projet, typeof Briefcase> = { ETUDES: GraduationCap, TRAVAIL: Briefcase, LANGUE: Languages, TOURISME: Camera };
 
@@ -440,18 +439,16 @@ export function Questionnaire({ modification = false }: { modification?: boolean
           </Bouton>
         )}
       </div>
-      {etape === 4 && !s.userId ? <p className="mt-2 text-center text-mention text-ink-muted">Votre nom, votre e-mail et votre numéro WhatsApp suffisent. Votre compte sert aussi sur Smart Book.</p> : null}
+      {etape === 4 && !s.userId ? <p className="mt-2 text-center text-mention text-ink-muted">Votre nom et votre numéro WhatsApp suffisent.</p> : null}
 
       {/* Tunnel du 16/11/2026 : nom + e-mail, compte créé tout seul, puis le groupe WhatsApp. */}
-      <Feuille ouverte={connexion} surFermeture={() => setConnexion(false)} titre="Gardez votre plan" description="Votre nom, votre e-mail et votre numéro WhatsApp suffisent : votre espace s'ouvre tout de suite. Un seul compte pour tous les Smart.">
+      <Feuille ouverte={connexion} surFermeture={() => setConnexion(false)} titre="Gardez votre plan" description="Votre nom et votre numéro WhatsApp suffisent. Pas d'e-mail, pas de mot de passe.">
         <EntreeRapide
           bouton="Ouvrir mon plan"
           surEntree={(nouveau) => {
             setConnexion(false);
-            // Frank (18/11/2026) : le dossier est gardé et l'accès offert ouvert tout de suite, sans détour par le groupe.
-            void (nouveau ? ouvrirCadeau().catch(() => undefined) : Promise.resolve())
-              .then(() => s.enregistrer())
-              .finally(() => routeur.push("/accueil"));
+            // Le dossier est gardé ; un nouveau compte active ensuite son espace par le groupe WhatsApp (01/12/2026).
+            void s.enregistrer().finally(() => routeur.push(nouveau ? "/activer" : "/accueil"));
           }}
         />
       </Feuille>
