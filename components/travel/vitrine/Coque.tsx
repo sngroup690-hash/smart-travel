@@ -7,6 +7,7 @@ import { cx } from "@/components/ui/base";
 import { BarreMembre } from "./BarreMembre";
 
 const LIENS_PIED = [
+  ["/guides", "Guides pratiques d'immigration"],
   ["/billet", "Acheter un billet d'avion"],
   ["/sans-visa", "Où aller sans visa ?"],
   ["/transports", "Voyager dans le pays"],
@@ -29,6 +30,12 @@ export function EnTetePublic({ surPhoto = false }: { surPhoto?: boolean }) {
           className={cx("inline-flex min-h-[44px] items-center rounded-champ px-2 text-petit font-semibold sm:px-3", surPhoto ? "text-[rgba(255,255,255,0.90)] hover:text-[#ffffff]" : "text-ink-muted hover:text-ink")}
         >
           Destinations
+        </Link>
+        <Link
+          href="/guides"
+          className={cx("hidden min-h-[44px] items-center rounded-champ px-2 text-petit font-semibold sm:inline-flex sm:px-3", surPhoto ? "text-[rgba(255,255,255,0.90)] hover:text-[#ffffff]" : "text-ink-muted hover:text-ink")}
+        >
+          Guides
         </Link>
         <Link
           href="/accueil"

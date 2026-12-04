@@ -30,6 +30,12 @@ const withPWA = withPWAInit({
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  images: {
+    remotePatterns: [
+      { protocol: "https", hostname: "images.chariowcdn.com" },
+      { protocol: "https", hostname: "assets.chariowcdn.com" },
+    ],
+  },
   // Protections du navigateur (19/11/2026) : aucun autre site ne peut afficher Smart TRAVEL dans une fenêtre piégée
   // (seuls nos propres sites le peuvent), le navigateur ne devine jamais le type d'un fichier, et l'adresse complète
   // des pages n'est pas transmise aux autres sites. Micro, caméra et position restent permis à Smart TRAVEL lui-même.
