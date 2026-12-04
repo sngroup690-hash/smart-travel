@@ -32,6 +32,7 @@ import {
   type PaiementEnCours,
 } from "@/lib/travel/paiement";
 import { useSession } from "./Session";
+import { achatGuideConnu, dateCourte, formulesAvecRemise, lireRemise, oublierAchatGuide, type RemiseGuide } from "@/lib/travel/remise-guide";
 
 const CHAMP = "min-h-[48px] w-full rounded-champ border border-line bg-white px-3 text-[16px] text-ink placeholder:text-ink-muted";
 
@@ -58,7 +59,7 @@ function Droits({ lignes }: { lignes: Droit[] }) {
   );
 }
 
-function Niveau({ nom, prix, detail, lignes, phare, badge, children }: { nom: string; prix: string; detail: string; lignes: Droit[]; phare?: boolean; badge?: string; children?: React.ReactNode }) {
+function Niveau({ nom, prix, barre, detail, lignes, phare, badge, children }: { nom: string; prix: string; barre?: string; detail: string; lignes: Droit[]; phare?: boolean; badge?: string; children?: React.ReactNode }) {
   return (
     <section className={cx("flex flex-col gap-3 rounded-carte p-4", phare ? "carte-phare" : "carte")}>
       <div className="flex items-center justify-between gap-2">
@@ -67,6 +68,7 @@ function Niveau({ nom, prix, detail, lignes, phare, badge, children }: { nom: st
       </div>
       <p className="flex flex-wrap items-baseline gap-x-2">
         <span className="montant font-titre text-[28px] font-bold leading-none text-ink">{prix}</span>
+        {barre ? <s className="montant text-[16px] text-ink-muted">{barre}</s> : null}
         <span className="text-petit text-ink-muted">{detail}</span>
       </p>
       <Droits lignes={lignes} />
@@ -115,6 +117,22 @@ export function Abonnement() {
   const email = s.email;
 
   useEffect(() => setMaintenant(new Date()), []);
+
+  // Réduction offerte après l'achat d'un guide : vérifiée par le relais, qui donne aussi les prix réduits.
+  const [remise, setRemise] = useState<RemiseGuide | null>(null);
+  useEffect(() => {
+    const a = achatGuideConnu();
+    if (!a) return;
+    let vivant = true;
+    void lireRemise(a).then((r) => {
+      if (!vivant) return;
+      if (r) setRemise(r);
+      else oublierAchatGuide();
+    });
+    return () => {
+      vivant = false;
+    };
+  }, []);
 
   // Formules en vente et réglages du gratuit, lus dans la base.
   useEffect(() => {
@@ -227,6 +245,9 @@ export function Abonnement() {
           await rafraichir();
           if (!vivant) return;
           setEtape("reussi");
+          // La réduction du guide est utilisée : on ne la propose plus.
+          oublierAchatGuide();
+          setRemise(null);
           oublierPaiement();
         } else if (rep.statut === "echoue") {
           oublierPaiement();
@@ -257,7 +278,12 @@ export function Abonnement() {
     };
   }, [suivi, rafraichir, oublierPaiement]);
 
-  const formules = offre?.formules ?? [];
+  const formules = formulesAvecRemise(offre?.formules ?? [], remise);
+  /** Prix normal d'une formule, à barrer quand la réduction du guide s'applique. */
+  const prixNormal = (f: Formule) => {
+    const n = offre?.formules.find((x) => x.code === f.code)?.prixFcfa;
+    return n && n > f.prixFcfa ? fcfa(n) : undefined;
+  };
   const reglages = offre?.reglages ?? REGLAGES_DEFAUT;
   const d = droits(reglages);
   const essentiel = formules.find((f) => f.niveau === 1);
@@ -294,7 +320,15 @@ export function Abonnement() {
       const r = await fetch("/api/paiement", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ jeton, formule: formule.code, operateur: moyenRetenu.slug, pays, telephone, otp: codeDemande ? otp.trim() : undefined }),
+        body: JSON.stringify({
+          jeton,
+          formule: formule.code,
+          operateur: moyenRetenu.slug,
+          pays,
+          telephone,
+          otp: codeDemande ? otp.trim() : undefined,
+          ...(remise ? { guide_ref: remise.ref, guide_jeton: remise.jeton } : {}),
+        }),
       });
       const rep = (await r.json().catch(() => null)) as { reference?: string; jeton?: string; lien?: string | null; erreur?: string; en_cours?: boolean; montant?: number } | null;
       // Un paiement du même compte est déjà en cours : le message du service est affiché tel quel.
@@ -377,19 +411,30 @@ export function Abonnement() {
 
       {offre ? (
         <div className="flex flex-col gap-3">
+          {remise ? (
+            <div className="rounded-carte border-2 border-dashed border-green-600 bg-green-50 p-4">
+              <p className="text-mention font-bold uppercase tracking-[0.14em] text-green-700">Votre cadeau de lecteur</p>
+              <p className="mt-1 text-[16px] font-semibold text-ink">
+                -{remise.pourcentage} % sur votre formule, jusqu&apos;au {dateCourte(remise.jusquau)}
+              </p>
+              <p className="mt-1 text-petit text-ink-muted">
+                Parce que vous avez le guide « {remise.titre} ». Le prix réduit est déjà affiché ci-dessous, une seule fois.
+              </p>
+            </div>
+          ) : null}
           <p className="text-petit text-ink-muted">
             Trois niveaux. L&apos;essai de {reglages.joursEssai} jours ouvre tout ; ensuite vous choisissez. Rien ne se renouvelle tout seul.
           </p>
           <Niveau nom="Gratuit" prix={fcfa(0)} detail="après l'essai, sans formule" lignes={d.gratuit} badge={niveau === 0 && !essaiEnCours ? "Votre niveau" : undefined} />
           {essentiel ? (
-            <Niveau nom={essentiel.nom} prix={fcfa(essentiel.prixFcfa)} detail={duree(essentiel.jours)} lignes={d.essentiel} badge={niveau === 1 ? "Votre formule" : undefined}>
+            <Niveau nom={essentiel.nom} prix={fcfa(essentiel.prixFcfa)} barre={prixNormal(essentiel)} detail={duree(essentiel.jours)} lignes={d.essentiel} badge={niveau === 1 ? "Votre formule" : undefined}>
               <Bouton variante={choisie === essentiel.code ? "principal" : "secondaire"} onClick={() => choisir(essentiel)} aria-pressed={choisie === essentiel.code}>
                 {bouton(essentiel)}
               </Bouton>
             </Niveau>
           ) : null}
           {complet ? (
-            <Niveau nom={complet.nom} prix={fcfa(complet.prixFcfa)} detail={duree(complet.jours)} lignes={d.complet} phare badge={niveau === 2 ? "Votre formule" : "Tout Smart TRAVEL"}>
+            <Niveau nom={complet.nom} prix={fcfa(complet.prixFcfa)} barre={prixNormal(complet)} detail={duree(complet.jours)} lignes={d.complet} phare badge={niveau === 2 ? "Votre formule" : "Tout Smart TRAVEL"}>
               <Bouton variante={choisie === complet.code ? "principal" : "or"} onClick={() => choisir(complet)} aria-pressed={choisie === complet.code}>
                 {bouton(complet)}
               </Bouton>

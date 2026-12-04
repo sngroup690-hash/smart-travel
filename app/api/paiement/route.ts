@@ -47,10 +47,11 @@ export async function POST(requete: Request) {
   }
   if (!corps || typeof corps !== "object") return NextResponse.json({ erreur: "Demande illisible." }, { status: 400 });
   // On ne transmet que ce que le relais attend : jamais de prix, de durée ni de niveau.
-  const { jeton, formule, operateur, pays, telephone, otp } = corps;
+  // guide_ref / guide_jeton : réduction offerte après l'achat d'un guide, vérifiée et calculée par le relais.
+  const { jeton, formule, operateur, pays, telephone, otp, guide_ref, guide_jeton } = corps;
   return relais("/travel/payer", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ jeton, formule, operateur, pays, telephone, otp, retour: RETOUR }),
+    body: JSON.stringify({ jeton, formule, operateur, pays, telephone, otp, guide_ref, guide_jeton, retour: RETOUR }),
   });
 }

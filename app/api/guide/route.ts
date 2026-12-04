@@ -26,6 +26,8 @@ export async function GET(requete: Request) {
   const ref = q.get("ref") || "";
   const jeton = q.get("jeton") || "";
   if (!/^[0-9a-f-]{36}$/i.test(ref) || !/^[\w-]{10,64}$/.test(jeton)) return NextResponse.json({ erreur: "Lien invalide." }, { status: 400 });
+  // ?remise=1 : la réduction sur l'abonnement offerte après cet achat (prix réduit de chaque formule).
+  if (q.get("remise")) return relais(`/travel/guide/remise/${ref}?jeton=${encodeURIComponent(jeton)}`);
   return relais(`/travel/guide/statut/${ref}?jeton=${encodeURIComponent(jeton)}`);
 }
 

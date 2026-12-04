@@ -57,9 +57,20 @@ function Message({ etat }: { etat: { message: string | null; ok: boolean } }) {
 }
 
 function CarteCommuns({ valeurs, recharger }: { valeurs: Brut; recharger: () => void }) {
-  const [s, setS] = useState<Saisies>({ boutons: texte(valeurs.boutons), barre: texte(valeurs.barre), pixel: texte(valeurs.pixel) });
+  const remiseLue = (valeurs.remise && typeof valeurs.remise === "object" ? valeurs.remise : {}) as Record<string, unknown>;
+  const [s, setS] = useState<Saisies>({
+    boutons: texte(valeurs.boutons),
+    barre: texte(valeurs.barre),
+    pixel: texte(valeurs.pixel),
+    remisePct: remiseLue.pourcentage == null ? "" : String(remiseLue.pourcentage),
+    remiseJours: remiseLue.jours == null ? "" : String(remiseLue.jours),
+  });
   const { etat, enregistrer } = useEnregistrer(SLUG_COMMUN, recharger);
   const pixelValide = !s.pixel || /^\d{6,20}$/.test(String(s.pixel).trim());
+  const pct = String(s.remisePct ?? "").trim();
+  const jrs = String(s.remiseJours ?? "").trim();
+  const remiseValide = (!pct || (/^\d{1,2}$/.test(pct) && Number(pct) <= 90)) && (!jrs || (/^\d{1,3}$/.test(jrs) && Number(jrs) >= 1));
+  const remise = pct || jrs ? { ...(pct ? { pourcentage: Number(pct) } : {}), ...(jrs ? { jours: Number(jrs) } : {}) } : undefined;
   return (
     <Carte phare className="flex flex-col gap-4">
       <h2 className="text-[17px] font-bold text-ink">Pour toutes les pages des guides</h2>
@@ -109,10 +120,39 @@ function CarteCommuns({ valeurs, recharger }: { valeurs: Brut; recharger: () => 
           Un seul pixel pour toute la vente des guides : il compte les visites, l&apos;ouverture du paiement, le paiement lancé et chaque achat confirmé.
         </p>
       </div>
+      <div className="flex flex-col gap-1.5">
+        <p className="text-petit font-semibold text-ink">Cadeau après l&apos;achat : réduction sur l&apos;abonnement</p>
+        <p className="text-mention text-ink-muted">
+          Juste après l&apos;achat d&apos;un guide (page de téléchargement et e-mail), l&apos;acheteur reçoit une réduction sur les formules Essentiel et
+          Complet pour suivre son dossier dans l&apos;application. Une seule fois par guide acheté. Vide : 30 % pendant 7 jours. 0 % : pas de cadeau.
+        </p>
+        <div className="flex flex-wrap gap-3">
+          <label className="flex flex-col gap-1 text-mention text-ink-muted">
+            Réduction (%)
+            <input
+              inputMode="numeric"
+              className={cx("champ w-[120px]", !remiseValide && "border-danger")}
+              placeholder="30"
+              value={String(s.remisePct ?? "")}
+              onChange={(e) => setS({ ...s, remisePct: e.target.value.replace(/\D/g, "") })}
+            />
+          </label>
+          <label className="flex flex-col gap-1 text-mention text-ink-muted">
+            Valable (jours après l&apos;achat)
+            <input
+              inputMode="numeric"
+              className={cx("champ w-[120px]", !remiseValide && "border-danger")}
+              placeholder="7"
+              value={String(s.remiseJours ?? "")}
+              onChange={(e) => setS({ ...s, remiseJours: e.target.value.replace(/\D/g, "") })}
+            />
+          </label>
+        </div>
+      </div>
       <div className="flex flex-wrap items-center gap-3">
         <Bouton
-          disabled={etat.enCours || !pixelValide}
-          onClick={() => enregistrer({ boutons: lignes(s.boutons), barre: String(s.barre).trim(), pixel: String(s.pixel).trim() })}
+          disabled={etat.enCours || !pixelValide || !remiseValide}
+          onClick={() => enregistrer({ boutons: lignes(s.boutons), barre: String(s.barre).trim(), pixel: String(s.pixel).trim(), ...(remise ? { remise } : {}) })}
         >
           <Save aria-hidden size={16} /> Enregistrer
         </Bouton>

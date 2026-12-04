@@ -5,9 +5,50 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { CheckCircle2, Clock, Download, FileText, MessageCircle, TriangleAlert } from "lucide-react";
+import { ArrowRight, Check, CheckCircle2, Clock, Download, FileText, Gift, MessageCircle, TriangleAlert } from "lucide-react";
 import { fcfa } from "@/lib/travel/paiement";
+import { dateCourte, garderAchatGuide, lireRemise, type RemiseGuide } from "@/lib/travel/remise-guide";
 import { CLE_ACHAT, achatPixel, type AchatEnCours } from "./Achat";
+
+/** 04/12 (Frank) : juste après l'achat, l'abonnement à prix réduit pour suivre son dossier dans l'application. */
+function OffreAbonnement({ remise }: { remise: RemiseGuide }) {
+  const meilleure = [...remise.formules].sort((a, b) => b.niveau - a.niveau)[0];
+  const lien = `/abonnement?guide=${remise.ref}&gj=${encodeURIComponent(remise.jeton)}`;
+  return (
+    <section className="flex flex-col gap-3 rounded-carte bg-[#011A14] p-5 text-white sm:p-6">
+      <p className="flex items-center gap-2 text-mention font-bold uppercase tracking-[0.16em] text-[#FFD400]">
+        <Gift aria-hidden size={16} /> Votre cadeau de lecteur · jusqu&apos;au {dateCourte(remise.jusquau)}
+      </p>
+      <h2 className="font-titre text-[22px] font-bold leading-snug">Le guide vous dit quoi faire. Smart TRAVEL vous aide à le faire, étape par étape.</h2>
+      <ul className="flex flex-col gap-2 text-[15px] text-white/90">
+        {[
+          "Votre dossier suivi pas à pas : chaque étape, dans le bon ordre",
+          "Les démarches de votre ville : adresses, prix, pièces à fournir",
+          "Un conseiller pour vos questions, à tout moment",
+        ].map((t) => (
+          <li key={t} className="flex items-start gap-2">
+            <Check aria-hidden size={17} className="mt-0.5 shrink-0 text-[#FFD400]" /> {t}
+          </li>
+        ))}
+      </ul>
+      {meilleure ? (
+        <p className="flex flex-wrap items-baseline gap-x-2">
+          <span className="text-[15px] text-white/80">{meilleure.nom} :</span>
+          <span className="font-titre text-[26px] font-bold text-[#FFD400]">{fcfa(meilleure.prixRemise)}</span>
+          <s className="text-[15px] text-white/60">{fcfa(meilleure.prix)}</s>
+          <span className="rounded-full bg-[#FFD400] px-2 py-0.5 text-mention font-bold text-[#011A14]">-{remise.pourcentage} %</span>
+        </p>
+      ) : null}
+      <Link
+        href={lien}
+        className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-champ bg-[#FFD400] px-5 text-[16px] font-bold text-[#011A14] hover:brightness-95"
+      >
+        Profiter de -{remise.pourcentage} % et suivre mon dossier <ArrowRight aria-hidden size={18} />
+      </Link>
+      <p className="text-mention text-white/60">Réduction valable une seule fois, réservée aux lecteurs du guide.</p>
+    </section>
+  );
+}
 
 type Reponse = {
   statut?: "en_cours" | "reussi" | "echoue";
@@ -30,6 +71,22 @@ export function Telechargement({ pixel }: { pixel?: string }) {
   const [achat, setAchat] = useState<{ ref: string; jeton: string } | null>(null);
   const [rep, setRep] = useState<Reponse | null>(null);
   const [introuvable, setIntrouvable] = useState(false);
+  const [remise, setRemise] = useState<RemiseGuide | null>(null);
+  const paye = rep?.statut === "reussi";
+
+  // Achat payé : la réduction sur l'abonnement (gardée aussi dans le téléphone pour après l'inscription).
+  useEffect(() => {
+    if (!achat || !paye) return;
+    let vivant = true;
+    void lireRemise(achat).then((r) => {
+      if (!vivant || !r) return;
+      garderAchatGuide(achat);
+      setRemise(r);
+    });
+    return () => {
+      vivant = false;
+    };
+  }, [achat, paye]);
 
   // La référence vient du lien (e-mail, fin de paiement), sinon du dernier achat lancé sur ce téléphone (retour d'un paiement par carte).
   useEffect(() => {
@@ -165,6 +222,7 @@ export function Telechargement({ pixel }: { pixel?: string }) {
         </div>
       )}
       <p className="text-mention text-ink-muted">Les boutons de téléchargement restent valables 24 heures ; après, rouvrez cette page depuis l&apos;e-mail.</p>
+      {remise ? <OffreAbonnement remise={remise} /> : null}
     </section>
   );
 }

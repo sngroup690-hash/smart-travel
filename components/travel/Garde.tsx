@@ -19,6 +19,7 @@ import { ActivationEspace } from "./tunnel/ActivationEspace";
 import { FenetreContact } from "./FicheContact";
 import { useSession } from "./Session";
 import { Embarquement } from "./vitrine/Embarquement";
+import { achatGuideConnu } from "@/lib/travel/remise-guide";
 
 export function BandeauEssai() {
   const s = useSession();
@@ -127,12 +128,15 @@ export function Garde({ children }: { children: React.ReactNode }) {
   const chemin = usePathname() ?? "";
   // 20/11 (Frank) : la page du lien touché sur Facebook passe avant le questionnaire (pour un compte connecté)
   const pageVoulue = !!s.userId && estPageVoulue(chemin);
-  const sansProjet = s.pret && s.compteVerifie && !s.profilEnLigne && !reponsesCompletes(s.reponses) && !pageVoulue;
+  // 04/12 (Frank) : l'acheteur d'un guide qui vient profiter de sa réduction va droit à l'abonnement (pas de questionnaire).
+  const [acheteurGuide, setAcheteurGuide] = useState(false);
+  useEffect(() => setAcheteurGuide(chemin.startsWith("/abonnement") && achatGuideConnu() !== null), [chemin]);
+  const sansProjet = s.pret && s.compteVerifie && !s.profilEnLigne && !reponsesCompletes(s.reponses) && !pageVoulue && !acheteurGuide;
 
   useEffect(() => {
     // Ni projet rempli, ni profil en ligne : on commence par le questionnaire.
-    if (sansProjet && !s.userId) routeur.replace("/bienvenue");
-  }, [sansProjet, s.userId, routeur]);
+    if (sansProjet && !s.userId && !(chemin.startsWith("/abonnement") && achatGuideConnu())) routeur.replace("/bienvenue");
+  }, [sansProjet, s.userId, routeur, chemin]);
 
   if (!s.pret || !s.compteVerifie) {
     return (
@@ -148,14 +152,18 @@ export function Garde({ children }: { children: React.ReactNode }) {
       <main className="mx-auto flex min-h-dvh w-full max-w-[480px] flex-col justify-center gap-5 px-4 py-10">
         <div className="flex flex-col items-center gap-3 text-center">
           <Logo taille={56} />
-          <h1 className="titre-lueur text-[24px]">Accédez à votre plan</h1>
-          <p className="text-petit text-ink-muted">Votre nom et votre numéro WhatsApp suffisent pour ouvrir votre espace {NOM}.</p>
+          <h1 className="titre-lueur text-[24px]">{acheteurGuide ? "Suivez votre dossier pas à pas" : "Accédez à votre plan"}</h1>
+          <p className="text-petit text-ink-muted">
+            {acheteurGuide
+              ? `Ouvrez votre espace ${NOM} avec votre nom et votre numéro WhatsApp : votre réduction de lecteur vous attend juste après.`
+              : `Votre nom et votre numéro WhatsApp suffisent pour ouvrir votre espace ${NOM}.`}
+          </p>
         </div>
         <Carte>
           {/* Frank (01/12/2026) : nouveau compte → page « activez votre espace voyage » (groupe WhatsApp). */}
           <EntreeRapide
             surEntree={(nouveau) => {
-              if (nouveau) routeur.push("/activer");
+              if (nouveau && !acheteurGuide) routeur.push("/activer");
             }}
           />
         </Carte>
