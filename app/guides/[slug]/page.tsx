@@ -29,6 +29,7 @@ import {
   type AvisClient,
   type GuideEbook,
 } from "@/lib/travel/guides-ebooks";
+import { DESCRIPTIONS_CHARIOW } from "@/lib/travel/guides-descriptions";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -152,6 +153,7 @@ export default async function PageGuide({ params }: Params) {
   const autres = GUIDES.filter((a) => a.slug !== slug);
   const avis = g.avis ?? [];
   const noteVisible = g.stats && g.stats.note >= 80;
+  const descChariow = DESCRIPTIONS_CHARIOW[g.slug];
 
   return (
     <div className="min-h-dvh pb-24 lg:pb-0">
@@ -255,6 +257,12 @@ export default async function PageGuide({ params }: Params) {
               </Reveler>
             ) : null}
 
+            {descChariow ? (
+              <Reveler className="mb-12">
+                <article className="description-chariow carte rounded-carte p-5 sm:p-8" dangerouslySetInnerHTML={{ __html: descChariow }} />
+              </Reveler>
+            ) : (
+            <>
             {/* Présentation de vente */}
             <Reveler className="mb-12">
               <article className="flex flex-col gap-4">
@@ -322,7 +330,11 @@ export default async function PageGuide({ params }: Params) {
               </section>
             </Reveler>
 
+            </>
+            )}
+
             {/* Garantie */}
+            {descChariow?.includes("Garantie") ? null : (
             <Reveler className="mb-12">
               <section className="flex flex-col items-start gap-4 rounded-carte border-2 border-dashed border-green-700/40 p-6 sm:flex-row sm:items-center">
                 <span className="grid size-14 shrink-0 place-items-center rounded-full bg-green-700/12">
@@ -336,6 +348,7 @@ export default async function PageGuide({ params }: Params) {
                 </div>
               </section>
             </Reveler>
+            )}
 
             {/* Questions */}
             <Reveler className="mb-12">
