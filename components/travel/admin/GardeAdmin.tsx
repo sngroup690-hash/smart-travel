@@ -9,7 +9,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { ArrowLeft, Banknote, Briefcase, Bus, Eye, EyeOff, Globe2, LayoutDashboard, Library, LogOut, Plane, ShieldCheck, SlidersHorizontal, Users } from "lucide-react";
+import { ArrowLeft, Banknote, BookOpen, Briefcase, Bus, Eye, EyeOff, Globe2, LayoutDashboard, Library, LogOut, Plane, ShieldCheck, SlidersHorizontal, Users } from "lucide-react";
 import { Bouton, Carte, cx } from "@/components/ui/base";
 import { messageAdmin } from "@/lib/travel/admin";
 import { Logo, NOM } from "../Coque";
@@ -23,6 +23,8 @@ const MENU = [
   { href: "/admin/paiements", nom: "Paiements", court: "Paiements", Icone: Banknote },
   { href: "/admin/reglages", nom: "Réglages", court: "Réglages", Icone: SlidersHorizontal },
   { href: "/admin/contenu", nom: "Contenu", court: "Contenu", Icone: Library },
+  // Guides PDF : prix, liens, boutons d'achat, pixel (04/12/2026).
+  { href: "/admin/guides", nom: "Guides PDF", court: "Guides", Icone: BookOpen },
   // Agences partenaires (session « agences », 16/11/2026).
   { href: "/admin/agences", nom: "Agences", court: "Agences", Icone: Plane },
   // Sans visa et transports (18/11/2026).

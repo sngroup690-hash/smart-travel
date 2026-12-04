@@ -4,7 +4,8 @@ import { BookOpen, ChevronRight, Globe, ShieldCheck, Sparkles } from "lucide-rea
 import { EnTetePublic, PiedPublic } from "@/components/travel/vitrine/Coque";
 import { Reveler } from "@/components/travel/vitrine/Animations";
 import { CouvertureLivre, DrapeauxGuide } from "@/components/travel/guides/CouvertureLivre";
-import { GUIDES, prixFormate } from "@/lib/travel/guides-ebooks";
+import { prixFormate } from "@/lib/travel/guides-ebooks";
+import { guidesDuSite } from "@/lib/travel/guides-reglages";
 
 export const metadata: Metadata = {
   title: "Guides Pratiques d'Immigration | Smart TRAVEL",
@@ -18,9 +19,12 @@ export const metadata: Metadata = {
   },
 };
 
-export default function PageGuides() {
-  const enAvant = GUIDES.filter((g) => g.enAvant);
-  const autres = GUIDES.filter((g) => !g.enAvant);
+export const revalidate = 60;
+
+export default async function PageGuides() {
+  const guides = (await guidesDuSite()).guides.filter((g) => !g.masque);
+  const enAvant = guides.filter((g) => g.enAvant);
+  const autres = guides.filter((g) => !g.enAvant);
 
   return (
     <div className="min-h-dvh">
@@ -58,7 +62,7 @@ export default function PageGuides() {
           <ul className="mt-2 flex flex-wrap gap-2">
             {[
               { Icone: ShieldCheck, texte: "Sources officielles vérifiées" },
-              { Icone: Globe, texte: `${GUIDES.length} guides disponibles` },
+              { Icone: Globe, texte: `${guides.length} guides disponibles` },
               { Icone: Sparkles, texte: "Paiement Mobile Money" },
             ].map(({ Icone, texte }) => (
               <li

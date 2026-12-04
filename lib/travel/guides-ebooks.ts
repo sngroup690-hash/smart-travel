@@ -240,6 +240,9 @@ export const GUIDES: GuideEbook[] = [
       { nom: "Klein Ralph M.", quand: "il y a 6 mois", texte: "Je suis très heureux d'avoir connu un tel ouvrage. Beaucoup d'ignorance, beaucoup de pertes en temps comme en argent. Un grand merci à l'équipe de rédaction, j'ai été parfaitement éclairé. Merci" },
       { nom: "Luciene O.", quand: "il y a 7 mois", texte: "Très satisfait du contenu du guide. Merci beaucoup." },
       { nom: "Justin D.", quand: "il y a 6 mois", texte: "C'est très édifiant." },
+      { nom: "Aristide A.", quand: "il y a 5 mois", texte: "J'avoue que je ne faisais pas confiance à la pub, mais je me suis lancé pour voir le résultat et au final j'ai été très ému de la spontanéité et de la promptitude dans le traitement de l'achat du livre. Merci pour la confiance." },
+      { nom: "Yawovi A.", quand: "il y a 5 mois", texte: "Je suis satisfait. Merci, tous les détails y sont." },
+      { nom: "Giselle N.", quand: "il y a 6 mois", texte: "Satisfaite." },
     ],
     fichiers: [
       FICHIER_VISA_REUSSI,

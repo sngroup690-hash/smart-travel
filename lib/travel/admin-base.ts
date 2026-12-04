@@ -105,3 +105,8 @@ export async function lireTousLesPaiements(f: FiltresPaiements): Promise<ListePa
 /** Donne l'accès sans paiement au compte de cet e-mail (niveau 1 = Essentiel, 2 = Complet). */
 export const donnerAcces = (email: string, niveau: number, jours: number) =>
   appeler<{ formule: string; niveau: number; jours: number; fin: string | null; complet_fin: string | null; profil: boolean }>("tv_admin_acces_donner", { p_email: email, p_niveau: niveau, p_jours: jours });
+
+// Guides PDF (Admin → Guides) : champs remplis par l'admin, par guide et pour toutes les pages (« _commun »).
+export const lireGuidesAdmin = () => appeler<Record<string, Record<string, unknown>>>("tv_admin_guides");
+export const modifierGuideAdmin = (slug: string, donnees: Record<string, unknown>) =>
+  appeler<Record<string, unknown>>("tv_admin_guide_modifier", { p_slug: slug, p_donnees: donnees });

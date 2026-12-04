@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
@@ -6,36 +7,36 @@ import {
   BadgeCheck,
   CheckCircle2,
   ChevronRight,
+  Clock,
   Download,
   FileText,
   Gift,
+  Globe2,
   Lock,
   MessageCircle,
   Share2,
   ShieldCheck,
-  Sparkles,
   ThumbsUp,
   Users,
 } from "lucide-react";
 import { EnTetePublic, PiedPublic } from "@/components/travel/vitrine/Coque";
 import { Reveler } from "@/components/travel/vitrine/Animations";
 import { CouvertureLivre, DrapeauxGuide } from "@/components/travel/guides/CouvertureLivre";
-import {
-  BOUTIQUE_STATS,
-  GUIDES,
-  WHATSAPP_SUPPORT,
-  prixFormate,
-  trouverGuide,
-  type AvisClient,
-  type GuideEbook,
-} from "@/lib/travel/guides-ebooks";
+import { BarreAchat, BoutonAchat, VueGuide } from "@/components/travel/guides/Achat";
+import { PHOTOS_DESCRIPTION, couperHtml, partiesEcrites } from "@/components/travel/guides/Description";
+import { GUIDES, WHATSAPP_SUPPORT, prixFormate, type AvisClient } from "@/lib/travel/guides-ebooks";
+import { BARRE_DEFAUT, BOUTONS_DEFAUT, guidesDuSite, type GuideAffiche } from "@/lib/travel/guides-reglages";
 import { DESCRIPTIONS_CHARIOW } from "@/lib/travel/guides-descriptions";
 
 type Params = { params: Promise<{ slug: string }> };
 
+// Les prix, liens et textes des boutons viennent de l'admin : la page se refait au plus toutes les minutes.
+export const revalidate = 60;
+
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
-  const g = trouverGuide(slug);
+  const { guides } = await guidesDuSite();
+  const g = guides.find((x) => x.slug === slug);
   if (!g) return {};
   return {
     title: `${g.titre} | Smart TRAVEL Guide`,
@@ -55,6 +56,9 @@ export function generateStaticParams() {
 }
 
 const MOYENS_PAIEMENT = ["MTN MoMo", "Orange Money", "Moov Money", "Wave", "Carte bancaire"];
+const ID_CARTE = "carte-achat-bureau";
+
+type InfosPixel = { pixel?: string; slug: string; titre: string; prix: number };
 
 function initiales(nom: string) {
   return nom
@@ -65,13 +69,17 @@ function initiales(nom: string) {
     .toUpperCase();
 }
 
-function totalPages(g: GuideEbook) {
+function totalPages(g: GuideAffiche) {
   return (g.fichiers ?? []).reduce((s, f) => s + f.pages, 0);
+}
+
+function remise(g: GuideAffiche) {
+  return g.prixBarre && g.prixBarre > g.prix ? Math.round((1 - g.prix / g.prixBarre) * 100) : 0;
 }
 
 function CarteAvis({ a }: { a: AvisClient }) {
   return (
-    <figure className="flex w-[300px] shrink-0 flex-col gap-3 rounded-carte border border-line bg-[var(--carte-haut)] p-5 sm:w-[340px]">
+    <figure className="flex w-[280px] shrink-0 flex-col gap-3 rounded-carte border border-line bg-[var(--carte-haut)] p-5 sm:w-[340px]">
       <figcaption className="flex items-center gap-2.5">
         <span className="grid size-9 place-items-center rounded-full bg-green-700/15 text-mention font-bold text-green-700">
           {initiales(a.nom)}
@@ -90,7 +98,31 @@ function CarteAvis({ a }: { a: AvisClient }) {
   );
 }
 
-function CarteAchat({ g }: { g: GuideEbook }) {
+function Prix({ g, grand = false }: { g: GuideAffiche; grand?: boolean }) {
+  const r = remise(g);
+  return (
+    <div className="flex flex-col items-center gap-1.5">
+      {g.promo ? (
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFD400] px-3 py-1 text-mention font-bold text-[#011A14]">
+          <Clock aria-hidden size={13} /> {g.promo}
+        </span>
+      ) : null}
+      <p className="flex flex-wrap items-baseline justify-center gap-x-3">
+        <span className={grand ? "font-titre text-[34px] leading-none font-bold text-ink" : "font-titre text-[28px] leading-none font-bold text-ink"}>
+          {prixFormate(g.prix)}
+        </span>
+        {r > 0 ? (
+          <>
+            <s className="text-petit text-ink-muted">{prixFormate(g.prixBarre!)}</s>
+            <span className="rounded-full bg-[#e5484d]/12 px-2 py-0.5 text-mention font-bold text-[#e5484d]">-{r} %</span>
+          </>
+        ) : null}
+      </p>
+    </div>
+  );
+}
+
+function CarteAchat({ g, bouton, pixel }: { g: GuideAffiche; bouton: string; pixel: InfosPixel }) {
   const partage = `https://wa.me/?text=${encodeURIComponent(`${g.titre} : https://travel.smartbookcm.com/guides/${g.slug}`)}`;
   const aide = `https://wa.me/${WHATSAPP_SUPPORT}?text=${encodeURIComponent(`Bonjour, j'ai une question sur le guide « ${g.titre} ».`)}`;
   return (
@@ -100,27 +132,22 @@ function CarteAchat({ g }: { g: GuideEbook }) {
         style={{ background: "radial-gradient(90% 80% at 50% 20%, #0B3D2E 0%, #011A14 75%)" }}
       >
         <CouvertureLivre guide={g} priorite className="max-w-[230px]" />
+        {g.badge ? (
+          <span className="absolute top-3 left-3 rounded-full bg-[#FFD400] px-3 py-1 text-mention font-bold text-[#011A14]">{g.badge}</span>
+        ) : null}
       </div>
       <div className="flex flex-col gap-4 p-5">
         {g.fichiers ? (
-          <p className="flex items-center gap-2 text-mention text-ink-muted">
+          <p className="flex items-center justify-center gap-2 text-mention text-ink-muted">
             <FileText aria-hidden size={14} className="text-green-700" />
             {g.fichiers.length} fichiers PDF · {totalPages(g)} pages au total
           </p>
         ) : null}
-        <p className="text-center font-titre text-[34px] leading-none font-bold text-ink">{prixFormate(g.prix)}</p>
-        <a
-          href={g.lienAchat}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="bouton-vert bouton-brille relative inline-flex min-h-[54px] items-center justify-center gap-2 overflow-hidden rounded-champ px-6 text-[17px] font-bold"
-        >
-          <Download aria-hidden size={18} />
-          Télécharger maintenant
-        </a>
-        <p className="flex items-center justify-center gap-1.5 text-mention text-ink-muted">
+        <Prix g={g} grand />
+        <BoutonAchat href={g.lienAchat} texte={bouton} pixel={pixel} />
+        <p className="flex items-center justify-center gap-1.5 text-center text-mention text-ink-muted">
           <Lock aria-hidden size={13} />
-          Paiement sécurisé · fichiers reçus tout de suite par email
+          Paiement sécurisé · guide reçu tout de suite par email
         </p>
         <div>
           <p className="mb-2 text-center text-mention text-ink-muted">Moyens de paiement</p>
@@ -145,18 +172,50 @@ function CarteAchat({ g }: { g: GuideEbook }) {
   );
 }
 
+/** Bouton d'achat glissé entre deux parties de la description. */
+function AppelAchat({ g, texte, pixel, phrase }: { g: GuideAffiche; texte: string; pixel: InfosPixel; phrase: string }) {
+  return (
+    <div className="appel-achat not-prose flex flex-col items-center gap-3 rounded-carte border border-[#FFD400]/45 bg-[#FFD400]/8 px-4 py-5 text-center sm:px-6">
+      <p className="text-petit font-semibold text-ink">{phrase}</p>
+      <Prix g={g} />
+      <BoutonAchat href={g.lienAchat} texte={texte} pixel={pixel} className="w-full max-w-[360px]" />
+      <p className="flex items-center gap-1.5 text-mention text-ink-muted">
+        <Download aria-hidden size={13} /> Téléchargement immédiat · Mobile Money ou carte
+      </p>
+    </div>
+  );
+}
+
+const PHRASES_APPEL = [
+  "Prêt à faire vos démarches vous-même, sans agence ?",
+  "Tout est expliqué pas à pas, il ne reste qu'à commencer.",
+  "Le prix d'un guide, au lieu des frais d'une agence.",
+  "Recevez le guide maintenant et avancez dès ce soir.",
+];
+
 export default async function PageGuide({ params }: Params) {
   const { slug } = await params;
-  const g = trouverGuide(slug);
+  const { guides, communs } = await guidesDuSite();
+  const g = guides.find((x) => x.slug === slug);
   if (!g) notFound();
 
-  const autres = GUIDES.filter((a) => a.slug !== slug);
+  const boutons = g.boutons ?? communs.boutons ?? BOUTONS_DEFAUT;
+  const bouton = (i: number) => boutons[i % boutons.length];
+  const pixel: InfosPixel = { pixel: communs.pixel, slug: g.slug, titre: g.titre, prix: g.prix };
+
+  const autres = guides.filter((a) => a.slug !== slug && !a.masque);
   const avis = g.avis ?? [];
   const noteVisible = g.stats && g.stats.note >= 80;
   const descChariow = DESCRIPTIONS_CHARIOW[g.slug];
+  const parties: { html?: string; noeud?: ReactNode }[] = descChariow
+    ? couperHtml(descChariow, 3).map((html) => ({ html }))
+    : partiesEcrites(g).map((noeud) => ({ noeud }));
+  const creditPhotos = PHOTOS_DESCRIPTION[g.slug]?.credit;
 
   return (
-    <div className="min-h-dvh pb-24 lg:pb-0">
+    <div className="min-h-dvh pb-28">
+      <VueGuide {...pixel} />
+
       {/* ═══ Bandeau sombre (comme Chariow) ═══ */}
       <header className="relative isolate overflow-hidden bg-[#011A14] text-[#ffffff]">
         <div
@@ -166,9 +225,9 @@ export default async function PageGuide({ params }: Params) {
         />
         <div aria-hidden className="absolute inset-0" style={{ background: "linear-gradient(180deg, rgb(1 26 20 / 0.55), rgb(1 26 20 / 0.92))" }} />
         <EnTetePublic surPhoto />
-        <div className="relative mx-auto w-full max-w-[1180px] px-4 pt-4 pb-10 lg:pb-14">
+        <div className="relative mx-auto w-full max-w-[1180px] px-4 pt-4 pb-8 lg:pb-14">
           <div className="lg:max-w-[calc(100%-400px)]">
-            <Link href="/guides" className="entree-1 mb-5 inline-flex min-h-[44px] items-center gap-1.5 text-petit text-[rgba(255,255,255,0.75)] hover:text-[#ffffff]">
+            <Link href="/guides" className="entree-1 mb-4 inline-flex min-h-[44px] items-center gap-1.5 text-petit text-[rgba(255,255,255,0.75)] hover:text-[#ffffff]">
               <ArrowLeft aria-hidden size={16} /> Tous les guides
             </Link>
             <p className="entree-1 mb-3 flex flex-wrap items-center gap-2 text-petit font-semibold tracking-wide text-[#FFD400] uppercase">
@@ -176,7 +235,8 @@ export default async function PageGuide({ params }: Params) {
               {g.sousTitre}
               {g.badge ? <span className="rounded-full bg-[#FFD400] px-2.5 py-0.5 text-mention text-[#011A14] normal-case">{g.badge}</span> : null}
             </p>
-            <h1 className="entree-2 font-titre text-[28px] leading-[1.12] font-bold sm:text-[40px]">{g.titre}</h1>
+            <h1 className="entree-2 font-titre text-[26px] leading-[1.15] font-bold sm:text-[40px]">{g.titre}</h1>
+            <p className="entree-3 mt-3 max-w-[60ch] text-[15.5px] leading-relaxed text-[rgba(255,255,255,0.8)]">{g.description}</p>
             <ul className="entree-3 mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-petit text-[rgba(255,255,255,0.85)]">
               {noteVisible ? (
                 <li className="flex items-center gap-1.5">
@@ -206,17 +266,21 @@ export default async function PageGuide({ params }: Params) {
       <div className="mx-auto w-full max-w-[1180px] px-4">
         <div className="flex flex-col gap-10 lg:flex-row lg:items-start lg:gap-10">
           {/* ═══ Colonne principale ═══ */}
-          <main className="min-w-0 flex-1 pt-8 lg:pt-10">
+          <main className="min-w-0 flex-1 pt-6 lg:pt-10">
             {/* Carte d'achat sur téléphone */}
             <div className="entree-4 mx-auto mb-10 max-w-[420px] lg:hidden">
-              <CarteAchat g={g} />
+              <CarteAchat g={g} bouton={bouton(0)} pixel={pixel} />
             </div>
 
             {/* Avis qui défilent */}
             {avis.length > 0 ? (
               <section aria-label="Avis des acheteurs" className="defile relative -mx-4 mb-12 overflow-hidden px-4 lg:mx-0 lg:px-0">
-                <div aria-hidden className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 bg-gradient-to-r from-[var(--bg)] to-transparent" />
-                <div aria-hidden className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 bg-gradient-to-l from-[var(--bg)] to-transparent" />
+                <h2 className="mb-4 flex items-center gap-2 font-titre text-[22px] font-bold text-ink">
+                  Avis ({avis.length})
+                  {noteVisible ? <span className="text-petit font-semibold text-green-700">· {g.stats!.note} % satisfaits</span> : null}
+                </h2>
+                <div aria-hidden className="pointer-events-none absolute bottom-0 left-0 top-12 z-10 w-10 bg-gradient-to-r from-[var(--bg)] to-transparent" />
+                <div aria-hidden className="pointer-events-none absolute right-0 bottom-0 top-12 z-10 w-10 bg-gradient-to-l from-[var(--bg)] to-transparent" />
                 <div className="defile-piste py-1">
                   {[...avis, ...avis].map((a, i) => (
                     <CarteAvis key={i} a={a} />
@@ -231,7 +295,7 @@ export default async function PageGuide({ params }: Params) {
                 <section>
                   <h2 className="mb-3 font-titre text-[24px] font-bold text-ink">Fichiers ({g.fichiers.length})</h2>
                   <p className="mb-4 flex items-center gap-2 rounded-champ border border-[#FFD400]/40 bg-[#FFD400]/10 px-4 py-2.5 text-mention text-ink">
-                    <Gift aria-hidden size={15} className="text-[#b38f00]" />
+                    <Gift aria-hidden size={15} className="shrink-0 text-[#b38f00]" />
                     Tous ces fichiers sont inclus dans votre achat, sans supplément.
                   </p>
                   <ul className="flex flex-col gap-2.5">
@@ -242,7 +306,7 @@ export default async function PageGuide({ params }: Params) {
                       >
                         <span className="grid size-11 shrink-0 place-items-center rounded-lg bg-[#e5484d]/12 text-mention font-extrabold text-[#e5484d]">PDF</span>
                         <span className="min-w-0 flex-1">
-                          <span className="block truncate font-semibold text-ink">{f.nom}</span>
+                          <span className="block font-semibold leading-snug text-ink sm:truncate">{f.nom}</span>
                           <span className="text-mention text-ink-muted">
                             {f.taille} · {f.pages} pages
                           </span>
@@ -257,97 +321,36 @@ export default async function PageGuide({ params }: Params) {
               </Reveler>
             ) : null}
 
-            {descChariow ? (
-              <Reveler className="mb-12">
-                <article className="description-chariow carte rounded-carte p-5 sm:p-8" dangerouslySetInnerHTML={{ __html: descChariow }} />
-              </Reveler>
-            ) : (
-            <>
-            {/* Présentation de vente */}
+            {/* Description (façon Chariow) avec des boutons d'achat entre les parties */}
             <Reveler className="mb-12">
-              <article className="flex flex-col gap-4">
-                <h2 className="font-titre text-[26px] leading-tight font-bold text-ink sm:text-[30px]">{g.accroche[0]}</h2>
-                {g.accroche.slice(1).map((p) => (
-                  <p key={p} className="text-[16.5px] leading-[1.75] text-ink-muted">
-                    {p}
-                  </p>
+              <article className="description-chariow carte rounded-carte p-5 sm:p-8">
+                <h2 className="!mt-0 mb-4 !border-0 !p-0 text-[13px] font-semibold tracking-widest text-ink-muted uppercase">Description</h2>
+                {parties.map((p, i) => (
+                  <div key={i}>
+                    {p.html ? <div className="partie" dangerouslySetInnerHTML={{ __html: p.html }} /> : <div className="partie">{p.noeud}</div>}
+                    {i < parties.length - 1 ? (
+                      <AppelAchat g={g} texte={bouton(i + 1)} pixel={pixel} phrase={PHRASES_APPEL[i % PHRASES_APPEL.length]} />
+                    ) : null}
+                  </div>
                 ))}
               </article>
             </Reveler>
 
-            <Reveler className="mb-12">
-              <section className="carte-phare rounded-carte p-6 sm:p-8">
-                <h2 className="mb-5 flex items-center gap-2.5 font-titre text-[22px] font-bold text-ink">
-                  <Sparkles aria-hidden size={22} className="text-[#d4a800]" />
-                  Pourquoi ce guide va vous faire gagner du temps et de l&apos;argent
-                </h2>
-                <ul className="flex flex-col gap-3">
-                  {g.pourquoi.map((p) => (
-                    <li key={p} className="flex items-start gap-3 text-[16px] leading-relaxed text-ink">
-                      <CheckCircle2 aria-hidden size={20} className="mt-0.5 shrink-0 text-green-700" />
-                      {p}
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            </Reveler>
-
-            {g.imaginez ? (
+            {/* Garantie */}
+            {descChariow?.includes("Garantie") ? null : (
               <Reveler className="mb-12">
-                <section className="relative overflow-hidden rounded-carte bg-[#011A14] p-7 text-[#ffffff] sm:p-9">
-                  <div
-                    aria-hidden
-                    className="absolute inset-0 opacity-30"
-                    style={{ backgroundImage: `url(${g.image})`, backgroundSize: "cover", backgroundPosition: "center" }}
-                  />
-                  <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-[#011A14] via-[#011A14]/90 to-[#011A14]/50" />
-                  <div className="relative flex flex-col gap-3">
-                    <h2 className="font-titre text-[24px] font-bold text-[#FFD400]">Imaginez un instant…</h2>
-                    {g.imaginez.map((p) => (
-                      <p key={p} className="text-[17px] leading-relaxed text-[rgba(255,255,255,0.9)]">
-                        {p}
-                      </p>
-                    ))}
+                <section className="flex flex-col items-start gap-4 rounded-carte border-2 border-dashed border-green-700/40 p-6 sm:flex-row sm:items-center">
+                  <span className="grid size-14 shrink-0 place-items-center rounded-full bg-green-700/12">
+                    <ShieldCheck aria-hidden size={28} className="text-green-700" />
+                  </span>
+                  <div>
+                    <h2 className="font-titre text-[20px] font-bold text-ink">Garantie satisfait ou remboursé</h2>
+                    <p className="mt-1 text-petit leading-relaxed text-ink-muted">
+                      Vous n&apos;avez rien à perdre : si ce guide ne vous apporte pas de valeur, vous pouvez demander un remboursement sous 7 jours.
+                    </p>
                   </div>
                 </section>
               </Reveler>
-            ) : null}
-
-            {/* Sommaire */}
-            <Reveler className="mb-12">
-              <section>
-                <h2 className="mb-5 font-titre text-[24px] font-bold text-ink">{g.sommaireTitre}</h2>
-                <ol className="grid gap-2.5 sm:grid-cols-2">
-                  {g.sommaire.map((s, i) => (
-                    <li key={s} className="carte flex items-start gap-3 rounded-carte p-4 transition-colors hover:border-green-700/40">
-                      <span className="grid size-8 shrink-0 place-items-center rounded-full bg-green-700 font-titre text-mention font-bold text-on-green">
-                        {i + 1}
-                      </span>
-                      <span className="pt-1 text-[15px] leading-snug text-ink">{s}</span>
-                    </li>
-                  ))}
-                </ol>
-              </section>
-            </Reveler>
-
-            </>
-            )}
-
-            {/* Garantie */}
-            {descChariow?.includes("Garantie") ? null : (
-            <Reveler className="mb-12">
-              <section className="flex flex-col items-start gap-4 rounded-carte border-2 border-dashed border-green-700/40 p-6 sm:flex-row sm:items-center">
-                <span className="grid size-14 shrink-0 place-items-center rounded-full bg-green-700/12">
-                  <ShieldCheck aria-hidden size={28} className="text-green-700" />
-                </span>
-                <div>
-                  <h2 className="font-titre text-[20px] font-bold text-ink">Garantie satisfait ou remboursé</h2>
-                  <p className="mt-1 text-petit leading-relaxed text-ink-muted">
-                    Vous n&apos;avez rien à perdre : si ce guide ne vous apporte pas de valeur, vous pouvez demander un remboursement sous 7 jours.
-                  </p>
-                </div>
-              </section>
-            </Reveler>
             )}
 
             {/* Questions */}
@@ -368,76 +371,103 @@ export default async function PageGuide({ params }: Params) {
               </section>
             </Reveler>
 
+            {/* Dernier appel */}
+            <Reveler className="mb-12">
+              <section className="relative overflow-hidden rounded-carte bg-[#011A14] p-6 text-center text-[#ffffff] sm:p-9">
+                <div
+                  aria-hidden
+                  className="absolute inset-0 opacity-25"
+                  style={{ backgroundImage: `url(${g.image})`, backgroundSize: "cover", backgroundPosition: "center" }}
+                />
+                <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-[#011A14]/70 to-[#011A14]" />
+                <div className="relative flex flex-col items-center gap-4">
+                  <h2 className="max-w-[24ch] font-titre text-[24px] leading-tight font-bold sm:text-[30px]">
+                    Votre projet commence <span className="text-[#FFD400]">aujourd&apos;hui</span>
+                  </h2>
+                  <p className="max-w-[48ch] text-[15.5px] text-[rgba(255,255,255,0.8)]">
+                    Le guide arrive tout de suite par email. Lisez-le ce soir, faites le premier pas demain.
+                  </p>
+                  <p className="font-titre text-[30px] font-bold">{prixFormate(g.prix)}</p>
+                  <BoutonAchat href={g.lienAchat} texte={bouton(boutons.length - 1)} pixel={pixel} className="w-full max-w-[380px]" />
+                </div>
+              </section>
+            </Reveler>
+
             {/* À propos */}
             <Reveler className="mb-12">
               <section className="carte rounded-carte p-6">
-                <h2 className="mb-1 font-titre text-[20px] font-bold text-ink">À propos de Smart Life</h2>
-                <p className="mb-4 text-petit text-ink-muted">La boutique de guides pratiques de Frank Simo, qui vend aussi ce guide.</p>
+                <h2 className="mb-2 font-titre text-[20px] font-bold text-ink">À propos de Smart Travel</h2>
+                <p className="mb-4 text-petit leading-relaxed text-ink-muted">
+                  Smart Travel aide les Africains francophones à partir étudier, travailler ou s&apos;installer à l&apos;étranger, sans
+                  agence : parcours pas à pas, offres d&apos;emploi avec visa, bourses et guides pratiques, avec les sources officielles.
+                </p>
                 <ul className="grid grid-cols-3 gap-3 text-center">
                   {[
-                    [`${BOUTIQUE_STATS.clients.toLocaleString("fr-FR")}+`, "clients"],
-                    [`${BOUTIQUE_STATS.avisPositifs} %`, "avis positifs"],
-                    [`${BOUTIQUE_STATS.avis}+`, "avis au total"],
-                  ].map(([v, l]) => (
-                    <li key={l} className="rounded-champ bg-green-700/8 p-3">
-                      <span className="block font-titre text-[20px] font-bold text-green-700 sm:text-[24px]">{v}</span>
+                    { Icone: Globe2, v: `${GUIDES.length}`, l: "guides pratiques" },
+                    { Icone: ShieldCheck, v: "100 %", l: "sources officielles" },
+                    { Icone: MessageCircle, v: "WhatsApp", l: "aide en français" },
+                  ].map(({ Icone, v, l }) => (
+                    <li key={l} className="flex flex-col items-center gap-1 rounded-champ bg-green-700/8 p-3">
+                      <Icone aria-hidden size={18} className="text-green-700" />
+                      <span className="font-titre text-[18px] font-bold text-green-700 sm:text-[22px]">{v}</span>
                       <span className="text-mention text-ink-muted">{l}</span>
                     </li>
                   ))}
                 </ul>
-                <p className="mt-4 text-mention text-ink-muted">{g.credit}</p>
+                <Link href="/" className="mt-4 inline-flex min-h-[44px] items-center gap-1 text-petit font-semibold text-green-700 hover:underline">
+                  Découvrir Smart Travel <ChevronRight aria-hidden size={16} />
+                </Link>
+                <p className="mt-2 text-mention text-ink-muted">
+                  {g.credit}
+                  {creditPhotos ? ` · ${creditPhotos}` : ""}
+                </p>
               </section>
             </Reveler>
           </main>
 
           {/* ═══ Carte d'achat collante (ordinateur), posée sur le bandeau ═══ */}
-          <aside className="entree-4 hidden w-[360px] shrink-0 lg:sticky lg:top-4 lg:-mt-[230px] lg:block">
-            <CarteAchat g={g} />
+          <aside id={ID_CARTE} className="entree-4 hidden w-[360px] shrink-0 lg:sticky lg:top-4 lg:-mt-[230px] lg:block">
+            <CarteAchat g={g} bouton={bouton(0)} pixel={pixel} />
           </aside>
         </div>
 
         {/* Autres guides */}
-        <Reveler className="mt-4">
-          <section>
-            <h2 className="mb-6 font-titre text-[24px] font-bold text-ink">Autres guides</h2>
-            <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
-              {autres.map((a) => (
-                <li key={a.slug}>
-                  <Link href={`/guides/${a.slug}`} className="group flex h-full flex-col gap-3 rounded-carte p-2 transition-colors hover:bg-[var(--carte-haut)]">
-                    <div className="rounded-carte px-4 pt-4 pb-1" style={{ background: "radial-gradient(90% 80% at 50% 20%, #0B3D2E, #011A14 80%)" }}>
-                      <CouvertureLivre guide={a} anime={false} />
-                    </div>
-                    <span className="line-clamp-2 text-petit leading-snug font-semibold text-ink group-hover:text-green-700">{a.titre}</span>
-                    <span className="mt-auto font-titre text-[16px] font-bold text-green-700">{prixFormate(a.prix)}</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
-        </Reveler>
+        {autres.length ? (
+          <Reveler className="mt-4">
+            <section>
+              <h2 className="mb-6 font-titre text-[24px] font-bold text-ink">Autres guides</h2>
+              <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+                {autres.map((a) => (
+                  <li key={a.slug}>
+                    <Link href={`/guides/${a.slug}`} className="group flex h-full flex-col gap-3 rounded-carte p-2 transition-colors hover:bg-[var(--carte-haut)]">
+                      <div className="rounded-carte px-4 pt-4 pb-1" style={{ background: "radial-gradient(90% 80% at 50% 20%, #0B3D2E, #011A14 80%)" }}>
+                        <CouvertureLivre guide={a} anime={false} />
+                      </div>
+                      <span className="line-clamp-2 text-petit leading-snug font-semibold text-ink group-hover:text-green-700">{a.titre}</span>
+                      <span className="mt-auto font-titre text-[16px] font-bold text-green-700">{prixFormate(a.prix)}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          </Reveler>
+        ) : null}
 
         <Reveler className="mt-14 pb-10">
           <PiedPublic />
         </Reveler>
       </div>
 
-      {/* Barre d'achat fixe sur téléphone */}
-      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-[var(--bg)]/95 px-4 py-3 pb-safe backdrop-blur lg:hidden">
-        <div className="mx-auto flex max-w-[640px] items-center gap-3">
-          <div className="min-w-0 flex-1">
-            <p className="truncate text-mention text-ink-muted">{g.sousTitre}</p>
-            <p className="font-titre text-[20px] leading-tight font-bold text-ink">{prixFormate(g.prix)}</p>
-          </div>
-          <a
-            href={g.lienAchat}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="bouton-vert inline-flex min-h-[50px] items-center gap-2 rounded-champ px-5 font-bold"
-          >
-            <Download aria-hidden size={17} /> Télécharger
-          </a>
-        </div>
-      </div>
+      {/* Barre d'achat toujours visible (téléphone : tout le temps ; ordinateur : quand la carte de droite n'est plus à l'écran) */}
+      <BarreAchat
+        href={g.lienAchat}
+        texte={communs.barre ?? BARRE_DEFAUT}
+        pixel={pixel}
+        sousTitre={g.sousTitre}
+        prix={prixFormate(g.prix)}
+        prixBarre={remise(g) > 0 ? prixFormate(g.prixBarre!) : undefined}
+        idCarte={ID_CARTE}
+      />
     </div>
   );
 }

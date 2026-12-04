@@ -564,7 +564,14 @@ html[data-langue="en"]:not([data-traduit]) body {
 
 /* Description recopiée de Chariow : même mise en forme (gros titres, emojis, ✅), en plus soigné. */
 .description-chariow { color: var(--ink); font-size: 16.5px; line-height: 1.7; }
-.description-chariow > * + * { margin-top: 0.55em; }
+.description-chariow > * + *, .description-chariow .partie > * + * { margin-top: 0.55em; }
+.description-chariow .partie > h1:first-child, .description-chariow .partie > h2:first-child { margin-top: 0; }
+.description-chariow .appel-achat { margin: 1.8em 0; }
+@media (max-width: 640px) {
+  .description-chariow { font-size: 16px; }
+  .description-chariow h3:hover { transform: none; }
+  .description-chariow img { border-radius: 12px; margin: 1.1em auto; }
+}
 .description-chariow p:has(> br:only-child) { height: 0.35em; margin: 0; }
 .description-chariow h1 {
   font-family: var(--font-titre, inherit);
