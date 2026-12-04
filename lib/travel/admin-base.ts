@@ -110,3 +110,26 @@ export const donnerAcces = (email: string, niveau: number, jours: number) =>
 export const lireGuidesAdmin = () => appeler<Record<string, Record<string, unknown>>>("tv_admin_guides");
 export const modifierGuideAdmin = (slug: string, donnees: Record<string, unknown>) =>
   appeler<Record<string, unknown>>("tv_admin_guide_modifier", { p_slug: slug, p_donnees: donnees });
+
+// Ventes des guides PDF (achats sur Smart TRAVEL) et PDF du coffre privé « travel-guides » (dépôt par l'admin).
+export type VenteGuide = { id: string; slug: string; titre: string; email: string; nom: string; telephone: string | null; operateur: string | null;
+  montant_fcfa: number; statut: "en_cours" | "reussi" | "echoue"; cree_le: string; paye_le: string | null; email_envoye_le: string | null };
+export const lireVentesGuides = () => appeler<{ ventes: VenteGuide[]; total_fcfa: number; nombre: number }>("tv_admin_guides_ventes");
+const COFFRE_GUIDES = "travel-guides";
+export async function listerPdfGuide(slug: string) {
+  const base = await supabase();
+  const { data, error } = await base.storage.from(COFFRE_GUIDES).list(slug, { limit: 50, sortBy: { column: "name", order: "asc" } });
+  if (error) throw error;
+  return (data ?? []).filter((f) => f.id && /\.pdf$/i.test(f.name)).map((f) => ({ nom: f.name, taille: Number(f.metadata?.size) || 0 }));
+}
+export async function deposerPdfGuide(slug: string, fichier: File) {
+  const base = await supabase();
+  const nom = fichier.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^\w.-]+/g, "-").replace(/-+/g, "-").slice(-120) || "guide.pdf";
+  const { error } = await base.storage.from(COFFRE_GUIDES).upload(`${slug}/${nom}`, fichier, { contentType: "application/pdf", upsert: true });
+  if (error) throw error;
+}
+export async function retirerPdfGuide(slug: string, nom: string) {
+  const base = await supabase();
+  const { error } = await base.storage.from(COFFRE_GUIDES).remove([`${slug}/${nom}`]);
+  if (error) throw error;
+}

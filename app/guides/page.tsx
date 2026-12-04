@@ -6,6 +6,7 @@ import { Reveler } from "@/components/travel/vitrine/Animations";
 import { CouvertureLivre, DrapeauxGuide } from "@/components/travel/guides/CouvertureLivre";
 import { prixFormate } from "@/lib/travel/guides-ebooks";
 import { guidesDuSite } from "@/lib/travel/guides-reglages";
+import { VueGuide } from "@/components/travel/guides/Achat";
 
 export const metadata: Metadata = {
   title: "Guides Pratiques d'Immigration | Smart TRAVEL",
@@ -22,12 +23,14 @@ export const metadata: Metadata = {
 export const revalidate = 60;
 
 export default async function PageGuides() {
-  const guides = (await guidesDuSite()).guides.filter((g) => !g.masque);
+  const { guides: tous, communs } = await guidesDuSite();
+  const guides = tous.filter((g) => !g.masque);
   const enAvant = guides.filter((g) => g.enAvant);
   const autres = guides.filter((g) => !g.enAvant);
 
   return (
     <div className="min-h-dvh">
+      <VueGuide pixel={communs.pixel} />
       {/* En-tête avec fond */}
       <header className="relative isolate flex min-h-[52svh] flex-col overflow-hidden">
         <div

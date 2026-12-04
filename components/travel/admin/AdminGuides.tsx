@@ -1,12 +1,13 @@
 "use client";
 
-// Admin → Guides : prix, liens d'achat, textes des boutons, promotion et pixel des guides PDF (page /guides).
+// Admin → Guides : prix, textes des boutons, promotion, fichiers PDF, pixel et ventes des guides PDF (page /guides).
+// Les guides se vendent sur Smart TRAVEL (Mobile Money ou carte) : le relais relit le prix et envoie les PDF déposés ici.
 // Une case laissée vide reprend le texte par défaut du site. Tout est revérifié par la base (tv_admin_guide_modifier).
 
 import { useState } from "react";
-import { BookOpen, CheckCircle2, ExternalLink, EyeOff, RotateCcw, Save } from "lucide-react";
+import { BookOpen, CheckCircle2, ExternalLink, EyeOff, FileText, RotateCcw, Save, Trash2, Upload } from "lucide-react";
 import { Bouton, Carte, cx } from "@/components/ui/base";
-import { lireGuidesAdmin, modifierGuideAdmin } from "@/lib/travel/admin-base";
+import { deposerPdfGuide, lireGuidesAdmin, lireVentesGuides, listerPdfGuide, modifierGuideAdmin, retirerPdfGuide } from "@/lib/travel/admin-base";
 import { messageAdmin } from "@/lib/travel/admin";
 import { GUIDES, prixFormate, type GuideEbook } from "@/lib/travel/guides-ebooks";
 import { BARRE_DEFAUT, BOUTONS_DEFAUT, SLUG_COMMUN } from "@/lib/travel/guides-reglages";
@@ -104,8 +105,8 @@ function CarteCommuns({ valeurs, recharger }: { valeurs: Brut; recharger: () => 
           Ouvrir le Gestionnaire d&apos;évènements Meta <ExternalLink aria-hidden size={13} />
         </a>
         <p className="text-mention text-ink-muted">
-          La page envoie « Vue du contenu » à l&apos;ouverture d&apos;un guide et « Paiement commencé » au clic sur un bouton d&apos;achat.
-          L&apos;achat lui-même se passe sur Chariow : mettez le même pixel dans la boutique Chariow pour compter les achats.
+          Les pages des guides envoient « Vue de page », « Vue du contenu », « Paiement commencé », « Infos de paiement » et « Achat ».
+          Un seul pixel pour toute la vente des guides : il compte les visites, l&apos;ouverture du paiement, le paiement lancé et chaque achat confirmé.
         </p>
       </div>
       <div className="flex flex-wrap items-center gap-3">
@@ -129,7 +130,6 @@ const CHAMPS: { nom: string; libelle: string; genre?: "nombre" | "long" | "ligne
   { nom: "prixBarre", libelle: "Ancien prix barré (FCFA)", genre: "nombre", aide: "Plus haut que le prix : la remise en % s'affiche.", defaut: (g) => (g.prixBarre ? String(g.prixBarre) : "aucun") },
   { nom: "promo", libelle: "Phrase de promotion", aide: "Ex. « Offre de lancement ». Vide : rien n'est affiché.", defaut: () => "aucune" },
   { nom: "badge", libelle: "Badge jaune", defaut: (g) => g.badge ?? "aucun" },
-  { nom: "lienAchat", libelle: "Lien d'achat (page Chariow)", genre: "lien", defaut: (g) => g.lienAchat },
   { nom: "boutons", libelle: "Textes des boutons de ce guide", genre: "lignes", aide: "Un par ligne. Vide : les textes communs.", defaut: () => "textes communs" },
 ];
 
@@ -221,8 +221,119 @@ function CarteGuide({ g, valeurs, recharger }: { g: GuideEbook; valeurs: Brut; r
           ) : null}
           <Message etat={etat} />
         </div>
+        <FichiersGuide slug={g.slug} />
       </div>
     </details>
+  );
+}
+
+/** Les PDF envoyés à l'acheteur après paiement (coffre privé travel-guides/<guide>/). */
+function FichiersGuide({ slug }: { slug: string }) {
+  const { donnees, erreur, enCours, recharger } = useChargement(() => listerPdfGuide(slug), `pdf-${slug}`);
+  const [envoi, setEnvoi] = useState<string | null>(null);
+  const [message, setMessage] = useState<{ texte: string; ok: boolean } | null>(null);
+
+  async function deposer(liste: FileList | null) {
+    if (!liste?.length) return;
+    setMessage(null);
+    try {
+      for (const f of Array.from(liste)) {
+        if (!/\.pdf$/i.test(f.name)) throw new Error(`« ${f.name} » n'est pas un PDF.`);
+        if (f.size > 50 * 1024 * 1024) throw new Error(`« ${f.name} » dépasse 50 Mo : compressez-le d'abord (par exemple sur ilovepdf.com).`);
+        setEnvoi(f.name);
+        await deposerPdfGuide(slug, f);
+      }
+      setMessage({ texte: "Fichier(s) déposé(s). Les prochains acheteurs les recevront.", ok: true });
+    } catch (e) {
+      setMessage({ texte: messageAdmin(e), ok: false });
+    } finally {
+      setEnvoi(null);
+      recharger();
+    }
+  }
+
+  return (
+    <div className="flex flex-col gap-3 rounded-carte border border-line bg-[var(--carte-haut)] p-4">
+      <p className="flex items-center gap-2 font-semibold text-ink">
+        <FileText aria-hidden size={17} className="text-green-700" /> Fichiers PDF envoyés après l&apos;achat
+      </p>
+      {erreur ? <p className="text-petit text-danger">{erreur}</p> : null}
+      {enCours && !donnees ? <p className="text-petit text-ink-muted">Lecture des fichiers…</p> : null}
+      {donnees && donnees.length === 0 ? (
+        <p className="rounded-champ bg-yellow-100 px-3 py-2 text-petit text-ink">
+          Aucun fichier : un acheteur ne recevrait rien. Déposez le ou les PDF de ce guide.
+        </p>
+      ) : null}
+      {donnees?.length ? (
+        <ul className="flex flex-col gap-2">
+          {donnees.map((f) => (
+            <li key={f.nom} className="flex items-center gap-3 text-petit text-ink">
+              <span className="min-w-0 flex-1 truncate">{f.nom}</span>
+              <span className="shrink-0 text-mention text-ink-muted">{(f.taille / 1_048_576).toFixed(1).replace(".", ",")} Mo</span>
+              <button
+                type="button"
+                aria-label={`Retirer ${f.nom}`}
+                className="grid h-10 w-10 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-white hover:text-danger"
+                onClick={async () => {
+                  if (!window.confirm(`Retirer « ${f.nom} » ? Les prochains acheteurs ne le recevront plus.`)) return;
+                  try {
+                    await retirerPdfGuide(slug, f.nom);
+                  } catch (e) {
+                    setMessage({ texte: messageAdmin(e), ok: false });
+                  }
+                  recharger();
+                }}
+              >
+                <Trash2 aria-hidden size={16} />
+              </button>
+            </li>
+          ))}
+        </ul>
+      ) : null}
+      <label className={cx("inline-flex min-h-[48px] w-fit cursor-pointer items-center gap-2 rounded-champ border border-line bg-white px-4 text-[15px] font-semibold text-ink hover:border-green-600", envoi && "pointer-events-none opacity-60")}>
+        <Upload aria-hidden size={16} />
+        {envoi ? `Envoi de ${envoi}…` : "Déposer un ou plusieurs PDF"}
+        <input type="file" accept="application/pdf,.pdf" multiple className="sr-only" onChange={(e) => void deposer(e.target.files)} />
+      </label>
+      {message ? <p className={cx("text-petit", message.ok ? "text-green-700" : "text-danger")}>{message.texte}</p> : null}
+    </div>
+  );
+}
+
+const STATUTS: Record<string, string> = { reussi: "Payé", en_cours: "En attente", echoue: "Échoué" };
+
+function VentesGuides() {
+  const { donnees, erreur, recharger } = useChargement(lireVentesGuides, "ventes-guides");
+  if (erreur) return <Refus message={erreur} reessayer={recharger} />;
+  if (!donnees) return null;
+  const ventes = donnees.ventes.slice(0, 60);
+  return (
+    <Carte className="flex flex-col gap-3">
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 className="text-[17px] font-bold text-ink">Ventes des guides</h2>
+        <p className="text-petit text-ink-muted">
+          {donnees.nombre} payée{donnees.nombre > 1 ? "s" : ""} · <strong className="text-green-700">{prixFormate(donnees.total_fcfa)}</strong>
+        </p>
+      </div>
+      {ventes.length === 0 ? <p className="text-petit text-ink-muted">Aucune vente pour l&apos;instant.</p> : null}
+      <ul className="flex flex-col divide-y divide-[var(--line)]">
+        {ventes.map((v) => (
+          <li key={v.id} className="flex flex-wrap items-center gap-x-3 gap-y-1 py-2.5 text-petit">
+            <span className={cx("rounded-full px-2 py-0.5 text-mention font-semibold", v.statut === "reussi" ? "bg-green-100 text-green-700" : v.statut === "echoue" ? "bg-[#e5484d]/12 text-[#e5484d]" : "bg-yellow-100 text-ink")}>
+              {STATUTS[v.statut] ?? v.statut}
+            </span>
+            <span className="min-w-0 flex-1 truncate font-medium text-ink">{v.titre}</span>
+            <span className="text-ink">{prixFormate(v.montant_fcfa)}</span>
+            <span className="w-full truncate text-mention text-ink-muted sm:w-auto">
+              {v.nom ? `${v.nom} · ` : ""}
+              {v.email}
+              {v.telephone ? ` · ${v.telephone}` : ""} · {new Date(v.cree_le).toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}
+              {v.statut === "reussi" && !v.email_envoye_le ? " · e-mail non parti" : ""}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </Carte>
   );
 }
 
@@ -233,7 +344,7 @@ export function AdminGuides() {
       <header>
         <h1 className="font-titre text-[26px] font-bold text-ink">Guides PDF</h1>
         <p className="text-petit text-ink-muted">
-          Prix, liens d&apos;achat, textes des boutons et pixel des pages{" "}
+          Prix, fichiers PDF, textes des boutons, pixel et ventes des pages{" "}
           <a href="/guides" target="_blank" rel="noopener noreferrer" className="text-green-700 underline">
             travel.smartbookcm.com/guides
           </a>
@@ -244,6 +355,7 @@ export function AdminGuides() {
       {enCours && !donnees ? <Attente lignes={4} /> : null}
       {donnees ? (
         <>
+          <VentesGuides />
           <CarteCommuns key={`c-${String(donnees[SLUG_COMMUN]?._maj ?? "")}`} valeurs={donnees[SLUG_COMMUN] ?? {}} recharger={recharger} />
           <div className="flex flex-col gap-2.5">
             {GUIDES.map((g) => (

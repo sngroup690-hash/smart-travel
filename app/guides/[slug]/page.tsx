@@ -22,7 +22,7 @@ import {
 import { EnTetePublic, PiedPublic } from "@/components/travel/vitrine/Coque";
 import { Reveler } from "@/components/travel/vitrine/Animations";
 import { CouvertureLivre, DrapeauxGuide } from "@/components/travel/guides/CouvertureLivre";
-import { BarreAchat, BoutonAchat, VueGuide } from "@/components/travel/guides/Achat";
+import { BarreAchat, BoutonAchat, CommandeGuide, VueGuide, type InfosGuide } from "@/components/travel/guides/Achat";
 import { PHOTOS_DESCRIPTION, couperHtml, partiesEcrites } from "@/components/travel/guides/Description";
 import { GUIDES, WHATSAPP_SUPPORT, prixFormate, type AvisClient } from "@/lib/travel/guides-ebooks";
 import { BARRE_DEFAUT, BOUTONS_DEFAUT, guidesDuSite, type GuideAffiche } from "@/lib/travel/guides-reglages";
@@ -58,7 +58,6 @@ export function generateStaticParams() {
 const MOYENS_PAIEMENT = ["MTN MoMo", "Orange Money", "Moov Money", "Wave", "Carte bancaire"];
 const ID_CARTE = "carte-achat-bureau";
 
-type InfosPixel = { pixel?: string; slug: string; titre: string; prix: number };
 
 function initiales(nom: string) {
   return nom
@@ -122,7 +121,7 @@ function Prix({ g, grand = false }: { g: GuideAffiche; grand?: boolean }) {
   );
 }
 
-function CarteAchat({ g, bouton, pixel }: { g: GuideAffiche; bouton: string; pixel: InfosPixel }) {
+function CarteAchat({ g, bouton }: { g: GuideAffiche; bouton: string }) {
   const partage = `https://wa.me/?text=${encodeURIComponent(`${g.titre} : https://travel.smartbookcm.com/guides/${g.slug}`)}`;
   const aide = `https://wa.me/${WHATSAPP_SUPPORT}?text=${encodeURIComponent(`Bonjour, j'ai une question sur le guide « ${g.titre} ».`)}`;
   return (
@@ -144,7 +143,7 @@ function CarteAchat({ g, bouton, pixel }: { g: GuideAffiche; bouton: string; pix
           </p>
         ) : null}
         <Prix g={g} grand />
-        <BoutonAchat href={g.lienAchat} texte={bouton} pixel={pixel} />
+        <BoutonAchat texte={bouton} />
         <p className="flex items-center justify-center gap-1.5 text-center text-mention text-ink-muted">
           <Lock aria-hidden size={13} />
           Paiement sécurisé · guide reçu tout de suite par email
@@ -173,12 +172,12 @@ function CarteAchat({ g, bouton, pixel }: { g: GuideAffiche; bouton: string; pix
 }
 
 /** Bouton d'achat glissé entre deux parties de la description. */
-function AppelAchat({ g, texte, pixel, phrase }: { g: GuideAffiche; texte: string; pixel: InfosPixel; phrase: string }) {
+function AppelAchat({ g, texte, phrase }: { g: GuideAffiche; texte: string; phrase: string }) {
   return (
     <div className="appel-achat not-prose flex flex-col items-center gap-3 rounded-carte border border-[#FFD400]/45 bg-[#FFD400]/8 px-4 py-5 text-center sm:px-6">
       <p className="text-petit font-semibold text-ink">{phrase}</p>
       <Prix g={g} />
-      <BoutonAchat href={g.lienAchat} texte={texte} pixel={pixel} className="w-full max-w-[360px]" />
+      <BoutonAchat texte={texte} className="w-full max-w-[360px]" />
       <p className="flex items-center gap-1.5 text-mention text-ink-muted">
         <Download aria-hidden size={13} /> Téléchargement immédiat · Mobile Money ou carte
       </p>
@@ -201,7 +200,7 @@ export default async function PageGuide({ params }: Params) {
 
   const boutons = g.boutons ?? communs.boutons ?? BOUTONS_DEFAUT;
   const bouton = (i: number) => boutons[i % boutons.length];
-  const pixel: InfosPixel = { pixel: communs.pixel, slug: g.slug, titre: g.titre, prix: g.prix };
+  const infos: InfosGuide = { pixel: communs.pixel, slug: g.slug, titre: g.titre, prix: g.prix };
 
   const autres = guides.filter((a) => a.slug !== slug && !a.masque);
   const avis = g.avis ?? [];
@@ -214,7 +213,8 @@ export default async function PageGuide({ params }: Params) {
 
   return (
     <div className="min-h-dvh pb-28">
-      <VueGuide {...pixel} />
+      <VueGuide {...infos} />
+      <CommandeGuide guide={infos} />
 
       {/* ═══ Bandeau sombre (comme Chariow) ═══ */}
       <header className="relative isolate overflow-hidden bg-[#011A14] text-[#ffffff]">
@@ -269,7 +269,7 @@ export default async function PageGuide({ params }: Params) {
           <main className="min-w-0 flex-1 pt-6 lg:pt-10">
             {/* Carte d'achat sur téléphone */}
             <div className="entree-4 mx-auto mb-10 max-w-[420px] lg:hidden">
-              <CarteAchat g={g} bouton={bouton(0)} pixel={pixel} />
+              <CarteAchat g={g} bouton={bouton(0)} />
             </div>
 
             {/* Avis qui défilent */}
@@ -329,7 +329,7 @@ export default async function PageGuide({ params }: Params) {
                   <div key={i}>
                     {p.html ? <div className="partie" dangerouslySetInnerHTML={{ __html: p.html }} /> : <div className="partie">{p.noeud}</div>}
                     {i < parties.length - 1 ? (
-                      <AppelAchat g={g} texte={bouton(i + 1)} pixel={pixel} phrase={PHRASES_APPEL[i % PHRASES_APPEL.length]} />
+                      <AppelAchat g={g} texte={bouton(i + 1)} phrase={PHRASES_APPEL[i % PHRASES_APPEL.length]} />
                     ) : null}
                   </div>
                 ))}
@@ -388,7 +388,7 @@ export default async function PageGuide({ params }: Params) {
                     Le guide arrive tout de suite par email. Lisez-le ce soir, faites le premier pas demain.
                   </p>
                   <p className="font-titre text-[30px] font-bold">{prixFormate(g.prix)}</p>
-                  <BoutonAchat href={g.lienAchat} texte={bouton(boutons.length - 1)} pixel={pixel} className="w-full max-w-[380px]" />
+                  <BoutonAchat texte={bouton(boutons.length - 1)} className="w-full max-w-[380px]" />
                 </div>
               </section>
             </Reveler>
@@ -427,7 +427,7 @@ export default async function PageGuide({ params }: Params) {
 
           {/* ═══ Carte d'achat collante (ordinateur), posée sur le bandeau ═══ */}
           <aside id={ID_CARTE} className="entree-4 hidden w-[360px] shrink-0 lg:sticky lg:top-4 lg:-mt-[230px] lg:block">
-            <CarteAchat g={g} bouton={bouton(0)} pixel={pixel} />
+            <CarteAchat g={g} bouton={bouton(0)} />
           </aside>
         </div>
 
@@ -460,9 +460,7 @@ export default async function PageGuide({ params }: Params) {
 
       {/* Barre d'achat toujours visible (téléphone : tout le temps ; ordinateur : quand la carte de droite n'est plus à l'écran) */}
       <BarreAchat
-        href={g.lienAchat}
         texte={communs.barre ?? BARRE_DEFAUT}
-        pixel={pixel}
         sousTitre={g.sousTitre}
         prix={prixFormate(g.prix)}
         prixBarre={remise(g) > 0 ? prixFormate(g.prixBarre!) : undefined}
