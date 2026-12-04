@@ -1,5 +1,19 @@
-// Guides pratiques PDF — Smart TRAVEL Guide.
-// Visuels locaux dans /public/guides/, descriptions détaillées.
+// Guides pratiques PDF — Smart TRAVEL Guide (vendus par la boutique Smart Life sur Chariow).
+// Avis, nombre d'achats, fichiers et sommaires : relevés sur les pages Chariow le 04/12/2026.
+// Un guide sans page Chariow publique n'affiche ni avis ni chiffres : rien n'est inventé.
+// Photos : Wikimedia Commons (licences libres, auteurs dans `credit`).
+
+export interface AvisClient {
+  nom: string;
+  quand: string;
+  texte: string;
+}
+
+export interface FichierGuide {
+  nom: string;
+  taille: string;
+  pages: number;
+}
 
 export interface GuideEbook {
   slug: string;
@@ -12,219 +26,399 @@ export interface GuideEbook {
   pays: string[];
   drapeaux: string[];
   image: string;
+  couverture: { photos: string[]; haut: string; bas: string; accent: string; mention: string };
+  credit: string;
   lienAchat: string;
   enAvant?: boolean;
   badge?: string;
-  contenu: string[];
+  stats?: { note: number; avis: number; achats?: number };
+  avis?: AvisClient[];
+  fichiers?: FichierGuide[];
+  accroche: string[];
+  pourquoi: string[];
+  imaginez?: string[];
+  sommaireTitre: string;
+  sommaire: string[];
   faq: { q: string; r: string }[];
 }
 
 const BOUTIQUE = "https://smartlife.mychariow.shop";
+const P = "/guides/photos";
+
+// Chiffres de la boutique Smart Life (bloc « À propos » de Chariow, 04/12/2026).
+export const BOUTIQUE_STATS = { clients: 33260, avisPositifs: 82, avis: 248 };
+export const WHATSAPP_SUPPORT = "237694176642";
+
+const FICHIER_VISA_REUSSI: FichierGuide = { nom: "Visa Réussi 2026 — Guide complet", taille: "148 Ko", pages: 70 };
+const FICHIER_CANDIDATER: FichierGuide = { nom: "Trouver, candidater, réussir depuis ton pays", taille: "24,3 Mo", pages: 60 };
 
 export const GUIDES: GuideEbook[] = [
   {
     slug: "guide-complet-120-pays",
-    titre: "Guide Complet Voyage et Immigration — 120 Pays",
+    titre: "Visa Réussi : le guide complet pour réussir votre voyage et votre immigration",
     sousTitre: "120 pays couverts",
     description:
-      "Le guide le plus complet : 120 pays avec les démarches de visa, les conditions d'immigration, le coût de la vie, les opportunités d'emploi et d'études.",
+      "Visa étudiant, touristique, de travail ou regroupement familial : les procédures claires de plus de 120 pays, étape par étape, sans agence.",
     descriptionLongue:
-      "Ce guide de référence couvre 120 pays à travers le monde. Pour chaque destination, vous trouverez les types de visa disponibles, les conditions exactes d'entrée, les démarches administratives pas à pas, le coût de la vie réel (loyer, nourriture, transports), les opportunités d'emploi et de création d'entreprise, ainsi que les programmes d'études accessibles aux Africains. Les liens officiels de chaque ambassade et consulat sont inclus. Ce document est régulièrement mis à jour pour refléter les changements de politique migratoire. Que vous souhaitiez étudier, travailler ou vous installer durablement à l'étranger, ce guide vous donne une vue complète et fiable de toutes vos options, sans passer par une agence.",
+      "Visa Réussi vous montre, étape par étape, comment faire vous-même toutes vos démarches de voyage : de la demande de visa jusqu'à l'installation dans le pays de votre choix. Plus de 120 pays (Europe, Amérique, Asie, Moyen-Orient), chaque type de visa expliqué, le suivi de votre dossier en temps réel, les sites fiables pour trouver un travail ou une école, et les erreurs qui provoquent les refus.",
     prix: 2490,
     pays: ["Monde entier"],
     drapeaux: ["🌍"],
-    image: "/guides/guide-complet.jpg",
+    image: `${P}/monde.jpg`,
+    couverture: { photos: [`${P}/monde.jpg`], haut: "Visa réussi", bas: "120 pays", accent: "#3fe08e", mention: "Étudier, travailler, voyager : toutes les procédures pas à pas" },
+    credit: "Photo : Salwa Farwaneh Dameh, CC0, Wikimedia Commons",
     lienAchat: `${BOUTIQUE}/prd_kkrbu0`,
     enAvant: true,
     badge: "Le plus complet",
-    contenu: [
-      "120 fiches pays détaillées (visa, entrée, séjour)",
-      "Coût de la vie réel par pays (loyer, nourriture, transports)",
-      "Opportunités d'emploi et secteurs qui recrutent",
-      "Programmes d'études et bourses accessibles",
-      "Liens officiels des ambassades et consulats",
-      "Conseils pour éviter les arnaques d'agences",
-      "Checklist des documents à préparer",
-      "Comparatif des pays les plus accessibles depuis l'Afrique",
+    stats: { note: 38, avis: 8, achats: 379 },
+    avis: [
+      { nom: "Jennifer W.", quand: "Chariow", texte: "Je suis très satisfait des informations contenues à l'intérieur du guide, c'est vraiment exceptionnel le niveau de clarté." },
+      { nom: "Idriss T.", quand: "Chariow", texte: "J'ai beaucoup hésité avant d'acheter ce guide mais le contenu est juste waouh. Juste un mot : MERCI 🤝" },
+    ],
+    fichiers: [
+      { nom: "Guide pratique pour obtenir son visa et réussir son voyage", taille: "10,4 Mo", pages: 23 },
+      FICHIER_VISA_REUSSI,
+      { nom: "Étudier à l'étranger 2026-2027", taille: "3,7 Mo", pages: 60 },
+      { nom: "Le guide complet de l'immigration au Portugal 2026-2027", taille: "39,4 Mo", pages: 60 },
+      { nom: "PNP Canada 2026 sans lettre d'offre", taille: "33,7 Mo", pages: 60 },
+    ],
+    accroche: [
+      "Vous rêvez de voyager, d'étudier ou de travailler à l'étranger, mais les démarches vous paraissent compliquées, coûteuses et risquées ?",
+      "Bonne nouvelle : vous n'avez plus besoin de payer des agences ou de dépendre de promesses douteuses.",
+      "Visa Réussi est le guide pratique et complet qui vous montre, étape par étape, comment réaliser vous-même toutes vos procédures de voyage, de la demande de visa à l'installation dans le pays de votre choix.",
+    ],
+    pourquoi: [
+      "Des procédures claires pour plus de 120 pays : France, Belgique, Italie, Allemagne, Pologne, Luxembourg, États-Unis, Canada, Brésil, Chine, Japon, Émirats, Qatar…",
+      "Visa étudiant : de l'inscription dans une école reconnue jusqu'à l'obtention du visa",
+      "Visa touristique : voyager légalement, sans blocage à l'ambassade",
+      "Visa de travail : décrocher un emploi et un visa légal et reconnu",
+      "Regroupement familial : rejoindre un proche ou faire venir votre famille",
+      "Le suivi de votre demande en temps réel, avec les sites officiels et les bons contacts",
+      "Des modèles de CV et de lettres de motivation internationales",
+    ],
+    sommaireTitre: "Ce que vous trouverez dans ce guide",
+    sommaire: [
+      "Procédures claires pour plus de 120 pays (Europe, Amérique, Asie, Moyen-Orient)",
+      "Chaque type de visa : étudiant, touristique, travail, regroupement familial",
+      "Suivre sa demande de visa en temps réel : sites officiels, emails et formulaires pour contacter l'ambassade",
+      "Trouver un travail ou une école : sites vérifiés, stratégies pour être embauché à distance, annuaire d'universités",
+      "Repérer et éviter les faux recruteurs",
+      "Préparer un dossier solide et réussir l'entretien à l'ambassade",
+      "Trouver un logement sûr et abordable avant l'arrivée",
+      "Les erreurs qui entraînent un refus de visa + check-list prête à l'emploi",
     ],
     faq: [
-      { q: "Ce guide est-il à jour ?", r: "Oui, les informations sont régulièrement mises à jour pour refléter les dernières politiques migratoires de chaque pays." },
-      { q: "Est-ce que je peux l'utiliser sur mon téléphone ?", r: "Absolument. Le PDF est optimisé pour être lu sur téléphone, tablette ou ordinateur." },
-      { q: "Est-ce qu'il remplace une agence d'immigration ?", r: "Ce guide vous donne toutes les informations qu'une agence vous donnerait, mais sans les frais. Vous faites les démarches vous-même, en suivant les étapes." },
+      { q: "Est-ce que je peux le lire sur mon téléphone ?", r: "Oui. Les fichiers sont des PDF : ils s'ouvrent sur téléphone, tablette et ordinateur." },
+      { q: "Mon pays de destination est-il dedans ?", r: "Le guide couvre plus de 120 pays en Europe, en Amérique, en Asie et au Moyen-Orient. Il contient aussi des guides à part pour le Portugal et le Canada (PNP)." },
+      { q: "Est-ce qu'il remplace une agence ?", r: "Il vous donne les étapes, les liens officiels et les modèles pour faire vos démarches vous-même, sans payer de frais d'agence." },
     ],
   },
   {
     slug: "immigration-facile-3-pays",
-    titre: "Immigration Facile : Pack 3 Pays",
-    sousTitre: "Australie, Canada et Luxembourg",
+    titre: "Immigration facile : le pack Australie, Canada et Luxembourg",
+    sousTitre: "Pack 3 pays",
     description:
-      "Les 3 destinations les plus accessibles pour l'immigration depuis l'Afrique. Chaque pays détaillé étape par étape.",
+      "Les 3 destinations les plus accessibles depuis l'Afrique, détaillées étape par étape dans un seul pack, avec un comparatif pour bien choisir.",
     descriptionLongue:
-      "Ce pack réunit les 3 destinations les plus populaires et les plus accessibles pour immigrer depuis l'Afrique francophone : l'Australie, le Canada et le Luxembourg. Pour chaque pays, le guide détaille toutes les voies d'entrée légales (visa de travail, résidence, études), les documents requis, le budget réel à prévoir, les délais moyens de traitement, et les erreurs les plus fréquentes qui font perdre du temps et de l'argent. Vous trouverez aussi une comparaison directe entre les 3 pays (qualité de vie, facilité d'intégration, coût, langue) pour vous aider à choisir la destination qui correspond le mieux à votre profil. Idéal si vous hésitez encore sur votre destination.",
+      "Ce pack réunit trois destinations très demandées par les Africains francophones : l'Australie, le Canada et le Luxembourg. Pour chaque pays : les voies d'entrée légales (travail, études, résidence), les documents, le budget à prévoir, les délais et les erreurs à éviter. Idéal si vous hésitez encore sur votre destination.",
     prix: 3265,
     pays: ["Australie", "Canada", "Luxembourg"],
-    drapeaux: ["🇦🇺", "🇨🇦", "🇱🇺"],
-    image: "/guides/pack-3-pays.svg",
-    lienAchat: `${BOUTIQUE}`,
-    badge: "Pack 3 pays",
-    contenu: [
-      "3 guides complets réunis en un seul document",
-      "Comparatif détaillé des 3 pays (coût, langue, qualité de vie)",
-      "Toutes les voies d'entrée légales pour chaque pays",
-      "Budget réel à prévoir (visa, billet, premiers mois)",
-      "Délais moyens de traitement des dossiers",
-      "Les 10 erreurs les plus fréquentes à éviter",
-      "Liens directs vers les sites officiels d'immigration",
-      "Conseils d'intégration et de recherche d'emploi",
+    drapeaux: ["AU", "CA", "LU"],
+    image: `${P}/australie.jpg`,
+    couverture: {
+      photos: [`${P}/australie.jpg`, `${P}/canada.jpg`, `${P}/luxembourg.jpg`],
+      haut: "Immigrer dans",
+      bas: "3 pays",
+      accent: "#FFD400",
+      mention: "Australie, Canada, Luxembourg : choisir et partir sans agence",
+    },
+    credit: "Photos : Benh LIEU SONG (CC BY-SA 4.0), Wladyslaw (CC BY 3.0), Pierre Blaché (CC0), Wikimedia Commons",
+    lienAchat: BOUTIQUE,
+    badge: "3 guides en 1",
+    accroche: [
+      "Vous voulez partir, mais vous ne savez pas encore où ?",
+      "Australie, Canada ou Luxembourg : trois pays qui accueillent des candidats africains chaque année, avec des démarches très différentes.",
+      "Ce pack vous donne les trois chemins côte à côte pour choisir la destination qui correspond à votre profil, puis avancer sans agence.",
+    ],
+    pourquoi: [
+      "Trois guides réunis, pour moins cher que séparément",
+      "Les voies d'entrée légales de chaque pays expliquées en français simple",
+      "Les documents à préparer et le budget à prévoir pour chaque destination",
+      "Les délais de traitement et les erreurs qui font perdre des mois",
+      "Les liens directs vers les sites officiels d'immigration",
+    ],
+    sommaireTitre: "Ce que vous trouverez dans ce pack",
+    sommaire: [
+      "Australie : visa de travail, visa étudiant, chemins vers la résidence",
+      "Canada : Entrée express, programmes des provinces, études",
+      "Luxembourg : visa salarié, permis de travail, installation",
+      "Comparatif des 3 pays : langue, coût de la vie, facilité d'intégration",
+      "Budget réel : visa, billet, premiers mois",
+      "Les erreurs les plus fréquentes à éviter",
     ],
     faq: [
-      { q: "C'est mieux que d'acheter les 3 guides séparément ?", r: "Oui, le pack coûte moins cher que les 3 guides séparés, et vous avez en plus le comparatif entre les 3 pays pour vous aider à choisir." },
-      { q: "Je ne parle pas anglais, c'est un problème ?", r: "Le Luxembourg est francophone. Pour l'Australie et le Canada, le guide indique les options même sans anglais courant, et les programmes qui incluent une formation en langue." },
+      { q: "Je ne parle pas anglais, c'est un problème ?", r: "Le Luxembourg fonctionne largement en français, et le Québec aussi pour le Canada. Pour l'Australie, l'anglais est demandé : le guide indique à quel niveau." },
+      { q: "C'est mieux que d'acheter les guides un par un ?", r: "Oui, si vous hésitez entre plusieurs pays : vous avez les trois pour un seul prix." },
     ],
   },
   {
     slug: "luxembourg-immigration",
-    titre: "Luxembourg : Immigrer sans Agence",
+    titre: "Immigrer au Luxembourg sans frais d'agence",
     sousTitre: "Faites tout vous-même",
     description:
-      "Comment immigrer au Luxembourg sans passer par une agence. Démarches de visa, permis de travail, logement et coût de la vie réel.",
+      "Le guide complet pour vivre et travailler au Luxembourg sans payer d'agence : démarches, permis de travail, logement, budget et pièges à éviter.",
     descriptionLongue:
-      "Le Luxembourg est l'un des pays les plus riches d'Europe, avec des salaires parmi les plus élevés du continent et une forte communauté francophone. Ce guide vous montre exactement comment y immigrer sans passer par une agence : les types de visa disponibles (salarié, indépendant, regroupement familial, études), les documents à fournir pour chaque démarche, le permis de travail, la recherche de logement (et les pièges à éviter dans un marché immobilier très tendu), le coût de la vie réel (loyer, courses, transports, assurance), et les secteurs qui recrutent activement des étrangers. Les liens officiels du gouvernement luxembourgeois et du service d'immigration sont inclus. Chaque étape est détaillée dans l'ordre, avec les délais réels constatés.",
+      "Le Luxembourg a l'un des salaires minimums les plus élevés d'Europe et le français y est une langue officielle. Ce guide vous accompagne dans chaque démarche, sans frais d'agence : les étapes essentielles, les pièges courants, les liens et contacts indispensables, et la façon de bâtir votre nouvelle vie en respectant votre budget. Pour les jeunes professionnels, les familles et les étudiants.",
     prix: 1890,
     pays: ["Luxembourg"],
-    drapeaux: ["🇱🇺"],
-    image: "/guides/luxembourg.jpg",
+    drapeaux: ["LU"],
+    image: `${P}/luxembourg.jpg`,
+    couverture: { photos: [`${P}/luxembourg.jpg`], haut: "Immigrer au", bas: "Luxembourg", accent: "#5ac8fa", mention: "Sans frais d'agence : toutes les démarches, mises à jour 2026" },
+    credit: "Photo : Pierre Blaché, CC0, Wikimedia Commons",
     lienAchat: `${BOUTIQUE}/prd_lhimw7`,
-    contenu: [
-      "Types de visa détaillés (salarié, indépendant, études, famille)",
-      "Procédure pas à pas avec les délais réels",
-      "Permis de travail : conditions et secteurs qui recrutent",
-      "Recherche de logement et pièges du marché immobilier",
-      "Coût de la vie réel (loyer, courses, transports, assurance)",
-      "Avantages fiscaux et salaire minimum (le plus élevé d'Europe)",
-      "Liens officiels du gouvernement et du service d'immigration",
-      "Les erreurs que font 90 % des candidats",
+    stats: { note: 90, avis: 48 },
+    avis: [
+      { nom: "Emmanuel T.", quand: "il y a 3 mois", texte: "Ce fut l'un des meilleurs documents que j'ai achetés en ligne. Clair, simple et facile à comprendre. Bravo" },
+      { nom: "Victor K.", quand: "il y a 3 mois", texte: "Super, les documents sont très détaillés et explicites. Je pense que j'aurai bientôt réponse à toutes mes questions." },
+      { nom: "Armel Dermas D.", quand: "Chariow", texte: "Très explicite et facile à lire. Je trouve le rapport qualité-prix très intéressant, c'est moins que le prix de deux bières 🍻" },
+      { nom: "Jacques Philippe F.", quand: "il y a 3 mois", texte: "Très bon guide. Merci beaucoup 🙏" },
+      { nom: "DIMITRI M.", quand: "Chariow", texte: "Je trouve ce livre très explicite et enrichissant. Merci" },
+      { nom: "Gustave Ridanovic B.", quand: "Chariow", texte: "Pratique et bien détaillé. Merci" },
+      { nom: "Mileine M.", quand: "Chariow", texte: "Bonjour, ce document est très intéressant, merci de le mettre à la disposition du grand public 🙏" },
+    ],
+    fichiers: [
+      FICHIER_VISA_REUSSI,
+      { nom: "Sans agence au Luxembourg", taille: "3,5 Mo", pages: 60 },
+      { nom: "Mise à jour 2026 — Luxembourg", taille: "2,9 Mo", pages: 35 },
+      FICHIER_CANDIDATER,
+    ],
+    accroche: [
+      "Vous rêvez de vivre et travailler au Luxembourg, mais vous pensez que l'immigration est forcément coûteuse et compliquée ?",
+      "Ce guide est conçu pour vous faire avancer dans toutes les démarches, sans frais d'agence.",
+      "Évitez les erreurs coûteuses et construisez votre nouvelle vie au Luxembourg en respectant votre budget.",
+    ],
+    pourquoi: [
+      "Des conseils pratiques : les étapes essentielles, dans l'ordre, et les pièges courants",
+      "Des ressources utiles : les liens et contacts indispensables pour votre installation",
+      "Des stratégies économiques : profiter des opportunités qu'offre le Luxembourg",
+      "La mise à jour 2026 des règles et des démarches",
+      "Un guide pour trouver un emploi et candidater depuis votre pays",
+    ],
+    sommaireTitre: "Ce que vous trouverez dans ce guide",
+    sommaire: [
+      "Les types de visa : salarié, indépendant, études, famille",
+      "Le permis de travail : conditions et secteurs qui recrutent",
+      "Trouver un emploi et candidater depuis votre pays",
+      "Le logement : où chercher et quels pièges éviter",
+      "Le coût de la vie réel : loyer, courses, transports, assurance",
+      "Les liens officiels du gouvernement luxembourgeois",
+      "Mise à jour 2026 des démarches",
     ],
     faq: [
-      { q: "Le Luxembourg est-il francophone ?", r: "Oui, le français est l'une des 3 langues officielles. La majorité des entreprises et administrations fonctionnent en français." },
-      { q: "Faut-il un niveau d'études élevé ?", r: "Pas forcément. Le guide détaille les voies accessibles à tous les profils, y compris les métiers manuels et techniques très recherchés." },
-      { q: "Combien coûte la vie au Luxembourg ?", r: "Le guide donne les vrais montants : loyer, courses, transports. C'est cher, mais les salaires sont très élevés (salaire minimum ~2 500 € net)." },
+      { q: "Le Luxembourg est-il francophone ?", r: "Oui, le français est l'une des trois langues officielles, avec l'allemand et le luxembourgeois. Beaucoup d'entreprises et d'administrations travaillent en français." },
+      { q: "Faut-il un diplôme ?", r: "Pas forcément : le guide présente les voies ouvertes aux différents profils, y compris les métiers techniques." },
+      { q: "Combien de fichiers vais-je recevoir ?", r: "4 fichiers PDF : le guide Luxembourg, sa mise à jour 2026, le guide Visa Réussi et le guide pour trouver un emploi depuis votre pays." },
     ],
   },
   {
     slug: "allemagne-immigration",
-    titre: "Allemagne : Immigrer sans Agence",
+    titre: "Allemagne : le guide pour préparer son dossier d'immigration soi-même, sans agence",
     sousTitre: "Visa, formation et emploi",
     description:
-      "L'Allemagne recrute activement. Visa de recherche d'emploi, carte bleue européenne, Ausbildung. Toutes les voies légales détaillées.",
+      "Les étapes exactes pour immigrer en Allemagne, expliquées en français simple : quelle procédure choisir, CV allemand, documents, visa, budget, installation.",
     descriptionLongue:
-      "L'Allemagne est le pays d'Europe qui recrute le plus activement à l'international. Ce guide couvre toutes les voies d'immigration légales : le visa de recherche d'emploi (qui permet de venir chercher un travail sur place pendant 6 mois), la carte bleue européenne (pour les diplômés), l'Ausbildung (formation professionnelle rémunérée — un chemin unique en Europe), la reconnaissance des diplômes étrangers, le visa indépendant et le regroupement familial. Pour chaque voie, vous trouverez les conditions exactes, les documents à fournir, le budget à prévoir, les délais réels et les pièges courants. Le guide inclut aussi les secteurs qui recrutent le plus (santé, informatique, ingénierie, artisanat), les villes les plus accessibles, et les premiers pas après l'arrivée (inscription, assurance, logement, compte bancaire).",
+      "Vous rêvez de vivre, travailler et réussir en Allemagne, mais vous tombez sans cesse sur des agences trop chères, des informations compliquées et parfois de vraies arnaques ? Ce guide vous donne toutes les clés pour monter votre dossier vous-même, sans intermédiaire et sans vous ruiner, et vous montre qu'un test de langue n'est pas toujours obligatoire.",
     prix: 3021,
     pays: ["Allemagne"],
-    drapeaux: ["🇩🇪"],
-    image: "/guides/allemagne.jpg",
+    drapeaux: ["DE"],
+    image: `${P}/allemagne.jpg`,
+    couverture: { photos: [`${P}/allemagne.jpg`], haut: "Immigrer en", bas: "Allemagne", accent: "#FFD400", mention: "Sans agence, et souvent sans test de langue" },
+    credit: "Photo : Leonhard Lenz, CC0, Wikimedia Commons",
     lienAchat: `${BOUTIQUE}/prd_rf8uow`,
-    contenu: [
-      "Visa de recherche d'emploi (6 mois sur place)",
-      "Carte bleue européenne pour les diplômés",
-      "Ausbildung : formation professionnelle rémunérée",
-      "Reconnaissance des diplômes étrangers",
-      "Secteurs qui recrutent (santé, IT, ingénierie, artisanat)",
-      "Budget réel et coût de la vie par ville",
-      "Premiers pas après l'arrivée (inscription, assurance, logement)",
-      "Liens officiels et formulaires de demande",
+    stats: { note: 100, avis: 7, achats: 306 },
+    avis: [
+      { nom: "Klein Ralph M.", quand: "il y a 6 mois", texte: "Je suis très heureux d'avoir connu un tel ouvrage. Beaucoup d'ignorance, beaucoup de pertes en temps comme en argent. Un grand merci à l'équipe de rédaction, j'ai été parfaitement éclairé. Merci" },
+      { nom: "Luciene O.", quand: "il y a 7 mois", texte: "Très satisfait du contenu du guide. Merci beaucoup." },
+      { nom: "Justin D.", quand: "il y a 6 mois", texte: "C'est très édifiant." },
+    ],
+    fichiers: [
+      FICHIER_VISA_REUSSI,
+      { nom: "Voyager en Allemagne sans agence d'immigration", taille: "10 Mo", pages: 60 },
+      FICHIER_CANDIDATER,
+    ],
+    accroche: [
+      "Et si votre avenir en Allemagne commençait aujourd'hui, depuis votre téléphone ?",
+      "Vous rêvez de vivre, travailler et réussir en Allemagne… mais chaque fois que vous essayez de comprendre la procédure, vous tombez sur des agences trop chères, des informations compliquées, des promesses floues, et parfois de vraies arnaques.",
+      "Avec ce guide, vous avez enfin toutes les clés pour monter votre dossier vous-même : sans intermédiaire, sans stress, sans vous ruiner, et pas forcément avec un test de langue.",
+    ],
+    pourquoi: [
+      "Les étapes exactes pour immigrer en Allemagne, expliquées en français simple",
+      "La procédure à choisir selon votre profil, pour ne pas perdre de temps",
+      "Des centaines de milliers de francs économisés en évitant agences et faux intermédiaires",
+      "Vous avancez depuis votre téléphone, à votre rythme, avec un plan clair",
+      "Un test de langue n'est pas toujours obligatoire, contrairement à ce que beaucoup croient",
+      "Des conseils, ressources, modèles et astuces pour rendre votre dossier plus solide",
+      "Vous gardez le contrôle de votre avenir au lieu de le confier à des inconnus",
+    ],
+    imaginez: [
+      "Vous êtes assis dans votre chambre, téléphone en main.",
+      "Pendant que d'autres repoussent leur rêve par peur ou par manque d'informations, vous, vous avancez enfin.",
+      "Vous comprenez les démarches. Vous savez quoi préparer. Vous savez quoi éviter.",
+      "Votre projet Allemagne peut commencer maintenant.",
+    ],
+    sommaireTitre: "Le sommaire : 20 chapitres",
+    sommaire: [
+      "Comprendre pourquoi l'Allemagne attire autant de candidats",
+      "Les différentes voies pour immigrer légalement en Allemagne",
+      "Les profils les plus recherchés sur le marché allemand",
+      "Comment savoir quelle procédure est adaptée à votre situation",
+      "Ce qu'il faut vraiment savoir sur la langue allemande",
+      "Dans quels cas un test de langue n'est pas toujours obligatoire",
+      "Comment chercher un emploi en Allemagne depuis l'Afrique",
+      "Les meilleurs sites pour trouver des offres fiables",
+      "Comment préparer un CV allemand convaincant",
+      "Comment rédiger une lettre de motivation efficace",
+      "Les documents indispensables à préparer",
+      "Comment éviter les erreurs qui provoquent des refus",
+      "Diplômes, équivalence et reconnaissance : ce qu'il faut comprendre",
+      "Comment obtenir un contrat ou une opportunité réelle",
+      "Les types de visa les plus utiles selon votre profil",
+      "Budget, frais et préparation financière",
+      "Dépôt du dossier, rendez-vous, biométrie et suivi",
+      "Préparer son arrivée et son installation en Allemagne",
+      "Conseils pratiques, ressources utiles et liens importants",
+      "Conclusion + checklist complète pour passer à l'action",
     ],
     faq: [
-      { q: "Faut-il parler allemand ?", r: "Pour l'Ausbildung et certains emplois, oui (niveau B1 minimum). Mais la carte bleue européenne et le secteur IT acceptent souvent l'anglais. Le guide précise le niveau requis pour chaque voie." },
-      { q: "Qu'est-ce que l'Ausbildung exactement ?", r: "C'est une formation professionnelle de 2-3 ans, rémunérée (~800-1 200 €/mois), qui mène directement à un emploi et un titre de séjour. C'est la voie la plus accessible pour ceux qui n'ont pas de diplôme universitaire." },
-      { q: "L'Allemagne accepte-t-elle les Africains ?", r: "Oui, l'Allemagne a officiellement ouvert ses portes à l'immigration qualifiée pour compenser sa pénurie de main-d'œuvre. Le guide vous montre comment en profiter." },
+      { q: "Faut-il parler allemand ?", r: "Pas toujours tout de suite : le chapitre 6 explique dans quels cas un test de langue n'est pas obligatoire, et le chapitre 5 ce qu'il faut vraiment savoir sur la langue." },
+      { q: "Je n'ai pas de diplôme universitaire, c'est possible ?", r: "Le guide présente les différentes voies légales et les profils recherchés, pour trouver celle qui correspond à votre situation." },
+      { q: "Combien de fichiers vais-je recevoir ?", r: "3 fichiers PDF : le guide Allemagne, le guide Visa Réussi et le guide pour trouver un emploi et candidater depuis votre pays." },
     ],
   },
   {
     slug: "australie-immigration",
-    titre: "Australie : Immigrer sans Agence",
-    sousTitre: "WHV, visa étudiant et résidence",
+    titre: "Immigrer en Australie sans agence",
+    sousTitre: "Travail, études et résidence",
     description:
-      "Working Holiday Visa, visa étudiant, skilled visa : chaque chemin vers l'Australie détaillé avec les conditions réelles.",
+      "Visa de travail, visa étudiant, chemins vers la résidence : chaque voie vers l'Australie détaillée avec les conditions, les coûts et les délais.",
     descriptionLongue:
-      "L'Australie est l'une des destinations les plus prisées au monde, avec un marché de l'emploi dynamique, des salaires élevés et une qualité de vie exceptionnelle. Ce guide couvre en détail chaque voie d'immigration : le Working Holiday Visa (WHV, 1 an renouvelable, pour les 18-35 ans), le visa étudiant (avec possibilité de travailler 48h par quinzaine), les visas de travail qualifié (skilled visa, avec le système de points), et le chemin vers la résidence permanente. Pour chaque visa, vous trouverez les conditions d'éligibilité exactes, les documents nécessaires, les frais officiels, les délais de traitement réels, et les stratégies pour maximiser vos chances. Le guide inclut aussi des informations pratiques : les villes les plus accessibles (Sydney, Melbourne, Perth, Brisbane), le coût de la vie, la recherche d'emploi et de logement, et les communautés africaines sur place.",
+      "L'Australie offre un marché de l'emploi dynamique, des salaires élevés et une grande qualité de vie. Ce guide détaille les voies d'immigration : visas de travail qualifié et système de points, visa étudiant (avec le droit de travailler pendant les études), chemins vers la résidence permanente. Pour chaque visa : conditions, documents, frais officiels, délais et conseils pour maximiser vos chances.",
     prix: 1890,
     pays: ["Australie"],
-    drapeaux: ["🇦🇺"],
-    image: "/guides/australie.svg",
-    lienAchat: `${BOUTIQUE}`,
-    contenu: [
-      "Working Holiday Visa (WHV) : conditions et renouvellement",
-      "Visa étudiant avec autorisation de travail",
-      "Skilled visa et système de points australien",
-      "Chemin vers la résidence permanente",
-      "Frais officiels et budget réel à prévoir",
-      "Meilleures villes pour s'installer (coût, emploi, communauté)",
-      "Recherche d'emploi : sites, secteurs, salaires moyens",
-      "Communautés africaines et réseaux d'entraide",
+    drapeaux: ["AU"],
+    image: `${P}/australie.jpg`,
+    couverture: { photos: [`${P}/australie.jpg`], haut: "Immigrer en", bas: "Australie", accent: "#F4A261", mention: "Travail, études, résidence : chaque visa pas à pas" },
+    credit: "Photo : Benh LIEU SONG, CC BY-SA 4.0, Wikimedia Commons",
+    lienAchat: BOUTIQUE,
+    accroche: [
+      "L'Australie vous fait rêver, mais les visas vous paraissent impossibles à comprendre ?",
+      "Système de points, visas qualifiés, visa étudiant : sans explication claire, on se perd vite, et beaucoup finissent par payer une agence.",
+      "Ce guide vous montre chaque chemin, avec les vraies conditions, pour faire votre dossier vous-même.",
+    ],
+    pourquoi: [
+      "Chaque type de visa expliqué en français simple",
+      "Le système de points australien, et comment augmenter votre score",
+      "Le visa étudiant et le droit de travailler pendant les études",
+      "Les frais officiels et le budget réel à prévoir",
+      "Les villes où s'installer : coût de la vie, emploi, communautés africaines",
+    ],
+    sommaireTitre: "Ce que vous trouverez dans ce guide",
+    sommaire: [
+      "Les visas de travail qualifié et le système de points",
+      "Le visa étudiant avec autorisation de travail",
+      "Les chemins vers la résidence permanente",
+      "Frais officiels et budget réel",
+      "Sydney, Melbourne, Perth, Brisbane : où s'installer",
+      "Chercher un emploi : sites, secteurs, salaires",
+      "Les communautés africaines et les réseaux d'entraide",
     ],
     faq: [
-      { q: "Le WHV est-il ouvert aux Africains ?", r: "Le WHV est disponible pour certaines nationalités. Le guide liste les pays éligibles et les alternatives si votre pays n'y figure pas." },
-      { q: "Combien faut-il d'argent pour partir ?", r: "Le guide détaille le budget exact : frais de visa, billet, preuve de fonds, premiers mois. Comptez environ 3 000-5 000 € selon le visa." },
-      { q: "Est-ce que je peux rester définitivement ?", r: "Oui, plusieurs chemins mènent à la résidence permanente. Le guide les détaille tous, avec les délais et les conditions." },
+      { q: "Faut-il parler anglais ?", r: "Oui, l'Australie est anglophone et la plupart des visas demandent un test d'anglais. Le guide indique le niveau attendu pour chaque visa." },
+      { q: "Est-ce que je peux rester définitivement ?", r: "Plusieurs chemins mènent à la résidence permanente : le guide les présente avec leurs conditions." },
     ],
   },
   {
     slug: "canada-bourse",
-    titre: "Étudier au Canada avec une Bourse",
+    titre: "Étudier au Canada avec une bourse",
     sousTitre: "Bourses et admissions",
     description:
-      "Comment décrocher une bourse d'études pour le Canada. Programmes, universités accessibles, visa étudiant et budget réel.",
+      "Les bourses ouvertes aux Africains, les universités accessibles, le permis d'études et le budget réel pour étudier au Canada.",
     descriptionLongue:
-      "Le Canada offre certaines des meilleures bourses au monde pour les étudiants africains. Ce guide vous montre exactement comment les obtenir : les programmes de bourses qui acceptent les Africains (bourses du gouvernement canadien, bourses universitaires, bourses d'organismes), les universités les plus accessibles (critères d'admission, taux d'acceptation, frais de scolarité), les démarches de visa étudiant pas à pas, le budget réel à prévoir (logement, nourriture, transports, assurance), et les possibilités de travailler pendant les études (20h/semaine pendant les cours, temps plein pendant les vacances). Le guide couvre aussi les erreurs qui font perdre des mois de préparation et les stratégies pour monter un dossier solide qui sort du lot. Inclut un calendrier type des candidatures (les dates limites varient selon les universités).",
+      "Le Canada propose des bourses ouvertes aux étudiants africains, mais il faut savoir où les chercher et comment monter un dossier qui sort du lot. Ce guide présente les programmes de bourses, les universités accessibles, les démarches du permis d'études, le budget réel (logement, nourriture, transport, assurance) et le droit de travailler pendant les études.",
     prix: 2490,
     pays: ["Canada"],
-    drapeaux: ["🇨🇦"],
-    image: "/guides/canada-bourse.svg",
-    lienAchat: `${BOUTIQUE}`,
-    contenu: [
-      "Programmes de bourses ouverts aux Africains",
-      "Universités accessibles (critères, taux d'acceptation, frais)",
+    drapeaux: ["CA"],
+    image: `${P}/canada-bourse.jpg`,
+    couverture: { photos: [`${P}/canada-bourse.jpg`], haut: "Étudier au Canada", bas: "avec une bourse", accent: "#FFB347", mention: "Bourses, admission, permis d'études : le plan complet" },
+    credit: "Photo : Nayuki, CC BY 2.0, Wikimedia Commons",
+    lienAchat: BOUTIQUE,
+    accroche: [
+      "Étudier au Canada sans avoir des millions sur votre compte, c'est possible ?",
+      "Oui, à condition de connaître les bonnes bourses, les bonnes universités et les bonnes dates. C'est là que la plupart des candidats perdent des mois.",
+      "Ce guide vous donne le plan complet, de la recherche de bourse jusqu'au permis d'études.",
+    ],
+    pourquoi: [
+      "Les programmes de bourses ouverts aux étudiants africains",
+      "Les universités accessibles et leurs conditions d'admission",
       "Comment monter un dossier de candidature solide",
-      "Visa étudiant : démarches pas à pas",
-      "Budget réel (logement, nourriture, transports, assurance)",
-      "Travailler pendant les études (droits et conditions)",
-      "Calendrier des candidatures et dates limites",
-      "Les erreurs qui font perdre des mois",
+      "Le permis d'études pas à pas",
+      "Le budget réel et le droit de travailler pendant les études",
+    ],
+    sommaireTitre: "Ce que vous trouverez dans ce guide",
+    sommaire: [
+      "Les bourses ouvertes aux Africains et ce qu'elles couvrent",
+      "Choisir son université : critères, frais, admission",
+      "Le dossier de candidature qui sort du lot",
+      "Le permis d'études : documents et étapes",
+      "Budget : logement, nourriture, transport, assurance",
+      "Travailler pendant les études",
+      "Calendrier des candidatures",
     ],
     faq: [
-      { q: "Les bourses couvrent-elles tous les frais ?", r: "Certaines bourses sont complètes (frais de scolarité + logement + allocation). D'autres sont partielles. Le guide détaille chaque programme et ce qu'il couvre." },
-      { q: "Faut-il un excellent dossier scolaire ?", r: "Pas toujours. Certains programmes valorisent l'engagement communautaire, le leadership ou l'expérience professionnelle. Le guide vous aide à identifier les programmes qui correspondent à votre profil." },
-      { q: "Combien de temps prend la procédure ?", r: "En général 6 à 12 mois entre la candidature et l'arrivée au Canada. Le guide inclut un calendrier détaillé pour ne rater aucune date limite." },
+      { q: "Les bourses couvrent-elles tout ?", r: "Certaines couvrent les frais de scolarité et une partie de la vie sur place, d'autres sont partielles. Le guide précise ce que couvre chaque programme." },
+      { q: "Faut-il d'excellentes notes ?", r: "Les notes comptent, mais certains programmes regardent aussi l'engagement, le leadership ou l'expérience. Le guide vous aide à viser ceux qui vous correspondent." },
     ],
   },
   {
     slug: "canada-immigration",
     titre: "Immigrer au Canada",
-    sousTitre: "PDF complet",
+    sousTitre: "Toutes les voies d'immigration",
     description:
-      "Résidence permanente, entrée express, PVT, visa de travail : toutes les voies d'immigration vers le Canada expliquées pas à pas.",
+      "Entrée express, programmes des provinces, Québec, permis de travail : toutes les voies d'immigration vers le Canada expliquées pas à pas.",
     descriptionLongue:
-      "Le Canada est la destination numéro 1 pour l'immigration depuis l'Afrique francophone, grâce à ses programmes accessibles et sa politique d'accueil. Ce guide couvre toutes les voies d'immigration : l'Entrée express (système de points CRS, comment maximiser votre score), les programmes des provinces (PNP — chaque province a ses propres critères), le Programme des travailleurs qualifiés, le PVT (Permis Vacances-Travail), le visa de travail avec EIMT, le regroupement familial, et le programme québécois (arrima). Pour chaque voie, vous trouverez les conditions exactes, les documents à préparer, les frais officiels, les délais réels de traitement, et les stratégies pour augmenter vos chances. Le guide inclut aussi les premiers pas après l'arrivée (NAS, carte santé, logement, emploi) et les pièges courants qui ralentissent ou bloquent les dossiers.",
+      "Le Canada accueille chaque année de nombreux immigrants d'Afrique francophone. Ce guide présente toutes les voies : Entrée express et score CRS, programmes des provinces, programme du Québec (Arrima), permis de travail, regroupement familial. Pour chaque voie : conditions, documents, frais, délais, et les premiers pas après l'arrivée.",
     prix: 2070,
     pays: ["Canada"],
-    drapeaux: ["🇨🇦"],
-    image: "/guides/canada.jpg",
-    lienAchat: `${BOUTIQUE}`,
-    contenu: [
+    drapeaux: ["CA"],
+    image: `${P}/canada.jpg`,
+    couverture: { photos: [`${P}/canada.jpg`], haut: "Immigrer au", bas: "Canada", accent: "#FF5A5F", mention: "Entrée express, provinces, Québec : toutes les voies" },
+    credit: "Photo : Wladyslaw, CC BY 3.0, Wikimedia Commons",
+    lienAchat: BOUTIQUE,
+    accroche: [
+      "Le Canada recrute, mais par où commencer ?",
+      "Entrée express, score CRS, programmes des provinces, Arrima : sans plan clair, on tourne en rond pendant des mois.",
+      "Ce guide met toutes les voies côte à côte pour que vous trouviez la vôtre et montiez votre dossier vous-même.",
+    ],
+    pourquoi: [
+      "Toutes les voies d'immigration expliquées en français simple",
+      "Le score CRS : le calculer et l'augmenter",
+      "Les programmes des provinces et celui du Québec",
+      "Les documents, les frais officiels et les délais",
+      "Les premiers pas à l'arrivée : NAS, carte santé, logement, emploi",
+    ],
+    sommaireTitre: "Ce que vous trouverez dans ce guide",
+    sommaire: [
       "Entrée express et système de points CRS",
-      "Programmes des provinces (PNP) détaillés",
-      "PVT (Permis Vacances-Travail) : conditions et candidature",
-      "Visa de travail avec EIMT",
-      "Programme québécois (Arrima)",
+      "Les programmes des provinces (PNP)",
+      "Le programme du Québec (Arrima)",
+      "Permis de travail et offre d'emploi",
       "Regroupement familial",
-      "Premiers pas après l'arrivée (NAS, carte santé, logement)",
-      "Stratégies pour maximiser votre score CRS",
+      "Premiers pas après l'arrivée",
+      "Stratégies pour améliorer votre score",
     ],
     faq: [
-      { q: "Quel est le score CRS minimum pour être invité ?", r: "Le score change à chaque tirage (généralement entre 450 et 500 points). Le guide vous montre comment calculer votre score et les stratégies pour l'augmenter." },
-      { q: "Le Québec a-t-il un système différent ?", r: "Oui, le Québec a son propre programme (Arrima) avec des critères différents, et le français y est un atout majeur. Le guide couvre les deux systèmes." },
-      { q: "Combien de temps prend l'Entrée express ?", r: "En moyenne 6 mois entre l'invitation et la résidence permanente. Mais la préparation du dossier peut prendre 2-3 mois supplémentaires. Le guide détaille chaque étape avec les délais réels." },
+      { q: "Quel score CRS faut-il ?", r: "Le score demandé change à chaque tirage. Le guide explique comment calculer le vôtre et l'améliorer." },
+      { q: "Le Québec est-il différent ?", r: "Oui, il a son propre programme (Arrima), où le français est un vrai atout. Le guide couvre les deux systèmes." },
     ],
   },
 ];

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { BookOpen, ChevronRight, Globe, ShieldCheck, Sparkles } from "lucide-react";
 import { EnTetePublic, PiedPublic } from "@/components/travel/vitrine/Coque";
 import { Reveler } from "@/components/travel/vitrine/Animations";
+import { CouvertureLivre, DrapeauxGuide } from "@/components/travel/guides/CouvertureLivre";
 import { GUIDES, prixFormate } from "@/lib/travel/guides-ebooks";
 
 export const metadata: Metadata = {
@@ -81,16 +81,13 @@ export default function PageGuides() {
             href={`/guides/${g.slug}`}
             className="carte-phare group mb-8 flex flex-col overflow-hidden rounded-carte sm:flex-row"
           >
-            <div className="relative aspect-[4/3] shrink-0 sm:aspect-auto sm:w-[280px]">
-              <Image
-                src={g.image}
-                alt={g.titre}
-                fill
-                className="object-cover transition-transform duration-500 group-hover:scale-105"
-                sizes="(max-width: 640px) 100vw, 280px"
-              />
+            <div
+              className="relative shrink-0 px-16 pt-9 pb-4 sm:w-[300px] sm:px-10"
+              style={{ background: "radial-gradient(90% 80% at 50% 20%, #0B3D2E, #011A14 80%)" }}
+            >
+              <CouvertureLivre guide={g} priorite className="max-w-[220px]" />
               {g.badge ? (
-                <span className="absolute top-3 left-3 rounded-full bg-green-700 px-3 py-1 text-mention font-bold text-on-green">
+                <span className="absolute top-3 left-3 rounded-full bg-[#FFD400] px-3 py-1 text-mention font-bold text-[#011A14]">
                   {g.badge}
                 </span>
               ) : null}
@@ -128,25 +125,20 @@ export default function PageGuides() {
                 href={`/guides/${g.slug}`}
                 className="carte group flex h-full flex-col overflow-hidden rounded-carte transition-colors hover:border-green-600"
               >
-                <div className="relative aspect-[16/10] w-full">
-                  <Image
-                    src={g.image}
-                    alt={g.titre}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  />
+                <div
+                  className="relative px-14 pt-8 pb-3"
+                  style={{ background: "radial-gradient(90% 80% at 50% 20%, #0B3D2E, #011A14 80%)" }}
+                >
+                  <CouvertureLivre guide={g} className="max-w-[190px]" />
                   {g.badge ? (
-                    <span className="absolute top-2.5 left-2.5 rounded-full bg-green-700 px-2.5 py-0.5 text-mention font-bold text-on-green">
+                    <span className="absolute top-2.5 left-2.5 rounded-full bg-[#FFD400] px-2.5 py-0.5 text-mention font-bold text-[#011A14]">
                       {g.badge}
                     </span>
                   ) : null}
                 </div>
                 <div className="flex flex-1 flex-col gap-1.5 p-4">
                   <div className="flex items-center gap-1.5">
-                    {g.drapeaux.map((d) => (
-                      <span key={d} className="text-[18px]">{d}</span>
-                    ))}
+                    <DrapeauxGuide codes={g.drapeaux} />
                     <span className="text-mention text-ink-muted">{g.sousTitre}</span>
                   </div>
                   <h3 className="font-titre text-[17px] font-semibold text-ink leading-snug">
