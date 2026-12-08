@@ -20,7 +20,8 @@ const withPWA = withPWAInit({
   workboxOptions: {
     disableDevLogs: true,
     runtimeCaching: [
-      { urlPattern: ({ url }) => url.hostname.endsWith(".supabase.co"), handler: "NetworkOnly" },
+      // la base : chez Supabase avant le 07/12/2026, sur notre serveur (base.smartbookcm.com) depuis
+      { urlPattern: ({ url }) => url.hostname === "base.smartbookcm.com" || url.hostname.endsWith(".supabase.co"), handler: "NetworkOnly" },
       { urlPattern: ({ url }) => url.pathname.startsWith("/api/"), handler: "NetworkOnly" },
     ],
   },
