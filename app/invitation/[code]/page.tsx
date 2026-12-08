@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Invitation } from "@/components/travel/parrainage/Invitation";
 
-type Params = { params: { code: string } };
+type Params = { params: Promise<{ code: string }> };
 
 const TITRE = "Votre invitation Smart TRAVEL";
 const TEXTE = "Un proche vous invite à préparer votre départ à l'étranger : visas, budget réel, chaque étape et un guide pour chaque pays.";
@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: TITRE, description: TEXTE, images: ["/apercu-voyage.jpg"] },
 };
 
-export default function PageInvitation({ params }: Params) {
+export default async function PageInvitation(props: Params) {
+  const params = await props.params;
   return <Invitation code={decodeURIComponent(params.code).trim().toUpperCase()} />;
 }

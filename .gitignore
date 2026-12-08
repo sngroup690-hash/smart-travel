@@ -69,3 +69,7 @@ recherche/ENVOIS-LANGUES.json
 /public/depot-*/
 recherche/ENVOI-*.json
 recherche/vitrine/.photos.json
+
+# construction Cloudflare
+/.open-next/
+/.wrangler/

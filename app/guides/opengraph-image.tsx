@@ -1,7 +1,8 @@
 import { ImageResponse } from "next/og";
 import { GUIDES } from "@/lib/travel/guides-ebooks";
 
-export const runtime = "edge";
+// fabriquée à chaque demande, comme avant (le « runtime edge » était propre à Vercel ; Cloudflare depuis le 08/12/2026)
+export const dynamic = "force-dynamic";
 export const alt = "Guides Pratiques d'Immigration — Smart TRAVEL";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";

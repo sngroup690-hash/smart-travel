@@ -33,7 +33,8 @@ type Params = { params: Promise<{ slug: string }> };
 // Les prix, liens et textes des boutons viennent de l'admin : la page se refait au plus toutes les minutes.
 export const revalidate = 60;
 
-export async function generateMetadata({ params }: Params): Promise<Metadata> {
+export async function generateMetadata(props: Params): Promise<Metadata> {
+  const params = await props.params;
   const { slug } = await params;
   const { guides } = await guidesDuSite();
   const g = guides.find((x) => x.slug === slug);
@@ -192,7 +193,8 @@ const PHRASES_APPEL = [
   "Recevez le guide maintenant et avancez dès ce soir.",
 ];
 
-export default async function PageGuide({ params }: Params) {
+export default async function PageGuide(props: Params) {
+  const params = await props.params;
   const { slug } = await params;
   const { guides, communs } = await guidesDuSite();
   const g = guides.find((x) => x.slug === slug);

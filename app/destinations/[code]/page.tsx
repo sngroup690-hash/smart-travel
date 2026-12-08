@@ -12,7 +12,8 @@ export async function generateStaticParams() {
   return [];
 }
 
-export async function generateMetadata({ params }: { params: { code: string } }): Promise<Metadata> {
+export async function generateMetadata(props: { params: Promise<{ code: string }> }): Promise<Metadata> {
+  const params = await props.params;
   const d = await lireDestinationPublique(params.code);
   if (!d) return { title: "Destination" };
   const titre = `Partir ${versLePays(d.code, d.nom)}`;
@@ -27,7 +28,8 @@ export async function generateMetadata({ params }: { params: { code: string } })
   };
 }
 
-export default async function PageUneDestination({ params }: { params: { code: string } }) {
+export default async function PageUneDestination(props: { params: Promise<{ code: string }> }) {
+  const params = await props.params;
   const [d, toutes] = await Promise.all([lireDestinationPublique(params.code), lireDestinationsPubliques()]);
   if (!d) notFound();
   // Quatre autres pays à découvrir : ceux qui ont une photo d'abord, en tournant d'un pays à l'autre.

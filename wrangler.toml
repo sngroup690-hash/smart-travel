@@ -1,0 +1,15 @@
+# Smart TRAVEL chez Cloudflare (08/12/2026), sur le modèle de Smart Book : à chaque changement poussé sur master,
+# Cloudflare (« Workers Builds ») construit le site (npx opennextjs-cloudflare build) et le met en ligne (npx wrangler deploy).
+name = "smart-travel"
+main = ".open-next/worker.js"
+compatibility_date = "2026-04-10"
+compatibility_flags = ["nodejs_compat", "no_handle_cross_request_promise_resolution"]
+upload_source_maps = false
+
+routes = [
+  { pattern = "travel.smartbookcm.com/*", zone_name = "smartbookcm.com" }
+]
+
+[assets]
+directory = ".open-next/assets"
+binding = "ASSETS"

@@ -11,9 +11,10 @@ import { dateFr, lienPrixVol, lireContactsPour, lireRegle1, REGIMES, type Contac
 
 export const revalidate = 3600;
 
-type Params = { params: { depart: string; arrivee: string } };
+type Params = { params: Promise<{ depart: string; arrivee: string }> };
 
-export async function generateMetadata({ params }: Params): Promise<Metadata> {
+export async function generateMetadata(props: Params): Promise<Metadata> {
+  const params = await props.params;
   const d = params.depart.toUpperCase();
   const a = params.arrivee.toUpperCase();
   const r = await lireRegle1(d, a);
@@ -33,7 +34,8 @@ const TYPES: Record<ContactVisa["type"], string> = {
   agence: "Agence",
 };
 
-export default async function FicheSansVisa({ params }: Params) {
+export default async function FicheSansVisa(props: Params) {
+  const params = await props.params;
   const depart = params.depart.toUpperCase();
   const arrivee = params.arrivee.toUpperCase();
   const [regle, contacts] = await Promise.all([lireRegle1(depart, arrivee), lireContactsPour(depart, arrivee)]);

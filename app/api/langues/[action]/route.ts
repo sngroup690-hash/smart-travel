@@ -13,7 +13,8 @@ const ACTIONS = new Set(["audio", "corriger", "oral", "examinateur"]);
 // Un enregistrement de voix de 5 minutes pèse environ 1,5 Mo une fois mis en texte pour l'envoi.
 const TAILLE_MAX = 4_000_000;
 
-export async function POST(requete: Request, { params }: { params: { action: string } }) {
+export async function POST(requete: Request, props: { params: Promise<{ action: string }> }) {
+  const params = await props.params;
   const action = params.action;
   if (!ACTIONS.has(action)) return NextResponse.json({ erreur: "Demande inconnue." }, { status: 404 });
   const texte = await requete.text().catch(() => "");

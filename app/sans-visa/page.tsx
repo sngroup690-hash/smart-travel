@@ -18,7 +18,8 @@ export const metadata: Metadata = {
   openGraph: { title: "Où aller sans visa ? | Smart TRAVEL", description: "Les pays ouverts à votre passeport, avec la durée, les frais et les contacts sur place.", url: "/sans-visa" },
 };
 
-export default async function PageSansVisa({ searchParams }: { searchParams: { depart?: string } }) {
+export default async function PageSansVisa(props: { searchParams: Promise<{ depart?: string }> }) {
+  const searchParams = await props.searchParams;
   const demande = (searchParams.depart ?? "CM").toUpperCase();
   const choix = DEPARTS_VOYAGE.find((p) => p.code === demande) ?? DEPARTS_VOYAGE[0];
   const pays = { code: choix.code, nom: nomPays(choix.code) };

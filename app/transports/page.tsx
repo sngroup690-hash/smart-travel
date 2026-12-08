@@ -25,7 +25,8 @@ function duPays(t: Transports, pays: string): Transports {
   return { operateurs: t.operateurs.filter((o) => o.pays === pays), lieux: t.lieux.filter((l) => l.pays === pays), lignes: t.lignes.filter((l) => l.pays === pays) };
 }
 
-export default async function PageTransports({ searchParams }: { searchParams: { pays?: string } }) {
+export default async function PageTransports(props: { searchParams: Promise<{ pays?: string }> }) {
+  const searchParams = await props.searchParams;
   const t = await lireTransports();
   const codes = [...new Set(t.lignes.map((l) => l.pays))].sort((a, b) => (ORDRE.indexOf(a) + 1 || 99) - (ORDRE.indexOf(b) + 1 || 99) || nomPays(a).localeCompare(nomPays(b), "fr"));
   const demande = (searchParams.pays ?? "").toUpperCase();

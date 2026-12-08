@@ -5,7 +5,8 @@ import { EspaceTransporteurPage } from "@/components/travel/voyage/EspaceTranspo
 // Espace d'une compagnie de transport : lien personnel envoyé par Smart TRAVEL, jamais indexé.
 export const metadata: Metadata = { title: "Espace compagnie", robots: { index: false, follow: false } };
 
-export default function PageEspaceTransporteur({ params }: { params: { jeton: string } }) {
+export default async function PageEspaceTransporteur(props: { params: Promise<{ jeton: string }> }) {
+  const params = await props.params;
   return (
     <div className="min-h-dvh">
       <EnTetePublic />

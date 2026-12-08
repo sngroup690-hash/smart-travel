@@ -8,7 +8,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/billet" },
 };
 
-export default function PageBillet({ searchParams }: { searchParams: { destination?: string | string[] } }) {
+export default async function PageBillet(props: { searchParams: Promise<{ destination?: string | string[] }> }) {
+  const searchParams = await props.searchParams;
   const brut = Array.isArray(searchParams.destination) ? searchParams.destination[0] : searchParams.destination;
   const destination = brut && /^[A-Za-z]{2}$/.test(brut) ? brut.toUpperCase() : null;
   return <DemandeBillet destinationDepart={destination} />;

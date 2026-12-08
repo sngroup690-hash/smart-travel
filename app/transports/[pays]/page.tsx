@@ -12,9 +12,10 @@ import { lireTransports, MODES, type Lieu } from "@/lib/travel/voyage";
 
 export const revalidate = 3600;
 
-type Params = { params: { pays: string } };
+type Params = { params: Promise<{ pays: string }> };
 
-export function generateMetadata({ params }: Params): Metadata {
+export async function generateMetadata(props: Params): Promise<Metadata> {
+  const params = await props.params;
   const nom = nomPays(params.pays);
   return {
     title: `Voyager au ${nom} : car, train, avion, bateau`,
@@ -25,7 +26,8 @@ export function generateMetadata({ params }: Params): Metadata {
 
 const TYPE_LIEU: Record<Lieu["type"], string> = { gare: "Gare", agence: "Agence", aeroport: "Aéroport", port: "Port / gare maritime" };
 
-export default async function PagePaysTransports({ params }: Params) {
+export default async function PagePaysTransports(props: Params) {
+  const params = await props.params;
   const code = params.pays.toUpperCase();
   if (!/^[A-Z]{2}$/.test(code)) notFound();
   const t = await lireTransports(code);

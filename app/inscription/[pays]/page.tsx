@@ -10,7 +10,7 @@ import { apercuPartage } from "@/lib/travel/apercu";
 export const revalidate = 600;
 export const dynamicParams = false;
 
-type Params = { params: { pays: string } };
+type Params = { params: Promise<{ pays: string }> };
 
 export function generateStaticParams() {
   return DESTINATIONS.map((d) => ({ pays: d.code.toLowerCase() }));
@@ -20,7 +20,8 @@ function destination(code: string) {
   return DESTINATIONS.find((d) => d.code === code.toUpperCase()) ?? null;
 }
 
-export function generateMetadata({ params }: Params): Metadata {
+export async function generateMetadata(props: Params): Promise<Metadata> {
+  const params = await props.params;
   const d = destination(params.pays);
   if (!d) return {};
   const ou = versLePays(d.code, d.nom);
@@ -32,7 +33,8 @@ export function generateMetadata({ params }: Params): Metadata {
   };
 }
 
-export default async function InscriptionPays({ params }: Params) {
+export default async function InscriptionPays(props: Params) {
+  const params = await props.params;
   const d = destination(params.pays);
   if (!d) notFound();
   const [destinations, offres, vitrine] = await Promise.all([

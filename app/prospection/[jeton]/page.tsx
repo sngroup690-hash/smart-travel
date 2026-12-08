@@ -5,7 +5,8 @@ import { ListeACocher } from "@/components/travel/voyage/ListeACocher";
 // Liste de prospection à cocher : lien secret de Frank (envoyé dans ses « Messages enregistrés » Telegram), jamais indexé.
 export const metadata: Metadata = { title: "Prospection à cocher", robots: { index: false, follow: false } };
 
-export default function PageProspectionACocher({ params }: { params: { jeton: string } }) {
+export default async function PageProspectionACocher(props: { params: Promise<{ jeton: string }> }) {
+  const params = await props.params;
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-[640px] flex-col gap-4 px-4 pb-10 pt-safe">
       <div className="flex items-center gap-2 pt-4">

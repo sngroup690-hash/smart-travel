@@ -6,7 +6,7 @@ import { NextResponse, type NextRequest } from "next/server";
 // qui reste ainsi une page fixe et rapide (pas de lecture à chaque visite).
 export function middleware(requete: NextRequest) {
   const reponse = NextResponse.next();
-  const pays = (requete.headers.get("x-vercel-ip-country") ?? "").toUpperCase();
+  const pays = (requete.headers.get("cf-ipcountry") ?? requete.headers.get("x-vercel-ip-country") ?? "").toUpperCase();
   if (/^[A-Z]{2}$/.test(pays) && requete.cookies.get("tv_pays_visiteur")?.value !== pays) {
     reponse.cookies.set("tv_pays_visiteur", pays, { path: "/", maxAge: 60 * 60 * 24 * 7, sameSite: "lax" });
   }

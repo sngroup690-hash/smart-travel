@@ -10,7 +10,8 @@ export const maxDuration = 60;
 const RELAIS = (process.env.NEXT_PUBLIC_RELAIS_URL || "https://relais.smartbookcm.com").replace(/\/$/, "");
 const CHEMINS: Record<string, string> = { metier: "/travel/emploi/metier", cv: "/travel/cv/ia", essai: "/travel/push/essai", fiche: "/travel/emploi/fiche" };
 
-export async function POST(requete: Request, { params }: { params: { action: string } }) {
+export async function POST(requete: Request, props: { params: Promise<{ action: string }> }) {
+  const params = await props.params;
   const chemin = CHEMINS[params.action];
   if (!chemin) return NextResponse.json({ erreur: "Demande inconnue." }, { status: 404 });
   let corps: unknown;
@@ -33,7 +34,8 @@ export async function POST(requete: Request, { params }: { params: { action: str
 }
 
 // Clé publique des notifications du téléphone (la même tant que le relais garde sa clé de service).
-export async function GET(_requete: Request, { params }: { params: { action: string } }) {
+export async function GET(_requete: Request, props: { params: Promise<{ action: string }> }) {
+  const params = await props.params;
   if (params.action !== "cle") return NextResponse.json({ erreur: "Demande inconnue." }, { status: 404 });
   try {
     const r = await fetch(`${RELAIS}/travel/push/cle`, { signal: AbortSignal.timeout(15_000), cache: "no-store" });
