@@ -16,6 +16,7 @@ import { ChampsContact, lireSaisie, saisieDepuis, type SaisieContact } from "@/c
 import { useSession } from "@/components/travel/Session";
 import { NUMERO_INTERNATIONAL } from "@/lib/travel/contact";
 import { lireGroupeTunnel } from "@/lib/travel/tunnel";
+import { CLE_GROUPE_REJOINT } from "@/components/travel/ProposerInstallation";
 
 /** Compte ouvert mais sans numéro WhatsApp : on le demande avant de montrer le groupe. */
 function NumeroManquant() {
@@ -141,7 +142,7 @@ export function EtapeGroupe() {
             href={lien}
             target="_blank"
             rel="noopener noreferrer"
-            onClick={() => setTouche(true)}
+            onClick={() => { setTouche(true); try { window.localStorage.setItem(CLE_GROUPE_REJOINT, "1"); } catch { /* stockage indisponible */ } }}
             className="bouton-vert inline-flex min-h-[58px] items-center justify-center gap-2 rounded-champ px-5 text-[17px] font-semibold"
           >
             <MessageCircle aria-hidden size={22} /> Rejoindre le groupe WhatsApp

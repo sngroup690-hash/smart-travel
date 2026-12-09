@@ -5,6 +5,7 @@ import { FournisseurSession } from "@/components/travel/Session";
 import { LangueAuDemarrage } from "@/components/travel/BoutonsAffichage";
 import { SCRIPT_LANGUE } from "@/lib/i18n/traduire";
 import { PixelMeta } from "@/components/travel/PixelMeta";
+import ProposerInstallation from "@/components/travel/ProposerInstallation";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -82,6 +83,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <FournisseurSession>{children}</FournisseurSession>
         <PixelMeta />
         <LangueAuDemarrage />
+        <ProposerInstallation />
       </body>
     </html>
   );
