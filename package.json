@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev -p 3160",
-    "build": "vitest run && next build",
+    "build": "opennextjs-cloudflare build",
+    "build:next": "vitest run && next build",
     "start": "next start -p 3160",
     "lint": "next lint",
     "test": "vitest run",
