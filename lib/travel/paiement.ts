@@ -90,6 +90,7 @@ export function fcfa(montant: number): string {
 /** « par mois » pour 30 jours, sinon « pour 90 jours ». */
 export function duree(jours: number): string {
   if (jours === 30 || jours === 31) return "par mois";
+  if (jours >= 180 && jours <= 184) return "pour 6 mois";
   if (jours === 365 || jours === 366) return "par an";
   return `pour ${jours} jours`;
 }
@@ -132,7 +133,7 @@ export function droits(r: Reglages): { gratuit: Droit[]; essentiel: Droit[]; com
       { texte: "Votre CV au format du pays d'arrivée", ouvert: true },
       { texte: "Les langues sans limite, avec les examens blancs", ouvert: true },
       // Guides des destinations (session langues, décision de Frank du 16/11) : ouverts par tv_complet_de.
-      { texte: "Le guide complet de chaque destination : visas, budget, installation, travail, pièges et conseils de Frank Simo", ouvert: true },
+      { texte: "Tous les guides des destinations compris : visas, budget, installation, travail, pièges et conseils de Frank Simo", ouvert: true },
     ],
   };
 }

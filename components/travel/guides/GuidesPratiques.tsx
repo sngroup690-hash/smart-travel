@@ -49,13 +49,13 @@ export function GuidesPratiques({ guides }: { guides: Guide[] }) {
         <p className="text-petit text-ink-muted">Pour immigrer sans agence</p>
         <h1 className="titre-lueur text-[26px]">Guides pratiques</h1>
         <p className="mt-1 text-petit text-ink-muted">
-          {acces?.complet ? "Avec votre accès complet, tous les guides sont offerts : ouvrez-les et téléchargez-les." : "Chaque guide est offert avec l'accès complet à Smart TRAVEL. Vous pouvez aussi acheter un guide seul."}
+          {acces?.complet ? "Avec l'abonnement Complet, tous les guides sont compris : ouvrez-les et téléchargez-les." : "Un guide acheté seul n'ouvre que ce guide. L'abonnement Complet (1 mois, 6 mois ou 1 an) ouvre tous les guides."}
         </p>
       </div>
       {acces && !acces.complet && (
         <Carte phare className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-[15px] text-ink">Tous les guides offerts, plus le suivi de votre dossier pas à pas.</p>
-          <Link href="/abonnement" className="bouton-vert inline-flex min-h-[48px] items-center justify-center rounded-champ px-5 text-[15px] font-semibold">Prendre l&apos;accès complet</Link>
+          <Link href="/abonnement" className="bouton-vert inline-flex min-h-[48px] items-center justify-center rounded-champ px-5 text-[15px] font-semibold">Prendre l&apos;abonnement Complet</Link>
         </Carte>
       )}
       <ul className="grid gap-3 sm:grid-cols-2">
@@ -79,7 +79,7 @@ export function GuidesPratiques({ guides }: { guides: Guide[] }) {
                   <Link href={`/guides/${g.slug}`} className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-champ border border-line bg-white px-4 text-[15px] font-semibold text-ink hover:border-green-600">
                     <Lock aria-hidden size={16} /> Acheter ce guide · {prixFormate(g.prix)}
                   </Link>
-                  <Link href="/abonnement" className="text-center text-petit font-semibold text-green-700 underline">ou l&apos;avoir offert avec l&apos;accès complet</Link>
+                  <Link href="/abonnement" className="text-center text-petit font-semibold text-green-700 underline">ou l&apos;avoir avec l&apos;abonnement Complet</Link>
                 </div>
               ) : <div className="h-12 animate-pulse rounded-champ bg-line" aria-busy />}
               {ouvert === g.slug && erreur[g.slug] && <p className="text-petit text-danger">{erreur[g.slug]}</p>}

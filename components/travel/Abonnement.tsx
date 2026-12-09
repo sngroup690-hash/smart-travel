@@ -84,6 +84,8 @@ export function Abonnement() {
   const [essaiOffre, setEssaiOffre] = useState(0);
   const [maintenant, setMaintenant] = useState<Date | null>(null);
   const [choisie, setChoisie] = useState("");
+  // Durée choisie pour Complet (1 mois, 6 mois, 1 an : formules de niveau 2 réglables dans l'admin).
+  const [dureeComplet, setDureeComplet] = useState("");
   const [pays, setPays] = useState(() => paysPaiement(s.reponses.paysDepart));
   const [moyens, setMoyens] = useState<Moyen[]>([]);
   const [chargementMoyens, setChargementMoyens] = useState<"en-cours" | "fini">("en-cours");
@@ -287,7 +289,13 @@ export function Abonnement() {
   const reglages = offre?.reglages ?? REGLAGES_DEFAUT;
   const d = droits(reglages);
   const essentiel = formules.find((f) => f.niveau === 1);
-  const complet = formules.find((f) => f.niveau === 2);
+  const durees = formules.filter((f) => f.niveau === 2).sort((a, b) => a.jours - b.jours);
+  const complet = durees.find((f) => f.code === dureeComplet) ?? durees[0];
+  const completMois = durees[0];
+  /** Mois couverts par une formule (30 jours = 1 mois, 182 = 6, 365 = 12). */
+  const mois = (f: Formule) => Math.max(1, Math.round(f.jours / 30.4));
+  /** Ce que la durée fait gagner par rapport au mois payé chaque mois. */
+  const economie = (f: Formule) => (completMois && f.code !== completMois.code ? Math.max(0, completMois.prixFcfa * mois(f) - f.prixFcfa) : 0);
   const formule = formules.find((f) => f.code === choisie);
   const niveau = s.abonnement?.niveau ?? 0;
   const situation = maintenant ? phraseSituation(s.abonnement ?? { acces: "EXPIRE", complet: false, niveau: 0, essaiFin: s.essaiFin, expireLe: null, completLe: null }, formules, maintenant) : null;
@@ -434,7 +442,41 @@ export function Abonnement() {
             </Niveau>
           ) : null}
           {complet ? (
-            <Niveau nom={complet.nom} prix={fcfa(complet.prixFcfa)} barre={prixNormal(complet)} detail={duree(complet.jours)} lignes={d.complet} phare badge={niveau === 2 ? "Votre formule" : "Tout Smart TRAVEL"}>
+            <Niveau nom="Complet" prix={fcfa(complet.prixFcfa)} barre={prixNormal(complet)} detail={duree(complet.jours)} lignes={d.complet} phare badge={niveau === 2 ? "Votre formule" : "Tout Smart TRAVEL"}>
+              {durees.length > 1 ? (
+                <div className="flex flex-col gap-2">
+                  <p className="text-petit font-semibold text-ink">Durée</p>
+                  <div className="grid grid-cols-3 gap-2" role="radiogroup" aria-label="Durée de la formule Complet">
+                    {durees.map((f) => {
+                      const actif = f.code === complet.code;
+                      const gain = economie(f);
+                      return (
+                        <button
+                          key={f.code}
+                          type="button"
+                          role="radio"
+                          aria-checked={actif}
+                          onClick={() => setDureeComplet(f.code)}
+                          className={cx(
+                            "flex min-h-[64px] flex-col items-center justify-center gap-0.5 rounded-champ border px-1 py-2 text-center",
+                            actif ? "border-green-700 bg-green-100" : "border-line bg-white",
+                          )}
+                        >
+                          <span className="text-[14px] font-semibold text-ink">{mois(f) >= 12 ? `${Math.round(mois(f) / 12)} an` : `${mois(f)} mois`}</span>
+                          <span className="montant text-mention text-ink-muted">{fcfa(f.prixFcfa)}</span>
+                          {gain > 0 ? <span className="text-mention font-semibold text-green-700">−{fcfa(gain)}</span> : null}
+                        </button>
+                      );
+                    })}
+                  </div>
+                  {mois(complet) > 1 ? (
+                    <p className="text-petit text-ink-muted">
+                      Soit {fcfa(Math.round(complet.prixFcfa / mois(complet) / 10) * 10)} par mois
+                      {economie(complet) > 0 ? <>, {fcfa(economie(complet))} de moins qu&apos;en payant chaque mois</> : null}. Payé une fois, rien ne se renouvelle tout seul.
+                    </p>
+                  ) : null}
+                </div>
+              ) : null}
               <Bouton variante={choisie === complet.code ? "principal" : "or"} onClick={() => choisir(complet)} aria-pressed={choisie === complet.code}>
                 {bouton(complet)}
               </Bouton>

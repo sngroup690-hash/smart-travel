@@ -61,6 +61,7 @@ describe("écriture des montants", () => {
     expect(duree(30)).toBe("par mois");
     expect(duree(90)).toBe("pour 90 jours");
     expect(duree(365)).toBe("par an");
+    expect(duree(182)).toBe("pour 6 mois");
   });
 });
 
@@ -84,7 +85,7 @@ describe("ce que chaque niveau ouvre", () => {
   });
   it("Complet ouvre tout, guides des destinations compris", () => {
     expect(d.complet.every((x) => x.ouvert)).toBe(true);
-    expect(d.complet.map((x) => x.texte).join(" ")).toMatch(/Essentiel.*emploi.*CV.*examens blancs.*guide complet de chaque destination/);
+    expect(d.complet.map((x) => x.texte).join(" ")).toMatch(/Essentiel.*emploi.*CV.*examens blancs.*Tous les guides des destinations/);
     expect(d.essentiel.find((x) => !x.ouvert)?.texte).toMatch(/guides complets des destinations/);
   });
   it("accorde le singulier et suit un réglage mis à zéro", () => {
