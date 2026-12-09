@@ -5,7 +5,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { Briefcase, Bus, CreditCard, Crown, Hourglass, Languages, LayoutDashboard, ListChecks, MapPinned, Plane, UserRound } from "lucide-react";
+import { BookOpen, Briefcase, Bus, CreditCard, Crown, Hourglass, Languages, LayoutDashboard, ListChecks, MapPinned, Plane, UserRound } from "lucide-react";
 import { cx } from "@/components/ui/base";
 import { etatAcces } from "@/lib/travel/essai";
 import { BoutonsAffichage } from "./BoutonsAffichage";
@@ -25,6 +25,8 @@ export const ONGLETS = [
   { href: "/langues", nom: "Anglais", nomOrdinateur: "Anglais et langues", Icone: Languages, telephone: true },
   { href: "/demarches", nom: "Démarches", Icone: MapPinned, telephone: true },
   { href: "/emploi", nom: "Emploi", Icone: Briefcase, telephone: true },
+  // Frank (09/12/2026) : les guides PDF ont leur rubrique (avant, seulement par un lien)
+  { href: "/guides-pratiques", nom: "Guides", nomOrdinateur: "Guides pratiques", Icone: BookOpen, telephone: true },
   { href: "/abonnement", nom: "Abonnement", Icone: CreditCard, telephone: false },
   { href: "/profil", nom: "Profil", Icone: UserRound, telephone: false },
 ] as const;

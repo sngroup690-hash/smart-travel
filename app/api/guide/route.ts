@@ -39,6 +39,12 @@ export async function POST(requete: Request) {
     return NextResponse.json({ erreur: "Demande illisible." }, { status: 400 });
   }
   if (!corps || typeof corps !== "object") return NextResponse.json({ erreur: "Demande illisible." }, { status: 400 });
+  // rubrique « Guides pratiques » de l'application : guide offert avec l'accès complet (ou déjà acheté avec l'e-mail du compte)
+  if (corps.abonne === true) {
+    if (typeof corps.jeton !== "string" || corps.jeton.length > 4000) return NextResponse.json({ erreur: "Connectez-vous pour ouvrir vos guides." }, { status: 401 });
+    if (corps.guide !== undefined && (typeof corps.guide !== "string" || !/^[a-z0-9-]{2,60}$/.test(corps.guide))) return NextResponse.json({ erreur: "Guide inconnu." }, { status: 400 });
+    return relais("/travel/guide/abonne", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ jeton: corps.jeton, guide: corps.guide }) });
+  }
   const { guide, email, nom, operateur, pays, telephone, otp } = corps;
   if (typeof guide !== "string" || !/^[a-z0-9-]{2,60}$/.test(guide)) return NextResponse.json({ erreur: "Guide inconnu." }, { status: 400 });
   return relais("/travel/guide/payer", {
