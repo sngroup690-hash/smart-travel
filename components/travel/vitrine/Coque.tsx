@@ -16,12 +16,26 @@ const LIENS_PIED = [
   ["/transporteurs", "Compagnies de car, train, bateau : devenez partenaire"],
 ] as const;
 
-export function EnTetePublic({ surPhoto = false }: { surPhoto?: boolean }) {
+/** `ferme` : page de vente d'un guide (campagne) : le logo seul, sans lien vers le reste du site (09/12/2026). */
+export function EnTetePublic({ surPhoto = false, ferme = false }: { surPhoto?: boolean; ferme?: boolean }) {
+  const marque = (
+    <>
+      <Logo taille={34} />
+      <span className={cx("hidden font-titre text-[17px] font-semibold min-[400px]:inline", surPhoto ? "text-[#ffffff]" : "text-ink")}>{NOM}</span>
+    </>
+  );
+  if (ferme) {
+    return (
+      <div className={cx("relative z-10 mx-auto flex w-full max-w-[1080px] items-center justify-between gap-3 px-4 py-4 pt-safe", surPhoto && "text-[#ffffff]")}>
+        <span className="flex min-h-[44px] items-center gap-2">{marque}</span>
+        <BoutonsAffichage surPhoto={surPhoto} />
+      </div>
+    );
+  }
   return (
     <div className={cx("relative z-10 mx-auto flex w-full max-w-[1080px] items-center justify-between gap-3 px-4 py-4 pt-safe", surPhoto && "text-[#ffffff]")}>
       <Link href="/" className="flex min-h-[44px] items-center gap-2">
-        <Logo taille={34} />
-        <span className={cx("hidden font-titre text-[17px] font-semibold min-[400px]:inline", surPhoto ? "text-[#ffffff]" : "text-ink")}>{NOM}</span>
+        {marque}
       </Link>
       <nav aria-label="Pages" className="flex items-center gap-1.5 sm:gap-2">
         <BoutonsAffichage surPhoto={surPhoto} />
@@ -48,13 +62,15 @@ export function EnTetePublic({ surPhoto = false }: { surPhoto?: boolean }) {
   );
 }
 
-export function PiedPublic() {
+export function PiedPublic({ ferme = false }: { ferme?: boolean }) {
   return (
     <footer className="mt-6 flex flex-col gap-1 border-t border-line pt-6 text-mention text-ink-muted">
       <p>{NOM} informe et accompagne. Il ne remplace ni un consulat, ni un avocat, et ne vend aucun visa.</p>
       <p>
         Les offres d&apos;emploi viennent de sites publics : vérifiez toujours l&apos;employeur, et ne payez jamais pour être embauché. Un service de Frank Simo.
       </p>
+      {ferme ? null : (
+        <>
       {/* Agences partenaires (session « agences », 16/11/2026). Liens hauts de 44 points : faciles à toucher au doigt. */}
       <ul className="flex flex-wrap gap-x-4">
         {LIENS_PIED.map(([href, nom]) => (
@@ -66,6 +82,8 @@ export function PiedPublic() {
         ))}
       </ul>
       <BarreMembre />
+        </>
+      )}
     </footer>
   );
 }

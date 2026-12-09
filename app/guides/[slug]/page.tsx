@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
-  ArrowLeft,
   BadgeCheck,
   CheckCircle2,
   ChevronRight,
@@ -11,7 +9,6 @@ import {
   Download,
   FileText,
   Gift,
-  Globe2,
   Lock,
   MessageCircle,
   Share2,
@@ -122,6 +119,37 @@ function Prix({ g, grand = false }: { g: GuideAffiche; grand?: boolean }) {
   );
 }
 
+/**
+ * Frank (09/12/2026) : sous le bouton « Acheter », ce que l'achat donne. La page du guide est une page de vente fermée
+ * (campagne Meta) : ni les autres guides, ni l'application ; tout s'ouvre après l'achat.
+ */
+const AVANTAGES = [
+  { Icone: Download, titre: "Le guide complet en PDF", texte: "reçu tout de suite par e-mail, à garder à vie" },
+  { Icone: Gift, titre: "1 mois de Smart TRAVEL offert", texte: "votre dossier pas à pas, les démarches de votre ville, les offres d'emploi et un conseiller" },
+  { Icone: Users, titre: "Le groupe WhatsApp des lecteurs", texte: "questions, entraide et nouveautés, avec d'autres personnes qui préparent le même projet" },
+];
+
+function Avantages({ sombre = false }: { sombre?: boolean }) {
+  return (
+    <div className={sombre ? "w-full max-w-[420px] text-left" : "rounded-champ border border-[#FFD400]/45 bg-[#FFD400]/8 p-4"}>
+      <p className={`mb-2.5 text-mention font-bold tracking-wide uppercase ${sombre ? "text-[#FFD400]" : "text-ink"}`}>Avec votre achat</p>
+      <ul className="flex flex-col gap-2.5">
+        {AVANTAGES.map(({ Icone, titre, texte }) => (
+          <li key={titre} className="flex items-start gap-2.5">
+            <Icone aria-hidden size={18} className={`mt-0.5 shrink-0 ${sombre ? "text-[#FFD400]" : "text-green-700"}`} />
+            <span className={`text-petit leading-snug ${sombre ? "text-[rgba(255,255,255,0.85)]" : "text-ink-muted"}`}>
+              <strong className={sombre ? "text-[#ffffff]" : "text-ink"}>{titre}</strong> : {texte}
+            </span>
+          </li>
+        ))}
+      </ul>
+      <p className={`mt-3 text-mention ${sombre ? "text-[rgba(255,255,255,0.6)]" : "text-ink-muted"}`}>
+        L&apos;application et le groupe sont réservés aux acheteurs du guide : ils s&apos;ouvrent juste après le paiement.
+      </p>
+    </div>
+  );
+}
+
 function CarteAchat({ g, bouton }: { g: GuideAffiche; bouton: string }) {
   const partage = `https://wa.me/?text=${encodeURIComponent(`${g.titre} : https://travel.smartbookcm.com/guides/${g.slug}`)}`;
   const aide = `https://wa.me/${WHATSAPP_SUPPORT}?text=${encodeURIComponent(`Bonjour, j'ai une question sur le guide « ${g.titre} ».`)}`;
@@ -149,6 +177,7 @@ function CarteAchat({ g, bouton }: { g: GuideAffiche; bouton: string }) {
           <Lock aria-hidden size={13} />
           Paiement sécurisé · guide reçu tout de suite par email
         </p>
+        <Avantages />
         <div>
           <p className="mb-2 text-center text-mention text-ink-muted">Moyens de paiement</p>
           <ul className="flex flex-wrap justify-center gap-1.5">
@@ -182,6 +211,9 @@ function AppelAchat({ g, texte, phrase }: { g: GuideAffiche; texte: string; phra
       <p className="flex items-center gap-1.5 text-mention text-ink-muted">
         <Download aria-hidden size={13} /> Téléchargement immédiat · Mobile Money ou carte
       </p>
+      <p className="flex items-center gap-1.5 text-mention font-semibold text-ink">
+        <Gift aria-hidden size={13} className="text-green-700" /> + 1 mois de Smart TRAVEL offert et le groupe WhatsApp des lecteurs
+      </p>
     </div>
   );
 }
@@ -204,7 +236,6 @@ export default async function PageGuide(props: Params) {
   const bouton = (i: number) => boutons[i % boutons.length];
   const infos: InfosGuide = { pixel: communs.pixel, slug: g.slug, titre: g.titre, prix: g.prix };
 
-  const autres = guides.filter((a) => a.slug !== slug && !a.masque);
   const avis = g.avis ?? [];
   const noteVisible = g.stats && g.stats.note >= 80;
   const descChariow = DESCRIPTIONS_CHARIOW[g.slug];
@@ -226,12 +257,9 @@ export default async function PageGuide(props: Params) {
           style={{ backgroundImage: `url(${g.image})`, backgroundSize: "cover", backgroundPosition: "center", filter: "blur(28px) saturate(1.2)", transform: "scale(1.2)" }}
         />
         <div aria-hidden className="absolute inset-0" style={{ background: "linear-gradient(180deg, rgb(1 26 20 / 0.55), rgb(1 26 20 / 0.92))" }} />
-        <EnTetePublic surPhoto />
+        <EnTetePublic surPhoto ferme />
         <div className="relative mx-auto w-full max-w-[1180px] px-4 pt-4 pb-8 lg:pb-14">
           <div className="lg:max-w-[calc(100%-400px)]">
-            <Link href="/guides" className="entree-1 mb-4 inline-flex min-h-[44px] items-center gap-1.5 text-petit text-[rgba(255,255,255,0.75)] hover:text-[#ffffff]">
-              <ArrowLeft aria-hidden size={16} /> Tous les guides
-            </Link>
             <p className="entree-1 mb-3 flex flex-wrap items-center gap-2 text-petit font-semibold tracking-wide text-[#FFD400] uppercase">
               <DrapeauxGuide codes={g.drapeaux} taille={18} />
               {g.sousTitre}
@@ -391,6 +419,7 @@ export default async function PageGuide(props: Params) {
                   </p>
                   <p className="font-titre text-[30px] font-bold">{prixFormate(g.prix)}</p>
                   <BoutonAchat texte={bouton(boutons.length - 1)} className="w-full max-w-[380px]" />
+                  <Avantages sombre />
                 </div>
               </section>
             </Reveler>
@@ -405,7 +434,7 @@ export default async function PageGuide(props: Params) {
                 </p>
                 <ul className="grid grid-cols-3 gap-3 text-center">
                   {[
-                    { Icone: Globe2, v: `${GUIDES.length}`, l: "guides pratiques" },
+                    { Icone: Gift, v: "1 mois", l: "d'application offert" },
                     { Icone: ShieldCheck, v: "100 %", l: "sources officielles" },
                     { Icone: MessageCircle, v: "WhatsApp", l: "aide en français" },
                   ].map(({ Icone, v, l }) => (
@@ -416,9 +445,6 @@ export default async function PageGuide(props: Params) {
                     </li>
                   ))}
                 </ul>
-                <Link href="/" className="mt-4 inline-flex min-h-[44px] items-center gap-1 text-petit font-semibold text-green-700 hover:underline">
-                  Découvrir Smart Travel <ChevronRight aria-hidden size={16} />
-                </Link>
                 <p className="mt-2 text-mention text-ink-muted">
                   {g.credit}
                   {creditPhotos ? ` · ${creditPhotos}` : ""}
@@ -433,30 +459,8 @@ export default async function PageGuide(props: Params) {
           </aside>
         </div>
 
-        {/* Autres guides */}
-        {autres.length ? (
-          <Reveler className="mt-4">
-            <section>
-              <h2 className="mb-6 font-titre text-[24px] font-bold text-ink">Autres guides</h2>
-              <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
-                {autres.map((a) => (
-                  <li key={a.slug}>
-                    <Link href={`/guides/${a.slug}`} className="group flex h-full flex-col gap-3 rounded-carte p-2 transition-colors hover:bg-[var(--carte-haut)]">
-                      <div className="rounded-carte px-4 pt-4 pb-1" style={{ background: "radial-gradient(90% 80% at 50% 20%, #0B3D2E, #011A14 80%)" }}>
-                        <CouvertureLivre guide={a} anime={false} />
-                      </div>
-                      <span className="line-clamp-2 text-petit leading-snug font-semibold text-ink group-hover:text-green-700">{a.titre}</span>
-                      <span className="mt-auto font-titre text-[16px] font-bold text-green-700">{prixFormate(a.prix)}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          </Reveler>
-        ) : null}
-
         <Reveler className="mt-14 pb-10">
-          <PiedPublic />
+          <PiedPublic ferme />
         </Reveler>
       </div>
 
