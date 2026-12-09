@@ -62,6 +62,15 @@ export const SOURCES: Record<string, string> = {
   freelancer: "Freelancer.com (missions freelance)",
   codeur: "Codeur.com (missions freelance en français)",
   "telegram-fne-bafia": "Affiche relayée par l'agence FNE de Bafia",
+  minajobs: "MinaJobs (Cameroun)",
+  jobincamer: "JobInCamer (Cameroun)",
+  kamerpower: "KamerPower (Cameroun)",
+  "fundsforngos-cm": "FundsForNGOs (postes en ONG au Cameroun)",
+  ngojobsinafrica: "NGO Jobs in Africa (postes en ONG)",
+  emploitogo: "EmploiTogo",
+  "l-frii": "L-Frii (avis de recrutement en Afrique centrale et de l'Ouest)",
+  lesopportunites: "Les Opportunités",
+  reliefweb: "ReliefWeb (Nations unies, postes humanitaires)",
 };
 
 // ---------------------------------------------------------------- Offres dans mon pays (19/11)
