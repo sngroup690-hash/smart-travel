@@ -47,11 +47,17 @@ export async function POST(requete: Request) {
     if (corps.guide !== undefined && (typeof corps.guide !== "string" || !/^[a-z0-9-]{2,60}$/.test(corps.guide))) return NextResponse.json({ erreur: "Guide inconnu." }, { status: 400 });
     return relais("/travel/guide/abonne", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ jeton: corps.jeton, guide: corps.guide }) });
   }
-  const { guide, email, nom, operateur, pays, telephone, otp } = corps;
+  const { guide, email, nom, operateur, pays, telephone, otp, consentement, fbp, fbc } = corps;
   if (typeof guide !== "string" || !/^[a-z0-9-]{2,60}$/.test(guide)) return NextResponse.json({ erreur: "Guide inconnu." }, { status: 400 });
+  // 10/12/2026 : l'appareil, l'adresse et les cookies de Meta du visiteur, pour que le serveur relie la vente à la pub cliquée
+  // (API Conversions). Le relais ne voit que notre serveur : on les lui transmet.
+  const h = requete.headers;
+  const adresse_ip = (h.get("cf-connecting-ip") || h.get("x-forwarded-for")?.split(",")[0] || "").trim() || undefined;
+  const navigateur = h.get("user-agent")?.slice(0, 500) || undefined;
   return relais("/travel/guide/payer", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ guide, email, nom, operateur, pays, telephone, otp, retour: `https://travel.smartbookcm.com/guides/telechargement` }),
+    body: JSON.stringify({ guide, email, nom, operateur, pays, telephone, otp, retour: `https://travel.smartbookcm.com/guides/telechargement`,
+      consentement, fbp, fbc, adresse_ip, navigateur }),
   });
 }

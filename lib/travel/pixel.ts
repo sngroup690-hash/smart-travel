@@ -22,6 +22,26 @@ export function evenementPixel(nom: string, donnees: Record<string, unknown> = {
 }
 
 /** Un voyageur vient de créer son compte : prospect + inscription terminée (même identifiant pour éviter les doublons). */
+function cookie(nom: string): string | undefined {
+  if (typeof document === "undefined") return undefined;
+  const m = document.cookie.match(new RegExp(`(?:^|;\\s*)${nom}=([^;]+)`));
+  return m ? decodeURIComponent(m[1]) : undefined;
+}
+
+/**
+ * Cookies de Meta du visiteur (_fbp = ce navigateur, _fbc = clic sur une pub), joints à la demande de paiement (10/12/2026) :
+ * le serveur les donne à Meta (API Conversions) pour relier la vente à la pub cliquée. Le site charge le pixel sans
+ * bandeau de cookies : « consentement » suit cette règle (oui).
+ */
+export function contexteMeta(): { consentement: "oui"; fbp?: string; fbc?: string } {
+  let fbc = cookie("_fbc");
+  if (!fbc && typeof window !== "undefined") {
+    const clic = new URLSearchParams(window.location.search).get("fbclid");
+    if (clic) fbc = `fb.1.${Date.now()}.${clic}`;
+  }
+  return { consentement: "oui", fbp: cookie("_fbp"), fbc };
+}
+
 export function inscriptionPixel() {
   const id = `tv-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
   evenementPixel("Lead", { content_name: "Inscription Smart TRAVEL" }, `${id}-lead`);

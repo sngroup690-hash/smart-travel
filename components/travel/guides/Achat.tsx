@@ -11,7 +11,7 @@ import { createPortal } from "react-dom";
 import { useRouter } from "next/navigation";
 import { Check, Download, Lock, Mail, X } from "lucide-react";
 import { Bouton, cx } from "@/components/ui/base";
-import { PIXEL_META } from "@/lib/travel/pixel";
+import { PIXEL_META, contexteMeta } from "@/lib/travel/pixel";
 import { PAYS_PAIEMENT, SUIVI_PAIEMENT_MS, fcfa, operateurDuNumero, paysDuNumero, trouverMoyen, type Moyen } from "@/lib/travel/paiement";
 
 export type InfosGuide = { pixel?: string; slug: string; titre: string; prix: number };
@@ -180,7 +180,7 @@ export function CommandeGuide({ guide }: { guide: InfosGuide }) {
     const ouvrir = () => {
       setOuverte(true);
       setErreur("");
-      evenementGuide(guide.pixel, "InitiateCheckout", donneesGuide(guide));
+      // 10/12/2026 : « début de paiement » envoyé au lancement du paiement (même numéro que le serveur), plus à l'ouverture
     };
     window.addEventListener(EVENEMENT_OUVRIR, ouvrir);
     return () => window.removeEventListener(EVENEMENT_OUVRIR, ouvrir);
@@ -329,7 +329,8 @@ export function CommandeGuide({ guide }: { guide: InfosGuide }) {
       const r = await fetch("/api/guide", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ guide: guide.slug, email: email.trim(), nom: nom.trim(), operateur: moyenRetenu.slug, pays, telephone, otp: codeDemande ? otp.trim() : undefined }),
+        body: JSON.stringify({ guide: guide.slug, email: email.trim(), nom: nom.trim(), operateur: moyenRetenu.slug, pays, telephone, otp: codeDemande ? otp.trim() : undefined,
+          ...contexteMeta() }),
       });
       const rep = (await r.json().catch(() => null)) as { reference?: string; jeton?: string; lien?: string | null; erreur?: string; montant?: number; titre?: string } | null;
       if (!r.ok || !rep?.reference || !rep.jeton) throw new Error(rep?.erreur || "Le paiement n'a pas pu démarrer. Réessayez.");
@@ -343,6 +344,8 @@ export function CommandeGuide({ guide }: { guide: InfosGuide }) {
         montant: typeof rep.montant === "number" && rep.montant > 0 ? rep.montant : guide.prix,
         pixel: guide.pixel,
       };
+      // début de paiement : même numéro que celui envoyé par le serveur (« ic-<achat> ») → compté une seule fois par Meta
+      evenementGuide(guide.pixel, "InitiateCheckout", donneesGuide(guide), `ic-${lance.ref}`);
       try {
         localStorage.setItem(CLE_ACHAT, JSON.stringify(lance));
       } catch {
