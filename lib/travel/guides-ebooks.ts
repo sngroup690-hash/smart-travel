@@ -174,7 +174,7 @@ export const GUIDES: GuideEbook[] = [
     drapeaux: ["LU"],
     image: `${P}/luxembourg.jpg`,
     couverture: { photos: [`${P}/luxembourg.jpg`], haut: "Immigrer au", bas: "Luxembourg", accent: "#5ac8fa", mention: "Sans frais d'agence : toutes les démarches, mises à jour 2026" },
-    credit: "Photo : Pierre Blaché, CC0, Wikimedia Commons",
+    credit: "Photos : Pierre Blaché (CC0), Pudelek, Nikilux (CC BY-SA 3.0), Palauenc05, Dietmar Rabich (CC BY-SA 4.0), amanderson2 (CC BY 2.0), Wikimedia Commons",
     lienAchat: `${BOUTIQUE}/prd_lhimw7`,
     stats: { note: 90, avis: 48 },
     avis: [
