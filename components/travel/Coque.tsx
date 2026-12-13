@@ -5,11 +5,12 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { BookOpen, Briefcase, Bus, CreditCard, Crown, Hourglass, Languages, LayoutDashboard, ListChecks, MapPinned, Plane, UserRound } from "lucide-react";
+import { BookOpen, Briefcase, Bus, CreditCard, Crown, Hourglass, Languages, LayoutDashboard, ListChecks, MapPinned, Plane, ShieldCheck, UserRound } from "lucide-react";
 import { cx } from "@/components/ui/base";
 import { etatAcces } from "@/lib/travel/essai";
 import { BoutonsAffichage } from "./BoutonsAffichage";
 import { useSession } from "./Session";
+import { useAdmin } from "@/lib/travel/useAdmin";
 
 export const NOM = "Smart TRAVEL";
 
@@ -76,6 +77,7 @@ export function BoutonPremium({ large = false }: { large?: boolean }) {
 }
 
 export function EnTete() {
+  const admin = useAdmin();
   return (
     <header className="verre sticky top-0 z-30 border-b border-line pt-safe lg:hidden">
       <div className="mx-auto flex h-14 max-w-[640px] items-center gap-1.5 px-3 min-[400px]:gap-2 min-[400px]:px-4">
@@ -86,6 +88,11 @@ export function EnTete() {
         <span className="ml-auto" />
         <BoutonsAffichage />
         <BoutonPremium />
+        {admin ? (
+          <Link href="/admin" aria-label="Tableau de bord" title="Tableau de bord" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-line text-green-700 hover:text-ink">
+            <ShieldCheck aria-hidden size={20} />
+          </Link>
+        ) : null}
         <Link href="/profil" aria-label="Mon profil" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-line text-ink-muted hover:text-ink">
           <UserRound aria-hidden size={20} />
         </Link>
@@ -137,6 +144,7 @@ export function BarreOnglets() {
 
 export function MenuOrdinateur() {
   const chemin = usePathname();
+  const admin = useAdmin();
   return (
     <aside className="sticky top-0 hidden h-dvh w-[248px] shrink-0 flex-col gap-1 border-r border-line px-4 py-6 lg:flex">
       <Link href="/accueil" className="mb-6 flex items-center gap-3 px-2">
@@ -159,6 +167,15 @@ export function MenuOrdinateur() {
             </Link>
           );
         })}
+        {admin ? (
+          <>
+            <p className="mt-4 px-3 text-mention font-semibold uppercase tracking-wide text-ink-muted">Administration</p>
+            <Link href="/admin" className="flex min-h-[46px] items-center gap-3 rounded-champ px-3 text-[15px] font-medium text-ink-muted transition-colors hover:bg-white hover:text-ink">
+              <ShieldCheck aria-hidden size={20} className="text-green-700" />
+              Tableau de bord
+            </Link>
+          </>
+        ) : null}
       </nav>
       <BoutonPremium large />
       <div className="mt-3 px-2">

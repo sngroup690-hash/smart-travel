@@ -6,7 +6,8 @@ import { useEffect, useState } from "react";
 import { emailAffiche } from "@/lib/travel/entree";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { LogOut, Moon, Pencil, Sun } from "lucide-react";
+import { LogOut, Moon, Pencil, ShieldCheck, Sun } from "lucide-react";
+import { useAdmin } from "@/lib/travel/useAdmin";
 import { Bouton, Carte, Puce, TitreCarte } from "@/components/ui/base";
 import { Feuille } from "@/components/ui/Feuille";
 import { numeroLisible } from "@/lib/travel/contact";
@@ -27,6 +28,7 @@ function Ligne({ nom, valeur }: { nom: string; valeur: string }) {
 
 export function Profil() {
   const s = useSession();
+  const admin = useAdmin();
   const r = s.reponses;
   const routeur = useRouter();
   const [theme, setTheme] = useState<"dark" | "light">("dark");
@@ -65,6 +67,16 @@ export function Profil() {
         <p className="truncate text-[15px] font-semibold text-ink">{emailAffiche(s.email) || s.telephone || s.telephoneCompte || s.nom}</p>
         <p className="mt-1 text-petit text-ink-muted">Le même compte ouvre Smart Book et les autres Smart.</p>
       </Carte>
+
+      {admin ? (
+        <Carte>
+          <TitreCarte>Administration</TitreCarte>
+          <p className="text-petit text-ink-muted">Comptes, paiements, guides, contenus et chiffres de Smart TRAVEL.</p>
+          <Link href="/admin" className="mt-3 inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-champ bg-green-600 px-4 text-[15px] font-semibold text-on-green">
+            <ShieldCheck aria-hidden size={18} /> Tableau de bord
+          </Link>
+        </Carte>
+      ) : null}
 
       <Carte>
         <TitreCarte
