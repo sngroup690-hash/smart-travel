@@ -35,7 +35,7 @@ export function lienInvitation(origine: string, code: string): string {
 
 /** Le message prêt à envoyer sur WhatsApp. */
 export function texteDePartage(lien: string): string {
-  return `Je prépare mon départ à l'étranger avec Smart TRAVEL : les visas, le budget, chaque étape et un guide pour chaque pays. Tu peux l'essayer gratuitement pendant 7 jours avec mon lien : ${lien}`;
+  return `Je prépare mon départ à l'étranger avec Smart TRAVEL : les visas, le budget, chaque étape et un guide pour chaque pays. Tu peux l'essayer gratuitement pendant 3 jours avec mon lien : ${lien}`;
 }
 
 export function lienWhatsApp(message: string): string {

@@ -31,7 +31,7 @@ describe("codes et liens", () => {
     expect(lien).toBe("https://travel.smartbookcm.com/invitation/57MP5SP");
     const message = texteDePartage(lien);
     expect(message).toContain(lien);
-    expect(message).toContain("7 jours");
+    expect(message).toContain("3 jours");
     expect(lienWhatsApp(message)).toBe(`https://wa.me/?text=${encodeURIComponent(message)}`);
   });
 });
