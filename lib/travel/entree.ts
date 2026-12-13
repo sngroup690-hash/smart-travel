@@ -38,6 +38,30 @@ function retenirEmail(e: string) {
   }
 }
 
+/**
+ * Appel de la fonction « entree-rapide » (13/12/2026) : depuis le déménagement de la base sur notre serveur, la fonction
+ * répond parfois « 503 » sans rien dire quand elle se réveille après un moment sans visite ; l'écran affichait alors
+ * « Une erreur est survenue ». On réessaie tout seul (jusqu'à 3 essais, 1,5 s puis 3 s d'attente) avant d'abandonner.
+ */
+async function appelEntree(url: string, cle: string, corps: object): Promise<Response> {
+  let derniere: unknown = null;
+  for (let essai = 0; essai < 3; essai++) {
+    if (essai) await new Promise((ok) => setTimeout(ok, essai * 1500));
+    try {
+      const r = await fetch(`${url}/functions/v1/entree-rapide`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", apikey: cle },
+        body: JSON.stringify(corps),
+      });
+      if (r.status < 500 || essai === 2) return r;
+      derniere = null;
+    } catch (e) {
+      derniere = e;
+    }
+  }
+  throw derniere ?? new Error("network");
+}
+
 /** `telephone` : numéro WhatsApp déjà contrôlé (« +237677123456 »), rangé dans le compte dès sa création. */
 export async function entrerAvecNomEtEmail(nomBrut: string, emailBrut: string, telephone = ""): Promise<Entree> {
   const nom = nomSaisi(nomBrut);
@@ -48,11 +72,7 @@ export async function entrerAvecNomEtEmail(nomBrut: string, emailBrut: string, t
   const cle = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
   if (!url) return { etat: "erreur", message: "Service indisponible pour le moment." };
   try {
-    const r = await fetch(`${url}/functions/v1/entree-rapide`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", apikey: cle },
-      body: JSON.stringify({ site: "travel", nom, email }),
-    });
+    const r = await appelEntree(url, cle, { site: "travel", nom, email });
     const d = (await r.json().catch(() => ({}))) as { jeton?: string; existe?: boolean; authenticator?: boolean; erreur?: string };
     if (d.existe) return { etat: "existe", authenticator: d.authenticator === true };
     if (!r.ok || !d.jeton) return { etat: "erreur", message: d.erreur || "Une erreur est survenue. Réessayez." };
@@ -123,11 +143,7 @@ export async function entrerAvecNumero(telephone: string, nomBrut = ""): Promise
   const cle = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
   if (!url) return { etat: "erreur", message: "Service indisponible pour le moment." };
   try {
-    const r = await fetch(`${url}/functions/v1/entree-rapide`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", apikey: cle },
-      body: JSON.stringify(retour ? { site: "travel", mode: "retour", telephone } : { site: "travel", nom, telephone }),
-    });
+    const r = await appelEntree(url, cle, retour ? { site: "travel", mode: "retour", telephone } : { site: "travel", nom, telephone });
     const d = (await r.json().catch(() => ({}))) as { jeton?: string; existe?: boolean; inconnu?: boolean; nouveau?: boolean; erreur?: string };
     if (d.existe) return { etat: "email" };
     if (d.inconnu) return { etat: "inconnu", message: d.erreur || "Aucun compte avec ce numéro." };
@@ -161,12 +177,7 @@ export async function entrerAvecEmail(emailBrut: string, code = ""): Promise<Ent
   const cle = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
   if (!url) return { etat: "erreur", message: "Service indisponible pour le moment." };
   try {
-    const r = await fetch(`${url}/functions/v1/entree-rapide`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", apikey: cle },
-      // Avec un code : celui de l'application Authenticator (équipe, comptes protégés), jamais un code par e-mail.
-      body: JSON.stringify(chiffres ? { site: "travel", mode: "authenticator", email, code: chiffres } : { site: "travel", mode: "retour", email }),
-    });
+    const r = await appelEntree(url, cle, chiffres ? { site: "travel", mode: "authenticator", email, code: chiffres } : { site: "travel", mode: "retour", email });
     const d = (await r.json().catch(() => ({}))) as { jeton?: string; existe?: boolean; authenticator?: boolean; erreur?: string };
     if (d.existe) return { etat: "existe", authenticator: d.authenticator === true };
     if (!r.ok || !d.jeton) return { etat: "erreur", message: d.erreur || "Une erreur est survenue. Réessayez." };
