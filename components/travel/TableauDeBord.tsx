@@ -15,6 +15,7 @@ import type { Apercu } from "@/lib/travel/types";
 import { Billet, Jauge } from "./Resultat";
 import { useSession } from "./Session";
 import { CarteCommunaute } from "./Communaute";
+import { reponsesCompletes } from "@/lib/travel/faisabilite";
 import { CarteGuideOffert } from "./GuideOffert";
 import { ResumeProfil } from "./ProfilCandidat";
 import { useFeuille } from "./useFeuille";
@@ -76,6 +77,16 @@ export function TableauDeBord() {
       </nav>
 
       {/* Frank (13/12/2026) : le profil candidat (photo, métier…) et l'invitation au groupe WhatsApp et à l'appli. */}
+      {/* 13/12/2026 : entré avec 2 choix seulement ; le reste du projet se complète ici, quand la personne avance. */}
+      {!reponsesCompletes(s.reponses) ? (
+        <Link href="/projet" className="touche flex min-h-[64px] items-center gap-3 rounded-carte border border-yellow-500 bg-yellow-100 px-4 py-3 text-ink">
+          <span className="min-w-0 flex-1">
+            <strong className="block text-[15px]">Complétez votre projet en 1 minute</strong>
+            <span className="text-petit text-ink-muted">Diplôme, passeport et budget : vos étapes et vos montants deviennent exacts.</span>
+          </span>
+          <span aria-hidden className="text-[20px]">→</span>
+        </Link>
+      ) : null}
       <ResumeProfil />
       <CarteCommunaute />
 

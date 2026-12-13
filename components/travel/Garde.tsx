@@ -16,6 +16,7 @@ import { usePathname } from "next/navigation";
 import { Logo, NOM } from "./Coque";
 import { EntreeRapide } from "./EntreeRapide";
 import { ActivationEspace } from "./tunnel/ActivationEspace";
+import { ProjetRapide } from "./ProjetRapide";
 import { FenetreContact } from "./FicheContact";
 import { useSession } from "./Session";
 import { Embarquement } from "./vitrine/Embarquement";
@@ -32,7 +33,7 @@ export function BandeauEssai() {
   useEffect(() => {
     if (!s.userId || acces?.acces !== "EXPIRE") return;
     let vivant = true;
-    void Promise.all([lireGroupeTunnel(s.reponses.destination), cadeauDejaOuvert(s.userId)]).then(([lien, ouvert]) => {
+    void Promise.all([lireGroupeTunnel(null), cadeauDejaOuvert(s.userId)]).then(([lien, ouvert]) => {
       if (vivant) setGroupeEnAttente(Boolean(lien) && !ouvert);
     });
     return () => {
@@ -179,18 +180,8 @@ export function Garde({ children }: { children: React.ReactNode }) {
   // Inscrit par le numéro (01/12/2026) : l'espace s'ouvre après le groupe WhatsApp, comme l'atelier Smart Gain.
   if (s.groupeEnAttente) return <ActivationEspace />;
 
-  if (sansProjet) {
-    return (
-      <main className="mx-auto flex min-h-dvh w-full max-w-[480px] flex-col items-center justify-center gap-4 px-4 text-center">
-        <Logo taille={56} />
-        <h1 className="titre-lueur text-[24px]">Parlons de votre projet</h1>
-        <p className="text-petit text-ink-muted">Cinq questions pour préparer votre feuille de route.</p>
-        <Link href="/bienvenue" className="bouton-vert inline-flex min-h-[48px] items-center justify-center rounded-champ px-6 text-[15px] font-semibold">
-          Commencer
-        </Link>
-      </main>
-    );
-  }
+  // 13/12/2026 (Frank) : plus de questionnaire en 5 étapes pour entrer : deux choix (projet, pays) et on est dedans.
+  if (sansProjet) return <ProjetRapide />;
 
   // Compte sans nom : on le demande avant d'ouvrir l'espace personnel (le numéro WhatsApp est facultatif).
   if (s.contactManquant) return <FenetreContact />;

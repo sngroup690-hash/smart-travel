@@ -86,7 +86,7 @@ export function EtapeGroupe() {
   useEffect(() => {
     if (!s.userId || !numeroConnu) return;
     let vivant = true;
-    void lireGroupeTunnel(s.reponses.destination).then((l) => {
+    void lireGroupeTunnel(null).then((l) => {
       if (vivant) setLien(l);
     });
     return () => {

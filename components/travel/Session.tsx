@@ -42,7 +42,8 @@ type Etat = {
   tauxDate: string | null;
   changer: (morceau: Partial<Reponses>) => void;
   /** Envoie les réponses dans la base. Rend un message d'erreur, ou null si tout va bien. */
-  enregistrer: (reponses?: Reponses) => Promise<string | null>;
+  /** `partiel` (13/12/2026) : le projet, la destination et le pays de départ suffisent ; le reste se complète plus tard. */
+  enregistrer: (reponses?: Reponses, options?: { partiel?: boolean }) => Promise<string | null>;
   /** Garde le nom et le numéro WhatsApp (et crée le profil s'il n'existe pas encore). Rend un message d'erreur, ou null. */
   enregistrerContact: (nom: string, telephone: string) => Promise<string | null>;
   /** Relit la situation dans la base (après un paiement). */
@@ -236,10 +237,11 @@ export function FournisseurSession({ children }: { children: React.ReactNode }) 
   }, []);
 
   const enregistrer = useCallback(
-    async (donnees?: Reponses): Promise<string | null> => {
+    async (donnees?: Reponses, options?: { partiel?: boolean }): Promise<string | null> => {
       const r = donnees ?? reponsesRef.current;
       ecrireLocal(r);
-      if (!reponsesCompletes(r)) return "Le questionnaire n'est pas complet.";
+      const minimum = Boolean(r.projet && r.destination && r.paysDepart);
+      if (!reponsesCompletes(r) && !(options?.partiel && minimum)) return "Le questionnaire n'est pas complet.";
       try {
         // 18/11/2026 : juste après l'inscription, cette fonction était appelée avec l'état d'AVANT la connexion
         // (personne pas encore connectée) : le dossier n'était jamais enregistré et les informations étaient

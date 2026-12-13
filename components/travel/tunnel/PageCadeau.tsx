@@ -48,7 +48,7 @@ export function PageCadeau() {
   const prenom = (s.nom || s.nomCompte || "").split(" ")[0];
   const restants = cadeau ? (cadeau.essaiFin ? joursAvant(cadeau.essaiFin) : cadeau.jours) : 0;
   // Entrée avec rechargement complet : l'espace relit l'accès qui vient de s'ouvrir.
-  const entrer = () => window.location.assign(cadeau && !cadeau.profil ? "/bienvenue" : "/accueil");
+  const entrer = () => window.location.assign("/accueil");
 
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-[480px] flex-col justify-center gap-5 px-4 py-10">

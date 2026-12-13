@@ -33,7 +33,7 @@ export function ActivationEspace() {
   useEffect(() => {
     if (!s.userId) return;
     let vivant = true;
-    void lireGroupeTunnel(s.reponses.destination).then((l) => {
+    void lireGroupeTunnel(null).then((l) => {
       if (vivant) setLien(l);
     });
     return () => {
@@ -41,7 +41,8 @@ export function ActivationEspace() {
     };
   }, [s.userId, s.reponses.destination]);
 
-  const suite = () => lireSuite() ?? (s.profilEnLigne ? "/accueil" : "/bienvenue");
+  // 13/12/2026 : toujours dans l'espace (sans profil, la Garde demande seulement le projet et le pays).
+  const suite = () => lireSuite() ?? "/accueil";
 
   function activer() {
     setActive(true);
