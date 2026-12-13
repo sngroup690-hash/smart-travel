@@ -9,8 +9,9 @@ type Champs = Record<string, unknown>;
 
 async function appeler<T>(fonction: string, parametres?: Champs): Promise<T> {
   const base = await supabase();
-  const { data, error } = await base.rpc(fonction, parametres);
-  if (error) throw error;
+  // 13/12/2026 : jamais d'attente sans fin (la Vue d'ensemble restait sur des cases vides) : au bout de 30 s, un message et « Réessayer ».
+  const { data, error } = await base.rpc(fonction, parametres).abortSignal(AbortSignal.timeout(30_000));
+  if (error) throw /abort|timeout/i.test(`${error.message} ${(error as { name?: string }).name ?? ""}`) ? new Error("La base met trop de temps à répondre. Réessayez dans un instant.") : error;
   return data as T;
 }
 
