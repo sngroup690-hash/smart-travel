@@ -1,6 +1,7 @@
 "use client";
 
 // Juste après l'inscription par le numéro (Frank, 01/12/2026, « exactement comme pour l'atelier ») :
+// 13/12/2026 (Frank) : « Attention, ton inscription n'est pas encore terminée » + gros bouton « Valider mon inscription » vers le groupe.
 // « Attention : votre espace voyage n'est pas encore activé. Dernière étape : rejoignez le groupe WhatsApp. »
 // Tant que la personne n'a pas touché le bouton du groupe, l'espace reste fermé (la Garde montre cette page).
 // Comme l'atelier Smart Gain, c'est le geste « rejoindre le groupe » qui active (personne ne peut voir qui
@@ -101,20 +102,21 @@ export function ActivationEspace() {
         <p className="inline-flex animate-pulse items-center gap-2 rounded-full bg-danger px-6 py-3 text-[20px] font-black uppercase tracking-wide text-on-danger shadow-[0_0_32px_rgba(239,68,68,0.45)]">
           Attention{prenom ? ` ${prenom}` : ""}
         </p>
-        <h1 className="font-titre text-[28px] font-bold leading-tight text-ink">Votre espace voyage n&apos;est pas encore activé</h1>
+        <h1 className="font-titre text-[28px] font-bold leading-tight text-ink">Votre inscription n&apos;est pas encore terminée</h1>
         <p className="text-[16px] leading-relaxed text-ink-muted">
-          Dernière étape : rejoignez le groupe WhatsApp {NOM} pour <strong className="text-ink">activer votre espace voyage</strong> et accéder à la plateforme.
+          Dernière étape : touchez le bouton vert et rejoignez le groupe WhatsApp {NOM} pour <strong className="text-ink">valider votre inscription</strong> et ouvrir votre espace voyage.
         </p>
       </div>
+      <style>{`@keyframes valider-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}.cta-valider{animation:valider-pulse 1.8s ease-in-out infinite}@media (prefers-reduced-motion:reduce){.cta-valider{animation:none}}`}</style>
       <a
         href={lien ?? "#"}
         target="_blank"
         rel="noopener noreferrer"
         onClick={activer}
-        className="flex min-h-[72px] flex-col items-center justify-center rounded-champ bg-[#25d366] px-5 py-4 text-center text-[20px] font-black uppercase leading-tight text-white shadow-[0_6px_0_#128c7e] transition hover:brightness-105"
+        className="cta-valider flex min-h-[80px] flex-col items-center justify-center rounded-champ bg-[#25d366] px-5 py-4 text-center text-[20px] font-black uppercase leading-tight text-white shadow-[0_6px_0_#128c7e] transition hover:brightness-105"
       >
         <span className="inline-flex items-center gap-2">
-          <MessageCircle aria-hidden size={24} /> Activer mon espace voyage
+          <MessageCircle aria-hidden size={24} /> Valider mon inscription
         </span>
         <span className="mt-1 block text-[13px] font-bold normal-case opacity-90">en rejoignant le groupe WhatsApp</span>
       </a>
