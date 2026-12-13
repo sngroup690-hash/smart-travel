@@ -1,39 +1,73 @@
 "use client";
 
 // Clients : liste avec recherche et filtres, relance WhatsApp en un geste, export pour un tableur.
+// 13/12/2026 (Frank) : CRM de relance commun aux sites (components/crm) : chaque relance est notée « relancé »
+// toute seule et la suivante part avec le message suivant ; statut, prochaine date et messages réglables ici.
 
-import { useEffect, useMemo, useState } from "react";
+import { Fragment, useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { ChevronRight, Download, MessageCircle, PhoneOff, RefreshCw } from "lucide-react";
+import { ChevronRight, Download, RefreshCw } from "lucide-react";
 import { Bouton, Carte, Progression, cx } from "@/components/ui/base";
 import {
   dateCourte,
+  destinationDansPhrase,
   detailAcces,
   entier,
   ENTETES_CLIENTS,
   FILTRES_VIDES,
   filtresFormules,
   ilYA,
-  lienWhatsApp,
   ligneCsvClient,
   meilleurNumero,
   messageAdmin,
-  modelesRelance,
   nomDepart,
   nomDestination,
   nomProjetAdmin,
   numeroWhatsApp,
-  relancePour,
+  prenom,
   versCsv,
   type ClientLigne,
   type FiltresClients,
 } from "@/lib/travel/admin";
 import { lireClients, lireReglages, lireTousLesClients, noterRelance } from "@/lib/travel/admin-base";
 import { DESTINATIONS, PAYS_DEPART, PROJETS } from "@/lib/travel/pays";
+import { supabase } from "@/lib/supabase";
+import { RelanceCrm, ReglagesCrm, ResumeCrm, filtrerCrm, useCrm, type Crm } from "@/components/crm/Crm";
+import { messageSuivant, type AppelCrm, type ProspectCrm } from "@/components/crm/crm";
 import { DonnerAcces } from "./DonnerAcces";
 import { Attente, BadgeAcces, Choix, Message, Pages, Recherche, Refus, TitrePage, useChargement } from "./briques";
 
 const PAR_PAGE = 50;
+
+/** Les fonctions crm_* de la base vérifient elles-mêmes que le compte connecté est administrateur. */
+const appelerCrm: AppelCrm = async <T,>(fonction: string, parametres: Record<string, unknown>) => {
+  const base = await supabase();
+  const { data, error } = await base.rpc(fonction, parametres).abortSignal(AbortSignal.timeout(30_000));
+  if (error) throw error;
+  return data as T;
+};
+
+/** Relance 1, 2, 3 (puis on recommence) : modifiables dans « Messages de relance » au-dessus de la liste. */
+const MESSAGES_TRAVEL = [
+  "Bonjour {prenom}, c'est Frank Simo de Smart TRAVEL. Vous avez commencé à préparer votre projet pour {destination}. Votre feuille de route, étape par étape, vous attend ici : https://travel.smartbookcm.com/parcours. Où en êtes-vous aujourd'hui ? Dites-moi ce qui vous bloque, je vous réponds.",
+  "Bonjour {prenom}, c'est encore Frank de Smart TRAVEL. Beaucoup de personnes qui visent {destination} ne savent pas par quoi commencer, alors elles repoussent. Votre première étape est déjà prête : https://travel.smartbookcm.com/parcours. Vous pouvez aussi poser vos questions au conseiller, il vous répond en français. Qu'est-ce qui vous aiderait le plus en ce moment ?",
+  "Bonjour {prenom}, je reviens vers vous une dernière fois. Si votre projet pour {destination} est toujours d'actualité, tout est réuni sur https://travel.smartbookcm.com : la feuille de route, les offres d'emploi et les guides pratiques. Et si ce n'est pas le moment, répondez simplement « plus tard », je ne vous dérangerai plus.",
+];
+
+function prospectDe(c: ClientLigne): ProspectCrm {
+  return {
+    cle: c.id,
+    nom: c.nom || "",
+    telephone: numeroWhatsApp(meilleurNumero(c).numero, c.pays_depart) ?? "",
+    vars: {
+      prenom: prenom(c.nom),
+      destination: destinationDansPhrase(c.destination),
+      projet: nomProjetAdmin(c.projet).toLocaleLowerCase("fr-FR"),
+      ville: c.ville_depart,
+      pays: nomDepart(c.pays_depart),
+    },
+  };
+}
 
 function telecharger(nom: string, contenu: string) {
   const adresse = URL.createObjectURL(new Blob([contenu], { type: "text/csv;charset=utf-8" }));
@@ -75,29 +109,6 @@ function Avancement({ c }: { c: ClientLigne }) {
   );
 }
 
-function BoutonRelance({ c, message, noter, compact }: { c: ClientLigne; message: string; noter: (c: ClientLigne, message: string) => void; compact?: boolean }) {
-  const { numero } = meilleurNumero(c);
-  const wa = numeroWhatsApp(numero, c.pays_depart);
-  if (!wa) {
-    return (
-      <span className={cx("inline-flex min-h-[44px] items-center gap-1.5 rounded-champ border border-line px-3 text-left text-mention leading-4 text-ink-muted", compact && "justify-center")}>
-        <PhoneOff aria-hidden size={16} className="shrink-0" /> {numero ? "Numéro à corriger" : "Pas de numéro"}
-      </span>
-    );
-  }
-  return (
-    <a
-      href={lienWhatsApp(wa, message)}
-      target="_blank"
-      rel="noopener noreferrer"
-      onClick={() => noter(c, message)}
-      className="bouton-vert inline-flex min-h-[44px] items-center justify-center gap-1.5 whitespace-nowrap rounded-champ px-3 text-petit font-semibold"
-    >
-      <MessageCircle aria-hidden size={16} /> Relancer<span className="sr-only"> {c.nom} sur WhatsApp</span>
-    </a>
-  );
-}
-
 export function Clients() {
   const [filtres, setFiltres] = useState<FiltresClients>(FILTRES_VIDES);
   const [decalage, setDecalage] = useState(0);
@@ -115,18 +126,32 @@ export function Clients() {
   const cle = JSON.stringify([filtres, decalage]);
   const { donnees, erreur, enCours, recharger, setDonnees } = useChargement(() => lireClients(filtres, PAR_PAGE, decalage), cle);
   const { donnees: reglages } = useChargement(lireReglages, "reglages");
-  const modeles = useMemo(() => modelesRelance(reglages?.reglages), [reglages]);
+  const [filtreCrm, setFiltreCrm] = useState("");
+  const prospects = useMemo(() => (donnees?.lignes ?? []).map(prospectDe), [donnees]);
+  const crmBase = useCrm("travel", prospects, appelerCrm, MESSAGES_TRAVEL);
 
   function changer(morceau: Partial<FiltresClients>) {
     setDecalage(0);
     setFiltres((f) => ({ ...f, ...morceau }));
   }
 
-  function noter(c: ClientLigne, message: string) {
-    noterRelance(c.id, message)
-      .then((r) => setDonnees((d) => (d ? { ...d, lignes: d.lignes.map((l) => (l.id === c.id ? { ...l, derniere_relance: r.cree_le } : l)) } : d)))
-      .catch((e) => setAvis({ ton: "refus", texte: `WhatsApp s'est ouvert, mais la relance n'a pas pu être notée. ${messageAdmin(e)}` }));
-  }
+  // La relance est aussi notée dans l'historique Travel (fiche client, compteurs de la vue d'ensemble), comme avant.
+  const noter = useCallback((id: string, message: string) => {
+    noterRelance(id, message)
+      .then((r) => setDonnees((d) => (d ? { ...d, lignes: d.lignes.map((l) => (l.id === id ? { ...l, derniere_relance: r.cree_le } : l)) } : d)))
+      .catch((e) => setAvis({ ton: "refus", texte: `WhatsApp s'est ouvert, mais la relance n'a pas pu être notée dans la fiche. ${messageAdmin(e)}` }));
+  }, [setDonnees]);
+  const crm: Crm = useMemo(
+    () => ({
+      ...crmBase,
+      relancer: (p: ProspectCrm) => {
+        const { texte } = messageSuivant(crmBase.messages, crmBase.fiches[p.cle], p);
+        crmBase.relancer(p);
+        if (texte && p.telephone) noter(p.cle, texte);
+      },
+    }),
+    [crmBase, noter],
+  );
 
   async function exporter() {
     setExportEnCours(true);
@@ -143,9 +168,9 @@ export function Clients() {
     }
   }
 
-  const lignes = donnees?.lignes ?? [];
+  const lignes = (donnees?.lignes ?? []).filter((c) => filtrerCrm(crm, prospectDe(c), filtreCrm));
   const total = donnees?.total ?? 0;
-  const filtresActifs = filtres.recherche || filtres.depart || filtres.destination || filtres.projet || filtres.acces || filtres.sansTel;
+  const filtresActifs = filtres.recherche || filtres.depart || filtres.destination || filtres.projet || filtres.acces || filtres.sansTel || filtreCrm;
 
   return (
     <div className="flex flex-col gap-4">
@@ -190,7 +215,7 @@ export function Clients() {
               {enCours && !donnees ? "Lecture" : `${entier(total)} personne${total > 1 ? "s" : ""}`}
             </p>
             {filtresActifs ? (
-              <button type="button" className="min-h-[44px] text-petit font-medium text-green-700 underline" onClick={() => changer(FILTRES_VIDES)}>
+              <button type="button" className="min-h-[44px] text-petit font-medium text-green-700 underline" onClick={() => { setFiltreCrm(""); changer(FILTRES_VIDES); }}>
                 Tout afficher
               </button>
             ) : null}
@@ -199,6 +224,12 @@ export function Clients() {
             </button>
           </div>
         </div>
+      </Carte>
+
+      <Carte className="flex flex-col gap-3 text-ink">
+        <ResumeCrm crm={crm} prospects={prospects} filtre={filtreCrm} setFiltre={setFiltreCrm} />
+        <p className="text-mention text-ink-muted">Compté sur les {entier(prospects.length)} personne{prospects.length > 1 ? "s" : ""} de cette page.</p>
+        <ReglagesCrm crm={crm} variables="{prenom} {nom} {destination} {projet} {ville} {pays}" clair />
       </Carte>
 
       {avis && <Message ton={avis.ton}>{avis.texte}</Message>}
@@ -240,11 +271,11 @@ export function Clients() {
                       Inscrit le {dateCourte(c.cree_le)}
                       {c.derniere_relance ? ` · relancé ${ilYA(c.derniere_relance, maintenant)}` : ""}
                     </p>
-                    <div className="mt-auto grid grid-cols-2 gap-2">
-                      <Link href={`/admin/clients/${c.id}`} className="inline-flex min-h-[44px] items-center justify-center gap-1 rounded-champ border border-line bg-white px-3 text-petit font-semibold text-ink hover:border-green-600">
+                    <div className="mt-auto">
+                      <Link href={`/admin/clients/${c.id}`} className="inline-flex min-h-[44px] w-full items-center justify-center gap-1 rounded-champ border border-line bg-white px-3 text-petit font-semibold text-ink hover:border-green-600">
                         Fiche <ChevronRight aria-hidden size={16} />
                       </Link>
-                      <BoutonRelance c={c} message={relancePour(c, modeles, maintenant)} noter={noter} compact />
+                      <RelanceCrm crm={crm} p={prospectDe(c)} clair />
                     </div>
                   </Carte>
                 </li>
@@ -259,7 +290,6 @@ export function Clients() {
                 <col />
                 <col />
                 <col className="w-[190px]" />
-                <col className="w-[130px]" />
                 <col className="w-[150px]" />
               </colgroup>
               <thead className="text-mention text-ink-muted">
@@ -267,15 +297,15 @@ export function Clients() {
                   <th scope="col" className="px-4 py-3 font-medium">Personne</th>
                   <th scope="col" className="px-3 py-3 font-medium">Projet</th>
                   <th scope="col" className="px-3 py-3 font-medium">Accès</th>
-                  <th scope="col" className="px-3 py-3 font-medium">Avancement</th>
-                  <th scope="col" className="px-4 py-3 text-right font-medium">Relance</th>
+                  <th scope="col" className="px-4 py-3 font-medium">Avancement</th>
                 </tr>
               </thead>
               <tbody>
                 {lignes.map((c) => {
                   const { numero } = meilleurNumero(c);
                   return (
-                    <tr key={c.id} className="border-t border-line align-top">
+                    <Fragment key={c.id}>
+                    <tr className="border-t border-line align-top">
                       <td className="px-4 py-3">
                         <Link href={`/admin/clients/${c.id}`} className="block min-w-0 hover:underline">
                           <span className="block truncate text-[15px] font-semibold text-ink">{c.nom || "Sans nom"}</span>
@@ -291,14 +321,19 @@ export function Clients() {
                         <BadgeAcces acces={c.acces} />
                         <span className="mt-1 block text-mention text-ink-muted">{detailAcces(c, maintenant)}</span>
                       </td>
-                      <td className="px-3 py-3">
+                      <td className="px-4 py-3">
                         <Avancement c={c} />
-                      </td>
-                      <td className="px-4 py-3 text-right">
-                        <BoutonRelance c={c} message={relancePour(c, modeles, maintenant)} noter={noter} />
                         {c.derniere_relance ? <span className="mt-1 block text-mention text-ink-muted">relancé {ilYA(c.derniere_relance, maintenant)}</span> : null}
                       </td>
                     </tr>
+                    <tr className="align-top">
+                      <td colSpan={4} className="px-4 pb-3 text-ink">
+                        <div className="-mt-3">
+                          <RelanceCrm crm={crm} p={prospectDe(c)} clair />
+                        </div>
+                      </td>
+                    </tr>
+                    </Fragment>
                   );
                 })}
               </tbody>
@@ -307,7 +342,7 @@ export function Clients() {
 
           <Pages total={total} limite={PAR_PAGE} decalage={decalage} changer={setDecalage} />
           <p className="text-mention text-ink-muted">
-            « Relancer » ouvre WhatsApp avec un message déjà écrit au prénom et à la destination de la personne. Vous le relisez avant de l&apos;envoyer. Le message se règle dans l&apos;onglet Réglages.
+            « Relancer sur WhatsApp » ouvre WhatsApp avec le message suivant de la suite (relance 1, 2, 3…), déjà écrit au prénom et à la destination de la personne. Vous le relisez avant de l&apos;envoyer. La relance est notée toute seule ; les messages se règlent dans « Messages de relance » en haut de la liste.
           </p>
         </>
       ) : null}
