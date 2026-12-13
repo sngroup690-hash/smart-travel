@@ -621,3 +621,30 @@ html[data-langue="en"]:not([data-traduit]) body {
 .description-chariow img:hover { transform: scale(1.02); }
 .description-chariow strong[style*="230, 0, 0"] { color: #e5484d !important; }
 .description-chariow h2:has(img), .description-chariow h1:has(img) { border: 0; padding: 0; margin-top: 0.6em; }
+
+/* ——— Navigation et invitations (13/12/2026, règles Material 3 / Google Stitch validées par Frank pour Smart Foods) ——— */
+/* Bouton WhatsApp : la couleur de WhatsApp, lisible en nuit comme en clair. */
+.bouton-whatsapp { background: #1fae54; color: #ffffff; box-shadow: 0 8px 22px -10px rgb(31 174 84 / 0.7); transition: transform 140ms ease, filter 140ms ease; }
+.bouton-whatsapp:hover { filter: brightness(1.06); }
+.bouton-whatsapp:active { transform: scale(0.97); }
+.pastille-whatsapp { background: rgb(37 211 102 / 0.16); color: #25d366; }
+:root[data-theme="light"] .pastille-whatsapp { color: #128c4a; }
+
+/* Retour visuel au toucher (« state layer » de Material 3) : un voile léger sous le doigt. */
+.touche { position: relative; -webkit-tap-highlight-color: transparent; }
+.touche::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: currentColor; opacity: 0; transition: opacity 160ms ease; pointer-events: none; }
+.touche:hover::after { opacity: 0.06; }
+.touche:active::after { opacity: 0.12; }
+.touche:focus-visible { outline: 2px solid var(--green-700); outline-offset: 2px; }
+
+/* Barre du bas : l'onglet actif dans une pastille (indicateur actif de Material 3). */
+.onglet-pastille { transition: background-color 200ms ease, width 200ms cubic-bezier(0.2, 0, 0, 1); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .bandeau-communaute { animation: bandeau-monte 320ms cubic-bezier(0.2, 0, 0, 1) both; }
+  .feuille-plus { animation: monter 240ms cubic-bezier(0.2, 0, 0, 1) both; }
+}
+@keyframes bandeau-monte { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+
+/* Longues listes d'offres : le navigateur ne dessine que ce qui est à l'écran (téléphones moyens). */
+.liste-legere > li { content-visibility: auto; contain-intrinsic-size: auto 220px; }

@@ -14,7 +14,9 @@ import { destination as trouverDestination } from "@/lib/travel/pays";
 import type { Apercu } from "@/lib/travel/types";
 import { Billet, Jauge } from "./Resultat";
 import { useSession } from "./Session";
+import { CarteCommunaute } from "./Communaute";
 import { CarteGuideOffert } from "./GuideOffert";
+import { ResumeProfil } from "./ProfilCandidat";
 import { useFeuille } from "./useFeuille";
 
 const RACCOURCIS = [
@@ -63,7 +65,7 @@ export function TableauDeBord() {
       {/* Frank (19/11/2026) : l'accueil ne parle pas que du départ. Trois raccourcis vers ce qui sert tout de suite. */}
       <nav aria-label="Raccourcis" className="grid grid-cols-3 gap-2">
         {RACCOURCIS.map(({ href, nom, detail, Icone }) => (
-          <Link key={href} href={href} className="carte flex min-h-[96px] flex-col items-start gap-1.5 rounded-carte p-3 transition hover:border-green-600">
+          <Link key={href} href={href} className="carte touche flex min-h-[96px] flex-col items-start gap-1.5 rounded-carte p-3 transition hover:border-green-600">
             <span className="flex h-9 w-9 items-center justify-center rounded-full bg-green-100 text-green-700">
               <Icone aria-hidden size={18} />
             </span>
@@ -72,6 +74,10 @@ export function TableauDeBord() {
           </Link>
         ))}
       </nav>
+
+      {/* Frank (13/12/2026) : le profil candidat (photo, métier…) et l'invitation au groupe WhatsApp et à l'appli. */}
+      <ResumeProfil />
+      <CarteCommunaute />
 
       {/* Frank (18/11/2026) : le guide pratique offert à l'inscription, toujours à portée de main. */}
       <CarteGuideOffert />
@@ -110,7 +116,7 @@ export function TableauDeBord() {
             ) : (
               <p className="text-petit text-ink-muted">Montants en cours de vérification.</p>
             )}
-            <Link href="/bienvenue?voir=budget" className="mt-1 inline-flex min-h-[44px] items-center gap-1 text-petit font-medium text-green-700 underline">
+            <Link href="/bienvenue?voir=budget" className="mt-1 inline-flex min-h-[48px] items-center gap-1 text-petit font-medium text-green-700 underline">
               Voir le détail
             </Link>
           </div>
@@ -131,13 +137,13 @@ export function TableauDeBord() {
             </>
           ) : null}
           {etat === "" && !prochaine ? <p className="text-petit text-ink-muted">{etapes.length ? "Toutes les étapes sont validées. Bon voyage." : "Ce parcours est en cours de vérification : il s'ouvrira ici dès que ses montants sont contrôlés."}</p> : null}
-          <Link href="/parcours" className="bouton-vert mt-auto inline-flex min-h-[46px] items-center justify-center gap-2 rounded-champ px-4 text-[15px] font-semibold">
+          <Link href="/parcours" className="bouton-vert mt-auto inline-flex min-h-[48px] items-center justify-center gap-2 rounded-champ px-4 text-[15px] font-semibold">
             Ouvrir ma feuille de route <ArrowRight aria-hidden size={18} />
           </Link>
         </Carte>
       </div>
 
-      <Link href="/demarches" className="carte flex items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
+      <Link href="/demarches" className="carte touche flex min-h-[72px] items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
         <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
           <MapPinned aria-hidden size={20} />
         </span>
@@ -148,7 +154,7 @@ export function TableauDeBord() {
         <ArrowRight aria-hidden size={18} className="shrink-0 text-ink-muted" />
       </Link>
 
-      <Link href="/conseiller" className="carte flex items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
+      <Link href="/conseiller" className="carte touche flex min-h-[72px] items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
         <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
           <Bot aria-hidden size={20} />
         </span>
@@ -159,7 +165,7 @@ export function TableauDeBord() {
         <ArrowRight aria-hidden size={18} className="shrink-0 text-ink-muted" />
       </Link>
 
-      <Link href="/emploi" className="carte flex items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
+      <Link href="/emploi" className="carte touche flex min-h-[72px] items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
         <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
           <Briefcase aria-hidden size={20} />
         </span>
@@ -170,7 +176,7 @@ export function TableauDeBord() {
         <ArrowRight aria-hidden size={18} className="shrink-0 text-ink-muted" />
       </Link>
 
-      <Link href="/langues" className="carte flex items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
+      <Link href="/langues" className="carte touche flex min-h-[72px] items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
         <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
           <Languages aria-hidden size={20} />
         </span>
@@ -182,7 +188,7 @@ export function TableauDeBord() {
       </Link>
 
       {/* Guides des destinations (session langues-ludiques, 16/11) : réservés à la formule Complet. */}
-      <Link href="/guide" className="carte flex items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
+      <Link href="/guide" className="carte touche flex min-h-[72px] items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
         <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
           <BookOpen aria-hidden size={20} />
         </span>
@@ -195,7 +201,7 @@ export function TableauDeBord() {
 
       {/* Parrainage : 11 inscrits par le lien = la formule Complet offerte (Frank, 18/11/2026 : « 50 c'est beaucoup, mets 11 »,
           et le bandeau doit clignoter). Le vrai seuil est en base (tv_reglages.parrainage_seuil = 11). */}
-      <Link href="/parrainage" className="parrainage-clignote carte flex items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
+      <Link href="/parrainage" className="parrainage-clignote carte touche flex min-h-[72px] items-center gap-3 rounded-carte p-4 transition hover:border-green-600">
         <span className="parrainage-cadeau flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
           <Gift aria-hidden size={20} />
         </span>

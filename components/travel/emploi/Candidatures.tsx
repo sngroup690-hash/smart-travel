@@ -156,11 +156,11 @@ export function Candidatures({ apercu }: { apercu?: Candidature[] }) {
                     ))}
                   </select>
                 </label>
-                <button type="button" onClick={() => setOuverte(c.id)} className="inline-flex min-h-[44px] items-center rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600">
+                <button type="button" onClick={() => setOuverte(c.id)} className="inline-flex min-h-[48px] items-center rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600">
                   Dates et notes
                 </button>
                 {c.url ? (
-                  <a href={c.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center gap-1 px-2 text-petit font-medium text-green-700 underline">
+                  <a href={c.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[48px] items-center gap-1 px-2 text-petit font-medium text-green-700 underline">
                     Annonce <ArrowUpRight aria-hidden size={14} />
                   </a>
                 ) : null}
@@ -234,7 +234,7 @@ export function Candidatures({ apercu }: { apercu?: Candidature[] }) {
 function Relance({ c, nom, relancee }: { c: Candidature; nom: string; relancee: () => void }) {
   const [copie, setCopie] = useState(false);
   const m = messageRelance(c, nom);
-  const bouton = "inline-flex min-h-[44px] items-center gap-1.5 rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600";
+  const bouton = "inline-flex min-h-[48px] items-center gap-1.5 rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600";
   return (
     <div className="flex flex-col gap-2 rounded-champ border border-green-600/40 bg-green-50 p-3">
       <p className="text-petit font-semibold text-ink">Votre message de relance, prêt à envoyer</p>
@@ -255,7 +255,7 @@ function Relance({ c, nom, relancee }: { c: Candidature; nom: string; relancee: 
         <a className={bouton} href={`https://wa.me/?text=${encodeURIComponent(m.texte)}`} target="_blank" rel="noopener noreferrer">
           <MessageCircle aria-hidden size={16} /> WhatsApp
         </a>
-        <button type="button" className="inline-flex min-h-[44px] items-center rounded-champ bg-green-600 px-3 text-petit font-semibold text-[#ffffff]" onClick={relancee}>
+        <button type="button" className="inline-flex min-h-[48px] items-center rounded-champ bg-green-600 px-3 text-petit font-semibold text-[#ffffff]" onClick={relancee}>
           C&apos;est fait : j&apos;ai relancé
         </button>
       </div>

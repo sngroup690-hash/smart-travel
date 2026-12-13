@@ -10,7 +10,7 @@ import { useEffect, useState } from "react";
 import { Download, Share, SquarePlus, X } from "lucide-react";
 // le geste « Rejoindre le groupe » est noté par components/travel/tunnel/EtapeGroupe.tsx
 export const CLE_GROUPE_REJOINT = "smart-travel:groupe-rejoint";
-const groupeDejaRejoint = () => { try { return window.localStorage.getItem(CLE_GROUPE_REJOINT) === "1"; } catch { return false; } };
+export const groupeDejaRejoint = () => { try { return window.localStorage.getItem(CLE_GROUPE_REJOINT) === "1"; } catch { return false; } };
 
 const CLE_PLUS_TARD = "smart-travel:installer-plus-tard";
 const CLE_INSTALLEE = "smart-travel:installee";
@@ -33,18 +33,32 @@ if (typeof window !== "undefined") {
 const lire = (cle: string) => { try { return window.localStorage.getItem(cle); } catch { return null; } };
 const ecrire = (cle: string, v: string) => { try { window.localStorage.setItem(cle, v); } catch { /* stockage indisponible */ } };
 
-function dejaInstallee(): boolean {
+export function dejaInstallee(): boolean {
   if (lire(CLE_INSTALLEE) === "1") return true;
   return window.matchMedia("(display-mode: standalone)").matches || (navigator as Navigator & { standalone?: boolean }).standalone === true;
 }
 
-function aProposer(): boolean {
+export function aProposer(): boolean {
   if (!groupeDejaRejoint() || dejaInstallee()) return false;
   const plusTard = Number(lire(CLE_PLUS_TARD)) || 0;
   return Date.now() - plusTard > ATTENTE_MS;
 }
 
-const estIphone = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+/** Vrai quand le téléphone sait installer l'appli d'un seul bouton (Chrome sur Android). */
+export const installationDirecte = (): boolean => Boolean(evenementGarde);
+
+/** Ouvre la vraie fenêtre « Installer » du téléphone. Rend vrai si la personne a accepté. */
+export async function installerMaintenant(): Promise<boolean> {
+  const e = evenementGarde;
+  if (!e) return false;
+  await e.prompt();
+  const choix = await e.userChoice.catch(() => ({ outcome: "dismissed" as const }));
+  evenementGarde = null;
+  if (choix.outcome === "accepted") ecrire(CLE_INSTALLEE, "1");
+  return choix.outcome === "accepted";
+}
+
+export const estIphone = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 
 export default function ProposerInstallation() {
   const [ouvert, setOuvert] = useState(false);

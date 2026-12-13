@@ -213,7 +213,7 @@ export function EditeurCv({ apercu }: { apercu?: { cv: Cv; destination: string }
         <p className="whitespace-pre-wrap text-petit text-ink">{aide.taches ? aide.taches.join("\n") : aide.texte}</p>
         <div className="flex flex-wrap gap-2">
           <Bouton
-            className="min-h-[44px]"
+            className="min-h-[48px]"
             onClick={() => {
               surGarder(aide);
               setAide(null);
@@ -222,7 +222,7 @@ export function EditeurCv({ apercu }: { apercu?: { cv: Cv; destination: string }
           >
             <Check aria-hidden size={18} /> Utiliser ce texte
           </Bouton>
-          <Bouton variante="secondaire" className="min-h-[44px]" onClick={() => setAide(null)}>
+          <Bouton variante="secondaire" className="min-h-[48px]" onClick={() => setAide(null)}>
             Garder le mien
           </Bouton>
         </div>
@@ -230,7 +230,7 @@ export function EditeurCv({ apercu }: { apercu?: { cv: Cv; destination: string }
     ) : null;
 
   const boutonAide = (cle: string, inactif: boolean, surClic: () => void) => (
-    <button type="button" disabled={inactif || enAide !== ""} onClick={surClic} className="inline-flex min-h-[44px] items-center gap-2 self-start rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600 disabled:opacity-45">
+    <button type="button" disabled={inactif || enAide !== ""} onClick={surClic} className="inline-flex min-h-[48px] items-center gap-2 self-start rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600 disabled:opacity-45">
       <Sparkles aria-hidden size={16} className="text-green-700" /> {enAide === cle ? "L'IA réécrit votre texte" : "Mieux le dire avec l'IA"}
     </button>
   );
@@ -271,7 +271,7 @@ export function EditeurCv({ apercu }: { apercu?: { cv: Cv; destination: string }
   return (
     <div className="flex flex-col gap-4">
       <div>
-        <Link href="/emploi?onglet=cv" className="inline-flex min-h-[44px] items-center gap-1 text-petit font-medium text-green-700">
+        <Link href="/emploi?onglet=cv" className="inline-flex min-h-[48px] items-center gap-1 text-petit font-medium text-green-700">
           <ArrowLeft aria-hidden size={16} /> Emploi
         </Link>
         <h1 className="titre-lueur text-[26px]">Mon CV</h1>
@@ -301,7 +301,7 @@ export function EditeurCv({ apercu }: { apercu?: { cv: Cv; destination: string }
             </select>
           </label>
           {autresLangues.map((l) => (
-            <button key={l} type="button" disabled={enAide !== ""} onClick={() => void traduireCv(l)} className="inline-flex min-h-[44px] items-center gap-2 rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600 disabled:opacity-45">
+            <button key={l} type="button" disabled={enAide !== ""} onClick={() => void traduireCv(l)} className="inline-flex min-h-[48px] items-center gap-2 rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600 disabled:opacity-45">
               <Languages aria-hidden size={16} className="text-green-700" /> {enAide === "traduction" ? "Traduction en cours" : `Traduire en ${LANGUES_DU_CV.find((x) => x.code === l)?.nom.toLowerCase()}`}
             </button>
           ))}
@@ -314,13 +314,13 @@ export function EditeurCv({ apercu }: { apercu?: { cv: Cv; destination: string }
                 setVersion((v) => v + 1);
                 setMessage("Traduction annulée : votre texte d'origine est revenu.");
               }}
-              className="inline-flex min-h-[44px] items-center px-2 text-petit font-medium text-ink-muted underline"
+              className="inline-flex min-h-[48px] items-center px-2 text-petit font-medium text-ink-muted underline"
             >
               Annuler la traduction
             </button>
           ) : null}
         </div>
-        <Link href="/cv" className="bouton-vert inline-flex min-h-[46px] items-center justify-center gap-2 rounded-champ px-4 text-[15px] font-semibold">
+        <Link href="/cv" className="bouton-vert inline-flex min-h-[48px] items-center justify-center gap-2 rounded-champ px-4 text-[15px] font-semibold">
           <FileDown aria-hidden size={18} /> Voir et télécharger en PDF
         </Link>
       </Carte>
@@ -342,7 +342,7 @@ export function EditeurCv({ apercu }: { apercu?: { cv: Cv; destination: string }
         <div className="flex flex-col gap-2 rounded-champ border border-line bg-white p-3">
           <p className="text-petit text-ink">{message}</p>
           {abonnement ? (
-            <Link href="/abonnement" className="bouton-or inline-flex min-h-[44px] items-center justify-center rounded-champ px-4 text-petit font-semibold">
+            <Link href="/abonnement" className="bouton-or inline-flex min-h-[48px] items-center justify-center rounded-champ px-4 text-petit font-semibold">
               Voir les formules
             </Link>
           ) : null}
@@ -390,7 +390,7 @@ export function EditeurCv({ apercu }: { apercu?: { cv: Cv; destination: string }
               <img src={cv.photo} alt="Votre photo" width={60} height={75} className="h-[75px] w-[60px] rounded-champ border border-line object-cover" />
             ) : null}
             <div className="flex min-w-0 flex-col gap-1">
-              <label className="inline-flex min-h-[44px] cursor-pointer items-center self-start rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600">
+              <label className="inline-flex min-h-[48px] cursor-pointer items-center self-start rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600">
                 {cv.photo ? "Changer la photo" : "Ajouter une photo"}
                 <input
                   type="file"
@@ -455,7 +455,7 @@ export function EditeurCv({ apercu }: { apercu?: { cv: Cv; destination: string }
             <button type="button" onClick={() => {
                 changer((c) => ({ ...c, experiences: c.experiences.filter((_, n) => n !== i) }));
                 setVersion((v) => v + 1);
-              }} className="inline-flex min-h-[40px] items-center gap-1 self-start text-mention font-medium text-ink-muted hover:text-danger">
+              }} className="inline-flex min-h-[48px] items-center gap-1 self-start text-mention font-medium text-ink-muted hover:text-danger">
               <Trash2 aria-hidden size={14} /> Retirer cette expérience
             </button>
           </div>
@@ -487,7 +487,7 @@ export function EditeurCv({ apercu }: { apercu?: { cv: Cv; destination: string }
               <ChoixMois nom="Début" valeur={f.debut} surChange={(v) => formation(i, { debut: v })} />
               <ChoixMois nom="Fin ou obtention" valeur={f.fin} surChange={(v) => formation(i, { fin: v })} />
             </div>
-            <button type="button" onClick={() => changer((c) => ({ ...c, formations: c.formations.filter((_, n) => n !== i) }))} className="inline-flex min-h-[40px] items-center gap-1 self-start text-mention font-medium text-ink-muted hover:text-danger">
+            <button type="button" onClick={() => changer((c) => ({ ...c, formations: c.formations.filter((_, n) => n !== i) }))} className="inline-flex min-h-[48px] items-center gap-1 self-start text-mention font-medium text-ink-muted hover:text-danger">
               <Trash2 aria-hidden size={14} /> Retirer cette formation
             </button>
           </div>
@@ -556,7 +556,7 @@ export function EditeurCv({ apercu }: { apercu?: { cv: Cv; destination: string }
             ))}
           </ul>
           {regles.source ? (
-            <a href={regles.source} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[40px] items-center gap-1 text-mention font-medium text-green-700 underline">
+            <a href={regles.source} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[48px] items-center gap-1 text-mention font-medium text-green-700 underline">
               Source officielle <ArrowUpRight aria-hidden size={14} />
             </a>
           ) : null}

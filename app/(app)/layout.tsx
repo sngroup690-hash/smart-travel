@@ -1,4 +1,5 @@
 import { BarreOnglets, EnTete, MenuOrdinateur } from "@/components/travel/Coque";
+import { BandeauCommunaute } from "@/components/travel/Communaute";
 import { AnnonceEssai, BandeauEssai, Garde } from "@/components/travel/Garde";
 import { LierParrainage } from "@/components/travel/parrainage/LierParrainage";
 import PorteSmart from "@/components/PorteSmart";
@@ -22,6 +23,8 @@ export default function LayoutApp({ children }: { children: React.ReactNode }) {
       <LierParrainage />
       {/* Tunnel du 16/11/2026 : « c'est gratuit pour vous pendant N jours », une fois dans l'espace. */}
       <AnnonceEssai />
+      {/* Frank (13/12/2026) : inviter, sans bloquer, à rejoindre le groupe WhatsApp et à installer l'appli. */}
+      <BandeauCommunaute />
     </Garde>
     </PorteSmart>
   );

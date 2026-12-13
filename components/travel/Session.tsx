@@ -36,6 +36,8 @@ type Etat = {
   contactManquant: boolean;
   /** Compte inscrit par le numéro (01/12/2026) pas encore activé par le groupe WhatsApp (page /activer). */
   groupeEnAttente: boolean;
+  /** Vrai quand le compte a déjà touché « Rejoindre le groupe WhatsApp » (date gardée dans le compte). */
+  groupeRejoint: boolean;
   taux: Taux;
   tauxDate: string | null;
   changer: (morceau: Partial<Reponses>) => void;
@@ -58,6 +60,11 @@ function contactDuCompte(meta: Record<string, unknown> | undefined): { nom: stri
 /** Inscrit par le numéro (01/12/2026) et pas encore passé par le groupe WhatsApp (voir lib/travel/entree.ts). */
 function groupeEnAttente(meta: Record<string, unknown> | undefined): boolean {
   return meta?.groupe === "attente";
+}
+
+/** Date gardée dans le compte au moment où la personne a rejoint le groupe (lib/travel/entree.ts, activerEspace). */
+function groupeRejointCompte(meta: Record<string, unknown> | undefined): boolean {
+  return typeof meta?.groupe === "string" && /^\d{4}-\d{2}-\d{2}/.test(meta.groupe);
 }
 
 const Contexte = createContext<Etat | null>(null);
@@ -102,6 +109,7 @@ export function FournisseurSession({ children }: { children: React.ReactNode }) 
   const [compte, setCompte] = useState({ nom: "", telephone: "" });
   const [contactManquant, setContactManquant] = useState(false);
   const [attenteGroupe, setAttenteGroupe] = useState(false);
+  const [rejoint, setRejoint] = useState(false);
   const [taux, setTaux] = useState<Taux>(TAUX_FIXES);
   const [tauxDate, setTauxDate] = useState<string | null>(null);
   const reponsesRef = useRef(reponses);
@@ -140,12 +148,14 @@ export function FournisseurSession({ children }: { children: React.ReactNode }) 
         if (!vivant) return;
         setCompte(contactDuCompte(data.session?.user.user_metadata));
         setAttenteGroupe(groupeEnAttente(data.session?.user.user_metadata));
+        setRejoint(groupeRejointCompte(data.session?.user.user_metadata));
         setUserId(data.session?.user.id ?? null);
         setEmail(data.session?.user.email ?? null);
         if (!data.session) setCompteVerifie(true);
         const { data: ecoute } = base.auth.onAuthStateChange((_evenement, session) => {
           setCompte(contactDuCompte(session?.user.user_metadata));
           setAttenteGroupe(groupeEnAttente(session?.user.user_metadata));
+          setRejoint(groupeRejointCompte(session?.user.user_metadata));
           setUserId(session?.user.id ?? null);
           setEmail(session?.user.email ?? null);
           if (!session) {
@@ -360,6 +370,7 @@ export function FournisseurSession({ children }: { children: React.ReactNode }) 
       telephoneCompte: compte.telephone,
       contactManquant,
       groupeEnAttente: attenteGroupe,
+      groupeRejoint: rejoint,
       taux,
       tauxDate,
       changer,
@@ -368,7 +379,7 @@ export function FournisseurSession({ children }: { children: React.ReactNode }) 
       rafraichirAbonnement,
       seDeconnecter,
     }),
-    [pret, compteVerifie, email, userId, reponses, profilEnLigne, essaiFin, abonnementFin, abonnement, nom, telephone, compte, contactManquant, attenteGroupe, taux, tauxDate, changer, enregistrer, enregistrerContact, rafraichirAbonnement, seDeconnecter],
+    [pret, compteVerifie, email, userId, reponses, profilEnLigne, essaiFin, abonnementFin, abonnement, nom, telephone, compte, contactManquant, attenteGroupe, rejoint, taux, tauxDate, changer, enregistrer, enregistrerContact, rafraichirAbonnement, seDeconnecter],
   );
 
   return <Contexte.Provider value={valeur}>{children}</Contexte.Provider>;

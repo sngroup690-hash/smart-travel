@@ -32,7 +32,7 @@ export function PageEnAttendant() {
       <div className="grid gap-3 sm:grid-cols-2">
         {ACTIONS.map(({ href, titre, texte, Icone }, i) => (
           <Link key={href} href={href} style={{ animationDelay: `${120 + i * 90}ms` }} className="attente-entree carte flex items-center gap-3 rounded-carte p-4 transition hover:-translate-y-0.5 hover:border-green-600">
-            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
               <Icone aria-hidden size={20} />
             </span>
             <span className="min-w-0 flex-1">

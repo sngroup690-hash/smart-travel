@@ -105,7 +105,7 @@ export function EnAttendant({ mode = "attente" }: { mode?: "attente" | "pays" })
       {!mes.profil ? (
         <Carte className="flex flex-col gap-3">
           <p className="text-petit text-ink-muted">Répondez d&apos;abord au questionnaire de départ : les opportunités dépendent de votre pays.</p>
-          <Link href="/projet" className="bouton-vert inline-flex min-h-[46px] items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
+          <Link href="/projet" className="bouton-vert inline-flex min-h-[48px] items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
             Répondre au questionnaire
           </Link>
         </Carte>
@@ -255,7 +255,7 @@ function CarteOpportunite({ o }: { o: Opportunite }) {
         </p>
       ) : null}
       <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-2">
-        <a href={o.url} target="_blank" rel="noopener noreferrer" className="bouton-vert inline-flex min-h-[44px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
+        <a href={o.url} target="_blank" rel="noopener noreferrer" className="bouton-vert inline-flex min-h-[48px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
           Voir la page officielle <ArrowUpRight aria-hidden size={16} />
         </a>
         {o.verifieLe ? <span className="text-mention text-ink-muted">Vérifié le {dateCourte(o.verifieLe)}</span> : null}

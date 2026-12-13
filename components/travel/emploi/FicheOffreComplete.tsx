@@ -83,7 +83,7 @@ export function FicheOffreComplete({ id }: { id: string }) {
   };
 
   const retour = (
-    <Link href="/emploi?onglet=pays" className="inline-flex min-h-[44px] items-center gap-1 text-petit font-semibold text-green-700">
+    <Link href="/emploi?onglet=pays" className="inline-flex min-h-[48px] items-center gap-1 text-petit font-semibold text-green-700">
       <ArrowLeft aria-hidden size={16} /> Toutes les offres
     </Link>
   );
@@ -158,21 +158,21 @@ export function FicheOffreComplete({ id }: { id: string }) {
         <h2 className="text-[17px] font-semibold text-ink">Comment postuler</h2>
         {contacts.emails.map((e) => (
           <div key={e} className="flex flex-wrap items-center gap-2">
-            <a href={`mailto:${e}?subject=${encodeURIComponent(`Candidature – ${offre.titre}`)}`} className="bouton-vert inline-flex min-h-[44px] items-center gap-1.5 rounded-champ px-4 text-petit font-semibold">
+            <a href={`mailto:${e}?subject=${encodeURIComponent(`Candidature – ${offre.titre}`)}`} className="bouton-vert inline-flex min-h-[48px] items-center gap-1.5 rounded-champ px-4 text-petit font-semibold">
               <Mail aria-hidden size={16} /> {e}
             </a>
-            <button type="button" onClick={() => void copier(e)} className="inline-flex min-h-[44px] items-center gap-1 rounded-champ border border-line bg-white px-3 text-petit text-ink">
+            <button type="button" onClick={() => void copier(e)} className="inline-flex min-h-[48px] items-center gap-1 rounded-champ border border-line bg-white px-3 text-petit text-ink">
               {copie === e ? <Check aria-hidden size={16} /> : <Copy aria-hidden size={16} />} {copie === e ? "Copiée" : "Copier"}
             </button>
           </div>
         ))}
         {contacts.telephones.map((t) => (
           <div key={t} className="flex flex-wrap items-center gap-2">
-            <a href={`tel:+${numeroComplet(t)}`} className="inline-flex min-h-[44px] items-center gap-1.5 rounded-champ border border-line bg-white px-4 text-petit font-semibold text-ink">
+            <a href={`tel:+${numeroComplet(t)}`} className="inline-flex min-h-[48px] items-center gap-1.5 rounded-champ border border-line bg-white px-4 text-petit font-semibold text-ink">
               <Phone aria-hidden size={16} /> {t}
             </a>
             {estMobile(t) ? (
-              <a href={lienWhatsApp(t)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center gap-1.5 rounded-champ border border-green-600 bg-white px-4 text-petit font-semibold text-green-700">
+              <a href={lienWhatsApp(t)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[48px] items-center gap-1.5 rounded-champ border border-green-600 bg-white px-4 text-petit font-semibold text-green-700">
                 <MessageCircle aria-hidden size={16} /> WhatsApp
               </a>
             ) : null}
@@ -181,12 +181,12 @@ export function FicheOffreComplete({ id }: { id: string }) {
         {contacts.liens
           .filter((l) => l !== offre.url)
           .map((l) => (
-            <a key={l} href={l} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center gap-1 break-all text-petit font-semibold text-green-700 underline">
+            <a key={l} href={l} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[48px] items-center gap-1 break-all text-petit font-semibold text-green-700 underline">
               {l} <ArrowUpRight aria-hidden size={14} className="shrink-0" />
             </a>
           ))}
         {!sansPage(offre.url) ? (
-          <a href={offre.url} target="_blank" rel="noopener noreferrer" className="bouton-or inline-flex min-h-[46px] items-center justify-center gap-1 rounded-champ px-4 text-[15px] font-semibold">
+          <a href={offre.url} target="_blank" rel="noopener noreferrer" className="bouton-or inline-flex min-h-[48px] items-center justify-center gap-1 rounded-champ px-4 text-[15px] font-semibold">
             Voir l&apos;annonce d&apos;origine et postuler <ArrowUpRight aria-hidden size={16} />
           </a>
         ) : null}
@@ -197,7 +197,7 @@ export function FicheOffreComplete({ id }: { id: string }) {
           Avant d&apos;envoyer : adaptez votre CV et votre lettre à cette offre (voir « Bien postuler » plus bas). Un CV universel envoyé partout est rarement retenu.
         </p>
         {!notee ? (
-          <button type="button" onClick={() => void noter()} className="inline-flex min-h-[44px] items-center justify-center gap-1 rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600">
+          <button type="button" onClick={() => void noter()} className="inline-flex min-h-[48px] items-center justify-center gap-1 rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600">
             <Check aria-hidden size={16} /> J&apos;ai postulé : noter cette candidature
           </button>
         ) : null}

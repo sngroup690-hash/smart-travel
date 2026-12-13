@@ -8,10 +8,12 @@
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight, Building2, Check, ChevronDown, ChevronUp, FileText, Loader2, Search, ShieldAlert, Sparkles } from "lucide-react";
+import { SEUIL_POUR_VOUS, classerOffre } from "@/lib/travel/carriere";
 import { Badge, Carte, cx } from "@/components/ui/base";
 import { dateCourte } from "@/lib/travel/conseiller";
 import { aujourdhuiIso, creerCandidature, lireFiche, lireOffresPays, PAYS_LOCAUX, SOURCES, type FicheOffre, type OffreLocale, type OffresPays as Donnees } from "@/lib/travel/emploi";
 import { useSession } from "../Session";
+import { useCarriere } from "../useCarriere";
 import { NoteCv } from "./NoteCv";
 
 const message = (e: unknown, defaut: string): string => (e instanceof Error && e.message && !/fetch|network/i.test(e.message) ? e.message : defaut);
@@ -20,6 +22,8 @@ const message = (e: unknown, defaut: string): string => (e instanceof Error && e
 const sansPage = (url: string) => /^https:\/\/travel\.smartbookcm\.com\//.test(url);
 /** Dans « En attendant », on montre les premières offres, puis un lien vers l'onglet complet. */
 const MONTREES_INTEGRE = 6;
+/** Jusqu'à 120 offres par pays : on en montre 15, puis 15 de plus à la demande (téléphones moyens). */
+const PAR_PAGE = 15;
 
 /** `integre` : version courte placée dans l'onglet « En attendant ». */
 export function OffresPays({ integre = false }: { integre?: boolean }) {
@@ -32,12 +36,16 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
   const [ouverte, setOuverte] = useState<string>("");
   const [fiches, setFiches] = useState<Record<string, FicheOffre | "en-cours" | { erreur: string }>>({});
   const [notees, setNotees] = useState<Record<string, boolean>>({});
+  const [montrees, setMontrees] = useState(PAR_PAGE);
+  const profil = useCarriere();
+  const metierProfil = profil.carriere.metier;
 
   const charger = useCallback(async (p: string | null, m: string, v = "") => {
     setEtat("en-cours");
     try {
       const d = await lireOffresPays(p, m, v);
       setDonnees(d);
+      setMontrees(PAR_PAGE);
       setEtat("");
     } catch {
       setEtat("erreur");
@@ -79,7 +87,9 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
   const nomVille = donnees?.villes.find((v) => v.cle === ville)?.nom;
   const nomLieu = nomVille ? `${nomVille} (${PAYS_LOCAUX[paysActuel] ?? paysActuel})` : (PAYS_LOCAUX[paysActuel] ?? paysActuel);
   const cachees = donnees ? Math.max(0, donnees.total - donnees.offres.length) : 0;
-  const offres = donnees ? (integre ? donnees.offres.slice(0, MONTREES_INTEGRE) : donnees.offres) : [];
+  const offres = donnees ? (integre ? donnees.offres.slice(0, MONTREES_INTEGRE) : donnees.offres.slice(0, montrees)) : [];
+  const restantes = donnees && !integre ? Math.max(0, donnees.offres.length - montrees) : 0;
+  const ctx = { metier: metierProfil, competences: profil.carriere.competences, langues: s.reponses.langues };
 
   return (
     <div className="flex flex-col gap-4">
@@ -112,7 +122,7 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
             role="tab"
             aria-selected={p.code === paysActuel}
             onClick={() => setPays(p.code)}
-            className={cx("min-h-[40px] rounded-full border px-3 text-petit font-medium", p.code === paysActuel ? "border-green-600 bg-green-600 text-white" : "border-line bg-white text-ink hover:border-green-600")}
+            className={cx("min-h-[48px] rounded-full border px-3 text-petit font-medium", p.code === paysActuel ? "border-green-600 bg-green-600 text-white" : "border-line bg-white text-ink hover:border-green-600")}
           >
             {PAYS_LOCAUX[p.code] ?? p.code} <span className="opacity-75">· {p.n}</span>
           </button>
@@ -133,7 +143,7 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
                   setVille(v.cle);
                   void charger(paysActuel, mot, v.cle);
                 }}
-                className={cx("min-h-[40px] shrink-0 rounded-full border px-3 text-petit font-medium", v.cle === ville ? "border-[#FFD400] bg-[#FFD400] text-[#011A14]" : "border-line bg-white text-ink hover:border-green-600")}
+                className={cx("min-h-[48px] shrink-0 rounded-full border px-3 text-petit font-medium", v.cle === ville ? "border-[#FFD400] bg-[#FFD400] text-[#011A14]" : "border-line bg-white text-ink hover:border-green-600")}
               >
                 {v.nom}
                 {v.n ? <span className="opacity-75"> · {v.n}</span> : null}
@@ -143,6 +153,7 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
         </div>
       ) : null}
 
+      {/* Filtres clairs : pays, ville, puis métier (celui du profil en un geste). */}
       <form
         className="flex gap-2"
         onSubmit={(e) => {
@@ -151,11 +162,35 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
         }}
       >
         <label className="sr-only" htmlFor="mot-pays">Métier ou mot</label>
-        <input id="mot-pays" value={mot} onChange={(e) => setMot(e.target.value)} placeholder="Métier ou mot : comptable, chauffeur, stage…" className="min-h-[46px] flex-1 rounded-champ border border-line bg-white px-3 text-[15px] text-ink" />
-        <button type="submit" className="bouton-vert inline-flex min-h-[46px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
+        <input id="mot-pays" value={mot} onChange={(e) => setMot(e.target.value)} placeholder="Métier ou mot : comptable, chauffeur, stage…" className="min-h-[48px] flex-1 rounded-champ border border-line bg-white px-3 text-[15px] text-ink" />
+        <button type="submit" className="bouton-vert inline-flex min-h-[48px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
           <Search aria-hidden size={16} /> Chercher
         </button>
       </form>
+      {metierProfil && metierProfil.length >= 3 && mot.trim().toLowerCase() !== metierProfil.toLowerCase() ? (
+        <button
+          type="button"
+          onClick={() => {
+            setMot(metierProfil);
+            void charger(paysActuel, metierProfil, ville);
+          }}
+          className="touche inline-flex min-h-[48px] items-center gap-2 self-start rounded-full border border-green-600 bg-green-100 px-4 text-petit font-semibold text-ink"
+        >
+          <Sparkles aria-hidden size={16} className="shrink-0 text-green-700" /> Mon métier : {metierProfil}
+        </button>
+      ) : null}
+      {mot.trim() ? (
+        <button
+          type="button"
+          onClick={() => {
+            setMot("");
+            void charger(paysActuel, "", ville);
+          }}
+          className="min-h-[48px] self-start px-1 text-petit font-medium text-green-700 underline"
+        >
+          Effacer « {mot.trim()} » et voir toutes les offres
+        </button>
+      ) : null}
 
       {etat === "en-cours" ? (
         <p className="flex items-center gap-2 text-petit text-ink-muted">
@@ -169,13 +204,19 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
           <h3 className="text-[16px] text-ink">
             {donnees.total > 0 ? `${donnees.total} offre${donnees.total > 1 ? "s" : ""} · ${nomLieu}` : `Aucune offre pour l'instant · ${nomLieu}`}
           </h3>
-          <ul className="flex flex-col gap-3">
+          {donnees.total === 0 ? (
+            <p className="rounded-champ border border-line p-4 text-petit text-ink-muted">
+              {mot.trim() || ville ? "Essayez un mot plus simple, ou une autre ville : les nouvelles offres arrivent plusieurs fois par jour." : "Les nouvelles offres de ce pays arrivent plusieurs fois par jour. Revenez bientôt, ou regardez un autre pays ci-dessus."}
+            </p>
+          ) : null}
+          <ul className="liste-legere flex flex-col gap-3">
             {offres.map((o) => {
               const fiche = fiches[o.id];
+              const pourVous = o.pourMoi || classerOffre(o, ctx).score >= SEUIL_POUR_VOUS;
               return (
                 <li key={o.id} className="carte flex flex-col gap-2 rounded-carte p-4">
                   <div className="flex flex-wrap items-center gap-2">
-                    {o.pourMoi ? <Badge ton="vert">Pour votre métier</Badge> : null}
+                    {pourVous ? <Badge ton="vert">Pour vous</Badge> : null}
                     {o.nouvelle ? <Badge ton="vert">Nouvelle</Badge> : null}
                     {o.dateLimite ? <Badge ton="jaune">Jusqu&apos;au {dateCourte(o.dateLimite)}</Badge> : null}
                     {notees[o.id] ? <Badge ton="vert">Candidature notée</Badge> : null}
@@ -196,19 +237,19 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
                     {o.publieeLe ? ` · publiée le ${dateCourte(o.publieeLe)}` : ""}
                   </p>
                   <div className="mt-1 flex flex-wrap items-center gap-2">
-                    <Link href={`/emploi/offre/${o.id}`} className="bouton-vert inline-flex min-h-[44px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
+                    <Link href={`/emploi/offre/${o.id}`} className="bouton-vert inline-flex min-h-[48px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
                       Voir l&apos;offre en entier <ArrowUpRight aria-hidden size={16} />
                     </Link>
                     {!sansPage(o.url) ? (
-                      <a href={o.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center gap-1 rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600">
+                      <a href={o.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[48px] items-center gap-1 rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600">
                         Annonce d&apos;origine <ArrowUpRight aria-hidden size={16} />
                       </a>
                     ) : null}
-                    <button type="button" aria-expanded={ouverte === o.id} onClick={() => void ouvrirFiche(o)} className="bouton-or inline-flex min-h-[44px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
+                    <button type="button" aria-expanded={ouverte === o.id} onClick={() => void ouvrirFiche(o)} className="bouton-or inline-flex min-h-[48px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
                       <Sparkles aria-hidden size={16} /> Bien postuler {ouverte === o.id ? <ChevronUp aria-hidden size={16} /> : <ChevronDown aria-hidden size={16} />}
                     </button>
                     {!notees[o.id] ? (
-                      <button type="button" onClick={() => void noter(o)} className="inline-flex min-h-[44px] items-center gap-1 rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600">
+                      <button type="button" onClick={() => void noter(o)} className="inline-flex min-h-[48px] items-center gap-1 rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600">
                         <Check aria-hidden size={16} /> J&apos;ai postulé
                       </button>
                     ) : null}
@@ -218,8 +259,13 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
               );
             })}
           </ul>
+          {restantes > 0 ? (
+            <button type="button" onClick={() => setMontrees((n) => n + PAR_PAGE)} className="touche inline-flex min-h-[48px] items-center justify-center gap-2 rounded-champ border border-line bg-white px-4 text-[15px] font-semibold text-ink hover:border-green-600">
+              <ChevronDown aria-hidden size={18} /> Voir {Math.min(PAR_PAGE, restantes)} offre{Math.min(PAR_PAGE, restantes) > 1 ? "s" : ""} de plus <span className="font-normal text-ink-muted">({restantes} restantes)</span>
+            </button>
+          ) : null}
           {integre && donnees.offres.length > MONTREES_INTEGRE ? (
-            <a href="/emploi?onglet=pays" className="bouton-vert inline-flex min-h-[46px] items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
+            <a href="/emploi?onglet=pays" className="bouton-vert inline-flex min-h-[48px] items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
               Voir les {donnees.offres.length} offres de mon pays
             </a>
           ) : null}
@@ -228,7 +274,7 @@ export function OffresPays({ integre = false }: { integre?: boolean }) {
               <p className="text-petit text-ink-muted">
                 {cachees} autre{cachees > 1 ? "s" : ""} offre{cachees > 1 ? "s" : ""} dans ce pays. Elles s&apos;ouvrent avec la formule Complet.
               </p>
-              <Link href="/abonnement" className="bouton-or inline-flex min-h-[46px] items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
+              <Link href="/abonnement" className="bouton-or inline-flex min-h-[48px] items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
                 Voir les formules
               </Link>
             </Carte>
@@ -338,7 +384,7 @@ export function Fiche({ fiche, titre = "" }: { fiche: FicheOffre | "en-cours" | 
             <p className="text-petit font-semibold text-ink">Ses comptes sur les réseaux</p>
             <div className="flex flex-wrap gap-2">
               {e.reseaux.map((r) => (
-                <a key={r.url} href={r.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[40px] items-center gap-1 rounded-full border border-green-600/40 bg-white px-3 text-petit font-medium text-green-700">
+                <a key={r.url} href={r.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[48px] items-center gap-1 rounded-full border border-green-600/40 bg-white px-3 text-petit font-medium text-green-700">
                   {r.plateforme} <ArrowUpRight aria-hidden size={14} />
                 </a>
               ))}
@@ -373,7 +419,7 @@ export function Fiche({ fiche, titre = "" }: { fiche: FicheOffre | "en-cours" | 
       {fiche.objetMail ? <p className="text-petit text-ink-muted"><span className="font-semibold text-ink">Objet du mail conseillé :</span> {fiche.objetMail}</p> : null}
       <Liste titre="Questions probables à l'entretien" points={fiche.entretien} />
       <Liste titre="À vérifier avant d'envoyer vos papiers" points={fiche.vigilance} />
-      <Link href="/emploi?onglet=cv" className="bouton-vert inline-flex min-h-[44px] items-center justify-center gap-1 rounded-champ px-4 text-petit font-semibold">
+      <Link href="/emploi?onglet=cv" className="bouton-vert inline-flex min-h-[48px] items-center justify-center gap-1 rounded-champ px-4 text-petit font-semibold">
         <FileText aria-hidden size={16} /> Adapter mon CV à cette offre
       </Link>
     </div>

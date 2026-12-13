@@ -1,6 +1,6 @@
 "use client";
 
-// Profil : le compte, le projet en cours (modifiable), le thème, la déconnexion.
+// Profil : le profil candidat (photo, métier, compétences…), le compte, le projet en cours (modifiable), le thème, la déconnexion.
 
 import { useEffect, useState } from "react";
 import { emailAffiche } from "@/lib/travel/entree";
@@ -13,8 +13,10 @@ import { Feuille } from "@/components/ui/Feuille";
 import { numeroLisible } from "@/lib/travel/contact";
 import { ecrire } from "@/lib/travel/devises";
 import { phraseSituation } from "@/lib/travel/paiement";
-import { DIPLOMES, destination as trouverDestination, nomProjet, paysDepart } from "@/lib/travel/pays";
+import { destination as trouverDestination, nomProjet, paysDepart } from "@/lib/travel/pays";
+import { CarteCommunaute } from "./Communaute";
 import { FormulaireContact } from "./FicheContact";
+import { CarteProfilCandidat } from "./ProfilCandidat";
 import { useSession } from "./Session";
 
 function Ligne({ nom, valeur }: { nom: string; valeur: string }) {
@@ -59,8 +61,12 @@ export function Profil() {
     <div className="flex flex-col gap-4">
       <div>
         <p className="text-petit text-ink-muted">Profil</p>
-        <h1 className="titre-lueur text-[24px]">Mon compte</h1>
+        <h1 className="titre-lueur text-[24px]">Mon profil</h1>
       </div>
+
+      <CarteProfilCandidat />
+
+      <CarteCommunaute />
 
       <Carte>
         <TitreCarte>Compte SMART</TitreCarte>
@@ -72,7 +78,7 @@ export function Profil() {
         <Carte>
           <TitreCarte>Administration</TitreCarte>
           <p className="text-petit text-ink-muted">Comptes, paiements, guides, contenus et chiffres de Smart TRAVEL.</p>
-          <Link href="/admin" className="mt-3 inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-champ bg-green-600 px-4 text-[15px] font-semibold text-on-green">
+          <Link href="/admin" className="mt-3 inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-champ bg-green-600 px-4 text-[15px] font-semibold text-on-green">
             <ShieldCheck aria-hidden size={18} /> Tableau de bord
           </Link>
         </Carte>
@@ -81,7 +87,7 @@ export function Profil() {
       <Carte>
         <TitreCarte
           droite={
-            <button type="button" onClick={() => setCoordonnees(true)} className="inline-flex min-h-[40px] items-center gap-1 text-petit font-medium text-green-700 underline">
+            <button type="button" onClick={() => setCoordonnees(true)} className="inline-flex min-h-[48px] items-center gap-1 px-1 text-petit font-medium text-green-700 underline">
               <Pencil aria-hidden size={14} /> Modifier
             </button>
           }
@@ -101,7 +107,7 @@ export function Profil() {
       <Carte>
         <TitreCarte>Mon abonnement</TitreCarte>
         {situation ? <p className="text-[15px] text-ink">{situation}</p> : null}
-        <Link href="/abonnement" className="bouton-or mt-3 inline-flex min-h-[46px] w-full items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
+        <Link href="/abonnement" className="bouton-or mt-3 inline-flex min-h-[48px] w-full items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
           Voir les formules
         </Link>
       </Carte>
@@ -109,7 +115,7 @@ export function Profil() {
       <Carte>
         <TitreCarte
           droite={
-            <Link href="/projet" className="inline-flex min-h-[40px] items-center gap-1 text-petit font-medium text-green-700 underline">
+            <Link href="/projet" className="inline-flex min-h-[48px] items-center gap-1 px-1 text-petit font-medium text-green-700 underline">
               <Pencil aria-hidden size={14} /> Modifier
             </Link>
           }
@@ -120,8 +126,6 @@ export function Profil() {
           <Ligne nom="Projet" valeur={nomProjet(r.projet)} />
           <Ligne nom="Départ" valeur={[r.villeDepart, paysDepart(r.paysDepart)?.nom].filter(Boolean).join(", ")} />
           <Ligne nom="Destination" valeur={trouverDestination(r.destination)?.nom ?? ""} />
-          <Ligne nom="Diplôme" valeur={DIPLOMES.find((d) => d.code === r.diplome)?.nom ?? ""} />
-          <Ligne nom="Langues" valeur={r.langues.join(", ")} />
           <Ligne nom="Passeport" valeur={r.passeport ? (r.passeportExpire ? `Valide jusqu'au ${new Date(`${r.passeportExpire}T00:00:00`).toLocaleDateString("fr-FR")}` : "Oui") : "Pas encore"} />
           <Ligne nom="Capital" valeur={r.capital !== null && r.devise ? ecrire(r.capital, r.devise) : ""} />
         </dl>

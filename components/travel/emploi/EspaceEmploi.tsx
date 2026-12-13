@@ -3,16 +3,23 @@
 // L'espace emploi de la personne : ses offres, les formations en alternance, ses candidatures et son CV.
 
 import { useEffect, useMemo, useState } from "react";
+import dynamic from "next/dynamic";
 import Link from "next/link";
-import { ArrowRight, FileDown, FileText } from "lucide-react";
+import { ArrowRight, FileDown, FileText, Sparkles } from "lucide-react";
 import { Carte, Progression, TitreCarte, cx } from "@/components/ui/base";
+import { completion } from "@/lib/travel/carriere";
 import { avancementCv, relireCv, rubriques, type Cv } from "@/lib/travel/cv";
 import { lireCv, PAYS_AVEC_FORMATIONS } from "@/lib/travel/emploi";
 import { destination as trouverDestination, paysDepart } from "@/lib/travel/pays";
+import { Avatar } from "../Avatar";
 import { useSession } from "../Session";
-import { Candidatures } from "./Candidatures";
-import { EnAttendant } from "./EnAttendant";
+import { useCarriere } from "../useCarriere";
 import { Offres } from "./Offres";
+
+// Chargement rapide (13/12/2026) : chaque rubrique n'est téléchargée que lorsqu'on l'ouvre.
+const Attente = () => <div className="h-40 animate-pulse rounded-carte bg-line" aria-busy />;
+const EnAttendant = dynamic(() => import("./EnAttendant").then((m) => m.EnAttendant), { loading: Attente });
+const Candidatures = dynamic(() => import("./Candidatures").then((m) => m.Candidatures), { loading: Attente });
 
 type Onglet = "offres" | "pays" | "attente" | "formations" | "candidatures" | "cv";
 
@@ -29,6 +36,23 @@ export function EspaceEmploi() {
     const voulu = new URLSearchParams(window.location.search).get("onglet");
     if (voulu === "cv" || voulu === "candidatures" || voulu === "formations" || voulu === "offres" || voulu === "attente" || voulu === "pays") setOnglet(voulu);
   }, []);
+
+  // L'onglet ouvert reste dans l'adresse : un partage ou un retour en arrière rouvre le même.
+  function choisir(o: Onglet) {
+    setOnglet(o);
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.set("onglet", o);
+      window.history.replaceState(window.history.state, "", url);
+    } catch {
+      // adresse non modifiable : l'onglet s'ouvre quand même
+    }
+  }
+
+  // L'onglet ouvert est ramené en vue dans la rangée qui défile.
+  useEffect(() => {
+    document.querySelector<HTMLElement>('[role="tablist"][aria-label="Rubriques de l\'espace emploi"] [aria-selected="true"]')?.scrollIntoView({ block: "nearest", inline: "center" });
+  }, [onglet]);
 
   // Sous chaque onglet, une ligne dit clairement ce qu'il contient (demande de Frank, 19/11).
   const onglets: { cle: Onglet; nom: string; detail: string }[] = [
@@ -50,18 +74,24 @@ export function EspaceEmploi() {
         <p className="mt-1 text-petit text-ink-muted">Des offres réelles cherchées pour vous plusieurs fois par jour, le suivi de vos candidatures, un CV à la forme attendue par le pays, et ce que vous pouvez faire chez vous en attendant.</p>
       </div>
 
-      <div role="tablist" aria-label="Rubriques de l'espace emploi" className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+      <PourVous />
+
+      {/* Onglets qui défilent de côté (Material 3) : une seule rangée, la ligne d'explication reste sous chaque nom. */}
+      <div role="tablist" aria-label="Rubriques de l'espace emploi" className="-mx-4 flex snap-x gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:grid sm:grid-cols-3 sm:px-0 [&::-webkit-scrollbar]:hidden">
         {onglets.map((o) => (
           <button
             key={o.cle}
             type="button"
             role="tab"
             aria-selected={onglet === o.cle}
-            onClick={() => setOnglet(o.cle)}
-            className={cx("flex min-h-[56px] flex-col items-start justify-center rounded-champ border px-3 py-2 text-left", onglet === o.cle ? "border-green-600 bg-green-600/15" : "border-line bg-white/5 hover:border-green-600")}
+            onClick={() => choisir(o.cle)}
+            className={cx(
+              "touche flex min-h-[60px] w-[158px] shrink-0 snap-start flex-col items-start justify-center rounded-[16px] border px-3 py-2 text-left transition-colors sm:w-auto",
+              onglet === o.cle ? "border-green-600 bg-green-100" : "border-line bg-white hover:border-green-600",
+            )}
           >
-            <span className="text-[15px] font-semibold text-ink">{o.nom}</span>
-            <span className="text-mention leading-snug text-ink-muted">{o.detail}</span>
+            <span className={cx("text-[15px] text-ink", onglet === o.cle ? "font-bold" : "font-semibold")}>{o.nom}</span>
+            <span className="line-clamp-2 text-mention leading-snug text-ink-muted">{o.detail}</span>
           </button>
         ))}
       </div>
@@ -73,6 +103,29 @@ export function EspaceEmploi() {
       {onglet === "candidatures" ? <Candidatures /> : null}
       {onglet === "cv" ? <ResumeCv /> : null}
     </div>
+  );
+}
+
+/** « Offres pour vous » : ce que le profil apporte au classement des offres, et ce qui manque pour qu'il soit juste. */
+function PourVous() {
+  const s = useSession();
+  const p = useCarriere();
+  const c = useMemo(() => completion(p.carriere, p.photo, s.reponses, p.cvAvance), [p.carriere, p.photo, s.reponses, p.cvAvance]);
+  if (!p.pret) return null;
+  const n = p.carriere.competences.length;
+  return (
+    <Link href={c.pourcent < 100 ? "/profil#modifier-profil" : "/profil#profil-candidat"} className="carte touche flex items-center gap-3 rounded-carte p-3 hover:border-green-600">
+      <Avatar taille={44} />
+      <span className="min-w-0 flex-1">
+        <span className="flex items-center gap-1.5 text-petit font-semibold text-ink">
+          <Sparkles aria-hidden size={15} className="shrink-0 text-green-700" /> Offres classées pour vous
+        </span>
+        <span className="block truncate text-mention text-ink-muted">
+          {p.carriere.metier ? `${p.carriere.metier}${n ? ` · ${n} compétence${n > 1 ? "s" : ""}` : ""}${s.reponses.langues.length ? ` · ${s.reponses.langues.join(", ")}` : ""}` : "Indiquez votre métier pour voir d'abord les offres qui vous ressemblent"}
+        </span>
+      </span>
+      <span className={cx("shrink-0 rounded-full px-2.5 py-1 text-mention font-bold", c.pourcent >= 70 ? "bg-green-100 text-green-700" : "bg-yellow-100 text-ink")}>{c.pourcent < 100 ? `Profil ${c.pourcent} %` : "Profil complet"}</span>
+    </Link>
   );
 }
 
@@ -137,7 +190,7 @@ function ResumeCv() {
           <FileText aria-hidden size={18} /> {cv ? "Compléter mon CV" : "Commencer mon CV"} <ArrowRight aria-hidden size={18} />
         </Link>
         {cv ? (
-          <Link href="/cv" className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-champ border border-line bg-white px-4 text-[15px] font-semibold text-ink hover:border-green-600">
+          <Link href="/cv" className="touche inline-flex min-h-[48px] items-center justify-center gap-2 rounded-champ border border-line bg-white px-4 text-[15px] font-semibold text-ink hover:border-green-600">
             <FileDown aria-hidden size={18} /> Voir et télécharger en PDF
           </Link>
         ) : null}

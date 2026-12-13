@@ -59,7 +59,7 @@ export function Puce({
       type={type}
       aria-pressed={active}
       className={cx(
-        "inline-flex min-h-[44px] max-w-full items-center gap-2 rounded-full border px-4 text-petit font-medium transition-colors",
+        "touche inline-flex min-h-[48px] max-w-full items-center gap-2 rounded-full border px-4 text-petit font-medium transition-colors",
         active ? "border-green-600 bg-green-100 text-ink" : "border-line bg-white text-ink-muted hover:border-green-600 hover:text-ink",
         className,
       )}

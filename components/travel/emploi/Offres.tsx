@@ -3,10 +3,11 @@
 // Les offres d'emploi (ou les formations en alternance) qui correspondent à la personne.
 // Chaque offre vient d'une source publique nommée et garde le lien vers l'annonce d'origine.
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowUpRight, Bell, BellOff, Bookmark, BookmarkCheck, Check, Search, ShieldAlert, X } from "lucide-react";
+import { ArrowUpRight, Bell, BellOff, Bookmark, BookmarkCheck, Check, ChevronDown, Search, ShieldAlert, Sparkles, X } from "lucide-react";
 import { Badge, Bouton, Carte, TitreCarte, cx } from "@/components/ui/base";
+import { SEUIL_POUR_VOUS, contexteUtile, rangerPourMoi } from "@/lib/travel/carriere";
 import { dateCourte } from "@/lib/travel/conseiller";
 import {
   activerNotifications,
@@ -30,6 +31,11 @@ import {
 } from "@/lib/travel/emploi";
 import { destination as trouverDestination } from "@/lib/travel/pays";
 import { useSession } from "../Session";
+import { useCarriere } from "../useCarriere";
+
+/** Offres montrées d'un coup : la liste s'allonge à la demande (téléphones moyens). */
+const PAR_PAGE = 10;
+type Filtre = "toutes" | "pour-vous" | "nouvelles" | "gardees";
 
 const message = (e: unknown, defaut: string): string => (e instanceof Error && e.message && !/fetch|network/i.test(e.message) ? e.message : defaut);
 
@@ -45,6 +51,33 @@ export function Offres({ genre, apercu }: { genre: Genre; apercu?: MesOffres }) 
   const [portails, setPortails] = useState<{ nom: string; url: string; note: string }[]>([]);
   const [notifs, setNotifs] = useState<EtatNotifications>("inactives");
   const [action, setAction] = useState("");
+  const [filtre, setFiltre] = useState<Filtre>("toutes");
+  const [montrees, setMontrees] = useState(PAR_PAGE);
+  const profil = useCarriere();
+  const metierProfil = profil.carriere.metier;
+  // Le métier du profil remplit la recherche quand elle est encore vide (on ne redemande pas ce qu'on sait).
+  useEffect(() => {
+    if (metierProfil && !mes?.sansDiplome) setMetier((avant) => avant || metierProfil);
+  }, [metierProfil, mes?.sansDiplome]);
+  useEffect(() => setMontrees(PAR_PAGE), [filtre, genre]);
+
+  // Les offres classées d'après le profil : métier (du profil, sinon de la recherche), compétences, langues parlées.
+  const ctx = useMemo(() => ({ metier: profil.carriere.metier || mes?.metier || "", competences: profil.carriere.competences, langues: s.reponses.langues }), [profil.carriere, mes?.metier, s.reponses.langues]);
+  const classees = useMemo(() => {
+    const liste = mes?.offres ?? [];
+    return contexteUtile(ctx) ? rangerPourMoi(liste, ctx) : liste.map((offre) => ({ offre, classement: { score: 0, raisons: [] as string[] } }));
+  }, [mes?.offres, ctx]);
+  const compte = useMemo(
+    () => ({
+      "pour-vous": classees.filter((x) => x.classement.score >= SEUIL_POUR_VOUS).length,
+      nouvelles: classees.filter((x) => x.offre.nouvelle).length,
+      gardees: classees.filter((x) => x.offre.gardee).length,
+    }),
+    [classees],
+  );
+  const filtrees = classees.filter(({ offre, classement }) =>
+    filtre === "pour-vous" ? classement.score >= SEUIL_POUR_VOUS : filtre === "nouvelles" ? offre.nouvelle : filtre === "gardees" ? offre.gardee : true,
+  );
 
   const charger = useCallback(async () => {
     try {
@@ -143,7 +176,7 @@ export function Offres({ genre, apercu }: { genre: Genre; apercu?: MesOffres }) 
     return (
       <Carte className="flex flex-col gap-3">
         <p className="text-petit text-ink-muted">Répondez d&apos;abord au questionnaire de départ : les offres dépendent de votre pays d&apos;arrivée et de votre domaine.</p>
-        <Link href="/projet" className="bouton-vert inline-flex min-h-[46px] items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
+        <Link href="/projet" className="bouton-vert inline-flex min-h-[48px] items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
           Répondre au questionnaire
         </Link>
       </Carte>
@@ -203,10 +236,23 @@ export function Offres({ genre, apercu }: { genre: Genre; apercu?: MesOffres }) 
                 type="button"
                 disabled={recherche}
                 onClick={() => void chercher({ sansDiplome: true })}
-                className={cx("min-h-[44px] rounded-champ border px-3 text-left text-petit font-medium transition", mes.sansDiplome ? "border-green-600 bg-green-100 text-ink" : "border-line bg-white text-ink-muted hover:border-green-600 hover:text-ink")}
+                className={cx("min-h-[48px] rounded-champ border px-3 text-left text-petit font-medium transition", mes.sansDiplome ? "border-green-600 bg-green-100 text-ink" : "border-line bg-white text-ink-muted hover:border-green-600 hover:text-ink")}
               >
                 Je cherche un emploi qui ne demande pas de diplôme
               </button>
+              {metierProfil && metierProfil.length >= 3 && !mes.sansDiplome && metierProfil.toLowerCase() !== mes.metier.toLowerCase() ? (
+                <button
+                  type="button"
+                  disabled={recherche}
+                  onClick={() => {
+                    setMetier(metierProfil);
+                    void chercher({ metier: metierProfil });
+                  }}
+                  className="touche inline-flex min-h-[48px] items-center gap-2 rounded-champ border border-green-600 bg-green-100 px-3 text-left text-petit font-semibold text-ink"
+                >
+                  <Sparkles aria-hidden size={16} className="shrink-0 text-green-700" /> Chercher les offres de mon métier : {metierProfil}
+                </button>
+              ) : null}
               {recherche ? <p className="text-petit text-ink-muted">Nous traduisons votre métier et nous interrogeons les sources d&apos;offres.</p> : null}
               {mes.motsCles.length ? (
                 <p className="text-mention text-ink-muted">
@@ -225,7 +271,7 @@ export function Offres({ genre, apercu }: { genre: Genre; apercu?: MesOffres }) 
             Une formation en alternance vous apprend un métier dans une entreprise, avec un contrat. C&apos;est une porte d&apos;entrée quand il vous manque le diplôme demandé. Ces offres viennent de l&apos;agence fédérale pour l&apos;emploi ; les
             conditions de visa sont à vérifier avec le conseiller et sur les sources officielles.
           </p>
-          <Link href="/conseiller" className="inline-flex min-h-[44px] items-center gap-1 text-petit font-medium text-green-700 underline">
+          <Link href="/conseiller" className="inline-flex min-h-[48px] items-center gap-1 text-petit font-medium text-green-700 underline">
             Poser la question au conseiller
           </Link>
         </Carte>
@@ -284,10 +330,50 @@ export function Offres({ genre, apercu }: { genre: Genre; apercu?: MesOffres }) 
                 : "Indiquez un métier ci-dessus, ou essayez un mot plus simple. La recherche tourne plusieurs fois par jour : les nouvelles offres arrivent ici."}
             </p>
           ) : null}
-          <ul className="flex flex-col gap-3">
-            {mes.offres.map((o) => (
+          {mes.total > 0 && classees.length > 3 ? (
+            <div role="group" aria-label="Filtrer les offres" className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0 [&::-webkit-scrollbar]:hidden">
+              {(
+                [
+                  ["toutes", contexteUtile(ctx) ? "Pour vous d'abord" : "Toutes", classees.length],
+                  ...(contexteUtile(ctx) ? ([["pour-vous", "Pour vous", compte["pour-vous"]]] as const) : []),
+                  ["nouvelles", "Nouvelles", compte.nouvelles],
+                  ["gardees", "Gardées", compte.gardees],
+                ] as [Filtre, string, number][]
+              ).map(([cle, nom, n]) => (
+                <button
+                  key={cle}
+                  type="button"
+                  aria-pressed={filtre === cle}
+                  onClick={() => setFiltre(cle)}
+                  className={cx("touche inline-flex min-h-[48px] shrink-0 items-center gap-1.5 rounded-full border px-4 text-petit font-semibold", filtre === cle ? "border-green-600 bg-green-100 text-ink" : "border-line bg-white text-ink-muted")}
+                >
+                  {filtre === cle ? <Check aria-hidden size={16} /> : null} {nom} <span className="font-normal opacity-75">{n}</span>
+                </button>
+              ))}
+            </div>
+          ) : null}
+          {filtrees.length === 0 && classees.length > 0 ? (
+            <div className="rounded-champ border border-line p-4 text-petit text-ink-muted">
+              {filtre === "pour-vous" ? (
+                <>
+                  Aucune offre ne ressemble encore à votre profil.{" "}
+                  <Link href="/profil#modifier-profil" className="font-semibold text-green-700 underline">
+                    Ajoutez vos compétences
+                  </Link>{" "}
+                  ou regardez toutes les offres.
+                </>
+              ) : filtre === "gardees" ? (
+                "Touchez le marque-page d'une offre pour la garder ici."
+              ) : (
+                "Pas de nouvelle offre depuis votre dernière visite. Les recherches tournent plusieurs fois par jour."
+              )}
+            </div>
+          ) : null}
+          <ul className="liste-legere flex flex-col gap-3">
+            {filtrees.slice(0, montrees).map(({ offre: o, classement }) => (
               <li key={o.id} className="carte flex flex-col gap-2 rounded-carte p-4">
                 <div className="flex flex-wrap items-center gap-2">
+                  {classement.score >= SEUIL_POUR_VOUS ? <Badge ton="vert">Pour vous</Badge> : null}
                   {o.nouvelle ? <Badge ton="vert">Nouvelle</Badge> : null}
                   {o.visa ? <Badge ton="jaune">Recrute aussi à l&apos;étranger</Badge> : null}
                   {o.candidature ? <Badge ton="vert">Candidature notée</Badge> : null}
@@ -295,17 +381,22 @@ export function Offres({ genre, apercu }: { genre: Genre; apercu?: MesOffres }) 
                 <h3 className="text-[16px] font-semibold leading-snug text-ink">{o.titre}</h3>
                 <p className="text-petit text-ink-muted">{[o.employeur, o.lieu].filter(Boolean).join(" · ") || "Employeur non précisé dans l'annonce"}</p>
                 {o.resume ? <p className="line-clamp-3 text-petit text-ink-muted">{o.resume}</p> : null}
+                {classement.raisons.length ? (
+                  <p className="flex items-start gap-1.5 text-mention text-green-700">
+                    <Sparkles aria-hidden size={14} className="mt-px shrink-0" /> Correspond à {classement.raisons.join(", ")}
+                  </p>
+                ) : null}
                 <p className="text-mention text-ink-muted">
                   {SOURCES[o.source] ?? "Source publique"}
                   {o.publieeLe ? ` · publiée le ${dateCourte(o.publieeLe)}` : ""}
                   {LANGUES_ANNONCE[o.langue] ? ` · annonce ${LANGUES_ANNONCE[o.langue]}` : ""}
                 </p>
                 <div className="mt-1 flex flex-wrap items-center gap-2">
-                  <a href={o.url} target="_blank" rel="noopener noreferrer" className="bouton-vert inline-flex min-h-[44px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
+                  <a href={o.url} target="_blank" rel="noopener noreferrer" className="bouton-vert inline-flex min-h-[48px] items-center gap-1 rounded-champ px-4 text-petit font-semibold">
                     Voir l&apos;annonce <ArrowUpRight aria-hidden size={16} />
                   </a>
                   {!o.candidature ? (
-                    <button type="button" disabled={action === o.id} onClick={() => void surOffre(o, "postule")} className="inline-flex min-h-[44px] items-center gap-1 rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600">
+                    <button type="button" disabled={action === o.id} onClick={() => void surOffre(o, "postule")} className="inline-flex min-h-[48px] items-center gap-1 rounded-champ border border-line bg-white px-3 text-petit font-medium text-ink hover:border-green-600">
                       <Check aria-hidden size={16} /> J&apos;ai postulé
                     </button>
                   ) : null}
@@ -315,24 +406,30 @@ export function Offres({ genre, apercu }: { genre: Genre; apercu?: MesOffres }) 
                     aria-pressed={o.gardee}
                     aria-label={o.gardee ? "Ne plus garder cette offre" : "Garder cette offre"}
                     onClick={() => void surOffre(o, "garder")}
-                    className={cx("flex h-11 w-11 items-center justify-center rounded-champ border", o.gardee ? "border-green-600 bg-green-100 text-green-700" : "border-line bg-white text-ink-muted hover:border-green-600")}
+                    className={cx("flex h-12 w-12 items-center justify-center rounded-champ border", o.gardee ? "border-green-600 bg-green-100 text-green-700" : "border-line bg-white text-ink-muted hover:border-green-600")}
                   >
                     {o.gardee ? <BookmarkCheck aria-hidden size={18} /> : <Bookmark aria-hidden size={18} />}
                   </button>
-                  <button type="button" disabled={action === o.id} aria-label="Écarter cette offre" onClick={() => void surOffre(o, "ecarter")} className="flex h-11 w-11 items-center justify-center rounded-champ border border-line bg-white text-ink-muted hover:border-danger hover:text-danger">
+                  <button type="button" disabled={action === o.id} aria-label="Écarter cette offre" onClick={() => void surOffre(o, "ecarter")} className="flex h-12 w-12 items-center justify-center rounded-champ border border-line bg-white text-ink-muted hover:border-danger hover:text-danger">
                     <X aria-hidden size={18} />
                   </button>
                 </div>
               </li>
             ))}
           </ul>
+          {filtrees.length > montrees ? (
+            <button type="button" onClick={() => setMontrees((n) => n + PAR_PAGE)} className="touche inline-flex min-h-[48px] items-center justify-center gap-2 rounded-champ border border-line bg-white px-4 text-[15px] font-semibold text-ink hover:border-green-600">
+              <ChevronDown aria-hidden size={18} /> Voir {Math.min(PAR_PAGE, filtrees.length - montrees)} offre{Math.min(PAR_PAGE, filtrees.length - montrees) > 1 ? "s" : ""} de plus
+              <span className="font-normal text-ink-muted">({filtrees.length - montrees} restantes)</span>
+            </button>
+          ) : null}
           {cachees > 0 ? (
             <Carte className="flex flex-col gap-2">
               <p className="text-petit text-ink-muted">
                 {cachees} autre{cachees > 1 ? "s" : ""} {genre === "formation" ? "formation" : "offre"}
                 {cachees > 1 ? "s" : ""} correspond{cachees > 1 ? "ent" : ""} à votre recherche. Elles s&apos;ouvrent avec la formule Complet.
               </p>
-              <Link href="/abonnement" className="bouton-or inline-flex min-h-[46px] items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
+              <Link href="/abonnement" className="bouton-or inline-flex min-h-[48px] items-center justify-center rounded-champ px-4 text-[15px] font-semibold">
                 Voir les formules
               </Link>
             </Carte>

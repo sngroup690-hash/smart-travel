@@ -76,7 +76,7 @@ export function NoteCv({ motsCles, titre }: { motsCles: string[]; titre: string 
             type="button"
             disabled={enCours}
             onClick={() => corriger(ajouterCompetences(cv, aAjouter), `Ajouté à vos compétences : ${aAjouter.join(", ")}. Relisez-les dans « Mon CV ».`)}
-            className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-champ bg-green-600 px-3 text-petit font-semibold text-[#ffffff] disabled:opacity-60"
+            className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-champ bg-green-600 px-3 text-petit font-semibold text-[#ffffff] disabled:opacity-60"
           >
             {enCours ? <Loader2 aria-hidden size={16} className="animate-spin" /> : <Sparkles aria-hidden size={16} />} Ajouter à mes compétences
           </button>
@@ -91,7 +91,7 @@ export function NoteCv({ motsCles, titre }: { motsCles: string[]; titre: string 
           type="button"
           disabled={enCours}
           onClick={() => corriger(reprendreTitre(cv, titre), `Le titre de votre CV est maintenant « ${titre.trim()} ».`)}
-          className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-champ border border-green-600 px-3 text-petit font-semibold text-green-700 disabled:opacity-60"
+          className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-champ border border-green-600 px-3 text-petit font-semibold text-green-700 disabled:opacity-60"
         >
           Mettre « {titre.trim().slice(0, 60)} » en titre de mon CV
         </button>
